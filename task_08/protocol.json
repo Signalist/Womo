@@ -1,0 +1,7 @@
+{
+  "hypothesis": "稀疏观测的可辨方向能否解释预测及不确定性",
+  "baseline_and_data": "DiffusionPDE、RealPDEBench、Physion++；插值、POD、EnKF",
+  "design": "先5/25%观测、历史1/4帧，固定遮挡与随机布局分开，按轨迹和传感器布局留出；过滤仅看过去",
+  "decision": "不可观方向下覆盖过低或未来误差无收益，限制用途",
+  "selection": "NOT_RUN"
+}

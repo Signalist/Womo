@@ -1,0 +1,7 @@
+{
+  "hypothesis": "固定潜空间容量后，预测目标能否提高长时误差及同规划器任务成功率",
+  "baseline_and_data": "PDEBench、JEPA-WMs；POD+DMD、AE/预测AE、JEPA",
+  "design": "一条轨迹所有窗口共组；同解码器、预测头、参数和 FLOPs；4/16/64 压缩，1/8/32 步；32–64 轨迹",
+  "decision": "增益须出现于长时、迁移或闭环；探针单独改善不足",
+  "selection": "NOT_RUN"
+}

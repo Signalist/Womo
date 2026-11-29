@@ -1,0 +1,75 @@
+{
+  "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/resolve/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/cylinder/hf_dataset/real/data-00072-of-00073.arrow",
+  "expected_bytes": 392398616,
+  "received": 392398616,
+  "status": "record_batch_read",
+  "sha256": "8ae578592c03c8fdac094c7cff2394071e09270ad0970f6c2c9558618aff59f7",
+  "batch_rows": 1,
+  "schema": "sim_id: string\nu: binary\nv: binary\nshape_t: int32\nshape_h: int32\nshape_w: int32\nvo: binary\nx: binary\nx_shape_h: int32\nx_shape_w: int32\ny: binary\ny_shape_h: int32\ny_shape_w: int32\nt: binary\nt_shape: int32\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"sim_id\": {\"dtype\": \"string\", \"_type' + 679",
+  "samples": {
+    "sim_id": "['9937.h5']",
+    "u": {
+      "bytes": 130744320,
+      "prefix_hex": "d5f98e3eb70f8f3e28348f3e",
+      "first_four": [
+        0.27924981713294983,
+        0.2794167697429657,
+        0.2796947956085205,
+        0.2794443666934967
+      ],
+      "frame0_rms": 0.2574214041233063
+    },
+    "v": {
+      "bytes": 130744320,
+      "prefix_hex": "ba0cc1bafbc34ebbe2ab82bb",
+      "first_four": [
+        -0.0014728524256497622,
+        -0.0031549918930977583,
+        -0.003987775184214115,
+        -0.0028114488814026117
+      ],
+      "frame0_rms": 0.09317632764577866
+    },
+    "shape_t": "[3990]",
+    "shape_h": "[64]",
+    "shape_w": "[128]",
+    "vo": {
+      "bytes": 130744320,
+      "prefix_hex": "61fa2ec001bafbbfd38e8bbf",
+      "first_four": [
+        -2.734031915664673,
+        -1.9666138887405396,
+        -1.0902961492538452,
+        -0.35844066739082336
+      ],
+      "frame0_rms": 8.112898826599121
+    },
+    "x": {
+      "bytes": 65536,
+      "prefix_hex": "00000040f6b9673f000000c0"
+    },
+    "x_shape_h": "[64]",
+    "x_shape_w": "[128]",
+    "y": {
+      "bytes": 65536,
+      "prefix_hex": "00000000411f793f00000000"
+    },
+    "y_shape_h": "[64]",
+    "y_shape_w": "[128]",
+    "t": {
+      "bytes": 31920,
+      "prefix_hex": "9a9999999999a93f295c8fc2"
+    },
+    "t_shape": "[3990]"
+  },
+  "time_axis": {
+    "first": [
+      0.05,
+      0.055,
+      0.06,
+      0.065
+    ],
+    "median_step": 0.004999999999999893,
+    "last": 19.995
+  }
+}

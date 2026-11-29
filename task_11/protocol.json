@@ -1,0 +1,7 @@
+{
+  "hypothesis": "生成初值在相同独立有限元调用预算下能否减少迭代",
+  "baseline_and_data": "OpenTO、TopoDiff、DiffuMeta；检索、SIMP、随机、多起点优化、OAT2",
+  "design": "按几何、载荷、约束和目标留出，独立有限元评估连通、柔顺度、体积与全成本；先约32条件",
+  "decision": "与最强初始化持平即停止生成优势主张",
+  "selection": "NOT_RUN"
+}

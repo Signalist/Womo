@@ -1,0 +1,61 @@
+{
+  "seed": 910129,
+  "seeds": 24,
+  "candidate_modes": 12,
+  "candidate_times": 32,
+  "time_range": [
+    0.04,
+    1.2
+  ],
+  "initial_design": [
+    [
+      2,
+      0.24
+    ],
+    [
+      4,
+      0.58
+    ],
+    [
+      1,
+      0.18
+    ],
+    [
+      6,
+      0.36
+    ]
+  ],
+  "budgets": [
+    32,
+    64,
+    128
+  ],
+  "batch": 4,
+  "sigma": 0.04,
+  "reaction_range": [
+    0.1,
+    0.8
+  ],
+  "diffusion_range": [
+    0.03,
+    0.15
+  ],
+  "unmodeled_biharmonic": [
+    0,
+    0.0008,
+    0.006
+  ],
+  "testing": "128 independent mixed-mode fields with three distinct modes, random amplitudes and continuous times per replicate; same seed across policies",
+  "units": "dimensionless [0,2pi), time dimensionless",
+  "bootstrap_seed": 32711,
+  "solver": "DOP853 modal method of lines, rtol 1e-8 atol 1e-10",
+  "methods": [
+    "sobol",
+    "maximin",
+    "d_opt"
+  ],
+  "model_terms": 2,
+  "power_by_coefficient": {
+    "0.006": 3
+  }
+}

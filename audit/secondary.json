@@ -1,0 +1,546 @@
+{
+  "TopoDiff": {
+    "url": "https://decode.mit.edu/projects/topodiff/",
+    "http": 200,
+    "links": [
+      [
+        "Datasets",
+        "https://decode.mit.edu/projects/eng-datasets/"
+      ],
+      [
+        "About the dataset",
+        "https://decode.mit.edu/projects/topodiff/#Dataset"
+      ],
+      [
+        "Download the dataset",
+        "https://www.dropbox.com/sh/psaybuwcuh6b3ef/AAAtmDxF0RkooNrY9XqXjMVAa?dl=0"
+      ],
+      [
+        "Download the trained model",
+        "https://www.dropbox.com/sh/psaybuwcuh6b3ef/AAAtmDxF0RkooNrY9XqXjMVAa?dl=0"
+      ],
+      [
+        "Main diffusion model dataset",
+        "https://decode.mit.edu/projects/topodiff/#Data1"
+      ],
+      [
+        "Surrogate models datasets",
+        "https://decode.mit.edu/projects/topodiff/#Data2"
+      ],
+      [
+        "Test dataset",
+        "https://decode.mit.edu/projects/topodiff/#Data3"
+      ],
+      [
+        "Datasets & Benchmarks",
+        "https://decode.mit.edu/projects/eng-datasets/"
+      ]
+    ],
+    "notes": [],
+    "lengths": []
+  },
+  "Physion++": {
+    "url": "https://dingmyu.github.io/physion_v2/",
+    "http": 200,
+    "links": [
+      [
+        "Training Data",
+        "https://physion-v2.s3.amazonaws.com/train_data.zip"
+      ],
+      [
+        "Readout Data",
+        "https://physion-v2.s3.amazonaws.com/readout_data.zip"
+      ],
+      [
+        "Test Data",
+        "https://physion-v2.s3.amazonaws.com/test_data.zip"
+      ],
+      [
+        "Human Data",
+        "https://physion-v2.s3.amazonaws.com/human_data.zip"
+      ],
+      [
+        "https://physion-v2.s3.amazonaws.com/train_data.zip",
+        "https://dingmyu.github.io/physion_v2/url=https:/physion-v2.s3.amazonaws.com/train_data.zip"
+      ],
+      [
+        "https://physion-v2.s3.amazonaws.com/readout_data.zip",
+        "https://dingmyu.github.io/physion_v2/url=https:/physion-v2.s3.amazonaws.com/readout_data.zip"
+      ],
+      [
+        "https://physion-v2.s3.amazonaws.com/test_data.zip",
+        "https://dingmyu.github.io/physion_v2/url=https:/physion-v2.s3.amazonaws.com/test_data.zip"
+      ],
+      [
+        "https://physion-v2.s3.amazonaws.com/human_data.zip",
+        "https://dingmyu.github.io/physion_v2/url=https:/physion-v2.s3.amazonaws.com/human_data.zip"
+      ],
+      [
+        "Creative\n            Commons Attribution-ShareAlike 4.0 International License",
+        "http://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    ],
+    "notes": [
+      "This website is licensed under a",
+      "Commons Attribution-ShareAlike 4.0 International License"
+    ],
+    "lengths": [
+      [
+        "https://physion-v2.s3.amazonaws.com/train_data.zip",
+        206,
+        "bytes 0-0/29919014445"
+      ],
+      [
+        "https://physion-v2.s3.amazonaws.com/readout_data.zip",
+        206,
+        "bytes 0-0/2971891321"
+      ],
+      [
+        "https://physion-v2.s3.amazonaws.com/test_data.zip",
+        206,
+        "bytes 0-0/3892107787"
+      ],
+      [
+        "https://physion-v2.s3.amazonaws.com/human_data.zip",
+        206,
+        "bytes 0-0/882404"
+      ],
+      [
+        "https://dingmyu.github.io/physion_v2/url=https:/physion-v2.s3.amazonaws.com/train_data.zip",
+        404,
+        "5254"
+      ]
+    ]
+  },
+  "Physion": {
+    "url": "https://physion-benchmark.github.io/",
+    "http": 200,
+    "links": [
+      [
+        "Dataset",
+        "https://github.com/cogtoolslab/physics-benchmarking-neurips2021#downloading-the-physion-dataset"
+      ],
+      [
+        "even with gargantuan datasets",
+        "https://arxiv.org/abs/2106.13195"
+      ]
+    ],
+    "notes": []
+  },
+  "CLEVRER": {
+    "url": "https://clevrer.csail.mit.edu/",
+    "http": 200,
+    "links": [
+      [
+        "Dataset",
+        "https://clevrer.csail.mit.edu/#Dataset"
+      ],
+      [
+        "Training Videos",
+        "http://data.csail.mit.edu/clevrer/videos/train/video_train.zip"
+      ],
+      [
+        "Annotations",
+        "http://data.csail.mit.edu/clevrer/annotations/train/annotation_train.zip"
+      ],
+      [
+        "Validation Videos",
+        "http://data.csail.mit.edu/clevrer/videos/validation/video_validation.zip"
+      ],
+      [
+        "Annotations",
+        "http://data.csail.mit.edu/clevrer/annotations/validation/annotation_validation.zip"
+      ],
+      [
+        "Testing Videos",
+        "http://data.csail.mit.edu/clevrer/videos/test/video_test.zip"
+      ],
+      [
+        "Object Masks and Attributes",
+        "http://data.csail.mit.edu/clevrer/derender_proposals.zip"
+      ]
+    ],
+    "notes": [],
+    "lengths": [
+      [
+        "https://data.csail.mit.edu/clevrer/videos/train/video_train.zip",
+        206,
+        "bytes 0-0/12354893389"
+      ],
+      [
+        "https://data.csail.mit.edu/clevrer/annotations/train/annotation_train.zip",
+        206,
+        "bytes 0-0/156761889"
+      ],
+      [
+        "https://data.csail.mit.edu/clevrer/videos/validation/video_validation.zip",
+        206,
+        "bytes 0-0/6206059321"
+      ],
+      [
+        "https://data.csail.mit.edu/clevrer/annotations/validation/annotation_validation.zip",
+        206,
+        "bytes 0-0/78386966"
+      ],
+      [
+        "https://data.csail.mit.edu/clevrer/videos/test/video_test.zip",
+        206,
+        "bytes 0-0/6149404859"
+      ]
+    ]
+  },
+  "CALVIN": {
+    "url": "https://raw.githubusercontent.com/mees/calvin/main/dataset/README.md",
+    "http": 200,
+    "links": [
+      [
+        "",
+        "http://calvin.cs.uni-freiburg.de/dataset/task_D_D.zip"
+      ],
+      [
+        "",
+        "http://calvin.cs.uni-freiburg.de/dataset/task_ABC_D.zip"
+      ],
+      [
+        "",
+        "http://calvin.cs.uni-freiburg.de/dataset/task_ABCD_D.zip"
+      ],
+      [
+        "",
+        "http://calvin.cs.uni-freiburg.de/dataset/calvin_debug_dataset.zip"
+      ],
+      [
+        "",
+        "http://calvin.cs.uni-freiburg.de/dataset/sha256sum.txt"
+      ]
+    ],
+    "notes": [
+      "**1.** [Split D->D](http://calvin.cs.uni-freiburg.de/dataset/task_D_D.zip) (166 GB):",
+      "**2.** [Split ABC->D](http://calvin.cs.uni-freiburg.de/dataset/task_ABC_D.zip) (517 GB)",
+      "**3.** [Split ABCD->D](http://calvin.cs.uni-freiburg.de/dataset/task_ABCD_D.zip) (656 GB)",
+      "**4.** [Small debug dataset](http://calvin.cs.uni-freiburg.de/dataset/calvin_debug_dataset.zip) (1.3 GB)",
+      "Each interaction timestep is stored in a dictionary inside a numpy file and contains all corresponding sensory observations, different action spaces, state information and language annoations."
+    ],
+    "lengths": [
+      [
+        "http://calvin.cs.uni-freiburg.de/dataset/task_D_D.zip",
+        206,
+        "bytes 0-0/177379436142"
+      ],
+      [
+        "http://calvin.cs.uni-freiburg.de/dataset/task_ABC_D.zip",
+        206,
+        "bytes 0-0/555309812705"
+      ],
+      [
+        "http://calvin.cs.uni-freiburg.de/dataset/task_ABCD_D.zip",
+        206,
+        "bytes 0-0/704022347117"
+      ],
+      [
+        "http://calvin.cs.uni-freiburg.de/dataset/calvin_debug_dataset.zip",
+        206,
+        "bytes 0-0/1299150917"
+      ]
+    ]
+  },
+  "TD-MPC2": {
+    "url": "https://www.tdmpc2.com/dataset",
+    "http": 200,
+    "links": [
+      [
+        "Dataset",
+        "https://www.tdmpc2.com/dataset"
+      ],
+      [
+        "All",
+        "https://huggingface.co/datasets/nicklashansen/tdmpc2"
+      ],
+      [
+        "80 tasks",
+        "https://huggingface.co/datasets/nicklashansen/tdmpc2/tree/main/mt80"
+      ],
+      [
+        "30 tasks",
+        "https://huggingface.co/datasets/nicklashansen/tdmpc2/tree/main/mt30"
+      ],
+      [
+        "Download",
+        "https://huggingface.co/datasets/nicklashansen/tdmpc2/tree/main/mt80"
+      ],
+      [
+        "Download",
+        "https://huggingface.co/datasets/nicklashansen/tdmpc2/tree/main/mt30"
+      ],
+      [
+        "Return to top",
+        "https://www.tdmpc2.com/dataset#top"
+      ]
+    ],
+    "notes": [
+      "34GB",
+      "20GB"
+    ]
+  },
+  "Argoverse2": {
+    "url": "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html",
+    "http": 200,
+    "links": [
+      [
+        "Overview",
+        "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html#overview"
+      ],
+      [
+        "Table of Contents",
+        "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html#table-of-contents"
+      ],
+      [
+        "Download",
+        "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html#download"
+      ],
+      [
+        "Scenarios and Tracks",
+        "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html#scenarios-and-tracks"
+      ],
+      [
+        "Visualization",
+        "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html#visualization"
+      ],
+      [
+        "Overview",
+        "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html#overview-1"
+      ],
+      [
+        "here",
+        "https://argoverse.github.io/user-guide/datasets/data_schema.py"
+      ],
+      [
+        "library",
+        "https://argoverse.github.io/user-guide/datasets/viz/scenario_visualization.py#L48"
+      ],
+      [
+        "",
+        "https://argoverse.github.io/user-guide/datasets/lidar.html"
+      ],
+      [
+        "",
+        "https://argoverse.github.io/user-guide/datasets/map_change_detection.html"
+      ]
+    ],
+    "notes": [
+      ": States for each timestep where the track object had a valid observation.",
+      "timestep",
+      ": Time step corresponding to this object state [0, num_scenario_timesteps)."
+    ]
+  },
+  "Waymo": {
+    "url": "https://waymo.com/open/data/motion/",
+    "http": 200,
+    "links": [],
+    "notes": []
+  },
+  "DiffPhyCon": {
+    "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/diffphycon/main/README.md",
+    "http": 200,
+    "links": [
+      [
+        "",
+        "https://drive.google.com/drive/folders/1_ECmMZ77Lm02znhQ72MvwKe1MqGQquzU"
+      ]
+    ],
+    "notes": []
+  },
+  "CoDA": {
+    "url": "https://raw.githubusercontent.com/yuan-yin/CoDA/main/README.md",
+    "http": 200,
+    "links": [],
+    "notes": []
+  },
+  "PNO": {
+    "url": "https://raw.githubusercontent.com/cbuelt/pfno/main/README.MD",
+    "http": 200,
+    "links": [],
+    "notes": [
+      "# License",
+      "This work is published under the MIT license."
+    ]
+  },
+  "OpenTO": {
+    "url": "https://huggingface.co/OpenTO/TopoDiT/raw/main/README.md",
+    "http": 200,
+    "links": [
+      [
+        "",
+        "https://huggingface.co/OpenTO/NFAE"
+      ]
+    ],
+    "notes": [
+      "license: mit",
+      "the timestep embedding into adaLN-Zero modulation. Boundary conditions and loads →",
+      "logit-normal timesteps, classifier-free-guidance dropout per condition. Latent"
+    ]
+  },
+  "Poseidon": {
+    "url": "https://huggingface.co/api/collections/camlab-ethz/poseidon-664fa125729c53d8607e209a",
+    "http": 200,
+    "collection": [
+      [
+        "model",
+        "camlab-ethz/Poseidon-L"
+      ],
+      [
+        "model",
+        "camlab-ethz/Poseidon-B"
+      ],
+      [
+        "model",
+        "camlab-ethz/Poseidon-T"
+      ],
+      [
+        "dataset",
+        "camlab-ethz/CE-CRP"
+      ],
+      [
+        "dataset",
+        "camlab-ethz/CE-RP"
+      ],
+      [
+        "dataset",
+        "camlab-ethz/CE-KH"
+      ],
+      [
+        "dataset",
+        "camlab-ethz/CE-Gauss"
+      ],
+      [
+        "dataset",
+        "camlab-ethz/NS-Sines"
+      ],
+      [
+        "dataset",
+        "camlab-ethz/NS-Gauss"
+      ],
+      [
+        "paper",
+        "2405.19101"
+      ]
+    ],
+    "links": [],
+    "notes": []
+  },
+  "BubbleML2": {
+    "url": "https://huggingface.co/datasets/hpcforge/BubbleML_2/raw/main/README.md",
+    "http": 200,
+    "links": [],
+    "notes": [
+      "license: cc-by-nc-sa-4.0"
+    ]
+  },
+  "LagrangeBench": {
+    "url": "https://lagrangebench.readthedocs.io/en/latest/pages/data.html",
+    "http": 200,
+    "links": [
+      [
+        "H5Dataset",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset"
+      ],
+      [
+        "H5Dataset.__init__()",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.__init__"
+      ],
+      [
+        "H5Dataset.download()",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.download"
+      ],
+      [
+        "H5Dataset.get_trajectory()",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.get_trajectory"
+      ],
+      [
+        "H5Dataset.get_window()",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.get_window"
+      ],
+      [
+        "H5Dataset.__getitem__()",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.__getitem__"
+      ],
+      [
+        "get_dataset_name_from_path()",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.get_dataset_name_from_path"
+      ],
+      [
+        "get_dataset_stats()",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.utils.get_dataset_stats"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/data.html#H5Dataset"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset"
+      ],
+      [
+        "https://github.com/Open-Catalyst-Project/ocp/blob/main/ocpmodels/datasets/lmdb_dataset.py",
+        "https://github.com/Open-Catalyst-Project/ocp/blob/main/ocpmodels/datasets/lmdb_dataset.py"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/data.html#H5Dataset.__init__"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.__init__"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/data.html#H5Dataset.download"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.download"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/data.html#H5Dataset.get_trajectory"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.get_trajectory"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/data.html#H5Dataset.get_window"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.get_window"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/data.html#H5Dataset.__getitem__"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.H5Dataset.__getitem__"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/data.html#get_dataset_name_from_path"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.data.get_dataset_name_from_path"
+      ],
+      [
+        "[source]",
+        "https://lagrangebench.readthedocs.io/en/latest/_modules/lagrangebench/data/utils.html#get_dataset_stats"
+      ],
+      [
+        "",
+        "https://lagrangebench.readthedocs.io/en/latest/pages/data.html#lagrangebench.data.utils.get_dataset_stats"
+      ]
+    ],
+    "notes": []
+  }
+}

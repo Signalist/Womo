@@ -1,0 +1,156 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2407.06494",
+    "checked_utc": "2026-11-29T07:09:19.274798+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2407.06494",
+        "status": 200,
+        "bytes_read": 44351,
+        "sha256": "94f54a6463031bcb9acd323e3de2c360e8cd60bd0dacdb3cb60805662ca0874f"
+      }
+    ],
+    "title": "[2407.06494] DiffPhyCon: A Generative Approach to Control Complex Physical Systems",
+    "metadata_description": "Abstract page for arXiv paper 2407.06494: DiffPhyCon: A Generative Approach to Control Complex Physical Systems",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2607.21644",
+    "checked_utc": "2026-11-29T07:07:49.038636+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2607.21644",
+        "status": 200,
+        "bytes_read": 43999,
+        "sha256": "ecf33168f7bbeca45e64094eb7bb5cea2ce3b512a449196e2159b5d54ac880d4"
+      }
+    ],
+    "title": "[2607.21644] Toward Goal-Agnostic Joint-Embedding Predictive Control of Partial Differential Equations",
+    "metadata_description": "Abstract page for arXiv paper 2607.21644: Toward Goal-Agnostic Joint-Embedding Predictive Control of Partial Differential Equations",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.33745",
+    "checked_utc": "2026-11-29T07:20:18.967560+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2611.33745",
+        "status": 200,
+        "bytes_read": 42612,
+        "sha256": "2d2aa2f48c61f02f739ed01d766981f5f8b56c0481992bbfa2a55013682f5466"
+      }
+    ],
+    "title": "[2611.33745] WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation",
+    "metadata_description": "Abstract page for arXiv paper 2611.33745: WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/AI4Science-WestlakeU/CL_DiffPhyCon",
+    "checked_utc": "2026-11-29T07:07:50.595703+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/CL_DiffPhyCon",
+        "status": 200,
+        "bytes_read": 13176,
+        "sha256": "ca65c6a9fa1ee9fb6f368c7f908accdfb8add79ca876dc621935a9c9b4a7ed36"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/CL_DiffPhyCon/main/README.md",
+        "status": 200,
+        "bytes_read": 5791,
+        "sha256": "2c2515aeb29009f5d8122ed1e639c908524035895ef30f724e7a9c2492795368"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-10-19T17:02:46Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1moLdtqmvmAU8FoWt6ELWOTXT0tPuY-qJ"
+    ],
+    "field_notes": [
+      "<!-- Because the training dataset in the 2D experiment is over 100GB, it is not contained in this link. -->"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/AI4Science-WestlakeU/diffphycon",
+    "checked_utc": "2026-11-29T07:07:50.629342+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/diffphycon",
+        "status": 200,
+        "bytes_read": 7135,
+        "sha256": "4468998d00dedd5fd6569c6b30428c89059fc1be888abfef184b2671ed035421"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/diffphycon/main/README.md",
+        "status": 200,
+        "bytes_read": 7787,
+        "sha256": "0f4982758ae3b256fbd46d3f62843d2e53a5dac3bd99d1f2a49e6178a7b360ce"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-11-04T16:00:39Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1_ECmMZ77Lm02znhQ72MvwKe1MqGQquzU"
+    ],
+    "field_notes": [
+      "<!-- Because the training dataset in the 2D experiment is over 100GB, it is not contained in this link. -->"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/gaoyuezhou/dino_wm",
+    "checked_utc": "2026-11-29T07:07:57.910478+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/gaoyuezhou/dino_wm",
+        "status": 200,
+        "bytes_read": 5169,
+        "sha256": "0c1dde16ef586a9259ce9ddf2805cd24926cb451aed83fc7e5b1f4b9635ebd0c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gaoyuezhou/dino_wm/main/README.md",
+        "status": 200,
+        "bytes_read": 6393,
+        "sha256": "c8a0d03417f457f26687860e15ee1b4273abb46af4db335d4a2d3217c8643f67"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-03-24T19:47:23Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/lukebhan/PDEControlGym",
+    "checked_utc": "2026-11-29T07:07:59.712947+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/lukebhan/PDEControlGym",
+        "status": 200,
+        "bytes_read": 5360,
+        "sha256": "4fc6f8397bc57eda6b8281a0b8b96ed44313a3758db27951a18103203807db9f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lukebhan/PDEControlGym/main/README.md",
+        "status": 200,
+        "bytes_read": 4893,
+        "sha256": "b9a7ad6334bd989fea12da410ab20fc3af120801d0cf17f83f91dd485afdbd43"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2026-09-22T21:04:12Z",
+    "data_links": [
+      "https://huggingface.co/lukebhan/PDEControlGymModels>Hugging"
+    ],
+    "field_notes": [
+      "This repository provides implementations of various PDEs including hyperbolic PDEs(Burger's Equation) and parabolic PDEs (Reaction-Diffusion/Heat Equations), and 2-D Navier Stokes PDEs that are all wrapped under a <a href=https://github.com/Farama-Foundation/Gymnasium>gym</a> designed for **boundary control problems**. These problems are particular",
+      "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a><br />This work is licensed under a <a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommerci"
+    ],
+    "status": "metadata_read"
+  }
+]

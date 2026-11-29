@@ -1,0 +1,90 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "experiment.py"
+  ],
+  "cwd": "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/task_09/replication_2",
+  "timeout_s": 600,
+  "threads": 1,
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "libraries": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.14.0"
+  },
+  "seed_and_config": {
+    "seed": 910129,
+    "seeds": 24,
+    "candidate_modes": 12,
+    "candidate_times": 32,
+    "time_range": [
+      0.04,
+      1.2
+    ],
+    "initial_design": [
+      [
+        2,
+        0.24
+      ],
+      [
+        4,
+        0.58
+      ],
+      [
+        1,
+        0.18
+      ],
+      [
+        6,
+        0.36
+      ]
+    ],
+    "budgets": [
+      32,
+      64,
+      128
+    ],
+    "batch": 4,
+    "sigma": 0.04,
+    "reaction_range": [
+      0.1,
+      0.8
+    ],
+    "diffusion_range": [
+      0.03,
+      0.15
+    ],
+    "unmodeled_biharmonic": [
+      0,
+      0.0008,
+      0.006
+    ],
+    "testing": "128 independent mixed-mode fields with three distinct modes, random amplitudes and continuous times per replicate; same seed across policies",
+    "units": "dimensionless [0,2pi), time dimensionless",
+    "bootstrap_seed": 32711,
+    "solver": "DOP853 modal method of lines, rtol 1e-8 atol 1e-10",
+    "methods": [
+      "sobol",
+      "maximin",
+      "d_opt"
+    ],
+    "model_terms": 2,
+    "power_by_coefficient": {
+      "0.006": 3
+    }
+  },
+  "inputs_sha256": {
+    "experiment.py": "ccfa604b63268b8453f445ddb616c619d312a0c5e0fb5369e3f118fc2f98176a",
+    "config.json": "09486b94789ea25734ea735f41b79cf3800e5e7e977f405ad71ad22d21aed1b6",
+    "protocol.json": "e26aab2497604a0cc657a69ba603f06c01bb836b1037975c826a3bf2b3222430"
+  },
+  "user_s": 23.552872,
+  "sys_s": 0.121559,
+  "peak_rss_KiB": 104844,
+  "exit_code": 0,
+  "wall_s": 23.680180218070745,
+  "started_utc": "20261129T071639772244Z"
+}

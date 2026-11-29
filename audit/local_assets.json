@@ -1,0 +1,139 @@
+{
+  "DiPred_XPF": {
+    "search_roots": [
+      "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ",
+      "/inspire/hdd/global_user/wangxiyun-240108080030/OLD-PRJ",
+      "/inspire/hdd/global_user/wangxiyun-240108080030/OLD-OLD",
+      "/inspire/hdd/global_user/wangxiyun-240108080030/PAPER",
+      "/inspire/hdd/global_user/wangxiyun-240108080030/NHP-FNO-artifacts",
+      "/inspire/hdd/global_user/wangxiyun-240108080030/MATMAT"
+    ],
+    "name_candidates": [],
+    "text_candidates": [],
+    "rg_return_codes": [
+      0,
+      0
+    ],
+    "files_listed": 3645748,
+    "stderr_tail": "",
+    "interpretation": "Unidentified private aliases and unindexed remote collections are outside this search."
+  },
+  "GFM_v14": {
+    "plan_shapes": {
+      "sample_id": [
+        10000
+      ],
+      "q11": [
+        10000,
+        11
+      ],
+      "initial_state": [
+        10000,
+        53
+      ],
+      "family": [
+        10000
+      ],
+      "dynamic_initial_state": [
+        10000
+      ],
+      "split": [
+        10000
+      ]
+    },
+    "unique_q11": 10000,
+    "manifest": {
+      "status": "frozen",
+      "sim_samples": 10000,
+      "sim_split_counts": {
+        "train": 8000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "real_split_counts": {
+        "train": 575,
+        "validation": 175,
+        "test": 250
+      },
+      "rate_hz": 200000,
+      "duration_s": 0.2,
+      "no_future_additions": true,
+      "sim_manifest_sha256": "60eed6cd2ec2100c7f39a88f30908330363f97a80e19ba1791d77cd8fedd0676",
+      "real_manifest_sha256": "bf6778e4f553263cfa4155fcbc20c3c1cca5812b258b268e5e3d5bb9bd7b79c1",
+      "input_freeze_sha256": "726f275c6a1b37276e875d97396eebc6503cfbeb7c5cb6617130db774d2e1b05"
+    },
+    "num_shards": 200,
+    "shard_bytes": 8588197849,
+    "weights": [
+      "experiments/surrogate/judger_projected_grouped.npz",
+      "experiments/surrogate/judger_fine_dual.npz",
+      "experiments/surrogate/real_calibration_train.npz",
+      "experiments/surrogate/judger_fine_margin.npz",
+      "experiments/surrogate/judger_fine_dual_margin.npz",
+      "experiments/surrogate/real_judger_candidate.npz",
+      "experiments/surrogate/predictor_fine.npz",
+      "experiments/surrogate/judger_averaged_groups.npz",
+      "experiments/surrogate/judger_projected.npz",
+      "experiments/surrogate/judger_fine_dual_budget.npz",
+      "experiments/surrogate/judger_fine.npz",
+      "experiments/surrogate/measurement_phase_exploratory.npz",
+      "experiments/surrogate/predictor_averaged.npz",
+      "experiments/surrogate/predictor.npz",
+      "experiments/surrogate/envelopes_fine.npz",
+      "experiments/surrogate/predictor_physics.npz",
+      "experiments/surrogate/judger_averaged.npz",
+      "experiments/surrogate/envelopes.npz"
+    ],
+    "fields_shard0": {
+      "dynamic_initial_state": "(50,)",
+      "family": "(50,)",
+      "final_state": "(50, 53)",
+      "initial_state": "(50, 53)",
+      "minimum_source_A": "(50,)",
+      "q11": "(50, 11)",
+      "sample_id": "(50,)",
+      "split": "(50,)",
+      "waveform": "(50, 40000, 7)"
+    }
+  },
+  "SPS": {
+    "GFM_simulink": "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/GFM-single-sr/simulink/sps_matching_gfm/single_matching_gfm_sps.slx",
+    "DAB_feature": "/inspire/hdd/global_user/wangxiyun-240108080030/OLD-PRJ/DAB-PFMNN/dab-base/_shared/dab_data.py",
+    "both_exist": true
+  },
+  "RealPDE_kit": {
+    "5025_5.h5": {
+      "p": "(60, 64, 128)",
+      "u": "(60, 64, 128)",
+      "v": "(60, 64, 128)"
+    },
+    "2968_0.h5": {
+      "p": "(60, 64, 128)",
+      "u": "(60, 64, 128)",
+      "v": "(60, 64, 128)"
+    }
+  },
+  "historical_partial_tar": {
+    "bytes": 55705600,
+    "first_member": "train_real/5025_0.h5",
+    "first_member_bytes": 89025197,
+    "read": "tarfile ReadError unexpected end of data"
+  },
+  "compute": {
+    "cpu_cgroup_quota": "2000000 100000",
+    "python": "3.12.3",
+    "package_versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "torch": "2.8.0a0+5228986c39.nv25.6",
+      "numba": "0.59.1",
+      "h5py": "3.14.0",
+      "pyarrow": "19.0.1"
+    },
+    "gpu_submitted": 0,
+    "qzcli_on_path": "old CLI rejects auth and res",
+    "qzcli_checked": "tools/qzcli_tool-v0.6.1/.venv/bin/qzcli --version = 0.6.1",
+    "qzcli_preflight": "auth status --check and res -u exit 1, platform connection SSL EOF. Additional direct connection preflight also failed. No job requested."
+  }
+}

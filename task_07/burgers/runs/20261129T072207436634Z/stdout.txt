@@ -1,0 +1,69 @@
+{
+  "data_sha256": "a3e94965062ff4fc4b473c0909e0b1fb891dbc740dd7359743f38b351a281b8e",
+  "reference_discretization_floor": [
+    0.0014184977886929318,
+    0.0013740061607334585
+  ],
+  "groups": [
+    {
+      "noise": 0,
+      "method": "weak",
+      "n": 1,
+      "support": 0,
+      "invalid": 0,
+      "coef_error": 0.00012157965720961939,
+      "free": 0.0014079720987448642,
+      "forced": 0.0013633663570135671
+    },
+    {
+      "noise": 0,
+      "method": "point",
+      "n": 1,
+      "support": 0,
+      "invalid": 0,
+      "coef_error": 0.0008345685216386076,
+      "free": 0.0016468122269466658,
+      "forced": 0.00163827467522856
+    },
+    {
+      "noise": 0.01,
+      "method": "weak",
+      "n": 8,
+      "support": 8,
+      "invalid": 0,
+      "coef_error": 0.00036343288196985523,
+      "free": 0.0013921105900844748,
+      "forced": 0.0013480510421101004
+    },
+    {
+      "noise": 0.01,
+      "method": "point",
+      "n": 8,
+      "support": 0,
+      "invalid": 0,
+      "coef_error": 0.4789911453606245,
+      "free": 0.3065452458148369,
+      "forced": 0.3063690981980575
+    },
+    {
+      "noise": 0.05,
+      "method": "weak",
+      "n": 8,
+      "support": 8,
+      "invalid": 0,
+      "coef_error": 0.0014732822794497375,
+      "free": 0.0015752275306017674,
+      "forced": 0.0015594045700908373
+    },
+    {
+      "noise": 0.05,
+      "method": "point",
+      "n": 8,
+      "support": 0,
+      "invalid": 0,
+      "coef_error": 0.3409936395515599,
+      "free": 0.202653489329614,
+      "forced": 0.20318666687227438
+    }
+  ]
+}

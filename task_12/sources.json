@@ -1,0 +1,227 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2202.01889",
+    "checked_utc": "2026-11-29T07:17:08.129660+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2202.01889",
+        "status": 200,
+        "bytes_read": 44265,
+        "sha256": "1af43f1111de55ba97d11a31329b8206c817205cd1fa9f15b7b42d219af812b5"
+      }
+    ],
+    "title": "[2202.01889] Generalizing to New Physical Systems via Context-Informed Dynamics Model",
+    "metadata_description": "Abstract page for arXiv paper 2202.01889: Generalizing to New Physical Systems via Context-Informed Dynamics Model",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://doi.org/10.1007/s44379-026-00085-9",
+    "checked_utc": "2026-11-29T07:07:50.549152+00:00",
+    "downloads": [
+      {
+        "url": "https://doi.org/10.1007/s44379-026-00085-9",
+        "status": 200,
+        "bytes_read": 540848,
+        "sha256": "d05b287e842929dbf5e2ff2fae93e09d14fb81eef6037d382fd9d71891babe10"
+      }
+    ],
+    "title": "Continual learning for autoregressive PDE surrogates under evolving physical regimes | Machine Learning for Computational Science and Engineering | Springer Nature Link",
+    "metadata_description": "Deploying machine learning surrogates in scientific simulations faces multifaceted challenges, primary among which is the lack of Continual Learning (CL) c",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/HaoZhongkai/DPOT",
+    "checked_utc": "2026-11-29T07:07:51.970441+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/HaoZhongkai/DPOT",
+        "status": 200,
+        "bytes_read": 5063,
+        "sha256": "5b5fedbb9b0e20ae17d759eea9363d288b1b09b8b773f90ca05232204e8649c8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HaoZhongkai/DPOT/main/README.md",
+        "status": 200,
+        "bytes_read": 5344,
+        "sha256": "aa8183a33995084b7d916cc3ac554b3cc5cb28805a501274e5f2e17bf3666ef0"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2024-06-10T03:38:42Z",
+    "data_links": [
+      "https://huggingface.co/hzk17/DPOT",
+      "https://drive.google.com/drive/folders/1UnbQh2WWc6knEHbLn-ZaXrKUZhp7pjt-",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://microsoft.github.io/pdearena/datadownload/"
+    ],
+    "field_notes": [
+      "model = DPOTNet(img_size=128, patch_size=8, mixing_type='afno', in_channels=4, in_timesteps=10, out_timesteps=1, out_channels=4, normalize=False, embed_dim=512, modes=32, depth=4, n_blocks=4, mlp_ratio=1, out_layer_dim=32, n_cls=12)"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/camlab-ethz/poseidon",
+    "checked_utc": "2026-11-29T07:07:55.371448+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/camlab-ethz/poseidon",
+        "status": 200,
+        "bytes_read": 6354,
+        "sha256": "bebd85cf1b32469f41f2379a329ce33b0d5e2c8d0b5383150e1618feb202f12a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/camlab-ethz/poseidon/main/README.md",
+        "status": 200,
+        "bytes_read": 7695,
+        "sha256": "1de23a322e287501b2abb76200fb8f8e2297e7689e80d7a0d87466e292759700"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2025-04-10T15:10:17Z",
+    "data_links": [
+      "https://huggingface.co/collections/camlab-ethz/poseidon-664fa125729c53d8607e209a",
+      "https://huggingface.co/collections/camlab-ethz/poseidon-downstream-tasks-664fa237cd6b0c097971ef14",
+      "https://huggingface.co/docs/accelerate/en/index",
+      "https://huggingface.co/docs/huggingface_hub/en/guides/cli#huggingface-cli-download"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/yuan-yin/CoDA",
+    "checked_utc": "2026-11-29T07:17:08.137555+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/yuan-yin/CoDA",
+        "status": 200,
+        "bytes_read": 5076,
+        "sha256": "9c8a5002dd0b3710011d88c425d80919d055092bac009f9078a0fb7c139c2e2e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/yuan-yin/CoDA/main/README.md",
+        "status": 200,
+        "bytes_read": 2649,
+        "sha256": "09c31c792929d374727d43ffee11c32b28e7cd79fb66c89485d42d02d823cb15"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-05-06T14:04:18Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://polymathic-ai.org/the_well/",
+    "checked_utc": "2026-11-29T07:08:07.097375+00:00",
+    "downloads": [
+      {
+        "url": "https://polymathic-ai.org/the_well/",
+        "status": 200,
+        "bytes_read": 50442,
+        "sha256": "cc07b8ba292a0c20b5748ecf743189570c183ad549167909ba103dcfceba0ac4"
+      }
+    ],
+    "title": "The Well",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v162/kirchmeyer22a.html",
+    "checked_utc": "2026-11-29T07:08:07.223102+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v162/kirchmeyer22a.html",
+        "status": 200,
+        "bytes_read": 15904,
+        "sha256": "6331a080a67453b41eaeeba4341c1506c401102026759ab097478459625b3b55"
+      }
+    ],
+    "title": "Generalizing to New Physical Systems via Context-Informed Dynamics Model",
+    "metadata_description": "Generalizing to New Physical Systems via Context-Informed Dynamics ModelMatthieu Kirchmeyer, Yuan Yin, Jeremie Dona, Nicolas Baskiotis, A...",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://realpdebench.github.io/datasets/",
+    "checked_utc": "2026-11-29T07:08:08.221489+00:00",
+    "downloads": [
+      {
+        "url": "https://realpdebench.github.io/datasets/",
+        "status": 200,
+        "bytes_read": 75122,
+        "sha256": "db5b592a331cc332b66a0b90a17eeb7006f6b5ad9edccf2de1193b6d587eb19e"
+      }
+    ],
+    "title": "Datasets Overview - RealPDEBench",
+    "metadata_description": "",
+    "status": "metadata_read"
+  }
+]

@@ -1,0 +1,537 @@
+[
+  {
+    "key": "MDBench",
+    "url": "https://zenodo.org/api/records/17611099/files/processed.zip/content",
+    "candidate_count": 337,
+    "examples": [
+      "processed/data/pde/heat_soil_uniform_1d_p1/heat_soil_uniform_1d_p1_snr_10.npz",
+      "processed/data/pde/heat_soil_uniform_1d_p1/heat_soil_uniform_1d_p1.npz",
+      "processed/data/pde/heat_soil_uniform_1d_p1/heat_soil_uniform_1d_p1_snr_40.npz",
+      "processed/data/pde/heat_soil_uniform_1d_p1/heat_soil_uniform_1d_p1_snr_20.npz",
+      "processed/data/pde/heat_soil_uniform_1d_p1/heat_soil_uniform_1d_p1_snr_30.npz",
+      "processed/data/pde/advection_diffusion_2d/advection_diffusion_2d.npz",
+      "processed/data/pde/navier_stokes_channel/navier_stokes_channel.npz",
+      "processed/data/pde/navier_stokes_channel/navier_stokes_channel_snr_30.npz",
+      "processed/data/pde/navier_stokes_channel/navier_stokes_channel_snr_10.npz",
+      "processed/data/pde/navier_stokes_channel/navier_stokes_channel_snr_20.npz",
+      "processed/data/pde/navier_stokes_channel/navier_stokes_channel_snr_40.npz",
+      "processed/data/pde/advection1d/advection1d.npz",
+      "processed/data/pde/burgers/burgers_snr_30.npz",
+      "processed/data/pde/burgers/burgers_snr_40.npz",
+      "processed/data/pde/burgers/burgers_snr_10.npz"
+    ],
+    "members": {
+      "processed/data/ode/binocular-rivalry-adaptation/binocular-rivalry-adaptation.npz": {
+        "sha256": "b16d905c6f19a001038791d045e7a730ccfc600507247292f0e744d16e1780bf",
+        "fields": {
+          "t": {
+            "shape": [
+              150
+            ],
+            "dtype": "float64",
+            "first": 0.0
+          },
+          "u": {
+            "shape": [
+              150,
+              4
+            ],
+            "dtype": "float64",
+            "first": 2.25
+          },
+          "du": {
+            "shape": [
+              150,
+              4
+            ],
+            "dtype": "float64",
+            "first": -1.3187724777512724
+          }
+        }
+      },
+      "processed/data/pde/navier_stokes_channel/navier_stokes_channel.npz": {
+        "sha256": "e99aae4add74d292b51ad755b8bd99d66ad75efc12d7125cc5588ab31e27b3b2",
+        "fields": {
+          "t": {
+            "shape": [
+              50
+            ],
+            "dtype": "float64",
+            "first": 0.22
+          },
+          "x": {
+            "shape": [
+              9
+            ],
+            "dtype": "float64",
+            "first": 0.25
+          },
+          "u": {
+            "shape": [
+              9,
+              9,
+              50,
+              2
+            ],
+            "dtype": "float64",
+            "first": 0.6711909184714955
+          },
+          "du": {
+            "shape": [
+              9,
+              9,
+              50,
+              2
+            ],
+            "dtype": "float64",
+            "first": 0.7827290635563117
+          },
+          "y": {
+            "shape": [
+              9
+            ],
+            "dtype": "float64",
+            "first": 0.25
+          }
+        }
+      }
+    },
+    "status": "payload_read",
+    "received": 509998
+  },
+  {
+    "key": "PDE-FIND",
+    "url": "https://raw.githubusercontent.com/snagcliffs/PDE-FIND/master/Datasets/burgers.mat",
+    "git_blob": "7060b54f07fef5dabaaeadeef20c09334c06cb0e",
+    "received": 376124,
+    "sha256": "a3e94965062ff4fc4b473c0909e0b1fb891dbc740dd7359743f38b351a281b8e",
+    "fields": {
+      "t": {
+        "shape": [
+          101,
+          1
+        ],
+        "dtype": "float64",
+        "first": 0.0
+      },
+      "x": {
+        "shape": [
+          1,
+          256
+        ],
+        "dtype": "float64",
+        "first": -8.0
+      },
+      "usol": {
+        "shape": [
+          256,
+          101
+        ],
+        "dtype": "complex128",
+        "first": 2.220446049250313e-16
+      }
+    },
+    "coordinate_spacings": {
+      "x": 0.0625,
+      "t": 0.09999999999999998
+    },
+    "status": "payload_read"
+  },
+  {
+    "key": "OpenTO",
+    "url": "https://huggingface.co/datasets/OpenTO/OpenTO/resolve/c553a645a10feb46d4906c899fd354c1f8f2db13/data/NITO_test-00000-of-00001.parquet",
+    "received": 2702272,
+    "rows": 5000,
+    "schema": "topology: struct<bytes: binary, path: string>\n  child 0, bytes: binary\n  child 1, path: string\nloads: list<element: list<element: float>>\n  child 0, element: list<element: float>\n      child 0, element: float\n  -- field metadata --\n  ARROW:extension:metadata: '[[null, 4], \"float32\"]'\n  ARROW:extension:name: 'datasets.features.features.Array2DExtensionType'\nboundary conditions: list<element: list<element: float>>\n  child 0, element: list<element: float>\n      child 0, element: float\n  -- field metadata --\n  ARROW:extension:metadata: '[[null, 4], \"float32\"]'\n  ARROW:extension:name: 'datasets.features.features.Array2DExtensionType'\nvolume fraction: float\naspect ratio: float\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"topology\": {\"mode\": \"1\", \"_type\": \"' + 281",
+    "sha256": "9e73ab5d71753861f3a7494fe7e0ec5a9f2d40bf6995ecfa2e22bf0781ade4c2",
+    "status": "payload_read"
+  },
+  {
+    "key": "PDEBench",
+    "url": "https://huggingface.co/datasets/pdebench/Burgers/resolve/97bf5bb5315b9a083b4f9fc03e5c84d35286d52c/1D_Burgers_Sols_Nu0.001.hdf5",
+    "shard_bytes": 8232968312,
+    "fields": {
+      "t-coordinate": {
+        "shape": [
+          202
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "tensor": {
+        "shape": [
+          10000,
+          201,
+          1024
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "x-coordinate": {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      }
+    },
+    "samples": {
+      "t-coordinate": [
+        0.0,
+        0.009999999776482582
+      ],
+      "tensor": [
+        0.8319239020347595,
+        0.8319832682609558
+      ],
+      "x-coordinate": [
+        0.00048828125,
+        0.00146484375
+      ]
+    },
+    "status": "payload_read",
+    "received": 204920
+  },
+  {
+    "key": "PDEArena",
+    "url": "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned/resolve/777ab1693937a050f4e22c271c4c4797b24952ab/NavierStokes2D_test_144507_0.41515.h5",
+    "shard_bytes": 704729352,
+    "fields": {
+      "test/buo_y": {
+        "shape": [
+          32
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/dt": {
+        "shape": [
+          32
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/dx": {
+        "shape": [
+          32
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/dy": {
+        "shape": [
+          32
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/t": {
+        "shape": [
+          32,
+          56
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/u": {
+        "shape": [
+          32,
+          56,
+          128,
+          128
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/vx": {
+        "shape": [
+          32,
+          56,
+          128,
+          128
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/vy": {
+        "shape": [
+          32,
+          56,
+          128,
+          128
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/x": {
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      },
+      "test/y": {
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "float64",
+        "units": "unknown"
+      }
+    },
+    "samples": {
+      "test/dt": [
+        1.5,
+        1.5
+      ],
+      "test/t": [
+        18.0,
+        19.527272727272727
+      ],
+      "test/u": [
+        1.8662400245666504,
+        1.8020683526992798
+      ],
+      "test/vx": [
+        0.0,
+        0.0
+      ],
+      "test/vy": [
+        0.0,
+        0.0413280725479126
+      ]
+    },
+    "status": "payload_read",
+    "received": 479496
+  },
+  {
+    "key": "GrayScott",
+    "url": "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion/resolve/913ef5679d5c4b4ccd6fcd52c055509dfbf190f9/data/test/gray_scott_reaction_diffusion_bubbles_F_0.098_k_0.057.hdf5",
+    "shard_bytes": 2650800128,
+    "fields": {
+      "boundary_conditions/x_periodic/mask": {
+        "shape": [
+          128
+        ],
+        "dtype": "bool",
+        "units": "unknown"
+      },
+      "boundary_conditions/y_periodic/mask": {
+        "shape": [
+          128
+        ],
+        "dtype": "bool",
+        "units": "unknown"
+      },
+      "dimensions/time": {
+        "shape": [
+          1001
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "dimensions/x": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "dimensions/y": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "scalars/F": {
+        "shape": [],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "scalars/k": {
+        "shape": [],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "t0_fields/A": {
+        "shape": [
+          20,
+          1001,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "t0_fields/B": {
+        "shape": [
+          20,
+          1001,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      }
+    },
+    "samples": {
+      "dimensions/time": [
+        0.0,
+        10.0
+      ],
+      "t0_fields/A": [
+        0.9379593729972839,
+        0.912418782711029
+      ],
+      "t0_fields/B": [
+        1.7385898900101893e-05,
+        2.5385508706676774e-05
+      ]
+    },
+    "status": "payload_read",
+    "received": 524288
+  },
+  {
+    "key": "RayleighBenard",
+    "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/resolve/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_1.hdf5",
+    "shard_bytes": 1082130432,
+    "fields": {
+      "boundary_conditions/x_periodic/mask": {
+        "shape": [
+          512
+        ],
+        "dtype": "bool",
+        "units": "unknown"
+      },
+      "boundary_conditions/y_wall_dirichlet/mask": {
+        "shape": [
+          128
+        ],
+        "dtype": "bool",
+        "units": "unknown"
+      },
+      "dimensions/time": {
+        "shape": [
+          200
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "dimensions/x": {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "dimensions/y": {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "scalars/Prandtl": {
+        "shape": [],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "scalars/Rayleigh": {
+        "shape": [],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "t0_fields/buoyancy": {
+        "shape": [
+          5,
+          200,
+          512,
+          128
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "t0_fields/pressure": {
+        "shape": [
+          5,
+          200,
+          512,
+          128
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      },
+      "t1_fields/velocity": {
+        "shape": [
+          5,
+          200,
+          512,
+          128,
+          2
+        ],
+        "dtype": "float32",
+        "units": "unknown"
+      }
+    },
+    "samples": {
+      "dimensions/time": [
+        0.0,
+        0.25
+      ],
+      "t0_fields/buoyancy": [
+        0.19999249279499054,
+        0.19993270933628082
+      ],
+      "t0_fields/pressure": [
+        0.0,
+        0.0
+      ],
+      "t1_fields/velocity": [
+        0.0,
+        0.0
+      ]
+    },
+    "status": "payload_read",
+    "received": 655360
+  },
+  {
+    "key": "RealPDE",
+    "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/resolve/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/cylinder/channels.json",
+    "channels": {
+      "scenario": "cylinder",
+      "real": {
+        "fields": [
+          {
+            "key": "u",
+            "shape": "(T, H, W)"
+          },
+          {
+            "key": "v",
+            "shape": "(T, H, W)"
+          }
+        ]
+      },
+      "numerical": {
+        "fields": [
+          {
+            "key": "u",
+            "shape": "(T, H, W)"
+          },
+          {
+            "key": "v",
+            "shape": "(T, H, W)"
+          },
+          {
+            "key": "p",
+            "shape": "(T, H, W)"
+          }
+        ]
+      },
+      "note": "Each field is stored as a separate column in the Arrow dataset."
+    },
+    "received": 397,
+    "status": "schema_read"
+  }
+]

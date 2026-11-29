@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/task_07/experiment.py", line 134, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/task_07/experiment.py", line 132, in main
+    Path('result.json').write_text(json.dumps(summary,indent=2)+'\n')
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

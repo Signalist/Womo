@@ -1,0 +1,7 @@
+{
+  "hypothesis": "相同初态下动作响应的结构化预测是否改善动作排序",
+  "baseline_and_data": "DiffPhyCon/PDEControlGym和自建配对；直接条件、零动作+响应、门控",
+  "design": "32 初态×4动作，零动作共享外生种子；留出动作形状、幅值区间及组合；同模型容量，打乱动作",
+  "decision": "配对响应与排序两者至少有可重复增益",
+  "selection": "NOT_RUN"
+}

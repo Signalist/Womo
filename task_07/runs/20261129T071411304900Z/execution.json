@@ -1,0 +1,77 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "experiment.py"
+  ],
+  "cwd": "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/task_07",
+  "timeout_s": 600,
+  "threads": 1,
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "libraries": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.14.0"
+  },
+  "seed_and_config": {
+    "seed": 1729,
+    "repeats": 12,
+    "n_train_ic": 8,
+    "n_test_ic": 8,
+    "n_x": 96,
+    "nt": 41,
+    "dt": 0.02,
+    "noise_fractions": [
+      0,
+      0.01,
+      0.05
+    ],
+    "true_coefficients": [
+      0,
+      -0.5,
+      0.08,
+      0
+    ],
+    "candidate_terms": [
+      "u",
+      "u_x",
+      "u_xx",
+      "d_x(u^2/2)"
+    ],
+    "space": "periodic [0,2pi), dimensionless",
+    "test_grid": 96,
+    "test_time": 0.8,
+    "test_forcing": "0 and 0.3*cos(3*x)",
+    "train_modes": {
+      "single": [
+        1
+      ],
+      "broad": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "test_modes": [
+      2,
+      3,
+      5
+    ],
+    "model_selection": "exhaustive BIC on training equation rows; relative RSS floor 1e-10; reject rank-deficient supports",
+    "practical_scope": "Library-constrained discovery; new IC and forcing; same true coefficients."
+  },
+  "inputs_sha256": {
+    "experiment.py": "52b8264fd8c5713d5a6004a591f922bc56e3bfb32f192b68245987d6e5e447c2",
+    "config.json": "c26df0f25434cebde51f583d770d1a9c2163d73ce9ae5573ffb1667451277cf3",
+    "protocol.json": "0ec381bb8f13585aaaac95d180cf5f56e53cde42c4fc6508e31c66c84bbf7f90"
+  },
+  "user_s": 25.326398,
+  "sys_s": 0.055989,
+  "peak_rss_KiB": 85172,
+  "exit_code": 0,
+  "wall_s": 25.389220736920834,
+  "started_utc": "20261129T071411304900Z"
+}

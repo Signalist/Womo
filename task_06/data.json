@@ -1,0 +1,110 @@
+[
+  {
+    "asset": "PDEBench Burgers",
+    "entry": "https://huggingface.co/datasets/pdebench/Burgers",
+    "type": "模拟轨迹",
+    "fields_units_dt": "tensor[trajectory,time,x]，x-coordinate、t-coordinate；实读间隔约0.01，HDF5 无 SI 单位。时间坐标202项，场201帧。",
+    "access_and_use": "实读标量和切片；DaRUS v8.0 总目录3.903 TB，单黏性分片8.233 GB；以坐标与字段长度对齐。",
+    "version_or_snapshot": "97bf5bb5315b9a083b4f9fc03e5c84d35286d52c",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 98795622843,
+    "gated_flag": false
+  },
+  {
+    "asset": "PDEArena conditioned NS",
+    "entry": "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned",
+    "type": "模拟轨迹",
+    "fields_units_dt": "u 标量、vx、vy、buo_y、t、dt、dx、dy；实读 test/dt=1.5，test/t 前两项 18、19.52727，保存间隔应以 t 核对，单位未声明。",
+    "access_and_use": "HDF5 实读；仓库名原样保留 conditoned 拼写；按浮力参数与 IC 分开。",
+    "version_or_snapshot": "777ab1693937a050f4e22c271c4c4797b24952ab",
+    "data_license_from_record": "mit",
+    "code_license_only": null,
+    "listed_bytes": 81748626047,
+    "gated_flag": false
+  },
+  {
+    "asset": "The Well Gray–Scott",
+    "entry": "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion",
+    "type": "模拟轨迹",
+    "fields_units_dt": "A、B 浓度场，F、k，周期边界；作者仿真步1 s，选定文件的保存帧坐标0、10。",
+    "access_and_use": "实读两通道，20×1001×128×128/分片。每个参数组合的不同初值须整组分配。",
+    "version_or_snapshot": "913ef5679d5c4b4ccd6fcd52c055509dfbf190f9",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 157992254338,
+    "gated_flag": false
+  },
+  {
+    "asset": "The Well Rayleigh–Bénard",
+    "entry": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard",
+    "type": "模拟轨迹",
+    "fields_units_dt": "浮力、压力、二维速度，Ra、Pr，保存帧间隔0.25模型时间；无 SI 单位属性。",
+    "access_and_use": "实读；每片5×200×512×128；速度有两个分量。",
+    "version_or_snapshot": "10e143ebedae8a9b1c699b95d5b1eb8feaae09b5",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 369955301199,
+    "gated_flag": false
+  },
+  {
+    "asset": "Walrus",
+    "entry": "https://huggingface.co/polymathic-ai/walrus",
+    "type": "模型权重",
+    "fields_units_dt": "跨场类型和网格的连续介质时序；预训练清单需逐物理机制核对。",
+    "access_and_use": "目录已查，不在本轮运行。",
+    "version_or_snapshot": "f8fd578e7d8a15d2e510d32d5952b9eddc37548c",
+    "data_license_from_record": "mit",
+    "code_license_only": null,
+    "listed_bytes": 10289970907,
+    "gated_flag": false
+  },
+  {
+    "asset": "LAMP",
+    "entry": "https://github.com/snap-stanford/lamp",
+    "type": "重网格训练代码与发布数据",
+    "fields_units_dt": "节点位置、物理量、网格连接与预算；随系统配置，未核 timestep 或各文件大小。",
+    "access_and_use": "作者 Drive 链接可见；代码 MIT，独立数据条款未确认。",
+    "version_or_snapshot": "2024-01-30T14:29:08Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "WDNO",
+    "entry": "https://github.com/AI4Science-WestlakeU/wdno",
+    "type": "生成与训练代码、数据和模型入口",
+    "fields_units_dt": "受控物理演化的小波表示，场/网格/采样率依原始数据。",
+    "access_and_use": "可审计代码，未下载发布包；单独数据条款、大小和 dt 未确认。",
+    "version_or_snapshot": "2026-03-08T17:32:51Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "PDE-FIND Burgers",
+    "entry": "https://github.com/snagcliffs/PDE-FIND",
+    "type": "单条模拟轨迹",
+    "fields_units_dt": "usol 256×101 复存储、几乎为实数，x 步0.0625，t 步0.1，未声明 SI 单位。",
+    "access_and_use": "376124 字节，下载、加载、拟合；Git blob 与 SHA 见 data_probes.json。数据许可未明确，未对外发布。",
+    "version_or_snapshot": "2022-11-04T22:35:51Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "GFM v14 full53",
+    "entry": "local:../GFM-single-sr/v14_200khz_200ms",
+    "type": "冻结求解器、权重与仿真轨迹",
+    "fields_units_dt": "11个工况/动作参数，53态，七通道 V/A，200 kHz，轨迹0.2 s；q11 唯一；六类动作。",
+    "access_and_use": "冻结10000轨迹；本轮72条原始波形重算，私有本地不外传。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  }
+]

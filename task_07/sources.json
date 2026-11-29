@@ -1,0 +1,248 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2007.02848",
+    "checked_utc": "2026-11-29T07:07:47.681337+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2007.02848",
+        "status": 200,
+        "bytes_read": 44605,
+        "sha256": "fde295dbf248d313012b24908af6bb32ca29d6924d0cb1db0df6440fc813aeef"
+      }
+    ],
+    "title": "[2007.02848] Weak SINDy For Partial Differential Equations",
+    "metadata_description": "Abstract page for arXiv paper 2007.02848: Weak SINDy For Partial Differential Equations",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2509.20529",
+    "checked_utc": "2026-11-29T07:07:47.685091+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2509.20529",
+        "status": 200,
+        "bytes_read": 42120,
+        "sha256": "54d34a32429c962e2a883b357706729fc9f548daaf7770112dda9dab06164c18"
+      }
+    ],
+    "title": "[2509.20529] MDBench: Benchmarking Data-Driven Methods for Model Discovery",
+    "metadata_description": "Abstract page for arXiv paper 2509.20529: MDBench: Benchmarking Data-Driven Methods for Model Discovery",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.12182",
+    "checked_utc": "2026-11-29T07:07:47.689156+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2606.12182",
+        "status": 200,
+        "bytes_read": 42619,
+        "sha256": "44de1b0bc29681da0dcb36da31415f924420446fa4465da47984e6df9903423e"
+      }
+    ],
+    "title": "[2606.12182] How Low Can You Go? Active Learning for Sparse Model Discovery in the Ultra-Low-Data Limit",
+    "metadata_description": "Abstract page for arXiv paper 2606.12182: How Low Can You Go? Active Learning for Sparse Model Discovery in the Ultra-Low-Data Limit",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://clevrer.csail.mit.edu/",
+    "checked_utc": "2026-11-29T07:07:49.202764+00:00",
+    "downloads": [
+      {
+        "url": "https://clevrer.csail.mit.edu/",
+        "status": 200,
+        "bytes_read": 13748,
+        "sha256": "2a9d6fd76b6e468e59c49bc61f002279fe7825186fb091abaa31bd7d11ce5844"
+      }
+    ],
+    "title": "CLEVRER",
+    "metadata_description": "CLEVRER: CoLlision Events for Video REpresentation and Reasoning",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/dynamicslab/pysindy",
+    "checked_utc": "2026-11-29T07:17:08.135398+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/dynamicslab/pysindy",
+        "status": 200,
+        "bytes_read": 6508,
+        "sha256": "05897b3fcf11c810d40b0aae5f8a752f8f83d85932f41f345c45b9fbc7ac5f6d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dynamicslab/pysindy/main/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/dynamicslab/pysindy/readme",
+        "status": 200,
+        "bytes_read": 8036,
+        "sha256": "cd997db50b3973e4eaa1ef5e3d5e12704db2d24d7052011e271a7a93a8954b86"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-10-15T04:06:47Z",
+    "data_links": [
+      "https://zenodo.org/badge/186055899.svg",
+      "https://zenodo.org/badge/latestdoi/186055899"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/felix-lyx/prose",
+    "checked_utc": "2026-11-29T07:07:56.957436+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/felix-lyx/prose",
+        "status": 200,
+        "bytes_read": 5073,
+        "sha256": "f395ad6fdeff4a1b329b402ff3d5a25ed6f89fb84c543a966dac68ce1e6fafda"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/felix-lyx/prose/main/README.md",
+        "status": 200,
+        "bytes_read": 2070,
+        "sha256": "ca0464ca0e0333fdd0df1b2758aa78e373c92eb9f9b21f8da68abeea4569e4ce"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-11-10T03:29:35Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/gryaklab/mdbench",
+    "checked_utc": "2026-11-29T07:07:58.925896+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/gryaklab/mdbench",
+        "status": 200,
+        "bytes_read": 6173,
+        "sha256": "5a9adfb6c71bc9d518a448956ee9fd5fd36cea2685ac061bcb02f5d8a71798ef"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gryaklab/mdbench/main/README.md",
+        "status": 200,
+        "bytes_read": 12001,
+        "sha256": "4fceb40a3fe44a96557f56538738005e633d851985c653e2b77aea3819e0eafe"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-03-24T15:30:03Z",
+    "data_links": [
+      "https://img.shields.io/badge/Datasets-10.5281/zenodo.17611099-orange?style=for-the-badge",
+      "https://doi.org/10.5281/zenodo.17611099",
+      "https://darus.uni-stuttgart.de/file.xhtml?fileId=255675&version=8.0",
+      "https://darus.uni-stuttgart.de/file.xhtml?fileId=268185&version=8.0",
+      "https://github.com/snagcliffs/PDE-FIND/tree/master/Datasets",
+      "https://github.com/PhIMaL/DeePyMoD/tree/master/examples/data"
+    ],
+    "field_notes": [
+      "[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)",
+      "## License",
+      "This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/snagcliffs/PDE-FIND",
+    "checked_utc": "2026-11-29T07:08:02.303811+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/snagcliffs/PDE-FIND",
+        "status": 200,
+        "bytes_read": 5128,
+        "sha256": "af2d47ad8165e4dbfe5d769209f560f29bf154be6e2d00525c8750a4b9f2a205"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/snagcliffs/PDE-FIND/master/README.md",
+        "status": 200,
+        "bytes_read": 2015,
+        "sha256": "088c7867caad6ea747a33957fa90dfc9600e28a84cf6d7195674dc1d4f98be4b"
+      }
+    ],
+    "branch": "master",
+    "code_license": null,
+    "updated": "2022-11-04T22:35:51Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://zenodo.org/records/17611099",
+    "checked_utc": "2026-11-29T07:08:08.345238+00:00",
+    "downloads": [
+      {
+        "url": "https://zenodo.org/api/records/17611099",
+        "status": 200,
+        "bytes_read": 5250,
+        "sha256": "7f83997b1632da1332277f2a7efd2ed494d25a5eb9d77b2f36d2a8664198f8c2"
+      }
+    ],
+    "revision": null,
+    "license": {
+      "id": "mit-license"
+    },
+    "files": [
+      [
+        "processed.zip",
+        475908142,
+        "md5:9fe483c64ad6e67a07153b00a4665d26"
+      ],
+      [
+        "raw.zip",
+        8829573553,
+        "md5:0b92896c0efcdadaa15eec234ae396f4"
+      ]
+    ],
+    "access": "open",
+    "status": "metadata_read"
+  }
+]

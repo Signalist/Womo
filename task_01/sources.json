@@ -1,0 +1,2471 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2607.21644",
+    "checked_utc": "2026-11-29T07:07:49.038636+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2607.21644",
+        "status": 200,
+        "bytes_read": 43999,
+        "sha256": "ecf33168f7bbeca45e64094eb7bb5cea2ce3b512a449196e2159b5d54ac880d4"
+      }
+    ],
+    "title": "[2607.21644] Toward Goal-Agnostic Joint-Embedding Predictive Control of Partial Differential Equations",
+    "metadata_description": "Abstract page for arXiv paper 2607.21644: Toward Goal-Agnostic Joint-Embedding Predictive Control of Partial Differential Equations",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2607.25337",
+    "checked_utc": "2026-11-29T07:07:49.066027+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2607.25337",
+        "status": 200,
+        "bytes_read": 43129,
+        "sha256": "ab6d4f300ea6d2a4e4e7747e87df6acb3c91bc863fe9649a5beedcb105020c7a"
+      }
+    ],
+    "title": "[2607.25337] Temporal-Distance JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control",
+    "metadata_description": "Abstract page for arXiv paper 2607.25337: Temporal-Distance JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2609.34715",
+    "checked_utc": "2026-11-29T07:07:49.168309+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2609.34715",
+        "status": 200,
+        "bytes_read": 42100,
+        "sha256": "27c531f4f605995cfbe29fdedf58bb57926948365aa52371e7d5047a1e5e73da"
+      }
+    ],
+    "title": "[2609.34715] PDE-JEPA: Predictive Representation Learning of Latent Dynamics Modeling for Parametric PDEs",
+    "metadata_description": "Abstract page for arXiv paper 2609.34715: PDE-JEPA: Predictive Representation Learning of Latent Dynamics Modeling for Parametric PDEs",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://darus.uni-stuttgart.de/api/datasets/:persistentId/?persistentId=doi:10.18419/darus-2986",
+    "checked_utc": "2026-11-29T07:17:08.130447+00:00",
+    "downloads": [
+      {
+        "url": "https://darus.uni-stuttgart.de/api/datasets/:persistentId/?persistentId=doi:10.18419/darus-2986",
+        "status": 200,
+        "bytes_read": 277219,
+        "sha256": "e8c0d87ef05bf6f9938d8c63f823142095b93aa3c651fc25d719497453ee380b"
+      }
+    ],
+    "revision": [
+      8,
+      0
+    ],
+    "license": {
+      "name": "CC BY 4.0",
+      "uri": "http://creativecommons.org/licenses/by/4.0",
+      "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "terms": null,
+    "files": [
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.1.hdf5",
+        8232966952,
+        255672
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.2.hdf5",
+        8232966952,
+        255671
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.4.hdf5",
+        8232966952,
+        255674
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.7.hdf5",
+        8232966952,
+        255666
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta1.0.hdf5",
+        8232966952,
+        255675
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta2.0.hdf5",
+        8232966952,
+        255677
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta4.0.hdf5",
+        8232966952,
+        255676
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta7.0.hdf5",
+        8232966952,
+        255664
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.001.hdf5",
+        8232968312,
+        268190
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.002.hdf5",
+        8232968312,
+        268193
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.004.hdf5",
+        8232968312,
+        268191
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.01.hdf5",
+        8232968312,
+        281363
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.02.hdf5",
+        8232968312,
+        268189
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.04.hdf5",
+        8232968312,
+        281362
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.1.hdf5",
+        8232968312,
+        268185
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.2.hdf5",
+        8232968312,
+        268187
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.4.hdf5",
+        8232968312,
+        268192
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu1.0.hdf5",
+        8232968312,
+        281365
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu2.0.hdf5",
+        8232968312,
+        281364
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu4.0.hdf5",
+        8232968312,
+        268188
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta0.01_Zeta0.01_periodic_Train.hdf5",
+        12410888600,
+        164672
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta0.1_Zeta0.1_periodic_Train.hdf5",
+        12410888600,
+        164668
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_periodic_Train.hdf5",
+        24821768600,
+        135485
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+        24821768600,
+        133155
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Shock_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+        19906568520,
+        133156
+      ],
+      [
+        "1D/diffusion-sorption/1D_diff-sorp_NA_NA.h5",
+        4217044280,
+        133020
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M0.1_Eta0.01_Zeta0.01_periodic_128_Train.hdf5",
+        55050245208,
+        164687
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M0.1_Eta0.1_Zeta0.1_periodic_128_Train.hdf5",
+        55050245208,
+        164688
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M0.1_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392280,
+        164689
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M1.0_Eta0.01_Zeta0.01_periodic_128_Train.hdf5",
+        55050245208,
+        164690
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M1.0_Eta0.1_Zeta0.1_periodic_128_Train.hdf5",
+        55050245208,
+        164691
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M1.0_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392280,
+        164692
+      ],
+      [
+        "2D/CFD/2D_Train_Turb/2D_CFD_Turb_M0.1_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392528,
+        164685
+      ],
+      [
+        "2D/CFD/2D_Train_Turb/2D_CFD_Turb_M1.0_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392528,
+        164686
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta0.01_Train.hdf5",
+        1310724760,
+        133217
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta0.1_Train.hdf5",
+        1310724488,
+        133218
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta100.0_Train.hdf5",
+        1310724760,
+        133221
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta10.0_Train.hdf5",
+        1310724488,
+        133220
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta1.0_Train.hdf5",
+        1310724488,
+        133219
+      ],
+      [
+        "2D/diffusion-reaction/2D_diff-react_NA_NA.h5",
+        13243560688,
+        133017
+      ],
+      [
+        "2D/shallow-water/2D_rdb_NA_NA.h5",
+        6626098972,
+        133021
+      ],
+      [
+        "3D/Train/3D_CFD_Rand_M0.1_Eta1e-08_Zeta1e-08_periodic_Train.hdf5",
+        88080391768,
+        173286
+      ],
+      [
+        "3D/Train/3D_CFD_Rand_M1.0_Eta1e-08_Zeta1e-08_periodic_Train.hdf5",
+        88080391768,
+        164693
+      ],
+      [
+        "3D/Train/3D_CFD_Turb_M1.0_Eta1e-08_Zeta1e-08_periodic_Train.hdf5",
+        66060295248,
+        164694
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-0.h5",
+        9906401437,
+        133280
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-100.h5",
+        9893817217,
+        133267
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-101.h5",
+        9936376500,
+        133289
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-102.h5",
+        9947846309,
+        133291
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-103.h5",
+        9919617537,
+        133294
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-104.h5",
+        9938278999,
+        133298
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-105.h5",
+        9918240791,
+        133290
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-106.h5",
+        9939659943,
+        133374
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-107.h5",
+        9920383378,
+        133375
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-108.h5",
+        9941467863,
+        133376
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-109.h5",
+        9937664697,
+        133305
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-10.h5",
+        9955646143,
+        133309
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-110.h5",
+        9966373184,
+        133313
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-111.h5",
+        9927773914,
+        133318
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-112.h5",
+        9944174239,
+        133324
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-113.h5",
+        9938182677,
+        133377
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-114.h5",
+        9883758635,
+        133378
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-115.h5",
+        9953357304,
+        133379
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-116.h5",
+        9938555545,
+        133380
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-117.h5",
+        9962185090,
+        133381
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-118.h5",
+        9906357097,
+        133383
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-119.h5",
+        9919226513,
+        133385
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-11.h5",
+        9973358244,
+        133336
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-120.h5",
+        9883288900,
+        133386
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-121.h5",
+        9952553371,
+        133441
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-122.h5",
+        9945060785,
+        133346
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-123.h5",
+        9953484754,
+        133442
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-124.h5",
+        9930684366,
+        133443
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-125.h5",
+        9970607580,
+        133444
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-126.h5",
+        9910088552,
+        133303
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-127.h5",
+        9915977927,
+        133292
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-128.h5",
+        9948877899,
+        133454
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-129.h5",
+        9923398262,
+        133293
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-12.h5",
+        9939542090,
+        133574
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-130.h5",
+        9967890528,
+        133295
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-131.h5",
+        9965538135,
+        133275
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-132.h5",
+        9965538135,
+        133296
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-133.h5",
+        9953602450,
+        133297
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-134.h5",
+        9964493061,
+        133269
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-135.h5",
+        9919958872,
+        133274
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-136.h5",
+        9964493061,
+        133299
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-137.h5",
+        9919958872,
+        133300
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-138.h5",
+        9949361258,
+        133302
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-139.h5",
+        9959194362,
+        133575
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-13.h5",
+        9941422332,
+        133304
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-140.h5",
+        9910223659,
+        133698
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-141.h5",
+        9931956412,
+        133307
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-142.h5",
+        9982699750,
+        133306
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-143.h5",
+        9956658494,
+        133590
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-144.h5",
+        9957518624,
+        133591
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-145.h5",
+        9946577322,
+        133592
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-146.h5",
+        9921094637,
+        133593
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-147.h5",
+        9900171933,
+        133599
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-148.h5",
+        9924209113,
+        133600
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-149.h5",
+        9915531301,
+        133601
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-14.h5",
+        9935766034,
+        133281
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-150.h5",
+        9932085396,
+        133602
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-151.h5",
+        9949861748,
+        133271
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-152.h5",
+        9954782024,
+        133603
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-153.h5",
+        9943588213,
+        133594
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-154.h5",
+        9951399490,
+        133604
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-155.h5",
+        9938192900,
+        133605
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-156.h5",
+        9976529314,
+        133606
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-157.h5",
+        9925898314,
+        133607
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-158.h5",
+        9920517683,
+        133321
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-159.h5",
+        9928718180,
+        133608
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-15.h5",
+        9962041465,
+        133609
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-160.h5",
+        9939215082,
+        133610
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-161.h5",
+        9979126095,
+        133611
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-162.h5",
+        9939554916,
+        133683
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-163.h5",
+        9923040423,
+        133612
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-164.h5",
+        9942969005,
+        136435
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-165.h5",
+        9928885139,
+        133685
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-166.h5",
+        9937603143,
+        133308
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-167.h5",
+        9952911378,
+        133684
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-168.h5",
+        9936162037,
+        133701
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-169.h5",
+        9942325499,
+        133310
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-16.h5",
+        9933856580,
+        133311
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-170.h5",
+        9931922959,
+        133312
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-171.h5",
+        9948294450,
+        133679
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-172.h5",
+        9960906998,
+        133314
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-173.h5",
+        9959819042,
+        133315
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-174.h5",
+        9908856525,
+        133316
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-175.h5",
+        9963188691,
+        133317
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-176.h5",
+        9927637550,
+        133319
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-177.h5",
+        9931196952,
+        133320
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-178.h5",
+        9883629471,
+        133342
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-179.h5",
+        9948203969,
+        133697
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-17.h5",
+        9960281024,
+        133325
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-180.h5",
+        9932706782,
+        133326
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-181.h5",
+        9925755532,
+        133327
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-182.h5",
+        9908348324,
+        133328
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-183.h5",
+        9967899721,
+        133329
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-184.h5",
+        9941364948,
+        133330
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-185.h5",
+        9947049039,
+        133331
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-186.h5",
+        9980578319,
+        133666
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-187.h5",
+        9983977546,
+        136436
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-188.h5",
+        9937839792,
+        133332
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-189.h5",
+        9938070226,
+        133668
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-18.h5",
+        9986779060,
+        136437
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-190.h5",
+        9928474903,
+        136438
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-191.h5",
+        9928450711,
+        133663
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-192.h5",
+        9960473173,
+        133664
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-193.h5",
+        9931333033,
+        133371
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-194.h5",
+        9881300937,
+        133669
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-195.h5",
+        9946687123,
+        133699
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-196.h5",
+        9927697557,
+        133665
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-197.h5",
+        9959137630,
+        133702
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-198.h5",
+        9907173484,
+        133368
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-199.h5",
+        9978338480,
+        133667
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-19.h5",
+        9985048981,
+        133335
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-1.h5",
+        9945272969,
+        136439
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-200.h5",
+        9921084444,
+        136440
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-201.h5",
+        9941684161,
+        133367
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-202.h5",
+        9927347339,
+        133661
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-203.h5",
+        9951743320,
+        133660
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-204.h5",
+        9920816899,
+        133671
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-205.h5",
+        9898933516,
+        133688
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-206.h5",
+        9905005531,
+        136441
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-207.h5",
+        9955366487,
+        133282
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-208.h5",
+        9948854691,
+        133340
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-209.h5",
+        9959495902,
+        133333
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-20.h5",
+        9954775676,
+        133283
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-210.h5",
+        9890317432,
+        133703
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-211.h5",
+        9935071911,
+        133286
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-212.h5",
+        9926908577,
+        133284
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-213.h5",
+        9919704967,
+        133285
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-214.h5",
+        9919704967,
+        133337
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-215.h5",
+        9921979743,
+        133287
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-216.h5",
+        9930261610,
+        133288
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-217.h5",
+        9935354243,
+        133338
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-218.h5",
+        9921979743,
+        133339
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-219.h5",
+        9925343776,
+        133341
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-21.h5",
+        9954775676,
+        133334
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-220.h5",
+        9894310670,
+        133343
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-221.h5",
+        9962046245,
+        133345
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-222.h5",
+        9930261610,
+        133347
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-223.h5",
+        9913046646,
+        133369
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-224.h5",
+        9966965565,
+        133370
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-225.h5",
+        9926908577,
+        133372
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-226.h5",
+        9901084051,
+        133373
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-227.h5",
+        9960552653,
+        136442
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-228.h5",
+        9890340693,
+        133723
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-229.h5",
+        9960356160,
+        136443
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-22.h5",
+        9909402184,
+        133344
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-230.h5",
+        9916193042,
+        136445
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-231.h5",
+        9949660029,
+        133613
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-232.h5",
+        9954720380,
+        133692
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-233.h5",
+        9914936843,
+        133614
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-234.h5",
+        9913893154,
+        133700
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-235.h5",
+        9938912146,
+        133693
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-236.h5",
+        9914967660,
+        133615
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-237.h5",
+        9945397671,
+        133616
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-238.h5",
+        9938870919,
+        133695
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-239.h5",
+        9948271343,
+        136446
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-23.h5",
+        9925303266,
+        133617
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-240.h5",
+        9922572388,
+        133268
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-241.h5",
+        9872853518,
+        136447
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-242.h5",
+        9955242910,
+        136448
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-243.h5",
+        9921366227,
+        136450
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-244.h5",
+        9933290245,
+        136451
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-245.h5",
+        9883197360,
+        136457
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-246.h5",
+        9968492895,
+        136458
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-247.h5",
+        9938456627,
+        136459
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-248.h5",
+        9916341487,
+        136460
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-249.h5",
+        9988283955,
+        136461
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-24.h5",
+        9939349911,
+        133618
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-250.h5",
+        9920255271,
+        166273
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-251.h5",
+        9916462469,
+        166274
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-252.h5",
+        9897645252,
+        166275
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-253.h5",
+        9935354243,
+        166276
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-254.h5",
+        9913046646,
+        166277
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-255.h5",
+        9925343776,
+        166278
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-256.h5",
+        9894310670,
+        166279
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-257.h5",
+        9966965565,
+        166281
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-258.h5",
+        9901084051,
+        166282
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-259.h5",
+        9899043069,
+        166283
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-25.h5",
+        9916887099,
+        133619
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-260.h5",
+        9956993284,
+        166284
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-261.h5",
+        9966710756,
+        166285
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-262.h5",
+        9936237222,
+        166286
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-263.h5",
+        9886087258,
+        166287
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-264.h5",
+        9919231736,
+        166288
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-265.h5",
+        9889196446,
+        166290
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-266.h5",
+        9971294412,
+        166291
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-267.h5",
+        9929818847,
+        166292
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-268.h5",
+        9922104299,
+        166293
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-269.h5",
+        9948868272,
+        166294
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-26.h5",
+        9960187765,
+        133689
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-270.h5",
+        9922457417,
+        166295
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-271.h5",
+        9946945610,
+        166296
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-272.h5",
+        9938325825,
+        166297
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-273.h5",
+        9925377715,
+        166298
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-274.h5",
+        9963527083,
+        166299
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-27.h5",
+        9955405816,
+        133620
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-28.h5",
+        9967675459,
+        136462
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-29.h5",
+        9936921208,
+        136463
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-2.h5",
+        9971643255,
+        133721
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-30.h5",
+        9954700088,
+        136464
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-31.h5",
+        9905824815,
+        133621
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-32.h5",
+        9960188876,
+        133626
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-33.h5",
+        9947345423,
+        133622
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-34.h5",
+        9942986377,
+        133623
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-35.h5",
+        9994662115,
+        133624
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-36.h5",
+        9965052446,
+        136465
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-37.h5",
+        9926610457,
+        133625
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-38.h5",
+        9916050971,
+        133645
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-39.h5",
+        9926362861,
+        133630
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-3.h5",
+        9951188066,
+        136466
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-40.h5",
+        9901497871,
+        133627
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-41.h5",
+        9923291000,
+        133696
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-42.h5",
+        9912576232,
+        133642
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-43.h5",
+        9928795285,
+        133650
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-44.h5",
+        9951143004,
+        133686
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-45.h5",
+        9882634576,
+        136467
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-46.h5",
+        9959307552,
+        136468
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-47.h5",
+        9955067712,
+        136469
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-48.h5",
+        9902651522,
+        136470
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-49.h5",
+        9909402184,
+        166280
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-4.h5",
+        9927950343,
+        166289
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-50.h5",
+        9944412399,
+        133678
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-51.h5",
+        9946849460,
+        133659
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-52.h5",
+        9955880662,
+        133657
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-53.h5",
+        9946849460,
+        133670
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-54.h5",
+        9889196446,
+        133672
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-55.h5",
+        9916165600,
+        133662
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-56.h5",
+        9971294412,
+        133673
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-57.h5",
+        9955880662,
+        133674
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-58.h5",
+        9952837839,
+        133658
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-59.h5",
+        9905705586,
+        133656
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-5.h5",
+        9920647154,
+        136471
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-60.h5",
+        9929818847,
+        133675
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-61.h5",
+        9922104299,
+        133676
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-62.h5",
+        9922457417,
+        133677
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-63.h5",
+        9916165600,
+        133680
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-64.h5",
+        9952950651,
+        133628
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-65.h5",
+        9914198698,
+        133635
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-66.h5",
+        9919594272,
+        133629
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-67.h5",
+        9961855420,
+        133277
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-68.h5",
+        9952837839,
+        133681
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-69.h5",
+        9934991475,
+        133631
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-6.h5",
+        9907122099,
+        136472
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-70.h5",
+        9933702993,
+        133632
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-71.h5",
+        9912866878,
+        133634
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-72.h5",
+        9905705586,
+        133682
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-73.h5",
+        9955550725,
+        133273
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-74.h5",
+        9940182212,
+        133633
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-75.h5",
+        9947666420,
+        133694
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-76.h5",
+        9950733684,
+        133636
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-77.h5",
+        9931273292,
+        133638
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-78.h5",
+        9918809804,
+        133637
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-79.h5",
+        9956790167,
+        133651
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-7.h5",
+        9957426187,
+        136473
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-80.h5",
+        9903764921,
+        133639
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-81.h5",
+        9918991188,
+        133276
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-82.h5",
+        9903659334,
+        133640
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-83.h5",
+        9960716268,
+        133272
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-84.h5",
+        9959612925,
+        133643
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-85.h5",
+        9980218381,
+        133641
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-86.h5",
+        9923641680,
+        133647
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-87.h5",
+        9957500011,
+        133644
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-88.h5",
+        9934137176,
+        133655
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-89.h5",
+        9973168062,
+        133646
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-8.h5",
+        9920574525,
+        136449
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-90.h5",
+        9895796898,
+        133652
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-91.h5",
+        9891010152,
+        136474
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-92.h5",
+        9945222025,
+        133648
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-93.h5",
+        9980500056,
+        133649
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-94.h5",
+        9930164299,
+        133691
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-95.h5",
+        9954967770,
+        133690
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-96.h5",
+        9883351535,
+        133270
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-97.h5",
+        9933730263,
+        133653
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-98.h5",
+        9908895754,
+        133687
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-99.h5",
+        9918498059,
+        133654
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-9.h5",
+        9945544441,
+        136475
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho10.0.hdf5",
+        4136968376,
+        133178
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho1.0.hdf5",
+        4136968376,
+        133177
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho2.0.hdf5",
+        4136968376,
+        133179
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho5.0.hdf5",
+        4136968376,
+        133180
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho10.0.hdf5",
+        4136968376,
+        133182
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho1.0.hdf5",
+        4136968376,
+        133181
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho2.0.hdf5",
+        4136968376,
+        133183
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho5.0.hdf5",
+        4136968376,
+        133184
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho10.0.hdf5",
+        4136968376,
+        133186
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho1.0.hdf5",
+        4136968376,
+        133185
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho2.0.hdf5",
+        4136968376,
+        133187
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho5.0.hdf5",
+        4136968376,
+        133188
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho10.0.hdf5",
+        4136968376,
+        133190
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho1.0.hdf5",
+        4136968376,
+        133189
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho2.0.hdf5",
+        4136968376,
+        133191
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho5.0.hdf5",
+        4136968376,
+        133192
+      ],
+      [
+        "1D/CFD/Train/ShockTube/Sod6.hdf5",
+        4948776,
+        133150
+      ]
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/PolymathicAI/the_well",
+    "checked_utc": "2026-11-29T07:07:53.117602+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PolymathicAI/the_well",
+        "status": 200,
+        "bytes_read": 6503,
+        "sha256": "a832302c7d00471055f04fea799b845469d69ef1d8511a9962ea54959f12d0cb"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/master/README.md",
+        "status": 200,
+        "bytes_read": 8878,
+        "sha256": "d1a68b0b408e253f29df453217a98492fc1425836ad1556258a2a518f03f245a"
+      }
+    ],
+    "branch": "master",
+    "code_license": "BSD-3-Clause",
+    "updated": "2026-10-19T03:30:16Z",
+    "data_links": [
+      "https://img.shields.io/badge/datasets-%20?logo=huggingface&logoColor=%23FFD21E&label=Hugging%20Face&labelColor=%236B7280&color=%23FFD21E",
+      "https://huggingface.co/collections/polymathic-ai/the-well-67e129f4ca23e0447395d74c",
+      "https://github.com/PolymathicAI/the_well/blob/master/docs/tutorials/dataset.ipynb",
+      "https://github.com/PolymathicAI/the_well/tree/master/the_well/data",
+      "https://huggingface.co/collections/polymathic-ai/the-well-benchmark-models-67e69bd7cd8e60229b5cd43e"
+    ],
+    "field_notes": [
+      "# The Well: 15TB of Physics Simulations",
+      "Welcome to the Well, a large-scale collection of machine learning datasets containing numerical simulations of a wide variety of spatiotemporal physical systems. The Well draws from domain scientists and numerical software developers to provide 15TB of data across 16 datasets covering diverse domains such as biological systems, fluid dynamics, acou",
+      "The Well datasets range between 6.9GB and 5.1TB of data each, for a total of 15TB for the full collection. Ensure that your system has enough free disk space to accomodate the datasets you wish to download."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/Tanpig-X/PDE-JEPA",
+    "checked_utc": "2026-11-29T07:07:54.377311+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/Tanpig-X/PDE-JEPA",
+        "status": 200,
+        "bytes_read": 5212,
+        "sha256": "e3d11ae10349ca58ade9e6e43d41adf112ac420f61a58f5bf99a1c3caf80e188"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Tanpig-X/PDE-JEPA/main/README.md",
+        "status": 200,
+        "bytes_read": 6422,
+        "sha256": "1b56665c4e305835dcb4564bc0576b630cbd29a696e1f162d912a8d6dd4422f8"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-10-15T12:20:51Z",
+    "data_links": [
+      "https://huggingface.co/papers/2609.34715"
+    ],
+    "field_notes": [
+      "$DATA_ROOT/vorticity/train.h5",
+      "$DATA_ROOT/vorticity/val.h5",
+      "$DATA_ROOT/vorticity_ood/val.h5",
+      "## License",
+      "Distributed under the [MIT license](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for code attribution."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/facebookresearch/vjepa2",
+    "checked_utc": "2026-11-29T07:07:56.780465+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/facebookresearch/vjepa2",
+        "status": 200,
+        "bytes_read": 6649,
+        "sha256": "5334ef7d66c30c0b4e97cdaa0bd1dd557c1f20f0f88d11031fdf01cfaf57aad3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/facebookresearch/vjepa2/main/README.md",
+        "status": 200,
+        "bytes_read": 21574,
+        "sha256": "55f8485d734a08d23170322cd13ad5ac2f4d63b3d1fd542b10ec0907042c5bb6"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-10-29T05:39:42Z",
+    "data_links": [
+      "https://huggingface.co/collections/facebook/v-jepa-2-6841bad8413014e185b497a6"
+    ],
+    "field_notes": [
+      "## License",
+      "The majority of V-JEPA 2 is licensed under MIT, however portions of the project are available under separate license terms:",
+      "are licensed under the Apache 2.0 license."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/gaoyuezhou/dino_wm",
+    "checked_utc": "2026-11-29T07:07:57.910478+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/gaoyuezhou/dino_wm",
+        "status": 200,
+        "bytes_read": 5169,
+        "sha256": "0c1dde16ef586a9259ce9ddf2805cd24926cb451aed83fc7e5b1f4b9635ebd0c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gaoyuezhou/dino_wm/main/README.md",
+        "status": 200,
+        "bytes_read": 6393,
+        "sha256": "c8a0d03417f457f26687860e15ee1b4273abb46af4db335d4a2d3217c8643f67"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-03-24T19:47:23Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/facebook/jepa-wms",
+    "checked_utc": "2026-11-29T07:20:18.972923+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/facebook/jepa-wms?blobs=true",
+        "status": 200,
+        "bytes_read": 42313,
+        "sha256": "ed06cfbd98a8bf2818418433573a32d9950885ac76cdfce2b1421e1197791b38"
+      },
+      {
+        "url": "https://huggingface.co/datasets/facebook/jepa-wms/raw/6116f042ae7ae4c8e3f1fd2f194f432615664182/README.md",
+        "status": 401,
+        "bytes_read": 127,
+        "sha256": "5fa11ce10dff9a75ef3339a1b4abdf210cbe0be35dedcb292b0c56a482e858f0"
+      }
+    ],
+    "revision": "6116f042ae7ae4c8e3f1fd2f194f432615664182",
+    "license": "cc-by-4.0",
+    "gated": "auto",
+    "file_count": 175,
+    "listed_bytes": 11077458958,
+    "used_storage": 11076851730,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2676
+      ],
+      [
+        ".gitignore",
+        168
+      ],
+      [
+        "README.md",
+        9314
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v0/run_0001/episode.h5",
+        189855385
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v0/run_0001/trajectory.hdf5",
+        61696
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v1/run_0001/episode.h5",
+        197012778
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v1/run_0001/trajectory.hdf5",
+        47616
+      ],
+      [
+        "franka_custom/data/pick/liftcup_v0/run_0001/episode.h5",
+        44216443
+      ],
+      [
+        "franka_custom/data/pick/liftcup_v0/run_0001/trajectory.hdf5",
+        19456
+      ],
+      [
+        "franka_custom/data/pick/pickandplaceredcube_v0/run_0001/episode.h5",
+        159690621
+      ],
+      [
+        "franka_custom/data/pick/pickandplaceredcube_v0/run_0001/trajectory.hdf5",
+        48384
+      ],
+      [
+        "franka_custom/data/pick/pickcube_v0/run_0001/episode.h5",
+        141033779
+      ],
+      [
+        "franka_custom/data/pick/pickcube_v0/run_0001/trajectory.hdf5",
+        39168
+      ],
+      [
+        "franka_custom/data/pick/pickpen_v0/run_0001/episode.h5",
+        142404547
+      ],
+      [
+        "franka_custom/data/pick/pickpen_v0/run_0001/trajectory.hdf5",
+        39168
+      ],
+      [
+        "franka_custom/data/pick/pickupcup_v0/run_0001/episode.h5",
+        71884815
+      ],
+      [
+        "franka_custom/data/pick/pickupcup_v0/run_0001/trajectory.hdf5",
+        27392
+      ],
+      [
+        "franka_custom/data/pick/reachcup_v0/run_0001/episode.h5",
+        74704284
+      ],
+      [
+        "franka_custom/data/pick/reachcup_v0/run_0001/trajectory.hdf5",
+        27648
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v0/run_0001/episode.h5",
+        99419635
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v0/run_0001/trajectory.hdf5",
+        33792
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v1/run_0001/episode.h5",
+        115353743
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v1/run_0001/trajectory.hdf5",
+        33792
+      ],
+      [
+        "franka_custom/data/pick/v0/run_0001/episode.h5",
+        344981504
+      ],
+      [
+        "franka_custom/data/pick/v0/run_0001/trajectory.hdf5",
+        128512
+      ]
+    ],
+    "status": "incomplete",
+    "error": "401 Client Error: Unauthorized for url: https://huggingface.co/datasets/facebook/jepa-wms/raw/6116f042ae7ae4c8e3f1fd2f194f432615664182/README.md"
+  },
+  {
+    "url": "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned",
+    "checked_utc": "2026-11-29T07:09:21.648488+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/pdearena/NavierStokes-2D-conditoned?blobs=true",
+        "status": 200,
+        "bytes_read": 35343,
+        "sha256": "d58836eb11f082bcb72fd64d55c1d11b78206b0ace3a48a229e13bde60893d47"
+      },
+      {
+        "url": "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned/raw/777ab1693937a050f4e22c271c4c4797b24952ab/README.md",
+        "status": 200,
+        "bytes_read": 20,
+        "sha256": "5c1b3fd193f37b9dcdd947a12e566189f1c9d2664f4e5e95548e6a4b9fc7adab"
+      }
+    ],
+    "revision": "777ab1693937a050f4e22c271c4c4797b24952ab",
+    "license": "mit",
+    "gated": false,
+    "file_count": 177,
+    "listed_bytes": 81748626047,
+    "used_storage": 191686383840,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2307
+      ],
+      [
+        "NavierStokes2D_test_144507_0.41515.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_198210_0.28116.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_239034_0.41192.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_296623_0.36405.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_337593_0.21189.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_391655_0.39347.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_392220_0.21019.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_415574_0.34337.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_431952_0.28230.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_452445_0.28940.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_471851_0.25628.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_541088_0.27776.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_600990_0.24994.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_61949_0.39758.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_646244_0.29433.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_795328_0.26651.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_806639_0.23428.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_891793_0.28931.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_950847_0.37016.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.23271_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.28755_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.30793_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.48881_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_198010_0.20486_32.h5",
+        704729352
+      ]
+    ],
+    "field_notes": [
+      "license: mit"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/pdebench/Burgers",
+    "checked_utc": "2026-11-29T07:09:21.670698+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/pdebench/Burgers?blobs=true",
+        "status": 200,
+        "bytes_read": 3385,
+        "sha256": "ede4f8c3120ecc2d9cff0aff306b85496ae6458dabad031c8ffc4e560fd97485"
+      },
+      {
+        "url": "https://huggingface.co/datasets/pdebench/Burgers/raw/97bf5bb5315b9a083b4f9fc03e5c84d35286d52c/README.md",
+        "status": 200,
+        "bytes_read": 27,
+        "sha256": "835f3f7d88a86e05a882c6a6b6333da6ab874776385f85473798769d767c2fca"
+      }
+    ],
+    "revision": "97bf5bb5315b9a083b4f9fc03e5c84d35286d52c",
+    "license": "cc-by-4.0",
+    "gated": false,
+    "file_count": 14,
+    "listed_bytes": 98795622843,
+    "used_storage": 98795619744,
+    "files_sample": [
+      [
+        ".gitattributes",
+        3072
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.001.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.002.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.004.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.01.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.02.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.04.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.1.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.2.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.4.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu1.0.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu2.0.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu4.0.hdf5",
+        8232968312
+      ],
+      [
+        "README.md",
+        27
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-4.0"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion",
+    "checked_utc": "2026-11-29T07:08:04.835111+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/polymathic-ai/gray_scott_reaction_diffusion?blobs=true",
+        "status": 200,
+        "bytes_read": 7536,
+        "sha256": "d13fb1d88d714aca068eb31f0e2fe59b54f6e59dab73128e5a9868cbbae4ee28"
+      },
+      {
+        "url": "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion/raw/913ef5679d5c4b4ccd6fcd52c055509dfbf190f9/README.md",
+        "status": 200,
+        "bytes_read": 9070,
+        "sha256": "80c8bd2a6b16d1be59d28bb836d21c36b37419d4426225d463decdfc7f680c96"
+      }
+    ],
+    "revision": "913ef5679d5c4b4ccd6fcd52c055509dfbf190f9",
+    "license": "cc-by-4.0",
+    "gated": false,
+    "file_count": 27,
+    "listed_bytes": 157992254338,
+    "used_storage": 157991933482,
+    "files_sample": [
+      [
+        ".gitattributes",
+        4339
+      ],
+      [
+        "README.md",
+        9070
+      ],
+      [
+        "data/stats.yaml",
+        109
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_bubbles_F_0.098_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_gliders_F_0.014_k_0.054.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_maze_F_0.029_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_spirals_F_0.018_k_0.051.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_spots_F_0.03_k_0.062.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_worms_F_0.058_k_0.065.hdf5",
+        2650800128
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_bubbles_F_0.098_k_0.057.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_gliders_F_0.014_k_0.054.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_maze_F_0.029_k_0.057.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_spirals_F_0.018_k_0.051.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_spots_F_0.03_k_0.062.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_worms_F_0.058_k_0.065.hdf5",
+        21021851648
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_bubbles_F_0.098_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_gliders_F_0.014_k_0.054.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_maze_F_0.029_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_spirals_F_0.018_k_0.051.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_spots_F_0.03_k_0.062.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_worms_F_0.058_k_0.065.hdf5",
+        2650800128
+      ],
+      [
+        "full_stats.yaml",
+        355
+      ],
+      [
+        "gif/concentration_A_normalized.gif",
+        24824142
+      ],
+      [
+        "gif/concentration_A_unormalized.gif",
+        26397916
+      ],
+      [
+        "gray_scott_reaction_diffusion.yaml",
+        424
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-4.0",
+      "- time-series-forecasting",
+      "- multivariate-time-series-forecasting",
+      "**Longer description of the data:** The Gray-Scott equations are a set of coupled reaction-diffusion equations describing two chemical species, \\\\(A\\\\) and \\\\(B\\\\), whose concentrations vary in space and time. The two parameters \\\\(f\\\\) and \\\\(k\\\\) control the “feed” and “kill” rates in the reaction. A zoo of qualitatively different static and dyna",
+      "**Code or software used to generate the data**: [Github repository](https://github.com/danfortunato/spectral-gray-scott) (MATLAB R2023a, using the stiff PDE integrator implemented in Chebfun. The Fourier spectral method is used in space (with nonlinear terms evaluated pseudospectrally), and the exponential time-differencing fourth-order Runge-Kutta",
+      "Table: VRMSE metrics on test sets (lower is better). Best results are shown in bold. VRMSE is scaled such that predicting the mean value of the target field results in a score of 1.",
+      "**Dimension of discretized data:** 1001 time-steps of 128 \\\\(\\times\\\\) 128 images.",
+      "**Fields available in the data:** The concentration of two chemical species \\\\(A\\\\) and \\\\(B\\\\).",
+      "**Estimated size of the ensemble of all simulations:** 153.8 GB.",
+      "**Simulation time-step:** 1 second.",
+      "**Total time range ( \\\\(t_{min}\\\\) to \\\\(t_{max}\\\\)):** \\\\(t_{min} =0\\\\), \\\\(t_{max} = 10,000\\\\).",
+      "**Spatial domain size ( \\\\(L_x\\\\), \\\\(L_y\\\\)):** \\\\([-1,1]\\times[-1,1]\\\\).",
+      "**Approximate time to generate the data:** 5.5 hours per set of parameters, 33 hours total.",
+      "**How to evaluate a new simulator operating in this space:** It would be impressive if a simulator—trained only on some of the patterns produced by a subset of the \\\\((f, k)\\\\) parameter space—could perform well on an unseen set of parameter values \\\\((f, k)\\\\) that produce fundamentally different patterns. Stability for steady-state patterns over ",
+      "**Warning:** Due to the nature of the problem and the possibility to reach an equilibrium for certain values of the kill and feed parameters, a constant stationary behavior can be reached. Here are the trajectories for which a stationary behavior was identified for specy \\\\(A\\\\) as well as the corresponding time at which it was reached:",
+      "- Trajectory 7, time = 123",
+      "- Trajectory 8, time = 125",
+      "- Trajectory 10, time = 123",
+      "- Trajectory 11, time = 125",
+      "- Trajectory 12, time = 121",
+      "- Trajectory 14, time = 121",
+      "- Trajectory 15, time = 129",
+      "- Trajectory 16, time = 124",
+      "- Trajectory 17, time = 122",
+      "- Trajectory 18, time = 121",
+      "- Trajectory 19, time = 155",
+      "- Trajectory 14, time = 109",
+      "- Trajectory 81, time = 126",
+      "- Trajectory 82, time = 126",
+      "- Trajectory 83, time = 123",
+      "- Trajectory 85, time = 123",
+      "- Trajectory 86, time = 124",
+      "- Trajectory 87, time = 127",
+      "- Trajectory 88, time = 121",
+      "- Trajectory 90, time = 123",
+      "- Trajectory 91, time = 121",
+      "- Trajectory 92, time = 126",
+      "- Trajectory 93, time = 121",
+      "- Trajectory 94, time = 126",
+      "- Trajectory 95, time = 125",
+      "- Trajectory 96, time = 123",
+      "- Trajectory 97, time = 126",
+      "- Trajectory 98, time = 121",
+      "- Trajectory 99, time = 125",
+      "- Trajectory 100, time = 126"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://polymathic-ai.org/the_well/",
+    "checked_utc": "2026-11-29T07:08:07.097375+00:00",
+    "downloads": [
+      {
+        "url": "https://polymathic-ai.org/the_well/",
+        "status": 200,
+        "bytes_read": 50442,
+        "sha256": "cc07b8ba292a0c20b5748ecf743189570c183ad549167909ba103dcfceba0ac4"
+      }
+    ],
+    "title": "The Well",
+    "metadata_description": "",
+    "status": "metadata_read"
+  }
+]

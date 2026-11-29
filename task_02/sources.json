@@ -1,0 +1,253 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2407.06494",
+    "checked_utc": "2026-11-29T07:09:19.274798+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2407.06494",
+        "status": 200,
+        "bytes_read": 44351,
+        "sha256": "94f54a6463031bcb9acd323e3de2c360e8cd60bd0dacdb3cb60805662ca0874f"
+      }
+    ],
+    "title": "[2407.06494] DiffPhyCon: A Generative Approach to Control Complex Physical Systems",
+    "metadata_description": "Abstract page for arXiv paper 2407.06494: DiffPhyCon: A Generative Approach to Control Complex Physical Systems",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2502.12902",
+    "checked_utc": "2026-11-29T07:07:47.683576+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2502.12902",
+        "status": 200,
+        "bytes_read": 43161,
+        "sha256": "6a8d8a9e239a1b4b0d9da13313fa3cb07b7084853cd203d5362147a388805635"
+      }
+    ],
+    "title": "[2502.12902] Probabilistic neural operators for functional uncertainty quantification",
+    "metadata_description": "Abstract page for arXiv paper 2502.12902: Probabilistic neural operators for functional uncertainty quantification",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.12749",
+    "checked_utc": "2026-11-29T07:07:47.686814+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2512.12749",
+        "status": 200,
+        "bytes_read": 43094,
+        "sha256": "1842160ff2716bac82b45a452870cc06ecd1aa6300b3da89593459acc8fa2808"
+      }
+    ],
+    "title": "[2512.12749] Residual-augmented flow matching operators for probabilistic partial differential equations",
+    "metadata_description": "Abstract page for arXiv paper 2512.12749: Residual-augmented flow matching operators for probabilistic partial differential equations",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.38273",
+    "checked_utc": "2026-11-29T07:07:49.171602+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2610.38273",
+        "status": 200,
+        "bytes_read": 42451,
+        "sha256": "d49e0d8cab8bcb5f8f135c912a12cbeb908fc965240d8a5efee04da0aa989ed6"
+      }
+    ],
+    "title": "[2610.38273] NAGO: Noise-Aware Generative Operator via Flow Matching",
+    "metadata_description": "Abstract page for arXiv paper 2610.38273: NAGO: Noise-Aware Generative Operator via Flow Matching",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/AI4Science-WestlakeU/diffphycon",
+    "checked_utc": "2026-11-29T07:07:50.629342+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/diffphycon",
+        "status": 200,
+        "bytes_read": 7135,
+        "sha256": "4468998d00dedd5fd6569c6b30428c89059fc1be888abfef184b2671ed035421"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/diffphycon/main/README.md",
+        "status": 200,
+        "bytes_read": 7787,
+        "sha256": "0f4982758ae3b256fbd46d3f62843d2e53a5dac3bd99d1f2a49e6178a7b360ce"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-11-04T16:00:39Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1_ECmMZ77Lm02znhQ72MvwKe1MqGQquzU"
+    ],
+    "field_notes": [
+      "<!-- Because the training dataset in the 2D experiment is over 100GB, it is not contained in this link. -->"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/PolymathicAI/the_well",
+    "checked_utc": "2026-11-29T07:07:53.117602+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PolymathicAI/the_well",
+        "status": 200,
+        "bytes_read": 6503,
+        "sha256": "a832302c7d00471055f04fea799b845469d69ef1d8511a9962ea54959f12d0cb"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/master/README.md",
+        "status": 200,
+        "bytes_read": 8878,
+        "sha256": "d1a68b0b408e253f29df453217a98492fc1425836ad1556258a2a518f03f245a"
+      }
+    ],
+    "branch": "master",
+    "code_license": "BSD-3-Clause",
+    "updated": "2026-10-19T03:30:16Z",
+    "data_links": [
+      "https://img.shields.io/badge/datasets-%20?logo=huggingface&logoColor=%23FFD21E&label=Hugging%20Face&labelColor=%236B7280&color=%23FFD21E",
+      "https://huggingface.co/collections/polymathic-ai/the-well-67e129f4ca23e0447395d74c",
+      "https://github.com/PolymathicAI/the_well/blob/master/docs/tutorials/dataset.ipynb",
+      "https://github.com/PolymathicAI/the_well/tree/master/the_well/data",
+      "https://huggingface.co/collections/polymathic-ai/the-well-benchmark-models-67e69bd7cd8e60229b5cd43e"
+    ],
+    "field_notes": [
+      "# The Well: 15TB of Physics Simulations",
+      "Welcome to the Well, a large-scale collection of machine learning datasets containing numerical simulations of a wide variety of spatiotemporal physical systems. The Well draws from domain scientists and numerical software developers to provide 15TB of data across 16 datasets covering diverse domains such as biological systems, fluid dynamics, acou",
+      "The Well datasets range between 6.9GB and 5.1TB of data each, for a total of 15TB for the full collection. Ensure that your system has enough free disk space to accomodate the datasets you wish to download."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/cbuelt/pfno",
+    "checked_utc": "2026-11-29T07:17:08.133467+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/cbuelt/pfno",
+        "status": 200,
+        "bytes_read": 4700,
+        "sha256": "64178a19c6b7805dd0507616bc5d0885de2bc5999aac3d24c3314c658d306a1d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cbuelt/pfno/main/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/cbuelt/pfno/readme",
+        "status": 200,
+        "bytes_read": 6181,
+        "sha256": "94c811c8f415d6d2f418fcf7f952636bbd076870e18d04f38bbbdff78a8c7bef"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2025-04-01T08:35:42Z",
+    "data_links": [],
+    "field_notes": [
+      "# License",
+      "This work is published under the MIT license."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/d529b943af3dba734f8a7d49efcb6d09-Abstract-Conference.html",
+    "checked_utc": "2026-11-29T07:08:06.592162+00:00",
+    "downloads": [
+      {
+        "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/d529b943af3dba734f8a7d49efcb6d09-Abstract-Conference.html",
+        "status": 200,
+        "bytes_read": 10134,
+        "sha256": "ab046b6cb368fab57c0240ee5752d2b883ba4608f41ef59bc79d8570d0df9e70"
+      }
+    ],
+    "title": "PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://papers.nips.cc/paper_files/paper/2023/hash/74fc5575632191d96881d8015f79dde3-Abstract-Conference.html",
+    "checked_utc": "2026-11-29T07:08:06.835804+00:00",
+    "downloads": [
+      {
+        "url": "https://papers.nips.cc/paper_files/paper/2023/hash/74fc5575632191d96881d8015f79dde3-Abstract-Conference.html",
+        "status": 200,
+        "bytes_read": 9981,
+        "sha256": "05f8e607c0bfea375345f1f0945c0dc7a38a62bcb4ae8e9f2e8220824db463cc"
+      }
+    ],
+    "title": "Uncertainty Quantification via Neural Posterior Principal Components",
+    "metadata_description": "",
+    "status": "metadata_read"
+  }
+]

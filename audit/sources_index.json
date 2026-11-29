@@ -1,0 +1,5305 @@
+{
+  "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html": {
+    "url": "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html",
+    "checked_utc": "2026-11-29T07:09:19.274410+00:00",
+    "downloads": [
+      {
+        "url": "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html",
+        "status": 200,
+        "bytes_read": 15616,
+        "sha256": "e87ccc972be1d6b0f4a55a0b3701b9731cf59a46aeb50b3e423ec9da3e6c529d"
+      }
+    ],
+    "title": "Motion Forecasting - Argoverse User Guide",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2007.02848": {
+    "url": "https://arxiv.org/abs/2007.02848",
+    "checked_utc": "2026-11-29T07:07:47.681337+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2007.02848",
+        "status": 200,
+        "bytes_read": 44605,
+        "sha256": "fde295dbf248d313012b24908af6bb32ca29d6924d0cb1db0df6440fc813aeef"
+      }
+    ],
+    "title": "[2007.02848] Weak SINDy For Partial Differential Equations",
+    "metadata_description": "Abstract page for arXiv paper 2007.02848: Weak SINDy For Partial Differential Equations",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2202.01889": {
+    "url": "https://arxiv.org/abs/2202.01889",
+    "checked_utc": "2026-11-29T07:17:08.129660+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2202.01889",
+        "status": 200,
+        "bytes_read": 44265,
+        "sha256": "1af43f1111de55ba97d11a31329b8206c817205cd1fa9f15b7b42d219af812b5"
+      }
+    ],
+    "title": "[2202.01889] Generalizing to New Physical Systems via Context-Informed Dynamics Model",
+    "metadata_description": "Abstract page for arXiv paper 2202.01889: Generalizing to New Physical Systems via Context-Informed Dynamics Model",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2403.12553": {
+    "url": "https://arxiv.org/abs/2403.12553",
+    "checked_utc": "2026-11-29T07:07:47.681722+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2403.12553",
+        "status": 200,
+        "bytes_read": 42695,
+        "sha256": "66e782d1cdf3cb1fc1206cb72827dfd76158ad8d201b8b4511c58e3bfff3a4d8"
+      }
+    ],
+    "title": "[2403.12553] Pretraining Codomain Attention Neural Operators for Solving Multiphysics PDEs",
+    "metadata_description": "Abstract page for arXiv paper 2403.12553: Pretraining Codomain Attention Neural Operators for Solving Multiphysics PDEs",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2405.19101": {
+    "url": "https://arxiv.org/abs/2405.19101",
+    "checked_utc": "2026-11-29T07:17:08.130054+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2405.19101",
+        "status": 200,
+        "bytes_read": 44236,
+        "sha256": "ab2ddce1ad81d3c55e76271c084df75a314f28ba5c051b82e9d5f3716b4fff9e"
+      }
+    ],
+    "title": "[2405.19101] Poseidon: Efficient Foundation Models for PDEs",
+    "metadata_description": "Abstract page for arXiv paper 2405.19101: Poseidon: Efficient Foundation Models for PDEs",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2407.06494": {
+    "url": "https://arxiv.org/abs/2407.06494",
+    "checked_utc": "2026-11-29T07:09:19.274798+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2407.06494",
+        "status": 200,
+        "bytes_read": 44351,
+        "sha256": "94f54a6463031bcb9acd323e3de2c360e8cd60bd0dacdb3cb60805662ca0874f"
+      }
+    ],
+    "title": "[2407.06494] DiffPhyCon: A Generative Approach to Control Complex Physical Systems",
+    "metadata_description": "Abstract page for arXiv paper 2407.06494: DiffPhyCon: A Generative Approach to Control Complex Physical Systems",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2408.01536": {
+    "url": "https://arxiv.org/abs/2408.01536",
+    "checked_utc": "2026-11-29T07:07:47.682090+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2408.01536",
+        "status": 200,
+        "bytes_read": 42292,
+        "sha256": "616e747d7167fb178da8d4fdd5b511f5c1f15aca14e7b926551792708a90a6c2"
+      }
+    ],
+    "title": "[2408.01536] Active Learning for Neural PDE Solvers",
+    "metadata_description": "Abstract page for arXiv paper 2408.01536: Active Learning for Neural PDE Solvers",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2410.05363": {
+    "url": "https://arxiv.org/abs/2410.05363",
+    "checked_utc": "2026-11-29T07:20:18.966820+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2410.05363",
+        "status": 200,
+        "bytes_read": 43850,
+        "sha256": "8ed52d00918e24031ee4e13a6efcd8c0b06c2d71298262ad38503aa1f5dccddb"
+      }
+    ],
+    "title": "[2410.05363] Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation",
+    "metadata_description": "Abstract page for arXiv paper 2410.05363: Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2501.16411": {
+    "url": "https://arxiv.org/abs/2501.16411",
+    "checked_utc": "2026-11-29T07:20:18.967188+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2501.16411",
+        "status": 200,
+        "bytes_read": 43968,
+        "sha256": "530edff0e6719faca4c4d8d178f7d9e47382453451f7af9b0f110c2a6d6751cf"
+      }
+    ],
+    "title": "[2501.16411] PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding",
+    "metadata_description": "Abstract page for arXiv paper 2501.16411: PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2502.12902": {
+    "url": "https://arxiv.org/abs/2502.12902",
+    "checked_utc": "2026-11-29T07:07:47.683576+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2502.12902",
+        "status": 200,
+        "bytes_read": 43161,
+        "sha256": "6a8d8a9e239a1b4b0d9da13313fa3cb07b7084853cd203d5362147a388805635"
+      }
+    ],
+    "title": "[2502.12902] Probabilistic neural operators for functional uncertainty quantification",
+    "metadata_description": "Abstract page for arXiv paper 2502.12902: Probabilistic neural operators for functional uncertainty quantification",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2509.20529": {
+    "url": "https://arxiv.org/abs/2509.20529",
+    "checked_utc": "2026-11-29T07:07:47.685091+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2509.20529",
+        "status": 200,
+        "bytes_read": 42120,
+        "sha256": "54d34a32429c962e2a883b357706729fc9f548daaf7770112dda9dab06164c18"
+      }
+    ],
+    "title": "[2509.20529] MDBench: Benchmarking Data-Driven Methods for Model Discovery",
+    "metadata_description": "Abstract page for arXiv paper 2509.20529: MDBench: Benchmarking Data-Driven Methods for Model Discovery",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2512.12749": {
+    "url": "https://arxiv.org/abs/2512.12749",
+    "checked_utc": "2026-11-29T07:07:47.686814+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2512.12749",
+        "status": 200,
+        "bytes_read": 43094,
+        "sha256": "1842160ff2716bac82b45a452870cc06ecd1aa6300b3da89593459acc8fa2808"
+      }
+    ],
+    "title": "[2512.12749] Residual-augmented flow matching operators for probabilistic partial differential equations",
+    "metadata_description": "Abstract page for arXiv paper 2512.12749: Residual-augmented flow matching operators for probabilistic partial differential equations",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2512.24497": {
+    "url": "https://arxiv.org/abs/2512.24497",
+    "checked_utc": "2026-11-29T07:07:47.687926+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2512.24497",
+        "status": 200,
+        "bytes_read": 42940,
+        "sha256": "ba69ede1f1648282699ef2c47fac34b4607a727f01ab222aa2d4eef9e4984026"
+      }
+    ],
+    "title": "[2512.24497] What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?",
+    "metadata_description": "Abstract page for arXiv paper 2512.24497: What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2606.12182": {
+    "url": "https://arxiv.org/abs/2606.12182",
+    "checked_utc": "2026-11-29T07:07:47.689156+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2606.12182",
+        "status": 200,
+        "bytes_read": 42619,
+        "sha256": "44de1b0bc29681da0dcb36da31415f924420446fa4465da47984e6df9903423e"
+      }
+    ],
+    "title": "[2606.12182] How Low Can You Go? Active Learning for Sparse Model Discovery in the Ultra-Low-Data Limit",
+    "metadata_description": "Abstract page for arXiv paper 2606.12182: How Low Can You Go? Active Learning for Sparse Model Discovery in the Ultra-Low-Data Limit",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2606.27354": {
+    "url": "https://arxiv.org/abs/2606.27354",
+    "checked_utc": "2026-11-29T07:07:49.017859+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2606.27354",
+        "status": 200,
+        "bytes_read": 43592,
+        "sha256": "f306433f0993baf52258882bc2077e4c2824f26a2af7408a852cb9003db5f83e"
+      }
+    ],
+    "title": "[2606.27354] Error-Conditioned Neural Solvers",
+    "metadata_description": "Abstract page for arXiv paper 2606.27354: Error-Conditioned Neural Solvers",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2607.21644": {
+    "url": "https://arxiv.org/abs/2607.21644",
+    "checked_utc": "2026-11-29T07:07:49.038636+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2607.21644",
+        "status": 200,
+        "bytes_read": 43999,
+        "sha256": "ecf33168f7bbeca45e64094eb7bb5cea2ce3b512a449196e2159b5d54ac880d4"
+      }
+    ],
+    "title": "[2607.21644] Toward Goal-Agnostic Joint-Embedding Predictive Control of Partial Differential Equations",
+    "metadata_description": "Abstract page for arXiv paper 2607.21644: Toward Goal-Agnostic Joint-Embedding Predictive Control of Partial Differential Equations",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2607.25337": {
+    "url": "https://arxiv.org/abs/2607.25337",
+    "checked_utc": "2026-11-29T07:07:49.066027+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2607.25337",
+        "status": 200,
+        "bytes_read": 43129,
+        "sha256": "ab6d4f300ea6d2a4e4e7747e87df6acb3c91bc863fe9649a5beedcb105020c7a"
+      }
+    ],
+    "title": "[2607.25337] Temporal-Distance JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control",
+    "metadata_description": "Abstract page for arXiv paper 2607.25337: Temporal-Distance JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2608.28515": {
+    "url": "https://arxiv.org/abs/2608.28515",
+    "checked_utc": "2026-11-29T07:07:49.120978+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2608.28515",
+        "status": 200,
+        "bytes_read": 40404,
+        "sha256": "fa1da2b6316aec85463b9c4f820e1d2ee113a6f3dfeb342d4b68af3497e4a807"
+      }
+    ],
+    "title": "[2608.28515] Conformal Uncertainty Quantification Guarantees for Neural Operators",
+    "metadata_description": "Abstract page for arXiv paper 2608.28515: Conformal Uncertainty Quantification Guarantees for Neural Operators",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2609.12493": {
+    "url": "https://arxiv.org/abs/2609.12493",
+    "checked_utc": "2026-11-29T07:07:49.150711+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2609.12493",
+        "status": 200,
+        "bytes_read": 41906,
+        "sha256": "79069c71a93576a6e955824dbe4507b4966925f2fd4d280450a0f8534f9cc818"
+      }
+    ],
+    "title": "[2609.12493] Recoverability Is a Subspace Property: A Benchmark for Certified State Estimation from Partial PDE Observations",
+    "metadata_description": "Abstract page for arXiv paper 2609.12493: Recoverability Is a Subspace Property: A Benchmark for Certified State Estimation from Partial PDE Observations",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2609.34715": {
+    "url": "https://arxiv.org/abs/2609.34715",
+    "checked_utc": "2026-11-29T07:07:49.168309+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2609.34715",
+        "status": 200,
+        "bytes_read": 42100,
+        "sha256": "27c531f4f605995cfbe29fdedf58bb57926948365aa52371e7d5047a1e5e73da"
+      }
+    ],
+    "title": "[2609.34715] PDE-JEPA: Predictive Representation Learning of Latent Dynamics Modeling for Parametric PDEs",
+    "metadata_description": "Abstract page for arXiv paper 2609.34715: PDE-JEPA: Predictive Representation Learning of Latent Dynamics Modeling for Parametric PDEs",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2610.38273": {
+    "url": "https://arxiv.org/abs/2610.38273",
+    "checked_utc": "2026-11-29T07:07:49.171602+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2610.38273",
+        "status": 200,
+        "bytes_read": 42451,
+        "sha256": "d49e0d8cab8bcb5f8f135c912a12cbeb908fc965240d8a5efee04da0aa989ed6"
+      }
+    ],
+    "title": "[2610.38273] NAGO: Noise-Aware Generative Operator via Flow Matching",
+    "metadata_description": "Abstract page for arXiv paper 2610.38273: NAGO: Noise-Aware Generative Operator via Flow Matching",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2611.29609": {
+    "url": "https://arxiv.org/abs/2611.29609",
+    "checked_utc": "2026-11-29T07:09:19.275146+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2611.29609",
+        "status": 200,
+        "bytes_read": 42403,
+        "sha256": "ecd93491bbd2f5b373519164a389ca146c62e1b4cac998ffbbbf093aad848fd9"
+      }
+    ],
+    "title": "[2611.29609] JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding",
+    "metadata_description": "Abstract page for arXiv paper 2611.29609: JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding",
+    "status": "metadata_read"
+  },
+  "https://arxiv.org/abs/2611.33745": {
+    "url": "https://arxiv.org/abs/2611.33745",
+    "checked_utc": "2026-11-29T07:20:18.967560+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2611.33745",
+        "status": 200,
+        "bytes_read": 42612,
+        "sha256": "2d2aa2f48c61f02f739ed01d766981f5f8b56c0481992bbfa2a55013682f5466"
+      }
+    ],
+    "title": "[2611.33745] WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation",
+    "metadata_description": "Abstract page for arXiv paper 2611.33745: WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation",
+    "status": "metadata_read"
+  },
+  "https://clevrer.csail.mit.edu/": {
+    "url": "https://clevrer.csail.mit.edu/",
+    "checked_utc": "2026-11-29T07:07:49.202764+00:00",
+    "downloads": [
+      {
+        "url": "https://clevrer.csail.mit.edu/",
+        "status": 200,
+        "bytes_read": 13748,
+        "sha256": "2a9d6fd76b6e468e59c49bc61f002279fe7825186fb091abaa31bd7d11ce5844"
+      }
+    ],
+    "title": "CLEVRER",
+    "metadata_description": "CLEVRER: CoLlision Events for Video REpresentation and Reasoning",
+    "status": "metadata_read"
+  },
+  "https://darus.uni-stuttgart.de/api/datasets/:persistentId/?persistentId=doi:10.18419/darus-2986": {
+    "url": "https://darus.uni-stuttgart.de/api/datasets/:persistentId/?persistentId=doi:10.18419/darus-2986",
+    "checked_utc": "2026-11-29T07:17:08.130447+00:00",
+    "downloads": [
+      {
+        "url": "https://darus.uni-stuttgart.de/api/datasets/:persistentId/?persistentId=doi:10.18419/darus-2986",
+        "status": 200,
+        "bytes_read": 277219,
+        "sha256": "e8c0d87ef05bf6f9938d8c63f823142095b93aa3c651fc25d719497453ee380b"
+      }
+    ],
+    "revision": [
+      8,
+      0
+    ],
+    "license": {
+      "name": "CC BY 4.0",
+      "uri": "http://creativecommons.org/licenses/by/4.0",
+      "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    "terms": null,
+    "files": [
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.1.hdf5",
+        8232966952,
+        255672
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.2.hdf5",
+        8232966952,
+        255671
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.4.hdf5",
+        8232966952,
+        255674
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta0.7.hdf5",
+        8232966952,
+        255666
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta1.0.hdf5",
+        8232966952,
+        255675
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta2.0.hdf5",
+        8232966952,
+        255677
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta4.0.hdf5",
+        8232966952,
+        255676
+      ],
+      [
+        "1D/Advection/Train/1D_Advection_Sols_beta7.0.hdf5",
+        8232966952,
+        255664
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.001.hdf5",
+        8232968312,
+        268190
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.002.hdf5",
+        8232968312,
+        268193
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.004.hdf5",
+        8232968312,
+        268191
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.01.hdf5",
+        8232968312,
+        281363
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.02.hdf5",
+        8232968312,
+        268189
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.04.hdf5",
+        8232968312,
+        281362
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.1.hdf5",
+        8232968312,
+        268185
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.2.hdf5",
+        8232968312,
+        268187
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu0.4.hdf5",
+        8232968312,
+        268192
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu1.0.hdf5",
+        8232968312,
+        281365
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu2.0.hdf5",
+        8232968312,
+        281364
+      ],
+      [
+        "1D/Burgers/Train/1D_Burgers_Sols_Nu4.0.hdf5",
+        8232968312,
+        268188
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta0.01_Zeta0.01_periodic_Train.hdf5",
+        12410888600,
+        164672
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta0.1_Zeta0.1_periodic_Train.hdf5",
+        12410888600,
+        164668
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_periodic_Train.hdf5",
+        24821768600,
+        135485
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+        24821768600,
+        133155
+      ],
+      [
+        "1D/CFD/Train/1D_CFD_Shock_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+        19906568520,
+        133156
+      ],
+      [
+        "1D/diffusion-sorption/1D_diff-sorp_NA_NA.h5",
+        4217044280,
+        133020
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M0.1_Eta0.01_Zeta0.01_periodic_128_Train.hdf5",
+        55050245208,
+        164687
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M0.1_Eta0.1_Zeta0.1_periodic_128_Train.hdf5",
+        55050245208,
+        164688
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M0.1_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392280,
+        164689
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M1.0_Eta0.01_Zeta0.01_periodic_128_Train.hdf5",
+        55050245208,
+        164690
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M1.0_Eta0.1_Zeta0.1_periodic_128_Train.hdf5",
+        55050245208,
+        164691
+      ],
+      [
+        "2D/CFD/2D_Train_Rand/2D_CFD_Rand_M1.0_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392280,
+        164692
+      ],
+      [
+        "2D/CFD/2D_Train_Turb/2D_CFD_Turb_M0.1_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392528,
+        164685
+      ],
+      [
+        "2D/CFD/2D_Train_Turb/2D_CFD_Turb_M1.0_Eta1e-08_Zeta1e-08_periodic_512_Train.hdf5",
+        88080392528,
+        164686
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta0.01_Train.hdf5",
+        1310724760,
+        133217
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta0.1_Train.hdf5",
+        1310724488,
+        133218
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta100.0_Train.hdf5",
+        1310724760,
+        133221
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta10.0_Train.hdf5",
+        1310724488,
+        133220
+      ],
+      [
+        "2D/DarcyFlow/2D_DarcyFlow_beta1.0_Train.hdf5",
+        1310724488,
+        133219
+      ],
+      [
+        "2D/diffusion-reaction/2D_diff-react_NA_NA.h5",
+        13243560688,
+        133017
+      ],
+      [
+        "2D/shallow-water/2D_rdb_NA_NA.h5",
+        6626098972,
+        133021
+      ],
+      [
+        "3D/Train/3D_CFD_Rand_M0.1_Eta1e-08_Zeta1e-08_periodic_Train.hdf5",
+        88080391768,
+        173286
+      ],
+      [
+        "3D/Train/3D_CFD_Rand_M1.0_Eta1e-08_Zeta1e-08_periodic_Train.hdf5",
+        88080391768,
+        164693
+      ],
+      [
+        "3D/Train/3D_CFD_Turb_M1.0_Eta1e-08_Zeta1e-08_periodic_Train.hdf5",
+        66060295248,
+        164694
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-0.h5",
+        9906401437,
+        133280
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-100.h5",
+        9893817217,
+        133267
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-101.h5",
+        9936376500,
+        133289
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-102.h5",
+        9947846309,
+        133291
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-103.h5",
+        9919617537,
+        133294
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-104.h5",
+        9938278999,
+        133298
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-105.h5",
+        9918240791,
+        133290
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-106.h5",
+        9939659943,
+        133374
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-107.h5",
+        9920383378,
+        133375
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-108.h5",
+        9941467863,
+        133376
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-109.h5",
+        9937664697,
+        133305
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-10.h5",
+        9955646143,
+        133309
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-110.h5",
+        9966373184,
+        133313
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-111.h5",
+        9927773914,
+        133318
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-112.h5",
+        9944174239,
+        133324
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-113.h5",
+        9938182677,
+        133377
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-114.h5",
+        9883758635,
+        133378
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-115.h5",
+        9953357304,
+        133379
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-116.h5",
+        9938555545,
+        133380
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-117.h5",
+        9962185090,
+        133381
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-118.h5",
+        9906357097,
+        133383
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-119.h5",
+        9919226513,
+        133385
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-11.h5",
+        9973358244,
+        133336
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-120.h5",
+        9883288900,
+        133386
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-121.h5",
+        9952553371,
+        133441
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-122.h5",
+        9945060785,
+        133346
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-123.h5",
+        9953484754,
+        133442
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-124.h5",
+        9930684366,
+        133443
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-125.h5",
+        9970607580,
+        133444
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-126.h5",
+        9910088552,
+        133303
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-127.h5",
+        9915977927,
+        133292
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-128.h5",
+        9948877899,
+        133454
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-129.h5",
+        9923398262,
+        133293
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-12.h5",
+        9939542090,
+        133574
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-130.h5",
+        9967890528,
+        133295
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-131.h5",
+        9965538135,
+        133275
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-132.h5",
+        9965538135,
+        133296
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-133.h5",
+        9953602450,
+        133297
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-134.h5",
+        9964493061,
+        133269
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-135.h5",
+        9919958872,
+        133274
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-136.h5",
+        9964493061,
+        133299
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-137.h5",
+        9919958872,
+        133300
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-138.h5",
+        9949361258,
+        133302
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-139.h5",
+        9959194362,
+        133575
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-13.h5",
+        9941422332,
+        133304
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-140.h5",
+        9910223659,
+        133698
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-141.h5",
+        9931956412,
+        133307
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-142.h5",
+        9982699750,
+        133306
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-143.h5",
+        9956658494,
+        133590
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-144.h5",
+        9957518624,
+        133591
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-145.h5",
+        9946577322,
+        133592
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-146.h5",
+        9921094637,
+        133593
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-147.h5",
+        9900171933,
+        133599
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-148.h5",
+        9924209113,
+        133600
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-149.h5",
+        9915531301,
+        133601
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-14.h5",
+        9935766034,
+        133281
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-150.h5",
+        9932085396,
+        133602
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-151.h5",
+        9949861748,
+        133271
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-152.h5",
+        9954782024,
+        133603
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-153.h5",
+        9943588213,
+        133594
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-154.h5",
+        9951399490,
+        133604
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-155.h5",
+        9938192900,
+        133605
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-156.h5",
+        9976529314,
+        133606
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-157.h5",
+        9925898314,
+        133607
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-158.h5",
+        9920517683,
+        133321
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-159.h5",
+        9928718180,
+        133608
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-15.h5",
+        9962041465,
+        133609
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-160.h5",
+        9939215082,
+        133610
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-161.h5",
+        9979126095,
+        133611
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-162.h5",
+        9939554916,
+        133683
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-163.h5",
+        9923040423,
+        133612
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-164.h5",
+        9942969005,
+        136435
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-165.h5",
+        9928885139,
+        133685
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-166.h5",
+        9937603143,
+        133308
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-167.h5",
+        9952911378,
+        133684
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-168.h5",
+        9936162037,
+        133701
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-169.h5",
+        9942325499,
+        133310
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-16.h5",
+        9933856580,
+        133311
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-170.h5",
+        9931922959,
+        133312
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-171.h5",
+        9948294450,
+        133679
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-172.h5",
+        9960906998,
+        133314
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-173.h5",
+        9959819042,
+        133315
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-174.h5",
+        9908856525,
+        133316
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-175.h5",
+        9963188691,
+        133317
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-176.h5",
+        9927637550,
+        133319
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-177.h5",
+        9931196952,
+        133320
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-178.h5",
+        9883629471,
+        133342
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-179.h5",
+        9948203969,
+        133697
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-17.h5",
+        9960281024,
+        133325
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-180.h5",
+        9932706782,
+        133326
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-181.h5",
+        9925755532,
+        133327
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-182.h5",
+        9908348324,
+        133328
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-183.h5",
+        9967899721,
+        133329
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-184.h5",
+        9941364948,
+        133330
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-185.h5",
+        9947049039,
+        133331
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-186.h5",
+        9980578319,
+        133666
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-187.h5",
+        9983977546,
+        136436
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-188.h5",
+        9937839792,
+        133332
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-189.h5",
+        9938070226,
+        133668
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-18.h5",
+        9986779060,
+        136437
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-190.h5",
+        9928474903,
+        136438
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-191.h5",
+        9928450711,
+        133663
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-192.h5",
+        9960473173,
+        133664
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-193.h5",
+        9931333033,
+        133371
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-194.h5",
+        9881300937,
+        133669
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-195.h5",
+        9946687123,
+        133699
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-196.h5",
+        9927697557,
+        133665
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-197.h5",
+        9959137630,
+        133702
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-198.h5",
+        9907173484,
+        133368
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-199.h5",
+        9978338480,
+        133667
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-19.h5",
+        9985048981,
+        133335
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-1.h5",
+        9945272969,
+        136439
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-200.h5",
+        9921084444,
+        136440
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-201.h5",
+        9941684161,
+        133367
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-202.h5",
+        9927347339,
+        133661
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-203.h5",
+        9951743320,
+        133660
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-204.h5",
+        9920816899,
+        133671
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-205.h5",
+        9898933516,
+        133688
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-206.h5",
+        9905005531,
+        136441
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-207.h5",
+        9955366487,
+        133282
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-208.h5",
+        9948854691,
+        133340
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-209.h5",
+        9959495902,
+        133333
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-20.h5",
+        9954775676,
+        133283
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-210.h5",
+        9890317432,
+        133703
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-211.h5",
+        9935071911,
+        133286
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-212.h5",
+        9926908577,
+        133284
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-213.h5",
+        9919704967,
+        133285
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-214.h5",
+        9919704967,
+        133337
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-215.h5",
+        9921979743,
+        133287
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-216.h5",
+        9930261610,
+        133288
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-217.h5",
+        9935354243,
+        133338
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-218.h5",
+        9921979743,
+        133339
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-219.h5",
+        9925343776,
+        133341
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-21.h5",
+        9954775676,
+        133334
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-220.h5",
+        9894310670,
+        133343
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-221.h5",
+        9962046245,
+        133345
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-222.h5",
+        9930261610,
+        133347
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-223.h5",
+        9913046646,
+        133369
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-224.h5",
+        9966965565,
+        133370
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-225.h5",
+        9926908577,
+        133372
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-226.h5",
+        9901084051,
+        133373
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-227.h5",
+        9960552653,
+        136442
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-228.h5",
+        9890340693,
+        133723
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-229.h5",
+        9960356160,
+        136443
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-22.h5",
+        9909402184,
+        133344
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-230.h5",
+        9916193042,
+        136445
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-231.h5",
+        9949660029,
+        133613
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-232.h5",
+        9954720380,
+        133692
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-233.h5",
+        9914936843,
+        133614
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-234.h5",
+        9913893154,
+        133700
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-235.h5",
+        9938912146,
+        133693
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-236.h5",
+        9914967660,
+        133615
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-237.h5",
+        9945397671,
+        133616
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-238.h5",
+        9938870919,
+        133695
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-239.h5",
+        9948271343,
+        136446
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-23.h5",
+        9925303266,
+        133617
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-240.h5",
+        9922572388,
+        133268
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-241.h5",
+        9872853518,
+        136447
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-242.h5",
+        9955242910,
+        136448
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-243.h5",
+        9921366227,
+        136450
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-244.h5",
+        9933290245,
+        136451
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-245.h5",
+        9883197360,
+        136457
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-246.h5",
+        9968492895,
+        136458
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-247.h5",
+        9938456627,
+        136459
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-248.h5",
+        9916341487,
+        136460
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-249.h5",
+        9988283955,
+        136461
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-24.h5",
+        9939349911,
+        133618
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-250.h5",
+        9920255271,
+        166273
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-251.h5",
+        9916462469,
+        166274
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-252.h5",
+        9897645252,
+        166275
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-253.h5",
+        9935354243,
+        166276
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-254.h5",
+        9913046646,
+        166277
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-255.h5",
+        9925343776,
+        166278
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-256.h5",
+        9894310670,
+        166279
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-257.h5",
+        9966965565,
+        166281
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-258.h5",
+        9901084051,
+        166282
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-259.h5",
+        9899043069,
+        166283
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-25.h5",
+        9916887099,
+        133619
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-260.h5",
+        9956993284,
+        166284
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-261.h5",
+        9966710756,
+        166285
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-262.h5",
+        9936237222,
+        166286
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-263.h5",
+        9886087258,
+        166287
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-264.h5",
+        9919231736,
+        166288
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-265.h5",
+        9889196446,
+        166290
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-266.h5",
+        9971294412,
+        166291
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-267.h5",
+        9929818847,
+        166292
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-268.h5",
+        9922104299,
+        166293
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-269.h5",
+        9948868272,
+        166294
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-26.h5",
+        9960187765,
+        133689
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-270.h5",
+        9922457417,
+        166295
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-271.h5",
+        9946945610,
+        166296
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-272.h5",
+        9938325825,
+        166297
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-273.h5",
+        9925377715,
+        166298
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-274.h5",
+        9963527083,
+        166299
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-27.h5",
+        9955405816,
+        133620
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-28.h5",
+        9967675459,
+        136462
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-29.h5",
+        9936921208,
+        136463
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-2.h5",
+        9971643255,
+        133721
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-30.h5",
+        9954700088,
+        136464
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-31.h5",
+        9905824815,
+        133621
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-32.h5",
+        9960188876,
+        133626
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-33.h5",
+        9947345423,
+        133622
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-34.h5",
+        9942986377,
+        133623
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-35.h5",
+        9994662115,
+        133624
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-36.h5",
+        9965052446,
+        136465
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-37.h5",
+        9926610457,
+        133625
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-38.h5",
+        9916050971,
+        133645
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-39.h5",
+        9926362861,
+        133630
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-3.h5",
+        9951188066,
+        136466
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-40.h5",
+        9901497871,
+        133627
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-41.h5",
+        9923291000,
+        133696
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-42.h5",
+        9912576232,
+        133642
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-43.h5",
+        9928795285,
+        133650
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-44.h5",
+        9951143004,
+        133686
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-45.h5",
+        9882634576,
+        136467
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-46.h5",
+        9959307552,
+        136468
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-47.h5",
+        9955067712,
+        136469
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-48.h5",
+        9902651522,
+        136470
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-49.h5",
+        9909402184,
+        166280
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-4.h5",
+        9927950343,
+        166289
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-50.h5",
+        9944412399,
+        133678
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-51.h5",
+        9946849460,
+        133659
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-52.h5",
+        9955880662,
+        133657
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-53.h5",
+        9946849460,
+        133670
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-54.h5",
+        9889196446,
+        133672
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-55.h5",
+        9916165600,
+        133662
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-56.h5",
+        9971294412,
+        133673
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-57.h5",
+        9955880662,
+        133674
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-58.h5",
+        9952837839,
+        133658
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-59.h5",
+        9905705586,
+        133656
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-5.h5",
+        9920647154,
+        136471
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-60.h5",
+        9929818847,
+        133675
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-61.h5",
+        9922104299,
+        133676
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-62.h5",
+        9922457417,
+        133677
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-63.h5",
+        9916165600,
+        133680
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-64.h5",
+        9952950651,
+        133628
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-65.h5",
+        9914198698,
+        133635
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-66.h5",
+        9919594272,
+        133629
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-67.h5",
+        9961855420,
+        133277
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-68.h5",
+        9952837839,
+        133681
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-69.h5",
+        9934991475,
+        133631
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-6.h5",
+        9907122099,
+        136472
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-70.h5",
+        9933702993,
+        133632
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-71.h5",
+        9912866878,
+        133634
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-72.h5",
+        9905705586,
+        133682
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-73.h5",
+        9955550725,
+        133273
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-74.h5",
+        9940182212,
+        133633
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-75.h5",
+        9947666420,
+        133694
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-76.h5",
+        9950733684,
+        133636
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-77.h5",
+        9931273292,
+        133638
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-78.h5",
+        9918809804,
+        133637
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-79.h5",
+        9956790167,
+        133651
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-7.h5",
+        9957426187,
+        136473
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-80.h5",
+        9903764921,
+        133639
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-81.h5",
+        9918991188,
+        133276
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-82.h5",
+        9903659334,
+        133640
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-83.h5",
+        9960716268,
+        133272
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-84.h5",
+        9959612925,
+        133643
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-85.h5",
+        9980218381,
+        133641
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-86.h5",
+        9923641680,
+        133647
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-87.h5",
+        9957500011,
+        133644
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-88.h5",
+        9934137176,
+        133655
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-89.h5",
+        9973168062,
+        133646
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-8.h5",
+        9920574525,
+        136449
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-90.h5",
+        9895796898,
+        133652
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-91.h5",
+        9891010152,
+        136474
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-92.h5",
+        9945222025,
+        133648
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-93.h5",
+        9980500056,
+        133649
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-94.h5",
+        9930164299,
+        133691
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-95.h5",
+        9954967770,
+        133690
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-96.h5",
+        9883351535,
+        133270
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-97.h5",
+        9933730263,
+        133653
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-98.h5",
+        9908895754,
+        133687
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-99.h5",
+        9918498059,
+        133654
+      ],
+      [
+        "2D/NS_incom/ns_incom_inhom_2d_512-9.h5",
+        9945544441,
+        136475
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho10.0.hdf5",
+        4136968376,
+        133178
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho1.0.hdf5",
+        4136968376,
+        133177
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho2.0.hdf5",
+        4136968376,
+        133179
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu0.5_Rho5.0.hdf5",
+        4136968376,
+        133180
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho10.0.hdf5",
+        4136968376,
+        133182
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho1.0.hdf5",
+        4136968376,
+        133181
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho2.0.hdf5",
+        4136968376,
+        133183
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu1.0_Rho5.0.hdf5",
+        4136968376,
+        133184
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho10.0.hdf5",
+        4136968376,
+        133186
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho1.0.hdf5",
+        4136968376,
+        133185
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho2.0.hdf5",
+        4136968376,
+        133187
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu2.0_Rho5.0.hdf5",
+        4136968376,
+        133188
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho10.0.hdf5",
+        4136968376,
+        133190
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho1.0.hdf5",
+        4136968376,
+        133189
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho2.0.hdf5",
+        4136968376,
+        133191
+      ],
+      [
+        "1D/ReactionDiffusion/Train/ReacDiff_Nu5.0_Rho5.0.hdf5",
+        4136968376,
+        133192
+      ],
+      [
+        "1D/CFD/Train/ShockTube/Sod6.hdf5",
+        4948776,
+        133150
+      ]
+    ],
+    "status": "metadata_read"
+  },
+  "https://decode.mit.edu/projects/topodiff/": {
+    "url": "https://decode.mit.edu/projects/topodiff/",
+    "checked_utc": "2026-11-29T07:07:50.366259+00:00",
+    "downloads": [
+      {
+        "url": "https://decode.mit.edu/projects/topodiff/",
+        "status": 200,
+        "bytes_read": 26217,
+        "sha256": "f357dd2be3b8b06c629d5d0cdfc93d726dd7ee48d2f239d7ba480d361c8ae10e"
+      }
+    ],
+    "title": "DeCoDe Lab",
+    "metadata_description": "DeCoDe Lab at MIT MechE",
+    "status": "metadata_read"
+  },
+  "https://dingmyu.github.io/physion_v2/": {
+    "url": "https://dingmyu.github.io/physion_v2/",
+    "checked_utc": "2026-11-29T07:07:50.488337+00:00",
+    "downloads": [
+      {
+        "url": "https://dingmyu.github.io/physion_v2/",
+        "status": 200,
+        "bytes_read": 49289,
+        "sha256": "9adabf97afe781ae8e88cd0523da9c12ee8ad5cda568c87ad4fbca681a336f97"
+      }
+    ],
+    "title": "Physion++",
+    "metadata_description": "Physion++",
+    "status": "metadata_read"
+  },
+  "https://doi.org/10.1007/s44379-026-00085-9": {
+    "url": "https://doi.org/10.1007/s44379-026-00085-9",
+    "checked_utc": "2026-11-29T07:07:50.549152+00:00",
+    "downloads": [
+      {
+        "url": "https://doi.org/10.1007/s44379-026-00085-9",
+        "status": 200,
+        "bytes_read": 540848,
+        "sha256": "d05b287e842929dbf5e2ff2fae93e09d14fb81eef6037d382fd9d71891babe10"
+      }
+    ],
+    "title": "Continual learning for autoregressive PDE surrogates under evolving physical regimes | Machine Learning for Computational Science and Engineering | Springer Nature Link",
+    "metadata_description": "Deploying machine learning surrogates in scientific simulations faces multifaceted challenges, primary among which is the lack of Continual Learning (CL) c",
+    "status": "metadata_read"
+  },
+  "https://doi.org/10.1038/s42256-026-01218-8": {
+    "url": "https://doi.org/10.1038/s42256-026-01218-8",
+    "checked_utc": "2026-11-29T07:07:50.567284+00:00",
+    "downloads": [
+      {
+        "url": "https://doi.org/10.1038/s42256-026-01218-8",
+        "status": 200,
+        "bytes_read": 426874,
+        "sha256": "f7cd3bf0554f685142e240ca7a1cbe0f2464bd81c2126b896be8824b8926ab8f"
+      }
+    ],
+    "title": "Algebraic language models for inverse design of metamaterials via diffusion transformers | Nature Machine Intelligence",
+    "metadata_description": "Generative machine learning models have revolutionized material discovery by capturing complex structure–property relationships, yet extending these approaches to the inverse design of three-dimensional metamaterials remains limited by computational complexity and underexplored design spaces due to the lack of expressive representations. Here we present DiffuMeta, a generative framework integrating diffusion transformers with an algebraic language representation, encoding three-dimensional geometries as mathematical sentences. This compact, unified parameterization spans diverse topologies, en",
+    "status": "metadata_read"
+  },
+  "https://github.com/AI4Science-WestlakeU/CL_DiffPhyCon": {
+    "url": "https://github.com/AI4Science-WestlakeU/CL_DiffPhyCon",
+    "checked_utc": "2026-11-29T07:07:50.595703+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/CL_DiffPhyCon",
+        "status": 200,
+        "bytes_read": 13176,
+        "sha256": "ca65c6a9fa1ee9fb6f368c7f908accdfb8add79ca876dc621935a9c9b4a7ed36"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/CL_DiffPhyCon/main/README.md",
+        "status": 200,
+        "bytes_read": 5791,
+        "sha256": "2c2515aeb29009f5d8122ed1e639c908524035895ef30f724e7a9c2492795368"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-10-19T17:02:46Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1moLdtqmvmAU8FoWt6ELWOTXT0tPuY-qJ"
+    ],
+    "field_notes": [
+      "<!-- Because the training dataset in the 2D experiment is over 100GB, it is not contained in this link. -->"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/AI4Science-WestlakeU/diffphycon": {
+    "url": "https://github.com/AI4Science-WestlakeU/diffphycon",
+    "checked_utc": "2026-11-29T07:07:50.629342+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/diffphycon",
+        "status": 200,
+        "bytes_read": 7135,
+        "sha256": "4468998d00dedd5fd6569c6b30428c89059fc1be888abfef184b2671ed035421"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/diffphycon/main/README.md",
+        "status": 200,
+        "bytes_read": 7787,
+        "sha256": "0f4982758ae3b256fbd46d3f62843d2e53a5dac3bd99d1f2a49e6178a7b360ce"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-11-04T16:00:39Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1_ECmMZ77Lm02znhQ72MvwKe1MqGQquzU"
+    ],
+    "field_notes": [
+      "<!-- Because the training dataset in the 2D experiment is over 100GB, it is not contained in this link. -->"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/AI4Science-WestlakeU/wdno": {
+    "url": "https://github.com/AI4Science-WestlakeU/wdno",
+    "checked_utc": "2026-11-29T07:07:50.792980+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/wdno",
+        "status": 200,
+        "bytes_read": 6939,
+        "sha256": "b761778f1ed6c1284da4b3b57099e0f8a0dbb7c2b5dee1bd5a70af5b3f333c48"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/wdno/main/README.md",
+        "status": 200,
+        "bytes_read": 5121,
+        "sha256": "e6b7f5981f9d1db9bf84569e9fc66a8cd861656fa1dccb432e2ab348c45c162e"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-03-08T17:32:51Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1W1tbQ7ltIDEQdHzUarFo9EYMe4ngxXcz",
+      "https://drive.google.com/drive/u/2/folders/1qjYXG53Y6cSK24EeyKLqab3kAzs961we"
+    ],
+    "field_notes": [
+      "The datasets can be downloaded respectively in [link](https://drive.google.com/drive/folders/1W1tbQ7ltIDEQdHzUarFo9EYMe4ngxXcz)."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/HPCForge/BubbleML": {
+    "url": "https://github.com/HPCForge/BubbleML",
+    "checked_utc": "2026-11-29T07:07:51.645675+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/HPCForge/BubbleML",
+        "status": 200,
+        "bytes_read": 6203,
+        "sha256": "c66f0957a95b937cd32b478bced6337f07b1fbfdb23f28d45ea7fa12dc37edbc"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HPCForge/BubbleML/main/README.md",
+        "status": 200,
+        "bytes_read": 4648,
+        "sha256": "49167ecf15ad7e763cf6343a23f47b1b19313fc1b7c369db068adfeef93bfa71"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2026-02-02T21:48:01Z",
+    "data_links": [
+      "https://proceedings.neurips.cc/paper_files/paper/2023/hash/01726ae05d72ddba3ac784a5944fa1ef-Abstract-Datasets_and_Benchmarks.html",
+      "https://huggingface.co/datasets/hpcforge/BubbleML_2"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/HaoZhongkai/DPOT": {
+    "url": "https://github.com/HaoZhongkai/DPOT",
+    "checked_utc": "2026-11-29T07:07:51.970441+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/HaoZhongkai/DPOT",
+        "status": 200,
+        "bytes_read": 5063,
+        "sha256": "5b5fedbb9b0e20ae17d759eea9363d288b1b09b8b773f90ca05232204e8649c8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HaoZhongkai/DPOT/main/README.md",
+        "status": 200,
+        "bytes_read": 5344,
+        "sha256": "aa8183a33995084b7d916cc3ac554b3cc5cb28805a501274e5f2e17bf3666ef0"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2024-06-10T03:38:42Z",
+    "data_links": [
+      "https://huggingface.co/hzk17/DPOT",
+      "https://drive.google.com/drive/folders/1UnbQh2WWc6knEHbLn-ZaXrKUZhp7pjt-",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://microsoft.github.io/pdearena/datadownload/"
+    ],
+    "field_notes": [
+      "model = DPOTNet(img_size=128, patch_size=8, mixing_type='afno', in_channels=4, in_timesteps=10, out_timesteps=1, out_channels=4, normalize=False, embed_dim=512, modes=32, depth=4, n_blocks=4, mlp_ratio=1, out_layer_dim=32, n_cls=12)"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/PKU-Alignment/safety-gymnasium": {
+    "url": "https://github.com/PKU-Alignment/safety-gymnasium",
+    "checked_utc": "2026-11-29T07:07:53.110594+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PKU-Alignment/safety-gymnasium",
+        "status": 200,
+        "bytes_read": 7137,
+        "sha256": "42313c4e0be87bf27c529cd31f11f9c9280aa62f6e5cb14ea5aa48de2b72eaf4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PKU-Alignment/safety-gymnasium/main/README.md",
+        "status": 200,
+        "bytes_read": 29947,
+        "sha256": "3a45b8eb81dbe02d235e83d2e0d070d248cb37e8723eae0e166797bf18a8164e"
+      }
+    ],
+    "branch": "main",
+    "code_license": "Apache-2.0",
+    "updated": "2026-07-21T04:04:21Z",
+    "data_links": [
+      "https://img.shields.io/github/license/PKU-Alignment/safety-gymnasium?label=license&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMi43NSAyLjc1YS43NS43NSAwIDAwLTEuNSAwVjQuNUg5LjI3NmExLjc1IDEuNzUgMCAwMC0uOTg1LjMwM0w2LjU5NiA1Ljk1N0EuMjUuMjUgMCAwMTYuNDU1IDZIMi4zNTNhLjc1Ljc1IDAgMTAwIDEuNUgzLjkzTC41NjMgMTUuMThhLjc2Mi43NjIgMCAwMC4yMS44OGMuMDguMDY0LjE2MS4xMjUuMzA5LjIyMS4xODYuMTIxLjQ1Mi4yNzguNzkyLjQzMy42OC4zMTEgMS42NjIuNjIgMi44NzYuNjJhNi45MTkgNi45MTkgMCAwMDIuODc2LS42MmMuMzQtLjE1NS42MDYtLjMxMi43OTItLjQzMy4xNS0uMDk3LjIzLS4xNTguMzEtLjIyM2EuNzUuNzUgMCAwMC4yMDktLjg3OEw1LjU2OSA3LjVoLjg4NmMuMzUxIDAgLjY5NC0uMTA2Ljk4NC0uMzAzbDEuNjk2LTEuMTU0QS4yNS4yNSAwIDAxOS4yNzUgNmgxLjk3NXYxNC41SDYuNzYzYS43NS43NSAwIDAwMCAxLjVoMTAuNDc0YS43NS43NSAwIDAwMC0xLjVIMTIuNzVWNmgxLjk3NGMuMDUgMCAuMS4wMTUuMTQuMDQzbDEuNjk3IDEuMTU0Yy4yOS4xOTcuNjMzLjMwMy45ODQuMzAzaC44ODZsLTMuMzY4IDcuNjhhLjc1Ljc1IDAgMDAuMjMuODk2Yy4wMTIuMDA5IDAgMCAuMDAyIDBhMy4xNTQgMy4xNTQgMCAwMC4zMS4yMDZjLjE4NS4xMTIuNDUuMjU2Ljc5LjRhNy4zNDMgNy4zNDMgMCAwMDIuODU1LjU2OCA3LjM0MyA3LjM0MyAwIDAwMi44NTYtLjU2OWMuMzM4LS4xNDMuNjA0LS4yODcuNzktLjM5OWEzLjUgMy41IDAgMDAuMzEtLjIwNi43NS43NSAwIDAwLjIzLS44OTZMMjAuMDcgNy41aDEuNTc4YS43NS43NSAwIDAwMC0xLjVoLTQuMTAyYS4yNS4yNSAwIDAxLS4xNC0uMDQzbC0xLjY5Ny0xLjE1NGExLjc1IDEuNzUgMCAwMC0uOTg0LS4zMDNIMTIuNzVWMi43NXpNMi4xOTMgMTUuMTk4YTUuNDE4IDUuNDE4IDAgMDAyLjU1Ny42MzUgNS40MTggNS40MTggMCAwMDIuNTU3LS42MzVMNC43NSA5LjM2OGwtMi41NTcgNS44M3ptMTQuNTEtLjAyNGMuMDgyLjA0LjE3NC4wODMuMjc1LjEyNi41My4yMjMgMS4zMDUuNDUgMi4yNzIuNDVhNS44NDYgNS44NDYgMCAwMDIuNTQ3LS41NzZMMTkuMjUgOS4zNjdsLTIuNTQ3IDUuODA3eiI+PC9wYXRoPjwvc3ZnPgo="
+    ],
+    "field_notes": [
+      "<a href=\"https://github.com/PKU-Alignment/safety-gymnasium/blob/HEAD/LICENSE\">![License](https://img.shields.io/github/license/PKU-Alignment/safety-gymnasium?label=license&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBmaWxsLXJ",
+      "## License",
+      "Safety-Gymnasium is released under Apache License 2.0."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/PolymathicAI/the_well": {
+    "url": "https://github.com/PolymathicAI/the_well",
+    "checked_utc": "2026-11-29T07:07:53.117602+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PolymathicAI/the_well",
+        "status": 200,
+        "bytes_read": 6503,
+        "sha256": "a832302c7d00471055f04fea799b845469d69ef1d8511a9962ea54959f12d0cb"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/master/README.md",
+        "status": 200,
+        "bytes_read": 8878,
+        "sha256": "d1a68b0b408e253f29df453217a98492fc1425836ad1556258a2a518f03f245a"
+      }
+    ],
+    "branch": "master",
+    "code_license": "BSD-3-Clause",
+    "updated": "2026-10-19T03:30:16Z",
+    "data_links": [
+      "https://img.shields.io/badge/datasets-%20?logo=huggingface&logoColor=%23FFD21E&label=Hugging%20Face&labelColor=%236B7280&color=%23FFD21E",
+      "https://huggingface.co/collections/polymathic-ai/the-well-67e129f4ca23e0447395d74c",
+      "https://github.com/PolymathicAI/the_well/blob/master/docs/tutorials/dataset.ipynb",
+      "https://github.com/PolymathicAI/the_well/tree/master/the_well/data",
+      "https://huggingface.co/collections/polymathic-ai/the-well-benchmark-models-67e69bd7cd8e60229b5cd43e"
+    ],
+    "field_notes": [
+      "# The Well: 15TB of Physics Simulations",
+      "Welcome to the Well, a large-scale collection of machine learning datasets containing numerical simulations of a wide variety of spatiotemporal physical systems. The Well draws from domain scientists and numerical software developers to provide 15TB of data across 16 datasets covering diverse domains such as biological systems, fluid dynamics, acou",
+      "The Well datasets range between 6.9GB and 5.1TB of data each, for a total of 15TB for the full collection. Ensure that your system has enough free disk space to accomodate the datasets you wish to download."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/PolymathicAI/walrus": {
+    "url": "https://github.com/PolymathicAI/walrus",
+    "checked_utc": "2026-11-29T07:07:53.250580+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PolymathicAI/walrus",
+        "status": 200,
+        "bytes_read": 6257,
+        "sha256": "6831f7f4abfdddada0984be0c6a341ca73d87edf302dc9fe8bae771d8f4a0b5b"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PolymathicAI/walrus/main/README.md",
+        "status": 200,
+        "bytes_read": 7189,
+        "sha256": "ff93f9009112fdeeef101897d6e213dc6f60c9eea04d3433269eb22f6107d2b0"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-06-23T20:14:04Z",
+    "data_links": [
+      "https://huggingface.co/polymathic-ai/walrus"
+    ],
+    "field_notes": [
+      "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)",
+      "## License",
+      "This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/StanfordASL/hj_reachability": {
+    "url": "https://github.com/StanfordASL/hj_reachability",
+    "checked_utc": "2026-11-29T07:07:54.200371+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/StanfordASL/hj_reachability",
+        "status": 200,
+        "bytes_read": 6678,
+        "sha256": "3803199206df28fca25b27ad8fa5772bad58e96794a467f12997e71d5f970fdc"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/StanfordASL/hj_reachability/main/README.md",
+        "status": 200,
+        "bytes_read": 2689,
+        "sha256": "ead46911dcddc608cd3c9d1568cfa0eefea75a223fe75c0cf9b525dad453544b"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-11-08T00:05:54Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/Tanpig-X/PDE-JEPA": {
+    "url": "https://github.com/Tanpig-X/PDE-JEPA",
+    "checked_utc": "2026-11-29T07:07:54.377311+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/Tanpig-X/PDE-JEPA",
+        "status": 200,
+        "bytes_read": 5212,
+        "sha256": "e3d11ae10349ca58ade9e6e43d41adf112ac420f61a58f5bf99a1c3caf80e188"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Tanpig-X/PDE-JEPA/main/README.md",
+        "status": 200,
+        "bytes_read": 6422,
+        "sha256": "1b56665c4e305835dcb4564bc0576b630cbd29a696e1f162d912a8d6dd4422f8"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-10-15T12:20:51Z",
+    "data_links": [
+      "https://huggingface.co/papers/2609.34715"
+    ],
+    "field_notes": [
+      "$DATA_ROOT/vorticity/train.h5",
+      "$DATA_ROOT/vorticity/val.h5",
+      "$DATA_ROOT/vorticity_ood/val.h5",
+      "## License",
+      "Distributed under the [MIT license](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for code attribution."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/ahnobari/OptimizeAnyTopology": {
+    "url": "https://github.com/ahnobari/OptimizeAnyTopology",
+    "checked_utc": "2026-11-29T07:07:54.520379+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/ahnobari/OptimizeAnyTopology",
+        "status": 200,
+        "bytes_read": 5553,
+        "sha256": "4d7bc6b869e119228e0293bc82dee3459c2d6ac83a4327e1d823d975a86d7c0c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ahnobari/OptimizeAnyTopology/master/README.md",
+        "status": 200,
+        "bytes_read": 6305,
+        "sha256": "ded9e26e733307425fa04bccb84120a9f205de5f9da6719b335e31c0bfef01c7"
+      }
+    ],
+    "branch": "master",
+    "code_license": null,
+    "updated": "2025-11-04T12:38:04Z",
+    "data_links": [
+      "https://huggingface.co/datasets/OpenTO/OpenTO",
+      "https://huggingface.co/OpenTO/NFAE",
+      "https://huggingface.co/OpenTO/LDM",
+      "https://huggingface.co/OpenTO/NFAE_L",
+      "https://huggingface.co/OpenTO/LDM_L"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/ahnobari/OptimizeAnyTopology2": {
+    "url": "https://github.com/ahnobari/OptimizeAnyTopology2",
+    "checked_utc": "2026-11-29T07:20:18.967827+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/ahnobari/OptimizeAnyTopology2",
+        "status": 404,
+        "bytes_read": 118,
+        "sha256": "4f50e254a719a6b1b06b529bdaa08980e4acf0878aad0090cba7771f6ebdf0b9"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ahnobari/OptimizeAnyTopology2/HEAD/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/ahnobari/OptimizeAnyTopology2/readme",
+        "status": 404,
+        "bytes_read": 128,
+        "sha256": "cd06f5cb22929a0bc5fb340149daaab49796a37572df0b2fcb8ac3dfafbae4c9"
+      }
+    ],
+    "status": "incomplete",
+    "error": "404 Client Error: Not Found for url: https://api.github.com/repos/ahnobari/OptimizeAnyTopology2/readme"
+  },
+  "https://github.com/camlab-ethz/poseidon": {
+    "url": "https://github.com/camlab-ethz/poseidon",
+    "checked_utc": "2026-11-29T07:07:55.371448+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/camlab-ethz/poseidon",
+        "status": 200,
+        "bytes_read": 6354,
+        "sha256": "bebd85cf1b32469f41f2379a329ce33b0d5e2c8d0b5383150e1618feb202f12a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/camlab-ethz/poseidon/main/README.md",
+        "status": 200,
+        "bytes_read": 7695,
+        "sha256": "1de23a322e287501b2abb76200fb8f8e2297e7689e80d7a0d87466e292759700"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2025-04-10T15:10:17Z",
+    "data_links": [
+      "https://huggingface.co/collections/camlab-ethz/poseidon-664fa125729c53d8607e209a",
+      "https://huggingface.co/collections/camlab-ethz/poseidon-downstream-tasks-664fa237cd6b0c097971ef14",
+      "https://huggingface.co/docs/accelerate/en/index",
+      "https://huggingface.co/docs/huggingface_hub/en/guides/cli#huggingface-cli-download"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/cbuelt/pfno": {
+    "url": "https://github.com/cbuelt/pfno",
+    "checked_utc": "2026-11-29T07:17:08.133467+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/cbuelt/pfno",
+        "status": 200,
+        "bytes_read": 4700,
+        "sha256": "64178a19c6b7805dd0507616bc5d0885de2bc5999aac3d24c3314c658d306a1d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cbuelt/pfno/main/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/cbuelt/pfno/readme",
+        "status": 200,
+        "bytes_read": 6181,
+        "sha256": "94c811c8f415d6d2f418fcf7f952636bbd076870e18d04f38bbbdff78a8c7bef"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2025-04-01T08:35:42Z",
+    "data_links": [],
+    "field_notes": [
+      "# License",
+      "This work is published under the MIT license."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/dmusekamp/al4pde": {
+    "url": "https://github.com/dmusekamp/al4pde",
+    "checked_utc": "2026-11-29T07:07:56.274024+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/dmusekamp/al4pde",
+        "status": 200,
+        "bytes_read": 5089,
+        "sha256": "18cbdcd4eba980f728372b0ad47935d5ae32eeba08c46b664778df5c13634610"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dmusekamp/al4pde/main/README.md",
+        "status": 200,
+        "bytes_read": 7011,
+        "sha256": "6338f525c4d8cfaec002699aaf6861f0adc741c8e100f53b668bbb7bd0d47a0b"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2025-05-30T15:07:53Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/dynamicslab/pysindy": {
+    "url": "https://github.com/dynamicslab/pysindy",
+    "checked_utc": "2026-11-29T07:17:08.135398+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/dynamicslab/pysindy",
+        "status": 200,
+        "bytes_read": 6508,
+        "sha256": "05897b3fcf11c810d40b0aae5f8a752f8f83d85932f41f345c45b9fbc7ac5f6d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dynamicslab/pysindy/main/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/dynamicslab/pysindy/readme",
+        "status": 200,
+        "bytes_read": 8036,
+        "sha256": "cd997db50b3973e4eaa1ef5e3d5e12704db2d24d7052011e271a7a93a8954b86"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-10-15T04:06:47Z",
+    "data_links": [
+      "https://zenodo.org/badge/186055899.svg",
+      "https://zenodo.org/badge/latestdoi/186055899"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/facebookresearch/jepa-wms": {
+    "url": "https://github.com/facebookresearch/jepa-wms",
+    "checked_utc": "2026-11-29T07:07:56.759640+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/facebookresearch/jepa-wms",
+        "status": 200,
+        "bytes_read": 6754,
+        "sha256": "b04351a0b78a942eb83a7e3827fe86a9d2185e31a24bd2e43c798af9b22c69c0"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/facebookresearch/jepa-wms/main/README.md",
+        "status": 200,
+        "bytes_read": 29498,
+        "sha256": "6a506526d12ec42ced7115162ad137dafb5d8ab4253cdbe788754bb300e4c944"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-04-11T14:00:02Z",
+    "data_links": [
+      "https://huggingface.co/datasets/facebook/jepa-wms",
+      "https://img.shields.io/badge/🤗%20Dataset-facebook/jepa--wms-ffc107",
+      "https://huggingface.co/facebook/jepa-wms",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/jepa_wm_droid.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/jepa_wm_metaworld.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/jepa_wm_pusht.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/jepa_wm_pointmaze.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/jepa_wm_wall.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dino_wm_droid.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dino_wm_metaworld.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dino_wm_pusht.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dino_wm_pointmaze.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dino_wm_wall.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/vjepa2_ac_droid.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dinov2_vits_224.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dinov2_vits_224_INet.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/dinov3_vitl_256_INet.pth.tar",
+      "https://huggingface.co/facebook/jepa-wms/blob/main/vjepa2_vitg_256_INet.pth.tar",
+      "https://droid-dataset.github.io/droid/the-droid-dataset"
+    ],
+    "field_notes": [
+      "python robocasa/scripts/download_kitchen_assets.py   # Caution: Assets to be downloaded are around 20GB.",
+      "# Raw DROID dataset in stereo HD, stored as MP4 videos (8.7TB)",
+      "# Raw DROID dataset, non-stereo HD video only (5.6TB, excluding stereo video & raw SVO cam files)",
+      "│   └── combine_all_im256.hdf5",
+      "│           │       ├── episode.h5",
+      "│           │       └── trajectory.hdf5",
+      "specific_video_path: /path/to/video.npz  # Optional: path to npz file",
+      "## 📄 License",
+      "This project is licensed under [CC-BY-NC 4.0](LICENSE). See [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) for third-party components."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/facebookresearch/vjepa2": {
+    "url": "https://github.com/facebookresearch/vjepa2",
+    "checked_utc": "2026-11-29T07:07:56.780465+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/facebookresearch/vjepa2",
+        "status": 200,
+        "bytes_read": 6649,
+        "sha256": "5334ef7d66c30c0b4e97cdaa0bd1dd557c1f20f0f88d11031fdf01cfaf57aad3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/facebookresearch/vjepa2/main/README.md",
+        "status": 200,
+        "bytes_read": 21574,
+        "sha256": "55f8485d734a08d23170322cd13ad5ac2f4d63b3d1fd542b10ec0907042c5bb6"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-10-29T05:39:42Z",
+    "data_links": [
+      "https://huggingface.co/collections/facebook/v-jepa-2-6841bad8413014e185b497a6"
+    ],
+    "field_notes": [
+      "## License",
+      "The majority of V-JEPA 2 is licensed under MIT, however portions of the project are available under separate license terms:",
+      "are licensed under the Apache 2.0 license."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/felix-lyx/prose": {
+    "url": "https://github.com/felix-lyx/prose",
+    "checked_utc": "2026-11-29T07:07:56.957436+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/felix-lyx/prose",
+        "status": 200,
+        "bytes_read": 5073,
+        "sha256": "f395ad6fdeff4a1b329b402ff3d5a25ed6f89fb84c543a966dac68ce1e6fafda"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/felix-lyx/prose/main/README.md",
+        "status": 200,
+        "bytes_read": 2070,
+        "sha256": "ca0464ca0e0333fdd0df1b2758aa78e373c92eb9f9b21f8da68abeea4569e4ce"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-11-10T03:29:35Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/francoismaze/topodiff": {
+    "url": "https://github.com/francoismaze/topodiff",
+    "checked_utc": "2026-11-29T07:09:20.379982+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/francoismaze/topodiff",
+        "status": 200,
+        "bytes_read": 5271,
+        "sha256": "ef4e3a71ac30af524c6e3af2f073b0094d73ddff975171c6e4580ac37f5ad97e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/francoismaze/topodiff/main/README.md",
+        "status": 200,
+        "bytes_read": 2086,
+        "sha256": "89e8b49bbad058f205105f03ff947c46525dd366c88de0238b438e6bfb340005"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2023-11-07T10:54:37Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/functoreality/pdeformer-2": {
+    "url": "https://github.com/functoreality/pdeformer-2",
+    "checked_utc": "2026-11-29T07:07:57.109737+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/functoreality/pdeformer-2",
+        "status": 200,
+        "bytes_read": 5539,
+        "sha256": "34ba3113ed6990d951b6740f63aa0bc8e58dcfa0de755b6d363a343ca5ee1a22"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/functoreality/pdeformer-2/main/README.md",
+        "status": 200,
+        "bytes_read": 13439,
+        "sha256": "2afd00c4433da98752669e2f2b03a988632aba86c8fd298994d3e29bccb535ac"
+      }
+    ],
+    "branch": "main",
+    "code_license": "Apache-2.0",
+    "updated": "2026-06-12T16:22:48Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/api/access/datafile/133021",
+      "https://data-download.obs.cn-northeast-227.dlaicc.com/dedalus_v5.1/Baseline2D/dedalus_v5.1_Baseline2D_INSTracer_icA_noP_db1_nu0.001D0.01_seed0.hdf5",
+      "https://github.com/functoreality/pdefoundry-2/blob/main/download/pdefoundry2_small_data.sh"
+    ],
+    "field_notes": [
+      "The current PDEformer-2 model for two-dimensional PDEs, pretrained on a dataset of **approximately 40TB**, can directly handle 2D PDEs with different **computational domains, boundary conditions, number of variables, and time dependencies**, and quickly obtain predicted solutions at **any spatio-temporal location**.",
+      "# Predict the solution using PDEformer (with spatial resolution 32) and plot",
+      "* (2) Download the data file [2D_rdb_NA_NA.h5](https://darus.uni-stuttgart.de/api/access/datafile/133021) from PDEBench;",
+      "[dedalus_v5.1_Baseline2D_INSTracer_icA_noP_db1_nu0.001D0.01_seed0.hdf5](https://data-download.obs.cn-northeast-227.dlaicc.com/dedalus_v5.1/Baseline2D/dedalus_v5.1_Baseline2D_INSTracer_icA_noP_db1_nu0.001D0.01_seed0.hdf5)."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/gaoyuezhou/dino_wm": {
+    "url": "https://github.com/gaoyuezhou/dino_wm",
+    "checked_utc": "2026-11-29T07:07:57.910478+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/gaoyuezhou/dino_wm",
+        "status": 200,
+        "bytes_read": 5169,
+        "sha256": "0c1dde16ef586a9259ce9ddf2805cd24926cb451aed83fc7e5b1f4b9635ebd0c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gaoyuezhou/dino_wm/main/README.md",
+        "status": 200,
+        "bytes_read": 6393,
+        "sha256": "c8a0d03417f457f26687860e15ee1b4273abb46af4db335d4a2d3217c8643f67"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-03-24T19:47:23Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/generativepde/DiffusionPDE": {
+    "url": "https://github.com/generativepde/DiffusionPDE",
+    "checked_utc": "2026-11-29T07:07:58.091512+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/generativepde/DiffusionPDE",
+        "status": 200,
+        "bytes_read": 6709,
+        "sha256": "52aa8359088d5e36c0e56f7d6b9b86dd5fdd33811dbdda48fea36e22be5eaf70"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/generativepde/DiffusionPDE/main/README.md",
+        "status": 200,
+        "bytes_read": 6013,
+        "sha256": "9e462a1c6acb1a39cf494df411b6f439ca06404e178535acc02d19a441b31c24"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2025-04-29T22:30:28Z",
+    "data_links": [
+      "https://drive.google.com/file/d/1z4ypsU3JdkAsoY9Px-JSw9RS2f5StNv5/view?usp=sharing",
+      "https://drive.google.com/file/d/1HdkeCKMLvDN_keIBTijOFYrRcA3Quy0l/view?usp=sharing",
+      "https://drive.google.com/drive/folders/1YbTCcBE6HlUuYNGuf2QVGfbmfTOi3_My?usp=sharing",
+      "https://drive.google.com/file/d/1w4V0o-nTjpHP_Xv32Rt_SgPGmVa9PwL_/view?usp=sharing"
+    ],
+    "field_notes": [
+      "Datasets of Darcy Flow, Poisson equation, and Helmholtz equation are of the shape [N, X, Y], where N is the number of instances, and X, Y are spatial resolutions. Datasets of non-bounded and bounded Navier-Stokes equation are of the shape [N, X, Y, T] where T is the number of time steps. Datasets of Burgers' equation are of the shape [N, X, T].",
+      "## License",
+      "<p xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:dct=\"http://purl.org/dc/terms/\"><span property=\"dct:title\">DiffusionPDE: Generative PDE-Solving Under Partial Observation</span> by <span property=\"cc:attributionName\">Jiahe Huang, Guandao Yang, Zichen Wang, Jeong Joon Park</span> is licensed under <a href=\"https://creativecommons.org/licenses/by-n",
+      "``dnnlib, torch_utils, training`` folders, and ``train.py`` are derived from the [codes](https://github.com/NVlabs/edm) by Tero Karras, Miika Aittala, Timo Aila, and Samuli Laine. The codes were originally shared under the [Attribution-NonCommercial-ShareAlike 4.0 International License](https://github.com/NVlabs/edm/blob/main/LICENSE.txt).",
+      "Data generation codes for Darcy Flow, Burgers' equation, and non-bounded Navier-Stokes equation are derived from the [codes](https://neuraloperator.github.io/neuraloperator/dev/index.html) by  Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, Burigede Liu, Kaushik Bhattacharya, Andrew Stuart, and Anima Anandkumar. The codes were originally shared"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/google-deepmind/deepmind-research": {
+    "url": "https://github.com/google-deepmind/deepmind-research",
+    "checked_utc": "2026-11-29T07:07:58.737778+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/google-deepmind/deepmind-research",
+        "status": 200,
+        "bytes_read": 7324,
+        "sha256": "bad32dd7d87d20570d7b7a57b4f672d29d8f0f8623f9b12a2d73fb0305d62f6d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/google-deepmind/deepmind-research/master/README.md",
+        "status": 200,
+        "bytes_read": 6871,
+        "sha256": "76424f9373d1265afb27e2e7551d5d1473a652d219506813846bf256523dbc8c"
+      }
+    ],
+    "branch": "master",
+    "code_license": "Apache-2.0",
+    "updated": "2026-06-17T13:51:27Z",
+    "data_links": [
+      "https://deepmind.com/research/open-source/open-source-datasets/"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/gryaklab/mdbench": {
+    "url": "https://github.com/gryaklab/mdbench",
+    "checked_utc": "2026-11-29T07:07:58.925896+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/gryaklab/mdbench",
+        "status": 200,
+        "bytes_read": 6173,
+        "sha256": "5a9adfb6c71bc9d518a448956ee9fd5fd36cea2685ac061bcb02f5d8a71798ef"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gryaklab/mdbench/main/README.md",
+        "status": 200,
+        "bytes_read": 12001,
+        "sha256": "4fceb40a3fe44a96557f56538738005e633d851985c653e2b77aea3819e0eafe"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-03-24T15:30:03Z",
+    "data_links": [
+      "https://img.shields.io/badge/Datasets-10.5281/zenodo.17611099-orange?style=for-the-badge",
+      "https://doi.org/10.5281/zenodo.17611099",
+      "https://darus.uni-stuttgart.de/file.xhtml?fileId=255675&version=8.0",
+      "https://darus.uni-stuttgart.de/file.xhtml?fileId=268185&version=8.0",
+      "https://github.com/snagcliffs/PDE-FIND/tree/master/Datasets",
+      "https://github.com/PhIMaL/DeePyMoD/tree/master/examples/data"
+    ],
+    "field_notes": [
+      "[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)",
+      "## License",
+      "This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/learnsyslab/safe-control-gym": {
+    "url": "https://github.com/learnsyslab/safe-control-gym",
+    "checked_utc": "2026-11-29T07:07:59.356610+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/learnsyslab/safe-control-gym",
+        "status": 200,
+        "bytes_read": 6993,
+        "sha256": "0e72446d54ddbf9c48490afdb5cbd77773d1860125010a3b6c9f8d7624e7f62f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/learnsyslab/safe-control-gym/main/README.md",
+        "status": 200,
+        "bytes_read": 11383,
+        "sha256": "6b7394464c1ccbd1f3f43f705be278c9c707716e5ee93c5d44b89a7732b5ccf8"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-04-29T14:25:54Z",
+    "data_links": [],
+    "field_notes": [
+      "> ^^ Speed-up = Elapsed Simulation Time / Elapsed Wall Clock Time; on a 2.30GHz Quad-Core i7-1068NG7 with 32GB 3733MHz LPDDR4X; no GPU"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/li-zhengz/DiffusionMetamaterials": {
+    "url": "https://github.com/li-zhengz/DiffusionMetamaterials",
+    "checked_utc": "2026-11-29T07:07:59.376788+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/li-zhengz/DiffusionMetamaterials",
+        "status": 200,
+        "bytes_read": 5872,
+        "sha256": "1162f56f43b1e73f2d097c135d177ed064fdb72575f4c74c09aa9aa5924f7e5a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/li-zhengz/DiffusionMetamaterials/main/README.md",
+        "status": 200,
+        "bytes_read": 7077,
+        "sha256": "ba609ccae786ba19fae320e09515b6d501ebf59967c92130d61719f1fe4cfb0c"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-11-26T14:40:36Z",
+    "data_links": [
+      "https://doi.org/10.5281/zenodo.18598194",
+      "https://zenodo.org/badge/1022779339.svg"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/lukebhan/PDEControlGym": {
+    "url": "https://github.com/lukebhan/PDEControlGym",
+    "checked_utc": "2026-11-29T07:07:59.712947+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/lukebhan/PDEControlGym",
+        "status": 200,
+        "bytes_read": 5360,
+        "sha256": "4fc6f8397bc57eda6b8281a0b8b96ed44313a3758db27951a18103203807db9f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lukebhan/PDEControlGym/main/README.md",
+        "status": 200,
+        "bytes_read": 4893,
+        "sha256": "b9a7ad6334bd989fea12da410ab20fc3af120801d0cf17f83f91dd485afdbd43"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2026-09-22T21:04:12Z",
+    "data_links": [
+      "https://huggingface.co/lukebhan/PDEControlGymModels>Hugging"
+    ],
+    "field_notes": [
+      "This repository provides implementations of various PDEs including hyperbolic PDEs(Burger's Equation) and parabolic PDEs (Reaction-Diffusion/Heat Equations), and 2-D Navier Stokes PDEs that are all wrapped under a <a href=https://github.com/Farama-Foundation/Gymnasium>gym</a> designed for **boundary control problems**. These problems are particular",
+      "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png\" /></a><br />This work is licensed under a <a rel=\"license\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommerci"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/mees/calvin": {
+    "url": "https://github.com/mees/calvin",
+    "checked_utc": "2026-11-29T07:08:00.349760+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/mees/calvin",
+        "status": 200,
+        "bytes_read": 5107,
+        "sha256": "acfe860e3f9677ce85900c0ea597b471ee2177c848cc5044578c7ec115dd2c54"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mees/calvin/main/README.md",
+        "status": 200,
+        "bytes_read": 21081,
+        "sha256": "ade3f2d224f5f299be858681ab117524b6457e371963718518718529b2fd12f2"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-09-08T08:52:01Z",
+    "data_links": [
+      "https://github.com/mees/calvin/blob/main/dataset/README.md",
+      "https://github.com/mees/calvin_env/blob/main/calvin_env/vrdatacollector.py",
+      "https://github.com/mees/calvin/blob/main/dataset/README.md#language-embeddings"
+    ],
+    "field_notes": [
+      "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)",
+      "If you want to get started without downloading the whole dataset, use the argument `debug` to download a small debug dataset (1.3 GB).",
+      "## License",
+      "MIT License"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/neuraloperator/CoDA-NO": {
+    "url": "https://github.com/neuraloperator/CoDA-NO",
+    "checked_utc": "2026-11-29T07:08:00.875186+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/neuraloperator/CoDA-NO",
+        "status": 200,
+        "bytes_read": 6437,
+        "sha256": "052125878787bdd73ca427d5600416d487ac0c0323d82cb79fd45813605452e8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/neuraloperator/CoDA-NO/main/README.md",
+        "status": 200,
+        "bytes_read": 7490,
+        "sha256": "ef122a9bb0b157a4f1f037b438cfe3c19e15788f3dfdb23faea641c73988493d"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2025-06-05T17:18:21Z",
+    "data_links": [
+      "https://huggingface.co/datasets/ashiq24/FSI-pde-dataset",
+      "https://huggingface.co/datasets/ashiq24/Rayleigh_Benard_Convection"
+    ],
+    "field_notes": [
+      "├── mesh.h5                         # Initial mesh",
+      "│   │   │       ├── displacement.h5 # Displacements for mu=1.0, x1=-4, x2=-4",
+      "│   │   │       ├── velocity.h5     # Velocity field for mu=1.0, x1=-4, x2=-4",
+      "│   │   │       └── pressure.h5     # Pressure field for mu=1.0, x1=-4, x2=-4",
+      "│   │   │       ├── displacement.h5",
+      "│   │   │       ├── velocity.h5",
+      "│   │   │       └── pressure.h5",
+      "│   │   │       ├── displacement.h5",
+      "│   │   │       ├── velocity.h5",
+      "│   │   │       └── pressure.h5"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/nicklashansen/tdmpc2": {
+    "url": "https://github.com/nicklashansen/tdmpc2",
+    "checked_utc": "2026-11-29T07:08:01.183360+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/nicklashansen/tdmpc2",
+        "status": 200,
+        "bytes_read": 5436,
+        "sha256": "7f8fb120bc4116d34a21894a325001166e14035389ca833abaf11278a2a6e667"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/nicklashansen/tdmpc2/main/README.md",
+        "status": 200,
+        "bytes_read": 9007,
+        "sha256": "a51fb57e7ef47ac5755a3958739d08d2651cea8d41edf36e82a052138d29d214"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-10-20T23:34:54Z",
+    "data_links": [
+      "https://www.tdmpc2.com/dataset"
+    ],
+    "field_notes": [
+      "You will need a machine with a GPU and at least 12 GB of RAM for single-task online RL with TD-MPC**2**, and 128 GB of RAM for multi-task offline RL on our provided 80-task dataset. A GPU with at least 8 GB of memory is recommended for single-task online RL and for evaluation of the provided multi-task models (up to 317M parameters). Training of th",
+      "and restart your terminal. Note that Meta-World requires MuJoCo 2.1.0 and `gym==0.21.0` which is becoming increasingly difficult to install. We host the unrestricted MuJoCo 2.1.0 license (courtesy of Google DeepMind) at [https://www.tdmpc2.com/files/mjkey.txt](https://www.tdmpc2.com/files/mjkey.txt). You can download the license by running",
+      "## License",
+      "This project is licensed under the MIT License - see the `LICENSE` file for details. Note that the repository relies on third-party code, which is subject to their respective licenses."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/pdearena/pdearena": {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/pdebench/PDEBench": {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/sisl/AdaptiveStressTestingToolbox": {
+    "url": "https://github.com/sisl/AdaptiveStressTestingToolbox",
+    "checked_utc": "2026-11-29T07:17:08.136390+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/sisl/AdaptiveStressTestingToolbox",
+        "status": 200,
+        "bytes_read": 6796,
+        "sha256": "bd4ccabf95c037171119585bf2d480723d51d3e7f0f0f189f9947a35b8bd7da4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sisl/AdaptiveStressTestingToolbox/master/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/sisl/AdaptiveStressTestingToolbox/readme",
+        "status": 200,
+        "bytes_read": 5842,
+        "sha256": "0f16ede31588d1dc9bf44dc6029232de7a0e32baa034cff03836345a422af133"
+      }
+    ],
+    "branch": "master",
+    "code_license": "MIT",
+    "updated": "2022-12-08T10:56:13Z",
+    "data_links": [],
+    "field_notes": [
+      "|build-status| |docs| |coverage| |license|",
+      "* Free software: MIT license",
+      ".. |license| image:: https://img.shields.io/badge/license-MIT-yellow.svg",
+      ":alt: License",
+      ":target: https://github.com/sisl/AdaptiveStressTestingToolbox/blob/master/LICENSE"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/smlbansal/deepreach": {
+    "url": "https://github.com/smlbansal/deepreach",
+    "checked_utc": "2026-11-29T07:08:02.078345+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/smlbansal/deepreach",
+        "status": 200,
+        "bytes_read": 5110,
+        "sha256": "6713503849cf2ae3bb0509d557626dd49b32ed09ffa36debb7c120ff489ebd46"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/smlbansal/deepreach/public_release/README.md",
+        "status": 200,
+        "bytes_read": 5274,
+        "sha256": "cfd1ab0333304bcc12c51856457c93b479b0ba1f132396662e18ce01402f5964"
+      }
+    ],
+    "branch": "public_release",
+    "code_license": null,
+    "updated": "2026-05-13T17:42:30Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/snagcliffs/PDE-FIND": {
+    "url": "https://github.com/snagcliffs/PDE-FIND",
+    "checked_utc": "2026-11-29T07:08:02.303811+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/snagcliffs/PDE-FIND",
+        "status": 200,
+        "bytes_read": 5128,
+        "sha256": "af2d47ad8165e4dbfe5d769209f560f29bf154be6e2d00525c8750a4b9f2a205"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/snagcliffs/PDE-FIND/master/README.md",
+        "status": 200,
+        "bytes_read": 2015,
+        "sha256": "088c7867caad6ea747a33957fa90dfc9600e28a84cf6d7195674dc1d4f98be4b"
+      }
+    ],
+    "branch": "master",
+    "code_license": null,
+    "updated": "2022-11-04T22:35:51Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://github.com/snap-stanford/lamp": {
+    "url": "https://github.com/snap-stanford/lamp",
+    "checked_utc": "2026-11-29T07:08:03.055891+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/snap-stanford/lamp",
+        "status": 200,
+        "bytes_read": 6511,
+        "sha256": "7c96bd348dbcf7de69cb383e72b5fdb3e25b53bbe900ed9dafbcd8b0eb02b751"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/snap-stanford/lamp/master/README.md",
+        "status": 200,
+        "bytes_read": 13641,
+        "sha256": "a0961d3e0ad90048795d4df25e23ee22dc698d772c4fdd907a09548f60c29707"
+      }
+    ],
+    "branch": "master",
+    "code_license": "MIT",
+    "updated": "2024-01-30T14:29:08Z",
+    "data_links": [
+      "https://data.pyg.org/whl/torch-1.10.2+cu113.html",
+      "https://drive.google.com/drive/folders/1ld5I86mPC7wWTxPhbCtG2AcH0vLW3o25?usp=share_link",
+      "https://github.com/snap-stanford/lamp/tree/master/datasets",
+      "https://drive.google.com/drive/folders/1ioR5gjYeQaNQMvqrdMYMZI-0n5k5UM8f"
+    ],
+    "field_notes": [
+      "It is the first fully DL-based surrogate model that jointly learns the evolution model, and optimizes spatial resolutions to reduce computational cost, learned via reinforcement learning."
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/tum-pbs/apebench": {
+    "url": "https://github.com/tum-pbs/apebench",
+    "checked_utc": "2026-11-29T07:08:03.594067+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/tum-pbs/apebench",
+        "status": 200,
+        "bytes_read": 6387,
+        "sha256": "038ca5a70bc1779bf12b53d8612d2e04bacb61ce2ca9a7c113c632e2d59e7eb6"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/tum-pbs/apebench/main/README.md",
+        "status": 200,
+        "bytes_read": 8409,
+        "sha256": "dec318b79f0f79f0715080843b77c7cff904b2fba59e84c2a5d7d896cb115e31"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-06-01T14:26:27Z",
+    "data_links": [],
+    "field_notes": [
+      "<a href=\"https://github.com/ceyron/apebench/blob/main/LICENSE.txt\">",
+      "<img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"License\">",
+      "## License",
+      "MIT, see [here](https://github.com/Ceyron/apebench/blob/main/LICENSE.txt)"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/tumaer/lagrangebench": {
+    "url": "https://github.com/tumaer/lagrangebench",
+    "checked_utc": "2026-11-29T07:08:03.734735+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/tumaer/lagrangebench",
+        "status": 200,
+        "bytes_read": 6421,
+        "sha256": "aed59760c74eab9236a0fbd75e636b6a13c560f066e0e829eceda783d55b6692"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/tumaer/lagrangebench/main/README.md",
+        "status": 200,
+        "bytes_read": 15500,
+        "sha256": "80475b456489ab924637d3d55f12a3a6f13628a0f77fba810bb721b9e7525bb4"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-04-21T12:56:04Z",
+    "data_links": [
+      "https://colab.research.google.com/github/tumaer/lagrangebench/blob/main/notebooks/datasets.ipynb",
+      "https://colab.research.google.com/github/tumaer/lagrangebench/blob/main/notebooks/gns_data.ipynb",
+      "https://zenodo.org/doi/10.5281/zenodo.10021925",
+      "https://drive.google.com/file/d/19TO4PaFGcryXOFFKs93IniuPZKEcaJ37/view",
+      "https://drive.google.com/file/d/1llGtakiDmLfarxk6MUAtqj6sLleMQ7RL/view",
+      "https://drive.google.com/file/d/1uYusVlP1ykUNuw58vo7Wss-xyTMmopAn/view",
+      "https://drive.google.com/file/d/108dZVWs2qxAvKiboeEBW-nIcv-aslhYP/view",
+      "https://drive.google.com/file/d/1JvdsW0H6XrgC2_cwV3pP66cAm9j1-AXc/view",
+      "https://drive.google.com/file/d/1D_wgs2pD9pTXoJK76yi-R0K2tY_T6lPn/view",
+      "https://drive.google.com/file/d/16bJz3VfSMxOG1II8kCg5DlzGhjvdip2p/view",
+      "https://drive.google.com/file/d/1_6rHxK81vzrdIMPtJ7rIkeoUgsTeKmSn/view",
+      "https://drive.google.com/file/d/1DEkXxrebS9eyLSMlc_ztHrqlh29NgLXC/view",
+      "https://drive.google.com/file/d/1ivJnHTgfbQ0IJujc5O0CUoQNiGU4zi_d/view",
+      "https://drive.google.com/file/d/1yo-qgShLd1sgS1u5zkMXdJvhuPBwEQQE/view",
+      "https://drive.google.com/file/d/1Qczh3Z_z0grTuRuPDHyiYLzV1zg7Liz9/view",
+      "https://drive.google.com/file/d/1b3IIkxk5VcWiT8Oyqg1wex8-ZfJv2g_v/view",
+      "https://drive.google.com/file/d/1ZIg7FXc1l3C4ekc9WvVvjHEl5KKxOA_U/view",
+      "https://doi.org/10.5281/zenodo.10491868}"
+    ],
+    "field_notes": [
+      "[![License](https://img.shields.io/pypi/l/lagrangebench)](https://github.com/tumaer/lagrangebench/blob/main/LICENSE)"
+    ],
+    "status": "metadata_read"
+  },
+  "https://github.com/yuan-yin/CoDA": {
+    "url": "https://github.com/yuan-yin/CoDA",
+    "checked_utc": "2026-11-29T07:17:08.137555+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/yuan-yin/CoDA",
+        "status": 200,
+        "bytes_read": 5076,
+        "sha256": "9c8a5002dd0b3710011d88c425d80919d055092bac009f9078a0fb7c139c2e2e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/yuan-yin/CoDA/main/README.md",
+        "status": 200,
+        "bytes_read": 2649,
+        "sha256": "09c31c792929d374727d43ffee11c32b28e7cd79fb66c89485d42d02d823cb15"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-05-06T14:04:18Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  "https://hpcforge.github.io/BubbleML/": {
+    "url": "https://hpcforge.github.io/BubbleML/",
+    "checked_utc": "2026-11-29T07:09:20.687063+00:00",
+    "downloads": [
+      {
+        "url": "https://hpcforge.github.io/BubbleML/",
+        "status": 200,
+        "bytes_read": 7114,
+        "sha256": "e07ce07f5f373c000d1c6f4e490a59ab84c231025ccc20e88bf335f5428c7d0d"
+      }
+    ],
+    "title": "BubbleML | A multiphase multiphysics dataset and benchmarks for scientific machine learning",
+    "metadata_description": "A multiphase multiphysics dataset and benchmarks for scientific machine learning",
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/OpenTO/TopoDiT": {
+    "url": "https://huggingface.co/OpenTO/TopoDiT",
+    "checked_utc": "2026-11-29T07:08:03.932997+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/OpenTO/TopoDiT?blobs=true",
+        "status": 200,
+        "bytes_read": 1517,
+        "sha256": "cf953b48e89dc54980742fa0416735702ba0c185ce98489540c6a6ef20dc2bca"
+      },
+      {
+        "url": "https://huggingface.co/OpenTO/TopoDiT/raw/e88834bb1de3521f291fb9adc80e7bc54b2b95ee/README.md",
+        "status": 200,
+        "bytes_read": 3864,
+        "sha256": "1edfc61e3331c292b672fcbf8f89b00b1a3852b736bff2c80360fb28d8ec9d02"
+      }
+    ],
+    "revision": "e88834bb1de3521f291fb9adc80e7bc54b2b95ee",
+    "license": "mit",
+    "gated": false,
+    "file_count": 4,
+    "listed_bytes": 2754313637,
+    "used_storage": 2754307968,
+    "files_sample": [
+      [
+        ".gitattributes",
+        1519
+      ],
+      [
+        "README.md",
+        3864
+      ],
+      [
+        "config.json",
+        286
+      ],
+      [
+        "model.safetensors",
+        2754307968
+      ]
+    ],
+    "field_notes": [
+      "license: mit",
+      "[OpenTO/NFAE](https://huggingface.co/OpenTO/NFAE) neural-field autoencoder. It is the",
+      "same inputs: domain shape, mesh cell size, target volume fraction, boundary conditions",
+      "and loads — at any resolution and aspect ratio.",
+      "width 1152, 16 heads; predicts the flow-matching velocity.",
+      "- Global conditions (shape, cell size, volume fraction) → one vector concatenated with",
+      "the timestep embedding into adaLN-Zero modulation. Boundary conditions and loads →",
+      "logit-normal timesteps, classifier-free-guidance dropout per condition. Latent",
+      "title     = {Optimize Any Topology: A Foundation Model for Shape- and Resolution-Free Structural Topology Optimization},"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/camlab-ethz/Poseidon-T": {
+    "url": "https://huggingface.co/camlab-ethz/Poseidon-T",
+    "checked_utc": "2026-11-29T07:20:18.971218+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/camlab-ethz/Poseidon-T?blobs=true",
+        "status": 200,
+        "bytes_read": 1839,
+        "sha256": "0d13941432d1fb0fbeeb1866fbaf26bf721b5d9abe95ca2423f1d4cc1125cd88"
+      },
+      {
+        "url": "https://huggingface.co/camlab-ethz/Poseidon-T/raw/ec976ed5d25883ec9db4e486ebbeeefa9e08303b/README.md",
+        "status": 200,
+        "bytes_read": 474,
+        "sha256": "612aea0c96947745031bbd8b3c4aedbdd9b2d0b49375e9331892958cf494126c"
+      }
+    ],
+    "revision": "ec976ed5d25883ec9db4e486ebbeeefa9e08303b",
+    "license": "cc-by-nc-4.0",
+    "gated": false,
+    "file_count": 5,
+    "listed_bytes": 166593914,
+    "used_storage": 166590981,
+    "files_sample": [
+      [
+        ".gitattributes",
+        1519
+      ],
+      [
+        "README.md",
+        474
+      ],
+      [
+        "config.json",
+        940
+      ],
+      [
+        "model.safetensors",
+        83200584
+      ],
+      [
+        "pytorch_model.bin",
+        83390397
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-4.0",
+      "It is trained on a computational grid of size 128 x 128 and expects density, velocity in horizontal direction, velocity in vertical direction, and pressure as inputs."
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench": {
+    "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench",
+    "checked_utc": "2026-11-29T07:08:04.462992+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/AI4Science-WestlakeU/RealPDEBench?blobs=true",
+        "status": 200,
+        "bytes_read": 182167,
+        "sha256": "2ba5942f92f903ac5ab8c2b70b1a805ac8bc79d6854b2fd59e409434c15371a0"
+      },
+      {
+        "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/raw/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/README.md",
+        "status": 200,
+        "bytes_read": 17007,
+        "sha256": "ddc9232eabe1069da4318285204315f3fe2f0ab0409d563e5952c1c4f94c5841"
+      }
+    ],
+    "revision": "171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38",
+    "license": "cc-by-nc-4.0",
+    "gated": false,
+    "file_count": 744,
+    "listed_bytes": 782826083797,
+    "used_storage": 2039313716642,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2461
+      ],
+      [
+        "README.md",
+        17007
+      ],
+      [
+        "assets/figure1.png",
+        997138
+      ],
+      [
+        "assets/logo.png",
+        135345
+      ],
+      [
+        "combustion/channels.json",
+        1315
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00000-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00001-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00002-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00003-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00004-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00005-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00006-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00007-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00008-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00009-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00010-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00011-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00012-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00013-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00014-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00015-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00016-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00017-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00018-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00019-of-00030.arrow",
+        2098221120
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-4.0",
+      "- time-series-forecasting",
+      "[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-9cf?logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc/4.0/)",
+      "- **Multi-modal mismatch**: simulations include additional unmeasured modalities (e.g., pressure, species fields), enabling modality-masking and transfer strategies.",
+      "| Scenario | Real data (measured) | Numerical data (simulated) | Frames / trajectory | Spatial grid (full resolution) | Trajectories (real / numerical) |",
+      "| cylinder | velocity \\(u,v\\) | \\(u,v,p\\) | 3990 | 128×256 | 92 / 92 |",
+      "| combustion | OH* chemiluminescence intensity (1 channel) | intensity surrogate (1) + 15 simulated fields | 2001 | 128×128 | 30 / 30 |",
+      "The results in Table 1 were obtained using dataset v2.0.0. In v2.0.1, we corrected inconsistent unit conversions in a few trajectories in Cylinder, Controlled Cylinder, and Foil that had placed their values far outside the distribution of the remaining data. These corrections can substantially reduce errors, especially RMSE, so v2.0.1 results are n",
+      "RealPDEBench stores **complete trajectories** in HuggingFace Arrow format, with separate JSON index files for train/val/test splits. This enables dynamic `N_autoregressive` support at runtime.",
+      "- **Trajectory data**: `hf_dataset/{real,numerical}/` — Arrow files with complete time series",
+      "- **Index files**: `hf_dataset/{split}_index_{type}.json` — maps sample indices to `(sim_id, time_id)`",
+      "- **Normalization statistics**: `mean_std.pt` — per-channel mean/std used by `GaussianNormalizer` (see [Normalization statistics](#normalization-statistics-mean_stdpt))",
+      "> **Important clarification**: The number of `.arrow` shard files does **not** equal the number of trajectories. HuggingFace Arrow format packs multiple rows into one shard up to a size limit (~500 MB by default), but never splits a single row across shards. Real trajectories are smaller (fewer channels, ~130–260 MB each), so 2–4 trajectories are p",
+      "- `remain_params`: all other trajectories — **part** of each trajectory's time axis is used for training, the rest for validation/testing.",
+      "At evaluation time, `test_mode` can be set to `\"seen\"` (remain), `\"in_dist\"`, `\"out_dist\"`, `\"unseen\"` (in\\_dist + out\\_dist), or `\"all\"`.",
+      "channels.json                     # Field / channel schema for this scenario",
+      "mean_std.pt                       # Per-channel normalization statistics (see below)",
+      "train_index_real.json           # Index: [{\"sim_id\": \"xxx.h5\", \"time_id\": 0}, ...]",
+      "print(trajectories[0].keys())  # sim_id, u, v, vo, x, y, t, shape_t, shape_h, shape_w, ...",
+      "print(f\"Input shape: {input_tensor.shape}\")   # (20, H, W, 2)",
+      "print(f\"Output shape: {output_tensor.shape}\") # (200, H, W, 2) = 20 × 10",
+      "Each scenario root contains a `mean_std.pt` file with per-channel normalization statistics:",
+      "- Each element is a 1-D float32 tensor indexed by the **last (channel) axis** of the model inputs / targets.",
+      "- Input and target channel counts can differ: for `controlled_cylinder`, inputs carry two extra conditioning channels (Reynolds number and control frequency) after the field channels.",
+      "- `u`, `v` (bytes): float32 arrays of shape `(T_full, H, W)` — **complete time series**",
+      "- `x` (bytes): float32 array `(H, W)` — spatial x-coordinate grid *(time-invariant)*",
+      "- `y` (bytes): float32 array `(H, W)` — spatial y-coordinate grid *(time-invariant)*",
+      "- `t` (bytes): float32 array `(T_full,)` — time stamps",
+      "- `shape_t` (int): **complete trajectory length** (e.g., 3990, 2173)",
+      "- `shape_h`, `shape_w` (int): spatial dimensions",
+      "- **Field names** for each scenario are also documented machine-readably in [`{scenario}/channels.json`](#repository-layout) (with their Arrow keys and shapes).",
+      "> **Note on spatial grids:** `x` and `y` are identical across all time frames, so they are stored once as `(H, W)` instead of `(T, H, W)`. For methods that require per-frame coordinate grids (e.g., PINNs), broadcast at runtime: `x_grid = np.broadcast_to(x[np.newaxis, :, :], (T, H, W))`. This is a zero-copy view with no memory overhead.",
+      "- `observed` (bytes): float32 array `(T_full, H, W)` — **complete time series**",
+      "- `numerical_channels` (int): number of numerical channels (15)",
+      "- `x` (bytes): float32 array `(H, W)` — spatial x-coordinate grid *(time-invariant)*",
+      "- `y` (bytes): float32 array `(H, W)` — spatial y-coordinate grid *(time-invariant)*",
+      "- `t` (bytes): float32 array `(T_full,)` — time stamps",
+      "- `shape_t` (int): **complete trajectory length** (e.g., 2001)",
+      "- `shape_h`, `shape_w` (int): spatial dimensions",
+      "- **Channel order** of the 15 fields packed in `numerical` (along the last axis) is listed in [`combustion/channels.json`](combustion/channels.json) under `numerical.numerical_axis_names` (`index → name`).",
+      "{\"sim_id\": \"10031.h5\", \"time_id\": 0},",
+      "{\"sim_id\": \"10031.h5\", \"time_id\": 20},",
+      "{\"sim_id\": \"10031.h5\", \"time_id\": 40},",
+      "- **Total**: ~**783GB** across all scenarios (full resolution, all fields)",
+      "- **Largest shard file**: ~**2.1GB** (well below the Hub's recommended **<50GB per file**)"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/OpenTO/OpenTO": {
+    "url": "https://huggingface.co/datasets/OpenTO/OpenTO",
+    "checked_utc": "2026-11-29T07:08:04.675189+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/OpenTO/OpenTO?blobs=true",
+        "status": 200,
+        "bytes_read": 5591,
+        "sha256": "55260ed28c6c9b07a981974562f63a9a5f3834341e96d530faa5106f6d3172c2"
+      },
+      {
+        "url": "https://huggingface.co/datasets/OpenTO/OpenTO/raw/c553a645a10feb46d4906c899fd354c1f8f2db13/README.md",
+        "status": 200,
+        "bytes_read": 1455,
+        "sha256": "69138a11b99c1123087e1ae4285e4d7baa327ee368f278816221507fe8b5fe8d"
+      }
+    ],
+    "revision": "c553a645a10feb46d4906c899fd354c1f8f2db13",
+    "license": null,
+    "gated": false,
+    "file_count": 17,
+    "listed_bytes": 2221469697,
+    "used_storage": 2254654035,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2461
+      ],
+      [
+        "README.md",
+        1455
+      ],
+      [
+        "data/NITO-00000-of-00002.parquet",
+        97612902
+      ],
+      [
+        "data/NITO-00001-of-00002.parquet",
+        36733167
+      ],
+      [
+        "data/NITO_test-00000-of-00001.parquet",
+        2702272
+      ],
+      [
+        "data/labeled-00000-of-00005.parquet",
+        195691057
+      ],
+      [
+        "data/labeled-00001-of-00005.parquet",
+        195660185
+      ],
+      [
+        "data/labeled-00002-of-00005.parquet",
+        195897225
+      ],
+      [
+        "data/labeled-00003-of-00005.parquet",
+        195949422
+      ],
+      [
+        "data/labeled-00004-of-00005.parquet",
+        196294662
+      ],
+      [
+        "data/minimal_nl-00000-of-00001.parquet",
+        1392371
+      ],
+      [
+        "data/minimal_nl_test-00000-of-00001.parquet",
+        112313
+      ],
+      [
+        "data/pretraining-00000-of-00003.parquet",
+        365733580
+      ],
+      [
+        "data/pretraining-00001-of-00003.parquet",
+        364139865
+      ],
+      [
+        "data/pretraining-00002-of-00003.parquet",
+        359003870
+      ],
+      [
+        "data/test-00000-of-00001.parquet",
+        5073243
+      ],
+      [
+        "data/test_clean-00000-of-00001.parquet",
+        9469647
+      ]
+    ],
+    "field_notes": [
+      "shape:",
+      "shape:"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/camlab-ethz/CE-RP": {
+    "url": "https://huggingface.co/datasets/camlab-ethz/CE-RP",
+    "checked_utc": "2026-11-29T07:20:18.972066+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/camlab-ethz/CE-RP?blobs=true",
+        "status": 200,
+        "bytes_read": 4388,
+        "sha256": "96a2c99888ed7b2f09fd6614e85256c291d6b9ab804c597e9f919bede985e8a3"
+      },
+      {
+        "url": "https://huggingface.co/datasets/camlab-ethz/CE-RP/raw/8e41d262cf3e26d1f6a9fce0047d9c3e4d4aea4e/README.md",
+        "status": 200,
+        "bytes_read": 927,
+        "sha256": "9672e4c61ccb4f13356455a463937b7a4c913aee7ccd2f87fcb9ab248702da3f"
+      }
+    ],
+    "revision": "8e41d262cf3e26d1f6a9fce0047d9c3e4d4aea4e",
+    "license": "cc-by-nc-4.0",
+    "gated": false,
+    "file_count": 17,
+    "listed_bytes": 68828679961,
+    "used_storage": 68828673730,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2955
+      ],
+      [
+        "README.md",
+        927
+      ],
+      [
+        "assemble_data.py",
+        2349
+      ],
+      [
+        "data_0.nc",
+        4921250231
+      ],
+      [
+        "data_1.nc",
+        4921250231
+      ],
+      [
+        "data_10.nc",
+        4921250231
+      ],
+      [
+        "data_11.nc",
+        4921250231
+      ],
+      [
+        "data_12.nc",
+        4921250231
+      ],
+      [
+        "data_13.nc",
+        4852420727
+      ],
+      [
+        "data_2.nc",
+        4921250231
+      ],
+      [
+        "data_3.nc",
+        4921250231
+      ],
+      [
+        "data_4.nc",
+        4921250231
+      ],
+      [
+        "data_5.nc",
+        4921250231
+      ],
+      [
+        "data_6.nc",
+        4921250231
+      ],
+      [
+        "data_7.nc",
+        4921250231
+      ],
+      [
+        "data_8.nc",
+        4921250231
+      ],
+      [
+        "data_9.nc",
+        4921250231
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-4.0",
+      "- 21 (time steps)",
+      "- 5 (density, horizontal velocity, vertical velocity, pressure, energy)",
+      "It was simulated on the unit square up to T=1 and saved as uniformly spaced in space and time."
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/facebook/jepa-wms": {
+    "url": "https://huggingface.co/datasets/facebook/jepa-wms",
+    "checked_utc": "2026-11-29T07:20:18.972923+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/facebook/jepa-wms?blobs=true",
+        "status": 200,
+        "bytes_read": 42313,
+        "sha256": "ed06cfbd98a8bf2818418433573a32d9950885ac76cdfce2b1421e1197791b38"
+      },
+      {
+        "url": "https://huggingface.co/datasets/facebook/jepa-wms/raw/6116f042ae7ae4c8e3f1fd2f194f432615664182/README.md",
+        "status": 401,
+        "bytes_read": 127,
+        "sha256": "5fa11ce10dff9a75ef3339a1b4abdf210cbe0be35dedcb292b0c56a482e858f0"
+      }
+    ],
+    "revision": "6116f042ae7ae4c8e3f1fd2f194f432615664182",
+    "license": "cc-by-4.0",
+    "gated": "auto",
+    "file_count": 175,
+    "listed_bytes": 11077458958,
+    "used_storage": 11076851730,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2676
+      ],
+      [
+        ".gitignore",
+        168
+      ],
+      [
+        "README.md",
+        9314
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v0/run_0001/episode.h5",
+        189855385
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v0/run_0001/trajectory.hdf5",
+        61696
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v1/run_0001/episode.h5",
+        197012778
+      ],
+      [
+        "franka_custom/data/folding/foldjacketsleeve_v1/run_0001/trajectory.hdf5",
+        47616
+      ],
+      [
+        "franka_custom/data/pick/liftcup_v0/run_0001/episode.h5",
+        44216443
+      ],
+      [
+        "franka_custom/data/pick/liftcup_v0/run_0001/trajectory.hdf5",
+        19456
+      ],
+      [
+        "franka_custom/data/pick/pickandplaceredcube_v0/run_0001/episode.h5",
+        159690621
+      ],
+      [
+        "franka_custom/data/pick/pickandplaceredcube_v0/run_0001/trajectory.hdf5",
+        48384
+      ],
+      [
+        "franka_custom/data/pick/pickcube_v0/run_0001/episode.h5",
+        141033779
+      ],
+      [
+        "franka_custom/data/pick/pickcube_v0/run_0001/trajectory.hdf5",
+        39168
+      ],
+      [
+        "franka_custom/data/pick/pickpen_v0/run_0001/episode.h5",
+        142404547
+      ],
+      [
+        "franka_custom/data/pick/pickpen_v0/run_0001/trajectory.hdf5",
+        39168
+      ],
+      [
+        "franka_custom/data/pick/pickupcup_v0/run_0001/episode.h5",
+        71884815
+      ],
+      [
+        "franka_custom/data/pick/pickupcup_v0/run_0001/trajectory.hdf5",
+        27392
+      ],
+      [
+        "franka_custom/data/pick/reachcup_v0/run_0001/episode.h5",
+        74704284
+      ],
+      [
+        "franka_custom/data/pick/reachcup_v0/run_0001/trajectory.hdf5",
+        27648
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v0/run_0001/episode.h5",
+        99419635
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v0/run_0001/trajectory.hdf5",
+        33792
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v1/run_0001/episode.h5",
+        115353743
+      ],
+      [
+        "franka_custom/data/pick/reachliftcup_v1/run_0001/trajectory.hdf5",
+        33792
+      ],
+      [
+        "franka_custom/data/pick/v0/run_0001/episode.h5",
+        344981504
+      ],
+      [
+        "franka_custom/data/pick/v0/run_0001/trajectory.hdf5",
+        128512
+      ]
+    ],
+    "status": "incomplete",
+    "error": "401 Client Error: Unauthorized for url: https://huggingface.co/datasets/facebook/jepa-wms/raw/6116f042ae7ae4c8e3f1fd2f194f432615664182/README.md"
+  },
+  "https://huggingface.co/datasets/hpcforge/BubbleML_2": {
+    "url": "https://huggingface.co/datasets/hpcforge/BubbleML_2",
+    "checked_utc": "2026-11-29T07:17:09.521579+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/hpcforge/BubbleML_2?blobs=true",
+        "status": 200,
+        "bytes_read": 82585,
+        "sha256": "f1fd73dda11debfa60277941804242dcb1884af17c0315c1677593422b4ee443"
+      },
+      {
+        "url": "https://huggingface.co/datasets/hpcforge/BubbleML_2/raw/262b6556bba330187bae0dfbd6f04e0622c3c853/README.md",
+        "status": 200,
+        "bytes_read": 1807,
+        "sha256": "8bee6ae25618ba1616a701f3e70413e2587296a2a7871d82b51c7b15a79944da"
+      }
+    ],
+    "revision": "262b6556bba330187bae0dfbd6f04e0622c3c853",
+    "license": "cc-by-nc-sa-4.0",
+    "gated": false,
+    "file_count": 341,
+    "listed_bytes": 2551435601190,
+    "used_storage": 2585006801654,
+    "files_sample": [
+      [
+        ".gitattributes",
+        17072
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-13.25pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-13.25pct-chf.json",
+        5445
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-22.75pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-22.75pct-chf.json",
+        7831
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-33.74pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-33.74pct-chf.json",
+        10719
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-77.01pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-77.01pct-chf.json",
+        21758
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-86.97pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-86.97pct-chf.json",
+        24304
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-13.25pct-chf.hdf5",
+        7385934832
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-13.25pct-chf.json",
+        5445
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-22.75pct-chf.hdf5",
+        7385934832
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-22.75pct-chf.json",
+        7831
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-77.01pct-chf.hdf5",
+        7385934832
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-77.01pct-chf.json",
+        21758
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.5.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.6.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.7.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.8.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.9.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-2.0.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-2.1.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-2.2.hdf5",
+        4305110912
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-sa-4.0",
+      "**BubbleML_2** is a high-fidelity dataset of boiling simulations in 2D for three fluids (FC-72, Liquid N2 and R515B). It provides paired time-series fields stored in HDF5 (.hdf5) files together with metadata (.json) and explicit train/test splits.",
+      "They are chosen for each individual forecasting task in our paper, viz. Single Bubble, Saturated Pool Boiling, Subcooled Pool Boiling, Flow Boiling- Varying Inlet Velocity and",
+      "Each example in ds_train / ds_test has the following fields:",
+      "NumPy array of shape (time_window=5, fields=4, HEIGHT, WIDTH)",
+      "NumPy array of shape (time_window=5, fields=4, HEIGHT, WIDTH)",
+      "Non-dimensionalized Thermal Conductivity, Stefan Number, Prandtl Number, Nucleation wait time and the Heater temperature.",
+      "[inv_reynolds, cpgas, mugas, rhogas, thcogas, stefan, prandtl, heater.nucWaitTime, heater.wallTemp]"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/nicklashansen/tdmpc2": {
+    "url": "https://huggingface.co/datasets/nicklashansen/tdmpc2",
+    "checked_utc": "2026-11-29T07:20:18.973959+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/nicklashansen/tdmpc2?blobs=true",
+        "status": 200,
+        "bytes_read": 6588,
+        "sha256": "46a4acbdc055d19ebf5936956f86d757737e12d9e3480a0d07f3dc3691348324"
+      },
+      {
+        "url": "https://huggingface.co/datasets/nicklashansen/tdmpc2/raw/d0364e9b4451761012e548b4269b7c6c02234c49/README.md",
+        "status": 200,
+        "bytes_read": 2323,
+        "sha256": "8cacfd351a795dc468b94324f09498ea6eacd92c32b89da98e5999b953385ab2"
+      }
+    ],
+    "revision": "d0364e9b4451761012e548b4269b7c6c02234c49",
+    "license": "mit",
+    "gated": false,
+    "file_count": 26,
+    "listed_bytes": 147732977466,
+    "used_storage": 147732972836,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2307
+      ],
+      [
+        "README.md",
+        2323
+      ],
+      [
+        "mt30/chunk_0.pt",
+        12825602332
+      ],
+      [
+        "mt30/chunk_1.pt",
+        12825602332
+      ],
+      [
+        "mt30/chunk_2.pt",
+        12825602332
+      ],
+      [
+        "mt30/chunk_3.pt",
+        5771522332
+      ],
+      [
+        "mt80/chunk_0.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_1.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_10.pt",
+        3797602264
+      ],
+      [
+        "mt80/chunk_11.pt",
+        15949922340
+      ],
+      [
+        "mt80/chunk_12.pt",
+        18988002340
+      ],
+      [
+        "mt80/chunk_13.pt",
+        6835682340
+      ],
+      [
+        "mt80/chunk_14.pt",
+        3797602264
+      ],
+      [
+        "mt80/chunk_15.pt",
+        3797602264
+      ],
+      [
+        "mt80/chunk_16.pt",
+        3797602264
+      ],
+      [
+        "mt80/chunk_17.pt",
+        3797602264
+      ],
+      [
+        "mt80/chunk_18.pt",
+        3797602264
+      ],
+      [
+        "mt80/chunk_19.pt",
+        949402264
+      ],
+      [
+        "mt80/chunk_2.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_3.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_4.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_5.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_6.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_7.pt",
+        3797602064
+      ],
+      [
+        "mt80/chunk_8.pt",
+        3797602064
+      ]
+    ],
+    "field_notes": [
+      "license: mit",
+      "- **License:** MIT",
+      "| MT80 | 12 | 39 | 6 | 2.69M | 545M | 34 GB |",
+      "| MT30 | 11 | 24 | 6 | 690k | 345M | 20 GB |"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned": {
+    "url": "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned",
+    "checked_utc": "2026-11-29T07:09:21.648488+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/pdearena/NavierStokes-2D-conditoned?blobs=true",
+        "status": 200,
+        "bytes_read": 35343,
+        "sha256": "d58836eb11f082bcb72fd64d55c1d11b78206b0ace3a48a229e13bde60893d47"
+      },
+      {
+        "url": "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned/raw/777ab1693937a050f4e22c271c4c4797b24952ab/README.md",
+        "status": 200,
+        "bytes_read": 20,
+        "sha256": "5c1b3fd193f37b9dcdd947a12e566189f1c9d2664f4e5e95548e6a4b9fc7adab"
+      }
+    ],
+    "revision": "777ab1693937a050f4e22c271c4c4797b24952ab",
+    "license": "mit",
+    "gated": false,
+    "file_count": 177,
+    "listed_bytes": 81748626047,
+    "used_storage": 191686383840,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2307
+      ],
+      [
+        "NavierStokes2D_test_144507_0.41515.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_198210_0.28116.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_239034_0.41192.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_296623_0.36405.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_337593_0.21189.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_391655_0.39347.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_392220_0.21019.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_415574_0.34337.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_431952_0.28230.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_452445_0.28940.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_471851_0.25628.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_541088_0.27776.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_600990_0.24994.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_61949_0.39758.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_646244_0.29433.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_795328_0.26651.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_806639_0.23428.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_891793_0.28931.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_test_950847_0.37016.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.23271_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.28755_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.30793_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_144307_0.48881_32.h5",
+        704729352
+      ],
+      [
+        "NavierStokes2D_train_198010_0.20486_32.h5",
+        704729352
+      ]
+    ],
+    "field_notes": [
+      "license: mit"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/pdebench/Burgers": {
+    "url": "https://huggingface.co/datasets/pdebench/Burgers",
+    "checked_utc": "2026-11-29T07:09:21.670698+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/pdebench/Burgers?blobs=true",
+        "status": 200,
+        "bytes_read": 3385,
+        "sha256": "ede4f8c3120ecc2d9cff0aff306b85496ae6458dabad031c8ffc4e560fd97485"
+      },
+      {
+        "url": "https://huggingface.co/datasets/pdebench/Burgers/raw/97bf5bb5315b9a083b4f9fc03e5c84d35286d52c/README.md",
+        "status": 200,
+        "bytes_read": 27,
+        "sha256": "835f3f7d88a86e05a882c6a6b6333da6ab874776385f85473798769d767c2fca"
+      }
+    ],
+    "revision": "97bf5bb5315b9a083b4f9fc03e5c84d35286d52c",
+    "license": "cc-by-4.0",
+    "gated": false,
+    "file_count": 14,
+    "listed_bytes": 98795622843,
+    "used_storage": 98795619744,
+    "files_sample": [
+      [
+        ".gitattributes",
+        3072
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.001.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.002.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.004.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.01.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.02.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.04.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.1.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.2.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu0.4.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu1.0.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu2.0.hdf5",
+        8232968312
+      ],
+      [
+        "1D_Burgers_Sols_Nu4.0.hdf5",
+        8232968312
+      ],
+      [
+        "README.md",
+        27
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-4.0"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion": {
+    "url": "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion",
+    "checked_utc": "2026-11-29T07:08:04.835111+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/polymathic-ai/gray_scott_reaction_diffusion?blobs=true",
+        "status": 200,
+        "bytes_read": 7536,
+        "sha256": "d13fb1d88d714aca068eb31f0e2fe59b54f6e59dab73128e5a9868cbbae4ee28"
+      },
+      {
+        "url": "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion/raw/913ef5679d5c4b4ccd6fcd52c055509dfbf190f9/README.md",
+        "status": 200,
+        "bytes_read": 9070,
+        "sha256": "80c8bd2a6b16d1be59d28bb836d21c36b37419d4426225d463decdfc7f680c96"
+      }
+    ],
+    "revision": "913ef5679d5c4b4ccd6fcd52c055509dfbf190f9",
+    "license": "cc-by-4.0",
+    "gated": false,
+    "file_count": 27,
+    "listed_bytes": 157992254338,
+    "used_storage": 157991933482,
+    "files_sample": [
+      [
+        ".gitattributes",
+        4339
+      ],
+      [
+        "README.md",
+        9070
+      ],
+      [
+        "data/stats.yaml",
+        109
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_bubbles_F_0.098_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_gliders_F_0.014_k_0.054.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_maze_F_0.029_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_spirals_F_0.018_k_0.051.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_spots_F_0.03_k_0.062.hdf5",
+        2650800128
+      ],
+      [
+        "data/test/gray_scott_reaction_diffusion_worms_F_0.058_k_0.065.hdf5",
+        2650800128
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_bubbles_F_0.098_k_0.057.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_gliders_F_0.014_k_0.054.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_maze_F_0.029_k_0.057.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_spirals_F_0.018_k_0.051.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_spots_F_0.03_k_0.062.hdf5",
+        21021851648
+      ],
+      [
+        "data/train/gray_scott_reaction_diffusion_worms_F_0.058_k_0.065.hdf5",
+        21021851648
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_bubbles_F_0.098_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_gliders_F_0.014_k_0.054.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_maze_F_0.029_k_0.057.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_spirals_F_0.018_k_0.051.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_spots_F_0.03_k_0.062.hdf5",
+        2650800128
+      ],
+      [
+        "data/valid/gray_scott_reaction_diffusion_worms_F_0.058_k_0.065.hdf5",
+        2650800128
+      ],
+      [
+        "full_stats.yaml",
+        355
+      ],
+      [
+        "gif/concentration_A_normalized.gif",
+        24824142
+      ],
+      [
+        "gif/concentration_A_unormalized.gif",
+        26397916
+      ],
+      [
+        "gray_scott_reaction_diffusion.yaml",
+        424
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-4.0",
+      "- time-series-forecasting",
+      "- multivariate-time-series-forecasting",
+      "**Longer description of the data:** The Gray-Scott equations are a set of coupled reaction-diffusion equations describing two chemical species, \\\\(A\\\\) and \\\\(B\\\\), whose concentrations vary in space and time. The two parameters \\\\(f\\\\) and \\\\(k\\\\) control the “feed” and “kill” rates in the reaction. A zoo of qualitatively different static and dyna",
+      "**Code or software used to generate the data**: [Github repository](https://github.com/danfortunato/spectral-gray-scott) (MATLAB R2023a, using the stiff PDE integrator implemented in Chebfun. The Fourier spectral method is used in space (with nonlinear terms evaluated pseudospectrally), and the exponential time-differencing fourth-order Runge-Kutta",
+      "Table: VRMSE metrics on test sets (lower is better). Best results are shown in bold. VRMSE is scaled such that predicting the mean value of the target field results in a score of 1.",
+      "**Dimension of discretized data:** 1001 time-steps of 128 \\\\(\\times\\\\) 128 images.",
+      "**Fields available in the data:** The concentration of two chemical species \\\\(A\\\\) and \\\\(B\\\\).",
+      "**Estimated size of the ensemble of all simulations:** 153.8 GB.",
+      "**Simulation time-step:** 1 second.",
+      "**Total time range ( \\\\(t_{min}\\\\) to \\\\(t_{max}\\\\)):** \\\\(t_{min} =0\\\\), \\\\(t_{max} = 10,000\\\\).",
+      "**Spatial domain size ( \\\\(L_x\\\\), \\\\(L_y\\\\)):** \\\\([-1,1]\\times[-1,1]\\\\).",
+      "**Approximate time to generate the data:** 5.5 hours per set of parameters, 33 hours total.",
+      "**How to evaluate a new simulator operating in this space:** It would be impressive if a simulator—trained only on some of the patterns produced by a subset of the \\\\((f, k)\\\\) parameter space—could perform well on an unseen set of parameter values \\\\((f, k)\\\\) that produce fundamentally different patterns. Stability for steady-state patterns over ",
+      "**Warning:** Due to the nature of the problem and the possibility to reach an equilibrium for certain values of the kill and feed parameters, a constant stationary behavior can be reached. Here are the trajectories for which a stationary behavior was identified for specy \\\\(A\\\\) as well as the corresponding time at which it was reached:",
+      "- Trajectory 7, time = 123",
+      "- Trajectory 8, time = 125",
+      "- Trajectory 10, time = 123",
+      "- Trajectory 11, time = 125",
+      "- Trajectory 12, time = 121",
+      "- Trajectory 14, time = 121",
+      "- Trajectory 15, time = 129",
+      "- Trajectory 16, time = 124",
+      "- Trajectory 17, time = 122",
+      "- Trajectory 18, time = 121",
+      "- Trajectory 19, time = 155",
+      "- Trajectory 14, time = 109",
+      "- Trajectory 81, time = 126",
+      "- Trajectory 82, time = 126",
+      "- Trajectory 83, time = 123",
+      "- Trajectory 85, time = 123",
+      "- Trajectory 86, time = 124",
+      "- Trajectory 87, time = 127",
+      "- Trajectory 88, time = 121",
+      "- Trajectory 90, time = 123",
+      "- Trajectory 91, time = 121",
+      "- Trajectory 92, time = 126",
+      "- Trajectory 93, time = 121",
+      "- Trajectory 94, time = 126",
+      "- Trajectory 95, time = 125",
+      "- Trajectory 96, time = 123",
+      "- Trajectory 97, time = 126",
+      "- Trajectory 98, time = 121",
+      "- Trajectory 99, time = 125",
+      "- Trajectory 100, time = 126"
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard": {
+    "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard",
+    "checked_utc": "2026-11-29T07:08:05.827005+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/polymathic-ai/rayleigh_benard?blobs=true",
+        "status": 200,
+        "bytes_read": 30094,
+        "sha256": "f615d5ac1cb310e1ef58f0e0a7a78096b23b7554fc9bbadef75f6bfdf414e7e1"
+      },
+      {
+        "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/raw/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/README.md",
+        "status": 200,
+        "bytes_read": 6352,
+        "sha256": "e3982558406506f69c6d03b57672289e08c4d28f9c5b23026b231766729f03ce"
+      }
+    ],
+    "revision": "10e143ebedae8a9b1c699b95d5b1eb8feaae09b5",
+    "license": "cc-by-4.0",
+    "gated": false,
+    "file_count": 113,
+    "listed_bytes": 369955301199,
+    "used_storage": 369954897966,
+    "files_sample": [
+      [
+        ".gitattributes",
+        12110
+      ],
+      [
+        "README.md",
+        6352
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_10.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_1e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_2.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_2e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_5.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_5e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_10.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_1e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_2.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_2e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_5.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_5e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_10.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_1e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_2.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_2e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_5.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_5e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e8_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e8_Prandtl_10.hdf5",
+        1082130432
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-4.0",
+      "- time-series-forecasting",
+      "- multivariate-time-series-forecasting",
+      "While we solve equations in the frequency domain, the original time-domain problem is",
+      "where \\\\(\\Delta = \\nabla \\cdot \\nabla\\\\) is the spatial Laplacian, \\\\(b\\\\) is the buoyancy, \\\\(u = (u_x,u_y)\\\\) the (horizontal and vertical) velocity, and \\\\(p\\\\) is the pressure, \\\\(\\vec{e}_z\\\\) is the unit vector in the vertical direction, with the additional constraints \\\\(\\int p = 0\\\\) (pressure gauge).",
+      "Table: VRMSE metrics on test sets (lower is better). Best results are shown in bold. VRMSE is scaled such that predicting the mean value of the target field results in a score of 1.",
+      "**Dimension of discretized data:** 200 timesteps of",
+      "512 \\\\(\\times\\\\) 128 images.",
+      "**Fields are available in the data:** buoyancy (scalar field), pressure (scalar field), velocity (vector field).",
+      "**Number of simulations:** 1750 (35 PDE parameters \\\\(\\times\\\\) 50 initial conditions).",
+      "**Size of the ensemble of all simulations:** 358.4 GB.",
+      "**Initial conditions:** the buoyancy is composed of a dumped noise added to a linear background  \\\\(b(t=0) = (Lz-z)\\times\\delta b_0 + z(Lz-z) \\times\\epsilon\\\\) where \\\\(\\epsilon\\\\) is a Gaussian white noise of scale \\\\(10^{-3}\\\\).",
+      "The other fields \\\\(u\\\\) and \\\\(p\\\\) are initialized to \\\\(0\\\\).",
+      "**Simulation time-step:** 0.25.",
+      "**Total time range (\\\\(t_{min}\\\\) to \\\\(t_{max}\\\\)):** \\\\(t_{min} = 0\\\\), \\\\(t_{max} = 50\\\\).",
+      "**Approximate time to generate the data: per input parameter** from \\\\(\\sim6\\,000s\\\\) to \\\\(\\sim 50\\,000s\\\\) (high Rayleigh numbers take longer), total: \\\\(\\sim 60\\\\) hours."
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/hzk17/DPOT": {
+    "url": "https://huggingface.co/hzk17/DPOT",
+    "checked_utc": "2026-11-29T07:17:09.876782+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/hzk17/DPOT?blobs=true",
+        "status": 200,
+        "bytes_read": 1953,
+        "sha256": "17d3319e6ac6523045b22c9804a2dafd83207d7f7fb6cd49098764fa846187ea"
+      },
+      {
+        "url": "https://huggingface.co/hzk17/DPOT/raw/2adec1cf9a55942f1456aa7463cd7ade908398d0/README.md",
+        "status": 200,
+        "bytes_read": 2860,
+        "sha256": "c6b1f2c4aa716d10be2505c8d4682159ba8cadc1208adba1420154cb3ef3b018"
+      }
+    ],
+    "revision": "2adec1cf9a55942f1456aa7463cd7ade908398d0",
+    "license": "apache-2.0",
+    "gated": false,
+    "file_count": 9,
+    "listed_bytes": 20408723688,
+    "used_storage": 20407622599,
+    "files_sample": [
+      [
+        ".gitattributes",
+        1519
+      ],
+      [
+        "README.md",
+        2860
+      ],
+      [
+        "model_H.pth",
+        12373296424
+      ],
+      [
+        "model_L.pth",
+        6108498199
+      ],
+      [
+        "model_M.pth",
+        1465654063
+      ],
+      [
+        "model_S.pth",
+        369697951
+      ],
+      [
+        "model_Ti.pth",
+        90475962
+      ],
+      [
+        "resources/dpot.jpg",
+        322637
+      ],
+      [
+        "resources/dpot_result.jpg",
+        774073
+      ]
+    ],
+    "field_notes": [
+      "license: apache-2.0",
+      "model = DPOTNet(img_size=128, patch_size=8, mixing_type='afno', in_channels=4, in_timesteps=10, out_timesteps=1, out_channels=4, normalize=False, embed_dim=512, modes=32, depth=4, n_blocks=4, mlp_ratio=1, out_layer_dim=32, n_cls=12)",
+      "All datasets are stored using hdf5 format, containing  `data`  field. Some datasets are stored with individual hdf5 files, others are stored within a single hdf5 file."
+    ],
+    "status": "metadata_read"
+  },
+  "https://huggingface.co/polymathic-ai/walrus": {
+    "url": "https://huggingface.co/polymathic-ai/walrus",
+    "checked_utc": "2026-11-29T07:08:06.061031+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/polymathic-ai/walrus?blobs=true",
+        "status": 200,
+        "bytes_read": 2696,
+        "sha256": "bc8748183bfcdece5e68e391d9c8d3466c503a0eb6a063ac06a21a3e8952bf30"
+      },
+      {
+        "url": "https://huggingface.co/polymathic-ai/walrus/raw/f8fd578e7d8a15d2e510d32d5952b9eddc37548c/README.md",
+        "status": 200,
+        "bytes_read": 5605,
+        "sha256": "9e1c487094d80417c029839ba0a5c8a1d9297e3aceb8e809451a5fc9ad563781"
+      }
+    ],
+    "revision": "f8fd578e7d8a15d2e510d32d5952b9eddc37548c",
+    "license": "mit",
+    "gated": false,
+    "file_count": 5,
+    "listed_bytes": 10289970907,
+    "used_storage": 10289957174,
+    "files_sample": [
+      [
+        ".gitattributes",
+        91
+      ],
+      [
+        "README.md",
+        5605
+      ],
+      [
+        "extended_config.yaml",
+        8037
+      ],
+      [
+        "walrus.pt",
+        5145064530
+      ],
+      [
+        "walrus.safetensors",
+        5144892644
+      ]
+    ],
+    "field_notes": [
+      "license: mit",
+      "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)",
+      "Walrus is a **1.3B-parameter space–time Transformer** trained autoregressively to predict the temporal evolution of physical fields. Walrus is trained to model the evolution of physical systems in space and time. A simulation snapshot at time t is written as u(t).",
+      "- Token count automatically balanced across resolutions",
+      "- Vector/tensor fields rotated with correct physical transformations",
+      "- **Asymmetric normalization:** Walrus normalizes inputs by RMS over space-time and de-normalizes the predicted Δu using the RMS of Δ.",
+      "- **Loss**: Per-field normalized L1 loss",
+      "- **Time-striding**: Random stride (1–5) per training example",
+      "- **Dimensional unification**: 2D fields embedded as thin 3D volumes",
+      "More finetuning checkpoints will continue to be added to HF over time."
+    ],
+    "status": "metadata_read"
+  },
+  "https://lagrangebench.readthedocs.io/en/latest/pages/data.html": {
+    "url": "https://lagrangebench.readthedocs.io/en/latest/pages/data.html",
+    "checked_utc": "2026-11-29T07:09:21.793424+00:00",
+    "downloads": [
+      {
+        "url": "https://lagrangebench.readthedocs.io/en/latest/pages/data.html",
+        "status": 200,
+        "bytes_read": 68790,
+        "sha256": "cbc719878137ed9d0c14514ee87861b293c9d3ef7f7a0c4abcf39636924b8f3a"
+      }
+    ],
+    "title": "Data — LagrangeBench  documentation",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://neuraloperator.github.io/stable/modules/generated/neuralop.models.UQNO.html": {
+    "url": "https://neuraloperator.github.io/stable/modules/generated/neuralop.models.UQNO.html",
+    "checked_utc": "2026-11-29T07:08:06.105581+00:00",
+    "downloads": [
+      {
+        "url": "https://neuraloperator.github.io/stable/modules/generated/neuralop.models.UQNO.html",
+        "status": 200,
+        "bytes_read": 14875,
+        "sha256": "31f6e398c1260f4661b142c00dada15852ba67823d67c8557b64461e211cd498"
+      }
+    ],
+    "title": "neuralop.models.UQNO — neuraloperator 2.0.0 documentation",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://papers.neurips.cc/paper_files/paper/2023/hash/d529b943af3dba734f8a7d49efcb6d09-Abstract-Conference.html": {
+    "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/d529b943af3dba734f8a7d49efcb6d09-Abstract-Conference.html",
+    "checked_utc": "2026-11-29T07:08:06.592162+00:00",
+    "downloads": [
+      {
+        "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/d529b943af3dba734f8a7d49efcb6d09-Abstract-Conference.html",
+        "status": 200,
+        "bytes_read": 10134,
+        "sha256": "ab046b6cb368fab57c0240ee5752d2b883ba4608f41ef59bc79d8570d0df9e70"
+      }
+    ],
+    "title": "PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://papers.neurips.cc/paper_files/paper/2025/hash/18d2e6c115da385ff6a7ac53655ae95e-Abstract-Datasets_and_Benchmarks_Track.html": {
+    "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/18d2e6c115da385ff6a7ac53655ae95e-Abstract-Datasets_and_Benchmarks_Track.html",
+    "checked_utc": "2026-11-29T07:09:21.818146+00:00",
+    "downloads": [
+      {
+        "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/18d2e6c115da385ff6a7ac53655ae95e-Abstract-Datasets_and_Benchmarks_Track.html",
+        "status": 200,
+        "bytes_read": 9923,
+        "sha256": "e80c1a11bbdf82abc63a09a3d6dbca40ff52a04ae46ea03da48c864df81be27e"
+      }
+    ],
+    "title": "Bubbleformer: Forecasting Boiling with Transformers",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://papers.nips.cc/paper_files/paper/2023/hash/74fc5575632191d96881d8015f79dde3-Abstract-Conference.html": {
+    "url": "https://papers.nips.cc/paper_files/paper/2023/hash/74fc5575632191d96881d8015f79dde3-Abstract-Conference.html",
+    "checked_utc": "2026-11-29T07:08:06.835804+00:00",
+    "downloads": [
+      {
+        "url": "https://papers.nips.cc/paper_files/paper/2023/hash/74fc5575632191d96881d8015f79dde3-Abstract-Conference.html",
+        "status": 200,
+        "bytes_read": 9981,
+        "sha256": "05f8e607c0bfea375345f1f0945c0dc7a38a62bcb4ae8e9f2e8220824db463cc"
+      }
+    ],
+    "title": "Uncertainty Quantification via Neural Posterior Principal Components",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://physion-benchmark.github.io/": {
+    "url": "https://physion-benchmark.github.io/",
+    "checked_utc": "2026-11-29T07:08:06.967662+00:00",
+    "downloads": [
+      {
+        "url": "https://physion-benchmark.github.io/",
+        "status": 200,
+        "bytes_read": 16776,
+        "sha256": "c7cafca6b3081c9bc706de0d5e41703903d839a25fc3ade4435280d3b03a46a7"
+      }
+    ],
+    "title": "Physion: Evaluating Physical Prediction from Vision in Humans and Machines | physion-benchmark.github.io",
+    "metadata_description": "Daniel M. Bear, Elias Wang, Damian Mrowca, Felix Binder, Hsiao-Yu Fish Tung, R.T. Pramod, Cameron Holdaway, Sirui Tao, Kevin Smith, Fan-Yun Sun, Li Fei-Fei, Nancy Kanwisher, Joshua B. Tenenbaum, Daniel L.K. Yamins, and Judith Fan",
+    "status": "metadata_read"
+  },
+  "https://polymathic-ai.org/the_well/": {
+    "url": "https://polymathic-ai.org/the_well/",
+    "checked_utc": "2026-11-29T07:08:07.097375+00:00",
+    "downloads": [
+      {
+        "url": "https://polymathic-ai.org/the_well/",
+        "status": 200,
+        "bytes_read": 50442,
+        "sha256": "cc07b8ba292a0c20b5748ecf743189570c183ad549167909ba103dcfceba0ac4"
+      }
+    ],
+    "title": "The Well",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://proceedings.mlr.press/v139/foster21a.html": {
+    "url": "https://proceedings.mlr.press/v139/foster21a.html",
+    "checked_utc": "2026-11-29T07:08:07.147511+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v139/foster21a.html",
+        "status": 200,
+        "bytes_read": 15604,
+        "sha256": "85f10b7d3f577678030803826797c14fda729d9a6cd043528a69deb1a89cc845"
+      }
+    ],
+    "title": "Deep Adaptive Design: Amortizing Sequential Bayesian Experimental Design",
+    "metadata_description": "Deep Adaptive Design: Amortizing Sequential Bayesian Experimental DesignAdam Foster, Desi R Ivanova, Ilyas Malik, Tom RainforthWe introduce De...",
+    "status": "metadata_read"
+  },
+  "https://proceedings.mlr.press/v162/kirchmeyer22a.html": {
+    "url": "https://proceedings.mlr.press/v162/kirchmeyer22a.html",
+    "checked_utc": "2026-11-29T07:08:07.223102+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v162/kirchmeyer22a.html",
+        "status": 200,
+        "bytes_read": 15904,
+        "sha256": "6331a080a67453b41eaeeba4341c1506c401102026759ab097478459625b3b55"
+      }
+    ],
+    "title": "Generalizing to New Physical Systems via Context-Informed Dynamics Model",
+    "metadata_description": "Generalizing to New Physical Systems via Context-Informed Dynamics ModelMatthieu Kirchmeyer, Yuan Yin, Jeremie Dona, Nicolas Baskiotis, A...",
+    "status": "metadata_read"
+  },
+  "https://proceedings.mlr.press/v267/hu25t.html": {
+    "url": "https://proceedings.mlr.press/v267/hu25t.html",
+    "checked_utc": "2026-11-29T07:08:07.924792+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v267/hu25t.html",
+        "status": 200,
+        "bytes_read": 17908,
+        "sha256": "b3863dc42f2bd2cc0650fe6cb21effa26dcd1407c1fd0734a0b0a6b00c677033"
+      }
+    ],
+    "title": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+    "metadata_description": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE ControlPeiyan Hu, Xiaowei Qian, Wenhao Deng, Rui Wang, Haod...",
+    "status": "metadata_read"
+  },
+  "https://proceedings.mlr.press/v267/meng25c.html": {
+    "url": "https://proceedings.mlr.press/v267/meng25c.html",
+    "checked_utc": "2026-11-29T07:08:08.059773+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v267/meng25c.html",
+        "status": 200,
+        "bytes_read": 18476,
+        "sha256": "c97d31045646328fcefd4ef484ae53afa8a957e0d6c93faa7df005d9c3a54626"
+      }
+    ],
+    "title": "Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation",
+    "metadata_description": "Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video GenerationFanqing Meng, Jiaqi Liao, Xinyu Tan, Quanfeng Lu,&n...",
+    "status": "metadata_read"
+  },
+  "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a1b224b153e55c40a6359f9c9fb9d8c-Abstract-Conference.html": {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a1b224b153e55c40a6359f9c9fb9d8c-Abstract-Conference.html",
+    "checked_utc": "2026-11-29T07:08:08.152250+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a1b224b153e55c40a6359f9c9fb9d8c-Abstract-Conference.html",
+        "status": 200,
+        "bytes_read": 9759,
+        "sha256": "2d34ea9abafdbe5e13bc878877e128de36e730112e1e5c7c032a8cf976615405"
+      }
+    ],
+    "title": "A Plug-and-Play Query Synthesis Active Learning Framework for Neural PDE Solvers",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://realpdebench.github.io/datasets/": {
+    "url": "https://realpdebench.github.io/datasets/",
+    "checked_utc": "2026-11-29T07:08:08.221489+00:00",
+    "downloads": [
+      {
+        "url": "https://realpdebench.github.io/datasets/",
+        "status": 200,
+        "bytes_read": 75122,
+        "sha256": "db5b592a331cc332b66a0b90a17eeb7006f6b5ad9edccf2de1193b6d587eb19e"
+      }
+    ],
+    "title": "Datasets Overview - RealPDEBench",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://waymo.com/open/": {
+    "url": "https://waymo.com/open/",
+    "checked_utc": "2026-11-29T07:08:08.246004+00:00",
+    "downloads": [
+      {
+        "url": "https://waymo.com/open/",
+        "status": 200,
+        "bytes_read": 76384,
+        "sha256": "6e8c54ba6ae7a40b1324e31d2a2cdfae06ca043f33ee337af483c6a30c6a7e16"
+      }
+    ],
+    "title": "About – Waymo Open Dataset",
+    "metadata_description": "About Waymo Open Dataset",
+    "status": "metadata_read"
+  },
+  "https://waymo.com/open/data/motion/": {
+    "url": "https://waymo.com/open/data/motion/",
+    "checked_utc": "2026-11-29T07:09:22.861435+00:00",
+    "downloads": [
+      {
+        "url": "https://waymo.com/open/data/motion/",
+        "status": 200,
+        "bytes_read": 898198,
+        "sha256": "4f9b40ced6a8e1cb99d2edb4dbcfe40c2b7aa7a4f2830f5a36524e845391843b"
+      }
+    ],
+    "title": "Sign in - Google Accounts",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://waymo.com/research/occupancy-flow-fields-for-motion-forecasting-in-autonomous-driving/": {
+    "url": "https://waymo.com/research/occupancy-flow-fields-for-motion-forecasting-in-autonomous-driving/",
+    "checked_utc": "2026-11-29T07:08:08.267514+00:00",
+    "downloads": [
+      {
+        "url": "https://waymo.com/research/occupancy-flow-fields-for-motion-forecasting-in-autonomous-driving/",
+        "status": 200,
+        "bytes_read": 110170,
+        "sha256": "81142d11aeb316fb6a69cc9d1af463b5925954c41f2e7dedb41525b4c2a9c0ff"
+      }
+    ],
+    "title": "Occupancy Flow Fields for Motion Forecasting in Autonomous Driving",
+    "metadata_description": "We propose Occupancy Flow Fields, a new representation for motion forecasting of multiple agents, an important task in autonomous driving. Our representation is a spatio-temporal grid with each grid cell containing both the probability of the cell being occupied by any agent, and a two-dimensional flow vector representing the direction and magnitude of the motion in that cell. Our method successfully mitigates shortcomings of the two most commonly-used representations for motion forecasting: trajectory sets and occupancy grids. Although occupancy grids efficiently represent the probabilistic l",
+    "status": "metadata_read"
+  },
+  "https://www.argoverse.org/av2.html": {
+    "url": "https://www.argoverse.org/av2.html",
+    "checked_utc": "2026-11-29T07:08:08.272448+00:00",
+    "downloads": [
+      {
+        "url": "https://www.argoverse.org/av2.html",
+        "status": 200,
+        "bytes_read": 42396,
+        "sha256": "7c0d10084ee14174314d2692df16899a13b331a65fa716eebc93d5f2d865d21d"
+      }
+    ],
+    "title": "Argoverse 2",
+    "metadata_description": "Public datasets supported by highly detailed maps to test, experiment, and teach self-driving vehicles how to understand the world around them.",
+    "status": "metadata_read"
+  },
+  "https://www.research-collection.ethz.ch/handle/20.500.11850/746797": {
+    "url": "https://www.research-collection.ethz.ch/handle/20.500.11850/746797",
+    "checked_utc": "2026-11-29T07:20:20.319405+00:00",
+    "downloads": [
+      {
+        "url": "https://www.research-collection.ethz.ch/handle/20.500.11850/746797",
+        "status": 429,
+        "bytes_read": 1560,
+        "sha256": "fb4a51d9adadc0df799f7964600b78e6a42f641be7836565ff7cd8dd870eca60"
+      }
+    ],
+    "status": "incomplete",
+    "error": "429 Client Error: Too Many Requests for url: https://www.research-collection.ethz.ch/handle/20.500.11850/746797"
+  },
+  "https://www.research-collection.ethz.ch/items/a6cadc6b-a3a6-48f9-b223-88d414524923": {
+    "url": "https://www.research-collection.ethz.ch/items/a6cadc6b-a3a6-48f9-b223-88d414524923",
+    "checked_utc": "2026-11-29T07:20:20.321455+00:00",
+    "downloads": [
+      {
+        "url": "https://www.research-collection.ethz.ch/items/a6cadc6b-a3a6-48f9-b223-88d414524923",
+        "status": 429,
+        "bytes_read": 1560,
+        "sha256": "fb4a51d9adadc0df799f7964600b78e6a42f641be7836565ff7cd8dd870eca60"
+      }
+    ],
+    "status": "incomplete",
+    "error": "429 Client Error: Too Many Requests for url: https://www.research-collection.ethz.ch/items/a6cadc6b-a3a6-48f9-b223-88d414524923"
+  },
+  "https://www.tdmpc2.com/dataset": {
+    "url": "https://www.tdmpc2.com/dataset",
+    "checked_utc": "2026-11-29T07:17:11.738486+00:00",
+    "downloads": [
+      {
+        "url": "https://www.tdmpc2.com/dataset",
+        "status": 200,
+        "bytes_read": 31020,
+        "sha256": "699a7778ee054abaafbe94d1bc00dfc343f7f6c8b9e85aee311b8da4243b0f84"
+      }
+    ],
+    "title": "TD-MPC2",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  "https://zenodo.org/records/10021925": {
+    "url": "https://zenodo.org/records/10021925",
+    "checked_utc": "2026-11-29T07:17:11.810969+00:00",
+    "downloads": [
+      {
+        "url": "https://zenodo.org/api/records/10021925",
+        "status": 200,
+        "bytes_read": 6166,
+        "sha256": "aa4d0ca90f1f84dcb815de21767737522003e1720cdec3587fe2b34c1b375e3e"
+      }
+    ],
+    "revision": null,
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      [
+        "2D_LDC_2708_10kevery100.zip",
+        358811551,
+        "md5:f527ab73f69afc0d176a229f4b812cd5"
+      ],
+      [
+        "3D_TGV_8000_10kevery100.zip",
+        2072806952,
+        "md5:72582bb7bc9c5eb1d358cb15a56092c6"
+      ],
+      [
+        "3D_LDC_8160_10kevery100.zip",
+        1474571716,
+        "md5:bbd3045a20b967bce03d4f414e34a299"
+      ],
+      [
+        "2D_TGV_2500_10kevery100.zip",
+        447838559,
+        "md5:a35144c1859351124cb67049c06c8614"
+      ],
+      [
+        "2D_DAM_5740_20kevery100.zip",
+        1414036538,
+        "md5:fc84137cdcbf37188896fc1b63c17fd8"
+      ],
+      [
+        "2D_RPF_3200_20kevery100.zip",
+        902339715,
+        "md5:76d1435fdf8a302cfa5b984fdffdd9ff"
+      ],
+      [
+        "3D_RPF_8000_10kevery100.zip",
+        1698968794,
+        "md5:19b1a741e531d528279709964f2fa535"
+      ]
+    ],
+    "access": "open",
+    "status": "metadata_read"
+  },
+  "https://zenodo.org/records/17611099": {
+    "url": "https://zenodo.org/records/17611099",
+    "checked_utc": "2026-11-29T07:08:08.345238+00:00",
+    "downloads": [
+      {
+        "url": "https://zenodo.org/api/records/17611099",
+        "status": 200,
+        "bytes_read": 5250,
+        "sha256": "7f83997b1632da1332277f2a7efd2ed494d25a5eb9d77b2f36d2a8664198f8c2"
+      }
+    ],
+    "revision": null,
+    "license": {
+      "id": "mit-license"
+    },
+    "files": [
+      [
+        "processed.zip",
+        475908142,
+        "md5:9fe483c64ad6e67a07153b00a4665d26"
+      ],
+      [
+        "raw.zip",
+        8829573553,
+        "md5:0b92896c0efcdadaa15eec234ae396f4"
+      ]
+    ],
+    "access": "open",
+    "status": "metadata_read"
+  },
+  "https://zenodo.org/records/18598194": {
+    "url": "https://zenodo.org/records/18598194",
+    "checked_utc": "2026-11-29T07:09:23.053593+00:00",
+    "downloads": [
+      {
+        "url": "https://zenodo.org/api/records/18598194",
+        "status": 200,
+        "bytes_read": 3899,
+        "sha256": "254d3589075733c7b502ca8c626a9e18dbcfe7e07428fbe8deef1badd114b21d"
+      }
+    ],
+    "revision": "v1.0.0",
+    "license": {
+      "id": "mit-license"
+    },
+    "files": [
+      [
+        "li-zhengz/DiffusionMetamaterials-v1.0.0.zip",
+        1647042,
+        "md5:659e12c734eb13d61d1ddb8b24aab860"
+      ]
+    ],
+    "access": "open",
+    "status": "metadata_read"
+  }
+}

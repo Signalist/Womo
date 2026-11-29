@@ -1,0 +1,30 @@
+{
+  "doi": "10.3929/ethz-b-000746797",
+  "titles": [
+    {
+      "lang": "en-US",
+      "title": "DiffuMeta: Algebraic Language Models for Inverse Design of Metamaterials via Diffusion Transformers"
+    }
+  ],
+  "version": null,
+  "sizes": [],
+  "rightsList": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    },
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "url": "http://hdl.handle.net/20.500.11850/746797",
+  "published": "2025",
+  "updated": "2026-01-12T16:17:20.000Z"
+}

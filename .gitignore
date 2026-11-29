@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+/task_13/jit_cache/
+/task_07/burgers/burgers.mat

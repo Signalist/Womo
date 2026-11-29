@@ -1,0 +1,394 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2609.12493",
+    "checked_utc": "2026-11-29T07:07:49.150711+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2609.12493",
+        "status": 200,
+        "bytes_read": 41906,
+        "sha256": "79069c71a93576a6e955824dbe4507b4966925f2fd4d280450a0f8534f9cc818"
+      }
+    ],
+    "title": "[2609.12493] Recoverability Is a Subspace Property: A Benchmark for Certified State Estimation from Partial PDE Observations",
+    "metadata_description": "Abstract page for arXiv paper 2609.12493: Recoverability Is a Subspace Property: A Benchmark for Certified State Estimation from Partial PDE Observations",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://dingmyu.github.io/physion_v2/",
+    "checked_utc": "2026-11-29T07:07:50.488337+00:00",
+    "downloads": [
+      {
+        "url": "https://dingmyu.github.io/physion_v2/",
+        "status": 200,
+        "bytes_read": 49289,
+        "sha256": "9adabf97afe781ae8e88cd0523da9c12ee8ad5cda568c87ad4fbca681a336f97"
+      }
+    ],
+    "title": "Physion++",
+    "metadata_description": "Physion++",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/gaoyuezhou/dino_wm",
+    "checked_utc": "2026-11-29T07:07:57.910478+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/gaoyuezhou/dino_wm",
+        "status": 200,
+        "bytes_read": 5169,
+        "sha256": "0c1dde16ef586a9259ce9ddf2805cd24926cb451aed83fc7e5b1f4b9635ebd0c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gaoyuezhou/dino_wm/main/README.md",
+        "status": 200,
+        "bytes_read": 6393,
+        "sha256": "c8a0d03417f457f26687860e15ee1b4273abb46af4db335d4a2d3217c8643f67"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-03-24T19:47:23Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/generativepde/DiffusionPDE",
+    "checked_utc": "2026-11-29T07:07:58.091512+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/generativepde/DiffusionPDE",
+        "status": 200,
+        "bytes_read": 6709,
+        "sha256": "52aa8359088d5e36c0e56f7d6b9b86dd5fdd33811dbdda48fea36e22be5eaf70"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/generativepde/DiffusionPDE/main/README.md",
+        "status": 200,
+        "bytes_read": 6013,
+        "sha256": "9e462a1c6acb1a39cf494df411b6f439ca06404e178535acc02d19a441b31c24"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2025-04-29T22:30:28Z",
+    "data_links": [
+      "https://drive.google.com/file/d/1z4ypsU3JdkAsoY9Px-JSw9RS2f5StNv5/view?usp=sharing",
+      "https://drive.google.com/file/d/1HdkeCKMLvDN_keIBTijOFYrRcA3Quy0l/view?usp=sharing",
+      "https://drive.google.com/drive/folders/1YbTCcBE6HlUuYNGuf2QVGfbmfTOi3_My?usp=sharing",
+      "https://drive.google.com/file/d/1w4V0o-nTjpHP_Xv32Rt_SgPGmVa9PwL_/view?usp=sharing"
+    ],
+    "field_notes": [
+      "Datasets of Darcy Flow, Poisson equation, and Helmholtz equation are of the shape [N, X, Y], where N is the number of instances, and X, Y are spatial resolutions. Datasets of non-bounded and bounded Navier-Stokes equation are of the shape [N, X, Y, T] where T is the number of time steps. Datasets of Burgers' equation are of the shape [N, X, T].",
+      "## License",
+      "<p xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:dct=\"http://purl.org/dc/terms/\"><span property=\"dct:title\">DiffusionPDE: Generative PDE-Solving Under Partial Observation</span> by <span property=\"cc:attributionName\">Jiahe Huang, Guandao Yang, Zichen Wang, Jeong Joon Park</span> is licensed under <a href=\"https://creativecommons.org/licenses/by-n",
+      "``dnnlib, torch_utils, training`` folders, and ``train.py`` are derived from the [codes](https://github.com/NVlabs/edm) by Tero Karras, Miika Aittala, Timo Aila, and Samuli Laine. The codes were originally shared under the [Attribution-NonCommercial-ShareAlike 4.0 International License](https://github.com/NVlabs/edm/blob/main/LICENSE.txt).",
+      "Data generation codes for Darcy Flow, Burgers' equation, and non-bounded Navier-Stokes equation are derived from the [codes](https://neuraloperator.github.io/neuraloperator/dev/index.html) by  Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, Burigede Liu, Kaushik Bhattacharya, Andrew Stuart, and Anima Anandkumar. The codes were originally shared"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/mees/calvin",
+    "checked_utc": "2026-11-29T07:08:00.349760+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/mees/calvin",
+        "status": 200,
+        "bytes_read": 5107,
+        "sha256": "acfe860e3f9677ce85900c0ea597b471ee2177c848cc5044578c7ec115dd2c54"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mees/calvin/main/README.md",
+        "status": 200,
+        "bytes_read": 21081,
+        "sha256": "ade3f2d224f5f299be858681ab117524b6457e371963718518718529b2fd12f2"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-09-08T08:52:01Z",
+    "data_links": [
+      "https://github.com/mees/calvin/blob/main/dataset/README.md",
+      "https://github.com/mees/calvin_env/blob/main/calvin_env/vrdatacollector.py",
+      "https://github.com/mees/calvin/blob/main/dataset/README.md#language-embeddings"
+    ],
+    "field_notes": [
+      "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)",
+      "If you want to get started without downloading the whole dataset, use the argument `debug` to download a small debug dataset (1.3 GB).",
+      "## License",
+      "MIT License"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench",
+    "checked_utc": "2026-11-29T07:08:04.462992+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/AI4Science-WestlakeU/RealPDEBench?blobs=true",
+        "status": 200,
+        "bytes_read": 182167,
+        "sha256": "2ba5942f92f903ac5ab8c2b70b1a805ac8bc79d6854b2fd59e409434c15371a0"
+      },
+      {
+        "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/raw/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/README.md",
+        "status": 200,
+        "bytes_read": 17007,
+        "sha256": "ddc9232eabe1069da4318285204315f3fe2f0ab0409d563e5952c1c4f94c5841"
+      }
+    ],
+    "revision": "171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38",
+    "license": "cc-by-nc-4.0",
+    "gated": false,
+    "file_count": 744,
+    "listed_bytes": 782826083797,
+    "used_storage": 2039313716642,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2461
+      ],
+      [
+        "README.md",
+        17007
+      ],
+      [
+        "assets/figure1.png",
+        997138
+      ],
+      [
+        "assets/logo.png",
+        135345
+      ],
+      [
+        "combustion/channels.json",
+        1315
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00000-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00001-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00002-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00003-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00004-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00005-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00006-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00007-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00008-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00009-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00010-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00011-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00012-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00013-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00014-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00015-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00016-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00017-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00018-of-00030.arrow",
+        2098221120
+      ],
+      [
+        "combustion/hf_dataset/numerical/data-00019-of-00030.arrow",
+        2098221120
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-4.0",
+      "- time-series-forecasting",
+      "[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-9cf?logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc/4.0/)",
+      "- **Multi-modal mismatch**: simulations include additional unmeasured modalities (e.g., pressure, species fields), enabling modality-masking and transfer strategies.",
+      "| Scenario | Real data (measured) | Numerical data (simulated) | Frames / trajectory | Spatial grid (full resolution) | Trajectories (real / numerical) |",
+      "| cylinder | velocity \\(u,v\\) | \\(u,v,p\\) | 3990 | 128×256 | 92 / 92 |",
+      "| combustion | OH* chemiluminescence intensity (1 channel) | intensity surrogate (1) + 15 simulated fields | 2001 | 128×128 | 30 / 30 |",
+      "The results in Table 1 were obtained using dataset v2.0.0. In v2.0.1, we corrected inconsistent unit conversions in a few trajectories in Cylinder, Controlled Cylinder, and Foil that had placed their values far outside the distribution of the remaining data. These corrections can substantially reduce errors, especially RMSE, so v2.0.1 results are n",
+      "RealPDEBench stores **complete trajectories** in HuggingFace Arrow format, with separate JSON index files for train/val/test splits. This enables dynamic `N_autoregressive` support at runtime.",
+      "- **Trajectory data**: `hf_dataset/{real,numerical}/` — Arrow files with complete time series",
+      "- **Index files**: `hf_dataset/{split}_index_{type}.json` — maps sample indices to `(sim_id, time_id)`",
+      "- **Normalization statistics**: `mean_std.pt` — per-channel mean/std used by `GaussianNormalizer` (see [Normalization statistics](#normalization-statistics-mean_stdpt))",
+      "> **Important clarification**: The number of `.arrow` shard files does **not** equal the number of trajectories. HuggingFace Arrow format packs multiple rows into one shard up to a size limit (~500 MB by default), but never splits a single row across shards. Real trajectories are smaller (fewer channels, ~130–260 MB each), so 2–4 trajectories are p",
+      "- `remain_params`: all other trajectories — **part** of each trajectory's time axis is used for training, the rest for validation/testing.",
+      "At evaluation time, `test_mode` can be set to `\"seen\"` (remain), `\"in_dist\"`, `\"out_dist\"`, `\"unseen\"` (in\\_dist + out\\_dist), or `\"all\"`.",
+      "channels.json                     # Field / channel schema for this scenario",
+      "mean_std.pt                       # Per-channel normalization statistics (see below)",
+      "train_index_real.json           # Index: [{\"sim_id\": \"xxx.h5\", \"time_id\": 0}, ...]",
+      "print(trajectories[0].keys())  # sim_id, u, v, vo, x, y, t, shape_t, shape_h, shape_w, ...",
+      "print(f\"Input shape: {input_tensor.shape}\")   # (20, H, W, 2)",
+      "print(f\"Output shape: {output_tensor.shape}\") # (200, H, W, 2) = 20 × 10",
+      "Each scenario root contains a `mean_std.pt` file with per-channel normalization statistics:",
+      "- Each element is a 1-D float32 tensor indexed by the **last (channel) axis** of the model inputs / targets.",
+      "- Input and target channel counts can differ: for `controlled_cylinder`, inputs carry two extra conditioning channels (Reynolds number and control frequency) after the field channels.",
+      "- `u`, `v` (bytes): float32 arrays of shape `(T_full, H, W)` — **complete time series**",
+      "- `x` (bytes): float32 array `(H, W)` — spatial x-coordinate grid *(time-invariant)*",
+      "- `y` (bytes): float32 array `(H, W)` — spatial y-coordinate grid *(time-invariant)*",
+      "- `t` (bytes): float32 array `(T_full,)` — time stamps",
+      "- `shape_t` (int): **complete trajectory length** (e.g., 3990, 2173)",
+      "- `shape_h`, `shape_w` (int): spatial dimensions",
+      "- **Field names** for each scenario are also documented machine-readably in [`{scenario}/channels.json`](#repository-layout) (with their Arrow keys and shapes).",
+      "> **Note on spatial grids:** `x` and `y` are identical across all time frames, so they are stored once as `(H, W)` instead of `(T, H, W)`. For methods that require per-frame coordinate grids (e.g., PINNs), broadcast at runtime: `x_grid = np.broadcast_to(x[np.newaxis, :, :], (T, H, W))`. This is a zero-copy view with no memory overhead.",
+      "- `observed` (bytes): float32 array `(T_full, H, W)` — **complete time series**",
+      "- `numerical_channels` (int): number of numerical channels (15)",
+      "- `x` (bytes): float32 array `(H, W)` — spatial x-coordinate grid *(time-invariant)*",
+      "- `y` (bytes): float32 array `(H, W)` — spatial y-coordinate grid *(time-invariant)*",
+      "- `t` (bytes): float32 array `(T_full,)` — time stamps",
+      "- `shape_t` (int): **complete trajectory length** (e.g., 2001)",
+      "- `shape_h`, `shape_w` (int): spatial dimensions",
+      "- **Channel order** of the 15 fields packed in `numerical` (along the last axis) is listed in [`combustion/channels.json`](combustion/channels.json) under `numerical.numerical_axis_names` (`index → name`).",
+      "{\"sim_id\": \"10031.h5\", \"time_id\": 0},",
+      "{\"sim_id\": \"10031.h5\", \"time_id\": 20},",
+      "{\"sim_id\": \"10031.h5\", \"time_id\": 40},",
+      "- **Total**: ~**783GB** across all scenarios (full resolution, all fields)",
+      "- **Largest shard file**: ~**2.1GB** (well below the Hub's recommended **<50GB per file**)"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://physion-benchmark.github.io/",
+    "checked_utc": "2026-11-29T07:08:06.967662+00:00",
+    "downloads": [
+      {
+        "url": "https://physion-benchmark.github.io/",
+        "status": 200,
+        "bytes_read": 16776,
+        "sha256": "c7cafca6b3081c9bc706de0d5e41703903d839a25fc3ade4435280d3b03a46a7"
+      }
+    ],
+    "title": "Physion: Evaluating Physical Prediction from Vision in Humans and Machines | physion-benchmark.github.io",
+    "metadata_description": "Daniel M. Bear, Elias Wang, Damian Mrowca, Felix Binder, Hsiao-Yu Fish Tung, R.T. Pramod, Cameron Holdaway, Sirui Tao, Kevin Smith, Fan-Yun Sun, Li Fei-Fei, Nancy Kanwisher, Joshua B. Tenenbaum, Daniel L.K. Yamins, and Judith Fan",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://realpdebench.github.io/datasets/",
+    "checked_utc": "2026-11-29T07:08:08.221489+00:00",
+    "downloads": [
+      {
+        "url": "https://realpdebench.github.io/datasets/",
+        "status": 200,
+        "bytes_read": 75122,
+        "sha256": "db5b592a331cc332b66a0b90a17eeb7006f6b5ad9edccf2de1193b6d587eb19e"
+      }
+    ],
+    "title": "Datasets Overview - RealPDEBench",
+    "metadata_description": "",
+    "status": "metadata_read"
+  }
+]

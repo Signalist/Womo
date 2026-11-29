@@ -1,0 +1,76 @@
+[
+  {
+    "asset": "PDEBench Burgers",
+    "entry": "https://huggingface.co/datasets/pdebench/Burgers",
+    "type": "模拟轨迹",
+    "fields_units_dt": "tensor[trajectory,time,x]，x-coordinate、t-coordinate；实读间隔约0.01，HDF5 无 SI 单位。时间坐标202项，场201帧。",
+    "access_and_use": "实读标量和切片；DaRUS v8.0 总目录3.903 TB，单黏性分片8.233 GB；以坐标与字段长度对齐。",
+    "version_or_snapshot": "97bf5bb5315b9a083b4f9fc03e5c84d35286d52c",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 98795622843,
+    "gated_flag": false
+  },
+  {
+    "asset": "PROSE",
+    "entry": "https://github.com/felix-lyx/prose",
+    "type": "符号与数值生成器",
+    "fields_units_dt": "方程树、系数、场序列；单位和 dt 随生成器。",
+    "access_and_use": "源代码可见；数据量取决于生成设置，单独数据授权未确认。",
+    "version_or_snapshot": "2025-11-10T03:29:35Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "MDBench",
+    "entry": "https://zenodo.org/records/17611099",
+    "type": "ODE/PDE 轨迹与干净导数字段",
+    "fields_units_dt": "t,u,du，PDE 另有 x/y/z；ODE 真导来自方程，PDE du 来自干净数据的差分；不同系统单位不同。",
+    "access_and_use": "从 processed.zip 按范围取出两个完整 NPZ；原作者 clean du 不可进入 C 协议。",
+    "version_or_snapshot": "record 17611099",
+    "data_license_from_record": {
+      "id": "mit-license"
+    },
+    "code_license_only": null,
+    "listed_bytes": 9305481695,
+    "gated_flag": null
+  },
+  {
+    "asset": "PDE-FIND Burgers",
+    "entry": "https://github.com/snagcliffs/PDE-FIND",
+    "type": "单条模拟轨迹",
+    "fields_units_dt": "usol 256×101 复存储、几乎为实数，x 步0.0625，t 步0.1，未声明 SI 单位。",
+    "access_and_use": "376124 字节，下载、加载、拟合；Git blob 与 SHA 见 data_probes.json。数据许可未明确，未对外发布。",
+    "version_or_snapshot": "2022-11-04T22:35:51Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "CLEVRER",
+    "entry": "https://clevrer.csail.mit.edu/",
+    "type": "事件、视频与问答",
+    "fields_units_dt": "合成碰撞事件、对象、干预问题；粒子/物件属性或像素，原始帧率和量纲未从载荷验证。",
+    "access_and_use": "官方训练视频 12.355 GB，标注 0.157 GB；HTTP range 核实字节数；独立数据许可未确认。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "WOMO periodic solver",
+    "entry": "local:task_07/experiment.py,task_09/experiment.py",
+    "type": "本轮自建生成器",
+    "fields_units_dt": "周期[0,2π)，无量纲，07输出dt=0.02；09单模采样时刻0.04–1.2，积分自适应。",
+    "access_and_use": "种子与划分见各配置。各机制独立于外部预训练数据。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  }
+]

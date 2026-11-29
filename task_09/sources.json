@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2408.01536",
+    "checked_utc": "2026-11-29T07:07:47.682090+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2408.01536",
+        "status": 200,
+        "bytes_read": 42292,
+        "sha256": "616e747d7167fb178da8d4fdd5b511f5c1f15aca14e7b926551792708a90a6c2"
+      }
+    ],
+    "title": "[2408.01536] Active Learning for Neural PDE Solvers",
+    "metadata_description": "Abstract page for arXiv paper 2408.01536: Active Learning for Neural PDE Solvers",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.12182",
+    "checked_utc": "2026-11-29T07:07:47.689156+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2606.12182",
+        "status": 200,
+        "bytes_read": 42619,
+        "sha256": "44de1b0bc29681da0dcb36da31415f924420446fa4465da47984e6df9903423e"
+      }
+    ],
+    "title": "[2606.12182] How Low Can You Go? Active Learning for Sparse Model Discovery in the Ultra-Low-Data Limit",
+    "metadata_description": "Abstract page for arXiv paper 2606.12182: How Low Can You Go? Active Learning for Sparse Model Discovery in the Ultra-Low-Data Limit",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/dmusekamp/al4pde",
+    "checked_utc": "2026-11-29T07:07:56.274024+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/dmusekamp/al4pde",
+        "status": 200,
+        "bytes_read": 5089,
+        "sha256": "18cbdcd4eba980f728372b0ad47935d5ae32eeba08c46b664778df5c13634610"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dmusekamp/al4pde/main/README.md",
+        "status": 200,
+        "bytes_read": 7011,
+        "sha256": "6338f525c4d8cfaec002699aaf6861f0adc741c8e100f53b668bbb7bd0d47a0b"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2025-05-30T15:07:53Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v139/foster21a.html",
+    "checked_utc": "2026-11-29T07:08:07.147511+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v139/foster21a.html",
+        "status": 200,
+        "bytes_read": 15604,
+        "sha256": "85f10b7d3f577678030803826797c14fda729d9a6cd043528a69deb1a89cc845"
+      }
+    ],
+    "title": "Deep Adaptive Design: Amortizing Sequential Bayesian Experimental Design",
+    "metadata_description": "Deep Adaptive Design: Amortizing Sequential Bayesian Experimental DesignAdam Foster, Desi R Ivanova, Ilyas Malik, Tom RainforthWe introduce De...",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a1b224b153e55c40a6359f9c9fb9d8c-Abstract-Conference.html",
+    "checked_utc": "2026-11-29T07:08:08.152250+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a1b224b153e55c40a6359f9c9fb9d8c-Abstract-Conference.html",
+        "status": 200,
+        "bytes_read": 9759,
+        "sha256": "2d34ea9abafdbe5e13bc878877e128de36e730112e1e5c7c032a8cf976615405"
+      }
+    ],
+    "title": "A Plug-and-Play Query Synthesis Active Learning Framework for Neural PDE Solvers",
+    "metadata_description": "",
+    "status": "metadata_read"
+  }
+]

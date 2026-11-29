@@ -1,0 +1,7 @@
+{
+  "exit_code": 1,
+  "experiment_started": false,
+  "phase": "launcher",
+  "error": "FileNotFoundError: /usr/bin/time",
+  "recovery": "Use resource.getrusage(RUSAGE_CHILDREN) and monotonic clock."
+}

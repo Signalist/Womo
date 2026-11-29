@@ -1,0 +1,7 @@
+{
+  "hypothesis": "表征的动作排序能否转化为同预算闭环收益",
+  "baseline_and_data": "PDEControlGym、TD-MPC2、JEPA-WMs；解析MPC、真模拟器同规划器",
+  "design": "固定搜索换模型，固定模型换规划器；同动作预算，每步重新执行；回报、能耗、约束、延迟",
+  "decision": "离线滚动指标无权替代闭环收益",
+  "selection": "NOT_RUN"
+}

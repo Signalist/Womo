@@ -1,0 +1,6 @@
+{
+  "stage": "Follow-up within Task 09; selected after first-stage results",
+  "data": "24 new paired seeds; identical data mechanism, initial settings, budgets, acquisitions and fresh test distribution for both libraries",
+  "fit": "2 selectable damping coefficients; all policies in this directory receive the same library",
+  "decision": "Inspect all three query budgets. A mechanism-dependent advantage requires a signed paired difference at 64 queries. Compare independent fractional damping and total time. No learned policy claim."
+}

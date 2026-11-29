@@ -1,0 +1,50 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "experiment.py"
+  ],
+  "cwd": "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/task_07/burgers",
+  "timeout_s": 600,
+  "threads": 1,
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "libraries": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.14.0"
+  },
+  "seed_and_config": {
+    "seed": 61429,
+    "noise_seeds": 8,
+    "test_seed": 819104,
+    "source": "PDE-FIND/Datasets/burgers.mat",
+    "noise": [
+      0,
+      0.01,
+      0.05
+    ],
+    "scope": "One native trajectory; noise repetitions are not independent trajectories",
+    "terms": [
+      "u",
+      "u_x",
+      "u_xx",
+      "(u^2/2)_x"
+    ],
+    "support_rule": "training-only exhaustive BIC, same 1e-10 relative RSS floor",
+    "weak_rule": "Fourier tests 1..12, Simpson time integration, 21 snapshots, stride 10",
+    "test": "8 new random ICs, modes 1..4 on length 16, known external cos forcing 0 or 0.1, T=1. Fourier/DOP853 reference at 192 points; fourth-order finite-difference RK4 candidate at 96."
+  },
+  "inputs_sha256": {
+    "experiment.py": "652d5de9dd02ebfaee43eadbe0c78d36e3287dcf8da1f58f2d9c2a1a7ae65d60",
+    "config.json": "b2004d4e9033f53c77c61f2ac3c7114f9858ab5360b7ca42e087bc5c51fe39d4",
+    "protocol.json": "2c4e662930cbfc07222ba2768260c9cc2300938284f5ca7e4c4f5e1269915b21"
+  },
+  "user_s": 2.530429,
+  "sys_s": 0.069672,
+  "peak_rss_KiB": 83624,
+  "exit_code": 0,
+  "wall_s": 2.6009975746273994,
+  "started_utc": "20261129T072207436634Z"
+}

@@ -1,0 +1,345 @@
+[
+  {
+    "url": "https://decode.mit.edu/projects/topodiff/",
+    "checked_utc": "2026-11-29T07:07:50.366259+00:00",
+    "downloads": [
+      {
+        "url": "https://decode.mit.edu/projects/topodiff/",
+        "status": 200,
+        "bytes_read": 26217,
+        "sha256": "f357dd2be3b8b06c629d5d0cdfc93d726dd7ee48d2f239d7ba480d361c8ae10e"
+      }
+    ],
+    "title": "DeCoDe Lab",
+    "metadata_description": "DeCoDe Lab at MIT MechE",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://doi.org/10.1038/s42256-026-01218-8",
+    "checked_utc": "2026-11-29T07:07:50.567284+00:00",
+    "downloads": [
+      {
+        "url": "https://doi.org/10.1038/s42256-026-01218-8",
+        "status": 200,
+        "bytes_read": 426874,
+        "sha256": "f7cd3bf0554f685142e240ca7a1cbe0f2464bd81c2126b896be8824b8926ab8f"
+      }
+    ],
+    "title": "Algebraic language models for inverse design of metamaterials via diffusion transformers | Nature Machine Intelligence",
+    "metadata_description": "Generative machine learning models have revolutionized material discovery by capturing complex structure–property relationships, yet extending these approaches to the inverse design of three-dimensional metamaterials remains limited by computational complexity and underexplored design spaces due to the lack of expressive representations. Here we present DiffuMeta, a generative framework integrating diffusion transformers with an algebraic language representation, encoding three-dimensional geometries as mathematical sentences. This compact, unified parameterization spans diverse topologies, en",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/ahnobari/OptimizeAnyTopology",
+    "checked_utc": "2026-11-29T07:07:54.520379+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/ahnobari/OptimizeAnyTopology",
+        "status": 200,
+        "bytes_read": 5553,
+        "sha256": "4d7bc6b869e119228e0293bc82dee3459c2d6ac83a4327e1d823d975a86d7c0c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ahnobari/OptimizeAnyTopology/master/README.md",
+        "status": 200,
+        "bytes_read": 6305,
+        "sha256": "ded9e26e733307425fa04bccb84120a9f205de5f9da6719b335e31c0bfef01c7"
+      }
+    ],
+    "branch": "master",
+    "code_license": null,
+    "updated": "2025-11-04T12:38:04Z",
+    "data_links": [
+      "https://huggingface.co/datasets/OpenTO/OpenTO",
+      "https://huggingface.co/OpenTO/NFAE",
+      "https://huggingface.co/OpenTO/LDM",
+      "https://huggingface.co/OpenTO/NFAE_L",
+      "https://huggingface.co/OpenTO/LDM_L"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/ahnobari/OptimizeAnyTopology2",
+    "checked_utc": "2026-11-29T07:20:18.967827+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/ahnobari/OptimizeAnyTopology2",
+        "status": 404,
+        "bytes_read": 118,
+        "sha256": "4f50e254a719a6b1b06b529bdaa08980e4acf0878aad0090cba7771f6ebdf0b9"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ahnobari/OptimizeAnyTopology2/HEAD/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/ahnobari/OptimizeAnyTopology2/readme",
+        "status": 404,
+        "bytes_read": 128,
+        "sha256": "cd06f5cb22929a0bc5fb340149daaab49796a37572df0b2fcb8ac3dfafbae4c9"
+      }
+    ],
+    "status": "incomplete",
+    "error": "404 Client Error: Not Found for url: https://api.github.com/repos/ahnobari/OptimizeAnyTopology2/readme"
+  },
+  {
+    "url": "https://github.com/francoismaze/topodiff",
+    "checked_utc": "2026-11-29T07:09:20.379982+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/francoismaze/topodiff",
+        "status": 200,
+        "bytes_read": 5271,
+        "sha256": "ef4e3a71ac30af524c6e3af2f073b0094d73ddff975171c6e4580ac37f5ad97e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/francoismaze/topodiff/main/README.md",
+        "status": 200,
+        "bytes_read": 2086,
+        "sha256": "89e8b49bbad058f205105f03ff947c46525dd366c88de0238b438e6bfb340005"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2023-11-07T10:54:37Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/li-zhengz/DiffusionMetamaterials",
+    "checked_utc": "2026-11-29T07:07:59.376788+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/li-zhengz/DiffusionMetamaterials",
+        "status": 200,
+        "bytes_read": 5872,
+        "sha256": "1162f56f43b1e73f2d097c135d177ed064fdb72575f4c74c09aa9aa5924f7e5a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/li-zhengz/DiffusionMetamaterials/main/README.md",
+        "status": 200,
+        "bytes_read": 7077,
+        "sha256": "ba609ccae786ba19fae320e09515b6d501ebf59967c92130d61719f1fe4cfb0c"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-11-26T14:40:36Z",
+    "data_links": [
+      "https://doi.org/10.5281/zenodo.18598194",
+      "https://zenodo.org/badge/1022779339.svg"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/OpenTO/TopoDiT",
+    "checked_utc": "2026-11-29T07:08:03.932997+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/OpenTO/TopoDiT?blobs=true",
+        "status": 200,
+        "bytes_read": 1517,
+        "sha256": "cf953b48e89dc54980742fa0416735702ba0c185ce98489540c6a6ef20dc2bca"
+      },
+      {
+        "url": "https://huggingface.co/OpenTO/TopoDiT/raw/e88834bb1de3521f291fb9adc80e7bc54b2b95ee/README.md",
+        "status": 200,
+        "bytes_read": 3864,
+        "sha256": "1edfc61e3331c292b672fcbf8f89b00b1a3852b736bff2c80360fb28d8ec9d02"
+      }
+    ],
+    "revision": "e88834bb1de3521f291fb9adc80e7bc54b2b95ee",
+    "license": "mit",
+    "gated": false,
+    "file_count": 4,
+    "listed_bytes": 2754313637,
+    "used_storage": 2754307968,
+    "files_sample": [
+      [
+        ".gitattributes",
+        1519
+      ],
+      [
+        "README.md",
+        3864
+      ],
+      [
+        "config.json",
+        286
+      ],
+      [
+        "model.safetensors",
+        2754307968
+      ]
+    ],
+    "field_notes": [
+      "license: mit",
+      "[OpenTO/NFAE](https://huggingface.co/OpenTO/NFAE) neural-field autoencoder. It is the",
+      "same inputs: domain shape, mesh cell size, target volume fraction, boundary conditions",
+      "and loads — at any resolution and aspect ratio.",
+      "width 1152, 16 heads; predicts the flow-matching velocity.",
+      "- Global conditions (shape, cell size, volume fraction) → one vector concatenated with",
+      "the timestep embedding into adaLN-Zero modulation. Boundary conditions and loads →",
+      "logit-normal timesteps, classifier-free-guidance dropout per condition. Latent",
+      "title     = {Optimize Any Topology: A Foundation Model for Shape- and Resolution-Free Structural Topology Optimization},"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/OpenTO/OpenTO",
+    "checked_utc": "2026-11-29T07:08:04.675189+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/OpenTO/OpenTO?blobs=true",
+        "status": 200,
+        "bytes_read": 5591,
+        "sha256": "55260ed28c6c9b07a981974562f63a9a5f3834341e96d530faa5106f6d3172c2"
+      },
+      {
+        "url": "https://huggingface.co/datasets/OpenTO/OpenTO/raw/c553a645a10feb46d4906c899fd354c1f8f2db13/README.md",
+        "status": 200,
+        "bytes_read": 1455,
+        "sha256": "69138a11b99c1123087e1ae4285e4d7baa327ee368f278816221507fe8b5fe8d"
+      }
+    ],
+    "revision": "c553a645a10feb46d4906c899fd354c1f8f2db13",
+    "license": null,
+    "gated": false,
+    "file_count": 17,
+    "listed_bytes": 2221469697,
+    "used_storage": 2254654035,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2461
+      ],
+      [
+        "README.md",
+        1455
+      ],
+      [
+        "data/NITO-00000-of-00002.parquet",
+        97612902
+      ],
+      [
+        "data/NITO-00001-of-00002.parquet",
+        36733167
+      ],
+      [
+        "data/NITO_test-00000-of-00001.parquet",
+        2702272
+      ],
+      [
+        "data/labeled-00000-of-00005.parquet",
+        195691057
+      ],
+      [
+        "data/labeled-00001-of-00005.parquet",
+        195660185
+      ],
+      [
+        "data/labeled-00002-of-00005.parquet",
+        195897225
+      ],
+      [
+        "data/labeled-00003-of-00005.parquet",
+        195949422
+      ],
+      [
+        "data/labeled-00004-of-00005.parquet",
+        196294662
+      ],
+      [
+        "data/minimal_nl-00000-of-00001.parquet",
+        1392371
+      ],
+      [
+        "data/minimal_nl_test-00000-of-00001.parquet",
+        112313
+      ],
+      [
+        "data/pretraining-00000-of-00003.parquet",
+        365733580
+      ],
+      [
+        "data/pretraining-00001-of-00003.parquet",
+        364139865
+      ],
+      [
+        "data/pretraining-00002-of-00003.parquet",
+        359003870
+      ],
+      [
+        "data/test-00000-of-00001.parquet",
+        5073243
+      ],
+      [
+        "data/test_clean-00000-of-00001.parquet",
+        9469647
+      ]
+    ],
+    "field_notes": [
+      "shape:",
+      "shape:"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://www.research-collection.ethz.ch/handle/20.500.11850/746797",
+    "checked_utc": "2026-11-29T07:20:20.319405+00:00",
+    "downloads": [
+      {
+        "url": "https://www.research-collection.ethz.ch/handle/20.500.11850/746797",
+        "status": 429,
+        "bytes_read": 1560,
+        "sha256": "fb4a51d9adadc0df799f7964600b78e6a42f641be7836565ff7cd8dd870eca60"
+      }
+    ],
+    "status": "incomplete",
+    "error": "429 Client Error: Too Many Requests for url: https://www.research-collection.ethz.ch/handle/20.500.11850/746797"
+  },
+  {
+    "url": "https://www.research-collection.ethz.ch/items/a6cadc6b-a3a6-48f9-b223-88d414524923",
+    "checked_utc": "2026-11-29T07:20:20.321455+00:00",
+    "downloads": [
+      {
+        "url": "https://www.research-collection.ethz.ch/items/a6cadc6b-a3a6-48f9-b223-88d414524923",
+        "status": 429,
+        "bytes_read": 1560,
+        "sha256": "fb4a51d9adadc0df799f7964600b78e6a42f641be7836565ff7cd8dd870eca60"
+      }
+    ],
+    "status": "incomplete",
+    "error": "429 Client Error: Too Many Requests for url: https://www.research-collection.ethz.ch/items/a6cadc6b-a3a6-48f9-b223-88d414524923"
+  },
+  {
+    "url": "https://zenodo.org/records/18598194",
+    "checked_utc": "2026-11-29T07:09:23.053593+00:00",
+    "downloads": [
+      {
+        "url": "https://zenodo.org/api/records/18598194",
+        "status": 200,
+        "bytes_read": 3899,
+        "sha256": "254d3589075733c7b502ca8c626a9e18dbcfe7e07428fbe8deef1badd114b21d"
+      }
+    ],
+    "revision": "v1.0.0",
+    "license": {
+      "id": "mit-license"
+    },
+    "files": [
+      [
+        "li-zhengz/DiffusionMetamaterials-v1.0.0.zip",
+        1647042,
+        "md5:659e12c734eb13d61d1ddb8b24aab860"
+      ]
+    ],
+    "access": "open",
+    "status": "metadata_read"
+  }
+]

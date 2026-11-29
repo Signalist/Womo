@@ -1,0 +1,58 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "experiment.py"
+  ],
+  "cwd": "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/task_13",
+  "timeout_s": 600,
+  "threads": 1,
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "libraries": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.14.0"
+  },
+  "seed_and_config": {
+    "seed": 41041,
+    "corpus": "../GFM-single-sr/v14_200khz_200ms",
+    "validation": "FINE_EVENT_VALIDATION.json, frozen base predictor out of training",
+    "test": "FINE_EVENT_TEST.json, historically exposed fixed regression set",
+    "limits": [
+      3.5,
+      5.2,
+      6,
+      2
+    ],
+    "risk_targets": [
+      0,
+      0.01,
+      0.05
+    ],
+    "n_fit": 500,
+    "conformal_alpha": 0.05,
+    "tree": {
+      "n_estimators": 80,
+      "min_samples_leaf": 8,
+      "max_features": 1.0
+    },
+    "replay_per_action_family": 12,
+    "primary_metric": "error among admitted, coverage, fallback correctness, actual CPU time on replay subset",
+    "simple_score": "absolute initial DC voltage departure from fit median",
+    "calibration": "maximum observed coverage satisfying target on calibration; same thresholds on held-out test",
+    "sources_read_only": true
+  },
+  "inputs_sha256": {
+    "experiment.py": "e7c07298ff83cedb98d12e3d7a09ffe3a88524455f3a133e08665cf46e2f2d3f",
+    "config.json": "915d0180c409ed07bcb2a794effbb4cffb16d454d7afc8fe115a5a763d5a537a",
+    "protocol.json": "ac5abae75139099ac76c2bd7d7820038a3b1c8940d9aa08a34c3bed4e333bc30"
+  },
+  "user_s": 24.537868,
+  "sys_s": 1.180267,
+  "peak_rss_KiB": 501516,
+  "exit_code": 0,
+  "wall_s": 28.877260506153107,
+  "started_utc": "20261129T071345651025Z"
+}

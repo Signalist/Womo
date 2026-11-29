@@ -1,0 +1,7 @@
+{
+  "hypothesis": "局部界面加密与双向场耦合能否同时降低误差与时间",
+  "baseline_and_data": "The Well、BubbleML、LagrangeBench；AMR、独立/耦合 U-Net、CoDA-NO",
+  "design": "双组分先通接口，再按热边界条件留出；32²/64²独立网格；守恒、界面通量、频带和时间",
+  "decision": "同成本未胜经典自适应网格或仅低频改善，停止",
+  "selection": "NOT_RUN"
+}

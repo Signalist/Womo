@@ -1,0 +1,7 @@
+{
+  "hypothesis": "机制可组合能否超越简单多任务学习",
+  "baseline_and_data": "Poseidon、DPOT、PROSE、Walrus；共享与独立 FNO、符号算子",
+  "design": "两族训练一族留出，三轮；按项组合、参数、几何分块；目标8/32/128条；核实上游清单",
+  "decision": "有污染只记适配，负迁移率和预训练摊销同时报告",
+  "selection": "NOT_RUN"
+}

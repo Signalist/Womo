@@ -1,0 +1,26 @@
+{
+  "path_default": "/usr/local/bin/qzcli points to legacy tools/qzcli/.venv/bin/qzcli; auth and res unavailable",
+  "actual_version": "0.6.1",
+  "actual_executable": "tools/qzcli_tool-v0.6.1/.venv/bin/qzcli",
+  "checks": [
+    {
+      "command": "v0.6.1 auth status --check",
+      "exit_code": 1,
+      "error_type": "TLS unexpected EOF",
+      "contains_traceback": true
+    },
+    {
+      "command": "v0.6.1 res -u",
+      "exit_code": 1,
+      "error_type": "TLS unexpected EOF",
+      "contains_traceback": true
+    },
+    {
+      "command": "v0.6.1 auth status --check (direct connection)",
+      "exit_code": 1,
+      "error_type": "TLS unexpected EOF",
+      "contains_traceback": true
+    }
+  ],
+  "jobs_submitted": 0
+}

@@ -1,0 +1,80 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "experiment.py"
+  ],
+  "cwd": "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/task_09",
+  "timeout_s": 600,
+  "threads": 1,
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "libraries": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.14.0"
+  },
+  "seed_and_config": {
+    "seed": 20261129,
+    "seeds": 16,
+    "candidate_modes": 12,
+    "candidate_times": 32,
+    "time_range": [
+      0.04,
+      1.2
+    ],
+    "initial_design": [
+      [
+        2,
+        0.24
+      ],
+      [
+        4,
+        0.58
+      ],
+      [
+        1,
+        0.18
+      ],
+      [
+        6,
+        0.36
+      ]
+    ],
+    "budgets": [
+      32,
+      64,
+      128
+    ],
+    "batch": 4,
+    "sigma": 0.04,
+    "reaction_range": [
+      0.1,
+      0.8
+    ],
+    "diffusion_range": [
+      0.03,
+      0.15
+    ],
+    "unmodeled_biharmonic": [
+      0,
+      0.0008
+    ],
+    "testing": "128 independent mixed-mode fields with three distinct modes, random amplitudes and continuous times per replicate; same seed across policies",
+    "units": "dimensionless [0,2pi), time dimensionless",
+    "bootstrap_seed": 8117,
+    "solver": "DOP853 modal method of lines, rtol 1e-8 atol 1e-10"
+  },
+  "inputs_sha256": {
+    "experiment.py": "f5b2f913e3dac84cc10c26b770f069b573c8d1f72443a6bdc6f3762e4b28b062",
+    "config.json": "cdc41e15696844d1b745971081bcfcab10e3b93e924471c7008e8579078f5fac",
+    "protocol.json": "65823e04d8352ca0abf4ebe7e7abb3c7a53f6d593e660a9d99fde4278e70ab00"
+  },
+  "user_s": 17.583129,
+  "sys_s": 0.061319,
+  "peak_rss_KiB": 104316,
+  "exit_code": 0,
+  "wall_s": 17.65614641830325,
+  "started_utc": "20261129T071240818183Z"
+}

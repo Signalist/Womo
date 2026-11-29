@@ -1,0 +1,202 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2606.27354",
+    "checked_utc": "2026-11-29T07:07:49.017859+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2606.27354",
+        "status": 200,
+        "bytes_read": 43592,
+        "sha256": "f306433f0993baf52258882bc2077e4c2824f26a2af7408a852cb9003db5f83e"
+      }
+    ],
+    "title": "[2606.27354] Error-Conditioned Neural Solvers",
+    "metadata_description": "Abstract page for arXiv paper 2606.27354: Error-Conditioned Neural Solvers",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/AI4Science-WestlakeU/wdno",
+    "checked_utc": "2026-11-29T07:07:50.792980+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/wdno",
+        "status": 200,
+        "bytes_read": 6939,
+        "sha256": "b761778f1ed6c1284da4b3b57099e0f8a0dbb7c2b5dee1bd5a70af5b3f333c48"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/wdno/main/README.md",
+        "status": 200,
+        "bytes_read": 5121,
+        "sha256": "e6b7f5981f9d1db9bf84569e9fc66a8cd861656fa1dccb432e2ab348c45c162e"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-03-08T17:32:51Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1W1tbQ7ltIDEQdHzUarFo9EYMe4ngxXcz",
+      "https://drive.google.com/drive/u/2/folders/1qjYXG53Y6cSK24EeyKLqab3kAzs961we"
+    ],
+    "field_notes": [
+      "The datasets can be downloaded respectively in [link](https://drive.google.com/drive/folders/1W1tbQ7ltIDEQdHzUarFo9EYMe4ngxXcz)."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/snap-stanford/lamp",
+    "checked_utc": "2026-11-29T07:08:03.055891+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/snap-stanford/lamp",
+        "status": 200,
+        "bytes_read": 6511,
+        "sha256": "7c96bd348dbcf7de69cb383e72b5fdb3e25b53bbe900ed9dafbcd8b0eb02b751"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/snap-stanford/lamp/master/README.md",
+        "status": 200,
+        "bytes_read": 13641,
+        "sha256": "a0961d3e0ad90048795d4df25e23ee22dc698d772c4fdd907a09548f60c29707"
+      }
+    ],
+    "branch": "master",
+    "code_license": "MIT",
+    "updated": "2024-01-30T14:29:08Z",
+    "data_links": [
+      "https://data.pyg.org/whl/torch-1.10.2+cu113.html",
+      "https://drive.google.com/drive/folders/1ld5I86mPC7wWTxPhbCtG2AcH0vLW3o25?usp=share_link",
+      "https://github.com/snap-stanford/lamp/tree/master/datasets",
+      "https://drive.google.com/drive/folders/1ioR5gjYeQaNQMvqrdMYMZI-0n5k5UM8f"
+    ],
+    "field_notes": [
+      "It is the first fully DL-based surrogate model that jointly learns the evolution model, and optimizes spatial resolutions to reduce computational cost, learned via reinforcement learning."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/tum-pbs/apebench",
+    "checked_utc": "2026-11-29T07:08:03.594067+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/tum-pbs/apebench",
+        "status": 200,
+        "bytes_read": 6387,
+        "sha256": "038ca5a70bc1779bf12b53d8612d2e04bacb61ce2ca9a7c113c632e2d59e7eb6"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/tum-pbs/apebench/main/README.md",
+        "status": 200,
+        "bytes_read": 8409,
+        "sha256": "dec318b79f0f79f0715080843b77c7cff904b2fba59e84c2a5d7d896cb115e31"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-06-01T14:26:27Z",
+    "data_links": [],
+    "field_notes": [
+      "<a href=\"https://github.com/ceyron/apebench/blob/main/LICENSE.txt\">",
+      "<img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"License\">",
+      "## License",
+      "MIT, see [here](https://github.com/Ceyron/apebench/blob/main/LICENSE.txt)"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/d529b943af3dba734f8a7d49efcb6d09-Abstract-Conference.html",
+    "checked_utc": "2026-11-29T07:08:06.592162+00:00",
+    "downloads": [
+      {
+        "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/d529b943af3dba734f8a7d49efcb6d09-Abstract-Conference.html",
+        "status": 200,
+        "bytes_read": 10134,
+        "sha256": "ab046b6cb368fab57c0240ee5752d2b883ba4608f41ef59bc79d8570d0df9e70"
+      }
+    ],
+    "title": "PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://polymathic-ai.org/the_well/",
+    "checked_utc": "2026-11-29T07:08:07.097375+00:00",
+    "downloads": [
+      {
+        "url": "https://polymathic-ai.org/the_well/",
+        "status": 200,
+        "bytes_read": 50442,
+        "sha256": "cc07b8ba292a0c20b5748ecf743189570c183ad549167909ba103dcfceba0ac4"
+      }
+    ],
+    "title": "The Well",
+    "metadata_description": "",
+    "status": "metadata_read"
+  }
+]

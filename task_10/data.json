@@ -1,0 +1,86 @@
+[
+  {
+    "asset": "JEPA-WMs",
+    "entry": "https://huggingface.co/datasets/facebook/jepa-wms",
+    "type": "观测与动作轨迹",
+    "fields_units_dt": "多环境视频/episode和trajectory HDF5；传感器、动作单位和帧率按环境；本地未解码。",
+    "access_and_use": "HF gated=auto，未授权请求401；元数据可见。PushT/Wall等具体子集可用性需在合法授权后逐项验。",
+    "version_or_snapshot": "6116f042ae7ae4c8e3f1fd2f194f432615664182",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 11077458958,
+    "gated_flag": "auto"
+  },
+  {
+    "asset": "DiffPhyCon",
+    "entry": "https://github.com/AI4Science-WestlakeU/diffphycon",
+    "type": "模拟器、已有数据、模型",
+    "fields_units_dt": "一维受控 Burgers u(x,t) 与 f(x,t)；场与动作采样网格取决于生成配置；无统一 SI 单位。",
+    "access_and_use": "README 有作者 Drive；未验证整包字节、独立数据许可和场的原生 dt。可用本地生成器替代的成本要另计。",
+    "version_or_snapshot": "2025-11-04T16:00:39Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "CL-DiffPhyCon",
+    "entry": "https://github.com/AI4Science-WestlakeU/CL_DiffPhyCon",
+    "type": "控制算法与数据入口",
+    "fields_units_dt": "状态、动作、闭环重规划步；依环境定义；大规模二维训练数据有单独供给限制。",
+    "access_and_use": "官方代码及 Drive 链接，训练数据条款与包内字段未实读。",
+    "version_or_snapshot": "2025-10-19T17:02:46Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "PDEControlGym",
+    "entry": "https://github.com/lukebhan/PDEControlGym",
+    "type": "仿真环境",
+    "fields_units_dt": "边界控制输入、状态、reward；热方程或双曲 PDE；空间网格和步长由环境配置。",
+    "access_and_use": "源仓可见，未安装，任务轨迹待生成；预训练策略另列在作者 Hugging Face；没有固定语料总字节。",
+    "version_or_snapshot": "2026-09-22T21:04:12Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "CALVIN",
+    "entry": "https://github.com/mees/calvin",
+    "type": "仿真环境、语言与动作轨迹",
+    "fields_units_dt": "RGB/RGB-D、动作、机器人状态和语言指令；原始时间和动作尺度依环境，不从像素推 SI。",
+    "access_and_use": "debug 1.299 GB，D→D 177.38 GB；作者 HTTP 服务器核大小。未核原始数据独立许可。",
+    "version_or_snapshot": "2025-09-08T08:52:01Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "TD-MPC2",
+    "entry": "https://huggingface.co/datasets/nicklashansen/tdmpc2",
+    "type": "离线多任务轨迹与独立仿真环境",
+    "fields_units_dt": "状态、连续动作、回报等随环境；控制频率/单位不同，离线记录缺反事实转移。",
+    "access_and_use": "HF 数据集目录；各训练集合与单任务模拟器须分开，未执行。",
+    "version_or_snapshot": "d0364e9b4451761012e548b4269b7c6c02234c49",
+    "data_license_from_record": "mit",
+    "code_license_only": null,
+    "listed_bytes": 147732977466,
+    "gated_flag": false
+  },
+  {
+    "asset": "GFM v14 full53",
+    "entry": "local:../GFM-single-sr/v14_200khz_200ms",
+    "type": "冻结求解器、权重与仿真轨迹",
+    "fields_units_dt": "11个工况/动作参数，53态，七通道 V/A，200 kHz，轨迹0.2 s；q11 唯一；六类动作。",
+    "access_and_use": "冻结10000轨迹；本轮72条原始波形重算，私有本地不外传。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  }
+]

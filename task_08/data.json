@@ -1,0 +1,110 @@
+[
+  {
+    "asset": "PDEBench Burgers",
+    "entry": "https://huggingface.co/datasets/pdebench/Burgers",
+    "type": "模拟轨迹",
+    "fields_units_dt": "tensor[trajectory,time,x]，x-coordinate、t-coordinate；实读间隔约0.01，HDF5 无 SI 单位。时间坐标202项，场201帧。",
+    "access_and_use": "实读标量和切片；DaRUS v8.0 总目录3.903 TB，单黏性分片8.233 GB；以坐标与字段长度对齐。",
+    "version_or_snapshot": "97bf5bb5315b9a083b4f9fc03e5c84d35286d52c",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 98795622843,
+    "gated_flag": false
+  },
+  {
+    "asset": "PDEArena conditioned NS",
+    "entry": "https://huggingface.co/datasets/pdearena/NavierStokes-2D-conditoned",
+    "type": "模拟轨迹",
+    "fields_units_dt": "u 标量、vx、vy、buo_y、t、dt、dx、dy；实读 test/dt=1.5，test/t 前两项 18、19.52727，保存间隔应以 t 核对，单位未声明。",
+    "access_and_use": "HDF5 实读；仓库名原样保留 conditoned 拼写；按浮力参数与 IC 分开。",
+    "version_or_snapshot": "777ab1693937a050f4e22c271c4c4797b24952ab",
+    "data_license_from_record": "mit",
+    "code_license_only": null,
+    "listed_bytes": 81748626047,
+    "gated_flag": false
+  },
+  {
+    "asset": "The Well Rayleigh–Bénard",
+    "entry": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard",
+    "type": "模拟轨迹",
+    "fields_units_dt": "浮力、压力、二维速度，Ra、Pr，保存帧间隔0.25模型时间；无 SI 单位属性。",
+    "access_and_use": "实读；每片5×200×512×128；速度有两个分量。",
+    "version_or_snapshot": "10e143ebedae8a9b1c699b95d5b1eb8feaae09b5",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 369955301199,
+    "gated_flag": false
+  },
+  {
+    "asset": "CLEVRER",
+    "entry": "https://clevrer.csail.mit.edu/",
+    "type": "事件、视频与问答",
+    "fields_units_dt": "合成碰撞事件、对象、干预问题；粒子/物件属性或像素，原始帧率和量纲未从载荷验证。",
+    "access_and_use": "官方训练视频 12.355 GB，标注 0.157 GB；HTTP range 核实字节数；独立数据许可未确认。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "DiffusionPDE",
+    "entry": "https://github.com/generativepde/DiffusionPDE",
+    "type": "数据、预训练先验、推断代码",
+    "fields_units_dt": "Darcy等为[N,X,Y]，时变NS为[N,X,Y,T]，Burgers为[N,X,T]；dt/单位依生成器。",
+    "access_and_use": "官方 Drive，样本未解码；数据与模型分别列出，包大小及单独数据条款未确认。",
+    "version_or_snapshot": "2025-04-29T22:30:28Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "NOASSERTION",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "RealPDEBench cylinder",
+    "entry": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench",
+    "type": "PIV 实测及配套仿真",
+    "fields_units_dt": "官方real声明 u,v；实包另含 vo 和 t,x,y；数值侧另有 p。实读9937.h5场3990×64×128、原生时间坐标间隔0.005。速度量纲未从该分片确定。",
+    "access_and_use": "真实 Arrow 整片实读；本地比赛启动包另为合成；工况对应不意味着逐帧逐点同轨迹。",
+    "version_or_snapshot": "171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38",
+    "data_license_from_record": "cc-by-nc-4.0",
+    "code_license_only": null,
+    "listed_bytes": 782826083797,
+    "gated_flag": false
+  },
+  {
+    "asset": "Physion",
+    "entry": "https://physion-benchmark.github.io/",
+    "type": "视觉物理仿真视频",
+    "fields_units_dt": "场景物件、可见视频及模拟状态，面向接触等读出问题；SI 标定及帧率未解码。",
+    "access_and_use": "作者数据下载指向官方 GitHub；当前无载荷、总字节和许可核验。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "Physion++",
+    "entry": "https://dingmyu.github.io/physion_v2/",
+    "type": "隐藏物体属性与视觉轨迹",
+    "fields_units_dt": "训练/readout/test 归档；物理属性与事件标签，帧率和物件量纲待逐包读取。",
+    "access_and_use": "训练29.919 GB、测试3.892 GB；S3 range核大小。作者论文附录明确数据与配套代码为 MIT，网页自身 CC BY-SA。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "MIT, paper appendix",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "CALVIN",
+    "entry": "https://github.com/mees/calvin",
+    "type": "仿真环境、语言与动作轨迹",
+    "fields_units_dt": "RGB/RGB-D、动作、机器人状态和语言指令；原始时间和动作尺度依环境，不从像素推 SI。",
+    "access_and_use": "debug 1.299 GB，D→D 177.38 GB；作者 HTTP 服务器核大小。未核原始数据独立许可。",
+    "version_or_snapshot": "2025-09-08T08:52:01Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  }
+]

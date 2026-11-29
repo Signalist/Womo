@@ -1,0 +1,418 @@
+[
+  {
+    "url": "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html",
+    "checked_utc": "2026-11-29T07:09:19.274410+00:00",
+    "downloads": [
+      {
+        "url": "https://argoverse.github.io/user-guide/datasets/motion_forecasting.html",
+        "status": 200,
+        "bytes_read": 15616,
+        "sha256": "e87ccc972be1d6b0f4a55a0b3701b9731cf59a46aeb50b3e423ec9da3e6c529d"
+      }
+    ],
+    "title": "Motion Forecasting - Argoverse User Guide",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2410.05363",
+    "checked_utc": "2026-11-29T07:20:18.966820+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2410.05363",
+        "status": 200,
+        "bytes_read": 43850,
+        "sha256": "8ed52d00918e24031ee4e13a6efcd8c0b06c2d71298262ad38503aa1f5dccddb"
+      }
+    ],
+    "title": "[2410.05363] Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation",
+    "metadata_description": "Abstract page for arXiv paper 2410.05363: Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2501.16411",
+    "checked_utc": "2026-11-29T07:20:18.967188+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2501.16411",
+        "status": 200,
+        "bytes_read": 43968,
+        "sha256": "530edff0e6719faca4c4d8d178f7d9e47382453451f7af9b0f110c2a6d6751cf"
+      }
+    ],
+    "title": "[2501.16411] PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding",
+    "metadata_description": "Abstract page for arXiv paper 2501.16411: PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.27354",
+    "checked_utc": "2026-11-29T07:07:49.017859+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2606.27354",
+        "status": 200,
+        "bytes_read": 43592,
+        "sha256": "f306433f0993baf52258882bc2077e4c2824f26a2af7408a852cb9003db5f83e"
+      }
+    ],
+    "title": "[2606.27354] Error-Conditioned Neural Solvers",
+    "metadata_description": "Abstract page for arXiv paper 2606.27354: Error-Conditioned Neural Solvers",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2608.28515",
+    "checked_utc": "2026-11-29T07:07:49.120978+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2608.28515",
+        "status": 200,
+        "bytes_read": 40404,
+        "sha256": "fa1da2b6316aec85463b9c4f820e1d2ee113a6f3dfeb342d4b68af3497e4a807"
+      }
+    ],
+    "title": "[2608.28515] Conformal Uncertainty Quantification Guarantees for Neural Operators",
+    "metadata_description": "Abstract page for arXiv paper 2608.28515: Conformal Uncertainty Quantification Guarantees for Neural Operators",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.29609",
+    "checked_utc": "2026-11-29T07:09:19.275146+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2611.29609",
+        "status": 200,
+        "bytes_read": 42403,
+        "sha256": "ecd93491bbd2f5b373519164a389ca146c62e1b4cac998ffbbbf093aad848fd9"
+      }
+    ],
+    "title": "[2611.29609] JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding",
+    "metadata_description": "Abstract page for arXiv paper 2611.29609: JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/PKU-Alignment/safety-gymnasium",
+    "checked_utc": "2026-11-29T07:07:53.110594+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PKU-Alignment/safety-gymnasium",
+        "status": 200,
+        "bytes_read": 7137,
+        "sha256": "42313c4e0be87bf27c529cd31f11f9c9280aa62f6e5cb14ea5aa48de2b72eaf4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PKU-Alignment/safety-gymnasium/main/README.md",
+        "status": 200,
+        "bytes_read": 29947,
+        "sha256": "3a45b8eb81dbe02d235e83d2e0d070d248cb37e8723eae0e166797bf18a8164e"
+      }
+    ],
+    "branch": "main",
+    "code_license": "Apache-2.0",
+    "updated": "2026-07-21T04:04:21Z",
+    "data_links": [
+      "https://img.shields.io/github/license/PKU-Alignment/safety-gymnasium?label=license&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMi43NSAyLjc1YS43NS43NSAwIDAwLTEuNSAwVjQuNUg5LjI3NmExLjc1IDEuNzUgMCAwMC0uOTg1LjMwM0w2LjU5NiA1Ljk1N0EuMjUuMjUgMCAwMTYuNDU1IDZIMi4zNTNhLjc1Ljc1IDAgMTAwIDEuNUgzLjkzTC41NjMgMTUuMThhLjc2Mi43NjIgMCAwMC4yMS44OGMuMDguMDY0LjE2MS4xMjUuMzA5LjIyMS4xODYuMTIxLjQ1Mi4yNzguNzkyLjQzMy42OC4zMTEgMS42NjIuNjIgMi44NzYuNjJhNi45MTkgNi45MTkgMCAwMDIuODc2LS42MmMuMzQtLjE1NS42MDYtLjMxMi43OTItLjQzMy4xNS0uMDk3LjIzLS4xNTguMzEtLjIyM2EuNzUuNzUgMCAwMC4yMDktLjg3OEw1LjU2OSA3LjVoLjg4NmMuMzUxIDAgLjY5NC0uMTA2Ljk4NC0uMzAzbDEuNjk2LTEuMTU0QS4yNS4yNSAwIDAxOS4yNzUgNmgxLjk3NXYxNC41SDYuNzYzYS43NS43NSAwIDAwMCAxLjVoMTAuNDc0YS43NS43NSAwIDAwMC0xLjVIMTIuNzVWNmgxLjk3NGMuMDUgMCAuMS4wMTUuMTQuMDQzbDEuNjk3IDEuMTU0Yy4yOS4xOTcuNjMzLjMwMy45ODQuMzAzaC44ODZsLTMuMzY4IDcuNjhhLjc1Ljc1IDAgMDAuMjMuODk2Yy4wMTIuMDA5IDAgMCAuMDAyIDBhMy4xNTQgMy4xNTQgMCAwMC4zMS4yMDZjLjE4NS4xMTIuNDUuMjU2Ljc5LjRhNy4zNDMgNy4zNDMgMCAwMDIuODU1LjU2OCA3LjM0MyA3LjM0MyAwIDAwMi44NTYtLjU2OWMuMzM4LS4xNDMuNjA0LS4yODcuNzktLjM5OWEzLjUgMy41IDAgMDAuMzEtLjIwNi43NS43NSAwIDAwLjIzLS44OTZMMjAuMDcgNy41aDEuNTc4YS43NS43NSAwIDAwMC0xLjVoLTQuMTAyYS4yNS4yNSAwIDAxLS4xNC0uMDQzbC0xLjY5Ny0xLjE1NGExLjc1IDEuNzUgMCAwMC0uOTg0LS4zMDNIMTIuNzVWMi43NXpNMi4xOTMgMTUuMTk4YTUuNDE4IDUuNDE4IDAgMDAyLjU1Ny42MzUgNS40MTggNS40MTggMCAwMDIuNTU3LS42MzVMNC43NSA5LjM2OGwtMi41NTcgNS44M3ptMTQuNTEtLjAyNGMuMDgyLjA0LjE3NC4wODMuMjc1LjEyNi41My4yMjMgMS4zMDUuNDUgMi4yNzIuNDVhNS44NDYgNS44NDYgMCAwMDIuNTQ3LS41NzZMMTkuMjUgOS4zNjdsLTIuNTQ3IDUuODA3eiI+PC9wYXRoPjwvc3ZnPgo="
+    ],
+    "field_notes": [
+      "<a href=\"https://github.com/PKU-Alignment/safety-gymnasium/blob/HEAD/LICENSE\">![License](https://img.shields.io/github/license/PKU-Alignment/safety-gymnasium?label=license&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBmaWxsLXJ",
+      "## License",
+      "Safety-Gymnasium is released under Apache License 2.0."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/StanfordASL/hj_reachability",
+    "checked_utc": "2026-11-29T07:07:54.200371+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/StanfordASL/hj_reachability",
+        "status": 200,
+        "bytes_read": 6678,
+        "sha256": "3803199206df28fca25b27ad8fa5772bad58e96794a467f12997e71d5f970fdc"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/StanfordASL/hj_reachability/main/README.md",
+        "status": 200,
+        "bytes_read": 2689,
+        "sha256": "ead46911dcddc608cd3c9d1568cfa0eefea75a223fe75c0cf9b525dad453544b"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-11-08T00:05:54Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/learnsyslab/safe-control-gym",
+    "checked_utc": "2026-11-29T07:07:59.356610+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/learnsyslab/safe-control-gym",
+        "status": 200,
+        "bytes_read": 6993,
+        "sha256": "0e72446d54ddbf9c48490afdb5cbd77773d1860125010a3b6c9f8d7624e7f62f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/learnsyslab/safe-control-gym/main/README.md",
+        "status": 200,
+        "bytes_read": 11383,
+        "sha256": "6b7394464c1ccbd1f3f43f705be278c9c707716e5ee93c5d44b89a7732b5ccf8"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-04-29T14:25:54Z",
+    "data_links": [],
+    "field_notes": [
+      "> ^^ Speed-up = Elapsed Simulation Time / Elapsed Wall Clock Time; on a 2.30GHz Quad-Core i7-1068NG7 with 32GB 3733MHz LPDDR4X; no GPU"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/sisl/AdaptiveStressTestingToolbox",
+    "checked_utc": "2026-11-29T07:17:08.136390+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/sisl/AdaptiveStressTestingToolbox",
+        "status": 200,
+        "bytes_read": 6796,
+        "sha256": "bd4ccabf95c037171119585bf2d480723d51d3e7f0f0f189f9947a35b8bd7da4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sisl/AdaptiveStressTestingToolbox/master/README.md",
+        "status": 404,
+        "bytes_read": 14,
+        "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+      },
+      {
+        "url": "https://api.github.com/repos/sisl/AdaptiveStressTestingToolbox/readme",
+        "status": 200,
+        "bytes_read": 5842,
+        "sha256": "0f16ede31588d1dc9bf44dc6029232de7a0e32baa034cff03836345a422af133"
+      }
+    ],
+    "branch": "master",
+    "code_license": "MIT",
+    "updated": "2022-12-08T10:56:13Z",
+    "data_links": [],
+    "field_notes": [
+      "|build-status| |docs| |coverage| |license|",
+      "* Free software: MIT license",
+      ".. |license| image:: https://img.shields.io/badge/license-MIT-yellow.svg",
+      ":alt: License",
+      ":target: https://github.com/sisl/AdaptiveStressTestingToolbox/blob/master/LICENSE"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/smlbansal/deepreach",
+    "checked_utc": "2026-11-29T07:08:02.078345+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/smlbansal/deepreach",
+        "status": 200,
+        "bytes_read": 5110,
+        "sha256": "6713503849cf2ae3bb0509d557626dd49b32ed09ffa36debb7c120ff489ebd46"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/smlbansal/deepreach/public_release/README.md",
+        "status": 200,
+        "bytes_read": 5274,
+        "sha256": "cfd1ab0333304bcc12c51856457c93b479b0ba1f132396662e18ce01402f5964"
+      }
+    ],
+    "branch": "public_release",
+    "code_license": null,
+    "updated": "2026-05-13T17:42:30Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://neuraloperator.github.io/stable/modules/generated/neuralop.models.UQNO.html",
+    "checked_utc": "2026-11-29T07:08:06.105581+00:00",
+    "downloads": [
+      {
+        "url": "https://neuraloperator.github.io/stable/modules/generated/neuralop.models.UQNO.html",
+        "status": 200,
+        "bytes_read": 14875,
+        "sha256": "31f6e398c1260f4661b142c00dada15852ba67823d67c8557b64461e211cd498"
+      }
+    ],
+    "title": "neuralop.models.UQNO — neuraloperator 2.0.0 documentation",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v267/hu25t.html",
+    "checked_utc": "2026-11-29T07:08:07.924792+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v267/hu25t.html",
+        "status": 200,
+        "bytes_read": 17908,
+        "sha256": "b3863dc42f2bd2cc0650fe6cb21effa26dcd1407c1fd0734a0b0a6b00c677033"
+      }
+    ],
+    "title": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control",
+    "metadata_description": "From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE ControlPeiyan Hu, Xiaowei Qian, Wenhao Deng, Rui Wang, Haod...",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v267/meng25c.html",
+    "checked_utc": "2026-11-29T07:08:08.059773+00:00",
+    "downloads": [
+      {
+        "url": "https://proceedings.mlr.press/v267/meng25c.html",
+        "status": 200,
+        "bytes_read": 18476,
+        "sha256": "c97d31045646328fcefd4ef484ae53afa8a957e0d6c93faa7df005d9c3a54626"
+      }
+    ],
+    "title": "Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation",
+    "metadata_description": "Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video GenerationFanqing Meng, Jiaqi Liao, Xinyu Tan, Quanfeng Lu,&n...",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://realpdebench.github.io/datasets/",
+    "checked_utc": "2026-11-29T07:08:08.221489+00:00",
+    "downloads": [
+      {
+        "url": "https://realpdebench.github.io/datasets/",
+        "status": 200,
+        "bytes_read": 75122,
+        "sha256": "db5b592a331cc332b66a0b90a17eeb7006f6b5ad9edccf2de1193b6d587eb19e"
+      }
+    ],
+    "title": "Datasets Overview - RealPDEBench",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://waymo.com/open/",
+    "checked_utc": "2026-11-29T07:08:08.246004+00:00",
+    "downloads": [
+      {
+        "url": "https://waymo.com/open/",
+        "status": 200,
+        "bytes_read": 76384,
+        "sha256": "6e8c54ba6ae7a40b1324e31d2a2cdfae06ca043f33ee337af483c6a30c6a7e16"
+      }
+    ],
+    "title": "About – Waymo Open Dataset",
+    "metadata_description": "About Waymo Open Dataset",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://waymo.com/open/data/motion/",
+    "checked_utc": "2026-11-29T07:09:22.861435+00:00",
+    "downloads": [
+      {
+        "url": "https://waymo.com/open/data/motion/",
+        "status": 200,
+        "bytes_read": 898198,
+        "sha256": "4f9b40ced6a8e1cb99d2edb4dbcfe40c2b7aa7a4f2830f5a36524e845391843b"
+      }
+    ],
+    "title": "Sign in - Google Accounts",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://waymo.com/research/occupancy-flow-fields-for-motion-forecasting-in-autonomous-driving/",
+    "checked_utc": "2026-11-29T07:08:08.267514+00:00",
+    "downloads": [
+      {
+        "url": "https://waymo.com/research/occupancy-flow-fields-for-motion-forecasting-in-autonomous-driving/",
+        "status": 200,
+        "bytes_read": 110170,
+        "sha256": "81142d11aeb316fb6a69cc9d1af463b5925954c41f2e7dedb41525b4c2a9c0ff"
+      }
+    ],
+    "title": "Occupancy Flow Fields for Motion Forecasting in Autonomous Driving",
+    "metadata_description": "We propose Occupancy Flow Fields, a new representation for motion forecasting of multiple agents, an important task in autonomous driving. Our representation is a spatio-temporal grid with each grid cell containing both the probability of the cell being occupied by any agent, and a two-dimensional flow vector representing the direction and magnitude of the motion in that cell. Our method successfully mitigates shortcomings of the two most commonly-used representations for motion forecasting: trajectory sets and occupancy grids. Although occupancy grids efficiently represent the probabilistic l",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://www.argoverse.org/av2.html",
+    "checked_utc": "2026-11-29T07:08:08.272448+00:00",
+    "downloads": [
+      {
+        "url": "https://www.argoverse.org/av2.html",
+        "status": 200,
+        "bytes_read": 42396,
+        "sha256": "7c0d10084ee14174314d2692df16899a13b331a65fa716eebc93d5f2d865d21d"
+      }
+    ],
+    "title": "Argoverse 2",
+    "metadata_description": "Public datasets supported by highly detailed maps to test, experiment, and teach self-driving vehicles how to understand the world around them.",
+    "status": "metadata_read"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "asset": "The Well Gray–Scott",
+    "entry": "https://huggingface.co/datasets/polymathic-ai/gray_scott_reaction_diffusion",
+    "type": "模拟轨迹",
+    "fields_units_dt": "A、B 浓度场，F、k，周期边界；作者仿真步1 s，选定文件的保存帧坐标0、10。",
+    "access_and_use": "实读两通道，20×1001×128×128/分片。每个参数组合的不同初值须整组分配。",
+    "version_or_snapshot": "913ef5679d5c4b4ccd6fcd52c055509dfbf190f9",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 157992254338,
+    "gated_flag": false
+  },
+  {
+    "asset": "The Well Rayleigh–Bénard",
+    "entry": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard",
+    "type": "模拟轨迹",
+    "fields_units_dt": "浮力、压力、二维速度，Ra、Pr，保存帧间隔0.25模型时间；无 SI 单位属性。",
+    "access_and_use": "实读；每片5×200×512×128；速度有两个分量。",
+    "version_or_snapshot": "10e143ebedae8a9b1c699b95d5b1eb8feaae09b5",
+    "data_license_from_record": "cc-by-4.0",
+    "code_license_only": null,
+    "listed_bytes": 369955301199,
+    "gated_flag": false
+  },
+  {
+    "asset": "BubbleML 2",
+    "entry": "https://huggingface.co/datasets/hpcforge/BubbleML_2",
+    "type": "模拟轨迹",
+    "fields_units_dt": "二维沸腾，多流体、温度、速度和相界面量；无量纲时间依工况，HDF5+JSON。",
+    "access_and_use": "HF 数据卡、清单；未取训练分片。不能混用 v1/v2 或相邻窗口。",
+    "version_or_snapshot": "262b6556bba330187bae0dfbd6f04e0622c3c853",
+    "data_license_from_record": "cc-by-nc-sa-4.0",
+    "code_license_only": null,
+    "listed_bytes": 2551435601190,
+    "gated_flag": false
+  },
+  {
+    "asset": "LagrangeBench",
+    "entry": "https://zenodo.org/records/10021925",
+    "type": "SPH 粒子轨迹",
+    "fields_units_dt": "粒子位置、粒子类型及元数据，速度可由位置与保存间隔计算，dt/采样 stride/单位按 case 文件读。",
+    "access_and_use": "Zenodo 文件表8.369 GB、CC BY 4.0；2D LDC 单包0.359 GB，未解压。",
+    "version_or_snapshot": "record 10021925",
+    "data_license_from_record": {
+      "id": "cc-by-4.0"
+    },
+    "code_license_only": null,
+    "listed_bytes": 8369373825,
+    "gated_flag": null
+  },
+  {
+    "asset": "LAMP",
+    "entry": "https://github.com/snap-stanford/lamp",
+    "type": "重网格训练代码与发布数据",
+    "fields_units_dt": "节点位置、物理量、网格连接与预算；随系统配置，未核 timestep 或各文件大小。",
+    "access_and_use": "作者 Drive 链接可见；代码 MIT，独立数据条款未确认。",
+    "version_or_snapshot": "2024-01-30T14:29:08Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "WDNO",
+    "entry": "https://github.com/AI4Science-WestlakeU/wdno",
+    "type": "生成与训练代码、数据和模型入口",
+    "fields_units_dt": "受控物理演化的小波表示，场/网格/采样率依原始数据。",
+    "access_and_use": "可审计代码，未下载发布包；单独数据条款、大小和 dt 未确认。",
+    "version_or_snapshot": "2026-03-08T17:32:51Z",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  }
+]

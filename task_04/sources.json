@@ -1,0 +1,610 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2403.12553",
+    "checked_utc": "2026-11-29T07:07:47.681722+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2403.12553",
+        "status": 200,
+        "bytes_read": 42695,
+        "sha256": "66e782d1cdf3cb1fc1206cb72827dfd76158ad8d201b8b4511c58e3bfff3a4d8"
+      }
+    ],
+    "title": "[2403.12553] Pretraining Codomain Attention Neural Operators for Solving Multiphysics PDEs",
+    "metadata_description": "Abstract page for arXiv paper 2403.12553: Pretraining Codomain Attention Neural Operators for Solving Multiphysics PDEs",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/AI4Science-WestlakeU/wdno",
+    "checked_utc": "2026-11-29T07:07:50.792980+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/AI4Science-WestlakeU/wdno",
+        "status": 200,
+        "bytes_read": 6939,
+        "sha256": "b761778f1ed6c1284da4b3b57099e0f8a0dbb7c2b5dee1bd5a70af5b3f333c48"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/wdno/main/README.md",
+        "status": 200,
+        "bytes_read": 5121,
+        "sha256": "e6b7f5981f9d1db9bf84569e9fc66a8cd861656fa1dccb432e2ab348c45c162e"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-03-08T17:32:51Z",
+    "data_links": [
+      "https://drive.google.com/drive/folders/1W1tbQ7ltIDEQdHzUarFo9EYMe4ngxXcz",
+      "https://drive.google.com/drive/u/2/folders/1qjYXG53Y6cSK24EeyKLqab3kAzs961we"
+    ],
+    "field_notes": [
+      "The datasets can be downloaded respectively in [link](https://drive.google.com/drive/folders/1W1tbQ7ltIDEQdHzUarFo9EYMe4ngxXcz)."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/HPCForge/BubbleML",
+    "checked_utc": "2026-11-29T07:07:51.645675+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/HPCForge/BubbleML",
+        "status": 200,
+        "bytes_read": 6203,
+        "sha256": "c66f0957a95b937cd32b478bced6337f07b1fbfdb23f28d45ea7fa12dc37edbc"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HPCForge/BubbleML/main/README.md",
+        "status": 200,
+        "bytes_read": 4648,
+        "sha256": "49167ecf15ad7e763cf6343a23f47b1b19313fc1b7c369db068adfeef93bfa71"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2026-02-02T21:48:01Z",
+    "data_links": [
+      "https://proceedings.neurips.cc/paper_files/paper/2023/hash/01726ae05d72ddba3ac784a5944fa1ef-Abstract-Datasets_and_Benchmarks.html",
+      "https://huggingface.co/datasets/hpcforge/BubbleML_2"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/google-deepmind/deepmind-research",
+    "checked_utc": "2026-11-29T07:07:58.737778+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/google-deepmind/deepmind-research",
+        "status": 200,
+        "bytes_read": 7324,
+        "sha256": "bad32dd7d87d20570d7b7a57b4f672d29d8f0f8623f9b12a2d73fb0305d62f6d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/google-deepmind/deepmind-research/master/README.md",
+        "status": 200,
+        "bytes_read": 6871,
+        "sha256": "76424f9373d1265afb27e2e7551d5d1473a652d219506813846bf256523dbc8c"
+      }
+    ],
+    "branch": "master",
+    "code_license": "Apache-2.0",
+    "updated": "2026-06-17T13:51:27Z",
+    "data_links": [
+      "https://deepmind.com/research/open-source/open-source-datasets/"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/neuraloperator/CoDA-NO",
+    "checked_utc": "2026-11-29T07:08:00.875186+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/neuraloperator/CoDA-NO",
+        "status": 200,
+        "bytes_read": 6437,
+        "sha256": "052125878787bdd73ca427d5600416d487ac0c0323d82cb79fd45813605452e8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/neuraloperator/CoDA-NO/main/README.md",
+        "status": 200,
+        "bytes_read": 7490,
+        "sha256": "ef122a9bb0b157a4f1f037b438cfe3c19e15788f3dfdb23faea641c73988493d"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2025-06-05T17:18:21Z",
+    "data_links": [
+      "https://huggingface.co/datasets/ashiq24/FSI-pde-dataset",
+      "https://huggingface.co/datasets/ashiq24/Rayleigh_Benard_Convection"
+    ],
+    "field_notes": [
+      "├── mesh.h5                         # Initial mesh",
+      "│   │   │       ├── displacement.h5 # Displacements for mu=1.0, x1=-4, x2=-4",
+      "│   │   │       ├── velocity.h5     # Velocity field for mu=1.0, x1=-4, x2=-4",
+      "│   │   │       └── pressure.h5     # Pressure field for mu=1.0, x1=-4, x2=-4",
+      "│   │   │       ├── displacement.h5",
+      "│   │   │       ├── velocity.h5",
+      "│   │   │       └── pressure.h5",
+      "│   │   │       ├── displacement.h5",
+      "│   │   │       ├── velocity.h5",
+      "│   │   │       └── pressure.h5"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/snap-stanford/lamp",
+    "checked_utc": "2026-11-29T07:08:03.055891+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/snap-stanford/lamp",
+        "status": 200,
+        "bytes_read": 6511,
+        "sha256": "7c96bd348dbcf7de69cb383e72b5fdb3e25b53bbe900ed9dafbcd8b0eb02b751"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/snap-stanford/lamp/master/README.md",
+        "status": 200,
+        "bytes_read": 13641,
+        "sha256": "a0961d3e0ad90048795d4df25e23ee22dc698d772c4fdd907a09548f60c29707"
+      }
+    ],
+    "branch": "master",
+    "code_license": "MIT",
+    "updated": "2024-01-30T14:29:08Z",
+    "data_links": [
+      "https://data.pyg.org/whl/torch-1.10.2+cu113.html",
+      "https://drive.google.com/drive/folders/1ld5I86mPC7wWTxPhbCtG2AcH0vLW3o25?usp=share_link",
+      "https://github.com/snap-stanford/lamp/tree/master/datasets",
+      "https://drive.google.com/drive/folders/1ioR5gjYeQaNQMvqrdMYMZI-0n5k5UM8f"
+    ],
+    "field_notes": [
+      "It is the first fully DL-based surrogate model that jointly learns the evolution model, and optimizes spatial resolutions to reduce computational cost, learned via reinforcement learning."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/tumaer/lagrangebench",
+    "checked_utc": "2026-11-29T07:08:03.734735+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/tumaer/lagrangebench",
+        "status": 200,
+        "bytes_read": 6421,
+        "sha256": "aed59760c74eab9236a0fbd75e636b6a13c560f066e0e829eceda783d55b6692"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/tumaer/lagrangebench/main/README.md",
+        "status": 200,
+        "bytes_read": 15500,
+        "sha256": "80475b456489ab924637d3d55f12a3a6f13628a0f77fba810bb721b9e7525bb4"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-04-21T12:56:04Z",
+    "data_links": [
+      "https://colab.research.google.com/github/tumaer/lagrangebench/blob/main/notebooks/datasets.ipynb",
+      "https://colab.research.google.com/github/tumaer/lagrangebench/blob/main/notebooks/gns_data.ipynb",
+      "https://zenodo.org/doi/10.5281/zenodo.10021925",
+      "https://drive.google.com/file/d/19TO4PaFGcryXOFFKs93IniuPZKEcaJ37/view",
+      "https://drive.google.com/file/d/1llGtakiDmLfarxk6MUAtqj6sLleMQ7RL/view",
+      "https://drive.google.com/file/d/1uYusVlP1ykUNuw58vo7Wss-xyTMmopAn/view",
+      "https://drive.google.com/file/d/108dZVWs2qxAvKiboeEBW-nIcv-aslhYP/view",
+      "https://drive.google.com/file/d/1JvdsW0H6XrgC2_cwV3pP66cAm9j1-AXc/view",
+      "https://drive.google.com/file/d/1D_wgs2pD9pTXoJK76yi-R0K2tY_T6lPn/view",
+      "https://drive.google.com/file/d/16bJz3VfSMxOG1II8kCg5DlzGhjvdip2p/view",
+      "https://drive.google.com/file/d/1_6rHxK81vzrdIMPtJ7rIkeoUgsTeKmSn/view",
+      "https://drive.google.com/file/d/1DEkXxrebS9eyLSMlc_ztHrqlh29NgLXC/view",
+      "https://drive.google.com/file/d/1ivJnHTgfbQ0IJujc5O0CUoQNiGU4zi_d/view",
+      "https://drive.google.com/file/d/1yo-qgShLd1sgS1u5zkMXdJvhuPBwEQQE/view",
+      "https://drive.google.com/file/d/1Qczh3Z_z0grTuRuPDHyiYLzV1zg7Liz9/view",
+      "https://drive.google.com/file/d/1b3IIkxk5VcWiT8Oyqg1wex8-ZfJv2g_v/view",
+      "https://drive.google.com/file/d/1ZIg7FXc1l3C4ekc9WvVvjHEl5KKxOA_U/view",
+      "https://doi.org/10.5281/zenodo.10491868}"
+    ],
+    "field_notes": [
+      "[![License](https://img.shields.io/pypi/l/lagrangebench)](https://github.com/tumaer/lagrangebench/blob/main/LICENSE)"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://hpcforge.github.io/BubbleML/",
+    "checked_utc": "2026-11-29T07:09:20.687063+00:00",
+    "downloads": [
+      {
+        "url": "https://hpcforge.github.io/BubbleML/",
+        "status": 200,
+        "bytes_read": 7114,
+        "sha256": "e07ce07f5f373c000d1c6f4e490a59ab84c231025ccc20e88bf335f5428c7d0d"
+      }
+    ],
+    "title": "BubbleML | A multiphase multiphysics dataset and benchmarks for scientific machine learning",
+    "metadata_description": "A multiphase multiphysics dataset and benchmarks for scientific machine learning",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/hpcforge/BubbleML_2",
+    "checked_utc": "2026-11-29T07:17:09.521579+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/hpcforge/BubbleML_2?blobs=true",
+        "status": 200,
+        "bytes_read": 82585,
+        "sha256": "f1fd73dda11debfa60277941804242dcb1884af17c0315c1677593422b4ee443"
+      },
+      {
+        "url": "https://huggingface.co/datasets/hpcforge/BubbleML_2/raw/262b6556bba330187bae0dfbd6f04e0622c3c853/README.md",
+        "status": 200,
+        "bytes_read": 1807,
+        "sha256": "8bee6ae25618ba1616a701f3e70413e2587296a2a7871d82b51c7b15a79944da"
+      }
+    ],
+    "revision": "262b6556bba330187bae0dfbd6f04e0622c3c853",
+    "license": "cc-by-nc-sa-4.0",
+    "gated": false,
+    "file_count": 341,
+    "listed_bytes": 2551435601190,
+    "used_storage": 2585006801654,
+    "files_sample": [
+      [
+        ".gitattributes",
+        17072
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-13.25pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-13.25pct-chf.json",
+        5445
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-22.75pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-22.75pct-chf.json",
+        7831
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-33.74pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-33.74pct-chf.json",
+        10719
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-77.01pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-77.01pct-chf.json",
+        21758
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-86.97pct-chf.hdf5",
+        22194678768
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/case-86.97pct-chf.json",
+        24304
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-13.25pct-chf.hdf5",
+        7385934832
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-13.25pct-chf.json",
+        5445
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-22.75pct-chf.hdf5",
+        7385934832
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-22.75pct-chf.json",
+        7831
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-77.01pct-chf.hdf5",
+        7385934832
+      ],
+      [
+        "FlowBoiling-ConstantHeatFlux-FC72-2D/test-77.01pct-chf.json",
+        21758
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.5.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.6.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.7.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.8.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-1.9.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-2.0.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-2.1.hdf5",
+        8605910912
+      ],
+      [
+        "FlowBoiling-VelScale-FC72-2D/inletVelScale-2.2.hdf5",
+        4305110912
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-sa-4.0",
+      "**BubbleML_2** is a high-fidelity dataset of boiling simulations in 2D for three fluids (FC-72, Liquid N2 and R515B). It provides paired time-series fields stored in HDF5 (.hdf5) files together with metadata (.json) and explicit train/test splits.",
+      "They are chosen for each individual forecasting task in our paper, viz. Single Bubble, Saturated Pool Boiling, Subcooled Pool Boiling, Flow Boiling- Varying Inlet Velocity and",
+      "Each example in ds_train / ds_test has the following fields:",
+      "NumPy array of shape (time_window=5, fields=4, HEIGHT, WIDTH)",
+      "NumPy array of shape (time_window=5, fields=4, HEIGHT, WIDTH)",
+      "Non-dimensionalized Thermal Conductivity, Stefan Number, Prandtl Number, Nucleation wait time and the Heater temperature.",
+      "[inv_reynolds, cpgas, mugas, rhogas, thcogas, stefan, prandtl, heater.nucWaitTime, heater.wallTemp]"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard",
+    "checked_utc": "2026-11-29T07:08:05.827005+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/polymathic-ai/rayleigh_benard?blobs=true",
+        "status": 200,
+        "bytes_read": 30094,
+        "sha256": "f615d5ac1cb310e1ef58f0e0a7a78096b23b7554fc9bbadef75f6bfdf414e7e1"
+      },
+      {
+        "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/raw/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/README.md",
+        "status": 200,
+        "bytes_read": 6352,
+        "sha256": "e3982558406506f69c6d03b57672289e08c4d28f9c5b23026b231766729f03ce"
+      }
+    ],
+    "revision": "10e143ebedae8a9b1c699b95d5b1eb8feaae09b5",
+    "license": "cc-by-4.0",
+    "gated": false,
+    "file_count": 113,
+    "listed_bytes": 369955301199,
+    "used_storage": 369954897966,
+    "files_sample": [
+      [
+        ".gitattributes",
+        12110
+      ],
+      [
+        "README.md",
+        6352
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_10.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_1e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_2.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_2e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_5.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_5e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_10.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_1e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_2.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_2e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_5.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_5e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_10.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_1e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_2.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_2e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_5.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_5e-1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e8_Prandtl_1.hdf5",
+        1082130432
+      ],
+      [
+        "data/test/rayleigh_benard_Rayleigh_1e8_Prandtl_10.hdf5",
+        1082130432
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-4.0",
+      "- time-series-forecasting",
+      "- multivariate-time-series-forecasting",
+      "While we solve equations in the frequency domain, the original time-domain problem is",
+      "where \\\\(\\Delta = \\nabla \\cdot \\nabla\\\\) is the spatial Laplacian, \\\\(b\\\\) is the buoyancy, \\\\(u = (u_x,u_y)\\\\) the (horizontal and vertical) velocity, and \\\\(p\\\\) is the pressure, \\\\(\\vec{e}_z\\\\) is the unit vector in the vertical direction, with the additional constraints \\\\(\\int p = 0\\\\) (pressure gauge).",
+      "Table: VRMSE metrics on test sets (lower is better). Best results are shown in bold. VRMSE is scaled such that predicting the mean value of the target field results in a score of 1.",
+      "**Dimension of discretized data:** 200 timesteps of",
+      "512 \\\\(\\times\\\\) 128 images.",
+      "**Fields are available in the data:** buoyancy (scalar field), pressure (scalar field), velocity (vector field).",
+      "**Number of simulations:** 1750 (35 PDE parameters \\\\(\\times\\\\) 50 initial conditions).",
+      "**Size of the ensemble of all simulations:** 358.4 GB.",
+      "**Initial conditions:** the buoyancy is composed of a dumped noise added to a linear background  \\\\(b(t=0) = (Lz-z)\\times\\delta b_0 + z(Lz-z) \\times\\epsilon\\\\) where \\\\(\\epsilon\\\\) is a Gaussian white noise of scale \\\\(10^{-3}\\\\).",
+      "The other fields \\\\(u\\\\) and \\\\(p\\\\) are initialized to \\\\(0\\\\).",
+      "**Simulation time-step:** 0.25.",
+      "**Total time range (\\\\(t_{min}\\\\) to \\\\(t_{max}\\\\)):** \\\\(t_{min} = 0\\\\), \\\\(t_{max} = 50\\\\).",
+      "**Approximate time to generate the data: per input parameter** from \\\\(\\sim6\\,000s\\\\) to \\\\(\\sim 50\\,000s\\\\) (high Rayleigh numbers take longer), total: \\\\(\\sim 60\\\\) hours."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://lagrangebench.readthedocs.io/en/latest/pages/data.html",
+    "checked_utc": "2026-11-29T07:09:21.793424+00:00",
+    "downloads": [
+      {
+        "url": "https://lagrangebench.readthedocs.io/en/latest/pages/data.html",
+        "status": 200,
+        "bytes_read": 68790,
+        "sha256": "cbc719878137ed9d0c14514ee87861b293c9d3ef7f7a0c4abcf39636924b8f3a"
+      }
+    ],
+    "title": "Data — LagrangeBench  documentation",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/18d2e6c115da385ff6a7ac53655ae95e-Abstract-Datasets_and_Benchmarks_Track.html",
+    "checked_utc": "2026-11-29T07:09:21.818146+00:00",
+    "downloads": [
+      {
+        "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/18d2e6c115da385ff6a7ac53655ae95e-Abstract-Datasets_and_Benchmarks_Track.html",
+        "status": 200,
+        "bytes_read": 9923,
+        "sha256": "e80c1a11bbdf82abc63a09a3d6dbca40ff52a04ae46ea03da48c864df81be27e"
+      }
+    ],
+    "title": "Bubbleformer: Forecasting Boiling with Transformers",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://polymathic-ai.org/the_well/",
+    "checked_utc": "2026-11-29T07:08:07.097375+00:00",
+    "downloads": [
+      {
+        "url": "https://polymathic-ai.org/the_well/",
+        "status": 200,
+        "bytes_read": 50442,
+        "sha256": "cc07b8ba292a0c20b5748ecf743189570c183ad549167909ba103dcfceba0ac4"
+      }
+    ],
+    "title": "The Well",
+    "metadata_description": "",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://zenodo.org/records/10021925",
+    "checked_utc": "2026-11-29T07:17:11.810969+00:00",
+    "downloads": [
+      {
+        "url": "https://zenodo.org/api/records/10021925",
+        "status": 200,
+        "bytes_read": 6166,
+        "sha256": "aa4d0ca90f1f84dcb815de21767737522003e1720cdec3587fe2b34c1b375e3e"
+      }
+    ],
+    "revision": null,
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      [
+        "2D_LDC_2708_10kevery100.zip",
+        358811551,
+        "md5:f527ab73f69afc0d176a229f4b812cd5"
+      ],
+      [
+        "3D_TGV_8000_10kevery100.zip",
+        2072806952,
+        "md5:72582bb7bc9c5eb1d358cb15a56092c6"
+      ],
+      [
+        "3D_LDC_8160_10kevery100.zip",
+        1474571716,
+        "md5:bbd3045a20b967bce03d4f414e34a299"
+      ],
+      [
+        "2D_TGV_2500_10kevery100.zip",
+        447838559,
+        "md5:a35144c1859351124cb67049c06c8614"
+      ],
+      [
+        "2D_DAM_5740_20kevery100.zip",
+        1414036538,
+        "md5:fc84137cdcbf37188896fc1b63c17fd8"
+      ],
+      [
+        "2D_RPF_3200_20kevery100.zip",
+        902339715,
+        "md5:76d1435fdf8a302cfa5b984fdffdd9ff"
+      ],
+      [
+        "3D_RPF_8000_10kevery100.zip",
+        1698968794,
+        "md5:19b1a741e531d528279709964f2fa535"
+      ]
+    ],
+    "access": "open",
+    "status": "metadata_read"
+  }
+]

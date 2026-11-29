@@ -1,0 +1,7 @@
+{
+  "hypothesis": "用单一误差指示器调节计算能否改善长时精度成本前沿",
+  "baseline_and_data": "APEBench/PDEArena KS；固定步长、步长加倍估计、固定细化",
+  "design": "锁定训练时域，按2/4/8倍物理时间比较；单轨迹分组，观察频谱、相关时间、稳定与开销",
+  "decision": "冻结、过度耗散及更慢均不能晋级",
+  "selection": "NOT_RUN"
+}

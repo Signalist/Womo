@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "TopoDiff",
+    "entry": "https://decode.mit.edu/projects/topodiff/",
+    "type": "优化结构和载荷、预训练模型",
+    "fields_units_dt": "二维拓扑、载荷、体积分数、物理场；静力问题，无 dt，载荷/材料尺度随有限元设置。",
+    "access_and_use": "作者 Dropbox 入口，三个数据包与权重；总字节、独立数据协议及载荷单位未核实。",
+    "version_or_snapshot": "see URL / frozen manifest; no version confirmed",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": null,
+    "gated_flag": null
+  },
+  {
+    "asset": "OpenTO",
+    "entry": "https://huggingface.co/datasets/OpenTO/OpenTO",
+    "type": "静态优化几何",
+    "fields_units_dt": "NITO_test 分片有 topology、loads、boundary conditions、volume fraction、aspect ratio；静力无 dt，单位未标。",
+    "access_and_use": "2.702 MB parquet 读到一行；HF 卡未列总体数据许可证；TopoDiT 是独立权重。",
+    "version_or_snapshot": "c553a645a10feb46d4906c899fd354c1f8f2db13",
+    "data_license_from_record": "未见独立数据声明或见正文条款；生成器无固定数据许可",
+    "code_license_only": null,
+    "listed_bytes": 2221469697,
+    "gated_flag": false
+  },
+  {
+    "asset": "DiffuMeta",
+    "entry": "https://github.com/li-zhengz/DiffusionMetamaterials",
+    "type": "代数表示材料拓扑、数据与权重",
+    "fields_units_dt": "晶格几何及目标响应；静态属性的单位和条件依材料，未核数据字典。",
+    "access_and_use": "代码 Zenodo 1.647 MB；实际数据与权重在 ETH，仓储返回429，字节数未确认；DataCite 记录标 CC BY 4.0。",
+    "version_or_snapshot": "2026-11-26T14:40:36Z",
+    "data_license_from_record": "DataCite record 10.3929/ethz-b-000746797: CC BY 4.0",
+    "code_license_only": "MIT",
+    "listed_bytes": null,
+    "gated_flag": null
+  }
+]

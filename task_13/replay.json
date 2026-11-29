@@ -1,0 +1,662 @@
+{
+  "samples": [
+    {
+      "id": 9870,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9156,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9102,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9612,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9300,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9222,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9768,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9000,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9678,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9864,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9546,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9750,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9877,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9349,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9823,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9019,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9151,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9835,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9757,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9991,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9559,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9979,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9055,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9925,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9164,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9554,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9500,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9782,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9626,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9170,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9122,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9842,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9002,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9380,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9854,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9362,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9051,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9795,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9207,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9039,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9741,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9351,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9153,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9195,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9669,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9159,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9165,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9015,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9832,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9988,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9454,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9796,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9634,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9568,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9490,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9106,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9934,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9868,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9178,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9850,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9383,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9233,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9587,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9227,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9089,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9425,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9509,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9953,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9779,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9101,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9083,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    },
+    {
+      "id": 9371,
+      "delta_max": 0.0,
+      "admission_label_agrees": true
+    }
+  ],
+  "ms": {
+    "incumbent": [
+      3.018488,
+      2.926814,
+      3.398858,
+      2.937024,
+      26.742669,
+      3.212943,
+      27.029285,
+      2.889935,
+      2.913761,
+      2.90461,
+      2.950047,
+      25.727534,
+      3.160775,
+      3.548743,
+      2.977829,
+      3.413277,
+      2.990704,
+      3.318174,
+      2.973196,
+      3.040796,
+      3.356694,
+      3.012296,
+      3.110883,
+      3.089389,
+      25.685706,
+      26.06569,
+      2.958329,
+      24.896941,
+      2.901921,
+      3.02003,
+      3.00954,
+      2.925369,
+      2.926204,
+      3.063351,
+      26.785101,
+      3.543655,
+      3.034079,
+      3.026548,
+      3.013506,
+      3.050942,
+      3.046273,
+      3.059808,
+      3.003397,
+      3.005707,
+      3.003527,
+      2.906815,
+      3.041397,
+      3.060135,
+      3.431708,
+      27.393997,
+      3.162596,
+      3.071262,
+      3.109957,
+      3.165114,
+      26.044831,
+      3.175776,
+      25.278614,
+      3.187042,
+      3.100293,
+      26.047052,
+      26.583922,
+      25.894924,
+      3.192358,
+      3.407258,
+      3.105685,
+      3.182195,
+      26.579895,
+      3.128526,
+      26.216932,
+      3.165894,
+      3.111867,
+      3.107836
+    ],
+    "tree_0.05": [
+      7.448185,
+      7.814344,
+      8.280063,
+      7.266205,
+      7.257242,
+      7.23558,
+      7.188589,
+      7.12279,
+      7.18405,
+      7.14394,
+      7.207148,
+      7.154694,
+      7.788722,
+      7.807001,
+      7.283776,
+      7.78486,
+      7.248398,
+      7.580461,
+      7.225461,
+      7.298075,
+      7.615947,
+      7.247037,
+      7.401535,
+      7.358185,
+      7.257269,
+      7.602301,
+      7.168904,
+      7.201158,
+      7.128157,
+      7.377545,
+      7.373144,
+      7.221999,
+      7.196394,
+      7.309939,
+      7.383703,
+      7.366911,
+      7.303165,
+      7.296958,
+      7.338712,
+      7.333261,
+      7.358587,
+      7.361789,
+      7.293697,
+      7.261199,
+      7.241633,
+      7.204266,
+      7.38919,
+      7.30164,
+      7.71419,
+      7.424654,
+      7.461626,
+      7.358306,
+      7.647723,
+      7.447283,
+      7.373602,
+      7.439871,
+      7.364735,
+      7.454377,
+      7.448285,
+      7.440391,
+      7.570609,
+      7.316406,
+      7.463944,
+      7.784112,
+      7.289415,
+      7.372104,
+      7.338629,
+      7.329064,
+      7.309171,
+      7.359167,
+      7.28062,
+      7.24378
+    ],
+    "simple_0.05": [
+      2.919302,
+      2.842077,
+      2.785751,
+      2.856872,
+      2.800701,
+      2.794836,
+      2.843838,
+      2.779888,
+      2.821508,
+      2.760402,
+      2.813683,
+      2.783887,
+      3.00086,
+      3.315796,
+      2.844511,
+      3.229327,
+      2.851394,
+      3.155499,
+      2.865334,
+      2.942588,
+      3.258654,
+      2.902291,
+      2.965817,
+      2.916116,
+      2.900097,
+      2.949816,
+      2.820225,
+      2.775157,
+      2.825039,
+      2.918089,
+      2.928924,
+      2.840033,
+      2.869561,
+      2.888984,
+      2.901291,
+      2.910262,
+      2.873117,
+      2.911988,
+      2.876848,
+      2.864535,
+      2.892269,
+      2.883024,
+      2.871788,
+      2.934013,
+      2.8479,
+      2.828255,
+      2.932057,
+      2.860533,
+      3.348701,
+      2.975851,
+      3.012471,
+      2.91764,
+      2.975735,
+      3.04474,
+      2.99887,
+      3.066105,
+      2.937745,
+      3.022785,
+      3.010952,
+      2.981694,
+      3.185288,
+      2.89661,
+      3.079545,
+      3.313432,
+      2.92559,
+      3.044792,
+      3.017086,
+      3.021551,
+      3.019966,
+      3.004961,
+      3.001816,
+      2.913431
+    ],
+    "calculator": [
+      26.847194,
+      26.029419,
+      27.637887,
+      26.410242,
+      25.551515,
+      26.508491,
+      27.585111,
+      25.327956,
+      26.867621,
+      26.044958,
+      26.756675,
+      26.845646,
+      26.018833,
+      26.470441,
+      25.432416,
+      26.59262,
+      25.552325,
+      27.152115,
+      25.596306,
+      27.492737,
+      25.683301,
+      26.432437,
+      25.31483,
+      26.404124,
+      26.745868,
+      26.775215,
+      25.654354,
+      25.736082,
+      26.376225,
+      25.394575,
+      27.131682,
+      25.663154,
+      26.553048,
+      25.426255,
+      25.71484,
+      26.685714,
+      26.007382,
+      26.432375,
+      25.550486,
+      26.572409,
+      25.524113,
+      26.364878,
+      26.069841,
+      26.643518,
+      25.376305,
+      26.946386,
+      26.106442,
+      26.496853,
+      25.715315,
+      26.074595,
+      26.754146,
+      25.780864,
+      26.840584,
+      25.670276,
+      26.984347,
+      26.803131,
+      26.033437,
+      25.740612,
+      27.218714,
+      26.400623,
+      25.696219,
+      24.957884,
+      25.899327,
+      30.283861,
+      26.091213,
+      26.458504,
+      26.955515,
+      25.811102,
+      27.33084,
+      26.635835,
+      26.129182,
+      26.781508
+    ]
+  }
+}

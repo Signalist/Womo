@@ -1,0 +1,558 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2405.19101",
+    "checked_utc": "2026-11-29T07:17:08.130054+00:00",
+    "downloads": [
+      {
+        "url": "https://arxiv.org/abs/2405.19101",
+        "status": 200,
+        "bytes_read": 44236,
+        "sha256": "ab2ddce1ad81d3c55e76271c084df75a314f28ba5c051b82e9d5f3716b4fff9e"
+      }
+    ],
+    "title": "[2405.19101] Poseidon: Efficient Foundation Models for PDEs",
+    "metadata_description": "Abstract page for arXiv paper 2405.19101: Poseidon: Efficient Foundation Models for PDEs",
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/HaoZhongkai/DPOT",
+    "checked_utc": "2026-11-29T07:07:51.970441+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/HaoZhongkai/DPOT",
+        "status": 200,
+        "bytes_read": 5063,
+        "sha256": "5b5fedbb9b0e20ae17d759eea9363d288b1b09b8b773f90ca05232204e8649c8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/HaoZhongkai/DPOT/main/README.md",
+        "status": 200,
+        "bytes_read": 5344,
+        "sha256": "aa8183a33995084b7d916cc3ac554b3cc5cb28805a501274e5f2e17bf3666ef0"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2024-06-10T03:38:42Z",
+    "data_links": [
+      "https://huggingface.co/hzk17/DPOT",
+      "https://drive.google.com/drive/folders/1UnbQh2WWc6knEHbLn-ZaXrKUZhp7pjt-",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://microsoft.github.io/pdearena/datadownload/"
+    ],
+    "field_notes": [
+      "model = DPOTNet(img_size=128, patch_size=8, mixing_type='afno', in_channels=4, in_timesteps=10, out_timesteps=1, out_channels=4, normalize=False, embed_dim=512, modes=32, depth=4, n_blocks=4, mlp_ratio=1, out_layer_dim=32, n_cls=12)"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/PolymathicAI/the_well",
+    "checked_utc": "2026-11-29T07:07:53.117602+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PolymathicAI/the_well",
+        "status": 200,
+        "bytes_read": 6503,
+        "sha256": "a832302c7d00471055f04fea799b845469d69ef1d8511a9962ea54959f12d0cb"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/master/README.md",
+        "status": 200,
+        "bytes_read": 8878,
+        "sha256": "d1a68b0b408e253f29df453217a98492fc1425836ad1556258a2a518f03f245a"
+      }
+    ],
+    "branch": "master",
+    "code_license": "BSD-3-Clause",
+    "updated": "2026-10-19T03:30:16Z",
+    "data_links": [
+      "https://img.shields.io/badge/datasets-%20?logo=huggingface&logoColor=%23FFD21E&label=Hugging%20Face&labelColor=%236B7280&color=%23FFD21E",
+      "https://huggingface.co/collections/polymathic-ai/the-well-67e129f4ca23e0447395d74c",
+      "https://github.com/PolymathicAI/the_well/blob/master/docs/tutorials/dataset.ipynb",
+      "https://github.com/PolymathicAI/the_well/tree/master/the_well/data",
+      "https://huggingface.co/collections/polymathic-ai/the-well-benchmark-models-67e69bd7cd8e60229b5cd43e"
+    ],
+    "field_notes": [
+      "# The Well: 15TB of Physics Simulations",
+      "Welcome to the Well, a large-scale collection of machine learning datasets containing numerical simulations of a wide variety of spatiotemporal physical systems. The Well draws from domain scientists and numerical software developers to provide 15TB of data across 16 datasets covering diverse domains such as biological systems, fluid dynamics, acou",
+      "The Well datasets range between 6.9GB and 5.1TB of data each, for a total of 15TB for the full collection. Ensure that your system has enough free disk space to accomodate the datasets you wish to download."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/PolymathicAI/walrus",
+    "checked_utc": "2026-11-29T07:07:53.250580+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/PolymathicAI/walrus",
+        "status": 200,
+        "bytes_read": 6257,
+        "sha256": "6831f7f4abfdddada0984be0c6a341ca73d87edf302dc9fe8bae771d8f4a0b5b"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PolymathicAI/walrus/main/README.md",
+        "status": 200,
+        "bytes_read": 7189,
+        "sha256": "ff93f9009112fdeeef101897d6e213dc6f60c9eea04d3433269eb22f6107d2b0"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2026-06-23T20:14:04Z",
+    "data_links": [
+      "https://huggingface.co/polymathic-ai/walrus"
+    ],
+    "field_notes": [
+      "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)",
+      "## License",
+      "This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/camlab-ethz/poseidon",
+    "checked_utc": "2026-11-29T07:07:55.371448+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/camlab-ethz/poseidon",
+        "status": 200,
+        "bytes_read": 6354,
+        "sha256": "bebd85cf1b32469f41f2379a329ce33b0d5e2c8d0b5383150e1618feb202f12a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/camlab-ethz/poseidon/main/README.md",
+        "status": 200,
+        "bytes_read": 7695,
+        "sha256": "1de23a322e287501b2abb76200fb8f8e2297e7689e80d7a0d87466e292759700"
+      }
+    ],
+    "branch": "main",
+    "code_license": null,
+    "updated": "2025-04-10T15:10:17Z",
+    "data_links": [
+      "https://huggingface.co/collections/camlab-ethz/poseidon-664fa125729c53d8607e209a",
+      "https://huggingface.co/collections/camlab-ethz/poseidon-downstream-tasks-664fa237cd6b0c097971ef14",
+      "https://huggingface.co/docs/accelerate/en/index",
+      "https://huggingface.co/docs/huggingface_hub/en/guides/cli#huggingface-cli-download"
+    ],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/felix-lyx/prose",
+    "checked_utc": "2026-11-29T07:07:56.957436+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/felix-lyx/prose",
+        "status": 200,
+        "bytes_read": 5073,
+        "sha256": "f395ad6fdeff4a1b329b402ff3d5a25ed6f89fb84c543a966dac68ce1e6fafda"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/felix-lyx/prose/main/README.md",
+        "status": 200,
+        "bytes_read": 2070,
+        "sha256": "ca0464ca0e0333fdd0df1b2758aa78e373c92eb9f9b21f8da68abeea4569e4ce"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2025-11-10T03:29:35Z",
+    "data_links": [],
+    "field_notes": [],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/functoreality/pdeformer-2",
+    "checked_utc": "2026-11-29T07:07:57.109737+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/functoreality/pdeformer-2",
+        "status": 200,
+        "bytes_read": 5539,
+        "sha256": "34ba3113ed6990d951b6740f63aa0bc8e58dcfa0de755b6d363a343ca5ee1a22"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/functoreality/pdeformer-2/main/README.md",
+        "status": 200,
+        "bytes_read": 13439,
+        "sha256": "2afd00c4433da98752669e2f2b03a988632aba86c8fd298994d3e29bccb535ac"
+      }
+    ],
+    "branch": "main",
+    "code_license": "Apache-2.0",
+    "updated": "2026-06-12T16:22:48Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/api/access/datafile/133021",
+      "https://data-download.obs.cn-northeast-227.dlaicc.com/dedalus_v5.1/Baseline2D/dedalus_v5.1_Baseline2D_INSTracer_icA_noP_db1_nu0.001D0.01_seed0.hdf5",
+      "https://github.com/functoreality/pdefoundry-2/blob/main/download/pdefoundry2_small_data.sh"
+    ],
+    "field_notes": [
+      "The current PDEformer-2 model for two-dimensional PDEs, pretrained on a dataset of **approximately 40TB**, can directly handle 2D PDEs with different **computational domains, boundary conditions, number of variables, and time dependencies**, and quickly obtain predicted solutions at **any spatio-temporal location**.",
+      "# Predict the solution using PDEformer (with spatial resolution 32) and plot",
+      "* (2) Download the data file [2D_rdb_NA_NA.h5](https://darus.uni-stuttgart.de/api/access/datafile/133021) from PDEBench;",
+      "[dedalus_v5.1_Baseline2D_INSTracer_icA_noP_db1_nu0.001D0.01_seed0.hdf5](https://data-download.obs.cn-northeast-227.dlaicc.com/dedalus_v5.1/Baseline2D/dedalus_v5.1_Baseline2D_INSTracer_icA_noP_db1_nu0.001D0.01_seed0.hdf5)."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdearena/pdearena",
+    "checked_utc": "2026-11-29T07:08:01.257346+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdearena/pdearena",
+        "status": 200,
+        "bytes_read": 6108,
+        "sha256": "54d345f6c45151357996b4ef7142f4e0d998e6ed2c84cc62b65d7aa6b70b0d20"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdearena/pdearena/main/README.md",
+        "status": 200,
+        "bytes_read": 3807,
+        "sha256": "505e4b0845951ec50a1adacedd34f5f7418f04b69107824b24e76783a9a941de"
+      }
+    ],
+    "branch": "main",
+    "code_license": "MIT",
+    "updated": "2024-09-14T22:36:15Z",
+    "data_links": [],
+    "field_notes": [
+      "Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us"
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://github.com/pdebench/PDEBench",
+    "checked_utc": "2026-11-29T07:08:01.840365+00:00",
+    "downloads": [
+      {
+        "url": "https://api.github.com/repos/pdebench/PDEBench",
+        "status": 200,
+        "bytes_read": 6443,
+        "sha256": "fd6b99c3c8466b3ff2b2811e94bb7f92030f8d0edfd120d752996454d2629e07"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pdebench/PDEBench/main/README.md",
+        "status": 200,
+        "bytes_read": 22423,
+        "sha256": "2e135f822e790be9a86e561d4c071d78ae3f4faea8e415db74d9e243ca519aff"
+      }
+    ],
+    "branch": "main",
+    "code_license": "NOASSERTION",
+    "updated": "2026-03-30T08:34:19Z",
+    "data_links": [
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+      "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2986-red",
+      "https://doi.org/10.18419/darus-2986",
+      "https://img.shields.io/badge/DOI-doi%3A10.18419%2Fdarus--2987-red",
+      "https://doi.org/10.18419/darus-2987",
+      "https://doi.org/10.18419/darus-2986}",
+      "https://data61.csiro.au/"
+    ],
+    "field_notes": [
+      "- initial_step: int, number of time steps used as input for FNO and U-Net.",
+      "- t_train: int, number of the last time step used for training (for",
+      "- reduced_resolution: int, factor to downsample spatial resolution.",
+      "- unroll_step: int, number of time steps to backpropagate in the pushforward",
+      "## License",
+      "MIT licensed, except where otherwise stated. See `LICENSE.txt` file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/camlab-ethz/Poseidon-T",
+    "checked_utc": "2026-11-29T07:20:18.971218+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/camlab-ethz/Poseidon-T?blobs=true",
+        "status": 200,
+        "bytes_read": 1839,
+        "sha256": "0d13941432d1fb0fbeeb1866fbaf26bf721b5d9abe95ca2423f1d4cc1125cd88"
+      },
+      {
+        "url": "https://huggingface.co/camlab-ethz/Poseidon-T/raw/ec976ed5d25883ec9db4e486ebbeeefa9e08303b/README.md",
+        "status": 200,
+        "bytes_read": 474,
+        "sha256": "612aea0c96947745031bbd8b3c4aedbdd9b2d0b49375e9331892958cf494126c"
+      }
+    ],
+    "revision": "ec976ed5d25883ec9db4e486ebbeeefa9e08303b",
+    "license": "cc-by-nc-4.0",
+    "gated": false,
+    "file_count": 5,
+    "listed_bytes": 166593914,
+    "used_storage": 166590981,
+    "files_sample": [
+      [
+        ".gitattributes",
+        1519
+      ],
+      [
+        "README.md",
+        474
+      ],
+      [
+        "config.json",
+        940
+      ],
+      [
+        "model.safetensors",
+        83200584
+      ],
+      [
+        "pytorch_model.bin",
+        83390397
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-4.0",
+      "It is trained on a computational grid of size 128 x 128 and expects density, velocity in horizontal direction, velocity in vertical direction, and pressure as inputs."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/datasets/camlab-ethz/CE-RP",
+    "checked_utc": "2026-11-29T07:20:18.972066+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/datasets/camlab-ethz/CE-RP?blobs=true",
+        "status": 200,
+        "bytes_read": 4388,
+        "sha256": "96a2c99888ed7b2f09fd6614e85256c291d6b9ab804c597e9f919bede985e8a3"
+      },
+      {
+        "url": "https://huggingface.co/datasets/camlab-ethz/CE-RP/raw/8e41d262cf3e26d1f6a9fce0047d9c3e4d4aea4e/README.md",
+        "status": 200,
+        "bytes_read": 927,
+        "sha256": "9672e4c61ccb4f13356455a463937b7a4c913aee7ccd2f87fcb9ab248702da3f"
+      }
+    ],
+    "revision": "8e41d262cf3e26d1f6a9fce0047d9c3e4d4aea4e",
+    "license": "cc-by-nc-4.0",
+    "gated": false,
+    "file_count": 17,
+    "listed_bytes": 68828679961,
+    "used_storage": 68828673730,
+    "files_sample": [
+      [
+        ".gitattributes",
+        2955
+      ],
+      [
+        "README.md",
+        927
+      ],
+      [
+        "assemble_data.py",
+        2349
+      ],
+      [
+        "data_0.nc",
+        4921250231
+      ],
+      [
+        "data_1.nc",
+        4921250231
+      ],
+      [
+        "data_10.nc",
+        4921250231
+      ],
+      [
+        "data_11.nc",
+        4921250231
+      ],
+      [
+        "data_12.nc",
+        4921250231
+      ],
+      [
+        "data_13.nc",
+        4852420727
+      ],
+      [
+        "data_2.nc",
+        4921250231
+      ],
+      [
+        "data_3.nc",
+        4921250231
+      ],
+      [
+        "data_4.nc",
+        4921250231
+      ],
+      [
+        "data_5.nc",
+        4921250231
+      ],
+      [
+        "data_6.nc",
+        4921250231
+      ],
+      [
+        "data_7.nc",
+        4921250231
+      ],
+      [
+        "data_8.nc",
+        4921250231
+      ],
+      [
+        "data_9.nc",
+        4921250231
+      ]
+    ],
+    "field_notes": [
+      "license: cc-by-nc-4.0",
+      "- 21 (time steps)",
+      "- 5 (density, horizontal velocity, vertical velocity, pressure, energy)",
+      "It was simulated on the unit square up to T=1 and saved as uniformly spaced in space and time."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/hzk17/DPOT",
+    "checked_utc": "2026-11-29T07:17:09.876782+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/hzk17/DPOT?blobs=true",
+        "status": 200,
+        "bytes_read": 1953,
+        "sha256": "17d3319e6ac6523045b22c9804a2dafd83207d7f7fb6cd49098764fa846187ea"
+      },
+      {
+        "url": "https://huggingface.co/hzk17/DPOT/raw/2adec1cf9a55942f1456aa7463cd7ade908398d0/README.md",
+        "status": 200,
+        "bytes_read": 2860,
+        "sha256": "c6b1f2c4aa716d10be2505c8d4682159ba8cadc1208adba1420154cb3ef3b018"
+      }
+    ],
+    "revision": "2adec1cf9a55942f1456aa7463cd7ade908398d0",
+    "license": "apache-2.0",
+    "gated": false,
+    "file_count": 9,
+    "listed_bytes": 20408723688,
+    "used_storage": 20407622599,
+    "files_sample": [
+      [
+        ".gitattributes",
+        1519
+      ],
+      [
+        "README.md",
+        2860
+      ],
+      [
+        "model_H.pth",
+        12373296424
+      ],
+      [
+        "model_L.pth",
+        6108498199
+      ],
+      [
+        "model_M.pth",
+        1465654063
+      ],
+      [
+        "model_S.pth",
+        369697951
+      ],
+      [
+        "model_Ti.pth",
+        90475962
+      ],
+      [
+        "resources/dpot.jpg",
+        322637
+      ],
+      [
+        "resources/dpot_result.jpg",
+        774073
+      ]
+    ],
+    "field_notes": [
+      "license: apache-2.0",
+      "model = DPOTNet(img_size=128, patch_size=8, mixing_type='afno', in_channels=4, in_timesteps=10, out_timesteps=1, out_channels=4, normalize=False, embed_dim=512, modes=32, depth=4, n_blocks=4, mlp_ratio=1, out_layer_dim=32, n_cls=12)",
+      "All datasets are stored using hdf5 format, containing  `data`  field. Some datasets are stored with individual hdf5 files, others are stored within a single hdf5 file."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://huggingface.co/polymathic-ai/walrus",
+    "checked_utc": "2026-11-29T07:08:06.061031+00:00",
+    "downloads": [
+      {
+        "url": "https://huggingface.co/api/models/polymathic-ai/walrus?blobs=true",
+        "status": 200,
+        "bytes_read": 2696,
+        "sha256": "bc8748183bfcdece5e68e391d9c8d3466c503a0eb6a063ac06a21a3e8952bf30"
+      },
+      {
+        "url": "https://huggingface.co/polymathic-ai/walrus/raw/f8fd578e7d8a15d2e510d32d5952b9eddc37548c/README.md",
+        "status": 200,
+        "bytes_read": 5605,
+        "sha256": "9e1c487094d80417c029839ba0a5c8a1d9297e3aceb8e809451a5fc9ad563781"
+      }
+    ],
+    "revision": "f8fd578e7d8a15d2e510d32d5952b9eddc37548c",
+    "license": "mit",
+    "gated": false,
+    "file_count": 5,
+    "listed_bytes": 10289970907,
+    "used_storage": 10289957174,
+    "files_sample": [
+      [
+        ".gitattributes",
+        91
+      ],
+      [
+        "README.md",
+        5605
+      ],
+      [
+        "extended_config.yaml",
+        8037
+      ],
+      [
+        "walrus.pt",
+        5145064530
+      ],
+      [
+        "walrus.safetensors",
+        5144892644
+      ]
+    ],
+    "field_notes": [
+      "license: mit",
+      "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)",
+      "Walrus is a **1.3B-parameter space–time Transformer** trained autoregressively to predict the temporal evolution of physical fields. Walrus is trained to model the evolution of physical systems in space and time. A simulation snapshot at time t is written as u(t).",
+      "- Token count automatically balanced across resolutions",
+      "- Vector/tensor fields rotated with correct physical transformations",
+      "- **Asymmetric normalization:** Walrus normalizes inputs by RMS over space-time and de-normalizes the predicted Δu using the RMS of Δ.",
+      "- **Loss**: Per-field normalized L1 loss",
+      "- **Time-striding**: Random stride (1–5) per training example",
+      "- **Dimensional unification**: 2D fields embedded as thin 3D volumes",
+      "More finetuning checkpoints will continue to be added to HF over time."
+    ],
+    "status": "metadata_read"
+  },
+  {
+    "url": "https://polymathic-ai.org/the_well/",
+    "checked_utc": "2026-11-29T07:08:07.097375+00:00",
+    "downloads": [
+      {
+        "url": "https://polymathic-ai.org/the_well/",
+        "status": 200,
+        "bytes_read": 50442,
+        "sha256": "cc07b8ba292a0c20b5748ecf743189570c183ad549167909ba103dcfceba0ac4"
+      }
+    ],
+    "title": "The Well",
+    "metadata_description": "",
+    "status": "metadata_read"
+  }
+]

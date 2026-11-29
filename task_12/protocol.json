@@ -1,0 +1,7 @@
+{
+  "hypothesis": "少量历史能否识别连续变化的动力学并保留旧机制",
+  "baseline_and_data": "CoDA、PDEArena、RealPDEBench；冻结、在线最小二乘、replay、上下文微调",
+  "design": "A→B→A与轨迹内连续漂移分别求解；8/32/128轨迹，predict-observe-update；不输入变化点",
+  "decision": "和在线辨识比恢复速度与回访误差；无持续收益时并入感知",
+  "selection": "NOT_RUN"
+}

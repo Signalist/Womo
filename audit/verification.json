@@ -1,0 +1,65 @@
+{
+  "sections": 13,
+  "valid_relative_links": 63,
+  "experimental_tasks": [
+    "07",
+    "09",
+    "13"
+  ],
+  "runs": [
+    {
+      "file": "task_07/burgers/runs/20261129T072207436634Z/execution.json",
+      "exit": 0,
+      "wall_s": 2.6009975746273994
+    },
+    {
+      "file": "task_07/runs/20261129T071144645315Z/execution.json",
+      "exit": 1,
+      "wall_s": null
+    },
+    {
+      "file": "task_07/runs/20261129T071154562904Z/execution.json",
+      "exit": 1,
+      "wall_s": 24.80878898128867
+    },
+    {
+      "file": "task_07/runs/20261129T071411304900Z/execution.json",
+      "exit": 0,
+      "wall_s": 25.389220736920834
+    },
+    {
+      "file": "task_09/replication_2/runs/20261129T071639772244Z/execution.json",
+      "exit": 0,
+      "wall_s": 23.680180218070745
+    },
+    {
+      "file": "task_09/replication_3/runs/20261129T071741286642Z/execution.json",
+      "exit": 0,
+      "wall_s": 25.156464878469706
+    },
+    {
+      "file": "task_09/runs/20261129T071240818183Z/execution.json",
+      "exit": 0,
+      "wall_s": 17.65614641830325
+    },
+    {
+      "file": "task_13/runs/20261129T071345651025Z/execution.json",
+      "exit": 0,
+      "wall_s": 28.877260506153107
+    }
+  ],
+  "cumulative_experiment_wall_s": 148.1690593138337,
+  "data_read": {
+    "MDBench": "payload_read",
+    "PDE-FIND": "payload_read",
+    "OpenTO": "payload_read",
+    "PDEBench": "payload_read",
+    "PDEArena": "payload_read",
+    "GrayScott": "payload_read",
+    "RayleighBenard": "payload_read",
+    "RealPDE": "schema_read"
+  },
+  "real_shard_sha256": "8ae578592c03c8fdac094c7cff2394071e09270ad0970f6c2c9558618aff59f7",
+  "report_sha256": "724c80f26dc928c88acde849105a7af8386c37a747ca6653b46c6abd4a831746",
+  "verified": true
+}

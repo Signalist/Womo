@@ -1,0 +1,169 @@
+{
+  "rules": [
+    {
+      "rule": "all",
+      "admitted": 1000,
+      "total": 1000,
+      "false_admit": 50,
+      "conditional_risk": 0.05,
+      "observational_cp95_upper": 0.06286340351237975,
+      "fail_after_fallback": 50,
+      "fallback_calls": 0
+    },
+    {
+      "rule": "fallback_only",
+      "admitted": 0,
+      "total": 1000,
+      "false_admit": 0,
+      "conditional_risk": null,
+      "observational_cp95_upper": null,
+      "fail_after_fallback": 0,
+      "fallback_calls": 1000
+    },
+    {
+      "rule": "archived_gate",
+      "admitted": 835,
+      "total": 1000,
+      "false_admit": 0,
+      "conditional_risk": 0.0,
+      "observational_cp95_upper": 0.0035812752037506276,
+      "fail_after_fallback": 0,
+      "fallback_calls": 165
+    },
+    {
+      "rule": "simple_0",
+      "admitted": 80,
+      "total": 1000,
+      "false_admit": 3,
+      "conditional_risk": 0.0375,
+      "observational_cp95_upper": 0.09407454652521369,
+      "fail_after_fallback": 3,
+      "fallback_calls": 920
+    },
+    {
+      "rule": "simple_0.01",
+      "admitted": 80,
+      "total": 1000,
+      "false_admit": 3,
+      "conditional_risk": 0.0375,
+      "observational_cp95_upper": 0.09407454652521369,
+      "fail_after_fallback": 3,
+      "fallback_calls": 920
+    },
+    {
+      "rule": "simple_0.05",
+      "admitted": 1000,
+      "total": 1000,
+      "false_admit": 50,
+      "conditional_risk": 0.05,
+      "observational_cp95_upper": 0.06286340351237975,
+      "fail_after_fallback": 50,
+      "fallback_calls": 0
+    },
+    {
+      "rule": "ridge_0",
+      "admitted": 623,
+      "total": 1000,
+      "false_admit": 2,
+      "conditional_risk": 0.0032102728731942215,
+      "observational_cp95_upper": 0.010070823344748557,
+      "fail_after_fallback": 2,
+      "fallback_calls": 377
+    },
+    {
+      "rule": "ridge_0.01",
+      "admitted": 855,
+      "total": 1000,
+      "false_admit": 7,
+      "conditional_risk": 0.008187134502923977,
+      "observational_cp95_upper": 0.01532265275342272,
+      "fail_after_fallback": 7,
+      "fallback_calls": 145
+    },
+    {
+      "rule": "ridge_0.05",
+      "admitted": 1000,
+      "total": 1000,
+      "false_admit": 50,
+      "conditional_risk": 0.05,
+      "observational_cp95_upper": 0.06286340351237975,
+      "fail_after_fallback": 50,
+      "fallback_calls": 0
+    },
+    {
+      "rule": "tree_0",
+      "admitted": 173,
+      "total": 1000,
+      "false_admit": 0,
+      "conditional_risk": 0.0,
+      "observational_cp95_upper": 0.0171673048336524,
+      "fail_after_fallback": 0,
+      "fallback_calls": 827
+    },
+    {
+      "rule": "tree_0.01",
+      "admitted": 841,
+      "total": 1000,
+      "false_admit": 4,
+      "conditional_risk": 0.0047562425683709865,
+      "observational_cp95_upper": 0.010850774734438993,
+      "fail_after_fallback": 4,
+      "fallback_calls": 159
+    },
+    {
+      "rule": "tree_0.05",
+      "admitted": 997,
+      "total": 1000,
+      "false_admit": 49,
+      "conditional_risk": 0.04914744232698094,
+      "observational_cp95_upper": 0.06194315767903699,
+      "fail_after_fallback": 49,
+      "fallback_calls": 3
+    },
+    {
+      "rule": "tree_split_upper",
+      "admitted": 926,
+      "total": 1000,
+      "false_admit": 12,
+      "conditional_risk": 0.012958963282937365,
+      "observational_cp95_upper": 0.0209118944530568,
+      "fail_after_fallback": 12,
+      "fallback_calls": 74
+    }
+  ],
+  "thresholds": {
+    "simple_0": 0.004114792925633992,
+    "simple_0.01": 0.004114792925633992,
+    "simple_0.05": 157.63514972613666,
+    "ridge_0": 0.42392620469402137,
+    "ridge_0.01": 0.6934830725952066,
+    "ridge_0.05": 1.8647568042060916,
+    "tree_0": 0.20993742737575816,
+    "tree_0.01": 0.6232733292539592,
+    "tree_0.05": 1.3197160968960282,
+    "tree_split_upper": 0.18790688235616199
+  },
+  "replay_n": 72,
+  "replay_max_metric_delta": 0.0,
+  "replay_label_mismatches": 0,
+  "mean_ms": {
+    "incumbent": 7.910058736111111,
+    "tree_0.05": 7.381192680555555,
+    "simple_0.05": 2.9426679722222224,
+    "calculator": 26.327094916666667
+  },
+  "p95_ms": {
+    "incumbent": 26.65535815,
+    "tree_0.05": 7.7865979,
+    "simple_0.05": 3.24252415,
+    "calculator": 27.40369365
+  },
+  "hashes": {
+    "experiments/surrogate/predictor_fine.npz": "0fb4160045dd829fd9627d5ae2cfd4c2725f838502b30515628f9529881e1a2d",
+    "experiments/surrogate/judger_fine_dual_budget.npz": "3a1a7766b3d412e9a5cced89a17f64785f0574ad081a730338f25fdddccc9b21",
+    "experiments/surrogate/FINE_EVENT_VALIDATION.json": "dd34ea09087c025a10db71c592f21adbb8fb37e54d78dc3d91aec14ca0e14bb2",
+    "experiments/surrogate/FINE_EVENT_TEST.json": "aa38f844f8dd9aeff750fe131b7c0e275cc848a648a77eb9cb4573e0690dc321",
+    "data/sim/plan.npz": "7eb82742542c8be64107ee9954796566c82afea706f424663e4b3d810741441d",
+    "DATASET_FREEZE.json": "21d27a6991d34945405c543f60732fb06933a4906e8fcaa29385b8958ca12341"
+  }
+}
