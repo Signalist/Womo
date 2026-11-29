@@ -1,0 +1,97 @@
+{
+  "dev_seeds": [
+    8200,
+    8201,
+    8202,
+    8203
+  ],
+  "final_seeds": [
+    49000,
+    49001,
+    49002,
+    49003,
+    49004,
+    49005,
+    49006,
+    49007,
+    49008,
+    49009,
+    49010,
+    49011,
+    49012,
+    49013,
+    49014,
+    49015,
+    49016,
+    49017,
+    49018,
+    49019
+  ],
+  "levels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "families": [
+    "burgers",
+    "allen_cahn"
+  ],
+  "terms": [
+    "u_xx",
+    "(u^2/2)_x",
+    "u",
+    "u^3",
+    "u_x",
+    "u^2"
+  ],
+  "working": {
+    "burgers": [
+      0,
+      1
+    ],
+    "allen_cahn": [
+      0,
+      2,
+      3
+    ]
+  },
+  "candidate_count": 256,
+  "initial_count": 8,
+  "batch": 8,
+  "budgets": [
+    32,
+    64,
+    128
+  ],
+  "noise_sigma": 0.025,
+  "sensor_grid": 48,
+  "train_grid": 96,
+  "frames": 13,
+  "frame_dt": 0.03,
+  "weak_modes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "term_rms_min_fraction": 0.016,
+  "gate_relative_improvement": 0.12,
+  "lack_of_fit_noise_ratio": 1.8,
+  "methods": [
+    "sobol_wide",
+    "dopt_wide",
+    "maximin_wide",
+    "ensemble_wide",
+    "adaptive",
+    "random_adapt",
+    "fixedbase_active",
+    "nogate",
+    "nocover",
+    "discrepancy_bed"
+  ],
+  "evaluation": "4 held IC per world x unforced, held forcing, held forcing with known viscosity multiplier 1.45; 192-grid labels, common noise across methods. Distinct task-2 seeds.",
+  "practical_gate": "At 64 in tier B, >=10% lower mean forced trajectory error than best wide baseline (paired 95% below zero) in BOTH systems, less than 5% relative degradation in A and lower total cost to 2% trajectory error. Out-of-library diagnosis evaluated separately.",
+  "edge": "first 4 additional fresh physical seeds 54000..54003, B both families: paired reference vs 2x noise vs finer 144 training grid at 64; all three primary methods"
+}
