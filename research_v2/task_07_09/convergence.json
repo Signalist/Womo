@@ -1,0 +1,128 @@
+[
+  {
+    "family": "burgers",
+    "level": "A",
+    "n": 48,
+    "spectral_diff": 0.0016669911091339495,
+    "dt_refine": 1.414690994482055e-09
+  },
+  {
+    "family": "burgers",
+    "level": "A",
+    "n": 96,
+    "spectral_diff": 0.00011910705484832401,
+    "dt_refine": 1.5750878821772548e-09
+  },
+  {
+    "family": "burgers",
+    "level": "A",
+    "n": 192,
+    "spectral_diff": 7.7306691779798e-06,
+    "dt_refine": 9.258632080140168e-11
+  },
+  {
+    "family": "burgers",
+    "level": "B",
+    "n": 48,
+    "spectral_diff": 0.0007626389514800487,
+    "dt_refine": 5.774758688388709e-10
+  },
+  {
+    "family": "burgers",
+    "level": "B",
+    "n": 96,
+    "spectral_diff": 5.309086050871452e-05,
+    "dt_refine": 5.986248178134524e-10
+  },
+  {
+    "family": "burgers",
+    "level": "B",
+    "n": 192,
+    "spectral_diff": 3.417467254035138e-06,
+    "dt_refine": 3.501471450411916e-11
+  },
+  {
+    "family": "burgers",
+    "level": "C",
+    "n": 48,
+    "spectral_diff": 0.001084285466419331,
+    "dt_refine": 8.415883488691773e-10
+  },
+  {
+    "family": "burgers",
+    "level": "C",
+    "n": 96,
+    "spectral_diff": 7.519110100621678e-05,
+    "dt_refine": 8.865258898077375e-10
+  },
+  {
+    "family": "burgers",
+    "level": "C",
+    "n": 192,
+    "spectral_diff": 4.837560377272718e-06,
+    "dt_refine": 5.1962294117349955e-11
+  },
+  {
+    "family": "allen_cahn",
+    "level": "A",
+    "n": 48,
+    "spectral_diff": 6.191450890632096e-05,
+    "dt_refine": 9.089509763781028e-11
+  },
+  {
+    "family": "allen_cahn",
+    "level": "A",
+    "n": 96,
+    "spectral_diff": 4.0383412339431e-06,
+    "dt_refine": 9.08704138102008e-11
+  },
+  {
+    "family": "allen_cahn",
+    "level": "A",
+    "n": 192,
+    "spectral_diff": 2.553473455858232e-07,
+    "dt_refine": 5.324951804005283e-12
+  },
+  {
+    "family": "allen_cahn",
+    "level": "B",
+    "n": 48,
+    "spectral_diff": 0.0002513536680565342,
+    "dt_refine": 1.8036509528023394e-10
+  },
+  {
+    "family": "allen_cahn",
+    "level": "B",
+    "n": 96,
+    "spectral_diff": 1.7318981159221563e-05,
+    "dt_refine": 1.8099890280936078e-10
+  },
+  {
+    "family": "allen_cahn",
+    "level": "B",
+    "n": 192,
+    "spectral_diff": 1.1120182598775094e-06,
+    "dt_refine": 1.0510367277146591e-11
+  },
+  {
+    "family": "allen_cahn",
+    "level": "C",
+    "n": 48,
+    "spectral_diff": 5.195645150160965e-05,
+    "dt_refine": 1.3595709253160426e-10
+  },
+  {
+    "family": "allen_cahn",
+    "level": "C",
+    "n": 96,
+    "spectral_diff": 3.3750611317294417e-06,
+    "dt_refine": 1.3593359445407158e-10
+  },
+  {
+    "family": "allen_cahn",
+    "level": "C",
+    "n": 192,
+    "spectral_diff": 2.1315311458413292e-07,
+    "dt_refine": 7.91127367088804e-12
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "train.py"
+  ],
+  "cwd": "task_05_10",
+  "revision": "a0881dcbef316965c1c1e07f3d17b7693115b281",
+  "sha256": {
+    "run.py": "c5fa3cd5db3756334a988964c9ef455dbfc7d4cb292a1f657ba70deb3852bebc",
+    "freeze.py": "af20a82f83d99edf3cda88936d3191e80dfdc810ad14c45963c53bf74f03050d",
+    "physics.py": "a3cbaee346923d71d7e3ab746e017ccd21d50c6c32e0a8947c7494aae84d93c7",
+    "task_05_10/models.py": "0e474f72d9eb280fd1574ea63ed0de8fb9bc15c24a23d9d3cb379f0c312b2717",
+    "task_05_10/control_env.py": "a174123a85c2cfff0bbf3e66f1d091742c6f6d399940914ee3aa20c1a929eff7",
+    "task_05_10/train.py": "f4aba911b7f10322738fc43b992479283b6a350e6f5d4f15541deebe75135cdb",
+    "task_05_10/config.json": "8c4e96e56270badcd85698a022d8833126f843799c61c746fa8d4775a2980c43"
+  },
+  "start_utc": "2026-11-29T12:37:31.071028+00:00",
+  "limit_s": 590,
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "numba": "0.59.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3"
+  },
+  "blas_threads": 1,
+  "exit_code": 0,
+  "wall_s": 3.0115322545170784,
+  "user_s": 2.8660769999999998,
+  "system_s": 0.106305,
+  "peak_rss_kib": 194356
+}

@@ -1,0 +1,28 @@
+{'seed': 8200, 'family': 'burgers', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 94, 'actual_solver_s': 0.042917050421237946, 'equivalent_calls': 288}
+{'seed': 8200, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 100, 'actual_solver_s': 0.04320355877280235, 'equivalent_calls': 288}
+{'seed': 8200, 'family': 'burgers', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 103, 'actual_solver_s': 0.045729152858257294, 'equivalent_calls': 288}
+{'seed': 8201, 'family': 'burgers', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 93, 'actual_solver_s': 0.04440711438655853, 'equivalent_calls': 288}
+{'seed': 8201, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 95, 'actual_solver_s': 0.04099088907241821, 'equivalent_calls': 288}
+{'seed': 8201, 'family': 'burgers', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 100, 'actual_solver_s': 0.04420739784836769, 'equivalent_calls': 288}
+{'seed': 8202, 'family': 'burgers', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 95, 'actual_solver_s': 0.04089527577161789, 'equivalent_calls': 288}
+{'seed': 8202, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 103, 'actual_solver_s': 0.04596672207117081, 'equivalent_calls': 288}
+{'seed': 8202, 'family': 'burgers', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 105, 'actual_solver_s': 0.046488698571920395, 'equivalent_calls': 288}
+{'seed': 8203, 'family': 'burgers', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 89, 'actual_solver_s': 0.03931071236729622, 'equivalent_calls': 288}
+{'seed': 8203, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 90, 'actual_solver_s': 0.03895696997642517, 'equivalent_calls': 288}
+{'seed': 8203, 'family': 'burgers', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 95, 'actual_solver_s': 0.042044077068567276, 'equivalent_calls': 288}
+burgers metrics.jsonl 216 identical non-timing fields
+burgers trace.jsonl 432 identical non-timing fields
+{'seed': 8200, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 96, 'actual_solver_s': 0.041675079613924026, 'equivalent_calls': 288}
+{'seed': 8200, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 100, 'actual_solver_s': 0.043060943484306335, 'equivalent_calls': 288}
+{'seed': 8200, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 96, 'actual_solver_s': 0.04232325032353401, 'equivalent_calls': 288}
+{'seed': 8201, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 94, 'actual_solver_s': 0.040853582322597504, 'equivalent_calls': 288}
+{'seed': 8201, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 96, 'actual_solver_s': 0.04113752022385597, 'equivalent_calls': 288}
+{'seed': 8201, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 100, 'actual_solver_s': 0.04437330365180969, 'equivalent_calls': 288}
+{'seed': 8202, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 96, 'actual_solver_s': 0.04177265986800194, 'equivalent_calls': 288}
+{'seed': 8202, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 97, 'actual_solver_s': 0.04175036400556564, 'equivalent_calls': 288}
+{'seed': 8202, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 100, 'actual_solver_s': 0.044046588242053986, 'equivalent_calls': 288}
+{'seed': 8203, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 98, 'actual_solver_s': 0.04224622994661331, 'equivalent_calls': 288}
+{'seed': 8203, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 93, 'actual_solver_s': 0.04112030938267708, 'equivalent_calls': 288}
+{'seed': 8203, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 95, 'actual_solver_s': 0.04178916662931442, 'equivalent_calls': 288}
+allen_cahn metrics.jsonl 216 identical non-timing fields
+allen_cahn trace.jsonl 432 identical non-timing fields

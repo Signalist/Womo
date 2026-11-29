@@ -1,0 +1,12 @@
+{'seed': 54000, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 121, 'actual_solver_s': 0.05213554948568344, 'equivalent_calls': 192}
+{'seed': 54000, 'family': 'burgers', 'level': 'B', 'variant': 'noise', 'actual_solver_calls': 121, 'actual_solver_s': 0.05204600840806961, 'equivalent_calls': 192}
+{'seed': 54000, 'family': 'burgers', 'level': 'B', 'variant': 'grid', 'actual_solver_calls': 121, 'actual_solver_s': 0.13684197142720222, 'equivalent_calls': 192}
+{'seed': 54001, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 123, 'actual_solver_s': 0.05263075605034828, 'equivalent_calls': 192}
+{'seed': 54001, 'family': 'burgers', 'level': 'B', 'variant': 'noise', 'actual_solver_calls': 123, 'actual_solver_s': 0.05335799604654312, 'equivalent_calls': 192}
+{'seed': 54001, 'family': 'burgers', 'level': 'B', 'variant': 'grid', 'actual_solver_calls': 123, 'actual_solver_s': 0.13889101892709732, 'equivalent_calls': 192}
+{'seed': 54002, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 120, 'actual_solver_s': 0.051502056419849396, 'equivalent_calls': 192}
+{'seed': 54002, 'family': 'burgers', 'level': 'B', 'variant': 'noise', 'actual_solver_calls': 120, 'actual_solver_s': 0.05155003070831299, 'equivalent_calls': 192}
+{'seed': 54002, 'family': 'burgers', 'level': 'B', 'variant': 'grid', 'actual_solver_calls': 120, 'actual_solver_s': 0.1356390006840229, 'equivalent_calls': 192}
+{'seed': 54003, 'family': 'burgers', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 127, 'actual_solver_s': 0.054603803902864456, 'equivalent_calls': 192}
+{'seed': 54003, 'family': 'burgers', 'level': 'B', 'variant': 'noise', 'actual_solver_calls': 127, 'actual_solver_s': 0.055741582065820694, 'equivalent_calls': 192}
+{'seed': 54003, 'family': 'burgers', 'level': 'B', 'variant': 'grid', 'actual_solver_calls': 127, 'actual_solver_s': 0.1438705064356327, 'equivalent_calls': 192}

@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "evaluate.py",
+    "test",
+    "--workers",
+    "4"
+  ],
+  "cwd": "task_05_10",
+  "revision": "deaed8575df9c4dc9df6f3d765de44e6b73c7a95",
+  "sha256": {
+    "run.py": "c5fa3cd5db3756334a988964c9ef455dbfc7d4cb292a1f657ba70deb3852bebc",
+    "freeze.py": "af20a82f83d99edf3cda88936d3191e80dfdc810ad14c45963c53bf74f03050d",
+    "physics.py": "a3cbaee346923d71d7e3ab746e017ccd21d50c6c32e0a8947c7494aae84d93c7",
+    "task_05_10/timed.py": "a416561186c0482b31fabf0a2596d7ec84d907a3fedcbe164f8bfb710417d275",
+    "task_05_10/planning.py": "55bb82eb512e9f3805f15e48b1d4814711ed38cd2231f8565f20dbc936e3fbc6",
+    "task_05_10/models.py": "0e474f72d9eb280fd1574ea63ed0de8fb9bc15c24a23d9d3cb379f0c312b2717",
+    "task_05_10/control_env.py": "a174123a85c2cfff0bbf3e66f1d091742c6f6d399940914ee3aa20c1a929eff7",
+    "task_05_10/evaluate.py": "c21484fbb6a762d1b3fe5c9d7a0e01e9f532b56771f8a108cdc88fd1fc3a0083",
+    "task_05_10/train.py": "f4aba911b7f10322738fc43b992479283b6a350e6f5d4f15541deebe75135cdb",
+    "task_05_10/config.json": "2d89e706663bf2490f203572bc0c6cb57529b72884ab8451807254899dd11114"
+  },
+  "start_utc": "2026-11-29T12:39:10.151764+00:00",
+  "limit_s": 590,
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "numba": "0.59.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3"
+  },
+  "blas_threads": 1,
+  "exit_code": 0,
+  "wall_s": 2.1997739672660828,
+  "user_s": 6.495487,
+  "system_s": 0.286024,
+  "peak_rss_kib": 161240
+}

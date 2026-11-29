@@ -1,0 +1,8 @@
+                            objective  success  planning_s
+method          population                                
+direct_pair     32           0.002566      1.0    0.018254
+                128          0.001606      1.0    0.060073
+numerical       32           0.002425      1.0    0.051484
+                128          0.001485      1.0    0.202461
+structured_pair 32           0.002614      1.0    0.019394
+                128          0.001583      1.0    0.064903

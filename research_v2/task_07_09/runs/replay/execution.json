@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "replay.py"
+  ],
+  "cwd": "task_07_09",
+  "revision": "deaed8575df9c4dc9df6f3d765de44e6b73c7a95",
+  "sha256": {
+    "stats.py": "64e8e18ed6e1d89a9dae504ed62c10012db74ce520d8bf5b04eaa98d7dd09398",
+    "run.py": "c5fa3cd5db3756334a988964c9ef455dbfc7d4cb292a1f657ba70deb3852bebc",
+    "freeze.py": "af20a82f83d99edf3cda88936d3191e80dfdc810ad14c45963c53bf74f03050d",
+    "physics.py": "a3cbaee346923d71d7e3ab746e017ccd21d50c6c32e0a8947c7494aae84d93c7",
+    "task_07_09/analyze.py": "36f20de3b32b38931caaa21bffb7945235bdba34813b36a527e930c9f125209a",
+    "task_07_09/convergence.py": "fcd3ff59ca1987d3b627677788e9441e2838423fa7dc0111a4f0b29deb0f81ea",
+    "task_07_09/alias.py": "63d25be750bd89484fcece402201d8f0ff596f61b8c053c32d11d66d567aac31",
+    "task_07_09/replay.py": "a5494229c051faf9ad375d63120f6fe9fb7b4bb05c9b82ac7fc7085972d25abe",
+    "task_07_09/environment.py": "4eb7e438713c825f284c8f392879d3747b5c45e0afee766dc5db5171c88d109d",
+    "task_07_09/experiment.py": "1357d0da346716029a88b7ee1135718130fa6435981d5891b8fa888a66237cec",
+    "task_07_09/policy.py": "0fb1528a315a565ad82c12debf890d5a95a6681a77d83df8dcc1bf89bf683869",
+    "task_07_09/history.py": "44b90ce0f236ea08cdfadee9f99193a5eb20d0bf9899ea9c284a0f3a8401d147",
+    "task_07_09/config.json": "34fc4e534157058a647a416053a514e718105239783c687c3c2fa4a253edf151"
+  },
+  "start_utc": "2026-11-29T12:41:47.282333+00:00",
+  "limit_s": 590,
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "numba": "0.59.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3"
+  },
+  "blas_threads": 1,
+  "exit_code": 0,
+  "wall_s": 14.419662192463875,
+  "user_s": 66.870202,
+  "system_s": 0.479825,
+  "peak_rss_kib": 253828
+}

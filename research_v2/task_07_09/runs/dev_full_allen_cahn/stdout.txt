@@ -1,0 +1,12 @@
+{'seed': 8200, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 116, 'actual_solver_s': 0.05056353658437729, 'equivalent_calls': 320}
+{'seed': 8200, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 119, 'actual_solver_s': 0.051628321409225464, 'equivalent_calls': 320}
+{'seed': 8200, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 117, 'actual_solver_s': 0.05191043019294739, 'equivalent_calls': 320}
+{'seed': 8201, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 109, 'actual_solver_s': 0.0471184216439724, 'equivalent_calls': 320}
+{'seed': 8201, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 110, 'actual_solver_s': 0.047697048634290695, 'equivalent_calls': 320}
+{'seed': 8201, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 112, 'actual_solver_s': 0.04974569380283356, 'equivalent_calls': 320}
+{'seed': 8202, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 114, 'actual_solver_s': 0.0498347245156765, 'equivalent_calls': 320}
+{'seed': 8202, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 115, 'actual_solver_s': 0.04960359260439873, 'equivalent_calls': 320}
+{'seed': 8202, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 116, 'actual_solver_s': 0.05303237587213516, 'equivalent_calls': 320}
+{'seed': 8203, 'family': 'allen_cahn', 'level': 'A', 'variant': 'default', 'actual_solver_calls': 116, 'actual_solver_s': 0.0505179688334465, 'equivalent_calls': 320}
+{'seed': 8203, 'family': 'allen_cahn', 'level': 'B', 'variant': 'default', 'actual_solver_calls': 111, 'actual_solver_s': 0.04838927462697029, 'equivalent_calls': 320}
+{'seed': 8203, 'family': 'allen_cahn', 'level': 'C', 'variant': 'default', 'actual_solver_calls': 113, 'actual_solver_s': 0.05058339983224869, 'equivalent_calls': 320}

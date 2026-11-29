@@ -1,0 +1,12 @@
+{"seed": 8200, "family": "allen_cahn", "level": "A", "variant": "default", "actual_solver_calls": 96, "actual_solver_s": 0.04146091639995575, "equivalent_calls": 288}
+{"seed": 8200, "family": "allen_cahn", "level": "B", "variant": "default", "actual_solver_calls": 100, "actual_solver_s": 0.04313294216990471, "equivalent_calls": 288}
+{"seed": 8200, "family": "allen_cahn", "level": "C", "variant": "default", "actual_solver_calls": 96, "actual_solver_s": 0.04337434843182564, "equivalent_calls": 288}
+{"seed": 8201, "family": "allen_cahn", "level": "A", "variant": "default", "actual_solver_calls": 94, "actual_solver_s": 0.04103400185704231, "equivalent_calls": 288}
+{"seed": 8201, "family": "allen_cahn", "level": "B", "variant": "default", "actual_solver_calls": 96, "actual_solver_s": 0.04113669693470001, "equivalent_calls": 288}
+{"seed": 8201, "family": "allen_cahn", "level": "C", "variant": "default", "actual_solver_calls": 100, "actual_solver_s": 0.04411102086305618, "equivalent_calls": 288}
+{"seed": 8202, "family": "allen_cahn", "level": "A", "variant": "default", "actual_solver_calls": 96, "actual_solver_s": 0.0412214957177639, "equivalent_calls": 288}
+{"seed": 8202, "family": "allen_cahn", "level": "B", "variant": "default", "actual_solver_calls": 97, "actual_solver_s": 0.041533857583999634, "equivalent_calls": 288}
+{"seed": 8202, "family": "allen_cahn", "level": "C", "variant": "default", "actual_solver_calls": 100, "actual_solver_s": 0.04404161497950554, "equivalent_calls": 288}
+{"seed": 8203, "family": "allen_cahn", "level": "A", "variant": "default", "actual_solver_calls": 98, "actual_solver_s": 0.0421401783823967, "equivalent_calls": 288}
+{"seed": 8203, "family": "allen_cahn", "level": "B", "variant": "default", "actual_solver_calls": 93, "actual_solver_s": 0.03976691514253616, "equivalent_calls": 288}
+{"seed": 8203, "family": "allen_cahn", "level": "C", "variant": "default", "actual_solver_calls": 95, "actual_solver_s": 0.04179060459136963, "equivalent_calls": 288}
