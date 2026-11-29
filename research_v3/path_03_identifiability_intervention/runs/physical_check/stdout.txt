@@ -1,0 +1,7 @@
+family          allen  burgers  linear
+method                                
+adaptive       0.5625   0.3750  0.7500
+leverage_hand  0.5000   0.4375  0.6875
+physical       0.4375   0.3750  0.5625
+topt           0.5625   0.3750  0.6250
+largest fixed-waveform structural probability 0.500000000000025

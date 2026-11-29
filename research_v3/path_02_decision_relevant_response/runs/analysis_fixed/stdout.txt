@@ -1,0 +1,1 @@
+3840 complete closed loops; 1920 pool rows; 0 diverged

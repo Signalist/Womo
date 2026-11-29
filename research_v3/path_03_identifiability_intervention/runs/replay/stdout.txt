@@ -1,0 +1,2 @@
+test exact reproduction of non-timing fields: 23040 updates, 5113 distinct acquisitions.
+edge exact reproduction of non-timing fields: 43520 updates, 9654 distinct acquisitions.

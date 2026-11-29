@@ -1,0 +1,8 @@
+{'seed': 830000, 'family': 'linear', 'variant': 'default', 'prediction_bank_s': 0.05314526706933975, 'actual_queries': 72, 'protocol_queries': 320}
+{'seed': 830000, 'family': 'burgers', 'variant': 'default', 'prediction_bank_s': 0.39937596768140793, 'actual_queries': 72, 'protocol_queries': 320}
+{'seed': 830001, 'family': 'linear', 'variant': 'default', 'prediction_bank_s': 0.053548600524663925, 'actual_queries': 70, 'protocol_queries': 320}
+{'seed': 830001, 'family': 'burgers', 'variant': 'default', 'prediction_bank_s': 0.39747747778892517, 'actual_queries': 72, 'protocol_queries': 320}
+{'seed': 830002, 'family': 'linear', 'variant': 'default', 'prediction_bank_s': 0.053375303745269775, 'actual_queries': 72, 'protocol_queries': 320}
+{'seed': 830002, 'family': 'burgers', 'variant': 'default', 'prediction_bank_s': 0.39362262561917305, 'actual_queries': 72, 'protocol_queries': 320}
+{'seed': 830003, 'family': 'linear', 'variant': 'default', 'prediction_bank_s': 0.0523395910859108, 'actual_queries': 71, 'protocol_queries': 320}
+{'seed': 830003, 'family': 'burgers', 'variant': 'default', 'prediction_bank_s': 0.3798423521220684, 'actual_queries': 72, 'protocol_queries': 320}

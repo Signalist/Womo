@@ -1,0 +1,20 @@
+[
+  {
+    "path": "path_01_budgeted_planning/runs/analysis/stderr.txt",
+    "original_sha256": "5b677de739dbac38f22c159149a3f445d25652dcdb48c635770735a9b9350bf3",
+    "published_sha256": "912482bf6fd4c0bedf65c7e6c66408415cb22533c3843a2cb407caf548e3ecae",
+    "substitution": "absolute workspace prefix -> <repository>"
+  },
+  {
+    "path": "path_02_decision_relevant_response/runs/analysis/stderr.txt",
+    "original_sha256": "1af602fc07260b11fe679f9caff16d57c59a629898d89ab1be848cfbc10f27a1",
+    "published_sha256": "8ccdfdec9f031f5791fe4dc40b0f88346c84dccf6d5a760a3a67c48416cd6184",
+    "substitution": "absolute workspace prefix -> <repository>"
+  },
+  {
+    "path": "runs/reproduce_smoke/stdout.txt",
+    "original_sha256": "72a14ef7dd3ff3092053a68e23d58f9a0e41948a62122b2171ed7b2d438c7708",
+    "published_sha256": "0884406397f86990362f30f8f0d67f923a35f08ac7923be28c3412e61f37cb8b",
+    "substitution": "absolute workspace prefix -> <repository>"
+  }
+]

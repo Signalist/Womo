@@ -1,0 +1,33 @@
+{
+  "replayed": 3840,
+  "goals_and_conditions": 64,
+  "max_objective_delta": 0.0,
+  "divergences": 0,
+  "training": {
+    "training_burgers_3.npz": {
+      "groups": 64,
+      "runs": 512,
+      "transitions": 3072,
+      "max_error": 0.0
+    },
+    "training_burgers_1.npz": {
+      "groups": 64,
+      "runs": 512,
+      "transitions": 3072,
+      "max_error": 0.0
+    },
+    "training_allen_1.npz": {
+      "groups": 64,
+      "runs": 512,
+      "transitions": 3072,
+      "max_error": 0.0
+    },
+    "training_allen_3.npz": {
+      "groups": 64,
+      "runs": 512,
+      "transitions": 3072,
+      "max_error": 0.0
+    }
+  },
+  "grid_worst": 0.0023724457035223055
+}

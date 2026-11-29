@@ -1,0 +1,308 @@
+{
+  "base_commit": "4b0142697cddec0b03603b1a52330fc109d9798e",
+  "compute_commands": 40,
+  "wall_sum_s": 492.08372851088643,
+  "user_cpu_sum_s": 655.149616,
+  "system_cpu_sum_s": 10.036816,
+  "longest_command_s": 92.6879572160542,
+  "gpu_seconds": 0,
+  "hardware": "INTEL(R) XEON(R) GOLD 6530",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "numba": "0.59.1",
+    "matplotlib": "3.10.3"
+  },
+  "downloaded_training_data_bytes": 0,
+  "public_artifact_bytes_before_ledger": 45507402,
+  "only_nonzero_exits": [
+    "path_01_budgeted_planning/runs/analysis",
+    "path_02_decision_relevant_response/runs/analysis"
+  ],
+  "affinity": "Single BLAS/OMP/JIT threads. Main path 1 pool/work/wall pinned to logical CPU 4/6/8; path 2 offline/work/wall to 5/7/9, on the same host. Fully warmed wall repeats on 8/9. Independent path 3 worlds use at most six local worker processes.",
+  "ledger": [
+    {
+      "path": "path_01_budgeted_planning/runs/analysis",
+      "wall_s": 2.884343910962343,
+      "cpu_user_s": 2.80714,
+      "cpu_sys_s": 0.053617,
+      "exit": 1
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/analysis_fixed",
+      "wall_s": 3.955410536378622,
+      "cpu_user_s": 3.831244,
+      "cpu_sys_s": 0.10370399999999999,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/calibration",
+      "wall_s": 2.033471491187811,
+      "cpu_user_s": 1.934235,
+      "cpu_sys_s": 0.073853,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/correction",
+      "wall_s": 10.481206338852644,
+      "cpu_user_s": 10.389132,
+      "cpu_sys_s": 0.066902,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/devpool",
+      "wall_s": 1.9412435702979565,
+      "cpu_user_s": 1.751621,
+      "cpu_sys_s": 0.139994,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/diagnosis",
+      "wall_s": 5.816912226378918,
+      "cpu_user_s": 5.553149,
+      "cpu_sys_s": 0.225318,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/edge_analysis",
+      "wall_s": 1.7020514868199825,
+      "cpu_user_s": 1.528573,
+      "cpu_sys_s": 0.117798,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/fully_warm",
+      "wall_s": 11.399636752903461,
+      "cpu_user_s": 11.214602,
+      "cpu_sys_s": 0.138169,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/proposal_check",
+      "wall_s": 12.088862523436546,
+      "cpu_user_s": 11.951772,
+      "cpu_sys_s": 0.111964,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/replay",
+      "wall_s": 3.8569162264466286,
+      "cpu_user_s": 3.644231,
+      "cpu_sys_s": 0.131946,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/testpool",
+      "wall_s": 4.364886108785868,
+      "cpu_user_s": 4.231313,
+      "cpu_sys_s": 0.108071,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/train",
+      "wall_s": 0.9604496024549007,
+      "cpu_user_s": 0.798661,
+      "cpu_sys_s": 0.07225999999999999,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/wall",
+      "wall_s": 92.6879572160542,
+      "cpu_user_s": 92.52558,
+      "cpu_sys_s": 0.155989,
+      "exit": 0
+    },
+    {
+      "path": "path_01_budgeted_planning/runs/work",
+      "wall_s": 49.78494108840823,
+      "cpu_user_s": 49.621983,
+      "cpu_sys_s": 0.15570699999999998,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/analysis",
+      "wall_s": 3.6403043642640114,
+      "cpu_user_s": 3.541113,
+      "cpu_sys_s": 0.097619,
+      "exit": 1
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/analysis_fixed",
+      "wall_s": 6.863547887653112,
+      "cpu_user_s": 6.776977,
+      "cpu_sys_s": 0.067426,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/calibration",
+      "wall_s": 1.780142031610012,
+      "cpu_user_s": 1.557919,
+      "cpu_sys_s": 0.096153,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/dev",
+      "wall_s": 3.4021869860589504,
+      "cpu_user_s": 3.111162,
+      "cpu_sys_s": 0.24459299999999998,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/diagnosis",
+      "wall_s": 3.8821421191096306,
+      "cpu_user_s": 3.62383,
+      "cpu_sys_s": 0.20435699999999998,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/figure",
+      "wall_s": 1.1523388624191284,
+      "cpu_user_s": 1.011295,
+      "cpu_sys_s": 0.100076,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/fully_warm",
+      "wall_s": 63.80610724911094,
+      "cpu_user_s": 63.487138,
+      "cpu_sys_s": 0.201644,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/offline",
+      "wall_s": 18.488855179399252,
+      "cpu_user_s": 18.309213,
+      "cpu_sys_s": 0.139682,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/replay",
+      "wall_s": 5.877763528376818,
+      "cpu_user_s": 5.554239,
+      "cpu_sys_s": 0.129789,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/train",
+      "wall_s": 12.465085089206696,
+      "cpu_user_s": 10.162564,
+      "cpu_sys_s": 2.183784,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/wall",
+      "wall_s": 60.80285796150565,
+      "cpu_user_s": 60.577293,
+      "cpu_sys_s": 0.174227,
+      "exit": 0
+    },
+    {
+      "path": "path_02_decision_relevant_response/runs/work",
+      "wall_s": 35.02254803106189,
+      "cpu_user_s": 34.820731,
+      "cpu_sys_s": 0.15771,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/analysis",
+      "wall_s": 4.856688484549522,
+      "cpu_user_s": 4.577735,
+      "cpu_sys_s": 0.064034,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/classical_check",
+      "wall_s": 4.1238906271755695,
+      "cpu_user_s": 16.625608,
+      "cpu_sys_s": 0.326493,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/dev",
+      "wall_s": 2.021029818803072,
+      "cpu_user_s": 6.418575,
+      "cpu_sys_s": 0.35955899999999996,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/diagnosis",
+      "wall_s": 1.9869398586452007,
+      "cpu_user_s": 1.8373140000000001,
+      "cpu_sys_s": 0.095395,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/edge_analysis",
+      "wall_s": 1.0361186116933823,
+      "cpu_user_s": 0.88562,
+      "cpu_sys_s": 0.078238,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/figure",
+      "wall_s": 1.3169863484799862,
+      "cpu_user_s": 1.122898,
+      "cpu_sys_s": 0.150231,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/final",
+      "wall_s": 5.52945701777935,
+      "cpu_user_s": 30.53838,
+      "cpu_sys_s": 0.614686,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/physical_check",
+      "wall_s": 4.893791172653437,
+      "cpu_user_s": 20.257144,
+      "cpu_sys_s": 0.353466,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/replay",
+      "wall_s": 17.41911207512021,
+      "cpu_user_s": 84.468226,
+      "cpu_sys_s": 0.595012,
+      "exit": 0
+    },
+    {
+      "path": "path_03_identifiability_intervention/runs/robustness",
+      "wall_s": 9.663838271051645,
+      "cpu_user_s": 58.371479,
+      "cpu_sys_s": 0.331584,
+      "exit": 0
+    },
+    {
+      "path": "runs/cold",
+      "wall_s": 2.4723675958812237,
+      "cpu_user_s": 2.025571,
+      "cpu_sys_s": 0.327666,
+      "exit": 0
+    },
+    {
+      "path": "runs/deployment",
+      "wall_s": 7.520475871860981,
+      "cpu_user_s": 6.178326,
+      "cpu_sys_s": 0.9708629999999999,
+      "exit": 0
+    },
+    {
+      "path": "runs/historical",
+      "wall_s": 0.9171474948525429,
+      "cpu_user_s": 0.651161,
+      "cpu_sys_s": 0.093666,
+      "exit": 0
+    },
+    {
+      "path": "runs/reproduce_smoke",
+      "wall_s": 7.183716893196106,
+      "cpu_user_s": 6.874869,
+      "cpu_sys_s": 0.223571,
+      "exit": 0
+    }
+  ]
+}

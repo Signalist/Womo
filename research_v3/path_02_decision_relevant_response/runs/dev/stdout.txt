@@ -1,0 +1,9 @@
+           regret  sensitivity_rel
+method                            
+affine   0.004159         0.126484
+mpc      0.015203         0.264828
+numeric  0.000000         0.000000
+paired   0.004430         0.154579
+state    0.006263         0.166226
+task     0.004430         0.153936
+value    0.010127         0.212361

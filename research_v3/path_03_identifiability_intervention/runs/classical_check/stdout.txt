@@ -1,0 +1,8 @@
+method          family 
+cumulative_T    allen      0.5625
+                burgers    0.3750
+                linear     0.7500
+model_EIG_cost  allen      0.5000
+                burgers    0.3750
+                linear     0.6250
+Name: correct, dtype: float64

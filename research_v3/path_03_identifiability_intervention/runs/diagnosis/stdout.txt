@@ -1,0 +1,8 @@
+                          min           max
+family  changed                            
+allen   False    2.486852e-17  8.146509e-17
+        True     3.954063e-02  4.015008e-02
+burgers False    9.773863e-18  3.581710e-17
+        True     3.981194e-02  4.044670e-02
+linear  False    2.003934e-09  5.043385e-07
+        True     4.017174e-02  1.046009e-01

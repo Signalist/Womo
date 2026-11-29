@@ -1,0 +1,79 @@
+{
+  "control": {
+    "direct": {
+      "response": 0.10234926028574039,
+      "objective": 0.0023788446553515002,
+      "planning_s": 0.017594738397746792
+    },
+    "direct_pair": {
+      "response": 0.08775265814133838,
+      "objective": 0.0023004066078648753,
+      "planning_s": 0.017739515441158957
+    },
+    "linear": {
+      "response": 0.1721409721531768,
+      "objective": 0.004102131874686625,
+      "planning_s": 0.005598337544748667
+    },
+    "linear_mpc": {
+      "response": 0.1721409721531768,
+      "objective": 0.002207463093940125,
+      "planning_s": 0.0025998707860703752
+    },
+    "noaction": {
+      "response": 1.0,
+      "objective": 0.0448417154238735,
+      "planning_s": 0.017530991851041292
+    },
+    "numerical": {
+      "response": 0.0,
+      "objective": 0.0020775336872591254,
+      "planning_s": 0.05144324836631567
+    },
+    "shuffled": {
+      "response": 0.8986577605882093,
+      "objective": 0.00921697759079946,
+      "planning_s": 0.01755583425983742
+    },
+    "structured": {
+      "response": 0.07574374001149196,
+      "objective": 0.002239540087355167,
+      "planning_s": 0.019152632914483086
+    },
+    "structured_pair": {
+      "response": 0.07205879040360759,
+      "objective": 0.002261558428500792,
+      "planning_s": 0.01936903875321096
+    }
+  },
+  "paired_J": -3.884817936408328e-05,
+  "timed": {
+    "direct": {
+      "model_transitions": 2257.3333333333335,
+      "objective": 0.00185329756363175
+    },
+    "direct_pair": {
+      "model_transitions": 2290.6666666666665,
+      "objective": 0.0019014462149702501
+    },
+    "linear": {
+      "model_transitions": 8596.0,
+      "objective": 0.0023029647630111254
+    },
+    "numerical": {
+      "model_transitions": 633.3333333333334,
+      "objective": 0.003794377128534584
+    },
+    "structured": {
+      "model_transitions": 2234.6666666666665,
+      "objective": 0.001865594296512792
+    },
+    "structured_pair": {
+      "model_transitions": 2224.0,
+      "objective": 0.0018627016778355002
+    }
+  },
+  "search": "method           population\ndirect_pair      32            0.002566\n                 128           0.001606\nnumerical        32            0.002425\n                 128           0.001485\nstructured_pair  32            0.002614\n                 128           0.001583",
+  "identification": "family      method          \nallen_cahn  adaptive            0.001567\n            discrepancy_bed     0.001504\n            dopt_wide           0.001393\n            ensemble_wide       0.001374\n            fixedbase_active    0.077034\n            maximin_wide        0.001252\n            nocover             0.001408\n            nogate              0.001567\n            random_adapt        0.001558\n            sobol_wide          0.001467\nburgers     adaptive            0.001493\n            discrepancy_bed     0.001448\n            dopt_wide           0.001399\n            ensemble_wide       0.001229\n            fixedbase_active    0.140962\n            maximin_wide        0.001246\n            nocover             0.001282\n            nogate              0.001493\n            random_adapt        0.001635\n            sobol_wide          0.001525",
+  "manual_alias": "family      design      \nallen_cahn  antiperiodic    0.0\n            mean_pair       1.0\nburgers     antiperiodic    0.0\n            mean_pair       1.0"
+}

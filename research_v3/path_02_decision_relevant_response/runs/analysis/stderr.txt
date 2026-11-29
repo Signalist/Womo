@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<repository>/research_v3/path_02_decision_relevant_response/../analyze_control.py", line 40, in <module>
+    dump(d.groupby(group+['method'])[mets].mean().reset_index(),'summary.csv');paired(d,group,'adaptive' if first else 'task',cfg['methods'],['J','success','ms','energy'],'control')
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repository>/research_v3/path_02_decision_relevant_response/../analyze_control.py", line 18, in paired
+    xx=x.to_numpy();diff=xx-yy
+                         ~~^~~
+TypeError: numpy boolean subtract, the `-` operator, is not supported, use the bitwise_xor, the `^` operator, or the logical_xor function instead.

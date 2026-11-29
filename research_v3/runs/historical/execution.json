@@ -1,0 +1,25 @@
+{
+  "cmd": [
+    "/usr/bin/python",
+    "-u",
+    "audit.py"
+  ],
+  "cwd": "research_v3",
+  "utc": "2026-11-29T15:55:03.687516+00:00",
+  "revision": "4b0142697cddec0b03603b1a52330fc109d9798e",
+  "sha256": {
+    "run.py": "9489c037dfe0415c7b5a3a5b124eb79f4761a6ab31c22053867c1e0d996f59a6",
+    "common.py": "1edcd0782ac38396c52af859d9a50991ff2d9e237aae6ee27ce38ee6460767cb",
+    "audit.py": "1a3c89c45378f5af21a6f9a0f271229fb05a7e77ac1d24f5913b7b528c5c4bd8"
+  },
+  "cpu": "INTEL(R) XEON(R) GOLD 6530",
+  "python": "3.12.3",
+  "gpu_count_used": 0,
+  "threads": 1,
+  "timeout_s": 580,
+  "exit_code": 0,
+  "wall_s": 0.9171474948525429,
+  "user_cpu_s": 0.651161,
+  "sys_cpu_s": 0.093666,
+  "peak_rss_kib": 225244
+}

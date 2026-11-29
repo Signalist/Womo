@@ -1,0 +1,8 @@
+method
+adaptive           0.000000
+cheap              0.000794
+exact              0.024429
+no_disagreement    0.000000
+random_review      0.000000
+topk               0.000000
+Name: regret, dtype: float64

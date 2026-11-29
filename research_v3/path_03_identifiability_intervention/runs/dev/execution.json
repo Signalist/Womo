@@ -1,0 +1,32 @@
+{
+  "cmd": [
+    "/usr/bin/python",
+    "-u",
+    "experiment.py",
+    "dev"
+  ],
+  "cwd": "path_03_identifiability_intervention",
+  "utc": "2026-11-29T15:57:12.505023+00:00",
+  "revision": "4b0142697cddec0b03603b1a52330fc109d9798e",
+  "sha256": {
+    "run.py": "9489c037dfe0415c7b5a3a5b124eb79f4761a6ab31c22053867c1e0d996f59a6",
+    "common.py": "1edcd0782ac38396c52af859d9a50991ff2d9e237aae6ee27ce38ee6460767cb",
+    "audit.py": "1a3c89c45378f5af21a6f9a0f271229fb05a7e77ac1d24f5913b7b528c5c4bd8",
+    "path_01_budgeted_planning/diagnose.py": "107d16072b56dbb6bd615d8b7ff63baac514c77e8370ae2a00c1460410cbcf5c",
+    "path_02_decision_relevant_response/diagnose.py": "b82c8c270bc1e2ed5966e682d5b0a8ea86aa2b7ac951c032674c8e7c41ea72e4",
+    "path_03_identifiability_intervention/identity.py": "fc82a6810e965e5ba188d9c1081499145e0a5dd739306267f5f0c6bf7e82cedd",
+    "path_03_identifiability_intervention/design.py": "28e3c7227145c9259424bebbf5fd165c4e0f94fb9f6bc6c464a1cbb7db228df9",
+    "path_03_identifiability_intervention/experiment.py": "821363c1768278c187a5eb0fbbfe97a7dd76963c3bc6fbd4b8e2e44c531a14b2",
+    "path_03_identifiability_intervention/config.json": "7395004e867f4992e6f2b21d0f40c32ae45cec402103d297f057b87fe1dae1f0"
+  },
+  "cpu": "INTEL(R) XEON(R) GOLD 6530",
+  "python": "3.12.3",
+  "gpu_count_used": 0,
+  "threads": 1,
+  "timeout_s": 580,
+  "exit_code": 0,
+  "wall_s": 2.021029818803072,
+  "user_cpu_s": 6.418575,
+  "sys_cpu_s": 0.35955899999999996,
+  "peak_rss_kib": 154776
+}

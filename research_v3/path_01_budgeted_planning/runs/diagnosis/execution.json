@@ -1,0 +1,28 @@
+{
+  "cmd": [
+    "/usr/bin/python",
+    "-u",
+    "diagnose.py"
+  ],
+  "cwd": "path_01_budgeted_planning",
+  "utc": "2026-11-29T15:55:47.150022+00:00",
+  "revision": "4b0142697cddec0b03603b1a52330fc109d9798e",
+  "sha256": {
+    "run.py": "9489c037dfe0415c7b5a3a5b124eb79f4761a6ab31c22053867c1e0d996f59a6",
+    "common.py": "1edcd0782ac38396c52af859d9a50991ff2d9e237aae6ee27ce38ee6460767cb",
+    "audit.py": "1a3c89c45378f5af21a6f9a0f271229fb05a7e77ac1d24f5913b7b528c5c4bd8",
+    "path_01_budgeted_planning/diagnose.py": "107d16072b56dbb6bd615d8b7ff63baac514c77e8370ae2a00c1460410cbcf5c",
+    "path_02_decision_relevant_response/diagnose.py": "b82c8c270bc1e2ed5966e682d5b0a8ea86aa2b7ac951c032674c8e7c41ea72e4",
+    "path_03_identifiability_intervention/identity.py": "fc82a6810e965e5ba188d9c1081499145e0a5dd739306267f5f0c6bf7e82cedd"
+  },
+  "cpu": "INTEL(R) XEON(R) GOLD 6530",
+  "python": "3.12.3",
+  "gpu_count_used": 0,
+  "threads": 1,
+  "timeout_s": 580,
+  "exit_code": 0,
+  "wall_s": 5.816912226378918,
+  "user_cpu_s": 5.553149,
+  "sys_cpu_s": 0.225318,
+  "peak_rss_kib": 292268
+}
