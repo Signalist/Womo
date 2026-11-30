@@ -1,4 +1,5 @@
 """Show held-out model choice and realized operating-point regret at the independent Reynolds numbers."""
+from argparse import ArgumentParser
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -44,4 +45,28 @@ def main():
     plt.close(fig)
 
 
-if __name__=="__main__":main()
+def training():
+    record=pd.read_csv(OUT/"policy_seed_training.csv")
+    colors=("#184e77","#00876c","#a34f20","#81508a")
+    fig,axes=plt.subplots(1,2,figsize=(6.8,2.5),sharex=True,sharey=True,layout="constrained")
+    for axis,actor in zip(axes,("ppo","gppo")):
+        for (seed,case),color in zip(record[record.actor==actor].groupby("seed"),colors,strict=True):
+            case=case.sort_values("update")
+            np.testing.assert_array_equal(case["update"],np.arange(1,101))
+            cost=-case.mean_reward
+            axis.plot(case["update"],cost,color=color,linewidth=.55,alpha=.22)
+            axis.plot(case["update"],cost.rolling(10).mean(),color=color,linewidth=1.3,label=str(seed))
+        axis.set_title(actor.upper(),loc="left",fontsize=10,fontweight="bold")
+        axis.set_xlabel("Training update")
+        axis.grid(axis="y",color="#d8dfe2",linewidth=.45)
+        axis.spines[["top","right"]].set_visible(False)
+    axes[0].set_ylabel("Mean native rollout cost")
+    axes[1].legend(title="Seed",fontsize=7,title_fontsize=7,frameon=False,ncols=2)
+    fig.savefig(OUT/"policy_training_curves.pdf",metadata={"CreationDate":None,"ModDate":None})
+    plt.close(fig)
+
+
+if __name__=="__main__":
+    parser=ArgumentParser()
+    parser.add_argument("mode",nargs="?",choices=("decisions","training"),default="decisions")
+    (training if parser.parse_args().mode=="training" else main)()
