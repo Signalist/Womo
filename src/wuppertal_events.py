@@ -96,9 +96,14 @@ def main():
     args = parser.parse_args()
     index = cell_index()
     jobs = []
+    unresolved = []
     for path in sorted((ROOT / args.split).rglob("*.csv")):
         batch = int(re.fullmatch(r"Batch(\d+)",path.parent.name).group(1))
         position = int(re.search(r"_MCU(\d+)_",path.name).group(1))
+        if (batch,position) not in index:
+            unresolved.append(dict(file=path.name,batch=batch,position=position,cell=None,
+                                   eligible=0,unresolved_device=1))
+            continue
         jobs.append((path,batch,index[batch,position]))
     if not jobs:
         raise ValueError("Unpack the selected source archive first")
@@ -108,7 +113,7 @@ def main():
     OUT.mkdir(exist_ok=True,parents=True)
     pd.DataFrame(row for rows,_ in results for row in rows).to_csv(
         OUT/f"wuppertal_{args.split}_events.csv.gz",index=False,compression=dict(method="gzip",mtime=0))
-    pd.DataFrame(meta for _,meta in results).fillna(0).to_csv(OUT/f"wuppertal_{args.split}_files.csv",index=False)
+    pd.DataFrame([meta for _,meta in results]+unresolved).fillna({"eligible":0,"unresolved_device":0}).to_csv(OUT/f"wuppertal_{args.split}_files.csv",index=False)
     print(len(jobs), "device files,",sum(len(rows) for rows,_ in results),"eligible events",flush=True)
 
 
