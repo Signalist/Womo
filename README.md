@@ -2,6 +2,10 @@
 
 **ICML 2027 评测稿。** 在 20 个实测圆柱尾流工况上，只按读数带来的绝对误差降幅，会选中最终预测更差的 DeepONet。在 20 条 Rayleigh–Bénard 测试轨迹上，U-Net 的最终误差和读数收益两项均优于 FNO。在 HydroGym 的 32 个二维 Navier–Stokes 初态上，GPPO 的实际代价低于 PPO，但两者对当前流场读数的依赖差异仍未分出。[英文稿](paper/icml2027/manuscript.pdf) · [三组配对结果图](results/icml/flow_rankings.pdf) · [显著性、创新性与中稿判断](paper/icml2027/assessment_zh.md) · [复现材料](paper/icml2027/submission_zh.md)
 
+受迫圆柱新增了工况选择和时域检验。用独立雷诺数的稀疏校准误差选模型，30 次选择中 27 次挑中下一小段横向速度平方最低的频率；用读数收益选模型为 7 次。在另外十个完整时段封存选择后改按两秒计分，固定 0.5 Hz 选中最优 8 次，两种选模规则分别为 6 次和 5 次。这些是对已分别采过样的工况作选择。[逐菜单结果](results/icml/forcing_menu_decisions.csv) · [两秒核验](results/icml/forcing_duration_contrast.json)
+
+从现有归档独立核对了 The Well 修正版剪切流和 PlanetSWE 的八个公开初值。球面速度误差随面积权重的改变可达约 21%。从项目目录运行 `python src/grid_area.py stats` 可复算，`python src/forcing_duration.py stats` 可重建十个物理菜单的两种时域评价。[原始相位数据](results/icml/grid_area_phases.csv)
+
 在项目根目录运行 `bash configs/icml/reproduce.sh flow-stats` 可离线重建这三项流体结果。将最后一个参数换成 `wake`、`convection` 或 `hydro` 可从固定的公开数据和权重运行相应实验。[完整说明](configs/icml/reviewer.txt)
 
 ## 前期研究
