@@ -1,0 +1,4 @@
+# Does coarse action quantization create the commitment effect?
+
+The original 17-amplitude controller has many ties in committed cost. Before seeing this cohort, freeze 384 new spectral episodes per plant (134000–134383), matched-endpoint AABB, fixed gain and the same planning loss, histories, target and 100 ms execution deadline. Within each episode run both 17- and 65-amplitude uniform grids on [-1,1]. The finer grid contains every coarse candidate. Compare K=1 and K=16. The primary sensitivity criterion is a 65-candidate paired K=16 mean reduction exceeding 1% and a negative upper 95% bound in both plants. Report the confidence interval for K=1 against the original ±1% equivalence margin and the interaction. Use 6,000 episode bootstrap draws. Report ties, median and deadline fallbacks. No inference about a globally optimal continuous controller. This follow-up is independent of the main formal gates.
+
