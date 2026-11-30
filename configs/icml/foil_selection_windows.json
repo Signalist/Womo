@@ -1,0 +1,1730 @@
+[
+  {
+    "scene": "foil",
+    "sim": "13125_0.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 20,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.15,
+    "time_end": 0.34500000000000003,
+    "file": "foil/hf_dataset/real/data-00020-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "9f4e6ef5a89b6b27135582b105897462a1906341c1cf8a4b95a419197ac29bbf",
+    "u": {
+      "offset": 2624048,
+      "size": 5242880,
+      "sha256": "eb944f17bc5914bc10d931df39d515e36945107c15e8e2abef6d06d2d067ad67"
+    },
+    "v": {
+      "offset": 525601336,
+      "size": 5242880,
+      "sha256": "ef8a4fe2f0727e2f14317776bb67ac19b489f43e2f89a86ee6de5bb4646e94d6"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "13125_0.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3850,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.3,
+    "time_end": 19.495,
+    "file": "foil/hf_dataset/real/data-00020-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "9f4e6ef5a89b6b27135582b105897462a1906341c1cf8a4b95a419197ac29bbf",
+    "u": {
+      "offset": 504629808,
+      "size": 5242880,
+      "sha256": "e8cfedc6eda4e3abe6b99213463cc12af3863cbfd879cd0f15eaf6911463e39c"
+    },
+    "v": {
+      "offset": 1027607096,
+      "size": 5242880,
+      "sha256": "4a55d6f3ce933847618a50584a8f2b0e82bfbdf1479d6edd4a6c1146c78d1068"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "13125_20.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 250,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 1.3,
+    "time_end": 1.495,
+    "file": "foil/hf_dataset/real/data-00023-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "1dfa270b68abbf57643cb8e40cda9eb0eccd71860d6f38f24e510cd45d2c0ffc",
+    "u": {
+      "offset": 32770576,
+      "size": 5242880,
+      "sha256": "5c23f59852f250f28777a1a08c2589fc9f9205f0f7fb747c54b6cd98e33f15cc"
+    },
+    "v": {
+      "offset": 555747864,
+      "size": 5242880,
+      "sha256": "924b1a622ee7b6b4e5bbe463f7aab8aa8be6b6696f44336a766d475a08cd6310"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "13125_20.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3870,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.400000000000002,
+    "time_end": 19.595,
+    "file": "foil/hf_dataset/real/data-00023-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "1dfa270b68abbf57643cb8e40cda9eb0eccd71860d6f38f24e510cd45d2c0ffc",
+    "u": {
+      "offset": 507251216,
+      "size": 5242880,
+      "sha256": "2d330d15d8d61e6eadc5651eb6157d83ad0264623b9a1ac4b5ae0b72f98e25de"
+    },
+    "v": {
+      "offset": 1030228504,
+      "size": 5242880,
+      "sha256": "daf804a35d01d189eb9e7f3309bfceee49511aaa41b779b7ab606203cff5e27c"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "13906_0.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00025-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "781ace28014361a888f16db194a0faba5795b07f93dfe0e12237485783546773",
+    "u": {
+      "offset": 2600,
+      "size": 5242880,
+      "sha256": "edcebb632c0aafa7b13e870cc8e78fb593361b73d4d23e4fe20d52a16d631603"
+    },
+    "v": {
+      "offset": 522979888,
+      "size": 5242880,
+      "sha256": "e19cdd8a9aa0aa7a6a425de7d0d3cfb1023fdb781ac3cd4e5133cf85bd4d2063"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "13906_0.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3890,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.5,
+    "time_end": 19.695,
+    "file": "foil/hf_dataset/real/data-00025-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "781ace28014361a888f16db194a0faba5795b07f93dfe0e12237485783546773",
+    "u": {
+      "offset": 509872680,
+      "size": 5242880,
+      "sha256": "a0b4949c349cbeaffe56e498cb57a4456a67cafa6c9a4e9092c7a89cb98beff7"
+    },
+    "v": {
+      "offset": 1032849968,
+      "size": 5242880,
+      "sha256": "ed6467f98e30e5e628e200da944b166f7c6114ea72fcba43d38200d3c0ddf958"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "13906_20.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00028-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "e98588b3a31e6b90064fd8dbd1bcec1baf263dfbe585fdc1039d2faae386d252",
+    "u": {
+      "offset": 2608,
+      "size": 5242880,
+      "sha256": "9b742f6369a4366d6665b926be66360024812e5da03c7da8dcda46af9a27673e"
+    },
+    "v": {
+      "offset": 522979896,
+      "size": 5242880,
+      "sha256": "b329f0ee6a756bb6bd53b81ac30677962123f86737b715011858976e0912bd8b"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "13906_20.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 2740,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 13.75,
+    "time_end": 13.945,
+    "file": "foil/hf_dataset/real/data-00028-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "e98588b3a31e6b90064fd8dbd1bcec1baf263dfbe585fdc1039d2faae386d252",
+    "u": {
+      "offset": 359139888,
+      "size": 5242880,
+      "sha256": "bd0099fd80359e64cd38afad601770af62c5e1e71cec0b4ae7fe26279c36495d"
+    },
+    "v": {
+      "offset": 882117176,
+      "size": 5242880,
+      "sha256": "0e89c1857281fca9a78194e3362126e9defdc86f470ba11df392fc987f62d8aa"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "2968_0.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 1000,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 5.05,
+    "time_end": 5.245,
+    "file": "foil/hf_dataset/real/data-00054-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "492782858513a982179215af053e683f590fb8fba1f06a8b0d635c1467d5feeb",
+    "u": {
+      "offset": 131074584,
+      "size": 5242880,
+      "sha256": "a1feccddad8adc05ce2c0c1a2425086c5d403e19969273748466f8abfb45273d"
+    },
+    "v": {
+      "offset": 654051872,
+      "size": 5242880,
+      "sha256": "1f7b09d3209d011b468d6f4f06f08225de1e304f4430dd12c4256077241d716b"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "2968_0.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3890,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.5,
+    "time_end": 19.695,
+    "file": "foil/hf_dataset/real/data-00054-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "492782858513a982179215af053e683f590fb8fba1f06a8b0d635c1467d5feeb",
+    "u": {
+      "offset": 509872664,
+      "size": 5242880,
+      "sha256": "5a03c7db392fb4136adcb44718bb58fe79560d3f1b5cca4110639c5134b51efe"
+    },
+    "v": {
+      "offset": 1032849952,
+      "size": 5242880,
+      "sha256": "bd52e092e29e617fa47d581e7995aa33878278cdb9178fb2731db8d01976618e"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "2968_20.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 850,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 4.3,
+    "time_end": 4.495,
+    "file": "foil/hf_dataset/real/data-00057-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "265b828d85cf9eedb9e7eaf82ca9d3b922c21207c134438d6ad34ad77f38e6d1",
+    "u": {
+      "offset": 111413800,
+      "size": 5242880,
+      "sha256": "12c948546ada8f531e919bd6f7a222dd32fc38f211cf6896768a235f630fb86c"
+    },
+    "v": {
+      "offset": 634391088,
+      "size": 5242880,
+      "sha256": "20bc4a538194b66dd17a264a99a277cb4469ee5bb86b7c64c8052fdd6ec8240b"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "2968_20.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3740,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 18.75,
+    "time_end": 18.945,
+    "file": "foil/hf_dataset/real/data-00057-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "265b828d85cf9eedb9e7eaf82ca9d3b922c21207c134438d6ad34ad77f38e6d1",
+    "u": {
+      "offset": 490211880,
+      "size": 5242880,
+      "sha256": "36c5481c184f074e3be704ff8cf988c7b69935a1fc0a7989816e68d825e14f28"
+    },
+    "v": {
+      "offset": 1013189168,
+      "size": 5242880,
+      "sha256": "d82c3a49431be790483210523fc57b5939e52ce39ca74db19d613f5ef61d999a"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "4531_0.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 250,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 1.3,
+    "time_end": 1.495,
+    "file": "foil/hf_dataset/real/data-00064-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "ea26beaca30452373a63c5ae373e01fe97b590406231946f94862be400ff3a7a",
+    "u": {
+      "offset": 32770608,
+      "size": 5242880,
+      "sha256": "d70a0696de88c6e42a5ead3c21c0334bb90455a2af55bc22fc98a3e5c0867089"
+    },
+    "v": {
+      "offset": 555747896,
+      "size": 5242880,
+      "sha256": "26db0419f5ed9a2bf13cd58dc94990ecd6a8aafdd2f9b2f4b8a521a554f90f73"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "4531_0.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3910,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.6,
+    "time_end": 19.795,
+    "file": "foil/hf_dataset/real/data-00064-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "ea26beaca30452373a63c5ae373e01fe97b590406231946f94862be400ff3a7a",
+    "u": {
+      "offset": 512494128,
+      "size": 5242880,
+      "sha256": "0fe4c623602bde4b9107ea15b098dbab2772f446bd05567c2b30b30546788f33"
+    },
+    "v": {
+      "offset": 1035471416,
+      "size": 5242880,
+      "sha256": "2b03282b0893b94f7f204dea410789d766e6e4a5f184b69db3cce7570345731d"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "4531_20.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 580,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 2.95,
+    "time_end": 3.145,
+    "file": "foil/hf_dataset/real/data-00067-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "3c25a9b94e7c69591af8424fa931d21205a28f4e3772aa9f080430585b02d56d",
+    "u": {
+      "offset": 76024336,
+      "size": 5242880,
+      "sha256": "42b30b146b742d01aeff9a17763cce992119f57f9dcbc202ae904ab8fd64fa5c"
+    },
+    "v": {
+      "offset": 599001624,
+      "size": 5242880,
+      "sha256": "e0b8e7ea6dc132cc149f8acb98755231a5cb88cab54012010544df33afc17e14"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "4531_20.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3850,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.3,
+    "time_end": 19.495,
+    "file": "foil/hf_dataset/real/data-00067-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "3c25a9b94e7c69591af8424fa931d21205a28f4e3772aa9f080430585b02d56d",
+    "u": {
+      "offset": 504629776,
+      "size": 5242880,
+      "sha256": "bb7922e5b88281097e8126d5eaaef74026f76cf13a342efcd6898ce7b3486793"
+    },
+    "v": {
+      "offset": 1027607064,
+      "size": 5242880,
+      "sha256": "8619cd46f13d7488adc4dcedc6300e194729b24603a972f6a1896d7d6b6267e8"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "6875_20.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00081-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7e0ec5fb4904a59f74f688eda30b968bf5f6ed4e4073faf1d8f4c7380134ca46",
+    "u": {
+      "offset": 2600,
+      "size": 5242880,
+      "sha256": "313b4524e329d782109cfd802c3d882397783682822ee4e0c3d8b559fe31cbfd"
+    },
+    "v": {
+      "offset": 522979888,
+      "size": 5242880,
+      "sha256": "10151d8c84055873a683e9a809f1130c69b3d5ed0aa0012bd772b9ebd8cdffe8"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "6875_20.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3910,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.6,
+    "time_end": 19.795,
+    "file": "foil/hf_dataset/real/data-00081-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7e0ec5fb4904a59f74f688eda30b968bf5f6ed4e4073faf1d8f4c7380134ca46",
+    "u": {
+      "offset": 512494120,
+      "size": 5242880,
+      "sha256": "e3a6dca2f72ccd134b5139b77aad5abe040940ebe897dc0fa635e188c969676d"
+    },
+    "v": {
+      "offset": 1035471408,
+      "size": 5242880,
+      "sha256": "b5051550c62c3754ba1afa0b8a810acc55e58af4aa4dc78e87ab3946911d7ef4"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "6875_5.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 1290,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 6.5,
+    "time_end": 6.695,
+    "file": "foil/hf_dataset/real/data-00082-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "e7835b42d7b91950110169585cb6eaee16906de69997554b2f7bcb8a12588a76",
+    "u": {
+      "offset": 169085464,
+      "size": 5242880,
+      "sha256": "830e2fddc196be35ca19c9eac8580b169ea676cda87b13a0a9ce77b9084f3192"
+    },
+    "v": {
+      "offset": 692062752,
+      "size": 5242880,
+      "sha256": "8e0823d0427d6b0f6322eb7cbbdcb1f462be8d50dacb9c7d9ff9395b7f00b7a4"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "6875_5.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3720,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 18.650000000000002,
+    "time_end": 18.845,
+    "file": "foil/hf_dataset/real/data-00082-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "e7835b42d7b91950110169585cb6eaee16906de69997554b2f7bcb8a12588a76",
+    "u": {
+      "offset": 487590424,
+      "size": 5242880,
+      "sha256": "9aa5d8a30047abf84331eb692d381d627b7d74b53f272192f9c4cd2cac23bc50"
+    },
+    "v": {
+      "offset": 1010567712,
+      "size": 5242880,
+      "sha256": "5858f97cf546ded48f64ac03124fc79a8546d5efb9b10f780bddf680f3ee5273"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "8437_0.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 40,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.25,
+    "time_end": 0.445,
+    "file": "foil/hf_dataset/real/data-00088-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "63f6a2ad4da98c2a54b07c1d020c67d740c0f3b9df571fc4ec22436bbf28fa72",
+    "u": {
+      "offset": 5245488,
+      "size": 5242880,
+      "sha256": "63594de113ca52e0fc42bc700e6e0eb6339affc85c35d0e68b11ef331064be5f"
+    },
+    "v": {
+      "offset": 528222776,
+      "size": 5242880,
+      "sha256": "9ae11c7191c5c59ad64da3e04e7b24720d2b11fa7dac16079aeb426d6e5270d9"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "8437_0.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3680,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 18.45,
+    "time_end": 18.645,
+    "file": "foil/hf_dataset/real/data-00088-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "63f6a2ad4da98c2a54b07c1d020c67d740c0f3b9df571fc4ec22436bbf28fa72",
+    "u": {
+      "offset": 482347568,
+      "size": 5242880,
+      "sha256": "25c90fde0827038aaefb72892e0d68020513ce691732f5dc096baf176101d81c"
+    },
+    "v": {
+      "offset": 1005324856,
+      "size": 5242880,
+      "sha256": "b99061699446b3bb762a52d6731fc380510bfafc015b365034738fad5d4b2026"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "8437_20.0.h5",
+    "phase": "cal",
+    "window": 0,
+    "start": 250,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 1.3,
+    "time_end": 1.495,
+    "file": "foil/hf_dataset/real/data-00091-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cec6d3560ce79e259f4edeb83fca86e9f8e64191fee1d49bd7ae2b65608a7468",
+    "u": {
+      "offset": 32770576,
+      "size": 5242880,
+      "sha256": "475fdf03e9b6f1cc899a3e9cb69a11c4cafa7ddd8b1ea539c07fff77fa6688a4"
+    },
+    "v": {
+      "offset": 555747864,
+      "size": 5242880,
+      "sha256": "79dd43042ceda8adc5a6347bcc742cf1799775c29e9e1f708714cb46882a78c8"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "8437_20.0.h5",
+    "phase": "cal",
+    "window": 1,
+    "start": 3430,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 17.2,
+    "time_end": 17.395,
+    "file": "foil/hf_dataset/real/data-00091-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cec6d3560ce79e259f4edeb83fca86e9f8e64191fee1d49bd7ae2b65608a7468",
+    "u": {
+      "offset": 449579536,
+      "size": 5242880,
+      "sha256": "10c121253ceeadf2727605a06e56847cfbca5f0bf43a8fd95937f2fc99555319"
+    },
+    "v": {
+      "offset": 972556824,
+      "size": 5242880,
+      "sha256": "874ec624b831b028ff1e33c8ec3a4212c1f03b50cbfa975080ea5055bab564c9"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "10000_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 120,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.65,
+    "time_end": 0.845,
+    "file": "foil/hf_dataset/real/data-00001-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "58bc1853b79eaa10d2c5ca309ef08604383b6b2afb6cd52596c47086d7c39252",
+    "u": {
+      "offset": 15731240,
+      "size": 5242880,
+      "sha256": "9ac158216b60fd76f66e2522d7c88373f1520dec07f988683b233bf346b6d171"
+    },
+    "v": {
+      "offset": 538708528,
+      "size": 5242880,
+      "sha256": "a3854521183b0fa9f997262b61a4476cf4b7c6da12b87d83fb24a46d668a78c6"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "10000_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00001-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "58bc1853b79eaa10d2c5ca309ef08604383b6b2afb6cd52596c47086d7c39252",
+    "u": {
+      "offset": 511183400,
+      "size": 5242880,
+      "sha256": "db008be0442e8f2b5a79f0c9ee4f83669427429c80de94a2871db473d4d1a878"
+    },
+    "v": {
+      "offset": 1034160688,
+      "size": 5242880,
+      "sha256": "e45072975c43605b97650deda8699c580001694c0a3c91e7a87d1ae66ded8e87"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "10781_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 20,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.15,
+    "time_end": 0.34500000000000003,
+    "file": "foil/hf_dataset/real/data-00006-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "15c44e1d6b5717f574797f4b3694625bab7e9f2830e2e1387ff50cf17e9ab59a",
+    "u": {
+      "offset": 2624024,
+      "size": 5242880,
+      "sha256": "1104374263f3e29968dd0cac501a79e557522b2020650cf6999434b2d0d2e664"
+    },
+    "v": {
+      "offset": 525601312,
+      "size": 5242880,
+      "sha256": "7ae33e9019e2ef1f790aac353c0b068d00749d28265a80be03d3ba7c24d8b186"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "10781_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00006-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "15c44e1d6b5717f574797f4b3694625bab7e9f2830e2e1387ff50cf17e9ab59a",
+    "u": {
+      "offset": 511183384,
+      "size": 5242880,
+      "sha256": "7cdbfd5f41b9b6e9f36c13efbe89fb64d737a851bb95b3074e5cd5821f82fa2e"
+    },
+    "v": {
+      "offset": 1034160672,
+      "size": 5242880,
+      "sha256": "7ab472d017c2a497bc9e3fd33d25d5a769ec0c313aad268aea65516fdfc23f10"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "11562_0.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00010-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "1913071714eed3ce1a926c40666c8675fa6a7758e874d397c0ed0e409c7a69af",
+    "u": {
+      "offset": 2584,
+      "size": 5242880,
+      "sha256": "a8b77cd1e82453dd22731ff416b7e545103a9e03a9fd622053c51d33bce0ce15"
+    },
+    "v": {
+      "offset": 522979872,
+      "size": 5242880,
+      "sha256": "506bdfea6f6f3b1402eadbb8e2c74f7dcf8c8a9394ba339699b2b74a09f3002f"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "11562_0.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3860,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.35,
+    "time_end": 19.545,
+    "file": "foil/hf_dataset/real/data-00010-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "1913071714eed3ce1a926c40666c8675fa6a7758e874d397c0ed0e409c7a69af",
+    "u": {
+      "offset": 505940504,
+      "size": 5242880,
+      "sha256": "18897e1938b6084639944201ba43162aa8809faf9e7eb186dfb2d7d58f4a0620"
+    },
+    "v": {
+      "offset": 1028917792,
+      "size": 5242880,
+      "sha256": "40717336594e960c71650ee599c8daf29673717f89f5aff5d3ba5af0cf3184e6"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "11562_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 40,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.25,
+    "time_end": 0.445,
+    "file": "foil/hf_dataset/real/data-00011-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "5797ff232299d1a26129324da3f71b0fd262fce87ed31c5ac9fab12e76247da1",
+    "u": {
+      "offset": 5245456,
+      "size": 5242880,
+      "sha256": "a4388554dd6b791383669ac1a7743ab5aa0537c979d91027237d7ec670e952fc"
+    },
+    "v": {
+      "offset": 528222744,
+      "size": 5242880,
+      "sha256": "7a00f7696ef0a6c7398c0ff2959689f43d3469d3b0fd46b099937975bc366da9"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "11562_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00011-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "5797ff232299d1a26129324da3f71b0fd262fce87ed31c5ac9fab12e76247da1",
+    "u": {
+      "offset": 511183376,
+      "size": 5242880,
+      "sha256": "abac48233a89b6aa415eb8ab48df81b015f6b9e030e15e87cf3adf18f72e7a37"
+    },
+    "v": {
+      "offset": 1034160664,
+      "size": 5242880,
+      "sha256": "8da64d29ee97c961652c2a5dec0ab13bdaeda276eb588d10289892dcbc7820ab"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "12343_0.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00015-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "efd3412f9eae46df31819071dd61e823728206b3205b85fd4f98f8ad73816f7a",
+    "u": {
+      "offset": 2576,
+      "size": 5242880,
+      "sha256": "927ba051c3c214df0e9068b7d41a4f3e2f746c56b581c85f126a06147dac3749"
+    },
+    "v": {
+      "offset": 522979864,
+      "size": 5242880,
+      "sha256": "521de8b8ee4bca01e4a8e12fdc93d5273c8ad324b33163403f740f638ae973ff"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "12343_0.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00015-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "efd3412f9eae46df31819071dd61e823728206b3205b85fd4f98f8ad73816f7a",
+    "u": {
+      "offset": 511183376,
+      "size": 5242880,
+      "sha256": "3ac5655d21077c919bfe98cbd11861f57005db77de457938dfbdf7fbca799603"
+    },
+    "v": {
+      "offset": 1034160664,
+      "size": 5242880,
+      "sha256": "d7147b41f4bc89fc687991b96764d6129fdcbed13333978a9c30aff3797f9c71"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "12343_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00016-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "22ac2649e6c9d5682912ef3f123a6752f2dcc9f398548a12923df551a7e5a76f",
+    "u": {
+      "offset": 2608,
+      "size": 5242880,
+      "sha256": "542705e46c829367308e4cf32858cee9f76243f9dadc468f633ae297e4d03cc2"
+    },
+    "v": {
+      "offset": 522979896,
+      "size": 5242880,
+      "sha256": "349de516ef2dab503d86a6477244323257d460db12b9fb63dbf15e1cb07023a4"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "12343_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00016-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "22ac2649e6c9d5682912ef3f123a6752f2dcc9f398548a12923df551a7e5a76f",
+    "u": {
+      "offset": 511183408,
+      "size": 5242880,
+      "sha256": "748fae85d10f0599d46ad4e19b17d6a8241485188e295b25fdbd79f63d85f89d"
+    },
+    "v": {
+      "offset": 1034160696,
+      "size": 5242880,
+      "sha256": "662b08d19ea289df9f56f73070c12582c51c59021f3b70934d447c2a2f21adeb"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "14687_20.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 20,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.15,
+    "time_end": 0.34500000000000003,
+    "file": "foil/hf_dataset/real/data-00033-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "b7e247330af12e9ef1a3169d873adcd9202a434c4bd7380e3e8f29a3b235108f",
+    "u": {
+      "offset": 2624040,
+      "size": 5242880,
+      "sha256": "68ba9d5b0eeaac2c45ab5771df58e2ed0bd1983f73952989eb63dafc8787624a"
+    },
+    "v": {
+      "offset": 525601328,
+      "size": 5242880,
+      "sha256": "afe603667dd478062f6a4cde9e49a1da944340c3e7d1127f83e46d7087c94280"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "14687_20.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3860,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.35,
+    "time_end": 19.545,
+    "file": "foil/hf_dataset/real/data-00033-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "b7e247330af12e9ef1a3169d873adcd9202a434c4bd7380e3e8f29a3b235108f",
+    "u": {
+      "offset": 505940520,
+      "size": 5242880,
+      "sha256": "78888878bddfa4e004b940a0a57bc5681fe9c766dccc851fd7cf353663887971"
+    },
+    "v": {
+      "offset": 1028917808,
+      "size": 5242880,
+      "sha256": "916c71d8bcc51e7f550f175d7e101b62c0ae879715c7f60bf918866aa2c5937a"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "15468_0.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 40,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.25,
+    "time_end": 0.445,
+    "file": "foil/hf_dataset/real/data-00034-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "fe19c869962b01638d49bb2efdc639eb1b574ae0fe5fb7eb3720393b8b9e94e1",
+    "u": {
+      "offset": 5245464,
+      "size": 5242880,
+      "sha256": "18f9b1dbae4a74c3737d5d0c8bababe136eb732e494ce7c6de79b1a1a396283d"
+    },
+    "v": {
+      "offset": 528222752,
+      "size": 5242880,
+      "sha256": "f2c07b6163fcfb40a220a911ae28a9760291f3d357cbb913e700da84709d0bcb"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "15468_0.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3860,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.35,
+    "time_end": 19.545,
+    "file": "foil/hf_dataset/real/data-00034-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "fe19c869962b01638d49bb2efdc639eb1b574ae0fe5fb7eb3720393b8b9e94e1",
+    "u": {
+      "offset": 505940504,
+      "size": 5242880,
+      "sha256": "dc05d25dd592e6a5d2509870617e96ff0fc1b1ece0fd5c22c4c32ecfdf4e93c3"
+    },
+    "v": {
+      "offset": 1028917792,
+      "size": 5242880,
+      "sha256": "6d613402c9bd7d30d264c51998183561fbad3e97504069f71101ee41af618142"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "16250_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00040-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "84fb3d58084369fc3e668002d8421145b73603df8b8ffff5591194ea692be7de",
+    "u": {
+      "offset": 2608,
+      "size": 5242880,
+      "sha256": "a946f16da1c037d63975d0baf7aadedc444a702a2fbc8d98199c5af8a7b333c6"
+    },
+    "v": {
+      "offset": 522979896,
+      "size": 5242880,
+      "sha256": "ed5bf486d2873122102855fe0e5d996e63cfe67750126a847b4292c441b0bade"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "16250_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00040-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "84fb3d58084369fc3e668002d8421145b73603df8b8ffff5591194ea692be7de",
+    "u": {
+      "offset": 511183408,
+      "size": 5242880,
+      "sha256": "5feb9bac901eec70643e26dd898edf5627d2ca82d6b387ad0b7be11cdbe15690"
+    },
+    "v": {
+      "offset": 1034160696,
+      "size": 5242880,
+      "sha256": "dea1f8fc3ad6e806cf1ec377064160147e372e898a6b502ec25b536cc2bf28d3"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "17031_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00045-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7bdfd00adf474b830dc53cc424362d45a7b750f1fd07c29e487f26eb668347f7",
+    "u": {
+      "offset": 2600,
+      "size": 5242880,
+      "sha256": "7ca449d186e2beb2a53ee9f3a3804d18b085b0ae61b2096a3fb3e4089f088886"
+    },
+    "v": {
+      "offset": 522979888,
+      "size": 5242880,
+      "sha256": "348b99b05f6db68dddda64baa9e64732efca132fc251114b152cb61a7ef0dcfe"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "17031_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00045-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7bdfd00adf474b830dc53cc424362d45a7b750f1fd07c29e487f26eb668347f7",
+    "u": {
+      "offset": 511183400,
+      "size": 5242880,
+      "sha256": "9182aaaf2c88bd0f58703c517d7c0334eb57a81b26fd2d4b49c105e8e616f965"
+    },
+    "v": {
+      "offset": 1034160688,
+      "size": 5242880,
+      "sha256": "92b4e6f230a9043bde5a0cf95a1d8964a3e2a933d82db4bb7467e58ab1797c2d"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "17812_15.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00051-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "da2a70b92f295b15563ccf1c9bf7b30d9da91256248f74fb84d71e8a64a941c9",
+    "u": {
+      "offset": 2576,
+      "size": 5242880,
+      "sha256": "93016c44ebb3683c944fc9f7029c4fb7e00ffb47d61394394d15cd6f723e7c12"
+    },
+    "v": {
+      "offset": 522979864,
+      "size": 5242880,
+      "sha256": "5329b9d589bd2a4f0bc9707a42df78fdeb1b1cdca93e4965a7a207d00b66d6a0"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "17812_15.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00051-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "da2a70b92f295b15563ccf1c9bf7b30d9da91256248f74fb84d71e8a64a941c9",
+    "u": {
+      "offset": 511183376,
+      "size": 5242880,
+      "sha256": "4867bd77801f114d3b0e1bcdb0a9cec69cf5ce98bd7376c0da11b53a363487d8"
+    },
+    "v": {
+      "offset": 1034160664,
+      "size": 5242880,
+      "sha256": "572cce205da821af52fb6ec2fb72729a0c4932caaa520d772dc04ee375f882db"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "3750_0.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00059-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cd473834436f3ecd12f1f17b6348143c9b023d31a20ac0019910f14ed136c7b9",
+    "u": {
+      "offset": 2576,
+      "size": 5242880,
+      "sha256": "cb7046917f0c43f7233513253d53d6acf5860979c558cbcca36535e08ee3bed4"
+    },
+    "v": {
+      "offset": 522979864,
+      "size": 5242880,
+      "sha256": "a0a565b0459f9c9d9ab44c90028f1e97cdbd28a50616277c1c9371f6e5fd3e7b"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "3750_0.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00059-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cd473834436f3ecd12f1f17b6348143c9b023d31a20ac0019910f14ed136c7b9",
+    "u": {
+      "offset": 511183376,
+      "size": 5242880,
+      "sha256": "ffacdc7ed03bf1a63d4dcc24a0e7e97750ed2d5f5c3bc446e529b43acaf40e6e"
+    },
+    "v": {
+      "offset": 1034160664,
+      "size": 5242880,
+      "sha256": "c7740e88d6325802d98b547d6b484c43735a2896e2e38d558eabe591d46446ce"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "3750_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00060-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "def930534501e715266e3256a6e7c988f07e7fb083803fed5220816ab5500532",
+    "u": {
+      "offset": 2608,
+      "size": 5242880,
+      "sha256": "ab12a2bcbb6f128900a5ac0597c2b9586ed3e5fc5860f2d577102cf477372b6d"
+    },
+    "v": {
+      "offset": 522979896,
+      "size": 5242880,
+      "sha256": "f7bac51d07aa141d8ca32b21723a313b240d9c3c42ca13e50e2b25d5f6fb7d5e"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "3750_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3860,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.35,
+    "time_end": 19.545,
+    "file": "foil/hf_dataset/real/data-00060-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "def930534501e715266e3256a6e7c988f07e7fb083803fed5220816ab5500532",
+    "u": {
+      "offset": 505940528,
+      "size": 5242880,
+      "sha256": "891a0f8ffdda7994f15a3ebb5afdfa6411ce9c8d83762c34a5f89b84c3976d11"
+    },
+    "v": {
+      "offset": 1028917816,
+      "size": 5242880,
+      "sha256": "76b30a7dc1857469fbe0ec283fb45c6bb5bab0b77a9ec68659f19cbde4a7ccf2"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "5312_0.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00069-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "e00d55735482cde45869b893e01c5fd05517380f49515688e95d9c818256bf43",
+    "u": {
+      "offset": 2600,
+      "size": 5242880,
+      "sha256": "0c09dd21bb16ab11859639a06bd105393acb7c549ee6b6dd3fb101b24759c4d0"
+    },
+    "v": {
+      "offset": 522979888,
+      "size": 5242880,
+      "sha256": "71e7d74bf7c68b11a92dde51de91fb5e6035e868e807dcb5b8bf26934e1a1a5a"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "5312_0.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00069-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "e00d55735482cde45869b893e01c5fd05517380f49515688e95d9c818256bf43",
+    "u": {
+      "offset": 511183400,
+      "size": 5242880,
+      "sha256": "11a58769b4fb417926add771315a8dc988a5f69ffd509d75e7404e9429fc461c"
+    },
+    "v": {
+      "offset": 1034160688,
+      "size": 5242880,
+      "sha256": "19c959910a1b727f183e715df7c6b4b55a030a042c8282c54fb1e4ed88147a29"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "5312_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00070-of-00098.arrow",
+    "file_size": 1046513496,
+    "shard_sha256": "0ae8dbdac354724b7134cd9376b84e53da18bdd192256f76e82d6567d5ba2bd3",
+    "u": {
+      "offset": 2592,
+      "size": 5242880,
+      "sha256": "916ddbb59f75e9713e149ef395b58fd2d82093c61aaf2f3a655faf663d4aed8c"
+    },
+    "v": {
+      "offset": 522979880,
+      "size": 5242880,
+      "sha256": "41dfe585485a2ec4f1a0763a64e7dc088033e972f04c70c2855d9308e0eac858"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "5312_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00070-of-00098.arrow",
+    "file_size": 1046513496,
+    "shard_sha256": "0ae8dbdac354724b7134cd9376b84e53da18bdd192256f76e82d6567d5ba2bd3",
+    "u": {
+      "offset": 511183392,
+      "size": 5242880,
+      "sha256": "563f5af4876904330a5c8dd79d0eb3fcc9fed214b779261a896337fdbd2b7d8c"
+    },
+    "v": {
+      "offset": 1034160680,
+      "size": 5242880,
+      "sha256": "0886386970b1d4fa38035606343927d6f896b03224692ccf009f33c9b31d9858"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "5312_20.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 20,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.15,
+    "time_end": 0.34500000000000003,
+    "file": "foil/hf_dataset/real/data-00072-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "3bc3b8b809a08cc0426401f76bfe287b43327c4372b63079f11f794f9339a706",
+    "u": {
+      "offset": 2624048,
+      "size": 5242880,
+      "sha256": "5518e9bafff79bd4a913a45bd6c76ef404461d9c3e84e0a14df652112967ccf5"
+    },
+    "v": {
+      "offset": 525601336,
+      "size": 5242880,
+      "sha256": "4f95647d8795319c7a762784a3b520da153f6b6cf152ae1b01fa42c6c55136aa"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "5312_20.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3860,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.35,
+    "time_end": 19.545,
+    "file": "foil/hf_dataset/real/data-00072-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "3bc3b8b809a08cc0426401f76bfe287b43327c4372b63079f11f794f9339a706",
+    "u": {
+      "offset": 505940528,
+      "size": 5242880,
+      "sha256": "8139350c9ae18d53f0a66a64abc3def881c5d8b7f0f0124ce3f84d2641ae7664"
+    },
+    "v": {
+      "offset": 1028917816,
+      "size": 5242880,
+      "sha256": "6afd9fa72b5d520d24aeb591d1f510821218d985f62393fb1f7733a97fee293f"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "6093_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 20,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.15,
+    "time_end": 0.34500000000000003,
+    "file": "foil/hf_dataset/real/data-00075-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "155b0c07113b6b9f3257cbf8c3de1cc70cb74773010a37707eb523519ed49a4d",
+    "u": {
+      "offset": 2624016,
+      "size": 5242880,
+      "sha256": "7769ef9a6e9a2ffa1e87061bcb7604a8975a48b526e27d0226e28053636f2e18"
+    },
+    "v": {
+      "offset": 525601304,
+      "size": 5242880,
+      "sha256": "21c028c2f9e741582afc573bb8cef6dbd9d0d7ce8c0c983fdd87f8ca584704eb"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "6093_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00075-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "155b0c07113b6b9f3257cbf8c3de1cc70cb74773010a37707eb523519ed49a4d",
+    "u": {
+      "offset": 511183376,
+      "size": 5242880,
+      "sha256": "6432c7749f8cae23e8cdcc7f15737e79d26afba1d2d1a82e75f73807fd52d028"
+    },
+    "v": {
+      "offset": 1034160664,
+      "size": 5242880,
+      "sha256": "7491aa717097d31235d49e4ca0418a35bbfcfc87573018be0699d2b39ef25356"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "7656_10.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00084-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "09ad9952490891e0d0ac0beabc3c710bfa70279e810663488a55007898bcde09",
+    "u": {
+      "offset": 2608,
+      "size": 5242880,
+      "sha256": "88dd7c72ab7125f35ec076c724994b42ca7481023a1a814e9bcb8e53591f082e"
+    },
+    "v": {
+      "offset": 522979896,
+      "size": 5242880,
+      "sha256": "c0982d24e4d734b896c363a27e11403193205fb8bb501e4b9776a9c361a36022"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "7656_10.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3900,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.55,
+    "time_end": 19.745,
+    "file": "foil/hf_dataset/real/data-00084-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "09ad9952490891e0d0ac0beabc3c710bfa70279e810663488a55007898bcde09",
+    "u": {
+      "offset": 511183408,
+      "size": 5242880,
+      "sha256": "41e74a43ccb431847e2154bf993e5b27986695981f9987a28d8c44632925b156"
+    },
+    "v": {
+      "offset": 1034160696,
+      "size": 5242880,
+      "sha256": "dac99f4e58844c5c67236e3c6a1ffdf09021cb541c5c337ae64b90e91afd6bc9"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "9218_0.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00093-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "f8a636928baf2d77b00afddeb8c66695892a467365eeae4139327164e06a29ae",
+    "u": {
+      "offset": 2600,
+      "size": 5242880,
+      "sha256": "e9df95fcf4b34bde1251ba1f29b196fd315b555c204b32490b01762937c6c15a"
+    },
+    "v": {
+      "offset": 522979888,
+      "size": 5242880,
+      "sha256": "cbb502860a5953fd39396442d1bc952f6fecec2edd8d8e32a7cb0a35cd1d40c3"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "9218_0.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3880,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.45,
+    "time_end": 19.645,
+    "file": "foil/hf_dataset/real/data-00093-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "f8a636928baf2d77b00afddeb8c66695892a467365eeae4139327164e06a29ae",
+    "u": {
+      "offset": 508561960,
+      "size": 5242880,
+      "sha256": "5fdf03db2100902705b9ae5af853cd76d5ced76964aa63db2405719c6a298225"
+    },
+    "v": {
+      "offset": 1031539248,
+      "size": 5242880,
+      "sha256": "ac4f294a99011d09808c5d0ecb43e79f602a294b5e244df395e0e50f3ac5057b"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "9218_20.0.h5",
+    "phase": "test",
+    "window": 0,
+    "start": 0,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 0.05,
+    "time_end": 0.245,
+    "file": "foil/hf_dataset/real/data-00096-of-00098.arrow",
+    "file_size": 1046513472,
+    "shard_sha256": "f55c446fdc21a09751e4a2cda340a70bd288041a0ae182dd4eccffd17f471f63",
+    "u": {
+      "offset": 2568,
+      "size": 5242880,
+      "sha256": "3b8a7d6568e50bb3792e4d50787c32d0e593503786fce75b19cc329e7a647f1c"
+    },
+    "v": {
+      "offset": 522979856,
+      "size": 5242880,
+      "sha256": "67e6abc671a88ce4a2abd6b3114170aee100fab13698d7b7797e2316993249ba"
+    }
+  },
+  {
+    "scene": "foil",
+    "sim": "9218_20.0.h5",
+    "phase": "test",
+    "window": 1,
+    "start": 3840,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 19.25,
+    "time_end": 19.445,
+    "file": "foil/hf_dataset/real/data-00096-of-00098.arrow",
+    "file_size": 1046513472,
+    "shard_sha256": "f55c446fdc21a09751e4a2cda340a70bd288041a0ae182dd4eccffd17f471f63",
+    "u": {
+      "offset": 503319048,
+      "size": 5242880,
+      "sha256": "a4678693216e421877617fd62bbfbc75a5eba520ee412bb81030b5f0ed714070"
+    },
+    "v": {
+      "offset": 1026296336,
+      "size": 5242880,
+      "sha256": "f401e2accc7dc7a2d46fae1c551a6e19702adcc53dd4bc08c3a92cd65b8b7056"
+    }
+  }
+]

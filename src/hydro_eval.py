@@ -12,7 +12,7 @@ CACHE = Path("cache/icml/hydro-jobs")
 ACTORS = ("ppo", "gppo")
 
 
-def initialize():
+def initialize(reynolds=40):
     cpus = sorted(os.sched_getaffinity(0))
     rank = (mp.current_process()._identity or (1,))[-1] - 1
     os.sched_setaffinity(0, {cpus[rank % len(cpus)]})
@@ -23,9 +23,11 @@ def initialize():
     import jax.numpy as jnp
     import numpy as np
     global RESET, STEP, POLICIES
+    if reynolds != 40:
+        ev.ENV = ev.KolmogorovFlow.extreme_events_re40(flow_config={"Re":reynolds})
     env = ev.env()
     p = env.default_params
-    assert (env.n,float(env.flow.Re),float(p.action_time),round(float(p.dt),6)) == (64,40.,4.,.001)
+    assert (env.n,float(env.flow.Re),float(p.action_time),round(float(p.dt),6)) == (64,float(reynolds),4.,.001)
     RESET = ev.reset_state()
     def native(state, action):
         obs, nxt, reward, _, info = env.step_env(jax.random.PRNGKey(0), state, action, p)
