@@ -93,6 +93,12 @@ def summarize():
     summary = result.groupby("dataset")[["relative_identity_error", "flat_relative_bias",
                                           "phase_ratio_relative_bias"]].agg(["min", "max"])
     print(summary.to_string())
+    scores=result.assign(flat_mse=result.hidden_area_mse*(1+result.flat_relative_bias))
+    risks=scores.pivot(index=["dataset","case","reserved"],columns="model",values=["hidden_area_mse","flat_mse"])
+    area=risks.hidden_area_mse.idxmin(axis=1)
+    flat=risks.flat_mse.idxmin(axis=1)
+    print(pd.crosstab([area.index.get_level_values("dataset"),area],flat,
+                      rownames=["grid","lower area error"],colnames=["lower flat error"]).to_string())
 
 
 if __name__ == "__main__":
