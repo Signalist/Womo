@@ -18,3 +18,13 @@ pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
 bibtex manuscript
 pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
 pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
+# With a clean index the long appendix can move cross-reference labels on pass three.
+for extra_pass in 1 2; do
+    if ! grep -Fq 'Label(s) may have changed' manuscript.log; then
+        break
+    fi
+    pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
+done
+if grep -Fq 'Label(s) may have changed' manuscript.log; then
+    exit 1
+fi
