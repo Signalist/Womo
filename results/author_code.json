@@ -1,0 +1,108 @@
+{
+  "ALRhub/HiP-RSSM": {
+    "commit": "f4adef0ce5ed4b37c9847973df320f72965bd330",
+    "license": null,
+    "paths": [
+      "learning/hiprssm_dyn_trainer.py",
+      "learning/lstm_trainer.py",
+      "metaWorldModels/__init__.py",
+      "metaWorldModels/hiprssm.py",
+      "metaWorldModels/setEncoders/setFunctionContext.py",
+      "metaWorldModels/ssm/LSTMBaseline.py",
+      "metaWorldModels/ssm/__init__.py",
+      "metaWorldModels/ssm/contextualRSSM/__init__.py",
+      "metaWorldModels/ssm/contextualRSSM/acRKNContextualLayer.py",
+      "metaWorldModels/ssm/contextualRSSM/contextualRKN.py",
+      "metaWorldModels/ssm/core/__init__.py",
+      "metaWorldModels/ssm/core/layers.py",
+      "metaWorldModels/ssm/core/utils.py",
+      "metaWorldModels/ssm/kalmanOps/__init__.py",
+      "metaWorldModels/ssm/kalmanOps/ac_predict.py",
+      "metaWorldModels/ssm/kalmanOps/contextual_predict.py",
+      "metaWorldModels/ssm/kalmanOps/update.py",
+      "metaWorldModels/ssm/ssmEncoderDecoder/Decoder.py"
+    ]
+  },
+  "yuan-yin/CoDA": {
+    "commit": "17b73521394f2a5986e5418c32ad2965c97cd8c0",
+    "license": "MIT",
+    "paths": [
+      "adaptation.py",
+      "ode_model.py",
+      "train.py"
+    ]
+  },
+  "yuan-yin/LEADS": {
+    "commit": "9104d7d8c18af9556602fbf9caafd9864d14cf0e",
+    "license": "MIT",
+    "paths": [
+      "train_leads.py"
+    ]
+  },
+  "ALRhub/rkn_share": {
+    "commit": "7cb29e1c57307a87729fd5e20ca60a22f5798da5",
+    "license": "MIT",
+    "paths": [
+      "rkn/Decoder.py",
+      "rkn/Encoder.py",
+      "rkn/LSTMBaseline.py",
+      "rkn/RKN.py",
+      "rkn/RKNLayer.py",
+      "rkn/__init__.py",
+      "rkn_cell/RKNCell.py",
+      "rkn_cell/__init__.py",
+      "tests/regression_tests/reference_implementation/TF_RKNCell.py",
+      "tests/regression_tests/reference_implementation/TF_RKNLayer.py"
+    ]
+  },
+  "ALRhub/Ac-Row": {
+    "status": 404
+  },
+  "jiangranlv/DyWA": {
+    "commit": "52eeee070c873f1c65ed62989ba4169551ab3106",
+    "license": "NOASSERTION",
+    "paths": [
+      "dywa/exp/train/distill.py",
+      "dywa/exp/train/distill_ppo_arm.py",
+      "dywa/exp/train/envs/cube_env_wrappers.py",
+      "dywa/exp/train/envs/push_env_wrappers.py",
+      "dywa/exp/train/rma.py",
+      "dywa/exp/train/rma_env.py",
+      "dywa/exp/train/show_ppo_arm.py",
+      "dywa/exp/train/test_rma.py",
+      "dywa/exp/train/train_ppo_arm.py",
+      "dywa/exp/train/train_rma.py",
+      "dywa/exp/train/valid_ppo_arm.py",
+      "dywa/src/env/env/wrap/adaptive_domain_tuner.py",
+      "dywa/src/models/__init__.py",
+      "dywa/src/models/cloud/__init__.py",
+      "dywa/src/models/cloud/point_mae.py",
+      "dywa/src/models/common.py",
+      "dywa/src/models/modules.py",
+      "dywa/src/models/pointnet2.py"
+    ]
+  },
+  "jhhuangchloe/DiffusionPDE": {
+    "commit": "1e2bc8b9e312f3a936630a30d2f49aedabf0cea7",
+    "license": "NOASSERTION",
+    "paths": [
+      "torch_utils/training_stats.py",
+      "train.py",
+      "training/__init__.py",
+      "training/augment.py",
+      "training/dataset.py",
+      "training/loss.py",
+      "training/networks.py",
+      "training/training_loop.py"
+    ]
+  },
+  "ru1ch3n/SCOPE": {
+    "commit": "07827c97cb9de165c99979075d02682fa7e431af",
+    "license": "NOASSERTION",
+    "paths": [
+      "src/scope/model.py",
+      "src/scope/train.py",
+      "tests/test_model_losses.py"
+    ]
+  }
+}

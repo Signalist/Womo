@@ -1,0 +1,8 @@
+{
+  "hidden_truth_poison": "pass",
+  "hidden_values_poison": "pass",
+  "future_observation_poison": "pass",
+  "neural_prefix": "pass",
+  "one_step_action_isolation": "pass",
+  "equal_sensor_exposure": "pass"
+}
