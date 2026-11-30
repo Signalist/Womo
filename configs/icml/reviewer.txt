@@ -1,4 +1,4 @@
-Separating Sensor Information from Action Flexibility in Predictive Control
+Separating Sensor Readings, Observer Updates, and Action Flexibility in Predictive Control
 
 Open this directory in a Linux shell with Python 3.12. The recorded Python package versions are in configs/requirements.txt. Standard CPU builds of PyTorch are sufficient. External data extraction also uses the 7z command. All paths below are relative to this directory. No online service is required for the primary matched controls.
 
@@ -13,6 +13,12 @@ bash configs/icml/reproduce.sh innovation
 
 bash configs/icml/reproduce.sh pendulum
   Run the five supplied GRU fits against Gymnasium 1.1.1 Pendulum-v1 using its own reset, step and reward function. The wrapper selects one noisy angle component per tick and does not reveal velocity. The optional environment dependency, if absent, is installed inside this extraction under cache/ with the wheel hashes in configs/icml/gym.lock. Source and version: https://github.com/Farama-Foundation/Gymnasium/tree/v1.1.1 . The quick mode uses an independent cost replay and does not require Gymnasium.
+
+bash configs/icml/reproduce.sh observers
+  Evaluate all ten budget-matched pendulum observers on the separate 256-episode cohort. Refit summaries use seed pairs and physical episodes as the resampling units. Audit the centered self-reading identity, ordinary weights against the earlier GRUs, and native rewards by execution.
+
+bash configs/icml/reproduce.sh train-observers
+  Regenerate the training and validation episodes, then independently train the ten matched fits. To evaluate these checkpoints in a new extraction, put the printed directory under runs/icml/pendulum_observers and run the observers command there.
 
 bash configs/icml/reproduce.sh train-pendulum
   Regenerate independent training/validation trajectories via Gymnasium and train all five GRUs in an isolated local cache directory. The original five weights and learning curves are under runs/icml/pendulum.

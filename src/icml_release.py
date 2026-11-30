@@ -17,11 +17,11 @@ def main():
     for stem in ("world", "observer", "branches", "feedback", "matched_control", "matched_learning",
                  "matched_neural_control", "matched_stats", "matched_transfer", "matched_audit",
                  "innovation_control", "innovation_response", "revision_stats", "revision_figures",
-                 "revision_audit", "revision_verify", "pendulum_model", "pendulum_control", "pendulum_native_replay", "icml_figures", "icml_verify", "matched_aperiodic", "aperiodic_replay", "aperiodic_timeouts", "battery_events", "battery_fetch", "battery_eval", "battery_clock",
+                 "revision_audit", "revision_verify", "pendulum_model", "pendulum_control", "pendulum_native_replay", "pendulum_observers", "icml_figures", "icml_verify", "matched_aperiodic", "aperiodic_replay", "aperiodic_timeouts", "battery_events", "battery_fetch", "battery_eval", "battery_clock",
                  "wuppertal_fetch", "wuppertal_events", "wuppertal_score", "wuppertal_audit"):
         add(f"src/{stem}.py")
     for file in ("env.sh", "configs/selected.json", "configs/icml/reproduce.sh", "configs/icml/matched.md",
-                 "configs/icml/innovation.md", "configs/icml/pendulum.md", "configs/icml/gym.lock",
+                 "configs/icml/innovation.md", "configs/icml/pendulum.md", "configs/icml/pendulum_observers.md", "configs/icml/gym.lock",
                  "configs/icml/neural.md", "configs/icml/aperiodic.md", "configs/icml/wuppertal.md","configs/extension/battery.md",
                  "results/burgers_fit.npz","results/reaction_fit.npz"):
         add(file)
@@ -37,7 +37,10 @@ def main():
     external_fits=sorted((ROOT/"runs/icml/pendulum").glob("*/best.pt"))
     if len(external_fits)!=5:
         raise ValueError("All five selected Pendulum fits are required")
-    for fit in fits+external_fits:
+    matched_fits = sorted((ROOT/"runs/icml/pendulum_observers").glob("*/*/best.pt"))
+    if len(matched_fits) != 10:
+        raise ValueError("The matched comparison requires five fits of each observer")
+    for fit in fits + external_fits + matched_fits:
         add(fit.relative_to(ROOT))
         add(fit.with_name("curve.csv").relative_to(ROOT))
     add("configs/icml/reviewer.txt", "README.txt")

@@ -44,6 +44,28 @@ We used Gymnasium 1.1.1 with default gravity 10, unit mass and length, time step
 
 The GRU inputs are torque divided by two, two masked angle components, and two mask entries. A propagation step uses zero reading and mask entries. At an observed tick both self and measured policies compute the same prior from the last decision state and action. The subsequent GRU call starts from that last decision state and uses either the decoded prior angle components or the actual masked reading. A linear decoder predicts cosine, sine and velocity divided by eight. The planner recovers angle by the two-argument arctangent and applies the published native stage formula to the decoded state. Offline training uses full labels in a multistep forecast loss plus 0.2 times prefix filtering loss. Test decisions receive only the allowed observations. Training, validation and test episodes begin at 190000, 195000 and 198000, respectively. Each of the five fixed seeds trains for 60 epochs of 32 batches of size 128. Optimizer, learning-rate schedule, forecast origins and checkpoint selection follow the PDE setup. All native trajectories until the end of the evaluation window are retained. Bootstrap draws pair all policies and layouts and resample the 256 physical episodes and five training seeds on separate axes. Both sensor-reading percentages and their absolute interaction form a three-endpoint 95\% family. The other component intervals in the supplement are pointwise.
 
+\subsection{Changing the observer at fixed task and budget}
+\label{app:matchedgru}
+Let $p$ denote the blind transition, $\hat y$ the angle components decoded from $p$, and $r(y)$ the ordinary GRU update on a masked reading from the previous decision state. We compared $r(y)$ to $p+[r(y)-r(\hat y)]$. This restriction is motivated by innovation-based filters, in which a learned gain can multiply the measurement residual \citep{revach}. Here the restriction acts on the entire deterministic latent state. A real reading can change uncertainty even when it agrees with the predicted mean. We test centering as a controlled design choice.
+
+Each fit has 3,875 parameters. The two training graphs compute the blind prior and both masked updates at every observed tick. Both use identical full-state labels, sample and mask orders, five paired initializations, 1,920 optimizer steps per fit and the same validation rule. All five retrained ordinary checkpoints matched the original GRUs exactly. The 256 new physical episodes (IDs 209000--209255) contributed 15,360 native executions. All 2,560 centered self-reading action words and costs matched their blind counterparts, as required by construction. No decision exceeded its time limit.
+
+\begin{center}
+\small
+\begin{tabular}{llrrr}
+\toprule
+Observer & Layout & Blind & Self & Measured\\
+\midrule
+Ordinary & ABAB & 69.001 & 69.714 & 68.804\\
+Centered & ABAB & 68.939 & 68.939 & 68.790\\
+Ordinary & AABB & 69.137 & 69.888 & 68.834\\
+Centered & AABB & 69.015 & 69.015 & 68.811\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The two contrasts in the main text and the between-observer difference in $(S-O)_{\rm ABAB}-(S-O)_{\rm AABB}$ form a single 95\% family. The latter difference was $+0.090$ [$-0.149,0.296$]. The 60,000 bootstrap draws preserve pairing across observers, layouts and policies within each seed and physical episode. The centered model reduced validation forecast MSE in all five pairs. Seed-specific values and all executed words accompany the paper. Independent regeneration from a clean source export reproduced the 10 checkpoint hashes, 600 numerical training-curve rows and 15,360 action records. Native reset/step replay recovered each cost within $2\times 10^{-14}$.
+
 \section{Sensitivity to individual development cells}
 Using the full Wuppertal calibration set, the crossed-history advantage in mean absolute error changes by $+1.13$\,mV after a fresh reading. Removing cells 4, 24, 48, 50, 51, 54, 100 and 101 in turn gives \mbox{$+3.09$}, $+2.15$, $-1.20$, $+0.96$, $+3.91$, $+7.42$, $-17.23$, and $-0.22$\,mV. Each omission refits the feature standardization and regression coefficients from the remaining records. Evaluation always covers the same 152 devices. This range summarizes a sensitivity analysis and has no confidence-interval interpretation.
 

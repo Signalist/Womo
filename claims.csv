@@ -46,3 +46,7 @@ icml_pendulum_reading,VERIFIED,configs/icml/pendulum.md,pendulum198000,results/i
 icml_stable_battery_reversal,FAILED,configs/icml/innovation.md,leave_one_development_cell_out,results/icml/wuppertal_dev_events.csv.gz|results/icml/wuppertal_test_events.csv.gz,results/icml/wuppertal_refits.csv
 icml_interaction_distribution,VERIFIED,configs/icml/innovation.md,512_each_original,results/icml/matched_fd.csv.gz|results/icml/matched_spectral.csv.gz,results/icml/interaction_ecdf.pdf
 icml_revision_reproducibility,VERIFIED,src/revision_verify.py,isolated_source_rebuild,results/icml/revision_replay.json,results/icml/revision_clean_replay.json
+icml_within_task_reading_gap,VERIFIED,configs/icml/pendulum_observers.md,pendulum209000,results/icml/pendulum_observers.csv.gz,results/icml/pendulum_observer_effects.csv
+icml_within_task_measured_cost_order,INCONCLUSIVE,configs/icml/pendulum_observers.md,pendulum209000,results/icml/pendulum_observers.csv.gz,results/icml/pendulum_observer_effects.csv
+icml_within_task_reading_layout_interaction,INCONCLUSIVE,configs/icml/pendulum_observers.md,pendulum209000,results/icml/pendulum_observers.csv.gz,results/icml/pendulum_observer_effects.csv
+icml_within_task_reproduction,VERIFIED,src/pendulum_observers.py,independent_source_export,results/icml/pendulum_observer_replay.json,results/icml/pendulum_observer_clean.json

@@ -1,0 +1,7 @@
+{
+  "executions": 15360,
+  "native_replay_max_error": 1.4210854715202004e-14,
+  "timeouts": 0,
+  "identical_centered_pairs": 2560,
+  "ordinary_checkpoints_identical_to_previous": 5
+}

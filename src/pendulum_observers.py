@@ -71,12 +71,13 @@ def statistics():
     raw = pd.read_csv(RAW)
     checked = verify_design(raw)
     wide = raw.pivot(index=["seed", "id"], columns=["observer", "layout", "policy"], values="J")
+    wide = wide.sort_index(axis=1)
     differences = pd.DataFrame(index=wide.index)
     groups = []
     for layout in LAYOUTS:
         readings, measured = {}, {}
         for v in VARIANTS:
-            costs = wide[v, layout]
+            costs = wide[v, layout].loc[:, list(POLICIES)]
             readings[v] = costs["self"] - costs["observed"]
             measured[v] = costs["observed"]
             groups.append(dict(observer=v, layout=layout, **costs.mean().to_dict(),
@@ -133,7 +134,10 @@ def compare(clean):
     for stem in ("effects.csv", "costs.csv", "seeds.csv", "replay.json"):
         path = OUT / ("pendulum_observer_" + stem)
         assert path.read_bytes() == (clean / path).read_bytes(), path
-    print("Clean rerun matched all action records, ten fit/curve pairs and four summaries.")
+    record = dict(replanned_rows=len(outcomes(RAW)), independently_refitted_checkpoints=2*len(SEEDS),
+                  identical_numeric_training_epochs=2*len(SEEDS)*60, identical_summaries=4)
+    (OUT / "pendulum_observer_clean.json").write_text(json.dumps(record, indent=2) + "\n")
+    print(record)
 
 
 if __name__ == "__main__":

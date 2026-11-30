@@ -22,5 +22,16 @@
     "paired_signed_response_rows": 6144,
     "gpu_hours": 0,
     "project_data_file_bytes": 18365121233
+  },
+  "within_pendulum_observer_test": {
+    "architectures": 2,
+    "trainable_parameters_each": 3875,
+    "new_paired_fits": 10,
+    "independent_refits": 10,
+    "updates_per_fit": 1920,
+    "fresh_episodes": 256,
+    "native_executions": 15360,
+    "independently_replanned_executions": 15360,
+    "gpu_hours": 0
   }
 }
