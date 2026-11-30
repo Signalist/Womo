@@ -2,8 +2,8 @@
 
 当前成果是有限制造情形下的分级弹性设计验收。一次平衡场求解给整个情形目录提供柔顺度区间，再据此决定是否需要下一次真实求解。论文、冻结实验和可执行的验收入口均在 equilibrium 目录。
 
-- [当前结论](STATUS.md) · [论文 PDF](equilibrium/paper/manuscript.pdf) · [实验报告](equilibrium/reports/REPORT.md)
-- [复现命令](equilibrium/README.md) · [实验注册](equilibrium/configs/holdout.md) · [理论证明](equilibrium/reports/theory.md)
+- [当前结论](STATUS.md) · [修订论文 PDF](equilibrium/submission/manuscript.pdf) · [显著性、创新性与投稿判断](equilibrium/refinement/REPORT.md)
+- [新研究协议](equilibrium/refinement/registration.md) · [原冻结实验及复现](equilibrium/README.md) · [原实验注册](equilibrium/configs/holdout.md) · [理论证明](equilibrium/reports/theory.md)
 - [逐问题结果](equilibrium/results/holdout) · [证据账本](equilibrium/evidence_ledger.md) · [最近前序](equilibrium/reports/related.md)
 
 上一个研究问题考察固定四个检索候选的一次响应重排，结论为 NO_GO。不可变快照是 Git 提交 4c08417，原始说明和状态文件以相同内容哈希保存在 reports/initial。原研究的数据、测试与分析均保留在仓库根目录原位置。

@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 set -eo pipefail
+# Freeze PDF dates and generated identifiers to the study date.
+export SOURCE_DATE_EPOCH=1795996800
+export FORCE_SOURCE_DATE=1
 cd "$(dirname "$0")"
 # Standard TeX Live includes forloop. The original minimal environment
 # also provides it under the project's private cache.
