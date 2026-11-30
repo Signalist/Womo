@@ -1,6 +1,6 @@
 # 稀疏观测何时会改变预测和决策？
 
-**ICML 2027 评测稿。** 本分支包含配平动作序列和校正计算的反馈试验、公开摆锤环境的独立验证和配平预算的观测器比较，以及实测电芯的校准敏感性分析。拟投主会 Datasets, Evaluations and Benchmarks。论文材料和结论评估如下。[匿名论文](paper/icml2027/manuscript.pdf) · [匿名复现包](paper/icml2027/supplement.zip) · [显著性、创新性与录用判断](paper/icml2027/assessment_zh.md) · [投稿状态](paper/icml2027/submission_zh.md)
+**ICML 2027 评测稿。** 本分支包含配平动作序列和校正计算的反馈试验、公开摆锤环境的独立验证和配平预算的观测器比较，以及实测电芯的校准敏感性分析。拟投主会 Datasets, Evaluations and Benchmarks。论文材料和结论评估如下。[匿名论文](paper/icml2027/manuscript.pdf) · [匿名复现包](paper/icml2027/supplement.zip) · [显著性、创新性与录用判断](paper/icml2027/assessment_zh.md) · [评审稿与复现材料](paper/icml2027/submission_zh.md)
 
 ## 前期研究
 
