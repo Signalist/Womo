@@ -20,4 +20,6 @@ if __name__=='__main__':
     specs=[(sys,args.split,m,seed,cfg[sys].get(m,{})) for sys in SYSTEMS
            for m in ('joint','frozen','partial','info','profile','interp','pod','coda','coda_frozen','gru','context')
            for seed in ((11,17,23,37,41) if m in ('gru','context') and args.split!='pilot' else ((11,) if m in ('gru','context') else (0,)))]
+    if args.split=="pilot":
+        specs=[entry for entry in specs if entry[2] not in ("coda","coda_frozen")]
     with ProcessPoolExecutor(4) as pool:list(pool.map(work,specs))

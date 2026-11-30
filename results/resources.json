@@ -1,0 +1,16 @@
+{
+  "gpu_jobs": [],
+  "gpu_hours": 0,
+  "gpu_preflight": "BLOCKED expired native OAuth; also existing session verification failed. No submission; priority 6 unverified.",
+  "model_training_runs": 40,
+  "train_updates": 64000,
+  "sum_training_process_wall_s": 3976.0147198438644,
+  "downloaded_release_bytes": 5493269976,
+  "data_files_bytes": 5572929296,
+  "runs_bytes": 20965157,
+  "measurement": "CPU training wall seconds summed over overlapping runs. Total billed CPU hours and network protocol overhead were not metered. Release bytes count validated payloads.",
+  "max_gpu_concurrency": 2,
+  "exploration_gpu_hour_ceiling": 12,
+  "stage_gpu_hour_ceiling": 96,
+  "data_ceiling_GiB": 100
+}

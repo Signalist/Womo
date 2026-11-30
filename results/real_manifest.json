@@ -1,0 +1,147 @@
+{
+  "numerical-data-00003-of-00092.arrow": {
+    "name": "10312.h5",
+    "raw_shape": [
+      3990,
+      128,
+      256
+    ],
+    "t_range": [
+      0.05,
+      19.995
+    ],
+    "dt": 0.004999999999999893,
+    "x_range": [
+      0.0029,
+      0.3252
+    ],
+    "y_range": [
+      0.0061,
+      0.1782
+    ],
+    "velocity_dtype": "little-endian float32",
+    "coords_dtype": "little-endian float64",
+    "scored_grid": [
+      12,
+      24
+    ],
+    "sample_stride": 8,
+    "target": "u,v on common interior coordinates via bilinear interpolation"
+  },
+  "numerical-data-00047-of-00092.arrow": {
+    "name": "4687.h5",
+    "raw_shape": [
+      3990,
+      128,
+      256
+    ],
+    "t_range": [
+      0.05,
+      19.995
+    ],
+    "dt": 0.004999999999999893,
+    "x_range": [
+      0.0029,
+      0.3252
+    ],
+    "y_range": [
+      0.0061,
+      0.1782
+    ],
+    "velocity_dtype": "little-endian float32",
+    "coords_dtype": "little-endian float64",
+    "scored_grid": [
+      12,
+      24
+    ],
+    "sample_stride": 8,
+    "target": "u,v on common interior coordinates via bilinear interpolation"
+  },
+  "numerical-data-00090-of-00092.arrow": {
+    "name": "9843.h5",
+    "raw_shape": [
+      3990,
+      128,
+      256
+    ],
+    "t_range": [
+      0.05,
+      19.995
+    ],
+    "dt": 0.004999999999999893,
+    "x_range": [
+      0.0029,
+      0.3252
+    ],
+    "y_range": [
+      0.0061,
+      0.1782
+    ],
+    "velocity_dtype": "little-endian float32",
+    "coords_dtype": "little-endian float64",
+    "scored_grid": [
+      12,
+      24
+    ],
+    "sample_stride": 8,
+    "target": "u,v on common interior coordinates via bilinear interpolation"
+  },
+  "real-data-00028-of-00073.arrow": {
+    "name": "4687.h5",
+    "raw_shape": [
+      3990,
+      64,
+      128
+    ],
+    "t_range": [
+      0.05,
+      19.995
+    ],
+    "dt": 0.004999999999999893,
+    "x_range": [
+      0.0028991233557462692,
+      0.32487234473228455
+    ],
+    "y_range": [
+      0.006139319855719805,
+      0.1780402809381485
+    ],
+    "velocity_dtype": "little-endian float32",
+    "coords_dtype": "little-endian float64",
+    "scored_grid": [
+      12,
+      24
+    ],
+    "sample_stride": 8,
+    "target": "u,v on common interior coordinates via bilinear interpolation"
+  },
+  "real-data-00044-of-00073.arrow": {
+    "name": "6656.h5",
+    "raw_shape": [
+      3990,
+      64,
+      128
+    ],
+    "t_range": [
+      0.05,
+      19.995
+    ],
+    "dt": 0.004999999999999893,
+    "x_range": [
+      0.0029019461944699287,
+      0.32518866658210754
+    ],
+    "y_range": [
+      0.0061452980153262615,
+      0.17821364104747772
+    ],
+    "velocity_dtype": "little-endian float32",
+    "coords_dtype": "little-endian float64",
+    "scored_grid": [
+      12,
+      24
+    ],
+    "sample_stride": 8,
+    "target": "u,v on common interior coordinates via bilinear interpolation"
+  }
+}

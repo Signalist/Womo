@@ -37,6 +37,6 @@ def fetch(entry):
     raise RuntimeError(name)
 if __name__=='__main__':
     release=json.load(open('configs/real_index.json'))
-    selected=[e for e in release['files'] if any(f'data-{i:05d}-of-{count:05d}.arrow' in e['rfilename'] for i,count in [(28,73),(44,73),(3,92),(90,92)])]
-    assert sum(e['size'] for e in selected)<5*1024**3
+    selected=[e for e in release['files'] if any(f'data-{i:05d}-of-{count:05d}.arrow' in e['rfilename'] for i,count in [(28,73),(44,73),(3,92),(90,92),(47,92)])]
+    assert sum(e['size'] for e in selected)<6*1024**3
     with concurrent.futures.ThreadPoolExecutor(2) as pool:list(pool.map(fetch,selected))

@@ -1,0 +1,17 @@
+claim,status,freeze_or_config,run_id,raw_result,table_or_figure
+重新聚合Womo目标B四项控制代价,VERIFIED,cb6939892f8328d34bfe6383e74c6d098300357d,womo-audit,../womo/research_v4/task_02_information_for_control/test.csv,results/womo_recomputed.json
+线性自由初态消除后的激励秩随时序变化,VERIFIED,src/checks.py,geometry,results/checks.json,paper.md
+相同覆盖下跨相位降低首段增益误差,VERIFIED,configs/protocol.md,test+confirm,results/raw/confirm.csv.gz,results/paired.csv
+历史重排和一致的首末测点区分激励与新近性,VERIFIED,configs/protocol.md,stress-71000,results/stress.csv,results/secondary.csv
+四步全程预测有普适收益,FAILED,configs/protocol.md,test+confirm,results/raw/test.csv.gz,results/paired.csv
+部分更新算法在两个系统上优于已调联合与部分基线,FAILED,configs/protocol.md,test+confirm,results/raw/confirm.csv.gz,results/vs_joint.csv
+持续与交替未来命令有不同的布局效应,VERIFIED,configs/branch-protocol.md,branch1+branch2,results/branches.csv,results/branch_paired.csv
+跨求解器复验且冻结版本逐回合重放相同,VERIFIED,configs/branch-protocol.md,clean-replay,results/branches.csv,results/replay.json
+新回合坐标交换把持续预测差定位于增益,VERIFIED,configs/additional.md,swap-87000,results/swap.csv,paper.md
+闭环真实行动代价得到稳定改善,FAILED,configs/protocol.md,control-61000,results/raw/control.csv.gz,results/secondary.csv
+真实速度模拟迁移击败廉价插值,FAILED,src/real.py,real-28+44,results/real.csv,paper.md
+稀疏部署的学习模型经实际多种子训练,VERIFIED,configs/train.sh,gru+context+hip,results/training_curves.csv,results/validation.png
+已知模型族中隐藏反应率可从可见组分得到约束,VERIFIED,src/reaction_shift.py,reaction-89000,results/reaction_shift.csv,paper.md
+真实压力恢复或真实设备控制,NOT_RUN,NA,NA,NA,paper.md
+启智GPU端到端CUDA检查,BLOCKED,workspace AGENT.md,qz-native-status,runs/qz-auth.log,results/resources.json
+全局唯一动力学辨识或自然场景普适效应,HYPOTHESIS,NA,NA,NA,paper.md

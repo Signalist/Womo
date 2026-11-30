@@ -1,0 +1,251 @@
+[
+  {
+    "path": "data/burgers_adapter.npz",
+    "bytes": 2564996,
+    "sha256": "464fa6fd3c76b8d0ce0441bdda620494400c866e7db93e6bd26af88673c80ff4",
+    "ids": [
+      85000,
+      85127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      1,
+      32
+    ]
+  },
+  {
+    "path": "data/burgers_confirm.npz",
+    "bytes": 2564996,
+    "sha256": "3e6f6404716a42c70a8751fc649b9b115649624848846f2f7a3f3c8bd2e15ca5",
+    "ids": [
+      50000,
+      50127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      1,
+      32
+    ]
+  },
+  {
+    "path": "data/burgers_pilot.npz",
+    "bytes": 642692,
+    "sha256": "03e19f98c7cd29e1e4011765ecbdec58966a9db5891dd1156c277743463a6879",
+    "ids": [
+      30000,
+      30031
+    ],
+    "n": 32,
+    "field_shape": [
+      32,
+      61,
+      1,
+      32
+    ]
+  },
+  {
+    "path": "data/burgers_sparse.npz",
+    "bytes": 2564996,
+    "sha256": "873e919fc58af7ffe1db57df3a6f66ac63e311a28246e2d31c35149e0fe991a2",
+    "ids": [
+      92000,
+      92127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      1,
+      32
+    ]
+  },
+  {
+    "path": "data/burgers_test.npz",
+    "bytes": 2564996,
+    "sha256": "4f5e8594766638286325c53259628c423430111603e0e8e76aa5b18976c35d16",
+    "ids": [
+      40000,
+      40127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      1,
+      32
+    ]
+  },
+  {
+    "path": "data/burgers_train.npz",
+    "bytes": 20506500,
+    "sha256": "bdfea5581a42b13f895cb48d6478b72812d3e145f021041fa7b517d0d135d68f",
+    "ids": [
+      10000,
+      11023
+    ],
+    "n": 1024,
+    "field_shape": [
+      1024,
+      61,
+      1,
+      32
+    ]
+  },
+  {
+    "path": "data/burgers_val.npz",
+    "bytes": 1924228,
+    "sha256": "60a8c7df783ae1c4dd7fbc9e4cf8d4e57be5fdc5e3da76a5a4a2ed0d5279da2a",
+    "ids": [
+      20000,
+      20095
+    ],
+    "n": 96,
+    "field_shape": [
+      96,
+      61,
+      1,
+      32
+    ]
+  },
+  {
+    "path": "data/reaction_adapter.npz",
+    "bytes": 3564420,
+    "sha256": "e91ec9ffac3d8b5d7c4c7c1361e1b4fd34450441eb4452abe94a072bd9bcc90c",
+    "ids": [
+      85000,
+      85127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      2,
+      32
+    ]
+  },
+  {
+    "path": "data/reaction_confirm.npz",
+    "bytes": 3564420,
+    "sha256": "9ee7727b0c15997bfdcf4ebb58d1ea0bded3261ab09e354104bc5882678e29bb",
+    "ids": [
+      50000,
+      50127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      2,
+      32
+    ]
+  },
+  {
+    "path": "data/reaction_pilot.npz",
+    "bytes": 892548,
+    "sha256": "410124b28a8a268ec874b441f5b09331596f339f18104a95f26e60c63b7c413e",
+    "ids": [
+      30000,
+      30031
+    ],
+    "n": 32,
+    "field_shape": [
+      32,
+      61,
+      2,
+      32
+    ]
+  },
+  {
+    "path": "data/reaction_sparse.npz",
+    "bytes": 3564420,
+    "sha256": "3a7023892b8d8e9ac833f022dc1cbd96adbf32086ace5567ad53b3dfa8897542",
+    "ids": [
+      92000,
+      92127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      2,
+      32
+    ]
+  },
+  {
+    "path": "data/reaction_test.npz",
+    "bytes": 3564420,
+    "sha256": "ca902fc0ecef3e819bf9b67a891af9287129b17f05268e8f4bef6179e8c65766",
+    "ids": [
+      40000,
+      40127
+    ],
+    "n": 128,
+    "field_shape": [
+      128,
+      61,
+      2,
+      32
+    ]
+  },
+  {
+    "path": "data/reaction_train.npz",
+    "bytes": 28501892,
+    "sha256": "5d6c8a3edbffe7cc90aed95ce0d6a8c10b00de0c1f10a5ebaebaedd316734201",
+    "ids": [
+      10000,
+      11023
+    ],
+    "n": 1024,
+    "field_shape": [
+      1024,
+      61,
+      2,
+      32
+    ]
+  },
+  {
+    "path": "data/reaction_val.npz",
+    "bytes": 2673796,
+    "sha256": "6caa71b53ce5000ec95e516182bffc16ecb90727bbda40254140b02f94ee0de9",
+    "ids": [
+      20000,
+      20095
+    ],
+    "n": 96,
+    "field_shape": [
+      96,
+      61,
+      2,
+      32
+    ]
+  },
+  {
+    "path": "data/realpde/numerical-data-00003-of-00092.arrow",
+    "bytes": 1569490904,
+    "sha256": "15de4e1964f5e0fcb04979ff5b4b39463edd00c3a9a39848d2624b2de19f5a6f"
+  },
+  {
+    "path": "data/realpde/numerical-data-00047-of-00092.arrow",
+    "bytes": 1569490912,
+    "sha256": "b4c2a1c56882e24771d6e400d72140920aca2bef75972660941c855c31f3f916"
+  },
+  {
+    "path": "data/realpde/numerical-data-00090-of-00092.arrow",
+    "bytes": 1569490896,
+    "sha256": "a2faac15565f3b8f321c56c2caf66035bb8b1ae705eb1e164d3d6d8220c16e79"
+  },
+  {
+    "path": "data/realpde/real-data-00028-of-00073.arrow",
+    "bytes": 392398632,
+    "sha256": "21866bb8d7143a7453794f3e3d8d23e977770cf4fea7840ed544db0aa31d8665"
+  },
+  {
+    "path": "data/realpde/real-data-00044-of-00073.arrow",
+    "bytes": 392398632,
+    "sha256": "6f8cb0ffb8db63e500e53aacd6c7542dffa88230d34dc93c7496b852640c001b"
+  }
+]

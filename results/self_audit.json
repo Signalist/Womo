@@ -1,0 +1,16 @@
+{
+  "predeclared_gain_gate": "VERIFIED 4/4",
+  "future_command_interaction": "VERIFIED 4/4",
+  "sustained_absolute": "VERIFIED 4/4",
+  "replay": "VERIFIED",
+  "short_horizon_generalization": "FAILED",
+  "closed_loop_advantage": "FAILED",
+  "general_estimator_superiority": "FAILED",
+  "full_state_training_runs": 30,
+  "sparse_training_runs": 10,
+  "all_checkpoint_hashes": "VERIFIED",
+  "digital_controls": 1024,
+  "gpu_smoke": "BLOCKED",
+  "paper": "MECHANISM_BENCHMARK_READY_FOR_REVIEW",
+  "external_team_replication": "NOT_RUN"
+}

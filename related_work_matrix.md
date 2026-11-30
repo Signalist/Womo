@@ -1,0 +1,18 @@
+# 直接前序与可证伪差别
+
+本文考察相同测点、次数、能量下，**历史观测时序与未来命令时序的交互**。将初态对参数的解释投影掉属于经典回归与估计思想。在线部分更新、条件上下文和传感器设计都有直接前序。文献核查看到了足以排除通用算法首创性的重叠。本次增量的证据单位是两种非线性 PDE 中成对的历史与未来分支，以及估计器状态/参数互换对照。
+
+| 前序 | 假设、训练监督及在线信息 | 实现核查和本项目差异 |
+|---|---|---|
+| RKN、Action-Conditional RKN | 学习观测编码与局部线性潜空间转移，用分块协方差做高维过滤，后者显式输入当前动作。目标依具体估计或动力学任务而定。 | 作者 RKN 与带动作版本代码均有公开提交。本项目沿用因果测量—预测时序，另测试同回合参数证据与未来命令。见 [RKN](https://proceedings.mlr.press/v97/becker19a.html)、[带动作论文](https://proceedings.mlr.press/v155/shaj21a.html)、[作者实现](https://github.com/ALRhub/action-conditional-rkn)。 |
+| HiP-RSSM | 用支持转移集汇聚高斯任务上下文，在递归状态空间中按上下文预测，部署依赖过去的观测、动作。 | 核查 setFunctionContext.py、contextual_predict.py。独立实现 hip.py 保留高斯任务后验、动作条件预测、观测/记忆两槽及交叉协方差。适配了滚动支持、潜在块内转移、掩码场编码与全场多步监督；另有仅保留上下文编码的 context-GRU。两者均未复刻原论文机器人分数。[论文](https://arxiv.org/abs/2206.14697)、[作者代码](https://github.com/ALRhub/HiP-RSSM/tree/f4adef0ce5ed4b37c9847973df320f72965bd330)。 |
+| CoDA、LEADS | 跨环境学习共享动力学和环境特异部分。CoDA 通过低维码生成权重差，迁移时从支持轨迹适配上下文；LEADS 给环境函数加结构与正则。 | 作者 CoDA 的 ode_model.py 使用线性超网络，adaptation.py 冻结共享参数。coda.py 实跑降阶线性特例，训练每段 12 步支持的标量码与执行器方向，测试时对相同稀疏支持联合优化隐状态和码。离散转移、线性生成方向与二次目标限制了比较；LEADS 独立实现未运行。[CoDA](https://proceedings.mlr.press/v162/kirchmeyer22a.html)、[作者实现](https://github.com/yuan-yin/CoDA/tree/17b73521394f2a5986e5418c32ad2965c97cd8c0)、[LEADS](https://arxiv.org/abs/2106.04546)。 |
+| K-PWM | 以 Koopman 双线性潜在动力学和非线性译码器训练部分观测模型，使用滤波/平滑，评价预测和控制。 | 作者论文提供代码地址，此轮未确认可运行的固定提交，未对其性能排序。本文多步评分严格区分过滤与可看未来的平滑。[原文](https://arxiv.org/abs/2611.11521)。 |
+| DyWA | 在操作任务中由观测动作历史推断物理特性，借助模拟中的教师信息与动作预测蒸馏。 | 作者代码面向非抓取操作、点云和策略训练。本文不迁移机器人策略；固定规划器仅替换估计器。[项目及论文](https://pku-epic.github.io/DyWA/)、[作者代码](https://github.com/jiangranlv/DyWA)。 |
+| DiffusionPDE、SCOPE | 稀疏场反演使用生成先验或完整场教师。SCOPE 配对稀疏上下文和完整目标，支持一次前向恢复。 | 作者公开训练与推断入口，核对代码树。本文主结果针对已知动作下尚未到达的物理场，未以同时刻重建为主张，两者未作为数值比较对象。[DiffusionPDE](https://github.com/jhhuangchloe/DiffusionPDE)、[SCOPE](https://arxiv.org/abs/2609.36527)、[SCOPE 代码](https://github.com/ru1ch3n/SCOPE)。 |
+| UniPDE-Bench | 部分 PDE 观测的方向可恢复性评价，局部输出几何可作为与估计器独立的参考。 | 本次另外操纵输入相位、未来命令，比较每回合的实际未来预测与控制。没有将局部秩当成全局唯一性证明。未运行原基准。[原文](https://arxiv.org/abs/2609.12493)。 |
+| Observability Informed Partial-Update Schmidt Kalman Filter | 用可观测性调节需要谨慎处理的分量及其部分更新，保留交叉协方差。 | 本次有 Joseph 协方差的常数部分更新、用历史条件信息设权的部分更新和完整增广 EKF。信息权重是本实验的适配，未声称逐式复现原文两种策略。[原始会议论文](https://doi.org/10.23919/FUSION49465.2021.9626946)。 |
+| 联合/双重滤波、MHE、滑窗系统辨识 | 先验、过程噪声、窗口以及状态参数互相关会影响辨识。已有 MHE 按时间变化的激励自适应正则化。 | 解析例上精确增广 KF（与线性 UKF 等价）、随机增广 EnKF、滑窗最小二乘均实跑。PDE 有联合 EKF 与线性降阶 MHE。通过白化后对状态雅可比做 Schur 补得到信息是已有技术。[非线性联合 MHE](https://arxiv.org/abs/2312.13175)、[时变参数 MHE](https://www.sciencedirect.com/science/article/abs/pii/S2405896324014320)。 |
+| 周期采样辨识与目标导向设计 | 周期测试输入的可辨识性与测量时刻有关。目标导向设计将后验不确定性投射到应用量。 | 既有理论已预期采样时序和下游目标的重要性。本文的实验增量是固定空间覆盖和输入能量后的双重交互，配上独立求解器、坐标交换及真实执行代价。没有设计新的普适最优传感器。[周期输入和采样](https://www.sciencedirect.com/science/article/pii/0005109882901091)、[目标导向逆问题](https://arxiv.org/abs/1802.06517)、[用于控制的实验设计](https://doi.org/10.1007/978-1-4471-5102-9_103-1)。 |
+
+固定作者仓库版本与文件入口见 results/author_code.json。可访问代码树只证明源码可读。本项目的运行状态以 results 各表和 runs 的已完成记录为准。

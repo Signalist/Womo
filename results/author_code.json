@@ -55,9 +55,6 @@
       "tests/regression_tests/reference_implementation/TF_RKNLayer.py"
     ]
   },
-  "ALRhub/Ac-Row": {
-    "status": 404
-  },
   "jiangranlv/DyWA": {
     "commit": "52eeee070c873f1c65ed62989ba4169551ab3106",
     "license": "NOASSERTION",
@@ -103,6 +100,24 @@
       "src/scope/model.py",
       "src/scope/train.py",
       "tests/test_model_losses.py"
+    ]
+  },
+  "ALRhub/action-conditional-rkn": {
+    "commit": "7a8ae18c17ff3f324f58a6d2ef8ee93265a6fa07",
+    "license": "MIT",
+    "paths": [
+      "__init__.py",
+      "data/frankaData_FFNN_Inv.py",
+      "data/frankaData_Seq_Inv.py",
+      "data/muscleData_NormSeq.py",
+      "data/pam_data_ffnn.py",
+      "experiments/Franka/frankaArm.py",
+      "experiments/PamForward/pneumaticArm.py",
+      "experiments/__init__.py",
+      "rkn/Decoder.py",
+      "rkn/Encoder.py",
+      "rkn/LSTMBaseline.py",
+      "rkn/RKN.py"
     ]
   }
 }
