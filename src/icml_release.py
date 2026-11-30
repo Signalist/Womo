@@ -1,4 +1,5 @@
 """Create the blinded review ZIP from an explicit manifest of research artifacts."""
+import csv
 import hashlib
 import io
 from pathlib import Path
@@ -50,10 +51,26 @@ def main():
     for fit in fits + external_fits + matched_fits:
         add(fit.relative_to(ROOT))
         add(fit.with_name("curve.csv").relative_to(ROOT))
+    required_scores = ("foil_selection_contrasts.csv", "forcing_duration_audit.json",
+                       "selection_reproduction.json", "selection_scores_audit.json",
+                       "long_flow_contrasts.csv", "long_flow_replay.csv", "policy_seed_contrasts.csv",
+                       "policy_seed_replay.csv", "policy_seed_training.csv", "selection_outcomes.pdf",
+                       "foil_choice_table.tex", "native_control_table.tex")
+    missing = [name for name in required_scores if f"results/icml/{name}" not in members]
+    if missing:
+        raise ValueError(f"Missing reviewed score artifacts: {missing}")
     policy_weights = sorted((ROOT/"runs/icml/flow_policies").glob("*/s*/final.msgpack"))
     if len(policy_weights) != 8:
         raise ValueError("The native policy comparison requires four new PPO and four GPPO weights")
+    with (ROOT/"results/icml/policy_seed_training.csv").open(newline="") as stream:
+        training = list(csv.DictReader(stream))
+    if len(training) != 800:
+        raise ValueError("Expected all 100 native updates for each additional fit")
+    final = {(r["actor"],int(r["seed"])): r for r in training if int(r["update"])==100}
     for fit in policy_weights:
+        record = final[(fit.parent.parent.name,int(fit.parent.name[1:]))]
+        if int(record["env_steps"])!=4000 or hashlib.sha256(fit.read_bytes()).hexdigest()!=record["weight_sha256"]:
+            raise ValueError(f"Training record and final checkpoint disagree for {fit.name}")
         add(fit.relative_to(ROOT))
     add("configs/icml/reviewer.txt", "README.txt")
     lock = (ROOT/"configs/environment.lock").read_text().splitlines()
