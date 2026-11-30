@@ -1,0 +1,10 @@
+cold episode robust 0.18126939609646797
+cold episode passive 0.017029009759426117
+cold episode fixed 0.002570841461420059
+cold episode info 0.017345190048217773
+cold episode dual 0.020220786333084106
+cold episode oracle 0.0025778748095035553
+cold episode hedge 0.003162730485200882
+cold episode robust_feedback 0.010562166571617126
+cold episode dual_blind_first 0.018327102065086365
+completed selection 8

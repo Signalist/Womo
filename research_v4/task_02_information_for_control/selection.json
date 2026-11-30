@@ -1,0 +1,13 @@
+{
+  "development": "4 paired physical draws per goal family; open-loop cross-loss differs by orders of magnitude. Kept both families.",
+  "selection": "8 new draws per family. The dual controller spent extra energy in group B. Freeze the method without further hyperparameter search.",
+  "post_development_controls": [
+    "hedge: same search, does not value the first observation",
+    "robust_feedback: minimax using last sensor mean",
+    "dual_blind_first: same first action, first observation withheld from posterior",
+    "prior_ce: same CE but prior weights held fixed for actions; posterior logged for common diagnostics"
+  ],
+  "sampling": "48 independent worlds per closed target family; 24 fresh independent worlds per outside family; paired strategies, A/B share seeds, never pooled as independent.",
+  "interval": "5000 paired bootstrap draws, seed 4401, percentile 95%. Interpret individual world contrasts descriptively; first observation ablation isolates downstream effect conditional on same first action.",
+  "deadlines": "100 ms to return each action; immediately apply zero if over, no plant reset. Measure elapsed planner + observation update, bank separately."
+}

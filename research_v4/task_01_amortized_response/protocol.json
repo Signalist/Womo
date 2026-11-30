@@ -1,0 +1,40 @@
+{
+  "system": "v3 Burgers; known nu=.06, 64 grid, same objective and actuator box",
+  "dev": [
+    650100,
+    4
+  ],
+  "selection": [
+    650200,
+    8
+  ],
+  "test": [
+    650400,
+    32
+  ],
+  "historical_replay": [
+    956000,
+    20
+  ],
+  "hold": [
+    1,
+    3
+  ],
+  "horizons": [
+    3,
+    6
+  ],
+  "methods": [
+    "proposal",
+    "old_fd",
+    "exact",
+    "coarse",
+    "reuse"
+  ],
+  "coarse_grid": 16,
+  "coarse_substeps_per_hold": 4,
+  "primary": "mean J over six steps; paired bootstrap upper bound (method minus exact) <= max(.0002, .05 * mean exact J)",
+  "selection_rule": "Among nonlearned methods meeting pointwise quality margin and identical success on selection, pick fastest per cell. Audit whether the response alone can save >=20% of the full online cost on that baseline. Train if any primary configuration qualifies; else stop at audit. Exact acquisition incremental time conservatively includes its forward sweep. Select on selection only.",
+  "learning_gate": "If needed compare ordinary transition regression differentiated and direct causal response regression with shared trajectory labels; require >=20% online saving vs selected classic, quality interval upper below margin, amortize in <=10000 decisions, then replicate seeds and data.",
+  "eval": "Bootstraps 5000 by unique goal; fixed train/method/step grid. No truncation by deadline in primary, report prior soft deadline misses."
+}

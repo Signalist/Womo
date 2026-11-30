@@ -1,0 +1,2 @@
+/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/research_v4/task_01_amortized_response/adjoint_check.py:21: NumbaPerformanceWarning: '@' is faster on contiguous arrays, called on (Array(float64, 1, 'A', False, aligned=True), Array(float64, 2, 'C', True, aligned=True))
+  f=(act@basis).reshape(1,-1)

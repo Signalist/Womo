@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo/research_v4/task_02_information_for_control/experiment.py", line 125, in <module>
+    first,count=cfg[stage]
+    ^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)

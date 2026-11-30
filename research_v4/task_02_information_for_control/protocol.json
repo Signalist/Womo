@@ -1,0 +1,69 @@
+{
+  "dev": [
+    710200,
+    4
+  ],
+  "selection": [
+    710300,
+    8
+  ],
+  "test": [
+    711000,
+    48
+  ],
+  "outside": [
+    712000,
+    24
+  ],
+  "transfer": [
+    713000,
+    48
+  ],
+  "time_step": 0.4,
+  "segments": 6,
+  "sigma": 0.035,
+  "energy_weight": 0.025,
+  "weights": [
+    0.1,
+    0.2,
+    0.4,
+    0.4,
+    0.4,
+    1.4
+  ],
+  "nodes": 7,
+  "theta_range": [
+    0.35,
+    1.05
+  ],
+  "methods": [
+    "robust",
+    "passive",
+    "fixed",
+    "info",
+    "dual",
+    "oracle"
+  ],
+  "fixed_amplitude": 0.65,
+  "probe_candidates": [
+    -1,
+    -0.65,
+    -0.32,
+    0,
+    0.32,
+    0.65,
+    1
+  ],
+  "max_probe": 1,
+  "seconds_per_decision": 0.1,
+  "quadrature": "3-point Gaussian; one observation, CE continuation per branch; no further value of learning credited in lookahead",
+  "primary": "closed, meaningful target B, paired mean delta J vs both passive and fixed: at least 10% improvement and bootstrap 95% upper <0; no degradation vs minimax or info; A mean excess over passive <=.0002 and >=75% abstain. Uniform online deadline. Independent positive result requires transfer. For nonpositive main result stop before transfer.",
+  "success": "terminal absolute mean error <=.08 and time-averaged squared tracking error <=.012",
+  "mismatch": "gain .55, none of the candidate mechanisms has this gain. Flag when minimum cumulative squared standardized prediction residual > chi-square .99 cutoff, continue controlling.",
+  "selection_rule": "no tunable acquisition bonuses; verify exact mean law, QP and development decision contrast before freezing",
+  "additional_controls": [
+    "hedge",
+    "robust_feedback",
+    "dual_blind_first"
+  ]
+}

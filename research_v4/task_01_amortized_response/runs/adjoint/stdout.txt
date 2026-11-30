@@ -1,0 +1,1 @@
+cold {'seed': 650087, 'h': 3, 'hold': 1, 'tape_ms': 1465.4396809637547, 'vjp_ms': 0.1842305064201355, 'torch_reverse_ms': 1559.397742152214, 'matrixfree_solve_ms': 1077.1948359906673, 'jvp_calls': 7, 'vjp_calls': 8, 'shift_max_diff': 2.430191464730669e-13, 'grad_max_diff': 1.734723475976807e-18}

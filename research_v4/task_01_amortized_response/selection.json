@@ -1,0 +1,11 @@
+{
+  "stage": "selection only; no final goals run",
+  "selected": {
+    "1/3": "reuse",
+    "1/6": "reuse",
+    "3/3": "coarse",
+    "3/6": "coarse"
+  },
+  "train": false,
+  "why": "Replaceable fractions of complete decisions below 20% in all four cells on eight independent selection goals."
+}

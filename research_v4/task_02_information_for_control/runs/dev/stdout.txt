@@ -1,0 +1,8 @@
+cold episode robust 0.5441762581467628
+cold episode passive 0.0027400851249694824
+cold episode fixed 0.002633132040500641
+cold episode info 0.01782788708806038
+cold episode dual 0.019099276512861252
+cold episode oracle 0.002565976232290268
+cold episode hedge 0.003203071653842926
+completed dev 4

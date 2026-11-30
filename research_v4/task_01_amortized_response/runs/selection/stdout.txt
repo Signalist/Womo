@@ -1,0 +1,6 @@
+first decision proposal 0.0009654462337493896
+first decision old_fd 0.005113363265991211
+first decision exact 0.012542694807052612
+first decision coarse 0.0026135630905628204
+first decision reuse 0.0021142251789569855
+completed selection 8
