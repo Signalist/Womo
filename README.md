@@ -2,6 +2,7 @@
 
 当前成果是有限制造情形下的分级弹性设计验收。一次平衡场求解给整个情形目录提供柔顺度区间，再据此决定是否需要下一次真实求解。论文、冻结实验和可执行的验收入口均在 equilibrium 目录。
 
+- [下一周计划与推进判据](STATUS.md) · [九块砂岩上的有界误差选点对照](equilibrium/multirock/REPORT.md)
 - [共享能量下的尾部锐界、精确计算的难度与读数误差](equilibrium/margins/REPORT.md)
 - [固定四单元能量读数的独立岩芯验证、计费与复现](equilibrium/readout/REPORT.md)
 - [阈值何时迫使追加求解、物理反例与完整设计强对照](equilibrium/decision/REPORT.md) · [同一岩芯的三个取向](equilibrium/decision/darcy_witness.pdf)

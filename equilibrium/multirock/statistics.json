@@ -1,0 +1,535 @@
+{
+ "arms": {
+  "east": 1117,
+  "noiseless": 24,
+  "decision": 367,
+  "identity": 367
+ },
+ "rows": {
+  "S1": {
+   "east": {
+    "member": [
+     44,
+     44,
+     68,
+     304
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 11.924229562282562,
+    "online_ms": 0.9481231216341257
+   },
+   "noiseless": {
+    "member": [
+     0,
+     0,
+     85,
+     302
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 10.673102224245667,
+    "online_ms": 0.8745620842091739
+   },
+   "decision": {
+    "member": [
+     0,
+     12,
+     51,
+     256
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 10.697189951315522,
+    "online_ms": 0.7744668633677065
+   },
+   "identity": {
+    "member": [
+     0,
+     12,
+     51,
+     256
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 10.697189951315522,
+    "online_ms": 0.7744668633677065
+   }
+  },
+  "S2": {
+   "east": {
+    "member": [
+     34,
+     44,
+     84,
+     334
+    ],
+    "paid_nominal": 456,
+    "n": 640,
+    "accepted": 291,
+    "setup_ms": 11.072537628933787,
+    "online_ms": 1.160735567100346
+   },
+   "noiseless": {
+    "member": [
+     0,
+     10,
+     155,
+     475
+    ],
+    "paid_nominal": 456,
+    "n": 640,
+    "accepted": 291,
+    "setup_ms": 11.10066776163876,
+    "online_ms": 1.2968504102900624
+   },
+   "decision": {
+    "member": [
+     0,
+     0,
+     38,
+     220
+    ],
+    "paid_nominal": 456,
+    "n": 640,
+    "accepted": 291,
+    "setup_ms": 11.106262682005763,
+    "online_ms": 1.2372866622172296
+   },
+   "identity": {
+    "member": [
+     0,
+     0,
+     38,
+     220
+    ],
+    "paid_nominal": 456,
+    "n": 640,
+    "accepted": 291,
+    "setup_ms": 11.106262682005763,
+    "online_ms": 1.2372866622172296
+   }
+  },
+  "S3": {
+   "east": {
+    "member": [
+     56,
+     62,
+     88,
+     230
+    ],
+    "paid_nominal": 376,
+    "n": 640,
+    "accepted": 358,
+    "setup_ms": 13.915647054091096,
+    "online_ms": 0.8649254043120891
+   },
+   "noiseless": {
+    "member": [
+     0,
+     36,
+     157,
+     372
+    ],
+    "paid_nominal": 376,
+    "n": 640,
+    "accepted": 358,
+    "setup_ms": 13.956325594335794,
+    "online_ms": 1.238205749541521
+   },
+   "decision": {
+    "member": [
+     0,
+     10,
+     24,
+     202
+    ],
+    "paid_nominal": 376,
+    "n": 640,
+    "accepted": 358,
+    "setup_ms": 13.891385402530432,
+    "online_ms": 0.7961784373037517
+   },
+   "identity": {
+    "member": [
+     0,
+     10,
+     24,
+     202
+    ],
+    "paid_nominal": 376,
+    "n": 640,
+    "accepted": 358,
+    "setup_ms": 13.891385402530432,
+    "online_ms": 0.7961784373037517
+   }
+  },
+  "S4": {
+   "east": {
+    "member": [
+     92,
+     92,
+     134,
+     368
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 276,
+    "setup_ms": 11.48034236393869,
+    "online_ms": 1.2702135660219938
+   },
+   "noiseless": {
+    "member": [
+     0,
+     16,
+     80,
+     438
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 276,
+    "setup_ms": 11.471189325675368,
+    "online_ms": 1.1155959509778768
+   },
+   "decision": {
+    "member": [
+     0,
+     0,
+     38,
+     246
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 276,
+    "setup_ms": 11.541594751179218,
+    "online_ms": 1.1192985344678164
+   },
+   "identity": {
+    "member": [
+     0,
+     0,
+     38,
+     246
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 276,
+    "setup_ms": 11.541594751179218,
+    "online_ms": 1.1192985344678164
+   }
+  },
+  "S5": {
+   "east": {
+    "member": [
+     42,
+     46,
+     68,
+     300
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 311,
+    "setup_ms": 12.706862762570381,
+    "online_ms": 1.0447820008266717
+   },
+   "noiseless": {
+    "member": [
+     0,
+     12,
+     128,
+     337
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 311,
+    "setup_ms": 12.730010785162449,
+    "online_ms": 1.0417436657007784
+   },
+   "decision": {
+    "member": [
+     0,
+     2,
+     54,
+     272
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 311,
+    "setup_ms": 12.689297087490559,
+    "online_ms": 0.9270534210372716
+   },
+   "identity": {
+    "member": [
+     0,
+     2,
+     54,
+     272
+    ],
+    "paid_nominal": 360,
+    "n": 640,
+    "accepted": 311,
+    "setup_ms": 12.689297087490559,
+    "online_ms": 0.9270534210372716
+   }
+  },
+  "S6": {
+   "east": {
+    "member": [
+     88,
+     88,
+     116,
+     368
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 300,
+    "setup_ms": 11.191574158146977,
+    "online_ms": 1.161672786111012
+   },
+   "noiseless": {
+    "member": [
+     0,
+     2,
+     135,
+     413
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 300,
+    "setup_ms": 12.195542454719543,
+    "online_ms": 1.1672478169202805
+   },
+   "decision": {
+    "member": [
+     0,
+     0,
+     9,
+     258
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 300,
+    "setup_ms": 12.397276237607002,
+    "online_ms": 0.8956501900684088
+   },
+   "identity": {
+    "member": [
+     0,
+     0,
+     9,
+     258
+    ],
+    "paid_nominal": 464,
+    "n": 640,
+    "accepted": 300,
+    "setup_ms": 12.397276237607002,
+    "online_ms": 0.8956501900684088
+   }
+  },
+  "S7": {
+   "east": {
+    "member": [
+     80,
+     80,
+     150,
+     404
+    ],
+    "paid_nominal": 528,
+    "n": 640,
+    "accepted": 298,
+    "setup_ms": 9.56316152587533,
+    "online_ms": 1.3460065121762455
+   },
+   "noiseless": {
+    "member": [
+     0,
+     24,
+     117,
+     525
+    ],
+    "paid_nominal": 528,
+    "n": 640,
+    "accepted": 298,
+    "setup_ms": 9.638665011152625,
+    "online_ms": 1.2103453394956887
+   },
+   "decision": {
+    "member": [
+     0,
+     14,
+     51,
+     232
+    ],
+    "paid_nominal": 528,
+    "n": 640,
+    "accepted": 298,
+    "setup_ms": 9.564456064254045,
+    "online_ms": 1.1334833223372698
+   },
+   "identity": {
+    "member": [
+     0,
+     14,
+     51,
+     232
+    ],
+    "paid_nominal": 528,
+    "n": 640,
+    "accepted": 298,
+    "setup_ms": 9.564456064254045,
+    "online_ms": 1.1334833223372698
+   }
+  },
+  "S8": {
+   "east": {
+    "member": [
+     108,
+     108,
+     148,
+     314
+    ],
+    "paid_nominal": 576,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 9.669705992564559,
+    "online_ms": 1.5330819820519537
+   },
+   "noiseless": {
+    "member": [
+     0,
+     12,
+     179,
+     562
+    ],
+    "paid_nominal": 576,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 9.783747140318155,
+    "online_ms": 1.4714582124724984
+   },
+   "decision": {
+    "member": [
+     0,
+     0,
+     52,
+     271
+    ],
+    "paid_nominal": 576,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 9.7193808760494,
+    "online_ms": 1.4336147112771869
+   },
+   "identity": {
+    "member": [
+     0,
+     0,
+     52,
+     271
+    ],
+    "paid_nominal": 576,
+    "n": 640,
+    "accepted": 334,
+    "setup_ms": 9.7193808760494,
+    "online_ms": 1.4336147112771869
+   }
+  },
+  "S9": {
+   "east": {
+    "member": [
+     48,
+     58,
+     70,
+     274
+    ],
+    "paid_nominal": 448,
+    "n": 640,
+    "accepted": 312,
+    "setup_ms": 10.434687370434403,
+    "online_ms": 1.1460734938737005
+   },
+   "noiseless": {
+    "member": [
+     0,
+     8,
+     137,
+     432
+    ],
+    "paid_nominal": 448,
+    "n": 640,
+    "accepted": 312,
+    "setup_ms": 10.461860802024603,
+    "online_ms": 1.1547867092303932
+   },
+   "decision": {
+    "member": [
+     0,
+     0,
+     12,
+     189
+    ],
+    "paid_nominal": 448,
+    "n": 640,
+    "accepted": 312,
+    "setup_ms": 10.429896414279938,
+    "online_ms": 0.9772939083632082
+   },
+   "identity": {
+    "member": [
+     0,
+     0,
+     12,
+     189
+    ],
+    "paid_nominal": 448,
+    "n": 640,
+    "accepted": 312,
+    "setup_ms": 10.429896414279938,
+    "online_ms": 0.9772939083632082
+   }
+  }
+ },
+ "member": {
+  "east": [
+   592,
+   622,
+   926,
+   2896
+  ],
+  "noiseless": [
+   0,
+   120,
+   1173,
+   3856
+  ],
+  "decision": [
+   0,
+   38,
+   329,
+   2146
+  ],
+  "identity": [
+   0,
+   38,
+   329,
+   2146
+  ]
+ },
+ "strict_wins": {
+  "east": 9,
+  "noiseless": 9,
+  "identity": 0
+ },
+ "resources": {
+  "physical_replays": 17280,
+  "physical_nominal": 12096,
+  "physical_member": 2428,
+  "calibration_forecast": 1296,
+  "calibration_deploy": 1296,
+  "audit": 3456
+ }
+}
