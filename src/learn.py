@@ -59,7 +59,8 @@ def train(system,kind,seed,epochs):
     torch.manual_seed(seed)
     torch.set_num_threads(1)
     tr,va=(tensors(system,s) for s in ('train','val'))
-    net=Recurrent(tr[2].shape[-2],kind)
+    from hip import HiddenParameterFilter
+    net=HiddenParameterFilter(tr[2].shape[-2]) if kind=="hip" else Recurrent(tr[2].shape[-2],kind)
     count=sum(p.numel() for p in net.parameters())
     opt=torch.optim.AdamW(net.parameters(),lr=.0025)
     lr=torch.optim.lr_scheduler.CosineAnnealingLR(opt,epochs,eta_min=.0002)
@@ -94,7 +95,7 @@ def train(system,kind,seed,epochs):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('system')
-    p.add_argument('kind',choices=('gru','context'))
+    p.add_argument('kind',choices=('gru','context','hip'))
     p.add_argument('seed',type=int)
     p.add_argument('--epochs',type=int,default=100)
     args=p.parse_args()

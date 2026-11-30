@@ -64,7 +64,8 @@ class Neural:
         from learn import Recurrent
         self.torch=torch
         torch.set_num_threads(1)
-        self.net=Recurrent(1+(system=='reaction'),kind)
+        from hip import HiddenParameterFilter
+        self.net=HiddenParameterFilter(1+(system=='reaction')) if kind=='hip' else Recurrent(1+(system=='reaction'),kind)
         self.net.load_state_dict(torch.load(f'runs/{system}_{kind}_{seed}/best.pt',map_location='cpu',weights_only=True))
         self.net.eval()
         self.history=[]
@@ -153,7 +154,7 @@ def run(sys,split,method,seed,config):
         elif method in ('coda','coda_frozen'):
             from coda import SupportFit
             m=SupportFit(sys,b,adapt=method=='coda')
-        elif method in ('gru','context'):m=Neural(sys,method,seed)
+        elif method in ('gru','context','hip'):m=Neural(sys,method,seed)
         else:m=Filter(phys,b,method,**config)
         tick=time.monotonic()
         rows=rollout(z,layout,m)
