@@ -54,3 +54,7 @@ overlap_fixed_records:
   limit: 32 bare development geometries, 32 nominal Q1 solves, at most 1056 small LPs, single thread, 6 CPU minutes
   purpose: distinguish robust exchange failure from actual all-tail reuse on unshifted connected-mesh records
   stop: retain unresolved records at the budget limit, no holdout expansion or target changes
+sparse_tail_conflict:
+  purpose: quantify fixed-record regret and price local tests against the existing all-tail certificate
+  scope: 32 archived Darcy records and 32 constructed backgrounds, 95 exact small families, no new PDE cohort
+  limit: 360 single-thread CPU seconds, 8000 small programs, 12 MiB tracked witnesses
