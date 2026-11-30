@@ -60,7 +60,30 @@ Contrast & Re 32 & Re 40 & Re 48 & Pooled & Adjusted interval\\\midrule
     (OUT/"native_control_table.tex").write_text(table)
 
 
+def seeds():
+    costs = pd.read_csv(OUT/"policy_seed_costs.csv").set_index(["seed","actor"])
+    seeds = sorted(costs.index.get_level_values("seed").unique())
+    assert seeds == list(range(30,35))
+    rows = []
+    for seed in seeds:
+        ppo, gppo = (costs.loc[(seed,actor)] for actor in ("ppo","gppo"))
+        rows.append(f"{seed} & {ppo.observed:.4f} & {gppo.observed:.4f} & {1000*ppo.benefit:.2f} & {1000*gppo.benefit:.2f}" + r"\\")
+    body = r"""\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Native 12-decision results by training seed at $\mathrm{Re}=40$. All ten final policies use the same 12 starts. Reading benefit is donor cost minus recipient cost, in thousandths of a native cost unit. Seed 30 uses published final policies. Seeds 31--34 were trained from scratch.}
+\label{tab:seeds}
+\begin{tabular}{lrrrr}\toprule
+& \multicolumn{2}{c}{Recipient cost} & \multicolumn{2}{c}{Benefit $\times 10^3$}\\
+Seed & PPO & GPPO & PPO & GPPO\\\midrule
+""" + "\n".join(rows) + r"""
+\bottomrule\end{tabular}
+\end{table}
+"""
+    (OUT/"seed_cost_table.tex").write_text(body)
+
+
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
-    parser.add_argument("test",choices=["foil","control"])
-    (foil if parser.parse_args().test=="foil" else control)()
+    modes = {"foil": foil, "control": control, "seeds": seeds}
+    parser.add_argument("test",choices=modes)
+    modes[parser.parse_args().test]()

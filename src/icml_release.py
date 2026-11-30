@@ -55,7 +55,7 @@ def main():
                        "selection_reproduction.json", "selection_scores_audit.json",
                        "long_flow_contrasts.csv", "long_flow_replay.csv", "policy_seed_contrasts.csv",
                        "policy_seed_replay.csv", "policy_seed_training.csv", "selection_outcomes.pdf",
-                       "foil_choice_table.tex", "native_control_table.tex")
+                       "foil_choice_table.tex", "native_control_table.tex", "seed_cost_table.tex")
     missing = [name for name in required_scores if f"results/icml/{name}" not in members]
     if missing:
         raise ValueError(f"Missing reviewed score artifacts: {missing}")

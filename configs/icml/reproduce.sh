@@ -102,6 +102,7 @@ case "${1:-quick}" in
     python src/selection_tables.py foil
     python src/selection_tables.py control
     python src/policy_seed_eval.py stats
+    python src/selection_tables.py seeds
     ;;
   wake)
     python src/wake_fetch.py
@@ -163,6 +164,7 @@ case "${1:-quick}" in
     cache/icml/hydro-env/bin/python src/policy_seed_eval.py run
     cache/icml/hydro-env/bin/python src/policy_seed_eval.py replay
     python src/policy_seed_eval.py stats
+    python src/selection_tables.py seeds
     ;;
   hydro)
     use_hydro
