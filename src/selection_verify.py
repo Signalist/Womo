@@ -25,6 +25,17 @@ def verify(other):
             assert max(rmse, moment) < 1e-6, (scene,split,rmse,moment)
             scene_report[split] = dict(phase_records=len(a),max_rmse_difference=float(rmse),
                                        max_rms_transverse_velocity_difference=float(moment))
+        keys = ["sim","start","window","re","model","phase","count"]
+        name = f"{scene}_response.csv.gz"
+        moments = [pd.read_csv(folder/name).set_index(keys).sort_index() for folder in (OUT, other/OUT)]
+        pd.testing.assert_index_equal(moments[0].index, moments[1].index, exact=True)
+        counts = moments[0].index.get_level_values("count").to_numpy()
+        differences = {}
+        for field in ("delta_squared","dot","self_squared","observed_squared"):
+            diff = np.abs(moments[0][field].to_numpy()-moments[1][field].to_numpy()) / counts
+            differences[field] = float(diff.max())
+        assert max(differences.values()) < 1e-8, (scene, differences)
+        scene_report["reading_response"] = dict(phase_records=len(counts),max_per_component_difference=differences)
         locks=[json.loads((folder/f"{scene}_selection_lock.json").read_text()) for folder in (OUT, other/OUT)]
         assert locks[0]["choices"] == locks[1]["choices"]
         report[scene] = dict(**scene_report, identical_locked_choices=True)
