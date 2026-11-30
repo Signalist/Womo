@@ -50,3 +50,7 @@ throughflow_continuum_audit:
 overlap_theorem_checks:
   value: verify local exchange characterization and a physical failure of universal load reuse
   limit: one numeric thread, 180 CPU seconds, enumerated four-scenario families and finite small records
+overlap_fixed_records:
+  limit: 32 bare development geometries, 32 nominal Q1 solves, at most 1056 small LPs, single thread, 6 CPU minutes
+  purpose: distinguish robust exchange failure from actual all-tail reuse on unshifted connected-mesh records
+  stop: retain unresolved records at the budget limit, no holdout expansion or target changes
