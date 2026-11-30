@@ -89,6 +89,9 @@ def foil():
     choices=check_lock("foil")["global"]
     df=pd.read_csv(inputs("foil","test"));s=scores(df,False)
     w=condition_means(s)
+    per_record=s.groupby(["re","sim","setting","model","branch"]).mse.mean().unstack(["model","branch"])
+    selected=pd.DataFrame({rule:per_record[tuple(option)] for rule,option in choices.items()})
+    selected.to_csv(OUT/"foil_selection_by_recording.csv")
     ranking=w.mean(axis=1).rename("hidden_mse").to_frame()
     cal=pd.read_csv(OUT/"foil_selection_calibration.csv").set_index("model")
     ranking["calibration_mse"]=[cal.loc[m,b] for m,b in ranking.index]

@@ -39,7 +39,7 @@ def verify(other):
         locks=[json.loads((folder/f"{scene}_selection_lock.json").read_text()) for folder in (OUT, other/OUT)]
         assert locks[0]["choices"] == locks[1]["choices"]
         report[scene] = dict(**scene_report, identical_locked_choices=True)
-    for name in ("forcing_menu_decisions.csv", "foil_selection_contrasts.csv"):
+    for name in ("forcing_menu_decisions.csv", "foil_selection_contrasts.csv", "foil_selection_by_recording.csv"):
         a,b=[pd.read_csv(folder/name) for folder in (OUT, other/OUT)]
         pd.testing.assert_frame_equal(a,b,check_exact=False,rtol=1e-6,atol=1e-8)
     (OUT/"selection_reproduction.json").write_text(json.dumps(report,indent=2)+"\n")
