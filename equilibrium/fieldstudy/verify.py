@@ -1,5 +1,9 @@
 """Check current native source signatures, all archived verdicts and method comparisons."""
+import csv
+from collections import Counter
 import hashlib
+import io
+import subprocess
 import json
 import sys
 from pathlib import Path
@@ -15,7 +19,22 @@ def read(p):return json.loads(p.read_text())
 def verify():
     for repo,files in read(HERE/'fluid/sibling_inputs.json').items():
         for file,signature in files.items():
-            with (SIBLINGS/repo/file).open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==signature
+            path=SIBLINGS/repo/file
+            with path.open('rb') as f:
+                current=hashlib.file_digest(f,'sha256').hexdigest()
+            if current==signature:
+                continue
+            if (repo,file)!=('womo-trans','continuation/results/raw_manifest.csv'):
+                raise ValueError(f'{path}: input digest changed')
+            # Later campaigns add and reorder rows in this shared, cumulative catalogue.
+            rev='e444639dece8ae6fd8977f84b8e8db07e00a8400'
+            historical=subprocess.check_output(['git','-C',str(SIBLINGS/repo),'show',f'{rev}:{file}'])
+            assert hashlib.sha256(historical).hexdigest()==signature
+            old=Counter(map(tuple,csv.reader(io.StringIO(historical.decode()))))
+            with path.open(newline='') as stream:
+                new=Counter(map(tuple,csv.reader(stream)))
+            assert not old-new, 'historical file list lost or changed entries'
+            print(f'Checked pinned source manifest and all {sum(old.values())-1} original entries; {sum((new-old).values())} later rows.')
     specs=read(HERE/'audit.json')
     pilot=read(HERE/'pilot.json')
     material_count=0

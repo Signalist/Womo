@@ -2,6 +2,7 @@
 
 当前成果是有限制造情形下的分级弹性设计验收。一次平衡场求解给整个情形目录提供柔顺度区间，再据此决定是否需要下一次真实求解。论文、冻结实验和可执行的验收入口均在 equilibrium 目录。
 
+- [阈值何时迫使追加求解、物理反例与完整设计强对照](equilibrium/decision/REPORT.md) · [同一岩芯的三个取向](equilibrium/decision/darcy_witness.pdf)
 - [实测圆柱、主动流控与热对流](equilibrium/fieldstudy/fluid/REPORT.md) · [实测材料与实际服务](equilibrium/fieldstudy/REPORT.md)
 - [当前结论](STATUS.md) · [新任务求解前选择、完整计时和复现](equilibrium/preflight/REPORT.md) · [修订论文 PDF](equilibrium/submission/manuscript.pdf) · [空间能量、白箱对照及复现](equilibrium/resolution/REPORT.md) · [上一版投稿评估](equilibrium/refinement/REPORT.md)
 - [空间分辨率实验协议](equilibrium/resolution/protocol.md) · [标量与场对照协议](equilibrium/refinement/registration.md) · [原冻结实验及复现](equilibrium/README.md) · [原实验注册](equilibrium/configs/holdout.md) · [理论证明](equilibrium/reports/theory.md)

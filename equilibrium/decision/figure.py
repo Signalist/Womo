@@ -3,6 +3,7 @@ import json
 from datetime import datetime, timezone
 import matplotlib
 matplotlib.use('Agg')
+matplotlib.rcParams['pdf.fonttype']=42
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 import numpy as np

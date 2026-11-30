@@ -1,0 +1,62 @@
+{
+  "branch": "inverse",
+  "parent": "c85339d",
+  "execution": "local CPU, no queued job; one BLAS/OMP thread, four HTTP workers for read-only PIV acquisition",
+  "python": "3.12.3",
+  "platform": "x86_64",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-fem": "11.0.0",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.3",
+    "requests": "2.32.3"
+  },
+  "registrations": {
+    "physical_and_elastic": "42ab201",
+    "development_corner": "9ba410f",
+    "stopped": "b1cb3c4",
+    "single_release_audit": "0aef063",
+    "all_piv": "480b121",
+    "single_pair": "d1d2e9b",
+    "pivotal_replay": "bf961ac"
+  },
+  "held": {
+    "elastic": [
+      104000,
+      104127
+    ],
+    "stopped": [
+      106000,
+      106063
+    ],
+    "darcy": "32 separate sections from a single Berea specimen",
+    "piv": "all 96 trajectories in 51 shards at 171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38"
+  },
+  "exits": {
+    "elastic.py --dev": 0,
+    "elastic.py": 0,
+    "darcy.py --dev": 0,
+    "darcy.py": 0,
+    "stopped.py --dev": 0,
+    "stopped.py": 0,
+    "ambiguity.py": 0,
+    "pair.py": 0,
+    "pair_replay.py": 0,
+    "cylinder_index.py": 0,
+    "piv.py": 0,
+    "sanity.py": 0,
+    "verify.py fixed stopped darcy": 0,
+    "verify.py pairs": 0,
+    "verify.py piv": 0,
+    "analyze.py": 0
+  },
+  "corrections": [
+    "Calibrated corner footprint on two physically separate development crops before the held Darcy evaluation.",
+    "Single-pair minimization brackets its subgradient certificate on the interval known to contain a minimizer, including at a tail tie. Independent bounded minimization rechecked all initially decisive records.",
+    "Verified the historical external manifest against the upstream Git object and every current original row, after six unrelated rows were added. All individual input fingerprints remained identical."
+  ],
+  "cost": "statistics.json",
+  "bounds": "protocol.md",
+  "notes": "Development outcomes, audit and deployment are separately archived. Timings reflect the allocated machine; no hardware speed comparison across studies."
+}

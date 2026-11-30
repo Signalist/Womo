@@ -21,7 +21,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Before paying for a finite-element solve, can a design algorithm determine which element energies it must retain to certify risk over a finite material catalogue? We derive the sharp compliance interval from regional sums. Its worst multiplicative loss relative to singleton energies equals the largest projective distance between material columns pooled together. This gives a minimum-size choice among sums reusable under independent four-element design-tile changes. On 128 new fixed designs with 288 elements, a 10\% endpoint allowance required all 288 values on the original materials, compared with 72 on zoned materials. On 64 additional stopped design problems the lossless time rule chose full feedback for every unpaced local deployment. At an emulated 0.5 MiB/s it compressed half the problems and reduced mean failure-capped time by 10.82\% [7.94,13.49] without changing the paid query sequences. These guarantees and cost measurements separate the amounts of information needed for certification from the conditions under which transmitting less is worthwhile.
+When can combining two regions of a solved field force another expensive simulation? For finite-catalogue compliance risk, we derive the sharp threshold test from one set of regional energy sums. All material scenarios share an unknown energy allocation. Optimizing over that allocation gives attainable extremes and pairs of assemblies with identical records and opposite decisions. On 128 heterogeneous plane-stress problems near a risk threshold, four quadrant sums left every nominal decision ambiguous; full energies immediately settled 38. Testing every adjacent pair on those 38 identified 141 single merges that destroyed the decision; replaying each cost one or two more solves. A connected Darcy example shows physical necessity on a fixed mesh. Across 116 nonconstant section--threshold settings with hidden installation orientation, pooling required one or two more solves in the worst case. One extra regional value settled 84 immediately. In 64 complete inverse designs, exact screening and a cheaper bound produced the same purchase counts. The distinction matters when deciding whether improved certificate precision pays for its computation.
 \end{abstract}
 
 \section{Introduction}
@@ -29,7 +29,7 @@ A numerical solver normally computes a displacement field before returning a sin
 
 Consider a fixed design, loads $F$, and a catalogue of $N$ positive material vectors $a_j$. Let $C_j$ be the compliance in scenario $j$. The requirement is $\R(C)\le\tau$, where $\R$ averages the largest $k$ entries. Finding one scenario with an impressive score rarely proves that requirement. An algorithm can instead obtain a field from an expensive solve, intersect the intervals it implies for all scenarios, and stop as soon as every vector still compatible with the intervals gives the same decision. A coarse optimizer can propose the designs and rank the first query.
 
-We control the information returned by a solve by summing its strain energy in a public partition. We derive the sharp certificate for those sums and exhibit a family where a few regional totals can replace many scalar queries. In a paired finite-element experiment we vary only the resolution of the observation, first forcing identical query prefixes, then allowing the same upper-bound rule to select each next query. We additionally measure what this information buys inside a stopped inverse-design loop with a shared-preconditioner white-box control. For a new catalogue, a worst-case endpoint tolerance determines a minimum regional record before any fine solve (Theorem~\ref{thm:presolve}). We test that rule on previously unused problems and charge the actual preparation and use of serialized records at two throughputs. The deployed rule always propagates the available energies and chooses the pending scenario with the largest upper bound after initialization.
+A regional record is useful if it preserves the decision a client needs. We first ask whether two systems with the same record can fall on opposite sides of the threshold. Theorem~\ref{thm:joint} answers this for an unknown assembly; a calibrated Darcy family tests the same question on one public mesh with spatially varying permeability. We then ask which region sums suffice before the field is known (Theorem~\ref{thm:presolve}). Experiments count actual purchases at a fixed threshold and charge their cost through delivery of a design. Equation~\eqref{eq:joint} and the Darcy decision tree address different information contracts, which are made explicit below.
 
 \section{Information available to a query}
 For linear elasticity with fixed support, write
@@ -49,47 +49,15 @@ The $p_e$ sum to one and equal the negative elasticities $-\partial\log C/\parti
 The lower bound optimizes over multiples of $u_0$. The upper uses the same balanced element forces $a^0_e B_eu_0$ at the target stiffness. Given only $(C_0,p,r)$, parallel springs with reference stiffnesses $p_e$ attain the lower endpoint, and series springs with reference compliances $p_e$ attain the upper, after normalizing $C_0=1$. Thus either endpoint can be forced if the topology beyond the signature is unknown. Computing the two bounds over a catalogue is matrix--vector multiplication after a single solve. We use residual-corrected versions for numerical decisions (Appendix~\ref{app:num}).
 
 \input{resolution}
+\input{joint}
 \input{preflight}
-
-\subsection{An exact regional query count on parallel springs}
-Here only the perturbation catalogue, force, parametric family, and parameter constraints are public. Hidden positive constants $\theta_e$ sum to one. Under a unit force, $N$ parallel springs have scalar stiffness $K_\theta(a)=\sum_e\theta_e a_e$. The nominal action is $\mathbf 1$, and catalogue action $j$ halves multiplier $j$ alone. Both algorithms can query the nominal or a member. The scalar oracle returns exact compliance. The field oracle additionally supplies $p$. Count unit-cost member solves, and give the nominal scalar to both sides for free when proving the lower bound.
-
-\begin{theorem}\label{thm:sep}
-Let $N>5k$ and $\tau_k=1+1/(5k)$. On the uniform accepting instance $\theta_e=1/N$, every always-correct scalar algorithm needs at least $\lceil 2N/3\rceil$ distinct member queries. One nominal singleton-energy observation decides every instance. For $k=1$, given nominal block masses for a partition with block sizes $n_g$, the exact minimum number of further scalar member queries on the uniform transcript is
-\begin{equation}
- Q(\mathcal G)=\sum_g(n_g-\lfloor N/3\rfloor)_+ .
- \label{eq:complexity}
-\end{equation}
-\end{theorem}
-\begin{proof}
-At nominal settings $C_0=1$ and $p_e=\theta_e$. A scalar query returns $C_j=(1-\theta_j/2)^{-1}$, revealing just $\theta_j$. After $q<\lceil 2N/3\rceil$ distinct queries the remaining mass $1-q/N$ exceeds $1/3$. Placing more than $1/3$ on an unseen spring while distributing the remainder positively preserves all observations and raises its compliance above $1.2$. The largest $k$ then average more than $\tau_k$, since all scores exceed one. The uniform instance passes by (\ref{eq:field}), whereas this alternative fails.
-
-For $k=1$ and block totals, after $q_g$ uniform observations in block $g$, its residual mass is $(n_g-q_g)/N$. If this exceeds $1/3$, the same indistinguishable alternative exists inside this block. If all residual masses are at most $1/3$, every unseen coefficient meets the limit and the known coefficients also pass. Meeting the per-block requirements yields (\ref{eq:complexity}).
-\end{proof}
-For $4\mid N$, four equal regions settle the uniform $k=1$ case without any member solve. This uses the known parallel topology. For the larger class in Theorem~\ref{thm:groups}, the sharp upper for a single weakened element in block $g$ is $1+P_g$; certifying $1.2$ from nominal sums alone then needs every block mass to be at most $1/5$. These are different information assumptions. If the internal coefficients are known, the spring calculation needs no solve. Allowing arbitrary group perturbations also changes the scalar comparison: three off-catalogue quarter probes recover four group masses using their known sum. The nominal terminal displacement is always one. The lower bound is for paid catalogue queries with hidden participation, not for solvers using a known FE matrix. The white-box comparison below measures the latter setting directly.
-
-\section{A query budget from the current decision}
-Let $\ell,h$ be finite coordinatewise lower and upper bounds and let $P$ contain the pending indices. Accept when $\R(h)\le\tau$, reject when $\R(\ell)>\tau$. Updated intervals are intersections. Count queries from this point on. Let $v_{(k)}$ denote the $k$th largest entry and let $H_{k-1}(v_{-j})$ be the sum of the $k-1$ largest entries other than $j$, with $H_0=0$.
-
-\begin{proposition}\label{prop:A}
-At an unresolved box define
-\[
- A=\{j\in P:h_j\ge\ell_{(k)},\
- h_j+H_{k-1}(h_{-j})>k\tau\}.
-\]
-Set $A=\varnothing$ at a decided box. A policy that queries a pending upper-tail leader until it decides makes at most $|A|$ further queries, irrespective of the true margin.
-\end{proposition}
-\begin{proof}
-Before stopping, the largest $k$ uppers sum to more than $k\tau$. Every member of that tail therefore satisfies both tests. Later uppers decrease and later lowers increase, so later eligible sets are subsets of the initial one. Each query removes a distinct index. With exact point queries, if every upper leader has already been solved then the two tail means agree. Thus both widest-relative-interval among upper leaders and largest pending upper can implement this rule. An arbitrary coarse-ranked initialization is charged separately.
-\end{proof}
-Compute $A$ in linear selection time. For $s=\sum_{\mathrm{top}\ k}h$ and $b=h_{(k)}$, the constrained sum in the second test is $s+\min(0,h_j-b)$. This budget uses the actual threshold, load and previously observed fields. A distance-only alternative based on $\max_e\log(a_{je}/a_{ie})-\min_e\log(a_{je}/a_{ie})$ can be loose even when almost all scenarios are ruled out.
-
-\paragraph{Can a small budget be guaranteed from the box alone?}
-Choose any $v\in[\ell,h]$ with $\R(v)\le\tau$. Count pending indices for which replacing $v_j$ alone by $h_j$ gives $\R(v_{-j},h_j)>\tau$. Every correct point-only algorithm must query all those indices on transcript $v$: omitting one leaves both decisions compatible with its observations. We construct $v$ by clipping a common level to each interval and increasing it to the accepting boundary. This gives a computable lower bound on the worst-case point-query cost for the box. The physical scores need not realize $v$. Comparing this count, $|A|$, and the realized field calls separates information present in the initial box from information subsequent fields can add. Theorem~\ref{thm:width} in the appendix gives a fixed-list residual-width guarantee for problems where a margin promise is available.
 
 \section{Experimental design}
 \paragraph{Independent unit and truth.}
 Each ticket draws one support/load/material problem in a prespecified stratum. Scenario scores, queries and optimizer steps within a ticket are dependent. Positive modulus maps on a $2{:}1$ plane-stress rectangle modulate a cubic filtered-density law. Four families use harmonic variations, a shorter clamp, localized variations, or two load columns. Each catalogue has 48 members unless otherwise stated. A separate scikit-fem assembly validates the entire catalogue with independent element numbering and traction integration. Only requirements and public problem data reach the policies. Comparisons use 5,000 paired problem bootstraps stratified by family and $k$ in the historical resolution studies, and by base family and material regime in the prospective test. Intervals are pointwise percentile 95\% intervals for paired differences or one minus the ratio of means, as indicated. We report the complete frozen sets, including failures.
+
+\paragraph{Threshold tests and acquisition cost.}
+Our threshold study uses 128 new designs, four load/support families, 12 material scenarios and $k=3$. Half use the original materials and half allow one defect on any of twelve disjoint patches. For each design, we run the coordinatewise and joint threshold tests on identical records, with the largest remaining coordinate upper selecting each next purchase. This yields matched prefixes up to stopping. The absolute requirements of a separate 64-design test were set from independent development tickets; no audit label selected a threshold on these new inputs. Each policy runs its own Galerkin proposer and fine-mesh solves through success or exhaustion. We compare the same regional records, singleton energies, direct evaluation and matrix-based PCG. The older cohorts described next isolate resolution and bandwidth. Darcy orientational ambiguity is tested separately with an independently numbered scalar finite-element assembly.
 
 \paragraph{Observation-resolution experiment.}
 For 128 new problems we use four equal-sized factorial blocks spanning four families, $k=1,6$, and requirements $\pm1\%,\pm5\%$ from exhaustive risk. We test one total, $2\times2$, $4\times4$, $12\times4$, $12\times12$ spatial blocks, or all $24\times12$ elements at the sixteenth Galerkin checkpoint. Equal-sized shuffled labels control for the number of groups at 16. Each run buys its own nominal solve. In the primary test the same public coarse ranking fixes the order up to stopping. In a second test every judge queries its own largest pending upper. Both start with identical materials, loads and target. We prespecified 80\% of the mean one-to-full factor saving as a resolution benchmark, with a paired lower 95\% bound above 80\%. Results identify the smallest \emph{tested} level meeting this criterion.
@@ -101,7 +69,7 @@ Independent method deployments run in randomized order per ticket on one CPU thr
 
 \input{results}
 \section{Relation to prior work and scope}
-Equilibrated internal forces have been used for conservative reciprocal-stiffness compliance approximations \citep{peeters}. Certified reduced bases reconstruct displacement and stress fields with error control \citep{hoang}. Risk-averse PDE optimization also benefits from locally adapted reduced models \citep{zou}. We build on those variational bounds. The regional theorem asks for the endpoints available after discarding the within-region energies. Two policies that share the same regional observations can still require substantially different resolutions once query choices depend on those observations.
+Equilibrated internal forces have been used for conservative reciprocal-stiffness compliance approximations \citep{peeters}. Certified reduced bases reconstruct displacement and stress fields with error control \citep{hoang}. Risk-averse PDE optimization also benefits from locally adapted reduced models \citep{zou}. \citet{fujiyama} optimize worst-case compliance CVaR over uncertain load distributions. Here the scenario weights and loads are fixed; the unknown is the spatial distribution of energy consistent with one released record. We build on the classical variational bounds. The regional theorem characterizes the endpoints after discarding within-region energies. Theorem~\ref{thm:joint} accounts for the same unknown allocation across all scenarios; separately sharp coordinate intervals can admit an impossible tail. Two policies that share the same regional observations can still require substantially different resolutions once query choices depend on those observations.
 
 \citet{sui} use score intervals to certify top-set selection with expected-shortfall scores, compute a minimum hindsight certificate for a realized instance, and discuss shared primitives. We use a physical law to constrain other coordinates after a query; Theorem~\ref{thm:width} chooses a list before any of its answers to guarantee a residual diameter across all answers. Its pivot calculation shares standard expected-shortfall machinery with earlier methods. Instance-dependent packing analyses also appear in certified zeroth-order Lipschitz optimization \citep{bachoc}. Here the prospective bound takes a measured energy box and a binary requirement as input. A topology generator or a learned ranking can supply proposals, but cannot alone certify this finite fine-grid requirement.
 
@@ -117,5 +85,7 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \bibliography{references}
 \bibliographystyle{icml2027}
 \appendix
+\input{decision-appendix}
+\input{legacy-query}
 \input{appendix}
 \end{document}

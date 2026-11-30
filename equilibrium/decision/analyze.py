@@ -78,6 +78,22 @@ def darcy_report(D):
                 calibration_seconds=sum(x['calibration_seconds'] for x in D))
 
 
+def water_report(data):
+    rows=data['choices']
+    previous={1781,8062,9843}
+    out={}
+    for label,items in [('all',rows),('new_re',[x for x in rows if x['re'] not in previous])]:
+        out[label]=dict(n=len(items),early_best=sum(x['early']==x['late'] for x in items),
+                        transferred_best=sum(x['transferred']==x['late'] for x in items),
+                        lowest_best=sum(min(x['frequencies'])==x['late'] for x in items),
+                        wins_over_lowest=sum(x['vs_lowest']>1e-12 for x in items),
+                        ties_with_lowest=sum(abs(x['vs_lowest'])<=1e-12 for x in items),
+                        losses_to_lowest=sum(x['vs_lowest'] < -1e-12 for x in items))
+        for key in ('regret','transferred_regret','lowest_regret'):
+            out[label][key]={word:float(fn([x[key] for x in items])) for word,fn in [('median',np.median),('max',np.max),('mean',np.mean)]}
+    return out
+
+
 def main():
     E,S,D,A=load('elastic'),load('stopped'),load('darcy'),load('ambiguity')
     assert [x['seed'] for x in E]==list(range(104000,104128)) and [x['seed'] for x in S]==list(range(106000,106064))
@@ -98,7 +114,9 @@ def main():
     pivotal=dict(initially_decisive=sum(x['full']!='opposite' for x in P['rows']),
                  affected=sum(bool(x['pivotal']) for x in P['rows']),merges=sum(len(x['pivotal']) for x in P['rows']),
                  additional=dict(Counter(len(m['ids'])-1 for x in R['rows'] for m in x['merges'] if m['pivotal'])))
-    print(json.dumps(dict(pair_merge=pivotal,elastic=elastic_report(E),stopped=designs_report(S),darcy=darcy_report(D),ambiguity=amb,
+    water=load('piv')
+    costs['piv']={k:water[k] for k in ('bytes','cpu','wall')}
+    print(json.dumps(dict(piv=water_report(water),pair_merge=pivotal,elastic=elastic_report(E),stopped=designs_report(S),darcy=darcy_report(D),ambiguity=amb,
                           cost=costs),indent=2,allow_nan=False))
 
 

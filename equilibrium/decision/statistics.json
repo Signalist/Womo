@@ -1,4 +1,54 @@
 {
+  "piv": {
+    "all": {
+      "n": 10,
+      "early_best": 2,
+      "transferred_best": 3,
+      "lowest_best": 4,
+      "wins_over_lowest": 2,
+      "ties_with_lowest": 3,
+      "losses_to_lowest": 5,
+      "regret": {
+        "median": 0.21326078872105092,
+        "max": 0.607274195617646,
+        "mean": 0.221972163639931
+      },
+      "transferred_regret": {
+        "median": 0.11519917462637885,
+        "max": 0.5716143482799401,
+        "mean": 0.18787272849375894
+      },
+      "lowest_regret": {
+        "median": 0.09055591796336082,
+        "max": 0.6506650072834186,
+        "mean": 0.14513140841662103
+      }
+    },
+    "new_re": {
+      "n": 7,
+      "early_best": 1,
+      "transferred_best": 2,
+      "lowest_best": 4,
+      "wins_over_lowest": 0,
+      "ties_with_lowest": 2,
+      "losses_to_lowest": 5,
+      "regret": {
+        "median": 0.16322676765549926,
+        "max": 0.607274195617646,
+        "mean": 0.24059746225609827
+      },
+      "transferred_regret": {
+        "median": 0.08630228166782805,
+        "max": 0.5716143482799401,
+        "mean": 0.21867862034474242
+      },
+      "lowest_regret": {
+        "median": 0.0,
+        "max": 0.20319658255112105,
+        "mean": 0.054901202639691817
+      }
+    }
+  },
   "pair_merge": {
     "initially_decisive": 38,
     "affected": 4,
@@ -765,6 +815,11 @@
       "cpu": 0.4649146559999999,
       "proposer": 196,
       "factors": 293
+    },
+    "piv": {
+      "bytes": 5033164800,
+      "cpu": 35.814196884,
+      "wall": 843.9524730481207
     }
   }
 }

@@ -1,0 +1,53 @@
+\section{An exact regional query count on parallel springs}
+Here only the perturbation catalogue, force, parametric family, and parameter constraints are public. Hidden positive constants $\theta_e$ sum to one. Under a unit force, $N$ parallel springs have scalar stiffness $K_\theta(a)=\sum_e\theta_e a_e$. The nominal action is $\mathbf 1$, and catalogue action $j$ halves multiplier $j$ alone. Both algorithms can query the nominal or a member. The scalar oracle returns exact compliance. The field oracle additionally supplies $p$. Count unit-cost member solves, and give the nominal scalar to both sides for free when proving the lower bound.
+
+\begin{theorem}\label{thm:sep}
+Let $N>5k$ and $\tau_k=1+1/(5k)$. On the uniform accepting instance $\theta_e=1/N$, every always-correct scalar algorithm needs at least $\lceil 2N/3\rceil$ distinct member queries. One nominal singleton-energy observation decides every instance. For $k=1$, given nominal block masses for a partition with block sizes $n_g$, the exact minimum number of further scalar member queries on the uniform transcript is
+\begin{equation}
+ Q(\mathcal G)=\sum_g(n_g-\lfloor N/3\rfloor)_+ .
+ \label{eq:complexity}
+\end{equation}
+\end{theorem}
+\begin{proof}
+At nominal settings $C_0=1$ and $p_e=\theta_e$. A scalar query returns $C_j=(1-\theta_j/2)^{-1}$, revealing just $\theta_j$. After $q<\lceil 2N/3\rceil$ distinct queries the remaining mass $1-q/N$ exceeds $1/3$. Placing more than $1/3$ on an unseen spring while distributing the remainder positively preserves all observations and raises its compliance above $1.2$. The largest $k$ then average more than $\tau_k$, since all scores exceed one. The uniform instance passes by (\ref{eq:field}), whereas this alternative fails.
+
+For $k=1$ and block totals, after $q_g$ uniform observations in block $g$, its residual mass is $(n_g-q_g)/N$. If this exceeds $1/3$, the same indistinguishable alternative exists inside this block. If all residual masses are at most $1/3$, every unseen coefficient meets the limit and the known coefficients also pass. Meeting the per-block requirements yields (\ref{eq:complexity}).
+\end{proof}
+For $4\mid N$, four equal regions settle the uniform $k=1$ case without any member solve. This uses the known parallel topology. For the larger class in Theorem~\ref{thm:groups}, the sharp upper for a single weakened element in block $g$ is $1+P_g$; certifying $1.2$ from nominal sums alone then needs every block mass to be at most $1/5$. These are different information assumptions. If the internal coefficients are known, the spring calculation needs no solve. Allowing arbitrary group perturbations also changes the scalar comparison: three off-catalogue quarter probes recover four group masses using their known sum. The nominal terminal displacement is always one. The lower bound is for paid catalogue queries with hidden participation, not for solvers using a known FE matrix. The matrix-based comparison in the main text measures the latter setting directly.
+
+\section{A query budget from the current decision}
+Let $\ell,h$ be finite coordinatewise lower and upper bounds and let $P$ contain the pending indices. Accept when $\R(h)\le\tau$, reject when $\R(\ell)>\tau$. Updated intervals are intersections. Count queries from this point on. Let $v_{(k)}$ denote the $k$th largest entry and let $H_{k-1}(v_{-j})$ be the sum of the $k-1$ largest entries other than $j$, with $H_0=0$.
+
+\begin{proposition}\label{prop:A}
+At an unresolved box define
+\[
+ A=\{j\in P:h_j\ge\ell_{(k)},\
+ h_j+H_{k-1}(h_{-j})>k\tau\}.
+\]
+Set $A=\varnothing$ at a decided box. A policy that queries a pending upper-tail leader until it decides makes at most $|A|$ further queries, irrespective of the true margin.
+\end{proposition}
+\begin{proof}
+Before stopping, the largest $k$ uppers sum to more than $k\tau$. Every member of that tail therefore satisfies both tests. Later uppers decrease and later lowers increase, so later eligible sets are subsets of the initial one. Each query removes a distinct index. With exact point queries, if every upper leader has already been solved then the two tail means agree. Thus both widest-relative-interval among upper leaders and largest pending upper can implement this rule. An arbitrary coarse-ranked initialization is charged separately.
+\end{proof}
+Compute $A$ in linear selection time. For $s=\sum_{\mathrm{top}\ k}h$ and $b=h_{(k)}$, the constrained sum in the second test is $s+\min(0,h_j-b)$. This budget uses the actual threshold, load and previously observed fields. A distance-only alternative based on $\max_e\log(a_{je}/a_{ie})-\min_e\log(a_{je}/a_{ie})$ can be loose even when almost all scenarios are ruled out.
+
+\paragraph{Can a small budget be guaranteed from the box alone?}
+Choose any $v\in[\ell,h]$ with $\R(v)\le\tau$. Count pending indices for which replacing $v_j$ alone by $h_j$ gives $\R(v_{-j},h_j)>\tau$. Every correct point-only algorithm must query all those indices on transcript $v$: omitting one leaves both decisions compatible with its observations. We construct $v$ by clipping a common level to each interval and increasing it to the accepting boundary. This gives a computable lower bound on the worst-case point-query cost for the box. The physical scores need not realize $v$. Comparing this count, $|A|$, and the realized field calls separates information present in the initial box from information subsequent fields can add. Theorem~\ref{thm:width} in the appendix gives a fixed-list residual-width guarantee for problems where a margin promise is available.
+
+
+\section{Additional resolution and query-budget experiments}
+\input{transfer}
+\paragraph{What the advance budget explains.}
+Among 104 initially unresolved archived problems, pooling the two tail sizes gives an eligibility budget of nine for a median of two actual extra solves. Table~\ref{tab:budget} separates the mechanisms. For $k=1$, every budget equals the pivotal point-query lower bound on the same box; field feedback breaks the independent-coordinate restriction. For $k=6$, the median budget is 32 and its 90th percentile is the full catalogue. The median pivotal count is six and leaves a substantial gap to the upper bound. Neither count estimates the actual number of subsequent full-field solves. A margin-free reservation remains conservative for the longer tail.
+\begin{table}[t]
+\centering\small
+\caption{First-field boxes on the prior fixed cohort. Each cell is median / 90th percentile of additional queries on initially unresolved cases. All 15 full-catalogue budgets occurred at $k=6$.}
+\label{tab:budget}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$k$ & Cases & Box upper & Point lower & Actual field\\\midrule
+1 & 53 & 3 / 9 & 3 / 9 & 1 / 2\\
+6 & 51 & 32 / 48 & 6 / 17 & 4 / 7\\\bottomrule
+\end{tabular}
+\end{table}
+
+On 256 archived port goals, a previous geometry-only packing bound was the full 96 on 208 goals. The eligibility budget reached 96 on three; it was zero on 107. On the 149 unresolved goals its median was 12 versus three observed queries. For tasks needing exact tail membership and gradients, archived all-field feedback reproduced 2,048 enumerated active sets and saved 39.9\% [38.3,41.5] of factors and 28.1\% [26.4,29.6] of time versus nominal-field screening. These are separate evidence about load transfer and gradient evaluation.

@@ -1,0 +1,3596 @@
+{
+  "revision": "171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38",
+  "rows": [
+    {
+      "id": "1781_0.5.h5",
+      "re": 1781,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00000-of-00051.arrow",
+      "lfs": "32231768f178842763e292a6ab73996f6762c0800bc510acd9a61668ca530ad8",
+      "file_bytes": 523306536,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "45264a8fcd050e0419093bc81242c814d3559856325e7112e1ba3c5692a47ac8",
+          "energy": 0.00012878481372576822
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "02def3b0f4bb15138489ec1eed494fb3803178a7129d849bc7eccb45095170bd",
+          "energy": 0.0001817319433026776
+        }
+      ]
+    },
+    {
+      "id": "1781_0.6.h5",
+      "re": 1781,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00000-of-00051.arrow",
+      "lfs": "32231768f178842763e292a6ab73996f6762c0800bc510acd9a61668ca530ad8",
+      "file_bytes": 523306536,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "30ce5711aca58481e3a96552a7a3de0adf25903491cb9ce5954613abc11a5f7f",
+          "energy": 0.00019380786181955357
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "8c491dfb561540cdd7ef7f9c98e1ce99c3dc80e24d83b2212af4c088d130e9f4",
+          "energy": 0.0002435935581013651
+        }
+      ]
+    },
+    {
+      "id": "1781_0.7.h5",
+      "re": 1781,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00001-of-00051.arrow",
+      "lfs": "fdad5c20e8d55d1980a2d3d42dae0ad55a86f32795e99f1e786a882fb342c78a",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "1fe5a63ea35d2bccfa8958d62e7a097085e166188458b2303de7949d0916e289",
+          "energy": 0.000146317737779442
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "ee8a6d00eaa5fc3b123ba88ee513659d3063f3eb50cd5a111010955895f3a20b",
+          "energy": 0.00029133505708446486
+        }
+      ]
+    },
+    {
+      "id": "1781_0.8.h5",
+      "re": 1781,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00001-of-00051.arrow",
+      "lfs": "fdad5c20e8d55d1980a2d3d42dae0ad55a86f32795e99f1e786a882fb342c78a",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "50395531445da1d8d7fe0599980e5bdf2c26699f473b73f49beade1edae0fc46",
+          "energy": 0.0002130437934357242
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "96525023a0a931aeeaec846d96078a31b371f8f1cd91bbbe68c4c1b44a0b8711",
+          "energy": 0.00026625415486449753
+        }
+      ]
+    },
+    {
+      "id": "1781_0.9.h5",
+      "re": 1781,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00002-of-00051.arrow",
+      "lfs": "e3b42c749f2d1dc67eb4e7510d5ab670078adfd2ae10e8b120ee6ea8e6a01658",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "20d52ad9acf3bb88ec8f446f40e0fc2bded05d301bd7f4912ae7267fe6170bf8",
+          "energy": 0.00016435645496355836
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "92c03c48a95a6cb23cf4c7d57c3b1e203fc12928c995761a25f4fe00a84f9f30",
+          "energy": 0.00013254270850978988
+        }
+      ]
+    },
+    {
+      "id": "1781_1.0.h5",
+      "re": 1781,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00002-of-00051.arrow",
+      "lfs": "e3b42c749f2d1dc67eb4e7510d5ab670078adfd2ae10e8b120ee6ea8e6a01658",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "cbf67919676bb18c9a9ce41f6e3dc4955b5e07fa2562bdb1105ef81ccad354e6",
+          "energy": 0.00016507383066591004
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "2908f144475987548308cffd48dcb04a17eea0c23aa7b5d54186292e3f48a55b",
+          "energy": 0.00011060617467456385
+        }
+      ]
+    },
+    {
+      "id": "1781_1.1.h5",
+      "re": 1781,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00003-of-00051.arrow",
+      "lfs": "a82b6e6706c9859cfd6e89ded400695c10983bf5f3a4f7454f442efa0c9d089f",
+      "file_bytes": 523306048,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "eda72270a5ca7d4b59696839f2805023281267eb35a8bc5062b5c31ada7a6c8b",
+          "energy": 0.00012556414079801617
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "14f4d57768f74c4384805d84af6d2cfe50b01fb76f088bb92eb1c9a267819af2",
+          "energy": 0.00013908395691051732
+        }
+      ]
+    },
+    {
+      "id": "1781_1.2.h5",
+      "re": 1781,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00003-of-00051.arrow",
+      "lfs": "a82b6e6706c9859cfd6e89ded400695c10983bf5f3a4f7454f442efa0c9d089f",
+      "file_bytes": 523306048,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "557a88c415cee310c5df82b2ce1205b1034358900d626b3e39db09c1124cda53",
+          "energy": 0.000146263647036038
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "6baa3b260353372ed167edff17b8445afce32a755f8b98626eabf27f63159916",
+          "energy": 0.00013518588609944294
+        }
+      ]
+    },
+    {
+      "id": "1781_1.3.h5",
+      "re": 1781,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00004-of-00051.arrow",
+      "lfs": "04f40eb2b91af4f44fea9ae684ee38c35fc8126091e76c703678359810bca4d6",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "0196c4ddf110a9a446ebd3df7ba25b949b4dd7a75ea57352a39d93c91884a7ee",
+          "energy": 0.0001374265552892658
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "1a0c3f269206fd40243d6468e4bc6587944081b01ec8aebccd54f2cbc1683cbd",
+          "energy": 0.00011009619910811758
+        }
+      ]
+    },
+    {
+      "id": "2625_0.5.h5",
+      "re": 2625,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00004-of-00051.arrow",
+      "lfs": "04f40eb2b91af4f44fea9ae684ee38c35fc8126091e76c703678359810bca4d6",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "f3d35801ff75c473dbe4aa6370ed3d848d43b421da162510b02c0f156dec040f",
+          "energy": 0.00038166920900529653
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "c2dc5a45e0760ebd71129c4d8b9b2f3b077b0267f8137b4a7943a0419caf3094",
+          "energy": 0.000328469587882052
+        }
+      ]
+    },
+    {
+      "id": "2625_0.6.h5",
+      "re": 2625,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00005-of-00051.arrow",
+      "lfs": "76420607350ee4c67b37681dd0af69fd3bc579ad074e1dcddd813811989cf625",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "ac4c1fe117f965f0a3c2284c647c54787d028e8056316b71e978724501e96e59",
+          "energy": 0.00031939607172360476
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "2d03176721a34987fa70884a6840dc38c378ee0efff5be149123834040c1d3c2",
+          "energy": 0.00034047048778882203
+        }
+      ]
+    },
+    {
+      "id": "2625_0.7.h5",
+      "re": 2625,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00005-of-00051.arrow",
+      "lfs": "76420607350ee4c67b37681dd0af69fd3bc579ad074e1dcddd813811989cf625",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "7d1d63309fb865a668c629ce8dc143b8ae64f1a99916d5cdc792d1aa4edd0d8a",
+          "energy": 0.00044094478922806715
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "16cd2eaa3103a3662f948a656b49633cbe7b9539540ded8e77412b1ebb603bcf",
+          "energy": 0.00035793254665116323
+        }
+      ]
+    },
+    {
+      "id": "2625_0.8.h5",
+      "re": 2625,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00006-of-00051.arrow",
+      "lfs": "e81420b8a7886195f79f4dbe7bda4ebac14abb46eef9fc28a38b04a6dedd3679",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "101106700d58b86055b30632d5cf2d84c66db4aab6f67a50eb55cd468790b9c9",
+          "energy": 0.0004283051118544787
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "824cb3bae0e5047f28b6348b51007e302853c54030e2d4990a1983e85d00971f",
+          "energy": 0.0003940384087172849
+        }
+      ]
+    },
+    {
+      "id": "2625_0.9.h5",
+      "re": 2625,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00006-of-00051.arrow",
+      "lfs": "e81420b8a7886195f79f4dbe7bda4ebac14abb46eef9fc28a38b04a6dedd3679",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "0c95a2bd7ee11720c9e1772abcfcc6d9d1b9977a1a12d82536f823b9b2077b0f",
+          "energy": 0.0002942228756449657
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "bb0a1eb354db22fc207efa52047c4c65fa0c4c8d5a6e852a2dc4bbf8e17d0756",
+          "energy": 0.0003820846169851733
+        }
+      ]
+    },
+    {
+      "id": "2625_1.0.h5",
+      "re": 2625,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00007-of-00051.arrow",
+      "lfs": "fa50b990913593a32ae00d8b1faaa21436a8b47c03c7237f7890a0471d562398",
+      "file_bytes": 523306024,
+      "v_offset": 261491256,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705656,
+          "sha256": "631459af039bd9fcfda5c3d3d6b3f61aaa2b81ccf0f0aba808546b891fbde16f",
+          "energy": 0.0005886606905302834
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241656,
+          "sha256": "7bfa88289468fbb5f7f0f7d78e04469ceed42b9c8ff597b3d54baa1942e054e4",
+          "energy": 0.00047995490085648836
+        }
+      ]
+    },
+    {
+      "id": "2625_1.1.h5",
+      "re": 2625,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00007-of-00051.arrow",
+      "lfs": "fa50b990913593a32ae00d8b1faaa21436a8b47c03c7237f7890a0471d562398",
+      "file_bytes": 523306024,
+      "v_offset": 392235576,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418449976,
+          "sha256": "cdf652a9a1673ebeb305dfc2e3cc008ce3ee8e0f4c7685eea56386edede678b5",
+          "energy": 0.0004732932208758694
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483985976,
+          "sha256": "f476c8ca68b5242da5739eee92b50147c90507901c4dc72c578a764f572eb041",
+          "energy": 0.00047516187655147034
+        }
+      ]
+    },
+    {
+      "id": "2625_1.2.h5",
+      "re": 2625,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00008-of-00051.arrow",
+      "lfs": "52ca652eb8939126fe309b0a407c29cde6094bb14b9e8a1efdecc3b328ff3b83",
+      "file_bytes": 523306528,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "50e8af812a52a5b38567f2dcedb10decf5b2dda224c0a6baecfcb50ec89d485a",
+          "energy": 0.0005324111734130011
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "1c5821c21b4e00d33888208e450ff80da447ab9a1246cd86f4d72dbd4c4cbeda",
+          "energy": 0.00047423032889365766
+        }
+      ]
+    },
+    {
+      "id": "2625_1.3.h5",
+      "re": 2625,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00008-of-00051.arrow",
+      "lfs": "52ca652eb8939126fe309b0a407c29cde6094bb14b9e8a1efdecc3b328ff3b83",
+      "file_bytes": 523306528,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "bb7380c1ed29cbf2513831ff38890397f31eb715a946fbb66f977ed7fb730dde",
+          "energy": 0.0003721701083980942
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "7cd7c1d26937ca40806ffe73fdf072e0f2b976fd56361b58b2336b37a39768b6",
+          "energy": 0.000508731452243488
+        }
+      ]
+    },
+    {
+      "id": "2625_1.4.h5",
+      "re": 2625,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00009-of-00051.arrow",
+      "lfs": "9a5c689f6ec692bfd1fc565b4b9d32b95f269f7e269bbcd847a93b220e4dc4b6",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "bbd4436eba34a213680e9088e90d2d6fc87e9dd7507fa793151428eb14504034",
+          "energy": 0.00036025304645873806
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "912f0a15d4f2b80dff96503b1823b59f15f55ea365f8052f7a60c5caf1c9fa6a",
+          "energy": 0.00035259918688643747
+        }
+      ]
+    },
+    {
+      "id": "3562_0.5.h5",
+      "re": 3562,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00009-of-00051.arrow",
+      "lfs": "9a5c689f6ec692bfd1fc565b4b9d32b95f269f7e269bbcd847a93b220e4dc4b6",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "3c31898c23c3f1249c2d3b7f296eb3a6ee7d62ce8d76beea3c288fcc162de4a7",
+          "energy": 0.0006217897171071528
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "1cc508529f09387421b4d5fb8abc1364ec2f10edf13a667ad6e2027ca6769105",
+          "energy": 0.0006665672104733966
+        }
+      ]
+    },
+    {
+      "id": "3562_0.6.h5",
+      "re": 3562,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00010-of-00051.arrow",
+      "lfs": "e823598ac514e35f20278ebeaa20644250f1f7b6f9964cb03ac8300e2ae91f73",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "5f33a3f85cd9b8746d2e74c804f9ed48dcdef76a7656b20c3b551ec8786971b1",
+          "energy": 0.0006529865646259459
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "8083c8cbf7d4997352b4716cb8b3f4c1b2f19fe928a0f6348dd473b2993e555e",
+          "energy": 0.0007562309437361758
+        }
+      ]
+    },
+    {
+      "id": "3562_0.7.h5",
+      "re": 3562,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00010-of-00051.arrow",
+      "lfs": "e823598ac514e35f20278ebeaa20644250f1f7b6f9964cb03ac8300e2ae91f73",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "e5643a81afe5cc914824c068addedc01c53c3643f7a74c484e0fdab84ca6a6d8",
+          "energy": 0.0005540409033125832
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "40fba1441149582c869408345505a3e2d6a8177ae0d887b38c0e4be01e453abe",
+          "energy": 0.0005891856282368344
+        }
+      ]
+    },
+    {
+      "id": "3562_0.8.h5",
+      "re": 3562,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00011-of-00051.arrow",
+      "lfs": "76f257b9dd17233ad76b8afee04dbcffd438c7f1c8f85049d34841f7425265a5",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "ffa7451f96aecbe29ad491969765a64dd5397e9ae39d147383c87e11be57a176",
+          "energy": 0.0005797874530778151
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "f34a0c3a9b317768c100e46cee156e311cf9532507490851ee90a6baa0aa7356",
+          "energy": 0.0006710055537470886
+        }
+      ]
+    },
+    {
+      "id": "3562_0.9.h5",
+      "re": 3562,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00011-of-00051.arrow",
+      "lfs": "76f257b9dd17233ad76b8afee04dbcffd438c7f1c8f85049d34841f7425265a5",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "5b407ecd4fd3cc164575ca5a801372d370bab7f8c4e76244ec77190fdd545d16",
+          "energy": 0.0006052561982484245
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "c6476b041ed15638236c70c9ffe9ea48e403372bda473d9fc81c399e8e9f82fa",
+          "energy": 0.0007806670084384561
+        }
+      ]
+    },
+    {
+      "id": "3562_1.0.h5",
+      "re": 3562,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00012-of-00051.arrow",
+      "lfs": "c33d78ba50c4c964d45118eb1a47970c5f35f96438e812a6e59bcd665637168f",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "c4d7e118f761186ddd8600bdd90b46e1468db18b6216c4fcab5a1a8c0a710bcd",
+          "energy": 0.0008991777651249272
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "e4c37ec103a557eced008d16dabbd8b02f57bdeadcf40aa101f3135d9955c357",
+          "energy": 0.0009028369878833433
+        }
+      ]
+    },
+    {
+      "id": "3562_1.1.h5",
+      "re": 3562,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00012-of-00051.arrow",
+      "lfs": "c33d78ba50c4c964d45118eb1a47970c5f35f96438e812a6e59bcd665637168f",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "257b7933df66938265cc28b62827ae35b87d636b55e93e46ff4a7cc01e24dec6",
+          "energy": 0.0006389630449221502
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "5dc18207abdce3daa978bcf4046fca2ed4225308045b540afc387b321f650f87",
+          "energy": 0.0008098326732177031
+        }
+      ]
+    },
+    {
+      "id": "3562_1.2.h5",
+      "re": 3562,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00013-of-00051.arrow",
+      "lfs": "2a729ee8501e26005bc12da7e784e0ae5d7185745441fe943d5535a11fa2ca5b",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "9d39f645a1c1cb10b28386af53e5e7c1570e2679fba7f8ba0de80788f0118210",
+          "energy": 0.0005657971160564364
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "21b883053b5189c1cfb8743061a2fcc43d394eca745bd0390136e5ab9c59ad8c",
+          "energy": 0.0006453986085332494
+        }
+      ]
+    },
+    {
+      "id": "3562_1.3.h5",
+      "re": 3562,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00013-of-00051.arrow",
+      "lfs": "2a729ee8501e26005bc12da7e784e0ae5d7185745441fe943d5535a11fa2ca5b",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "84a2dcc36a0bab0af615cbdd144b3eb6254b0bd9ccd520caeaeb66e40209edaa",
+          "energy": 0.0006972410781849824
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "42222b84ba1593f3b22f983280764e9373ae6c1f0246f4272aa8f4b12cb80b75",
+          "energy": 0.0005844500628979373
+        }
+      ]
+    },
+    {
+      "id": "3562_1.4.h5",
+      "re": 3562,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00014-of-00051.arrow",
+      "lfs": "cba311933c8c496cc255abe4eaf549d902f3e541fc10dc4a6fbc1077c6ae306f",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "082f6028e67e22317fad37ac8cc14d18cf41cfcb7f3ff0031ec34991b66177df",
+          "energy": 0.00046387559307175906
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "f92bad3fcd697dc4f45fc402b9e6ceecbe1d4090e0e38ff7969cc791fd853fc2",
+          "energy": 0.0008111767106596888
+        }
+      ]
+    },
+    {
+      "id": "4406_0.5.h5",
+      "re": 4406,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00014-of-00051.arrow",
+      "lfs": "cba311933c8c496cc255abe4eaf549d902f3e541fc10dc4a6fbc1077c6ae306f",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "45ea1f76a180da33353fc3ee12fc83fb3cb5ab132c3e2f33d8cb49bf78e023ac",
+          "energy": 0.0008656844094078228
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "8038bb73d8928cc3cf811fffcb0c6ac630859f9117edf9361be562ef75e2a133",
+          "energy": 0.0008636884576415486
+        }
+      ]
+    },
+    {
+      "id": "4406_0.6.h5",
+      "re": 4406,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00015-of-00051.arrow",
+      "lfs": "6e639891c8e2e14fd658f5686ce2c581e736b8a83beff262023c3c0ec05e1153",
+      "file_bytes": 523306024,
+      "v_offset": 261491256,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705656,
+          "sha256": "8c8c745b851ae8d40d6426c334f9580307276221e9e2e7d303e15c841a4bce90",
+          "energy": 0.0009932530339249145
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241656,
+          "sha256": "eb94400759c36c9e8cb97f362e1556433e57671ee10a7c2bdcd00f534a514ac0",
+          "energy": 0.0009435645860927349
+        }
+      ]
+    },
+    {
+      "id": "4406_0.7.h5",
+      "re": 4406,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00015-of-00051.arrow",
+      "lfs": "6e639891c8e2e14fd658f5686ce2c581e736b8a83beff262023c3c0ec05e1153",
+      "file_bytes": 523306024,
+      "v_offset": 392235576,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418449976,
+          "sha256": "166f57f4f9c0951667cac3bf31ded1d3db1f4b404ce6d0dc36794341f8bff748",
+          "energy": 0.0011058040806375454
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483985976,
+          "sha256": "f482a9f0dd178c4360d0a693f956422bbb4929a04d5abd078aa55a940cba7f5c",
+          "energy": 0.0011282173289705719
+        }
+      ]
+    },
+    {
+      "id": "4406_0.8.h5",
+      "re": 4406,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00016-of-00051.arrow",
+      "lfs": "250b5cb83b0efefb97fa9387f165eda6b880652f079bb4e5dab54b52e5a5e27d",
+      "file_bytes": 523306528,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "001e31d7f6cbd7191833bbe13070e06447e8430bb6ee88c64db72807f4e737f3",
+          "energy": 0.0009039470655815592
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "b3c77dcd5f82f82e65b71b5568d967389a09be1e7834f3cf97266705821189b7",
+          "energy": 0.0007450274052258713
+        }
+      ]
+    },
+    {
+      "id": "4406_0.9.h5",
+      "re": 4406,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00016-of-00051.arrow",
+      "lfs": "250b5cb83b0efefb97fa9387f165eda6b880652f079bb4e5dab54b52e5a5e27d",
+      "file_bytes": 523306528,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "b7c0d62a310ca1946276dbb16f537765c414233ebc3276d895c6aa1d864194b7",
+          "energy": 0.001127916894737016
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "098d7174b277f1b50407ba6ba8ebfcadbf9eab42017cfc185550aa5fba8ff71d",
+          "energy": 0.0009215324798960788
+        }
+      ]
+    },
+    {
+      "id": "4406_1.0.h5",
+      "re": 4406,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00017-of-00051.arrow",
+      "lfs": "34acf820f6d196449ba10dc75367b160635ca76c1bee5ca70f1b61b84f21784a",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "4ee057ff9639380e3f2e8a4bfe43d2cf354c7757f7ec00ade16b72c8931fca51",
+          "energy": 0.0010589683115550651
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "1d76d2876693306159a39f4d2fdc3b28c9cb0cf5234a2debb9f3929414e131ba",
+          "energy": 0.001116614103773069
+        }
+      ]
+    },
+    {
+      "id": "4406_1.1.h5",
+      "re": 4406,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00017-of-00051.arrow",
+      "lfs": "34acf820f6d196449ba10dc75367b160635ca76c1bee5ca70f1b61b84f21784a",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "890bc0ec43b7b8644ff743a46b9b194038e56df83edec066ede7b68fad70eadc",
+          "energy": 0.000839958818481854
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "0a732298df37be549b155a8cd047914a5fc6b1b5174688c23a321eae1a65aa48",
+          "energy": 0.0011537467701883907
+        }
+      ]
+    },
+    {
+      "id": "4406_1.2.h5",
+      "re": 4406,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00018-of-00051.arrow",
+      "lfs": "658b9a66f5f7fd64c5002a74a7551a24432ec5e9b8195195429889ec264f6107",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "7923d129655e7592f73525190e9f56ff390af1f41f5d7949ee45149b08a59755",
+          "energy": 0.0008438078126552802
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "1396cd409e5db08bbd4b9db40e56a45b21264ffefb15c5f53be7eeb52dddcd9f",
+          "energy": 0.0007178282170734577
+        }
+      ]
+    },
+    {
+      "id": "4406_1.3.h5",
+      "re": 4406,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00018-of-00051.arrow",
+      "lfs": "658b9a66f5f7fd64c5002a74a7551a24432ec5e9b8195195429889ec264f6107",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "2f30f7155821df131fa8af87db8b020664feff3ebe921c22461dd61ca5302201",
+          "energy": 0.000969638156556082
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "60fecb884ebd33739664d514783b6a1204a15ce2640470aa328d2bc0dc1d1c90",
+          "energy": 0.0008938193552290503
+        }
+      ]
+    },
+    {
+      "id": "4406_1.4.h5",
+      "re": 4406,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00019-of-00051.arrow",
+      "lfs": "31a9ec90b1cbfcbb35e9f6c121634c75bd3c5621e0263fc10654ff8bf2d62406",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "101ffca074c45431bd5f783a77e0ce8d45f4de40901e358653febb8f79663ac6",
+          "energy": 0.0011515302155443473
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "740d23e014db4f2d55abed8a7325fcd5fd695cfa548ba56e6c17e1198fcf1290",
+          "energy": 0.0011281491255528537
+        }
+      ]
+    },
+    {
+      "id": "5343_0.5.h5",
+      "re": 5343,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00019-of-00051.arrow",
+      "lfs": "31a9ec90b1cbfcbb35e9f6c121634c75bd3c5621e0263fc10654ff8bf2d62406",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "04b64945fd077b805cf734363ec18de18aa7b4873d365f4722b7d4cc0333a7c0",
+          "energy": 0.0010201783588348918
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "97cde7070243281c846f1efe218a521c4b362beac08f5db28a9c8351914d3a16",
+          "energy": 0.0009026813326038603
+        }
+      ]
+    },
+    {
+      "id": "5343_0.6.h5",
+      "re": 5343,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00020-of-00051.arrow",
+      "lfs": "79276a7f30c4c5a2785b3360a3bad59d0483305ea161602b64b7fbc0fc995682",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "904500b24e65c98660a47e232ecc1cc06cd1975a75ebb75f589109a2bd96baa9",
+          "energy": 0.0010840655589284941
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "ac7bfd6039d4267e27e258de674df9ac9c8d0be32fab58f3e96af2ba98490c21",
+          "energy": 0.0012733737219317142
+        }
+      ]
+    },
+    {
+      "id": "5343_0.7.h5",
+      "re": 5343,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00020-of-00051.arrow",
+      "lfs": "79276a7f30c4c5a2785b3360a3bad59d0483305ea161602b64b7fbc0fc995682",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "5db56d455f3531e689c72cb5b5cf920be38b0ced23adce2c4b6b12bc65915e0d",
+          "energy": 0.0013066605609044714
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "e7e6663f4596ff4988a8f97fd2bdecb7201cbdbe47a4bdbbbeb6f64e44a21468",
+          "energy": 0.001257233953078411
+        }
+      ]
+    },
+    {
+      "id": "5343_0.8.h5",
+      "re": 5343,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00021-of-00051.arrow",
+      "lfs": "2148bbb4272ff37236c7d613f2bb226a888c15815fbee87aaedab6c7985fd57f",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "397aafdd433ed40fa028ad71f0dcec9f688dbadf7ccc1cc5fe2a5355010b4818",
+          "energy": 0.0015803454686457957
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "8b8589f2d08c94461eae7ed2b7289726db694476581f33b75c92d4b16c471f1e",
+          "energy": 0.0014719069647913647
+        }
+      ]
+    },
+    {
+      "id": "5343_0.9.h5",
+      "re": 5343,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00021-of-00051.arrow",
+      "lfs": "2148bbb4272ff37236c7d613f2bb226a888c15815fbee87aaedab6c7985fd57f",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "5ec33056d71946e01efd9407bec7bbdd41157e638b756924a49b706f600e9a00",
+          "energy": 0.0018058259654912146
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "b9a811759f992010bfdeaf8596dfb08fb7270ae5a6f630925718a18bb17fc14b",
+          "energy": 0.0016284220967125265
+        }
+      ]
+    },
+    {
+      "id": "5343_1.0.h5",
+      "re": 5343,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00022-of-00051.arrow",
+      "lfs": "4fb08ff385c3725b21b15bf291cf9302defaad08b3f90af8b197181dac252573",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "876d38300d836d1220d4912c8b5804417c320e9b2210f1cf87b439ac4818ef84",
+          "energy": 0.00105161417717545
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "8d7c5467c882a6632425ed00cb087eed2020ca7ee58b3d69f8e7cb22e7912a29",
+          "energy": 0.0012337429051864615
+        }
+      ]
+    },
+    {
+      "id": "5343_1.2.h5",
+      "re": 5343,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00022-of-00051.arrow",
+      "lfs": "4fb08ff385c3725b21b15bf291cf9302defaad08b3f90af8b197181dac252573",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "3785d9c9da8a7e1944395563a0605590b32b842e822a68f953e015c29c11dd0c",
+          "energy": 0.0009875811455605098
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "33176e846d01350715b55fefbace5f548d29fd7aee40523994e021a24e23c1f1",
+          "energy": 0.000980584791226529
+        }
+      ]
+    },
+    {
+      "id": "5343_1.3.h5",
+      "re": 5343,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00023-of-00051.arrow",
+      "lfs": "fd143705600ff1b3885c93dc8e3e5465f581338691e06d096e6b4caa117a4f7c",
+      "file_bytes": 523306024,
+      "v_offset": 261491256,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705656,
+          "sha256": "11102c44c9ae9dc2c739d2e1088f637dd0c80584d1c2e4c32af4510e374ca7d7",
+          "energy": 0.0010344770069856835
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241656,
+          "sha256": "982f758783ddcac17e13ebba8f46ea0b91ef2f2905865230388e658f5b7006ab",
+          "energy": 0.0012495393203472123
+        }
+      ]
+    },
+    {
+      "id": "5343_1.4.h5",
+      "re": 5343,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00023-of-00051.arrow",
+      "lfs": "fd143705600ff1b3885c93dc8e3e5465f581338691e06d096e6b4caa117a4f7c",
+      "file_bytes": 523306024,
+      "v_offset": 392235576,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418449976,
+          "sha256": "e7cc9979e4fe8a8d73c8314da5a5cfc3ff677dcbe02f215be093780c9e96326c",
+          "energy": 0.0012939117786072622
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483985976,
+          "sha256": "35a73b6dcb4785ac621e1899020bc7877fc775fbdb8781d34b7716f3d3ad3055",
+          "energy": 0.0012459166729883605
+        }
+      ]
+    },
+    {
+      "id": "6281_0.5.h5",
+      "re": 6281,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00024-of-00051.arrow",
+      "lfs": "32537f09338427264186ffbdb913f2c35ad8a36cdb69300d2c8495dc40539562",
+      "file_bytes": 523306528,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "484b4527a1b340d7f608e4918d0a0e73b604c1b945718ba93c40d8f0fe98746c",
+          "energy": 0.0012406271382164485
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "58320615963f7b7317f5914d5ce2e95879edb23aaf7326fd75ffb63bc29cd1de",
+          "energy": 0.0013452878336157022
+        }
+      ]
+    },
+    {
+      "id": "6281_0.6.h5",
+      "re": 6281,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00024-of-00051.arrow",
+      "lfs": "32537f09338427264186ffbdb913f2c35ad8a36cdb69300d2c8495dc40539562",
+      "file_bytes": 523306528,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "5f5ee8f3cb81cadaf0d03d2685e63b8623d65c6c752662173ec30c35b20d8204",
+          "energy": 0.0016131703047606838
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "10b6e0b46050e697fa1088bf489799c6f00ad88a0bff33673ef6171bf3d44687",
+          "energy": 0.0012927895112405966
+        }
+      ]
+    },
+    {
+      "id": "6281_0.7.h5",
+      "re": 6281,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00025-of-00051.arrow",
+      "lfs": "1a39c751667a71aa2e5a63c01261c03a8063d8b8bb02318c8ca1951a13ac56f2",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "cc870b541a7d29d7ba9650f543a245eb450d18b4f728e080166db3ebe6eb2118",
+          "energy": 0.002082414373769829
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "700564f46a76c2fa260646368a5cebb1d9d2739cd58aeccb17d70d508ab92e94",
+          "energy": 0.0018205902972323704
+        }
+      ]
+    },
+    {
+      "id": "6281_0.8.h5",
+      "re": 6281,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00025-of-00051.arrow",
+      "lfs": "1a39c751667a71aa2e5a63c01261c03a8063d8b8bb02318c8ca1951a13ac56f2",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "e0460ba7796c41bd93d4e08c0b0f46035a67f03c517f32398e28fe1c7b160ded",
+          "energy": 0.0017712905902507027
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "c2531ac824b51391e9446d4afea75191645f5c86857b5242d62b56b08cbea070",
+          "energy": 0.0015839436214283539
+        }
+      ]
+    },
+    {
+      "id": "6281_0.9.h5",
+      "re": 6281,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00026-of-00051.arrow",
+      "lfs": "c871916f616d6214034f29a114ab04a502637b41a9c902fe6e86dee23c97451d",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "9962347b4d77970a1e32bbb6263a766f9e247d5e5453b6ca60f7ea2a5e96b4e7",
+          "energy": 0.0020811249353321543
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "317f63517215412fa8aa1f78d08fb464b90899de2fc71ab092ec1ec4498ec99a",
+          "energy": 0.002186041900697646
+        }
+      ]
+    },
+    {
+      "id": "6281_1.0.h5",
+      "re": 6281,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00026-of-00051.arrow",
+      "lfs": "c871916f616d6214034f29a114ab04a502637b41a9c902fe6e86dee23c97451d",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "b70dd4ba885943bdc76cc6741f470a740bb54e9a270e6d2248e2e2d96e9f736a",
+          "energy": 0.002177796365387585
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "2ba04ed654f052aa4c0a0b8df981efb7fce2ce57121b98a5bc17881b0ebd39ce",
+          "energy": 0.002099532764634993
+        }
+      ]
+    },
+    {
+      "id": "6281_1.1.h5",
+      "re": 6281,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00027-of-00051.arrow",
+      "lfs": "4057b8a8e314f760d25b0dbb74a8506841af7c16beb9f60708dec776f16aef5b",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "0b1bdff8aeaec4cb6df22c251878f78260402cf62e014e4b434118d70a319b87",
+          "energy": 0.0024224236037875273
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "ba18e2ac37d9b181404ac104b23a85ca3200b60fe65e1e712d426e085dd71bdf",
+          "energy": 0.0024484190869072105
+        }
+      ]
+    },
+    {
+      "id": "6281_1.2.h5",
+      "re": 6281,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00027-of-00051.arrow",
+      "lfs": "4057b8a8e314f760d25b0dbb74a8506841af7c16beb9f60708dec776f16aef5b",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "ffd233d556a9ee84221a07fcb1bff989087c88679b1ca9d532421096011dec7a",
+          "energy": 0.0014567489561366912
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "7dccc415181503fdbaa6a2ab320335d545a13f6cc89c85bb7eecaf8ce1575bfd",
+          "energy": 0.0014448734866110268
+        }
+      ]
+    },
+    {
+      "id": "6281_1.3.h5",
+      "re": 6281,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00028-of-00051.arrow",
+      "lfs": "a43f5a7f9e9ed344102ecd59290c1727f61ba41980b1aaea4869b7ed7f80fe07",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "759af7c31aae2aac8224bcf2d7d8cf1533d08057c23bd5d5cb3bd83dbbda2025",
+          "energy": 0.0015625434393833444
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "0423fdd1b84354c025b1356df859614835f4603a84db77ed62a969890f76add9",
+          "energy": 0.0017106024766252372
+        }
+      ]
+    },
+    {
+      "id": "6281_1.4.h5",
+      "re": 6281,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00028-of-00051.arrow",
+      "lfs": "a43f5a7f9e9ed344102ecd59290c1727f61ba41980b1aaea4869b7ed7f80fe07",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "974af746aa8aedeb38500291f998132a6e7a2c4a6f6675de2de804750480908a",
+          "energy": 0.00157365057408961
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "2a87fd1c550f4457ab03d720382287b4ab9e53e7a2bca33e142c5e8b2c671336",
+          "energy": 0.0017327838945961824
+        }
+      ]
+    },
+    {
+      "id": "7125_0.5.h5",
+      "re": 7125,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00029-of-00051.arrow",
+      "lfs": "9175bd3c54b9cdad4d00d56f52147c4b697eba8f481062ee3da2859e2ab5a9bd",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "7bff885cd4f8fc3bb3340b2d1a0467cbde9a9c202298353b744b8192070368b2",
+          "energy": 0.0015323457084037008
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "ab236850d2f6bc4c8f1b8374907a406a10c08362a3c9852f5d7d7a8e0238e316",
+          "energy": 0.0012651033658052032
+        }
+      ]
+    },
+    {
+      "id": "7125_0.6.h5",
+      "re": 7125,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00029-of-00051.arrow",
+      "lfs": "9175bd3c54b9cdad4d00d56f52147c4b697eba8f481062ee3da2859e2ab5a9bd",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "9319dcf8cbe5623f362154f2dc062db59470671c24e10f569c950fd62e4ea9d8",
+          "energy": 0.0016181305801682676
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "1e77d135ca177e03765f273ccaa704afa398883dafbf023e6200badd9e914e96",
+          "energy": 0.0020282947386619384
+        }
+      ]
+    },
+    {
+      "id": "7125_0.7.h5",
+      "re": 7125,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00030-of-00051.arrow",
+      "lfs": "b2b57ecde790f78f08954db27d5c58b91ce189cfa17384d3ea9d0f1f66bfd15e",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "040decc9b9674621951d33c32a635de6d1bacb02e55fda76d744d40ab8a42d70",
+          "energy": 0.0017849004860335913
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "960c74ba0be29c3f7f56491a3040772df49a88caa100305130c6051b8319e7bf",
+          "energy": 0.001956939702480553
+        }
+      ]
+    },
+    {
+      "id": "7125_0.8.h5",
+      "re": 7125,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00030-of-00051.arrow",
+      "lfs": "b2b57ecde790f78f08954db27d5c58b91ce189cfa17384d3ea9d0f1f66bfd15e",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "29a45a45c3db7ddcd59938fedfc9433b2f64834ccfc40d67fdbc5877ae4ac03d",
+          "energy": 0.0019406919356559343
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "b23a366878a98e1da5a22820187ad700c159cb409bede1f8131604082b72ac6c",
+          "energy": 0.0019166252630562661
+        }
+      ]
+    },
+    {
+      "id": "7125_0.9.h5",
+      "re": 7125,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00031-of-00051.arrow",
+      "lfs": "f766ab887c67ca36e154f2b362bd655e20abd3d88800a9aa3df291b170552c32",
+      "file_bytes": 523306024,
+      "v_offset": 261491256,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705656,
+          "sha256": "aa18496774d7c1febb7590f396eb7caf9818c8f8234b5f6b9d580c04f358a5cd",
+          "energy": 0.0023647349692756388
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241656,
+          "sha256": "a025f1fb114a2cf6914e682f750f375bc199992563854750db8a776229bafd95",
+          "energy": 0.002081581571985446
+        }
+      ]
+    },
+    {
+      "id": "7125_1.1.h5",
+      "re": 7125,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00031-of-00051.arrow",
+      "lfs": "f766ab887c67ca36e154f2b362bd655e20abd3d88800a9aa3df291b170552c32",
+      "file_bytes": 523306024,
+      "v_offset": 392235576,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418449976,
+          "sha256": "06576cfe265488166e6e2929639a027a47e63302120ad23717f70920e7d3633a",
+          "energy": 0.003034843956332714
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483985976,
+          "sha256": "20b321c0ab29822dfee6a1eced936f975f39e8bd77d9ab99645a2b680cbdb500",
+          "energy": 0.002875017622721391
+        }
+      ]
+    },
+    {
+      "id": "7125_1.2.h5",
+      "re": 7125,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00032-of-00051.arrow",
+      "lfs": "d4cb584201cbb57ed63b5fc586eb2e44cdbf0460ae9e4bd26608ced6ef29214d",
+      "file_bytes": 523306528,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "3bb2e04bcb4c7f42fafc7fd1ae8b4ad3f7410c06c6c4fa20f3aba027cea4aad5",
+          "energy": 0.0029009480340412416
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "87367627cb419a2c8333bda12b9d69150f13025791fed7cddc4ddd292abdbcb3",
+          "energy": 0.002861738006107393
+        }
+      ]
+    },
+    {
+      "id": "7125_1.3.h5",
+      "re": 7125,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00032-of-00051.arrow",
+      "lfs": "d4cb584201cbb57ed63b5fc586eb2e44cdbf0460ae9e4bd26608ced6ef29214d",
+      "file_bytes": 523306528,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "28bcb9a2def9b331cf8050ba78d22b853763f7f00f74d4766000b432beddcae3",
+          "energy": 0.0017503343574744275
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "6ef300b898a95a612eac5530a09b6278897ce14c3d67eba32ca6399631105d51",
+          "energy": 0.0016473091965322662
+        }
+      ]
+    },
+    {
+      "id": "7125_1.4.h5",
+      "re": 7125,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00033-of-00051.arrow",
+      "lfs": "adff0433a2eebfc6bcf4d4b418de4d716205f41aac9accaf364d24aff80b01b5",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "5678606f82dc4c043a340d1d1c08455030e94cfbbcb0df2fb4853a343ff8aa12",
+          "energy": 0.0020159830493917314
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "35f2e4ddfa1512c80300e0569fa10ad6a703b39d6e4e9419a503f362f19aaf4a",
+          "energy": 0.0018072363905237887
+        }
+      ]
+    },
+    {
+      "id": "8062_0.5.h5",
+      "re": 8062,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00033-of-00051.arrow",
+      "lfs": "adff0433a2eebfc6bcf4d4b418de4d716205f41aac9accaf364d24aff80b01b5",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "17ff6d92c1c653729043fbf88bf657e71037b0a1b887fcb8e98432c278a8955a",
+          "energy": 0.0019624400746983783
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "8184554e62e1b62420cb93d8f2ef342ac750e168e84604dff14b11a8bd9ba94c",
+          "energy": 0.0020440763750919134
+        }
+      ]
+    },
+    {
+      "id": "8062_0.6.h5",
+      "re": 8062,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00034-of-00051.arrow",
+      "lfs": "ca0e308da5e4bbe7de5da0ae2004fbf0efe80d4bdcdb7df924ab64bebeefe24c",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "6c2b73a9b707ba8ab646aacbea8512238aacae16c355e120d81be0873fa1f911",
+          "energy": 0.002022662982913018
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "8e71cead7f67d2efb68d294b23aeaa2a9a5760cd9685913644ec2482e58f43cf",
+          "energy": 0.001796655464780538
+        }
+      ]
+    },
+    {
+      "id": "8062_0.7.h5",
+      "re": 8062,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00034-of-00051.arrow",
+      "lfs": "ca0e308da5e4bbe7de5da0ae2004fbf0efe80d4bdcdb7df924ab64bebeefe24c",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "96b2ccc03a0e84f4a5fb862653c0d5d40c3a42259ea19382612022dbdf87a418",
+          "energy": 0.0017998521864401183
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "3e7cbb967882e8036a3966cb3225955787c082132af15f030eaa50f96e9cdaa8",
+          "energy": 0.001786630015612894
+        }
+      ]
+    },
+    {
+      "id": "8062_0.8.h5",
+      "re": 8062,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00035-of-00051.arrow",
+      "lfs": "398632c70132d0ef500cad0803b410a8f0742cd29f84dc6ea570103d97e16645",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "a62cc21a1532c08cd051f25c748b499fcbedbb08265d34f8af4d0977fc33feb4",
+          "energy": 0.002130873911277738
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "c16f8b6f9454e5b34847c79ef4a896fa8b7052ed805962d878689cf1716bf65d",
+          "energy": 0.00239416847973145
+        }
+      ]
+    },
+    {
+      "id": "8062_0.9.h5",
+      "re": 8062,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00035-of-00051.arrow",
+      "lfs": "398632c70132d0ef500cad0803b410a8f0742cd29f84dc6ea570103d97e16645",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "bf2ff2a59eab040f35e363d96bb314d5c0cb50dffa9febf7cc3a7b1128e6e988",
+          "energy": 0.002118506571603376
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "bd772e742b61747d872beee2a116aa6ea37e3d913b76b11bc841a4a2a18a959d",
+          "energy": 0.0022611247137110393
+        }
+      ]
+    },
+    {
+      "id": "8062_1.0.h5",
+      "re": 8062,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00036-of-00051.arrow",
+      "lfs": "b4f774a9b229a430fd1346a1e66101edd6559534fec81f22126dfb7a63937b16",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "044c0bd06e8fefb5316a30bc6cbeb4dafcc7a421a9b5b6d668f250164e7999a9",
+          "energy": 0.002533528552232484
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "832252109d413fd2e2f8b6121426b77454443da7665399013a87f64ef5481a4c",
+          "energy": 0.0023673293631922203
+        }
+      ]
+    },
+    {
+      "id": "8062_1.1.h5",
+      "re": 8062,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00036-of-00051.arrow",
+      "lfs": "b4f774a9b229a430fd1346a1e66101edd6559534fec81f22126dfb7a63937b16",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "991268f7755de86bd1f4e3d58e36ac866b4484272c753b75ea235f8691ae0e07",
+          "energy": 0.0029424826996288906
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "cd38aeabea3adf847c58fd2eadf574e6741e7a7370018faba98ee4744943efa1",
+          "energy": 0.0026586327325121
+        }
+      ]
+    },
+    {
+      "id": "8062_1.2.h5",
+      "re": 8062,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00037-of-00051.arrow",
+      "lfs": "eeb827fa3d3a38227bc46493ac95c33f1084b4dbd0abe59969cb9893004e5dea",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "b2518567f2ac7d9d0122312a293caed702f558282842748aaddb298a7bb34145",
+          "energy": 0.002743486275865892
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "d9f7ce37e153744df0bad3632bddf1fa1c1541ae355e2b9ccb93c0962bf9cea4",
+          "energy": 0.003138982949860445
+        }
+      ]
+    },
+    {
+      "id": "8062_1.3.h5",
+      "re": 8062,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00037-of-00051.arrow",
+      "lfs": "eeb827fa3d3a38227bc46493ac95c33f1084b4dbd0abe59969cb9893004e5dea",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "33dd582ab102aabf659edcb869351239811a1ecc8905069e337eb824000dded1",
+          "energy": 0.003207211080795295
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "d680f7d9d1c51dcc2f3c50ee6a1c3939430cab120986380f68b930c83b146784",
+          "energy": 0.0030163971510278158
+        }
+      ]
+    },
+    {
+      "id": "8062_1.4.h5",
+      "re": 8062,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00038-of-00051.arrow",
+      "lfs": "d008f7f573d5300ec8213ec0472f522790b6868eded6e06b5d396e0968f03170",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "6a9fc755f330108440f89c49a6b83c39628b20876e645ba3928d81e8fed38291",
+          "energy": 0.0022444534079567877
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "f9423aed235566bb278179682c715ef960de93e533dd9a848ba779c8f0de38b8",
+          "energy": 0.0022487203181257255
+        }
+      ]
+    },
+    {
+      "id": "9000_0.5.h5",
+      "re": 9000,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00038-of-00051.arrow",
+      "lfs": "d008f7f573d5300ec8213ec0472f522790b6868eded6e06b5d396e0968f03170",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "1c1aa6a9d48e0e30813eae97c4f4c7884d3e287ed6c3ae3d67e269879933383f",
+          "energy": 0.0023682887453124746
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "4d75bc917f793b9ebc44f3fe4e7370046005ef5e95da33fe6a6a1864291aaacf",
+          "energy": 0.0019155126104383842
+        }
+      ]
+    },
+    {
+      "id": "9000_0.6.h5",
+      "re": 9000,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00039-of-00051.arrow",
+      "lfs": "b5b8b7f818d714834b398435f37c491a6c10e92f5286a235745c61b35b8f0d51",
+      "file_bytes": 523306024,
+      "v_offset": 261491256,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705656,
+          "sha256": "525c4fb5fdeb0a314b377c4641db71d58701571d986dc250eb1216043af7fc8d",
+          "energy": 0.0019274670392790251
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241656,
+          "sha256": "e9c8deb030ce1ef66e30e01c51288b2ac76b3c60a3c6e77a42386f98d7847e5d",
+          "energy": 0.0026794934184388147
+        }
+      ]
+    },
+    {
+      "id": "9000_0.7.h5",
+      "re": 9000,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00039-of-00051.arrow",
+      "lfs": "b5b8b7f818d714834b398435f37c491a6c10e92f5286a235745c61b35b8f0d51",
+      "file_bytes": 523306024,
+      "v_offset": 392235576,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418449976,
+          "sha256": "4dd2227499fd7508744f116eec674676e4f52356036671f86e0c97f4a01a424c",
+          "energy": 0.0026346693741593156
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483985976,
+          "sha256": "bf6c1f95aa679ea71d83e088fd26420534819324c83fa67c896c8811dcef6e0e",
+          "energy": 0.0023128993895743127
+        }
+      ]
+    },
+    {
+      "id": "9000_0.8.h5",
+      "re": 9000,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00040-of-00051.arrow",
+      "lfs": "d73744cca9d6ff26b5f8e83f9268a530818c5ebc93ca0ff0b0aac28411a9ddf2",
+      "file_bytes": 523306528,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "65e4ff9265ce84f564dc2e4db2f9559d5fa007d09cf304a6a8a1fc3ae594d43e",
+          "energy": 0.0029238622406293022
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "83b2f350c80143e8ab326e9054419a754f66ec33cbafcdc4ff60222775d4c8a6",
+          "energy": 0.002091423585027144
+        }
+      ]
+    },
+    {
+      "id": "9000_0.9.h5",
+      "re": 9000,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00040-of-00051.arrow",
+      "lfs": "d73744cca9d6ff26b5f8e83f9268a530818c5ebc93ca0ff0b0aac28411a9ddf2",
+      "file_bytes": 523306528,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "7889183aeb7ab7b19876d1bbc2f1e576a8b902fa80fcf810d79052ebc3f5733f",
+          "energy": 0.0027625464073693855
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "5badceac328421ae5ddacd9ec5d297093fc106a4d81dcf6ade44d27866c3bbed",
+          "energy": 0.002642837791204319
+        }
+      ]
+    },
+    {
+      "id": "9000_1.0.h5",
+      "re": 9000,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00041-of-00051.arrow",
+      "lfs": "82f2a62882c0053d86baa1d0909e14c0cd95d6166cccbde61c547e1f387d356b",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "8b68c919afd36aecb8434ac9ddbfebf6b32a0383feee81e9cc04f785f6f42602",
+          "energy": 0.002574551059990475
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "e659e95755ccf6a587b546f16308d494a29faa3f8d606f87740d18f4fcfc2b0c",
+          "energy": 0.0027571739510131974
+        }
+      ]
+    },
+    {
+      "id": "9000_1.1.h5",
+      "re": 9000,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00041-of-00051.arrow",
+      "lfs": "82f2a62882c0053d86baa1d0909e14c0cd95d6166cccbde61c547e1f387d356b",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "82f2275d122993cb1b9b7d2d01be4b1f6c7211cead3bd025f9b808b5898f2742",
+          "energy": 0.0034310381249571045
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "131fcee3742d2c78bce928a06ce721733b6899da0790dc8453c62a81a68489e6",
+          "energy": 0.0030937756811572157
+        }
+      ]
+    },
+    {
+      "id": "9000_1.2.h5",
+      "re": 9000,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00042-of-00051.arrow",
+      "lfs": "30ee81e51edb879ac9cfb49b2b0d0a1e82c03292fdec2755653d54bb4325123f",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "3b7e644fb986882f92aaf1e2fbc50e43d3a4f42fe21390a35fcbf4f4acd05b59",
+          "energy": 0.0031770683003445686
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "2a8562da9580f602bc5f0ad021420870e3aa482b68f305444922fd24e190da08",
+          "energy": 0.003202902239303941
+        }
+      ]
+    },
+    {
+      "id": "9000_1.3.h5",
+      "re": 9000,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00042-of-00051.arrow",
+      "lfs": "30ee81e51edb879ac9cfb49b2b0d0a1e82c03292fdec2755653d54bb4325123f",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "ba8342f1ec4ee0c4ee1bbe80a1d7d5141e69e6c9adeb7700c0eee2f6911da4d2",
+          "energy": 0.003742839352647162
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "a86803271bedc41bcc7bb12061bea77396776532e226c1602b2594416a31b950",
+          "energy": 0.0035526147618546037
+        }
+      ]
+    },
+    {
+      "id": "9000_1.4.h5",
+      "re": 9000,
+      "frequency": 1.4,
+      "file": "controlled_cylinder/hf_dataset/real/data-00043-of-00051.arrow",
+      "lfs": "decb1fbe8f725d904d7fe835c72f8c7f74b04da54495b55a85df81260137a7c4",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "3a666dc0e588c4fd72480a8b940d2741b8ba93ad8c6f6288ea82979fe8967882",
+          "energy": 0.004167919081741469
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "27b36ff1f0966b8fe4806bb5c838c4a03de10e3e5f1f9802a6a0b50ceaa7be88",
+          "energy": 0.004018528023304335
+        }
+      ]
+    },
+    {
+      "id": "9843_0.5.h5",
+      "re": 9843,
+      "frequency": 0.5,
+      "file": "controlled_cylinder/hf_dataset/real/data-00043-of-00051.arrow",
+      "lfs": "decb1fbe8f725d904d7fe835c72f8c7f74b04da54495b55a85df81260137a7c4",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "b16be18c973f0a62ea4d06f05b046a50df3fde30cb137678e8c6a26d2907d436",
+          "energy": 0.0024448279563747625
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "7629a34e093a678c0a93dbd8867d14d1832dfd3dc04d7a09a3dddeb68eda9ec1",
+          "energy": 0.0025423610131065184
+        }
+      ]
+    },
+    {
+      "id": "9843_0.6.h5",
+      "re": 9843,
+      "frequency": 0.6,
+      "file": "controlled_cylinder/hf_dataset/real/data-00044-of-00051.arrow",
+      "lfs": "e4f69562a94a40f7791f395b44347ba1c4d2b3c1a674e4437a507b36f0376419",
+      "file_bytes": 523306080,
+      "v_offset": 261491280,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 287705680,
+          "sha256": "820490c281fa43bc6bcda965a814a979b518c23d187eca3d0906eddcbfc4d3c2",
+          "energy": 0.002718711125625932
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 353241680,
+          "sha256": "ed93e223a875fd9b194887f56208b44ed050df9b5028a43902ccee1f6b4a3da0",
+          "energy": 0.001998327233183873
+        }
+      ]
+    },
+    {
+      "id": "9843_0.7.h5",
+      "re": 9843,
+      "frequency": 0.7,
+      "file": "controlled_cylinder/hf_dataset/real/data-00044-of-00051.arrow",
+      "lfs": "e4f69562a94a40f7791f395b44347ba1c4d2b3c1a674e4437a507b36f0376419",
+      "file_bytes": 523306080,
+      "v_offset": 392235600,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 418450000,
+          "sha256": "07d6c3d00730b5c28a3bd84faff85014a4381eb098477c4117828d7c7de17fc4",
+          "energy": 0.0028245886903809055
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 483986000,
+          "sha256": "3daf4975ee5755cf9f7cf1c03429b534ae4b326b71440da5a8e93a0666465524",
+          "energy": 0.0028932775680373325
+        }
+      ]
+    },
+    {
+      "id": "9843_0.8.h5",
+      "re": 9843,
+      "frequency": 0.8,
+      "file": "controlled_cylinder/hf_dataset/real/data-00045-of-00051.arrow",
+      "lfs": "44e23b7449aa620fecd66d73ef368d08895bebace62ddce5b975ce67dc4c07ab",
+      "file_bytes": 261654376,
+      "v_offset": 130746936,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 156961336,
+          "sha256": "ce9d0ff94358c471b5919daad755154ee171cae2134878351ae0054f9bb0b30b",
+          "energy": 0.0031198801469483274
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 222497336,
+          "sha256": "3d786ed672ecc945a9f699c5921b95b83c6ea4ffc9bdf94098718893c1f05e74",
+          "energy": 0.003011269127431271
+        }
+      ]
+    },
+    {
+      "id": "9843_0.9.h5",
+      "re": 9843,
+      "frequency": 0.9,
+      "file": "controlled_cylinder/hf_dataset/real/data-00046-of-00051.arrow",
+      "lfs": "aa6ca6471715ee2e94368aac731fee3cac241e6944f0a99b34d42d0504dd1762",
+      "file_bytes": 261654368,
+      "v_offset": 130746928,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 156961328,
+          "sha256": "b833384995c304e54cfedd4a9ab2715a9fb70bb72dc3c271f99c92f5ab184143",
+          "energy": 0.002703089143747901
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 222497328,
+          "sha256": "e4e29f911eb9b7e9c630ee087a4ab5bb0ea47e8262a551c94156834bf97f6d8b",
+          "energy": 0.002885050866380693
+        }
+      ]
+    },
+    {
+      "id": "9843_1.0.h5",
+      "re": 9843,
+      "frequency": 1.0,
+      "file": "controlled_cylinder/hf_dataset/real/data-00047-of-00051.arrow",
+      "lfs": "01b406ad045371f0469be06bd88c56e082c0919b1ff19ab3af47cb5ea79f9490",
+      "file_bytes": 261654360,
+      "v_offset": 130746920,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 156961320,
+          "sha256": "8c6375bb4aa161973ee0f9b7b48f7999cb02535c005a5029611d4a313c2938bd",
+          "energy": 0.003274915648926959
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 222497320,
+          "sha256": "ae5fd23112fe9327a36439a6671de9c7b31f21533e6ad398e61ba32d78876423",
+          "energy": 0.0027375576816268885
+        }
+      ]
+    },
+    {
+      "id": "9843_1.1.h5",
+      "re": 9843,
+      "frequency": 1.1,
+      "file": "controlled_cylinder/hf_dataset/real/data-00048-of-00051.arrow",
+      "lfs": "6b08636410180a06d06299143afbd100e0b8c6b0ff542b99164d468ee1320c0c",
+      "file_bytes": 261654352,
+      "v_offset": 130746912,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 156961312,
+          "sha256": "6445d93bc6e4e7fd8fb1d3a900f5e1f9033d2e3ba12ce8e86b233edfd3e40511",
+          "energy": 0.0027112972346966593
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 222497312,
+          "sha256": "9aba2185ff230bbdc0372e1efb8b37344312e7abcf88345e433d53320506d96b",
+          "energy": 0.0028188431161481086
+        }
+      ]
+    },
+    {
+      "id": "9843_1.2.h5",
+      "re": 9843,
+      "frequency": 1.2,
+      "file": "controlled_cylinder/hf_dataset/real/data-00049-of-00051.arrow",
+      "lfs": "2c5c18bfc1f2caf95a989c07d13b61a5d0e4aa6c11bf794cdf63ffe9567fa0e4",
+      "file_bytes": 261654336,
+      "v_offset": 130746896,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 156961296,
+          "sha256": "204d8344fd50e8e46ea323ea33e2c7bd2c2c435a06a9f2690b4224d4320c27b9",
+          "energy": 0.003492034693938684
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 222497296,
+          "sha256": "3fead6fe03efa6760324bdb9dff7c815e366b54b4fab5e360710900e2aed692f",
+          "energy": 0.0034978374757580876
+        }
+      ]
+    },
+    {
+      "id": "9843_1.3.h5",
+      "re": 9843,
+      "frequency": 1.3,
+      "file": "controlled_cylinder/hf_dataset/real/data-00050-of-00051.arrow",
+      "lfs": "df51284f1bf6f8241dbe47e4491393c229a97adb78b4118eeb74225eaca7bd36",
+      "file_bytes": 261654312,
+      "v_offset": 130746888,
+      "shape": [
+        3990,
+        64,
+        128
+      ],
+      "dt": 0.004999999999999893,
+      "t0": 0.05,
+      "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+      "segments": [
+        {
+          "start": 800,
+          "time": 4.049999999999915,
+          "bytes": 26214400,
+          "offset": 156961288,
+          "sha256": "8b9c4478925d6051506f74a8eecfb41ae44413e7c5cad03cccad2eba70d50372",
+          "energy": 0.0037569700005828485
+        },
+        {
+          "start": 2800,
+          "time": 14.049999999999702,
+          "bytes": 26214400,
+          "offset": 222497288,
+          "sha256": "e62531fe536f95cd4bc60ed380ce7f430caafaf006801737469c469d43e9e637",
+          "energy": 0.0037417816336763523
+        }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "re": 1781,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3
+      ],
+      "early": 1.1,
+      "late": 1.3,
+      "nearest_re": 2625,
+      "transferred": 0.9,
+      "regret": 0.2632948097866026,
+      "transferred_regret": 0.20388087493946272,
+      "lowest_regret": 0.6506650072834186,
+      "vs_lowest": 0.23467523439800209
+    },
+    {
+      "re": 2625,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 0.9,
+      "late": 0.5,
+      "nearest_re": 1781,
+      "transferred": 1.1,
+      "regret": 0.16322676765549926,
+      "transferred_regret": 0.44659321313513245,
+      "lowest_regret": 0.0,
+      "vs_lowest": -0.16322676765549926
+    },
+    {
+      "re": 3562,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 1.4,
+      "late": 1.3,
+      "nearest_re": 4406,
+      "transferred": 1.1,
+      "regret": 0.3879315995579673,
+      "transferred_regret": 0.3856319378292623,
+      "lowest_regret": 0.14050327442568755,
+      "vs_lowest": -0.21694661530619008
+    },
+    {
+      "re": 4406,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 1.1,
+      "late": 1.2,
+      "nearest_re": 3562,
+      "transferred": 1.4,
+      "regret": 0.607274195617646,
+      "transferred_regret": 0.5716143482799401,
+      "lowest_regret": 0.20319658255112105,
+      "vs_lowest": -0.33583673601346575
+    },
+    {
+      "re": 5343,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 1.2,
+      "late": 0.5,
+      "nearest_re": 4406,
+      "transferred": 1.2,
+      "regret": 0.08630228166782805,
+      "transferred_regret": 0.08630228166782805,
+      "lowest_regret": 0.0,
+      "vs_lowest": -0.08630228166782805
+    },
+    {
+      "re": 6281,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 0.5,
+      "late": 0.6,
+      "nearest_re": 7125,
+      "transferred": 0.5,
+      "regret": 0.04060856150103409,
+      "transferred_regret": 0.04060856150103409,
+      "lowest_regret": 0.04060856150103409,
+      "vs_lowest": 0.0
+    },
+    {
+      "re": 7125,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.1,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 0.5,
+      "late": 0.5,
+      "nearest_re": 6281,
+      "transferred": 0.5,
+      "regret": 0.0,
+      "transferred_regret": 0.0,
+      "lowest_regret": 0.0,
+      "vs_lowest": 0.0
+    },
+    {
+      "re": 8062,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 0.7,
+      "late": 0.7,
+      "nearest_re": 7125,
+      "transferred": 0.5,
+      "regret": 0.0,
+      "transferred_regret": 0.14409606758492965,
+      "lowest_regret": 0.14409606758492965,
+      "vs_lowest": 0.12594752457204206
+    },
+    {
+      "re": 9000,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4
+      ],
+      "early": 0.6,
+      "late": 0.5,
+      "nearest_re": 9843,
+      "transferred": 0.5,
+      "regret": 0.39883882979271323,
+      "transferred_regret": 0.0,
+      "lowest_regret": 0.0,
+      "vs_lowest": -0.39883882979271323
+    },
+    {
+      "re": 9843,
+      "frequencies": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3
+      ],
+      "early": 0.5,
+      "late": 0.6,
+      "nearest_re": 9000,
+      "transferred": 0.6,
+      "regret": 0.2722445908200195,
+      "transferred_regret": 0.0,
+      "lowest_regret": 0.2722445908200195,
+      "vs_lowest": 0.0
+    }
+  ],
+  "bytes": 5033164800,
+  "wall": 843.9524730481207,
+  "cpu": 35.814196884
+}

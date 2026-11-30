@@ -1,6 +1,6 @@
 \section{Results}
+\input{decision-results}
 \input{preflight-results}
-\input{fieldstudy}
 \paragraph{Returning four regional totals buys little on the FE catalogue.}
 Forcing the same rank order isolates the effect of each observation: every successful early stop uses a prefix of the same member sequence. The mean number of factors, including the nominal solve, decreased from 30.88 with one total to 30.35 with four blocks, to 8.77 with all 288 elements (Figure~\ref{fig:resolution}). Four blocks retained 2.4\% [0.7,5.2] of the available mean saving; even 144 retained 72.5\% [64.9,79.7]. No tested compressed output passed the prespecified 80\% benchmark in the fixed-order test. The four-region spring result therefore does not predict sufficient FE resolution.
 
@@ -34,19 +34,3 @@ White-box PCG &103.69&4.38&59&59\\\bottomrule
 All stopped methods proposed and returned the same designs at the same checkpoints, averaging 54.5 coarse factorizations. Relative to single-field screening, every-field upper-first feedback qualified eight more designs within eight fine factors (54 versus 46) and saved 1.59\% [0.69,2.73] of mean failure-capped time, or 1.58 ms. The median paired difference was 0.17 ms. Against ranked direct evaluation the time saving was 42.1\% [36.7,47.5]. These percentages answer different deployment questions.
 
 The white-box solver qualified all 59 successes under the factor limit. It used fewer full factorizations than every-field feedback (4.38 versus 4.86), together with 20.97 preconditioner applications per ticket counted by right-hand side. Mean uncapped times were 89.67 ms for PCG and 83.59 ms for every-field, a saving of 6.78\% [5.42,8.16]; capped time fell by 5.61\% [4.22,7.25]. On the archived 32-case white-box comparison, means were 101.4 and 96.3 ms uncapped, with 5.0\% [3.4,6.9] saved. The relative costs of a factorization and these triangular solves depend on mesh and hardware. The spring lower bound imposes no restriction on such a solver.
-
-\input{transfer}
-\paragraph{What the advance budget explains.}
-Among 104 initially unresolved archived problems, pooling the two tail sizes gives an eligibility budget of nine for a median of two actual extra solves. Table~\ref{tab:budget} separates the mechanisms. For $k=1$, every budget equals the pivotal point-query lower bound on the same box; field feedback breaks the independent-coordinate restriction. For $k=6$, the median budget is 32 and its 90th percentile is the full catalogue. The median pivotal count is six and leaves a substantial gap to the upper bound. Neither count estimates the actual number of subsequent full-field solves. A margin-free reservation remains conservative for the longer tail.
-\begin{table}[t]
-\centering\small
-\caption{First-field boxes on the prior fixed cohort. Each cell is median / 90th percentile of additional queries on initially unresolved cases. All 15 full-catalogue budgets occurred at $k=6$.}
-\label{tab:budget}
-\begin{tabular}{@{}rrrrr@{}}\toprule
-$k$ & Cases & Box upper & Point lower & Actual field\\\midrule
-1 & 53 & 3 / 9 & 3 / 9 & 1 / 2\\
-6 & 51 & 32 / 48 & 6 / 17 & 4 / 7\\\bottomrule
-\end{tabular}
-\end{table}
-
-On 256 archived port goals, a previous geometry-only packing bound was the full 96 on 208 goals. The eligibility budget reached 96 on three; it was zero on 107. On the 149 unresolved goals its median was 12 versus three observed queries. For tasks needing exact tail membership and gradients, archived all-field feedback reproduced 2,048 enumerated active sets and saved 39.9\% [38.3,41.5] of factors and 28.1\% [26.4,29.6] of time versus nominal-field screening. These are separate evidence about load transfer and gradient evaluation.
