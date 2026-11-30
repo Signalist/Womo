@@ -25,3 +25,24 @@ To qualify one concrete design problem, pass its numerical engineering requireme
 The CLI stops as soon as its fine-grid risk and graded connectivity tests pass; otherwise it reports the endpoint after 48 updates. --save-density writes a 12 by 24 NumPy array for that actual endpoint. --mesh-table equilibrium/results/mesh_constants.json uses the compiled coercivity value only when the finite-element operator hash matches. Omit the option to rebuild the check and charge full cold setup. The --audit flag adds an independent full-catalogue fine solve and reports its cost separately.
 
 The frozen test driver and registration are in Git commit 7486bb7. The supplementary geometry registration is in 8a51c2c. Scripts for downloading source PDFs record errors and content hashes. The previous asset ledger covers the originally requested generative and derivative-learning papers.
+
+Additional registered follow-ups and the reproducible development bill can be run separately:
+
+    python equilibrium/tests/scale.py
+    python equilibrium/tests/panel_anchor.py
+    python equilibrium/tests/taylor.py
+    python equilibrium/tests/initial_control.py
+    python equilibrium/tests/cold_cli.py
+    python equilibrium/tests/supplement.py
+    python equilibrium/tests/verified_frontier.py
+    python equilibrium/tests/rebuild.py
+    python equilibrium/tests/figure_case.py
+
+To typeset the manuscript, run pdflatex twice from equilibrium/paper on manuscript.tex. The main text is a research manuscript; no submission or author identities are attached. Research-only counterfactual audits do not enter online decision timing, and all are counted in the study cost ledger.
+
+Check the full case archive and all published hashes without regenerating results:
+
+    source equilibrium/env.sh
+    python equilibrium/tests/archive.py
+
+The original project archive remains reproducible at Git 4c08417. Two navigation files from that snapshot were preserved byte-for-byte under reports/initial when updating the project landing page. The two corresponding path entries in the original verification list now refer to those preserved files.

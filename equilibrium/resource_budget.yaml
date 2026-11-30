@@ -1,0 +1,34 @@
+hardware: allocated Inspire Studio interactive notebook
+timed_runs: one CPU process and one BLAS thread
+gpu_jobs: 0
+scheduler_job_id: null
+method_training: no offline fit or pretrained weights
+online_learning: periodic ridge fitting, Galerkin basis growth, and field updates charged to the proposer or judge using them
+registrations:
+  generator: configs/development.md
+  cold_tail: configs/risk.md
+  exact_trajectory: configs/closed_dev.md
+  stable_update: configs/majorize_dev.md
+  refined_qualification: configs/validate_dev.md
+  frozen: configs/holdout.md
+  query_geometry: configs/mechanism.md
+  deployment_and_cg: configs/classical.md
+  resolution_and_catalogue: configs/scale.md
+  failure: configs/failure.md
+  initial_feasibility: configs/initial_control.md
+measured_primary:
+  cpu_seconds: 545.25
+  peak_rss_mib: 114.65
+  coarse_factorizations: 328601
+  fine_factorizations: 237521
+  reference_setup_seconds: 107.10
+  trained_model_bytes: 0
+  two_meshes_compilation_seconds: 0.27265
+  gpu_seconds: 0
+scope: Measured primary includes references, all counterfactual proposals and external full audits. Additional runs are disjointly listed in results and runs. Development scripts recorded partial stage timings; complete historical interactive R&D CPU including idle time and paper writing was not metered. Research cost and operational mesh preparation are different quantities.
+metered_development_rebuild:
+  stages: 8
+  wall_seconds: 152.85
+  factors: 73977
+  load_right_hand_sides: 93529
+  break_even_tasks_if_selection_charged: 2243

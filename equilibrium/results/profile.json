@@ -1,0 +1,50 @@
+[
+  {
+    "ny": 12,
+    "n": 48,
+    "mean_seconds": [
+      4.58544430633386e-05,
+      0.0001506921835243702,
+      9.837568116684754e-05,
+      0.00015738847044607004
+    ],
+    "roles": [
+      "assembly",
+      "factor",
+      "two triangular RHS",
+      "gradient and fields"
+    ]
+  },
+  {
+    "ny": 24,
+    "n": 48,
+    "mean_seconds": [
+      0.00021901105841000876,
+      0.0011746087887634833,
+      0.00035593130936225254,
+      0.0004398168530315161
+    ],
+    "roles": [
+      "assembly",
+      "factor",
+      "two triangular RHS",
+      "gradient and fields"
+    ]
+  },
+  {
+    "ny": 36,
+    "n": 48,
+    "mean_seconds": [
+      0.0005442517964790264,
+      0.0028366074742128453,
+      0.0009806727369626362,
+      0.0008419862327476343
+    ],
+    "roles": [
+      "assembly",
+      "factor",
+      "two triangular RHS",
+      "gradient and fields"
+    ]
+  }
+]

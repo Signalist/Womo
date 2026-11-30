@@ -1,0 +1,142 @@
+[
+ {
+  "counts": {
+   "primary_16": {
+    "factors": 4800,
+    "rhs": 6210
+   }
+  },
+  "cpu": 14.806040877,
+  "stage": "pilot",
+  "seconds": 15.102048370987177,
+  "exit_code": 0
+ },
+ {
+  "counts": {
+   "primary_16": {
+    "factors": 8245,
+    "rhs": 11380
+   },
+   "primary_8": {
+    "factors": 528,
+    "rhs": 792
+   }
+  },
+  "cpu": 28.102276905,
+  "stage": "development",
+  "seconds": 28.416782800108194,
+  "exit_code": 0
+ },
+ {
+  "counts": {
+   "catalogue_12": {
+    "factors": 1080,
+    "rhs": 1080
+   }
+  },
+  "cpu": 1.866219121,
+  "stage": "tail_smoke",
+  "seconds": 2.2399782352149487,
+  "exit_code": 0
+ },
+ {
+  "counts": {
+   "catalogue_12": {
+    "factors": 179,
+    "rhs": 277
+   },
+   "audit_12": {
+    "factors": 96,
+    "rhs": 144
+   }
+  },
+  "cpu": 0.968750553,
+  "stage": "certify",
+  "seconds": 1.2484517805278301,
+  "exit_code": 0
+ },
+ {
+  "counts": {
+   "catalogue_12": {
+    "factors": 32,
+    "rhs": 64
+   },
+   "audit_12": {
+    "factors": 18,
+    "rhs": 36
+   },
+   "catalogue_24": {
+    "factors": 32,
+    "rhs": 64
+   },
+   "audit_24": {
+    "factors": 18,
+    "rhs": 36
+   },
+   "catalogue_32": {
+    "factors": 32,
+    "rhs": 64
+   },
+   "audit_32": {
+    "factors": 18,
+    "rhs": 36
+   }
+  },
+  "cpu": 1.011759384,
+  "stage": "linear",
+  "seconds": 1.298663254827261,
+  "exit_code": 0
+ },
+ {
+  "counts": {
+   "catalogue_12": {
+    "factors": 22475,
+    "rhs": 28202
+   },
+   "audit_12": {
+    "factors": 4608,
+    "rhs": 5760
+   }
+  },
+  "cpu": 63.389076655000004,
+  "stage": "closed_dev",
+  "seconds": 64.03116720542312,
+  "exit_code": 0
+ },
+ {
+  "counts": {
+   "catalogue_12": {
+    "factors": 22586,
+    "rhs": 28310
+   },
+   "audit_12": {
+    "factors": 2880,
+    "rhs": 3600
+   }
+  },
+  "cpu": 15.006893315,
+  "stage": "major_dev",
+  "seconds": 15.30365051701665,
+  "exit_code": 0
+ },
+ {
+  "counts": {
+   "catalogue_12": {
+    "factors": 912,
+    "rhs": 1094
+   },
+   "audit_24": {
+    "factors": 2880,
+    "rhs": 3360
+   },
+   "catalogue_24": {
+    "factors": 2558,
+    "rhs": 3020
+   }
+  },
+  "cpu": 24.855203387,
+  "stage": "validate_dev",
+  "seconds": 25.2115079164505,
+  "exit_code": 0
+ }
+]

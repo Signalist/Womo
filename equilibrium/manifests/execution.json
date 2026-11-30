@@ -1,0 +1,22 @@
+{
+  "working_directory": "tunnel/PRJ/womo-inverse",
+  "prefix": "source equilibrium/env.sh",
+  "scheduler_job_id": null,
+  "runner": "allocated interactive Inspire notebook, CPU only",
+  "runs": [
+    {"command":"python equilibrium/tests/holdout.py","log":"runs/holdout.log","exit":0,"freeze":"7486bb7","cases":128},
+    {"command":"python equilibrium/tests/analyze.py","log":"runs/analysis.log","exit":0},
+    {"command":"bash equilibrium/tests/followups.sh","log":"runs/followups.log","exit":0,"contains":["panel","stopped replay","sparse validation and mesh sensitivity","binary and contrast diagnostics","coercivity table","FE kernel profile"]},
+    {"command":"python equilibrium/tests/scale.py","log":"runs/scale.log","exit":0},
+    {"command":"python equilibrium/tests/panel_anchor.py","log":"runs/anchor.log","exit":0},
+    {"command":"python equilibrium/tests/taylor.py","log":"runs/taylor.log","exit":0},
+    {"command":"python equilibrium/tests/cold_cli.py","log":"runs/cold_cli.log","exit":0},
+    {"command":"python equilibrium/tests/initial_control.py","log":"runs/initial_control.log","exit":0},
+    {"command":"python equilibrium/tests/rebuild.py","log":"runs/rebuild.log","exit":0,"stages":8},
+    {"command":"python equilibrium/tests/supplement.py","log":"runs/supplement.log","exit":0},
+    {"command":"python equilibrium/tests/verified_frontier.py","result":"results/verified_frontier.json","exit":0},
+    {"command":"cd equilibrium/paper && pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex","log":"runs/latex.log","exit":0,"passes":2}
+  ],
+  "launcher_recovery": "The first holdout launch tried an unavailable /usr/bin/time. No trial or factorization ran. It was immediately relaunched using bash time with the same frozen code and seed order.",
+  "historical_navigation": "Original README and STATUS from 4c08417 are identical by SHA-256 under reports/initial. The two historical checksum entries were redirected there; original study scores remain unchanged."
+}

@@ -4,6 +4,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+plt.rcParams['pdf.fonttype']=42
 d=json.loads(Path('equilibrium/results/analysis.json').read_text())
 out=Path('equilibrium/reports')
 fig,axes=plt.subplots(1,3,figsize=(11.4,3.35),layout='constrained')

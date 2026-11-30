@@ -1,0 +1,19 @@
+{
+ "unit": "one complete seeded problem or, for related load goals, one seeded panel",
+ "original_study": "archived at git 4c08417, no shared test problems",
+ "generator_bank": {"first":61000,"last":61035},
+ "generator_pilot": {"first":62000,"last":62011},
+ "generator_revision": {"first":62100,"last":62123},
+ "cold_state_development":{"first":71000,"last":71007},
+ "numerical_checks":{"first":71100,"last":71103},
+ "directional_checks":{"first":71300,"last":71311},
+ "closed_loop_selection":{"first":74000,"last":74011},
+ "fine_decision_selection":{"first":74100,"last":74111},
+ "confirmatory_design":{"first":82000,"last":82127,"strata":8,"per_stratum":16,"freeze":"7486bb7"},
+ "actual_stopped_replay":{"first":82000,"last":82031,"relation":"same holdout tickets, paired sensitivity"},
+ "uniform_initial_control":{"first":82000,"last":82127,"relation":"post hoc matched actual replays"},
+ "load_goal_panel":{"first":86000,"last":86031,"goals_per_panel":8},
+ "failure_cases":{"first":87000,"last":87015},
+ "scale_cases":{"first":88000,"last":88007},
+ "bootstrap_seed":80013
+}

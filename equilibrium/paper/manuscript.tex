@@ -1,0 +1,152 @@
+\documentclass[10pt]{article}
+\usepackage[margin=.80in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\R}{\mathcal R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\osc}{\operatorname{osc}}
+\title{\textbf{What One Elastic Solve Reveals About an Uncertain Design}\\
+\large Field feedback for finite-tail risk certification}
+\author{Anonymous research manuscript}
+\hypersetup{pdftitle={What One Elastic Solve Reveals About an Uncertain Design},pdfauthor={Anonymous research manuscript}}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Mechanical design under material uncertainty can require a different stiffness factorization for every manufacturing scenario. We study a decision problem in which a paid evaluation reveals an equilibrium field as well as a compliance. One scalar energy per element gives simultaneous upper and lower bounds for every scenario of a new design under the same loads. We characterize the sharp interval available from this information and prove a margin-dependent packing bound for queries that resolve a finite-tail constraint. In a frozen study of 128 independent graded-elasticity problems, field feedback reduced failure-capped time to a refined-grid qualified design by 32.1\% (paired 95\% interval 28.1--36.3\%) versus coarse-ranked direct evaluation. Both methods qualified 102 problems within 0.30 s. Most of this gain came from the first field and reusing prior fields. Updating every remaining interval after every query saved a further 1.3\% of end-to-end time versus strong single-field screening. For an exact tail and design gradient, feedback saved 39.9\% of factors versus nominal-field screening and reproduced all 2,048 active sets. Rebuilding the mesh certificate for each ticket reversed the primary time advantage.
+\end{abstract}
+
+\section{The information in a mechanical evaluation}
+A design algorithm proposes a density field. An engineer needs to know whether the design meets a performance requirement across a catalogue of material variations. Different variations change the stiffness matrix itself. A fast proposer, even one that reliably predicts the worst variation, leaves the cost of proving feasibility. We ask what a paid physical solve reveals about those yet unevaluated alternatives.
+
+Let $K(a)=\sum_e B_e^\top a_e B_e$ be positive definite after imposing essential constraints, with known blocks $B_e$ and positive material coefficients $a_e$. For a load matrix $F$, the work compliance is $C(a)=\tr(F^\top K(a)^{-1}F)$. A design $x$ specifies a material vector $a_s(x)$ for each of $N$ scenarios. Let $\R_k(C)$ be the mean of the largest $k$ compliances. For uniform catalogue weights this is empirical CVaR at level $1-k/N$. One request is to decide $\R_k(C(x))\le\tau$. Another is to obtain the exact tail and its design gradient in a local optimizer. The first can terminate without identifying any exact score at the current design. The second generally needs accurate fields for the active members.
+
+Our contributions are a sharp characterization of the interval available from a compressed physical observation, a solve-count bound in the geometry of relative material changes, and an experimental separation of their effects on independently validated design cost. The model also admits queries under new load directions by storing element-level port Gram matrices.
+
+\section{Field feedback}
+Solve once at source material $a^0$, obtaining $u_0=K(a^0)^{-1}F$ and $q_e=a^0_e B_eu_0$. The assembled $q$ balances $F$ independently of any future choice of coefficients. Set $p_e=a^0_e\|B_eu_0\|_F^2/C_0$, $C_0=C(a^0)>0$, and $r_e=a_e/a^0_e$.
+\begin{proposition}[Sharp one-field interval]
+For every positive target,
+\[
+ L=\frac{C_0}{\E_p r}\le C(a)\le U=C_0\E_p[1/r],
+ \qquad U/L\le\cosh^2\!\left(\frac{\osc_e\log r_e}{2}\right).
+\]
+Both endpoints are attainable given only $(C_0,p,r)$.
+\end{proposition}
+\begin{proof}
+The scaled trial displacement $t u_0$ gives the lower bound by maximizing $2t C_0-t^2\sum_e a_e\|B_eu_0\|_F^2$. The equilibrated trial $q$ in the complementary-energy minimum gives the upper bound. For $m\le r\le M$, $r+Mm/r\le M+m$. Taking expectations and applying AM--GM gives the classical Kantorovich bound $\E_p[r]\E_p[1/r]\le(M+m)^2/(4Mm)$. Normalize $C_0=1$. Parallel springs of reference stiffness $p_e$ under a terminal unit force attain $L$. Series springs of reference compliance $p_e$ attain $U$. Both systems have the same source energy weights and coefficient ratios. Zero-weight elements can be omitted.
+\end{proof}
+The exact relative width minus one is $\frac12\sum_{i,j}p_ip_j(r_i-r_j)^2/(r_i r_j)$. Hence global rescaling is known exactly, and the first nonconstant term in the width is quadratic in spatial contrast. One scalar energy vector, its source material and its total work suffice. The implementation additionally retains a residual statistic.
+
+\paragraph{Algorithm.} Intersect all available one-field intervals coordinate-wise. Accept if $\R_k(U)\le\tau$, reject if $\R_k(L)>\tau$. Otherwise solve a new member and intersect the resulting intervals at \emph{every} scenario. We test two choices: largest pending upper, and largest relative width among the $k$ current upper leaders. Without history the first member may be chosen by a coarse proposer. At most six fields persist between designs. Within a decision, interval intersections from every evaluation are retained.
+\begin{theorem}[A margin-dependent solve bound]
+At fixed $x$, write $R=\R_k(C)>0$, $\gamma=\max(R/\tau,\tau/R)>1$ and $d(i,j)=\osc_e\log(a_{ej}/a_{ei})$. The sequence queried by the widest-relative-interval rule on the $k$ upper leaders is pairwise separated in $d$ by at least $2\operatorname{asinh}\sqrt{\gamma-1}$. Its length is bounded by the packing number at this radius and by $N$.
+\end{theorem}
+\begin{proof}
+While undecided, $\R_k(U)/\R_k(L)\ge\gamma$. For the indices $T$ of the $k$ largest uppers, $\sum_T L_j\le k\R_k(L)$. Hence at least one $j\in T$ has $U_j/L_j\ge\gamma$. Every earlier query $i$ supplied an interval at $j$ with ratio at most $\cosh^2(d(i,j)/2)$. Intersection can only decrease the ratio. Invert the inequality for the member chosen and each previous $i$. The first query is unrestricted.
+\end{proof}
+For log-material maps that are $L_*$-Lipschitz on a $p$-dimensional unit cube in supremum norm, a cube partition yields $O((1+L_*/\operatorname{asinh}\sqrt{\gamma-1})^p)$ solves. Large dimension or zero margin can remove the benefit. For multiplicative manufacturing maps at the same design, its common stiffness factor cancels from $d$.
+
+\paragraph{A separation from independent scalar observations.}
+Take two clusters of distinct parallel two-spring systems near $(2,1)$ and $(1,2)$, each with sum of stiffnesses three. Every compliance equals $1/3$. A field from one cluster gives an upper near $1/2$ throughout the other. For $\tau=0.35$, a certifier restricted to the initial scalar intervals and independent value queries must check every member of the second cluster on this accepting instance. One new field from that cluster suffices to settle all its members. Small perturbations preserve the strict inequalities. This separates two observation models, including an oracle scalar query ordering. A solver with full knowledge of the network can of course exploit its explicit equations. We also compute the minimum hindsight point certificate for each observed finite box (Appendix).
+
+\paragraph{Exact tail and new loads.}
+For exact tail gradients, solve the member with largest pending upper until every remaining upper is below the $k$th solved lower. Under a strict tail gap, take the mean gradient of the largest $k$ actual solves. If $T$ is the true $k$th value, every queried nontail member $j$ had $U_j\ge T$. The queried false members with $C_j<T/(1+\epsilon)$ are pairwise separated by $2\operatorname{asinh}\sqrt{\epsilon}$: any previous query $i$ supplied $U_{ij}\ge T$ and $L_{ij}\le C_j$. Ties can require enumeration. For new loads $F_0Z$ in a fixed port span, solve for the source port matrix $F_0$ once. Contracting each stored Gram matrix $(B_eu_0)^\top B_eu_0$ with $ZZ^\top$ gives the energy for the new load. The extra right-hand sides are charged.
+
+\begin{figure}[t]
+\centering\includegraphics[width=.88\linewidth]{../reports/example.pdf}
+\caption{First registered problem, first qualified Galerkin checkpoint. One fine solve bounds every fine response across the 48 manufacturing scenarios. The full audit orders the points for visualization only.}
+\end{figure}
+
+\section{Related work}
+Equilibrated forces already yield conservative reciprocal-stiffness compliance approximations \cite{peeters}. Certified two-field reduced-basis methods construct admissible stress and displacement spaces, including greedy enrichment \cite{hoang,kerfriden}. Risk-averse PDE optimization benefits from local reduced models and adaptive risk-region sampling \cite{zou,adaptive}. Working-set methods find critical structural scenarios \cite{stolpe}. Active set ordering exploits statistical correlations between expensive observations \cite{aso}. Recent decision certification research covers top-set and expected-shortfall ranking under static score intervals and also discusses shared primitives \cite{cas}. Our increment is a mechanical observation that restricts all unqueried coordinates, the resulting decision complexity, and a controlled measurement against one-field, scalar-query and reduced-order alternatives. We implement comparable policies for our task; we do not claim reproductions of the other applications. Topology generators such as OAT \cite{oat} can supply proposals but do not supply fine response certificates for a new catalogue of modulus maps.
+
+\section{Experimental design}
+\paragraph{Physics and target.} We use unit-thickness small-strain plane-stress elasticity ($\nu=0.3$) on a $2{:}1$ rectangle. Four distributed traction ports apply vertical or horizontal loads on different boundary segments. Normalized combinations of ports form one or two load columns. A radial density filter yields physical density $\rho=Hx$ for $0.001\le x_i\le1$. The stiffness in scenario $s$ is $a_{es}=m_{es}(10^{-9}+(1-10^{-9})\rho_e^3)$. A graded design must have mean physical density at most $0.43+10^{-6}$ and a four-neighbor path at density $\ge0.25$ from at least one boundary cell of \emph{each} traction patch to the clamp. A design accepted on this criterion can fail stricter connectivity rules.
+
+The holdout comprised 128 new independent load/catalogue problems, 16 per stratum, crossing four families (base harmonic material, two load columns, shorter clamp, localized material) with $k=1,3$. Prior studies used 12 closed-loop and 12 further verifier-development problems. Coarse designs used $24\times12$ cells; qualification used $48\times24$, doubling both dimensions, repeating the graded density and reevaluating the same smooth modulus field at the new cell centres. The required risk was 1.08 times the best feasible local reference across two 65-update optimization paths at specified checkpoints and the uniform fallback. Eleven tickets had only the uniform reference feasible. Only the scalar requirement reached the tested algorithms. No global optimum is assumed.
+
+\paragraph{Proposals and judges.}
+All judges saw the same candidates after 5, 10, 16, 24, 36 and 48 coarse updates. Galerkin ranking kept up to eight exact displacement columns. A working set refreshed the worst indices every eight iterations. An online ridge model used linear and quadratic log-material features, periodic full refreshes and intervening scalar updates. They shared the reciprocal-material update on their nominated scenarios (Appendix). Ordered direct qualification used the coarse critical indices first and rejected immediately when a partial lower tail exceeded the threshold. Controls used global material-ratio bounds, one fresh field plus the same inherited cache followed by point queries, or every-field propagation. Stronger tests compared exact full enumeration, a shared-preconditioner residual certificate and the best hindsight scalar query order. Single- and multiple-load policies reused the same factorization for all load columns.
+
+Every saved checkpoint was independently evaluated over the entire fine catalogue using scikit-fem quadrature, independent traction integration and independent element numbering. These scores were hidden from the judges. Sixteen problems additionally used a sparse factorization audit and twelve independent development problems used central differences of the external tail risk. Identical scalar work returned by separate implementations need not imply identical certification cost.
+
+\paragraph{Time and uncertainty.}
+One allocated CPU worker ran a single numerical thread. All online policies had an optimized, banded SPD solver; enumeration differentiated only winners. The main endpoint caps first qualified time at 300 ms for every unsuccessful problem. Costs include proposal computation, local learning, case setup and verification. Problem-invariant mesh calibration is reported separately, including its amortization. Main timing assembles actually measured candidate and judge prefixes for common proposed trajectories. A separate 32-case run measures the stopped loop directly, including geometric checks and allocation. Five thousand paired bootstrap resamples preserve the eight problem strata. Load-transfer intervals use 32 groups as statistical units. The small absolute differences among strong physical baselines are machine- and order-dependent.
+
+\section{Results}
+\begin{table}[t]
+\centering\small
+\caption{Mean failure-capped time and actually required fine factors. All methods retain failures. The 96 fine-factor budget also allows 512 coarse factors. Each row has 128 distinct problems.}
+\begin{tabular}{llrrrr}\toprule
+Proposer & Fine judge & Capped ms & Fine factors & Hits at 300 ms & Hits at 96 factors\\\midrule
+Galerkin & Ordered direct &199.5&50.23&102&100\\
+ & Scalar modulus ratios &210.7&42.87&99&102\\
+ & One field + history &137.3&5.65&102&102\\
+ & Every-field feedback &135.5&4.47&102&102\\
+Online ridge & Ordered direct &205.7&55.05&115&113\\
+ & Every-field feedback &130.4&4.62&115&115\\
+Working set & Ordered direct &210.5&54.16&108&105\\
+ & Every-field feedback &140.0&5.21&108&108\\\bottomrule
+\end{tabular}
+\end{table}
+Every one of the 9,595 geometrically eligible judge calls agreed with the independent full fine decision. The audits also covered geometrically rejected designs. The maximum normalized violation of a scalar interval against independent truth was $2.9\,10^{-11}$. Galerkin judges used the same mean 69.28 coarse factors on the stopped path. Versus direct qualification, failure-capped time fell by 32.1\% [28.1,36.3] for Galerkin, 36.6\% [33.5,39.8] for ridge and 33.5\% [30.0,37.1] for working sets. Ridge proposals had the most successes. Of 26 Galerkin failures, ten never met the risk limit and sixteen had no connected, volume-feasible checkpoint at an acceptable risk. Unrestricted Galerkin hits ranged from 10/16 to 15/16 across strata.
+
+A single fresh field accounted for most of the gain. Propagating every further observation reduced mean Galerkin judge time by 14.8\% [8.4,20.5] relative to that strong control and reduced end-to-end capped time by 1.3\% [0.7,2.0]. At eight fine factors, feedback qualified 95 problems versus 81 for that control. At 120 ms, 84 qualified with feedback versus four with ordered direct. At 300 ms both field and direct methods qualified 102.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{../reports/outcomes.pdf}
+\caption{Verified Galerkin designs under two budget units, and exact tail-gradient costs over 16 matched updates. Time curves for the one-field and every-field controls nearly overlap.}
+\end{figure}
+
+The frozen schedule first considered the fifth update. A post hoc stronger control checked the untouched uniform input for every method before using the original sequence. This recovered eleven already adequate designs. In full stopped replays on all 128 tickets, each judge then qualified 113 problems. Capped means were 184.7 ms for direct and 113.9 ms for field feedback, a saving of 38.3\% [34.4,42.3]. The registered outcome above retains the original schedule.
+
+\paragraph{Actual stopped replay.}
+On 32 prespecified problems all four judges returned the same 25 successful designs. With mesh setup amortized the uncapped times averaged 96.3 ms with feedback, 98.7 ms with one fresh field, 101.4 ms with shared-preconditioner residual bounds, and 165.7 ms with ordered direct. The preconditioner needed 3.72 full factors and 15.88 triangular-solve pairs counted by right-hand side. Feedback saved 5.0\% [3.4,6.9] of time versus that alternative. These comparisons include the full proposal path through acceptance or exhaustion.
+
+\paragraph{Exact tail and gradient.}
+With ordinary filtered optimality-criteria updates, enumeration used 768 factors per 16-update path. Frozen nominal screening used 99.00, a history frozen within each step used 124.73, and every-field feedback used 59.46. Mean time was 200.7, 72.7, 87.8 and 52.3 ms, respectively. Feedback reproduced the enumerated active set at all 2,048 updates and produced identical design arrays. The gain over the stronger nominal control was 39.9\% [38.3,41.5] of factors, 40.0\% by paired median, and 28.1\% [26.4,29.6] of elapsed time. Independent directional gradient errors were at most $3.8\,10^{-7}$ after normalization.
+
+\paragraph{New loads and certificate size.}
+Across 32 new panels and eight goals per panel we altered the load, density and tail size ($k=1,4,8$, $N=96$). We prescribed positive or negative margins of 1\% or 5\% from independently audited truth. These are margin-controlled decision experiments, not time-to-design trials. The port operator needed 1.89 factors and 7.58 right-hand sides per goal including preparation, versus 3.74 factors and 6.12 right-hand sides for fresh scalar feedback. In 107/256 goals no query was needed after consulting the available bank. A stronger control prepared the same nominal port operator once and only discarded later feedback between goals. Against it, retaining all port fields saved 33.9\% [29.2,38.6] of factors but increased right-hand sides by 48.1\%. Mean time was indistinguishable (1.645 versus 1.634 ms). We therefore claim a transferable certificate and a reduction in factorizations, without a uniform time gain across goals. For 95/256 scalar-feedback decisions, observation propagation used fewer post-initialization queries than a hindsight-optimal independent-point scheduler starting with the identical public box. All observed widest-contender query pairs respected the predicted separation.
+
+\paragraph{Scale and limits.}
+On eight new designs at $48\times24$ cells, feedback used 2.31, 2.44 and 2.56 fine factors for catalogue sizes 48, 192 and 768 under balanced $\pm2\%$ margins. Direct ordering used 30.31, 146.69 and 540.31. At $N=768$ the mean times were 9 and 808 ms. At $96\times48$ cells and $N=192$, feedback used 2.62 factors in 28 ms, compared to 146.19 in 1.20 s for direct and 3.12 in 33 ms for one fresh field. These times are for the qualification step. In separate exact-gradient tests, increasing log-modulus amplitude from 0.25 to 2.0 raised the mean number of solves for the worst member from 2.38 to 5.25. With $k=N=48$ exact gradients used 49 cold solves including nominal initialization. An explicit duplicate-scenario test flagged ambiguous membership.
+
+\paragraph{From-scratch cost.}
+The confirmatory benchmark consumed 545.25 CPU seconds, 328,601 coarse and 237,521 fine factors including references, counterfactuals and external audits. Peak RSS was 114.7 MiB. Preparing constants for both supported fine meshes cost 0.273 s. The uncapped marginal saving was 0.0683 s per Galerkin ticket, giving roughly four tasks to repay preparation at the measured mix. Recomputing the constant every ticket gave mean capped time 226.8 ms against 199.5 ms direct. In eight fresh-interpreter launches per policy, average process time was 383 ms with a prepared table, 464 ms direct and 523 ms rebuilding. Requiring a further exhaustive final audit gave mean capped times of 194.4 and 256.3 ms for feedback and direct respectively. The comparator used to set target difficulty cost 107.1 s over 128 problems. A deployment with a specified engineering requirement does not require that benchmark construction. Field inference has no offline training cost. A clean numerical rebuild of all eight development and selection stages took 152.85 s and counted 73,977 factorizations with 93,529 load right-hand sides. Charging that research selection cost as well as mesh compilation gives approximately 2,243 deployments to break even at the observed marginal saving. This sensitivity excludes staff time and the confirmatory benchmark.
+
+\section{Scope of the evidence}
+The experiments address the disclosed finite catalogue of positive modulus maps for graded linear elasticity. They neither validate a population-level probability of failure nor imply transfer to arbitrary supports, other physical systems, or binary manufacturing. After thresholding at density 0.5, 206 of 384 final designs retained a connection from each patch, and none met the original risk, volume and connectivity criteria simultaneously. Refining further to $72\times36$ on twelve endpoints raised median risk by 2.2\% and changed one objective pass/fail label. The reported qualification is mesh-specific. The independent fine solves test double-precision numerics; the software is not a formally verified interval-arithmetic solver.
+
+One field often resolves a loose requirement. Additional feedback earns more when exact tail members are needed. The geometric bound explains how the information from a paid solve spreads, while the measured controls identify cases where paying for more physics does not shorten deployment.
+
+\appendix
+\section{Implementation and reproducibility}
+\paragraph{Optimal static point certificate.} For an accepting instance, $\R_k(h)\le\tau$ iff some $t$ satisfies $\sum_j(h_j-t)_+\le k(\tau-t)$. Enumerate the original uppers and true values as pivots. For each pivot sort the reductions in positive parts obtained by revealing individual coordinates, choose the fewest covering the deficit and minimize over pivots. For rejection, a cardinality dynamic program chooses $k$ slots, tracking the maximum sum for every possible count of upgrades from lower endpoint to true value. The first count exceeding $k\tau$ is sufficient and necessary. Exhaustive subset enumeration checked 150 random small examples. Two-cluster constructions with $N=8,32,128,512$ reproduce the observation-model separation.
+
+\paragraph{Floating-point bounds.} For a dual trial with free residual $r=F-B^\top q$, correction in the complementary norm costs at most $\|r\|_F/\sqrt{\min_e a_e\,\lambda_*}$, where $\lambda_*$ lower bounds the minimum eigenvalue of the unit-material stiffness. The implemented upper squares the sum of that term and $\sqrt{U}$ and includes outward numerical margins. A shifted banded Cholesky, reconstruction error norm and rounding allowance supply $\lambda_*$. A scaled displacement is admissible directly. The maximum normalized force-plus-reaction imbalance in the independent derivative check was $7.7\,10^{-12}$. The implementation flags unresolved near-equality; the real-arithmetic theorem has no floating-point preconditions.
+
+\paragraph{Proposal update.} For filtered SIMP, concavity of $y/(\varepsilon y+1-\varepsilon)$ for $y=\rho^{-3}$ and Jensen's inequality on $Hx$ yield a tangent separable upper $b_s+\sum_i A_{si}/x_i^3$. A convex combination of these has a volume-constrained minimizer from clipping a scaled fourth root. Ten dual Frank--Wolfe steps with scalar line search select a feasible update and retain the old design if necessary. Full-catalogue field majorization descended in development but was often slower or produced a worse endpoint than inexpensive working sets. The main design comparison therefore uses matched cheap proposals. An earlier development attempt to generate new topologies directly from historical equilibrium paths also failed its standalone time-to-target test.
+
+All seeds, reference and checkpoint designs, independent scenario scores, resource registrations and raw times accompany the manuscript. The frozen protocol and implementation are at Git \texttt{7486bb7}. Entry points \texttt{holdout.py}, \texttt{analyze.py}, and \texttt{replay.py} run the frozen experiment, compute the paired statistics and repeat actual stopped deployments, respectively. Detailed proofs, source fingerprints, further experiments and a CLI for user-supplied targets are included in the archive.
+
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{peeters} D. Peeters, Z. Hong, and M. Abdalla. A compliance approximation method applied to variable stiffness composite optimisation. \emph{Structural and Multidisciplinary Optimization}, 2018. \href{https://doi.org/10.1007/s00158-018-2007-2}{Publisher}.
+\bibitem{hoang} K. C. Hoang, P. Kerfriden, and S. P. A. Bordas. A fast, certified and tuning-free two-field reduced basis method for the metamodelling of affinely-parametrised elasticity problems. \emph{CMAME}, 2016. \href{https://doi.org/10.1016/j.cma.2015.08.016}{Publisher}.
+\bibitem{kerfriden} P. Kerfriden, J. J. R\'odenas Garc\'ia, and S. P. A. Bordas. Certification of projection-based reduced order modelling in computational homogenisation by the constitutive relation error. \href{https://arxiv.org/abs/1301.6330}{arXiv:1301.6330}.
+\bibitem{zou} Z. Zou, D. P. Kouri, and W. Aquino. A locally adapted reduced-basis method for solving risk-averse PDE-constrained optimization problems. \emph{SIAM/ASA JUQ}, 2022. \href{https://doi.org/10.1137/21M1411342}{Publisher}.
+\bibitem{adaptive} S. Pieraccini and T. Vanzan. An adaptive importance sampling algorithm for risk-averse optimization. \emph{JCP}, 547, 114548, 2026. \href{https://arxiv.org/abs/2502.10084}{Preprint}.
+\bibitem{stolpe} M. Stolpe. Fail-safe truss topology optimization. \emph{Structural and Multidisciplinary Optimization}, 2019. \href{https://backend.orbit.dtu.dk/ws/files/190437058/Stolpe2019_Article_Fail_safeTrussTopologyOptimiza.pdf}{Author manuscript}.
+\bibitem{aso} Q. P. Nguyen, S. Gupta, S. Venkatesh, B. K. H. Low, and P. Jaillet. Active set ordering. \emph{NeurIPS}, 2024. \href{https://web.mit.edu/jaillet/www/general/neurips24a.pdf}{Author manuscript}.
+\bibitem{cas} Y. Sui and Y. Tang. Certify the decision, not every score: Exact top-$k$ selection from few evaluations. \href{https://arxiv.org/abs/2610.14996}{arXiv:2610.14996}, 2026.
+\bibitem{oat} A. H. Nobari, L. Regenwetter, C. Picard, L. Han, and F. Ahmed. Optimize any topology: A foundation model for shape- and resolution-free structural topology optimization. \emph{NeurIPS}, 2025. \href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/e18bc16dc2a8819e391bdfc467459295-Abstract-Conference.html}{Proceedings}.
+\end{thebibliography}
+\end{document}
