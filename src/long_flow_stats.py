@@ -28,7 +28,13 @@ def statistics():
     sub=data.assign(period=pd.cut(data.step,[-1,11,47,95],labels=["1-12","13-48","49-96"]))
     pieces=sub.groupby(["re","start","actor","arm","period"],observed=True)[cols].mean().reset_index()
     total=sub.groupby(["re","start","actor","arm"])[cols].mean().reset_index().assign(period="1-96")
-    pd.concat([pieces,total],ignore_index=True).to_csv(OUT/"long_flow_starts.csv",index=False)
+    full=pd.concat([pieces,total],ignore_index=True)
+    full.to_csv(OUT/"long_flow_starts.csv",index=False)
+    means=full.groupby(["re","actor","arm","period"])[cols].mean()
+    means["dissipation_cost"]=5*means.dissipation
+    means["action_cost"]=2*means.penalty
+    np.testing.assert_allclose(means.cost,means.dissipation_cost+means.action_cost,rtol=1e-6)
+    means.to_csv(OUT/"long_flow_component_means.csv")
     c=total.assign(pair=total.start//2).groupby(["pair","re","actor","arm"]).cost.mean().unstack(["actor","arm"])
     c.mean(axis=0).to_csv(OUT/"long_flow_means.csv")
     def endpoints(z):
