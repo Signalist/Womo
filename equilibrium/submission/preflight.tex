@@ -1,0 +1,21 @@
+\subsection{Choosing a record before the first solve}
+For an unseen ticket let $m_{se}>0$ be the public material multiplier at element $e$ in catalogue member $s$. Include the nominal all-ones row. A future design can multiply each four-element design tile by an independently chosen positive factor. We seek a reusable record whose variational endpoints stay within a user-specified factor $1+\epsilon$ of those from a singleton record, whatever the unknown source energy distribution. Define
+\begin{equation}
+ d(e,f)=\max_s \log(m_{se}/m_{sf})-\min_s \log(m_{se}/m_{sf}).
+ \label{eq:diam}
+\end{equation}
+This is the Hilbert projective distance on positive material columns \citep{nielsen}. Its role here is to quantify the exact loss from pooling energies.
+
+\begin{theorem}[Prospective minimum regional record]\label{thm:presolve}
+For blocks contained in design tiles, the supremum over permitted source and target materials and energy allocations of either $L_{\rm full}/L_{\mathcal G}$ or $U_{\mathcal G}/U_{\rm full}$ equals $\exp(\max_{g}\max_{e,f\in g}d(e,f))$. A minimum-size regional record with factor at most $1+\epsilon$ has as many blocks as the sum of the tile conflict graphs' chromatic numbers. Connect $e,f$ in the same tile when $d(e,f)>\log(1+\epsilon)$.
+\end{theorem}
+\begin{proof}
+For fixed ratios $r$, each endpoint quotient is bounded by the largest within-block $\max r/\min r$. Concentrating energy at the minimum attains the primal quotient, and concentrating at the maximum attains the dual quotient. Limits suffice for strictly positive energies. Within a tile, source and target density factors cancel in $r_e/r_f$. Maximizing its logarithm over both catalogue indices gives (\ref{eq:diam}). An admissible block is therefore exactly an independent set. An unrestricted relative change between distinct tiles precludes a uniform finite guarantee for a block spanning them.
+\end{proof}
+For each four-cell tile, we look up the smallest compatible one of 15 partitions from its six conflict bits. Computing all pair distances costs $O(NE)$ for $E$ elements. For a budget of $B$ values, binary search over the observed distances finds the smallest feasible diameter. This optimality concerns regional sums under the declared design model. Restricted physical density ranges or a known assembly can admit additional reductions. Floating comparisons include an upward guard for distinct material columns. On a shared transcript, the regional decision also holds if the full upper-tail bound is at most $\tau/(1+\epsilon)$ or the full lower-tail bound exceeds $(1+\epsilon)\tau$, in exact arithmetic. The bound does not determine the number of subsequent adaptive queries.
+
+If the design and its target catalogue are fixed, the provider can send two contractions per target, the primal denominator and the dual sum from (\ref{eq:field}). The client recovers every singleton endpoint exactly. These $2N$ numbers require the provider to evaluate the contractions and do not cover unannounced design changes. For a time objective, compare the shortest lossless available record with the full record. Let $M$ be its length, $S$ its extra setup bytes, $v$ the throughput in bytes/s, $q$ a lower bound on releases, $T$ the measured planning time, and $h$ the service's assumed additional CPU seconds per release. Request it if
+\[
+ q\{8(E-M)/v-h\}>T+S/v .
+\]
+The unmetered path returns full directly. We use $q=1$ and $h=0.5$ ms. Actual end-to-end timings test this cost model.

@@ -1,0 +1,1522 @@
+{
+  "fidelity": {
+    "original": {
+      "n": 32,
+      "curve": {
+        "0.0": 288.0,
+        "0.05": 288.0,
+        "0.1": 288.0,
+        "0.25": 275.375,
+        "0.5": 190.53125
+      },
+      "both_feasible": 0,
+      "cap_strict": 32,
+      "methods": {
+        "full": {
+          "values": 288.0,
+          "bytes": 6701.0,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 2.875
+        },
+        "pair": {
+          "values": 144.0,
+          "bytes": 5225.0,
+          "distortion": 0.8923415037968823,
+          "nominal_inflation": 0.061812541778603396,
+          "factors": 4.375
+        },
+        "cap": {
+          "values": 144.0,
+          "bytes": 5335.25,
+          "distortion": 0.7344083635692361,
+          "nominal_inflation": 0.06409196786053414,
+          "factors": 4.46875
+        },
+        "tolerance": {
+          "values": 288.0,
+          "bytes": 6701.0,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 2.875
+        },
+        "fixed_exact": {
+          "values": 96.0,
+          "bytes": 2285.0,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 2.875
+        }
+      }
+    },
+    "mild": {
+      "n": 32,
+      "curve": {
+        "0.0": 288.0,
+        "0.05": 240.28125,
+        "0.1": 132.375,
+        "0.25": 72.0,
+        "0.5": 72.0
+      },
+      "both_feasible": 32,
+      "cap_strict": 32,
+      "methods": {
+        "full": {
+          "values": 288.0,
+          "bytes": 2336.0,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 1.0
+        },
+        "pair": {
+          "values": 144.0,
+          "bytes": 1439.75,
+          "distortion": 0.10152327191822605,
+          "nominal_inflation": 0.008944118055787424,
+          "factors": 1.15625
+        },
+        "cap": {
+          "values": 144.0,
+          "bytes": 1476.5,
+          "distortion": 0.08723572775798205,
+          "nominal_inflation": 0.009434132514587606,
+          "factors": 1.1875
+        },
+        "tolerance": {
+          "values": 132.375,
+          "bytes": 1423.0,
+          "distortion": 0.09920536760612689,
+          "nominal_inflation": 0.010823741965619936,
+          "factors": 1.25
+        },
+        "fixed_exact": {
+          "values": 96.0,
+          "bytes": 800.0,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 1.0
+        }
+      }
+    },
+    "zoned": {
+      "n": 32,
+      "curve": {
+        "0.0": 72.0,
+        "0.05": 72.0,
+        "0.1": 72.0,
+        "0.25": 72.0,
+        "0.5": 72.0
+      },
+      "both_feasible": 32,
+      "cap_strict": 0,
+      "methods": {
+        "full": {
+          "values": 288.0,
+          "bytes": 6555.5,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 2.8125
+        },
+        "pair": {
+          "values": 144.0,
+          "bytes": 3387.5,
+          "distortion": 0.0,
+          "nominal_inflation": 1.1657341758564144e-15,
+          "factors": 2.8125
+        },
+        "cap": {
+          "values": 72.0,
+          "bytes": 1767.5,
+          "distortion": 0.0,
+          "nominal_inflation": 9.71445146547012e-16,
+          "factors": 2.8125
+        },
+        "tolerance": {
+          "values": 72.0,
+          "bytes": 1767.5,
+          "distortion": 0.0,
+          "nominal_inflation": 9.71445146547012e-16,
+          "factors": 2.8125
+        },
+        "fixed_exact": {
+          "values": 72.0,
+          "bytes": 1767.5,
+          "distortion": 0.0,
+          "nominal_inflation": 9.71445146547012e-16,
+          "factors": 2.8125
+        }
+      }
+    },
+    "mixed": {
+      "n": 32,
+      "curve": {
+        "0.0": 180.0,
+        "0.05": 180.0,
+        "0.1": 180.0,
+        "0.25": 173.6875,
+        "0.5": 132.65625
+      },
+      "both_feasible": 0,
+      "cap_strict": 32,
+      "methods": {
+        "full": {
+          "values": 288.0,
+          "bytes": 6264.5,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 2.6875
+        },
+        "pair": {
+          "values": 144.0,
+          "bytes": 3865.25,
+          "distortion": 0.8735264368020135,
+          "nominal_inflation": 0.03215177737019091,
+          "factors": 3.21875
+        },
+        "cap": {
+          "values": 144.0,
+          "bytes": 3534.5,
+          "distortion": 0.4425974886397271,
+          "nominal_inflation": 0.014474638533850975,
+          "factors": 2.9375
+        },
+        "tolerance": {
+          "values": 180.0,
+          "bytes": 4014.5,
+          "distortion": 0.0,
+          "nominal_inflation": 1.2906342661267445e-15,
+          "factors": 2.6875
+        },
+        "fixed_exact": {
+          "values": 96.0,
+          "bytes": 2136.5,
+          "distortion": 0.0,
+          "nominal_inflation": 0.0,
+          "factors": 2.6875
+        }
+      }
+    },
+    "paired_half_cap_absolute_reduction": [
+      0.15078740813754413,
+      0.14193314564016593,
+      0.15990105781849615
+    ]
+  },
+  "fixed": {
+    "native": {
+      "full": {
+        "uncapped_ms": 1.1636633425951004,
+        "planning_ms": 0.0019728904590010643,
+        "bytes": 5391.5,
+        "fine": 2.3125,
+        "formats": {
+          "full": 32
+        }
+      },
+      "lossless": {
+        "uncapped_ms": 1.8653272418305278,
+        "planning_ms": 0.5761084612458944,
+        "bytes": 1719.5,
+        "fine": 2.3125,
+        "formats": {
+          "project": 24,
+          "region": 8
+        }
+      },
+      "time": {
+        "uncapped_ms": 1.1723865754902363,
+        "planning_ms": 0.007058959454298019,
+        "bytes": 5391.5,
+        "fine": 2.3125,
+        "formats": {
+          "full": 32
+        }
+      },
+      "time_gain_vs_full": [
+        -0.0074963544659591985,
+        -0.03253788640483611,
+        0.017023875238920197
+      ],
+      "time_gain_vs_lossless": [
+        0.3714847726451892,
+        0.33050471933960884,
+        0.4158119199751116
+      ],
+      "uncapped_gain_vs_full": [
+        -0.0074963544659591985,
+        -0.03253788640483611,
+        0.017023875238920197
+      ],
+      "oracle_regret_ms": [
+        0.00872323289513588,
+        -0.019504010560922325,
+        0.037045127828605445
+      ],
+      "sensitivity_compressed_estimate": {
+        "0.0": 0,
+        "0.5": 0,
+        "2.0": 0
+      },
+      "by_regime": {
+        "original": {
+          "full": {
+            "uncapped_ms": 1.4613792300224304,
+            "planning_ms": 0.0019427388906478882,
+            "bytes": 7283.0,
+            "fine": 3.125,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 2.1149078384041786,
+            "planning_ms": 0.5323863588273525,
+            "bytes": 2483.0,
+            "fine": 3.125,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 1.4305184595286846,
+            "planning_ms": 0.00694766640663147,
+            "bytes": 7283.0,
+            "fine": 3.125,
+            "formats": {
+              "full": 8
+            }
+          },
+          "time_gain_vs_full": [
+            0.021117564735932404,
+            -0.027637642761620507,
+            0.059595919214793125
+          ],
+          "time_gain_vs_lossless": [
+            0.32360245985560565,
+            0.26271706707426756,
+            0.40344845367469806
+          ],
+          "uncapped_gain_vs_full": [
+            0.021117564735932404,
+            -0.027637642761620507,
+            0.059595919214793125
+          ],
+          "oracle_regret_ms": [
+            -0.030860770493745804,
+            -0.09465869516134262,
+            0.03293715417385101
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "mild": {
+          "full": {
+            "uncapped_ms": 0.622122548520565,
+            "planning_ms": 0.001952052116394043,
+            "bytes": 2336.0,
+            "fine": 1.0,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 1.2547033838927746,
+            "planning_ms": 0.5823872052133083,
+            "bytes": 800.0,
+            "fine": 1.0,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 0.6343936547636986,
+            "planning_ms": 0.007092952728271484,
+            "bytes": 2336.0,
+            "fine": 1.0,
+            "formats": {
+              "full": 8
+            }
+          },
+          "time_gain_vs_full": [
+            -0.019724580426018656,
+            -0.06642799736976701,
+            0.023830154775890122
+          ],
+          "time_gain_vs_lossless": [
+            0.49438754776012217,
+            0.4829110475566226,
+            0.5064844396214818
+          ],
+          "uncapped_gain_vs_full": [
+            -0.019724580426018656,
+            -0.06642799736976701,
+            0.023830154775890122
+          ],
+          "oracle_regret_ms": [
+            0.012271106243133545,
+            -0.015982426702976227,
+            0.04052463918924332
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "zoned": {
+          "full": {
+            "uncapped_ms": 1.391163095831871,
+            "planning_ms": 0.0019650906324386597,
+            "bytes": 6701.0,
+            "fine": 2.875,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 2.073515672236681,
+            "planning_ms": 0.5406173877418041,
+            "bytes": 1805.0,
+            "fine": 2.875,
+            "formats": {
+              "region": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 1.3959198258817196,
+            "planning_ms": 0.006793532520532608,
+            "bytes": 6701.0,
+            "fine": 2.875,
+            "formats": {
+              "full": 8
+            }
+          },
+          "time_gain_vs_full": [
+            -0.0034192468619247407,
+            -0.042409162978629844,
+            0.026593976661641316
+          ],
+          "time_gain_vs_lossless": [
+            0.32678597776116414,
+            0.28122627659048904,
+            0.3893228595431051
+          ],
+          "uncapped_gain_vs_full": [
+            -0.0034192468619247407,
+            -0.042409162978629844,
+            0.026593976661641316
+          ],
+          "oracle_regret_ms": [
+            0.0047567300498485565,
+            -0.041727907955646515,
+            0.05304906517267227
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "mixed": {
+          "full": {
+            "uncapped_ms": 1.1799884960055351,
+            "planning_ms": 0.0020316801965236664,
+            "bytes": 5246.0,
+            "fine": 2.25,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 2.018182072788477,
+            "planning_ms": 0.6490428932011127,
+            "bytes": 1790.0,
+            "fine": 2.25,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 1.2287143617868423,
+            "planning_ms": 0.0074016861617565155,
+            "bytes": 5246.0,
+            "fine": 2.25,
+            "formats": {
+              "full": 8
+            }
+          },
+          "time_gain_vs_full": [
+            -0.04129350917085439,
+            -0.08413977688918517,
+            0.034409884243070454
+          ],
+          "time_gain_vs_lossless": [
+            0.3911776452908655,
+            0.2859444231075473,
+            0.4963709822264152
+          ],
+          "uncapped_gain_vs_full": [
+            -0.04129350917085439,
+            -0.08413977688918517,
+            0.034409884243070454
+          ],
+          "oracle_regret_ms": [
+            0.04872586578130722,
+            -0.02934969961643219,
+            0.12102816253900528
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        }
+      }
+    },
+    "paced": {
+      "full": {
+        "uncapped_ms": 11.637548566795886,
+        "planning_ms": 0.0018597347661852837,
+        "bytes": 5391.5,
+        "fine": 2.3125,
+        "formats": {
+          "full": 32
+        }
+      },
+      "lossless": {
+        "uncapped_ms": 5.278608412481844,
+        "planning_ms": 0.564918271265924,
+        "bytes": 1719.5,
+        "fine": 2.3125,
+        "formats": {
+          "project": 24,
+          "region": 8
+        }
+      },
+      "time": {
+        "uncapped_ms": 5.289676715619862,
+        "planning_ms": 0.5678089801222086,
+        "bytes": 1719.5,
+        "fine": 2.3125,
+        "formats": {
+          "project": 24,
+          "region": 8
+        }
+      },
+      "time_gain_vs_full": [
+        0.5454646925631481,
+        0.5293033814363941,
+        0.5572441613854351
+      ],
+      "time_gain_vs_lossless": [
+        -0.0020968221684800614,
+        -0.005614918802821939,
+        0.0017157812865338986
+      ],
+      "uncapped_gain_vs_full": [
+        0.5454646925631481,
+        0.5293033814363941,
+        0.5572441613854351
+      ],
+      "oracle_regret_ms": [
+        0.011068303138017654,
+        -0.008453047485090792,
+        0.030678531038574864
+      ],
+      "sensitivity_compressed_estimate": {
+        "0.0": 32,
+        "0.5": 32,
+        "2.0": 32
+      },
+      "by_regime": {
+        "original": {
+          "full": {
+            "uncapped_ms": 15.54506178945303,
+            "planning_ms": 0.00186823308467865,
+            "bytes": 7283.0,
+            "fine": 3.125,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 7.086039520800114,
+            "planning_ms": 0.5671549588441849,
+            "bytes": 2483.0,
+            "fine": 3.125,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 7.074742577970028,
+            "planning_ms": 0.5605081096291542,
+            "bytes": 2483.0,
+            "fine": 3.125,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time_gain_vs_full": [
+            0.5448881018427293,
+            0.5285659771790105,
+            0.554284680417269
+          ],
+          "time_gain_vs_lossless": [
+            0.0015942534326720548,
+            -0.002395507008317699,
+            0.00741880929376959
+          ],
+          "uncapped_gain_vs_full": [
+            0.5448881018427293,
+            0.5285659771790105,
+            0.554284680417269
+          ],
+          "oracle_regret_ms": [
+            -0.011296942830085754,
+            -0.04147365689277649,
+            0.02176174893975258
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 8,
+            "0.5": 8,
+            "2.0": 8
+          }
+        },
+        "mild": {
+          "full": {
+            "uncapped_ms": 5.181984975934029,
+            "planning_ms": 0.0017499551177024841,
+            "bytes": 2336.0,
+            "fine": 1.0,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 2.8453501872718334,
+            "planning_ms": 0.5699112080037594,
+            "bytes": 800.0,
+            "fine": 1.0,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 2.8694760985672474,
+            "planning_ms": 0.5835867486894131,
+            "bytes": 800.0,
+            "fine": 1.0,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time_gain_vs_full": [
+            0.44625927865604476,
+            0.44017177362020976,
+            0.4524307721197245
+          ],
+          "time_gain_vs_lossless": [
+            -0.008479065741481273,
+            -0.020151582118003386,
+            0.0029136872429533778
+          ],
+          "uncapped_gain_vs_full": [
+            0.44625927865604476,
+            0.44017177362020976,
+            0.4524307721197245
+          ],
+          "oracle_regret_ms": [
+            0.02412591129541397,
+            -0.008500181138515472,
+            0.05590217188000679
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 8,
+            "0.5": 8,
+            "2.0": 8
+          }
+        },
+        "zoned": {
+          "full": {
+            "uncapped_ms": 14.42695502191782,
+            "planning_ms": 0.0019338913261890411,
+            "bytes": 6701.0,
+            "fine": 2.875,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 5.762042477726936,
+            "planning_ms": 0.5615418776869774,
+            "bytes": 1805.0,
+            "fine": 2.875,
+            "formats": {
+              "region": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 5.7219709269702435,
+            "planning_ms": 0.5470081232488155,
+            "bytes": 1805.0,
+            "fine": 2.875,
+            "formats": {
+              "region": 8
+            }
+          },
+          "time_gain_vs_full": [
+            0.6033833252909384,
+            0.5746824191219293,
+            0.6194922899794671
+          ],
+          "time_gain_vs_lossless": [
+            0.006954400442479969,
+            -0.0006116599659387045,
+            0.017122837966071502
+          ],
+          "uncapped_gain_vs_full": [
+            0.6033833252909384,
+            0.5746824191219293,
+            0.6194922899794671
+          ],
+          "oracle_regret_ms": [
+            -0.040071550756692886,
+            -0.08401228114962578,
+            0.0038691796362400055
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 8,
+            "0.5": 8,
+            "2.0": 8
+          }
+        },
+        "mixed": {
+          "full": {
+            "uncapped_ms": 11.396192479878664,
+            "planning_ms": 0.0018868595361709595,
+            "bytes": 5246.0,
+            "fine": 2.25,
+            "formats": {
+              "full": 8
+            }
+          },
+          "lossless": {
+            "uncapped_ms": 5.421001464128494,
+            "planning_ms": 0.5610650405287743,
+            "bytes": 1790.0,
+            "fine": 2.25,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time": {
+            "uncapped_ms": 5.4925172589719296,
+            "planning_ms": 0.5801329389214516,
+            "bytes": 1790.0,
+            "fine": 2.25,
+            "formats": {
+              "project": 8
+            }
+          },
+          "time_gain_vs_full": [
+            0.5180392689339335,
+            0.4873825694496877,
+            0.5330100787622809
+          ],
+          "time_gain_vs_lossless": [
+            -0.013192358518377967,
+            -0.022830052141139756,
+            -0.006219979495476258
+          ],
+          "uncapped_gain_vs_full": [
+            0.5180392689339335,
+            0.4873825694496877,
+            0.5330100787622809
+          ],
+          "oracle_regret_ms": [
+            0.07151579484343529,
+            0.03030523657798767,
+            0.1127263531088829
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 8,
+            "0.5": 8,
+            "2.0": 8
+          }
+        }
+      }
+    }
+  },
+  "stopped": {
+    "native": {
+      "full": {
+        "uncapped_ms": 82.67110091401264,
+        "planning_ms": 0.003618421033024788,
+        "bytes": 38989.25,
+        "fine": 4.21875,
+        "formats": {
+          "full": 64
+        },
+        "capped_ms": 94.01935532223433,
+        "hits_300": 60,
+        "hits_8": 59,
+        "accepted": 60
+      },
+      "lossless": {
+        "uncapped_ms": 84.77413828950375,
+        "planning_ms": 1.3486032257787883,
+        "bytes": 27253.25,
+        "fine": 4.21875,
+        "formats": {
+          "full": 32,
+          "region": 32
+        },
+        "capped_ms": 96.07357137138024,
+        "hits_300": 60,
+        "hits_8": 59,
+        "accepted": 60
+      },
+      "time": {
+        "uncapped_ms": 82.90979784214869,
+        "planning_ms": 0.011956901289522648,
+        "bytes": 38989.25,
+        "fine": 4.21875,
+        "formats": {
+          "full": 64
+        },
+        "capped_ms": 94.2522763623856,
+        "hits_300": 60,
+        "hits_8": 59,
+        "accepted": 60
+      },
+      "time_gain_vs_full": [
+        -0.002477373295668439,
+        -0.007556839022410688,
+        0.0023864822874809853
+      ],
+      "time_gain_vs_lossless": [
+        0.018957294737740882,
+        0.01293971785799607,
+        0.025669897098597263
+      ],
+      "uncapped_gain_vs_full": [
+        -0.002887307964899666,
+        -0.0085018531873295,
+        0.002702544423105578
+      ],
+      "oracle_regret_ms": [
+        0.4174686037003994,
+        0.030007245368324224,
+        0.8156511044944637
+      ],
+      "sensitivity_compressed_estimate": {
+        "0.0": 0,
+        "0.5": 0,
+        "2.0": 0
+      },
+      "by_regime": {
+        "original": {
+          "full": {
+            "uncapped_ms": 84.47684068232775,
+            "planning_ms": 0.0038587022572755814,
+            "bytes": 39278.0,
+            "fine": 4.25,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 92.66303987242281,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 15
+          },
+          "lossless": {
+            "uncapped_ms": 85.22857911884785,
+            "planning_ms": 1.3436428271234035,
+            "bytes": 39278.0,
+            "fine": 4.25,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 94.22137490473688,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 15
+          },
+          "time": {
+            "uncapped_ms": 84.42011242732406,
+            "planning_ms": 0.012464821338653564,
+            "bytes": 39278.0,
+            "fine": 4.25,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 92.64703439548612,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 15
+          },
+          "time_gain_vs_full": [
+            0.00017272773436671773,
+            -0.008851932537496726,
+            0.010237916433412427
+          ],
+          "time_gain_vs_lossless": [
+            0.016708952834136648,
+            0.008452560404670049,
+            0.026031537362961304
+          ],
+          "uncapped_gain_vs_full": [
+            0.0006715243437785956,
+            -0.00914055933213665,
+            0.011691677286438239
+          ],
+          "oracle_regret_ms": [
+            0.24330941960215569,
+            -0.36599033628590405,
+            0.819237128598615
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "mild": {
+          "full": {
+            "uncapped_ms": 83.9534685947001,
+            "planning_ms": 0.004216795787215233,
+            "bytes": 32348.0,
+            "fine": 3.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 83.9534685947001,
+            "hits_300": 16,
+            "hits_8": 16,
+            "accepted": 16
+          },
+          "lossless": {
+            "uncapped_ms": 86.54660824686289,
+            "planning_ms": 1.3198861852288246,
+            "bytes": 32348.0,
+            "fine": 3.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 86.54660824686289,
+            "hits_300": 16,
+            "hits_8": 16,
+            "accepted": 16
+          },
+          "time": {
+            "uncapped_ms": 84.47541482746601,
+            "planning_ms": 0.013788463547825813,
+            "bytes": 32348.0,
+            "fine": 3.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 84.47541482746601,
+            "hits_300": 16,
+            "hits_8": 16,
+            "accepted": 16
+          },
+          "time_gain_vs_full": [
+            -0.006217089555712096,
+            -0.014337923663848322,
+            0.002348194427941748
+          ],
+          "time_gain_vs_lossless": [
+            0.023931537715366824,
+            0.005966229109209617,
+            0.044594462962954884
+          ],
+          "uncapped_gain_vs_full": [
+            -0.006217089555712096,
+            -0.014337923663848322,
+            0.002348194427941748
+          ],
+          "oracle_regret_ms": [
+            0.6218808703124523,
+            -0.0847146671731025,
+            1.373915845761074
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "zoned": {
+          "full": {
+            "uncapped_ms": 85.51115239970386,
+            "planning_ms": 0.0028349459171295166,
+            "bytes": 42743.0,
+            "fine": 4.625,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 122.71797084249557,
+            "hits_300": 13,
+            "hits_8": 13,
+            "accepted": 13
+          },
+          "lossless": {
+            "uncapped_ms": 87.85669854842126,
+            "planning_ms": 1.3551367446780205,
+            "bytes": 11063.0,
+            "fine": 4.625,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 124.0616350900382,
+            "hits_300": 13,
+            "hits_8": 13,
+            "accepted": 13
+          },
+          "time": {
+            "uncapped_ms": 85.75843879953027,
+            "planning_ms": 0.01056562177836895,
+            "bytes": 42743.0,
+            "fine": 4.625,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 122.90143091231586,
+            "hits_300": 13,
+            "hits_8": 13,
+            "accepted": 13
+          },
+          "time_gain_vs_full": [
+            -0.0014949731368663066,
+            -0.010388776636450174,
+            0.007543453137513561
+          ],
+          "time_gain_vs_lossless": [
+            0.009351836906553057,
+            0.0027461423408130514,
+            0.020392988804788344
+          ],
+          "uncapped_gain_vs_full": [
+            -0.0028918613875126287,
+            -0.014263751319951256,
+            0.009566834864029011
+          ],
+          "oracle_regret_ms": [
+            0.39036967791616917,
+            -0.5347241531126201,
+            1.278028893284498
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "mixed": {
+          "full": {
+            "uncapped_ms": 76.74294197931886,
+            "planning_ms": 0.003563240170478821,
+            "bytes": 41588.0,
+            "fine": 4.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 76.74294197931886,
+            "hits_300": 16,
+            "hits_8": 15,
+            "accepted": 16
+          },
+          "lossless": {
+            "uncapped_ms": 79.46466724388301,
+            "planning_ms": 1.3757471460849047,
+            "bytes": 26324.0,
+            "fine": 4.5,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 79.46466724388301,
+            "hits_300": 16,
+            "hits_8": 15,
+            "accepted": 16
+          },
+          "time": {
+            "uncapped_ms": 76.98522531427443,
+            "planning_ms": 0.011008698493242264,
+            "bytes": 41588.0,
+            "fine": 4.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 76.98522531427443,
+            "hits_300": 16,
+            "hits_8": 15,
+            "accepted": 16
+          },
+          "time_gain_vs_full": [
+            -0.003157076451680174,
+            -0.01801386669488004,
+            0.009386438899031324
+          ],
+          "time_gain_vs_lossless": [
+            0.031201816047363384,
+            0.02001161322839797,
+            0.04347794286372325
+          ],
+          "uncapped_gain_vs_full": [
+            -0.003157076451680174,
+            -0.01801386669488004,
+            0.009386438899031324
+          ],
+          "oracle_regret_ms": [
+            0.4143144469708204,
+            -0.3169997246004641,
+            1.4132929092738769
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        }
+      }
+    },
+    "paced": {
+      "full": {
+        "uncapped_ms": 157.42517699254677,
+        "planning_ms": 0.0038073048926889896,
+        "bytes": 38989.25,
+        "fine": 4.21875,
+        "formats": {
+          "full": 64
+        },
+        "capped_ms": 164.69161381246522,
+        "hits_300": 59,
+        "hits_8": 59,
+        "accepted": 60
+      },
+      "lossless": {
+        "uncapped_ms": 136.69342611683533,
+        "planning_ms": 1.3523610541597009,
+        "bytes": 27253.25,
+        "fine": 4.21875,
+        "formats": {
+          "full": 32,
+          "region": 32
+        },
+        "capped_ms": 146.94492862327024,
+        "hits_300": 59,
+        "hits_8": 59,
+        "accepted": 60
+      },
+      "time": {
+        "uncapped_ms": 136.5126774762757,
+        "planning_ms": 1.348635705653578,
+        "bytes": 27253.25,
+        "fine": 4.21875,
+        "formats": {
+          "full": 32,
+          "region": 32
+        },
+        "capped_ms": 146.87372046755627,
+        "hits_300": 60,
+        "hits_8": 59,
+        "accepted": 60
+      },
+      "tolerance": {
+        "uncapped_ms": 130.52685325965285,
+        "planning_ms": 1.3658088282682002,
+        "bytes": 21126.125,
+        "fine": 4.21875,
+        "formats": {
+          "region": 64
+        },
+        "capped_ms": 140.67013963358477,
+        "hits_300": 59,
+        "hits_8": 59,
+        "accepted": 60
+      },
+      "time_gain_vs_full": [
+        0.10818943923397484,
+        0.07944940388668977,
+        0.1349185543794149
+      ],
+      "time_gain_vs_lossless": [
+        0.00048459076731088846,
+        -0.0035516164497438494,
+        0.004499843488361309
+      ],
+      "uncapped_gain_vs_full": [
+        0.13284088298824748,
+        0.11608468873314225,
+        0.14965019779115643
+      ],
+      "oracle_regret_ms": [
+        0.8286566124297681,
+        0.26975864428095553,
+        1.4120769628789278
+      ],
+      "sensitivity_compressed_estimate": {
+        "0.0": 32,
+        "0.5": 32,
+        "2.0": 32
+      },
+      "by_regime": {
+        "original": {
+          "full": {
+            "uncapped_ms": 159.13190552964807,
+            "planning_ms": 0.00370037741959095,
+            "bytes": 39278.0,
+            "fine": 4.25,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 166.93800031207502,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 15
+          },
+          "lossless": {
+            "uncapped_ms": 159.93777429684997,
+            "planning_ms": 1.3425089418888092,
+            "bytes": 39278.0,
+            "fine": 4.25,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 167.64322966337204,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 15
+          },
+          "time": {
+            "uncapped_ms": 160.7743497006595,
+            "planning_ms": 1.3480670750141144,
+            "bytes": 39278.0,
+            "fine": 4.25,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 168.75765235163271,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 15
+          },
+          "tolerance": {
+            "uncapped_ms": 168.13700878992677,
+            "planning_ms": 1.4484457205981016,
+            "bytes": 38670.5,
+            "fine": 4.25,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 175.86605572141707,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 15
+          },
+          "time_gain_vs_full": [
+            -0.010900166745474449,
+            -0.020465665698300058,
+            -0.001962361609544686
+          ],
+          "time_gain_vs_lossless": [
+            -0.006647585413967816,
+            -0.014864057239458833,
+            0.0002555449597799294
+          ],
+          "uncapped_gain_vs_full": [
+            -0.010321275080222403,
+            -0.02044812390768025,
+            -0.0007132333765042797
+          ],
+          "oracle_regret_ms": [
+            2.2442026529461145,
+            0.966575462371111,
+            3.8257263600826263
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "mild": {
+          "full": {
+            "uncapped_ms": 146.63626719266176,
+            "planning_ms": 0.004465458914637566,
+            "bytes": 32348.0,
+            "fine": 3.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 146.63626719266176,
+            "hits_300": 16,
+            "hits_8": 16,
+            "accepted": 16
+          },
+          "lossless": {
+            "uncapped_ms": 148.47393240779638,
+            "planning_ms": 1.3571346644312143,
+            "bytes": 32348.0,
+            "fine": 3.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 148.47393240779638,
+            "hits_300": 16,
+            "hits_8": 16,
+            "accepted": 16
+          },
+          "time": {
+            "uncapped_ms": 147.39683456718922,
+            "planning_ms": 1.3267809990793467,
+            "bytes": 32348.0,
+            "fine": 3.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 147.39683456718922,
+            "hits_300": 16,
+            "hits_8": 16,
+            "accepted": 16
+          },
+          "tolerance": {
+            "uncapped_ms": 110.0492721889168,
+            "planning_ms": 1.325578661635518,
+            "bytes": 8910.0,
+            "fine": 3.5,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 110.0492721889168,
+            "hits_300": 16,
+            "hits_8": 16,
+            "accepted": 16
+          },
+          "time_gain_vs_full": [
+            -0.005186761700147313,
+            -0.016087422854411955,
+            0.0060823482884242285
+          ],
+          "time_gain_vs_lossless": [
+            0.007254457554534355,
+            -0.00044046566349532614,
+            0.015836616599280828
+          ],
+          "uncapped_gain_vs_full": [
+            -0.005186761700147313,
+            -0.016087422854411955,
+            0.0060823482884242285
+          ],
+          "oracle_regret_ms": [
+            1.3925812672823668,
+            0.40340632549487054,
+            2.461727714398875
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 0,
+            "0.5": 0,
+            "2.0": 0
+          }
+        },
+        "zoned": {
+          "full": {
+            "uncapped_ms": 167.7270254585892,
+            "planning_ms": 0.0031229574233293533,
+            "bytes": 42743.0,
+            "fine": 4.625,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 192.68517089076343,
+            "hits_300": 13,
+            "hits_8": 13,
+            "accepted": 13
+          },
+          "lossless": {
+            "uncapped_ms": 108.47681923769414,
+            "planning_ms": 1.349321799352765,
+            "bytes": 11063.0,
+            "fine": 4.625,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 142.09782155230644,
+            "hits_300": 13,
+            "hits_8": 13,
+            "accepted": 13
+          },
+          "time": {
+            "uncapped_ms": 108.34998451173306,
+            "planning_ms": 1.360856695100665,
+            "bytes": 11063.0,
+            "fine": 4.625,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 141.8108538258821,
+            "hits_300": 13,
+            "hits_8": 13,
+            "accepted": 13
+          },
+          "tolerance": {
+            "uncapped_ms": 108.94701792858541,
+            "planning_ms": 1.3424428179860115,
+            "bytes": 11063.0,
+            "fine": 4.625,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 142.40526906214657,
+            "hits_300": 13,
+            "hits_8": 13,
+            "accepted": 13
+          },
+          "time_gain_vs_full": [
+            0.2640281908031359,
+            0.16761892151049024,
+            0.36874478636103236
+          ],
+          "time_gain_vs_lossless": [
+            0.0020195082745776416,
+            -0.0014430577510785247,
+            0.007355114310693928
+          ],
+          "uncapped_gain_vs_full": [
+            0.3540099801120957,
+            0.3209342419691559,
+            0.3835626223449846
+          ],
+          "oracle_regret_ms": [
+            -0.28696772642433643,
+            -0.9263943182304502,
+            0.21201217896305005
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 16,
+            "0.5": 16,
+            "2.0": 16
+          }
+        },
+        "mixed": {
+          "full": {
+            "uncapped_ms": 156.20550978928804,
+            "planning_ms": 0.00394042581319809,
+            "bytes": 41588.0,
+            "fine": 4.5,
+            "formats": {
+              "full": 16
+            },
+            "capped_ms": 152.5070168543607,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 16
+          },
+          "lossless": {
+            "uncapped_ms": 129.8851785250008,
+            "planning_ms": 1.3604788109660149,
+            "bytes": 26324.0,
+            "fine": 4.5,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 129.56473086960614,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 16
+          },
+          "time": {
+            "uncapped_ms": 129.52954112552106,
+            "planning_ms": 1.358838053420186,
+            "bytes": 26324.0,
+            "fine": 4.5,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 129.52954112552106,
+            "hits_300": 16,
+            "hits_8": 15,
+            "accepted": 16
+          },
+          "tolerance": {
+            "uncapped_ms": 134.97411413118243,
+            "planning_ms": 1.3467681128531694,
+            "bytes": 25861.0,
+            "fine": 4.5,
+            "formats": {
+              "region": 16
+            },
+            "capped_ms": 134.35996156185865,
+            "hits_300": 15,
+            "hits_8": 15,
+            "accepted": 16
+          },
+          "time_gain_vs_full": [
+            0.15066503956852284,
+            0.11725935848378602,
+            0.17712066596822462
+          ],
+          "time_gain_vs_lossless": [
+            0.0002715997158244665,
+            -0.01084888462991101,
+            0.010242702627032248
+          ],
+          "uncapped_gain_vs_full": [
+            0.17077482541909872,
+            0.15892153320415986,
+            0.17990122113870033
+          ],
+          "oracle_regret_ms": [
+            -0.03518974408507278,
+            -1.3369770662393408,
+            1.2648751435335719
+          ],
+          "sensitivity_compressed_estimate": {
+            "0.0": 16,
+            "0.5": 16,
+            "2.0": 16
+          }
+        }
+      }
+    }
+  },
+  "cost": {
+    "fixed": {
+      "n": 128,
+      "coarse": 4224,
+      "paid_fine": 2087,
+      "audit_fine": 6144,
+      "cpu_seconds": 10.381096577999998,
+      "wall_seconds": 10.93327122181654
+    },
+    "stopped": {
+      "n": 64,
+      "coarse": 73250,
+      "paid_fine": 1890,
+      "audit_fine": 43008,
+      "cpu_seconds": 132.9274443580001,
+      "wall_seconds": 146.9595630839467
+    },
+    "dev_fixed": {
+      "n": 4,
+      "coarse": 68,
+      "paid_fine": 85,
+      "audit_fine": 192,
+      "cpu_seconds": 0.2869237099999999,
+      "wall_seconds": 0.34698720276355743
+    },
+    "dev_stopped": {
+      "n": 1,
+      "coarse": 1452,
+      "paid_fine": 35,
+      "audit_fine": 672,
+      "cpu_seconds": 2.102788653,
+      "wall_seconds": 2.3575854040682316
+    }
+  }
+}
