@@ -1,0 +1,283 @@
+{
+  "stages": {
+    "bank": {
+      "wall": 7.046001125127077,
+      "cpu": 7.044615504,
+      "peak_kib": 90884,
+      "pid": 42753
+    },
+    "select_score": {
+      "wall": 0.5859985388815403,
+      "cpu": 0.437112582,
+      "load_s": [
+        0.027259156107902527,
+        0.0724460780620575,
+        0.0345444455742836,
+        0.02436838299036026,
+        0.040391311049461365
+      ],
+      "down_load_s": 0.0004185289144515991
+    },
+    "test": {
+      "wall": 142.2316983640194,
+      "cpu": 141.561864409,
+      "peak_kib": 92780,
+      "pid": 261279
+    },
+    "dev": {
+      "wall": 47.85715298354626,
+      "cpu": 47.736102439,
+      "peak_kib": 92268,
+      "pid": 47722
+    },
+    "streaming": {
+      "wall": 28.953923176974058,
+      "cpu": 28.933899867
+    },
+    "fine_reference": {
+      "wall": 172.23797002062201,
+      "cpu": 172.22264334500002
+    },
+    "test_score": {
+      "wall": 3.4526759199798107,
+      "cpu": 3.151530956,
+      "load_s": [
+        0.06695947423577309,
+        0.0371955968439579,
+        0.026678215712308884,
+        0.025148071348667145,
+        0.13737403228878975
+      ],
+      "down_load_s": 0.0004652440547943115
+    },
+    "refine": {
+      "cpu": 73.409368053,
+      "wall": 73.51943514496088
+    },
+    "select": {
+      "wall": 17.893368538469076,
+      "cpu": 17.777003337,
+      "peak_kib": 87916,
+      "pid": 187183
+    },
+    "train": {
+      "fits": [
+        {
+          "seed": 0,
+          "conditions": 48,
+          "factorizations": 240,
+          "tangent_rhs": 192,
+          "data_s": 0.9218972064554691,
+          "fit_s": {
+            "scalar": 0.0034881196916103363,
+            "forward": 0.013717547059059143,
+            "response": 0.012588746845722198,
+            "hermite": 0.03515288233757019
+          },
+          "wall": 1.0011999309062958,
+          "cpu": 0.9971692400000001
+        },
+        {
+          "seed": 1,
+          "conditions": 48,
+          "factorizations": 240,
+          "tangent_rhs": 192,
+          "data_s": 0.9204698838293552,
+          "fit_s": {
+            "scalar": 0.0026775188744068146,
+            "forward": 0.012568183243274689,
+            "response": 0.012171346694231033,
+            "hermite": 0.03357119485735893
+          },
+          "wall": 0.9958959817886353,
+          "cpu": 0.9926133500000001
+        },
+        {
+          "seed": 2,
+          "conditions": 48,
+          "factorizations": 240,
+          "tangent_rhs": 192,
+          "data_s": 0.952391866594553,
+          "fit_s": {
+            "scalar": 0.0027303919196128845,
+            "forward": 0.013013683259487152,
+            "response": 0.012718558311462402,
+            "hermite": 0.03462884947657585
+          },
+          "wall": 1.0317220836877823,
+          "cpu": 1.0276748379999998
+        },
+        {
+          "seed": 3,
+          "conditions": 48,
+          "factorizations": 240,
+          "tangent_rhs": 192,
+          "data_s": 0.9191434197127819,
+          "fit_s": {
+            "scalar": 0.00280756875872612,
+            "forward": 0.01326083019375801,
+            "response": 0.0126195028424263,
+            "hermite": 0.03504267334938049
+          },
+          "wall": 0.9985999166965485,
+          "cpu": 0.9949563790000004
+        },
+        {
+          "seed": 4,
+          "conditions": 48,
+          "factorizations": 240,
+          "tangent_rhs": 192,
+          "data_s": 0.9189984984695911,
+          "fit_s": {
+            "scalar": 0.0027297809720039368,
+            "forward": 0.013039525598287582,
+            "response": 0.012428924441337585,
+            "hermite": 0.03435380011796951
+          },
+          "wall": 1.0083968751132488,
+          "cpu": 0.9933614999999998
+        }
+      ],
+      "downstream_fit_and_inputs_s": 0.15305205062031746
+    },
+    "physics": {
+      "cpu": 0.9421573459999999,
+      "wall": 0.9421798214316368
+    },
+    "smoke": {
+      "cpu": 0.03220643199999995,
+      "wall": 0.034728243947029114
+    }
+  },
+  "solve_inventory": {
+    "physics_and_smoke": {
+      "Q4_32x16": 165,
+      "Q4_16x8": 0,
+      "skfem_32x16": 33,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "bank": {
+      "Q4_32x16": 2200,
+      "Q4_16x8": 0,
+      "skfem_32x16": 0,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "dev": {
+      "Q4_32x16": 13248,
+      "Q4_16x8": 704,
+      "skfem_32x16": 608,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "select": {
+      "Q4_32x16": 4896,
+      "Q4_16x8": 352,
+      "skfem_32x16": 208,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "test": {
+      "Q4_32x16": 39168,
+      "Q4_16x8": 2816,
+      "skfem_32x16": 1664,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "training_joint_labels": {
+      "Q4_32x16": 1200,
+      "Q4_16x8": 0,
+      "skfem_32x16": 0,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 960
+    },
+    "score_select_first_and_revised": {
+      "Q4_32x16": 32,
+      "Q4_16x8": 128,
+      "skfem_32x16": 0,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "score_test": {
+      "Q4_32x16": 128,
+      "Q4_16x8": 512,
+      "skfem_32x16": 0,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "streaming": {
+      "Q4_32x16": 7117,
+      "Q4_16x8": 0,
+      "skfem_32x16": 512,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "refinement_final_and_hit": {
+      "Q4_32x16": 0,
+      "Q4_16x8": 0,
+      "skfem_32x16": 768,
+      "Q4_64x32": 0,
+      "skfem_64x32": 1536,
+      "tangent_backsolve": 0
+    },
+    "fine_optimization_reference": {
+      "Q4_32x16": 0,
+      "Q4_16x8": 0,
+      "skfem_32x16": 0,
+      "Q4_64x32": 11520,
+      "skfem_64x32": 128,
+      "tangent_backsolve": 0
+    },
+    "tangent_unit_check": {
+      "Q4_32x16": 3,
+      "Q4_16x8": 0,
+      "skfem_32x16": 0,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 1
+    },
+    "cold_r0": {
+      "Q4_32x16": 90,
+      "Q4_16x8": 0,
+      "skfem_32x16": 3,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    },
+    "cold_response0": {
+      "Q4_32x16": 90,
+      "Q4_16x8": 0,
+      "skfem_32x16": 3,
+      "Q4_64x32": 0,
+      "skfem_64x32": 0,
+      "tangent_backsolve": 0
+    }
+  },
+  "storage_bytes_at_capture": {
+    "src": 47604,
+    "tests": 11124,
+    "configs": 3655,
+    "data": 43144600,
+    "results": 3630546,
+    "runs": 4958165,
+    "reports": 116314,
+    "sources": 201215019,
+    ".venv": 37905332,
+    ".cache": 54913752
+  },
+  "measured_stage_wall_sum_s": 499.9439987167716,
+  "measured_stage_cpu_sum_s": 498.25427957700003,
+  "public_sample": "64x64: OAT CPU 3 direct solve attempts (one residual integration failure, one mapping mismatch, one pass); independent assembly/solve 2. Separate from synthetic inventory.",
+  "duplicate_cost": "All four candidate trajectories in counterfactual audit were actually unrolled and counted; model policy endpoints reuse those traces. Streaming charges only implemented online work. Do not add virtual policy costs to measured audit costs.",
+  "unavailable": "Network, dependency install, CLI auth, bootstrap/report rendering, imports and early source probes not all process-timed. Logged stage time is a lower bound for total research wall/CPU cost. Staged times may overlap."
+}

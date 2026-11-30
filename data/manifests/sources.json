@@ -1,0 +1,114 @@
+[
+  {
+    "name": "open_sample.parquet",
+    "url": "https://huggingface.co/datasets/OpenTO/OpenTO/resolve/c553a645a10feb46d4906c899fd354c1f8f2db13/data/NITO_test-00000-of-00001.parquet",
+    "bytes": 2702272,
+    "sha256": "9e73ab5d71753861f3a7494fe7e0ec5a9f2d40bf6995ecfa2e22bf0781ade4c2"
+  },
+  {
+    "name": "oat.pdf",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e18bc16dc2a8819e391bdfc467459295-Paper-Conference.pdf",
+    "bytes": 10179899,
+    "sha256": "fbca791612142f3cafa95fc10238590f38ee894e7504070a83e6ad05f74a14ac"
+  },
+  {
+    "name": "oat_tree.json",
+    "url": "https://api.github.com/repos/ahnobari/OptimizeAnyTopology/git/trees/main?recursive=1",
+    "error": "404 Client Error: Not Found for url: https://api.github.com/repos/ahnobari/OptimizeAnyTopology/git/trees/main"
+  },
+  {
+    "name": "topodit.json",
+    "url": "https://huggingface.co/api/models/OpenTO/TopoDiT",
+    "bytes": 1136,
+    "sha256": "8966ae095e4878855505f2392755bb1673ab78ec9a29781d4898dc39cc4693ac"
+  },
+  {
+    "name": "opento.json",
+    "url": "https://huggingface.co/api/datasets/OpenTO/OpenTO",
+    "bytes": 2669,
+    "sha256": "0d07ba2f376b95e66e643d6401fb751684e8fd73d52aa25941e1d223ea8a6983"
+  },
+  {
+    "name": "topodiff.html",
+    "url": "https://decode.mit.edu/projects/topodiff/",
+    "bytes": 26217,
+    "sha256": "f357dd2be3b8b06c629d5d0cdfc93d726dd7ee48d2f239d7ba480d361c8ae10e"
+  },
+  {
+    "name": "diffumeta.json",
+    "url": "https://api.github.com/repos/li-zhengz/DiffusionMetamaterials",
+    "bytes": 5872,
+    "sha256": "1162f56f43b1e73f2d097c135d177ed064fdb72575f4c74c09aa9aa5924f7e5a"
+  },
+  {
+    "name": "solocode.json",
+    "url": "https://api.github.com/repos/deng-cy/deep_learning_topology_opt/git/trees/master?recursive=1",
+    "bytes": 26341,
+    "sha256": "8afb1c14ce624c3dceb15ce2e6f06ee02bf9c6a4cfcbb10adb4a51b440afc38c"
+  },
+  {
+    "name": "cheng.pdf",
+    "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/cheng25f/cheng25f.pdf",
+    "bytes": 1255232,
+    "sha256": "4c995c45d8d1bcd68d961699fcc62028d256d432ebf2561d206bf33b6e2421b6"
+  },
+  {
+    "name": "worth.pdf",
+    "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/6dcc4b50-68cb-424d-9cb1-bf568fb78258/content",
+    "error": "429 Client Error: Too Many Requests for url: https://www.research-collection.ethz.ch/server/api/core/bitstreams/6dcc4b50-68cb-424d-9cb1-bf568fb78258/content"
+  },
+  {
+    "name": "dino.pdf",
+    "url": "https://arxiv.org/pdf/2206.10745",
+    "bytes": 1286313,
+    "sha256": "5d8e56490967280f82ec1569cf35597133494dff65596bc9993bd462e9d49544"
+  },
+  {
+    "name": "mrdino.pdf",
+    "url": "https://arxiv.org/pdf/2305.20053",
+    "bytes": 34647213,
+    "sha256": "5fc9a64db2be0f49cefd51b36f2d24036ff481628d060cc9421cf938ddb4ee1b"
+  },
+  {
+    "name": "solo.pdf",
+    "url": "https://arxiv.org/pdf/2002.01927",
+    "bytes": 16748844,
+    "sha256": "8732d606dea2edfa39e530a97ab3b0e4d4e34cf5b04bcc1edaa7a3a62d3fb082"
+  },
+  {
+    "name": "rom.pdf",
+    "url": "https://arxiv.org/pdf/2004.05756",
+    "bytes": 1652196,
+    "sha256": "fc90ea2e05c13bad08c65f453ff1c9957283d874b7e595c80c65209e471e921c"
+  },
+  {
+    "name": "oat3d.pdf",
+    "url": "https://arxiv.org/pdf/2611.29253",
+    "bytes": 30932632,
+    "sha256": "225dbdbeb7b64b7aac4bced8cb315879b9b9aad338922b08edbe02610cc6ef22"
+  },
+  {
+    "name": "topoedit.pdf",
+    "url": "https://arxiv.org/pdf/2602.22430",
+    "bytes": 1381683,
+    "sha256": "1a7ce47e74a4d10ffd617b90d5b2304970595b99acb00642ac91ccf9653b3f49"
+  },
+  {
+    "name": "cindm.pdf",
+    "url": "https://arxiv.org/pdf/2401.13171",
+    "bytes": 5607785,
+    "sha256": "752b308f60dcba5b406ae2cb3304e0064e6bb3a041f0b9d0b26a9274067e03b5"
+  },
+  {
+    "name": "stc.pdf",
+    "url": "https://arxiv.org/pdf/2609.32797",
+    "bytes": 1716063,
+    "sha256": "bc3611ee4ff57e60de04fa5ad68c54cb3ca0dc2b2c6ab62a589f735afe3aa863"
+  },
+  {
+    "name": "topodiff_paper.pdf",
+    "url": "https://arxiv.org/pdf/2208.09591",
+    "bytes": 2116055,
+    "sha256": "e6ef52c3b01f0b1b93160583675888399726218377fce8cb9d1f9a9aa7c06120"
+  }
+]

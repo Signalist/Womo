@@ -23,3 +23,17 @@ stage_e:
   limit: 50000 factorizations, 420 single-core seconds for all test paths and primary score calculation, 160 MiB trajectories
   stop: terminate upon failed solver validation, dataset leakage or exceeded resource cap
   value: paired uncertainty on selection cost vs predeclared material thresholds
+secondary_mesh_audit:
+  unit: all 128 x 6 final and 128 x 6 hitting-or-budget designs, repeated constant physical density on 64x32
+  limit: 1536 fine validations + 768 same-grid binary diagnostics, 150 single-core seconds
+  purpose: characterize discretization and binary sensitivity of every reported design; no retraining or selection
+  status: secondary sensitivity, primary threshold remains on independent 32x16 solver
+deployment_replay:
+  limit: 128 paired problems x 4 frozen policies x at most 37 fine solves, 120 single-core seconds; JIT and disk dependencies already in project
+  purpose: time complete online calls without counterfactual timing reconstruction, reproduce chosen design and independent verification
+  cold: 3 fresh process launches of response0 and nearest (same first problem), report startup and single-model loading
+refinement_reference:
+  trigger: the fine mesh raised median compliance by about 5 percent, comparable to the primary target allowance
+  scope: independent diagnostic only, 128 finer-grid uniform-start 90-step reference runs at physical filter radius held fixed
+  limit: 11520 64x32 Q4 solves plus 128 independent final verification solves; 290 CPU seconds
+  output: final/hitting designs relative to a mesh-matched feasible best-known witness per condition, no refitting and no fine-grid time-to-target inference

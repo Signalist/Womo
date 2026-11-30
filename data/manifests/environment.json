@@ -1,0 +1,33 @@
+{
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-fem": "11.0.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.3",
+    "pyarrow": "19.0.1",
+    "pillow": "11.2.1",
+    "numba": "0.59.1",
+    "requests": "2.32.3"
+  },
+  "host": "cefo--54a7936e8186-od5wwoxtsj",
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1"
+  },
+  "job_id": null,
+  "hardware": "allocated Inspire Studio interactive CPU, 20 logical cores cgroup quota, experiments single-process, one numeric thread",
+  "cuda_used": false,
+  "study_freeze": "ef573f8",
+  "remote_head": "cb6939892f8328d34bfe6383e74c6d098300357d",
+  "inherited_files": {
+    "REPORT.md": "724c80f26dc928c88acde849105a7af8386c37a747ca6653b46c6abd4a831746",
+    "task_11/protocol.json": "1f518d1c659660ab5e7db7fc6d3e3878f9d60a8ff93d7e051a031b17dc04a2cc",
+    "task_11/data.json": "a4c7db703bc00f75bb4997717ca3d20a9cd952109a4235009928727c73275609",
+    "research_v4/REPORT.md": "3eed4d231a57022b308e150dd8c8d954b11eb7ffaba1427129e24b5027058763",
+    "research_v4/resources.json": "cae5929fa1c33ffefe67650fcdbeb4e35bfaf023acf4b589a8775affd887210f"
+  }
+}

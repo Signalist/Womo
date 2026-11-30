@@ -1,0 +1,62 @@
+usage: qzcli create [-h] [--interactive] [--name NAME] [--command CMD_STR]
+                    [--workspace WORKSPACE] [--project PROJECT]
+                    [--compute-group COMPUTE_GROUP] [--spec SPEC]
+                    [--image IMAGE] [--image-type IMAGE_TYPE]
+                    [--instances INSTANCES] [--shm SHM] [--priority PRIORITY]
+                    [--force-priority] [--framework FRAMEWORK]
+                    [--dataset ID:VERSION] [--exclude-node NODE]
+                    [--include-node NODE] [--auto-fault-tolerance]
+                    [--fault-tolerance-max-retry N]
+                    [--fault-tolerance-retry-interval-sec SEC] [--no-track]
+                    [--dry-run] [--json]
+
+options:
+  -h, --help            show this help message and exit
+  --interactive, -i     进入交互式任务提交模式，仅补齐未显式传入的参数
+  --name NAME, -n NAME  任务名称
+  --command CMD_STR, -c CMD_STR
+                        执行命令
+  --workspace WORKSPACE, -w WORKSPACE
+                        工作空间 ID 或名称（从 qzcli res 缓存解析）
+  --project PROJECT, -p PROJECT
+                        项目 ID 或名称（不指定则自动选择）
+  --compute-group COMPUTE_GROUP, -g COMPUTE_GROUP
+                        计算组 ID 或名称
+  --spec SPEC, -s SPEC  资源规格 ID（不指定则自动选择）
+  --image IMAGE, -m IMAGE
+                        Docker 镜像（默认 docker.sii.shaipower.online/inspire-
+                        studio/dhyu-wan-torch29:0.4）
+  --image-type IMAGE_TYPE
+                        镜像类型（默认 SOURCE_PRIVATE）
+  --instances INSTANCES
+                        实例数量（默认 1）
+  --shm SHM             共享内存 GiB（默认 1200）
+  --priority PRIORITY   任务优先级 1-10，**数字越小越低优**（默认 3=LOW；10 是最高优，会和生产任务抢卡）
+  --force-priority      跳过「这个规格上次拒过这个优先级」的本地拦截。平台**逐个规格行**限制可用优先级，且允许范围没有任何接口能
+                        读，所以 qzcli 只能记住真实被拒过的组合。确认平台已放开时用这个绕过
+  --framework FRAMEWORK
+                        框架类型（默认 pytorch）
+  --dataset ID:VERSION, -d ID:VERSION
+                        挂载公共数据集，格式 dataset_id:version_id（可多次指定），如 --dataset
+                        open-p2p-full:v1 --dataset videogamebunny:v1
+  --exclude-node NODE   排除某个 Ready
+                        节点不参与本作业调度（可多次指定，非节点锁定）。配合碎卡治理：把碎卡节点排掉，逼平台把作业排到整节点。如
+                        --exclude-node qb-prod-gpu105 --exclude-node qb-prod-
+                        gpu418。注：需 workspace 启用该能力，未启用时平台报 exclude_nodes not
+                        enable。
+  --include-node NODE   把作业锁定到指定节点（node pinning，可多次指定 → 平台 specified_nodes）。与
+                        --exclude-node 相对。注：需 workspace 启用该能力，未启用时平台报
+                        specified_nodes not enable。
+  --auto-fault-tolerance
+                        开启平台自动容错：任务异常退出后由平台自动重试同一条命令（payload 顶层
+                        auto_fault_tolerance=true；默认关闭）。
+  --fault-tolerance-max-retry N
+                        自动容错最大重试次数（payload fault_tolerance_max_retry）。需配合
+                        --auto-fault-tolerance；不指定则用平台默认。
+  --fault-tolerance-retry-interval-sec SEC
+                        自动容错两次重试之间的间隔秒数（payload
+                        fault_tolerance_retry_interval_sec）。需配合 --auto-fault-
+                        tolerance；不指定则用平台默认。
+  --no-track            不自动追踪任务
+  --dry-run             只显示 payload 不提交
+  --json                输出 JSON 格式（供脚本集成）

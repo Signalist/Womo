@@ -1,0 +1,19 @@
+{
+  "row": 0,
+  "nx": 64,
+  "ny": 64,
+  "nonzero_fraction": 0.379638671875,
+  "target_volume": 0.3799999952316284,
+  "supports": 193,
+  "loads": 1,
+  "author_cpu": 3.461447739014133,
+  "independent": 1870439.6074701885,
+  "relative_error": 0.9999981493934768,
+  "residual": 1.88065005410608e-14,
+  "seconds_after_import": 0.2814767099916935
+}
+Traceback (most recent call last):
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo-inverse/tests/opento.py", line 71, in <module>
+    assert out['relative_error']<1e-7 and res<1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

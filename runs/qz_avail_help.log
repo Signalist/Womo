@@ -1,0 +1,14 @@
+usage: qzcli avail [-h] [--workspace WORKSPACE] [--group GROUP]
+                   [--nodes NODES] [--export] [--verbose] [--lp]
+
+options:
+  -h, --help            show this help message and exit
+  --workspace WORKSPACE, -w WORKSPACE
+                        工作空间 ID 或名称
+  --group GROUP, -g GROUP
+                        计算组 ID 或名称（可选，不指定则查询所有）
+  --nodes NODES, -n NODES
+                        需要的节点数（推荐模式：找出满足条件的计算组）
+  --export, -e          输出可用于脚本的环境变量格式
+  --verbose, -v         显示空闲节点名称列表
+  --lp, --low-priority  计算低优任务占用节点（较慢）

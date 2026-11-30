@@ -1,0 +1,14 @@
+{
+  "row": 0,
+  "nx": 64,
+  "ny": 64,
+  "nonzero_fraction": 0.379638671875,
+  "target_volume": 0.3799999952316284,
+  "supports": 193,
+  "loads": 1,
+  "author_cpu": 3.461447739014133,
+  "independent": 3.4614477390142016,
+  "relative_error": 1.9761969838327786e-14,
+  "residual": 1.88065005410608e-14,
+  "seconds_after_import": 0.2812197282910347
+}

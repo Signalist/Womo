@@ -22,10 +22,6 @@ def row_stats(row,scores,trace,method):
         addition=s['seconds']-row['branch'][chosen]['setup']
         extra_n={'fine_paid':3,'linear':1}.get(method,0)
         extra_low=4 if method=='coarse_score' else 0
-    if method=='hindsight':
-        # Each endpoint gets its own pointwise optimum over identical continuations.
-        per=[row_stats(row,scores,trace,n) for n in RANKS]
-        return {k:(max(a[k] for a in per) if 'success' in k else min(a[k] for a in per)) for k in per[0]}
     b=row['branch'][chosen]
     n=b['n']+extra_n+1
     t=b['hit_s']+addition
@@ -90,7 +86,7 @@ def main(split):
     keys=list(metrics)
     names=list(metrics[keys[0]])
     stats={n:boot_stats(metrics,keys,n) for n in names}
-    if split=='select':
+    if split=='select' and '--freeze' in sys.argv[2:]:
         kinds=['linear','coarse_score','scalar0','forward0','response0','hermite0','fine_paid']
         winner=min(kinds,key=lambda n:(stats[n]['time']['mean'],-stats[n]['success_time']['mean']))
         save_json('configs/selection.json',dict(winner=winner,scores={n:stats[n]['time']['mean'] for n in kinds}))

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo-inverse/tests/opento.py", line 48, in <module>
+    u,res=SPSOLVE(kernel).solve(rhs,E.ravel())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo-inverse/sources/OAT/pyEDGE/solvers/CPU/_solvers.py", line 494, in solve
+    residual = np.linalg.norm(rhs - self.kernel@out)/np.linalg.norm(rhs)
+                                    ~~~~~~~~~~~^~~~
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo-inverse/sources/OAT/pyEDGE/stiffness/CPU/_FEA.py", line 62, in __matmul__
+    return self.dot(rhs)
+           ^^^^^^^^^^^^^
+  File "/inspire/hdd/global_user/wangxiyun-240108080030/PRJ/womo-inverse/sources/OAT/pyEDGE/stiffness/CPU/_FEA.py", line 173, in dot
+    raise ValueError("Rho has not been set. dot works only after setting rho.")
+ValueError: Rho has not been set. dot works only after setting rho.
