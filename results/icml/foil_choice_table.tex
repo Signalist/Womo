@@ -1,0 +1,12 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Four locked decisions on held-out foil recordings. MSE is multiplied by $10^6$. The last column divides by the updated-error selector's MSE. Each of 14 Reynolds numbers carries equal weight.}
+\label{tab:foilchoice}
+\begin{tabular}{llrr}\toprule
+Audit criterion & Selected option & MSE & Ratio\\\midrule
+Absolute gain & sim. U-Net, O & 442.73 & 64.55\\
+Fractional gain & tuned DeepONet, O & 39.94 & 5.82\\
+Updated error & tuned U-Net, O & 6.86 & 1.00\\
+Choice of $B/O$ & tuned U-Net, O & 6.86 & 1.00\\
+\bottomrule\end{tabular}
+\end{table}

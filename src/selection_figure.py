@@ -9,9 +9,9 @@ from selection_rules import check_lock, condition_means, inputs, scores
 from wake_stats import OUT
 
 
-def paired_lines(ax, table, labels, ylabel, title):
+def paired_lines(ax, table, labels, ylabel, title, scale=1000, logarithmic=False):
     x=np.arange(len(labels))
-    values=table.to_numpy(dtype=float)*1000
+    values=table.to_numpy(dtype=float)*scale
     for row in values:
         ax.plot(x,row,color="#8d9ba6",alpha=.55,lw=.75,marker=".",ms=3)
     ax.plot(x,values.mean(axis=0),color="#174e65",lw=2,marker="D",ms=4,label="Mean across Re")
@@ -22,7 +22,12 @@ def paired_lines(ax, table, labels, ylabel, title):
     ax.spines[["top","right"]].set_visible(False)
     ax.tick_params(axis="y",labelsize=8)
     ax.margins(x=.09)
-    ax.set_ylim(bottom=min(0,ax.get_ylim()[0]))
+    if logarithmic:
+        assert np.all(values>0)
+        ax.set_yscale("log")
+        ax.set_ylim(values.min()*.8,values.max()*1.25)
+    else:
+        ax.set_ylim(bottom=min(0,ax.get_ylim()[0]))
 
 
 def main():
@@ -32,10 +37,10 @@ def main():
     foil=condition_means(scores(pd.read_csv(inputs("foil","test")),False))
     table=pd.DataFrame({k:foil.loc[tuple(lock[k])] for k in names})
     paired_lines(axes[0],table,["Abs.\ngain","Frac.\ngain","Update\nerror","Best\nB/O"],
-                 "Hidden velocity MSE (×10³)","a   Held-out foil")
+                 "Hidden velocity MSE (×10⁶)","a   Held-out foil",scale=1e6,logarithmic=True)
     names=["absolute_gain","absolute_error","low_frequency"]
     for ax,(file,title) in zip(axes[1:],(("forcing_menu_decisions.csv","b   Cylinder, 25 ms"),
-                                         ("forcing_duration_decisions.csv","c   New blocks, 2 s"))):
+                                         ("forcing_duration_decisions.csv","c   Matched blocks, 2 s"))):
         data=pd.read_csv(OUT/file)
         if "frames" in data:data=data[data.frames==400]
         cases=data.pivot_table(index="re",columns="rule",values="regret")[names]
