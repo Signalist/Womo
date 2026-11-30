@@ -1,0 +1,13 @@
+[
+ {
+  "key": "tf_rbm",
+  "url": "https://orca.cardiff.ac.uk/id/eprint/80422/1/TFRBM.pdf",
+  "error": "403 Client Error: Forbidden for url: https://orca.cardiff.ac.uk/id/eprint/80422/1/TFRBM.pdf"
+ },
+ {
+  "key": "kerfriden",
+  "url": "https://arxiv.org/pdf/1301.6330",
+  "bytes": 3755593,
+  "sha256": "124aa5c98f03b1da050f96b431433b1086d1ce6d7468989d8b6b543d662debb1"
+ }
+]
