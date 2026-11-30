@@ -44,3 +44,5 @@
 | RealPDEBench 的翼型和受迫圆柱 | 提供条件级分割、测量速度和多种预测权重。圆柱实验公开实际施加的振动频率。 | 翼型比较锁定的稀疏选模规则。圆柱在每个频率已采集短历史之后选择工况，按对应实测横向速度平方计分，真值仅在选定后使用。[翼型](https://realpdebench.github.io/datasets/foil/) · [受迫圆柱](https://realpdebench.github.io/datasets/controlled-cylinder/) |
 | HydroGym 的 Kolmogorov 实现 | 自带两种训练器、五个种子配置、平均动作和网格搜索常值基线、训练初态之外的公共评价设计。PPO 和 GPPO 同时改变了优势归一化和梯度项。 | 在提前冻结的跨雷诺数、跨训练种子对照中，精确保留互换动作词的罚项并测量流场匹配收益。常值动作从独立旧起点拟合。本文无意认领常值基线或训练配方。[作者代码与协议](https://github.com/dynamicslab/hydrogym/blob/0c063d9d98a40af0fe410ce6115dc2327dd7851c/examples/jax/kolmogorov_gppo/README.md) |
 | Murphy (1993)；Elmachtoub & Grigas (2022) | 前者区分预测质量与对使用者的决策价值，后者将选定解的实际代价写成决策损失并研究训练目标。 | 受迫圆柱三种候选频率都有实测记录，能在不同评价时域比较已锁定选择的实际损失。把预测误差与决策损失区分开的概念已有明确前序。发布方预测排行榜使用原有前向指标；本文检验另一个实际可执行的校准规则。[预报质量与价值](https://journals.ametsoc.org/view/journals/wefo/8/2/1520-0434_1993_008_0281_wiagfa_2_0_co_2.xml) · [决策损失](https://doi.org/10.1287/mnsc.2020.3922) |
+
+Renn 等在独立的圆柱尾流 PIV 上比较 U-Net、FNO、DMD 等随预报时域的能量偏差。Hou 等建立 POBench-PDE，直接从部分可观测空间场训练算子。稿件的经验问题限定为已发布模型的稀疏校准指标是否能选出后来实测损失较低的选项。物理流体上比较架构、从不完整数据学习和预报时域敏感性均已有直接前序。[实验尾流](https://doi.org/10.1063/5.0354356) · [部分观测算子](https://arxiv.org/abs/2601.15547)
