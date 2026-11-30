@@ -26,7 +26,7 @@ def main():
     else:
         with TemporaryDirectory(dir=ROOT) as staging:
             part=Path(staging)/"NASA-RW.part"
-            with requests.get(URL,params={"download":"womo-obser-v2"},headers={"If-Match":ETAG},
+            with requests.get(URL,params={"download":"randomized-battery-usage"},headers={"If-Match":ETAG},
                               stream=True,timeout=(15,75)) as response:
                 response.raise_for_status()
                 if response.status_code!=200 or response.headers.get("ETag")!=ETAG:

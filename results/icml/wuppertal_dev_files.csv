@@ -1,0 +1,9 @@
+file,batch,cell,samples,eligible,loaded_rest_loaded,duration
+Report_Samsung_INR21700-50E_Zelltester_MCU1_2024-01-09_14.04.12.csv,1,101,6638226,8,8,0.0
+Report_Samsung_INR21700-50E_Zelltester_MCU2_2024-01-09_14.04.13.csv,1,100,6580499,6,6,0.0
+Report_Samsung_INR21700-50E_Zelltester_MCU3_2024-01-09_14.04.14.csv,1,4,6682405,3,3,0.0
+Report_Samsung_INR21700-50E_Zelltester_MCU4_2024-01-09_14.04.15.csv,1,24,6635100,3,3,0.0
+Report_Samsung_INR21700-50E_Zelltester_MCU5_2024-01-09_14.04.16.csv,1,48,6648317,6,6,0.0
+Report_Samsung_INR21700-50E_Zelltester_MCU6_2024-01-09_14.04.17.csv,1,51,6645559,5,5,0.0
+Report_Samsung_INR21700-50E_Zelltester_MCU7_2024-01-09_14.04.18.csv,1,54,6636469,5,5,0.0
+Report_Samsung_INR21700-50E_Zelltester_MCU8_2024-01-09_14.04.19.csv,1,50,6690366,3,4,1.0

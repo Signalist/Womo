@@ -1,0 +1,3 @@
+model,split,paired_words,blind_commit_differ,timeouts,observed_changed_word
+neural,fd,3840,0,0,0.7942708333333334
+neural,spectral,3840,0,0,0.73828125

@@ -1,0 +1,29 @@
+{
+  "events": {
+    "dev": 39,
+    "test": 152
+  },
+  "verified_readings": 955,
+  "measured_current_deviation_A": {
+    "anchor": {
+      "median": 0.004023314,
+      "maximum": 0.03942568
+    },
+    "cross": {
+      "median": 0.0031889999999998864,
+      "maximum": 0.03416100000000011
+    },
+    "fresh": {
+      "median": 0.010952000000000073,
+      "maximum": 0.046507000000000076
+    },
+    "rest": {
+      "median": 0.008941628,
+      "maximum": 0.04662946
+    },
+    "target": {
+      "median": 0.005189000000000554,
+      "maximum": 0.037649999999999295
+    }
+  }
+}

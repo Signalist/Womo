@@ -1,5 +1,9 @@
 # 稀疏观测何时会改变预测和决策？
 
+**ICML 2027 评测稿。** 本分支新增可执行动作空间完全配平的反馈试验，以及学习模型、输入洗牌和另一实验室的留出电芯验证。拟投主会 Datasets, Evaluations and Benchmarks。论文材料和结论评估如下。[匿名论文](paper/icml2027/manuscript.pdf) · [匿名复现包](paper/icml2027/supplement.zip) · [显著性、创新性与录用判断](paper/icml2027/assessment_zh.md) · [投稿状态](paper/icml2027/submission_zh.md)
+
+## 前期研究
+
 同样的历史读数预算下，让同一测点跨过一次已知输入变化，可以更准确地估计系统对输入的响应。这个差别在持续命令的预测中明显，在每一步都能改动作时对平均控制代价很小。两个温度组的实测电芯也呈现出次序效应。7 页英文论文给出方法、独立复验、失败边界和数据出处。[英文论文 PDF](paper/observation_timing.pdf) · [中文研究稿](paper.md)
 
 | 配对干预 | 观测到的结果 |

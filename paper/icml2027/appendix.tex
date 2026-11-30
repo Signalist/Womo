@@ -1,0 +1,50 @@
+\section{Plant equations and sample accounting}\label{sec:plant}
+All systems are dimensionless and periodic on $[0,2\pi)$. Define $f(s)=0.8\cos s+0.35\sin(2s)$. Burgers dynamics follow
+\[
+ u_t=0.043u_{ss}-(u^2/2)_s+gaf .
+\]
+The reaction--diffusion plant follows
+\begin{align*}
+ u_t={}&0.055u_{ss}+0.42u-0.38u^3-0.7v\\
+       &+gaf(1+0.25u)+0.07af,\\
+ v_t={}&0.032v_{ss}+0.52u-0.44v .
+\end{align*}
+Each initial field has a random spatial offset and random sine and cosine coefficients at wavenumbers one through five, with standard deviations $0.18$ and $0.39/k^{0.85}$ respectively. Input amplitude is uniform on $[0.65,1]$ with random initial sign throughout each alternating prefix. The reference field for tracking is $u^*=\pm0.55 f$ with independent sign, and $v^*=0$ where present. Cost averages over channels and grid positions. The finite difference truth uses a centered conservative flux for Burgers and midpoint integration. The independent spectral truth uses Fourier derivatives, filtering of nonlinear terms and fourth-order Runge--Kutta integration. Both use 12 substeps per observation interval in formal tests.
+
+\begin{table}[h]
+\centering
+\caption{Matched experiment episodes per plant. Neural policies share the first 128 physical test episodes on each solver. Identical numeric indices in different plant families select different random streams.}
+\small
+\begin{tabular}{lrr}
+\toprule
+Population & First ID & Count \\
+\midrule
+Physics coarse fit & 10000 & 1024\\
+Feasibility (excluded) & 149000 & 12\\
+FD test & 150000 & 512\\
+Fourier test & 152000 & 512\\
+Neural training & 160000 & 4096\\
+Neural validation & 166000 & 384\\
+Input-order FD & 170000 & 256\\
+Input-order Fourier & 172000 & 256\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The nominal physical transition uses coefficients fitted on training state transitions, an empirical initial covariance and a scalar gain prior. A known actuator field and the prescribed drift features enter this model. The coarse model has 32 sites per state channel. The learned model uses full labeled fields on the same scoring grid from a 64-site training solver. Its transition is
+\[
+ h' = h + 0.2\tanh{\big(W[h,a,ah]+b\big)} .
+\]
+It decodes with a linear map. A two-layer network with 80 hidden units, SiLU activation and a final bounded correction receives $h'$, masked measurement innovations and the binary mask. The training objective sums multistep future field loss and 0.2 times the prefix filtering loss. Each fit uses 60 epochs of 32 batches, AdamW with learning rate 0.002, cosine decay to 0.0002, gradient clipping at one and batch size 128. Validation uses decision origins 15, 19, 23 and 27. One checkpoint per seed (11, 17, 23, 37, 41) is selected before held-out evaluation. Across the ten fits, the best validation loss was 2.66 to 4.50 times smaller than the first-epoch loss. The fits took a combined 334 process-wall seconds on CPU, with parallel execution. Deployment uses a deterministic double-precision implementation checked against the fitted network.
+
+\section{Timing, pairings and reproducibility}
+New measurements follow an alternating bank schedule shared by all histories. The observed observer receives each intermediate reading before the next eligible block decision. It never receives a future sensor value or hidden state. Blind and committed policies only propagate their point estimate after the prefix. The 100\,ms boundary budget includes the suffix search and, after the origin, the current observation update. The origin timer starts after the shared prefix has been filtered. Intermediate updates are performed at their own ticks. The maximum recorded boundary time was 36.47\,ms for the physics runs and 8.93\,ms or less for the neural runs. These values are specific to this host. On a deadline overrun a controller executes its pending continuation, or repeats the last prefix action when it has no plan yet.
+
+The episode bootstrap resamples every layout and policy of one plant together. Separate neural seed and episode draws retain the same cells of the seed-by-episode design across all paired policies. The primary adjusted percentile tails are $0.05/(2\cdot12)$ and its complement. Absolute cost differences for the two models are compared on the common first 128 episodes. The four additional between-model intervals use $0.05/(2\cdot4)$ tails. The two models' 12-endpoint interval families were analyzed separately. Neither neural seeds nor executed action words constitute independent plant draws.
+
+The supplementary code contains the scored words, point costs, selected checkpoints, training traces and protocol snapshots. The entry point re-forms the intervals, compares the planners and independently re-integrates all recorded actions. A fresh CPU export regenerated the ten selected checkpoint hashes and all 600 numeric training-curve rows. Independently rerunning planning reproduced all 41,472 primary words and costs exactly. Eight derived statistics and replay summaries were byte-identical. The finite set permits a flat exhaustive check against the faster tree implementation. Exact measurements of runtime naturally depend on CPU load. Cell-level records, source identities and separate instructions for public battery downloads are included.
+
+\section{Independent laboratory protocol and eligibility}
+Batch~1 of the Wuppertal V1.0 release provided development devices. A separate archive supplied batches 19--50. Device identity comes from batch and instrument position in the published spreadsheet. Two files, position 8 in batches 28 and 32, have no assigned device. Of the 252 assigned files, 100 contained no qualifying triplet. We require a previous load of at least 1\,s, commanded rest of 0.25--300\,s and a new pulse of at least 1.05\,s. Absolute setpoint must exceed or equal 0.5\,A for a load and be at most 0.1\,A for rest. Missing setpoints, nonincreasing clocks or a gap above 40\,ms break a segment. Each voltage sample must lie within 30\,ms of its requested time and in its designated command segment. Conditioning on availability of the one-second outcome restricts the population to completed pulses.
+
+The common predictors are anchor voltage, previous and new signed commands, their ratio, and log one plus the rest time. The historical models also include anchor minus the alternative voltage and its product with the current ratio. A fresh model adds fresh voltage minus anchor. Every ridge fit uses standardized development covariates, a free intercept and a penalty of 0.001 on the unnormalized squared-error objective. The target is future voltage minus anchor. Every model is fixed before evaluation, with no held-out calibration. The 20,000-draw bootstrap keeps a released batch intact and weights each eligible device equally in each resample. Its intervals condition on this one fitted development batch. A separate source replay matched all 955 selected development and held-out voltages and command values directly against the raw timestamped rows. Across the five reading types the maximum discrepancy between actual current and its setpoint was below 0.047\,A. The publisher's versioned archives, per-file counts, selected timestamps, device errors and the constants in the voltage-excursion task are identified in the supplement.

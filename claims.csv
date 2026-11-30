@@ -31,3 +31,12 @@ claim,status,freeze_or_config,run_id,raw_result,table_or_figure
 从独立冻结导出完整重跑谱控制和放电预测,VERIFIED,src/frozen_replay.py,b3c4caf+97eb991,results/extension/frozen_replay.json,results/extension/evidence_audit.json
 细化至65个动作的单次承诺代价与逐步等效效应仍在,VERIFIED,configs/extension/action_grid.md,134000-134383,results/extension/action_grid.csv,results/extension/action_grid_summary.csv
 完整重训的20个权重与1800轮损失复现且正式动作代价逐行一致,VERIFIED,configs/extension/reproduce.sh,clean-full-94e935d+c5cbd2b,results/extension/training.csv,results/extension/full_replay.json
+icml_matched_recourse,VERIFIED,configs/icml/matched.md,fd150000_fourier152000,results/icml/matched_fd.csv.gz|results/icml/matched_spectral.csv.gz,results/icml/physical_effects.csv
+icml_blind_identity,VERIFIED,configs/icml/matched.md,neg_control_all,results/icml/matched_audit.json,results/icml/physical_identity.csv
+icml_neural_assimilation,VERIFIED,configs/icml/neural.md,five_fits_per_plant,results/icml/neural_fd.csv.gz|results/icml/neural_spectral.csv.gz,results/icml/neural_effects.csv
+icml_neural_history_interaction,INCONCLUSIVE,configs/icml/neural.md,matched_first128,results/icml/neural_effects.csv,paper/icml2027/manuscript.pdf
+icml_between_model_interaction,VERIFIED,src/matched_transfer.py,posthoc_same128,results/icml/estimator_interaction.csv,paper/icml2027/manuscript.pdf
+icml_input_order,VERIFIED,configs/icml/aperiodic.md,fd170000_fourier172000,results/icml/aperiodic.csv.gz,results/icml/aperiodic_effects.csv
+icml_physics_advantage_over_shuffle,INCONCLUSIVE,configs/icml/matched.md,secondary_random_layout,results/icml/physical_effects.csv,paper/icml2027/manuscript.pdf
+icml_external_substitution,FAILED,configs/icml/wuppertal.md,wuppertal_batches19_to_50,results/icml/wuppertal_predictions.csv.gz,results/icml/wuppertal_effects.csv
+icml_external_discrimination,INCONCLUSIVE,configs/icml/wuppertal.md,zero_negative_evaluation_examples,results/icml/wuppertal_test_events.csv.gz,results/icml/wuppertal_effects.csv

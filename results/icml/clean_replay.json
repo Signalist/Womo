@@ -1,0 +1,48 @@
+{
+  "rebuilt_checkpoints": 10,
+  "identical_numeric_epochs": 600,
+  "matched_derived_files": [
+    "physical_effects.csv",
+    "neural_effects.csv",
+    "estimator_interaction.csv",
+    "wuppertal_cells.csv",
+    "wuppertal_effects.csv",
+    "matched_audit.json",
+    "aperiodic_audit.json",
+    "aperiodic_effects.csv"
+  ],
+  "regenerated_simulations": [
+    {
+      "model": "matched",
+      "split": "fd",
+      "rows": 9216,
+      "changed_words": 0,
+      "deadline_rows": 0,
+      "max_cost_difference": 0.0
+    },
+    {
+      "model": "matched",
+      "split": "spectral",
+      "rows": 9216,
+      "changed_words": 0,
+      "deadline_rows": 0,
+      "max_cost_difference": 0.0
+    },
+    {
+      "model": "neural",
+      "split": "fd",
+      "rows": 11520,
+      "changed_words": 0,
+      "deadline_rows": 0,
+      "max_cost_difference": 0.0
+    },
+    {
+      "model": "neural",
+      "split": "spectral",
+      "rows": 11520,
+      "changed_words": 0,
+      "deadline_rows": 0,
+      "max_cost_difference": 0.0
+    }
+  ]
+}

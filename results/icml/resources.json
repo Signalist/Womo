@@ -1,0 +1,15 @@
+{
+  "gpu_jobs_this_stage": 0,
+  "gpu_hours_this_stage": 0,
+  "unique_neural_fits": 10,
+  "independent_refits": 10,
+  "updates_per_fit": 1920,
+  "original_process_wall_seconds": 333.5485009253025,
+  "refit_process_wall_seconds": 332.0986925959587,
+  "digital_rollouts_primary": 41472,
+  "digital_rollouts_input_order": 12288,
+  "external_source_bytes": 805989709,
+  "external_unpacked_csv_bytes": 10688086512,
+  "project_data_file_bytes": 18361697005,
+  "source": "Runs used local CPU. Process wall seconds overlap. Timing is not a compute billing estimate."
+}
