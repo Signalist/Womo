@@ -22,7 +22,9 @@ FAMILIES = ('iid', 'clamp', 'localized', 'load')
 def groups(values, quadrants):
     """The last dimension is row-major (y, x)."""
     side = 2 if quadrants else 1
-    shape = (*values.shape[:-1], side, 12//side, side, 24//side)
+    ny = int(np.sqrt(values.shape[-1]//2))
+    assert 2*ny*ny == values.shape[-1] and ny%side == 0
+    shape = (*values.shape[:-1], side, ny//side, side, 2*ny//side)
     return values.reshape(shape).swapaxes(-3,-2).reshape(*values.shape[:-1], side**2, -1)
 
 
