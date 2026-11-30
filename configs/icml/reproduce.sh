@@ -9,6 +9,13 @@ use_gymnasium() {
     python -m pip install --no-deps --only-binary=:all: --require-hashes --target "$OBS_ROOT/cache/icml/gym" -r "$OBS_ROOT/configs/icml/gym.lock"
   fi
 }
+use_hydro() {
+  python src/hydro_fetch.py
+  if [[ ! -x cache/icml/hydro-env/bin/python ]]; then
+    python -m venv cache/icml/hydro-env
+    cache/icml/hydro-env/bin/python -m pip install -r configs/icml/hydro-requirements.txt
+  fi
+}
 case "${1:-quick}" in
   quick)
     bash configs/icml/reproduce.sh flow-stats
@@ -85,6 +92,11 @@ case "${1:-quick}" in
     python src/buoyancy_stats.py
     python src/hydro_stats.py
     python src/flow_figure.py
+    python src/selection_rules.py foil report
+    python src/selection_rules.py controlled_cylinder report
+    python src/grid_area.py stats
+    python src/long_flow_stats.py
+    python src/policy_seed_eval.py stats
     ;;
   wake)
     python src/wake_fetch.py
@@ -102,15 +114,52 @@ case "${1:-quick}" in
     cache/icml/well-env/bin/python src/buoyancy_audit.py
     python src/buoyancy_stats.py
     ;;
-  hydro)
-    python src/hydro_fetch.py
-    if [[ ! -x cache/icml/hydro-env/bin/python ]]; then
-      python -m venv cache/icml/hydro-env
+  prospective)
+    if [[ ! -x cache/icml/foil-env/bin/python ]]; then
+      python -m venv --system-site-packages cache/icml/foil-env
     fi
-    cache/icml/hydro-env/bin/python -m pip install -r configs/icml/hydro-requirements.txt
+    cache/icml/foil-env/bin/python -m pip install --no-deps -r configs/icml/foil-requirements.txt
+    output=$(mktemp -d "$OBS_ROOT/cache/prospective-XXXXXXXX")
+    mkdir -p "$output/results/icml"
+    cp -r configs src "$output/"
+    cd "$output"
+    for scene in foil controlled_cylinder; do
+      python src/selection_data.py fetch "$scene"
+      "$OBS_ROOT/cache/icml/foil-env/bin/python" src/selection_forecasts.py "$scene" cal
+      python src/selection_rules.py "$scene" lock
+      "$OBS_ROOT/cache/icml/foil-env/bin/python" src/selection_forecasts.py "$scene" test
+      python src/selection_rules.py "$scene" report
+    done
+    "$OBS_ROOT/cache/icml/foil-env/bin/python" src/selection_audit.py source
+    "$OBS_ROOT/cache/icml/foil-env/bin/python" src/selection_audit.py scores
+    cd "$OBS_ROOT"
+    python src/selection_verify.py "$output"
+    ;;
+  grid-area)
+    python src/grid_area.py fields
+    ;;
+  long-flow)
+    use_hydro
+    cache/icml/hydro-env/bin/python src/long_flow.py --resume
+    cache/icml/hydro-env/bin/python src/long_flow.py --replay
+    python src/long_flow_stats.py
+    ;;
+  train-flow-policies)
+    use_hydro
+    cache/icml/hydro-env/bin/python src/flow_policy_train.py
+    cache/icml/hydro-env/bin/python src/policy_seed_eval.py pack
+    ;;
+  flow-policies)
+    use_hydro
+    cache/icml/hydro-env/bin/python src/policy_seed_eval.py run
+    cache/icml/hydro-env/bin/python src/policy_seed_eval.py replay
+    python src/policy_seed_eval.py stats
+    ;;
+  hydro)
+    use_hydro
     cache/icml/hydro-env/bin/python src/hydro_eval.py
     cache/icml/hydro-env/bin/python src/hydro_audit.py
     python src/hydro_stats.py
     ;;
-  *) echo 'Choose quick, simulate, innovation, pendulum, observers, train-observers, train-pendulum, drive, train, flow-stats, wake, convection or hydro.' >&2; exit 2 ;;
+  *) echo 'Choose quick, simulate, innovation, pendulum, observers, train-observers, train-pendulum, drive, train, flow-stats, wake, convection, hydro, prospective, grid-area, long-flow, train-flow-policies or flow-policies.' >&2; exit 2 ;;
 esac

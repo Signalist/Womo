@@ -134,6 +134,7 @@ def forcing():
     choices=check_lock("controlled_cylinder")
     s=scores(pd.read_csv(inputs("controlled_cylinder","test")),False)
     rows=[]
+    forecast_rows=[]
     for (re,i),g in s.groupby(["re","window"]):
         options=dict(choices[str(re)])
         options["persistence"]=["persistence","O"]
@@ -141,6 +142,11 @@ def forcing():
         assert len(truth)==3
         for k,group in g.groupby("setting"):
             np.testing.assert_allclose(group.true_v2,truth[k],atol=1e-12)
+        for (model,branch), forecasts in g[g.branch.isin(["B","O"])].groupby(["model","branch"]):
+            ordered=forecasts.sort_values("setting")
+            frequency=ordered.loc[ordered.pred_v2.idxmin(),"setting"]
+            forecast_rows.append(dict(re=re,window=i,model=model,branch=branch,mean_mse=ordered.mse.mean(),
+                                      frequency=frequency,regret=truth[frequency]-truth.min()))
         low=truth.index.min()
         for rule in [*options,"low_frequency","hindsight"]:
             if rule in options:
@@ -161,6 +167,23 @@ def forcing():
     summary=decisions.groupby("rule")[["actual_v2","best_v2","regret","correct","rank_r","tie"]].mean()
     summary.to_csv(OUT/"forcing_menu_means.csv")
     print(summary.to_string())
+    decisions.groupby(["re","rule"])[["regret","correct","actual_v2","best_v2"]].mean().to_csv(OUT/"forcing_menu_by_re.csv")
+    errors=pd.DataFrame(forecast_rows)
+    errors.to_csv(OUT/"forcing_menu_model_errors.csv",index=False)
+    matched=decisions[decisions.rule.isin(RULES)].merge(errors,on=["re","window","model","branch"],
+                                                        suffixes=("","_check"),validate="many_to_one")
+    np.testing.assert_allclose(matched.regret,matched.regret_check,rtol=0,atol=1e-14)
+    wide=matched.pivot(index=["re","window"],columns="rule",values=["mean_mse","regret","frequency"])
+    comparisons=[]
+    for rule in ("absolute_gain","fractional_gain","choose_restart"):
+        error=wide.mean_mse[rule]-wide.mean_mse.absolute_error
+        regret=wide.regret[rule]-wide.regret.absolute_error
+        comparisons.append(dict(rule=rule,reference="absolute_error",menus=len(wide),
+                                different_frequency=int((wide.frequency[rule]!=wide.frequency.absolute_error).sum()),
+                                mean_mse_difference=error.mean(),mean_regret_difference=regret.mean(),
+                                same_order=int((error*regret>0).sum()),opposite_order=int((error*regret<0).sum()),
+                                tied_order=int((error*regret==0).sum())))
+    pd.DataFrame(comparisons).to_csv(OUT/"forcing_menu_disagreement.csv",index=False)
     menu=s.groupby(["re","setting","window"]).true_v2.first().reset_index()
     menu.to_csv(OUT/"forcing_menu_truth.csv",index=False)
 
