@@ -3,7 +3,8 @@ from pathlib import Path
 import json
 import numpy as np
 from qualify import Judge,coercivity,risk
-from propose import proposals,problem
+from propose import proposals,problem,maps
+from types import SimpleNamespace
 from validation import Validator
 rows=[]
 lam={}
@@ -15,6 +16,14 @@ for seed in range(88000,88008):
     for ny,N in [(24,48),(24,192),(24,768),(48,192)]:
         t=perf_counter()
         c,s,_=problem(ny,seed,family,count=N)
+        if family=='localized':
+            # Preserve the original 48-scenario proposal indices. Each later
+            # block has a fixed seed, so large catalogues strictly extend it.
+            blocks=[]
+            for block in range(N//48):
+                proxy=SimpleNamespace(sys=c.sys,seed=seed+block*10000,maps=np.empty((48,0)))
+                blocks.append(maps(proxy,'localized',1.2))
+            c.maps=np.concatenate(blocks)
         setup=perf_counter()-t
         t=perf_counter()
         if ny not in lam:
