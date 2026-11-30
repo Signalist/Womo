@@ -120,7 +120,28 @@ def foil():
     pd.DataFrame(details).to_csv(OUT/"foil_selection_contrasts.csv",index=False)
     # Uniformly changing the audit phase in each historical window without changing any forecast.
     data=pd.read_csv(inputs("foil","cal"))
-    # Enumerate all 15 possible offsets around the preselected phase; each represents one valid audit per window.
+    audit_scores=scores(data,True)
+    leave_one=[]
+    for omitted in sorted(audit_scores.re.unique()):
+        shortened=risk_table(audit_scores[audit_scores.re!=omitted])
+        for rule,(m,b) in pick(shortened).items():
+            leave_one.append(dict(omitted_re=omitted,rule=rule,model=m,branch=b,heldout_mse=w.loc[(m,b)].mean()))
+    pd.DataFrame(leave_one).to_csv(OUT/"foil_selection_calibration_sensitivity.csv",index=False)
+    scale=[]
+    for subset,frame in (("calibration_audit",audit_scores),("heldout_grid",s)):
+        mse=risk_table(frame)
+        rmse=risk_table(frame.assign(mse=np.sqrt(frame.mse)))
+        for model in mse.index:
+            a=mse.loc[model]; b=rmse.loc[model]
+            scale.append(dict(subset=subset,model=model,absolute_mse_gain=a.absolute_gain,
+                              mean_fractional_mse_gain=a.fractional_gain,
+                              pooled_fractional_mse_gain=a.absolute_gain/a.S,
+                              pooled_rmse_gain=np.sqrt(a.S)-np.sqrt(a.O),
+                              mean_window_rmse_gain=b.absolute_gain,
+                              mean_fractional_rmse_gain=b.fractional_gain))
+    pd.DataFrame(scale).to_csv(OUT/"foil_model_gain_scale.csv",index=False)
+    # Vary the common offset from the refresh phase across all calibration windows.
+    # These 15 deterministic schedules are a sensitivity, not independent trials.
     sensitivity=[]
     for offset in range(15):
         tmp=data.copy()

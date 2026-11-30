@@ -13,8 +13,8 @@ use_hydro() {
   python src/hydro_fetch.py
   if [[ ! -x cache/icml/hydro-env/bin/python ]]; then
     python -m venv cache/icml/hydro-env
-    cache/icml/hydro-env/bin/python -m pip install -r configs/icml/hydro-requirements.txt
   fi
+  cache/icml/hydro-env/bin/python -m pip install -r configs/icml/hydro-requirements.txt
 }
 case "${1:-quick}" in
   quick)
