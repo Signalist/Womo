@@ -7,8 +7,7 @@ from matched_control import OUT
 from pendulum_model import environment, scenario
 
 
-def main():
-    data=pd.read_csv(OUT/"pendulum_control.csv.gz")
+def replay(data):
     env=environment()
     worst=0.
     for row in data.itertuples(index=False):
@@ -23,7 +22,14 @@ def main():
             J-=reward
         worst=max(worst,abs(J-row.J))
     env.close()
-    assert worst<1e-9 and len(data)==10240
+    assert worst<1e-9
+    return worst
+
+
+def main():
+    data=pd.read_csv(OUT/"pendulum_control.csv.gz")
+    assert len(data)==10240
+    worst=replay(data)
     (OUT/"pendulum_native_replay.json").write_text(json.dumps(dict(executions=len(data),max_error=worst),indent=2)+"\n")
 
 

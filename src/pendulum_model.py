@@ -90,7 +90,35 @@ class PendulumGRU(nn.Module):
         return prediction,filtering
 
 
-def train(seed):
+class MatchedPendulumGRU(PendulumGRU):
+    def __init__(self, centered):
+        super().__init__()
+        self.register_buffer("centered", torch.tensor(centered), persistent=False)
+
+    def read(self, h, action, reading, mask):
+        prior = self.blind(h, action)
+        expected = self.readout(prior)[:, :2]
+        measured_update = super().read(h, action, reading, mask)
+        self_update = super().read(h, action, expected, mask)
+        centered_update = prior + (measured_update - self_update)
+        return torch.where(self.centered, centered_update, measured_update)
+
+
+def observer_model(variant):
+    if variant is None:
+        return PendulumGRU()
+    if variant not in ("ordinary", "centered"):
+        raise ValueError(variant)
+    return MatchedPendulumGRU(centered=variant == "centered")
+
+
+def fit_directory(variant):
+    if variant is None:
+        return FIT
+    return FIT.parent / "pendulum_observers" / variant
+
+
+def train(seed, variant=None):
     torch.manual_seed(seed)
     torch.set_num_threads(1)
     datasets=[]
@@ -100,10 +128,10 @@ def train(seed):
         d["masks"]=torch.from_numpy(np.stack([banks(l) for l in ("locked","crossed")]))
         datasets.append(d)
     tr,va=datasets
-    model=PendulumGRU()
+    model=observer_model(variant)
     opt=torch.optim.AdamW(model.parameters(),lr=.002)
     schedule=torch.optim.lr_scheduler.CosineAnnealingLR(opt,60,eta_min=.0002)
-    checkpoint=FIT/str(seed)
+    checkpoint=fit_directory(variant)/str(seed)
     checkpoint.mkdir(parents=True,exist_ok=False)
     best=np.inf
     with (checkpoint/"curve.csv").open("w",buffering=1) as dest:

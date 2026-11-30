@@ -11,7 +11,7 @@ import torch
 
 from feedback import DEADLINE
 from matched_control import OUT
-from pendulum_model import FIT, SEEDS, TORQUES, PendulumGRU, banks, environment, scenario
+from pendulum_model import SEEDS, TORQUES, banks, environment, fit_directory, observer_model, scenario
 from revision_stats import crossed_bootstrap
 
 FIRST, COUNT = 198000, 256
@@ -84,11 +84,11 @@ def execute(model,initial,prefix_env,noise,masks,last_action,policy):
                 timeouts=timeouts,boundary_ms=json.dumps(times),peak_ms=max(times))
 
 
-def batch(job):
+def batch(job, variant=None, policies=POLICIES):
     seed,ids=job
     torch.set_num_threads(1)
-    model=PendulumGRU().eval()
-    model.load_state_dict(torch.load(FIT/str(seed)/"best.pt",weights_only=True,map_location="cpu"))
+    model=observer_model(variant).eval()
+    model.load_state_dict(torch.load(fit_directory(variant)/str(seed)/"best.pt",weights_only=True,map_location="cpu"))
     model=model.double()
     env=environment()
     rows=[]
@@ -109,7 +109,7 @@ def batch(job):
                     h=model.read(h,torch.tensor([[u/2]],dtype=h.dtype),
                         torch.as_tensor((obs[:2]+noise[k])[None],dtype=h.dtype),
                         torch.as_tensor(masks[k:k+1],dtype=h.dtype))
-                for policy in POLICIES:
+                for policy in policies:
                     row=execute(model,h,env,noise,masks,prefix[-1],policy)
                     rows.append(dict(id=i,seed=seed,layout=layout,**row))
     env.close()
