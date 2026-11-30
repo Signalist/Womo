@@ -2,7 +2,7 @@ import json
 from time import perf_counter
 import numpy as np
 from volumes import HERE,NAMES,volume,tickets,masks
-from reference import effective
+from voxel_reference import effective
 from transport import Transport
 
 

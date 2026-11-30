@@ -10,7 +10,8 @@ HERE=Path(__file__).resolve().parent
 CACHE=HERE.parents[1]/'.cache'/'fieldstudy'
 NASA='https://raw.githubusercontent.com/nasa/puma/65a05d7d693924590e8433f2f402c04c5031845c/'
 NREL='https://raw.githubusercontent.com/NREL/MATBOX_Microstructure_analysis_toolbox/a45bd9625b99d86ffd83ab9047844b41c8ef409c/'
-URLS={'fiber.tif':NASA+'python/pumapy/data/200_fiberform.tif',
+URLS={'steel.ang':'https://raw.githubusercontent.com/pyxem/orix-data/fd9d2fa9b771b60b63956a0001425be7c8a5f141/sdss_ferrite_austenite/sdss_ferrite_austenite.ang',
+      'fiber.tif':NASA+'python/pumapy/data/200_fiberform.tif',
       'nmc.tif':NREL+quote('Data_example/From computed tomography/nmc-1-cal-blackisporepluscbd.tif'),
       'graphite.tif':NREL+quote('Data_example/From computed tomography/graphite-5-cal-blackisporepluscbd.tif'),
       'Berea.7z':'https://ndownloader.figshare.com/files/3216671'}

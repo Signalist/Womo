@@ -18,5 +18,10 @@
     "url": "https://ndownloader.figshare.com/files/3216671",
     "bytes": 3690231,
     "sha256": "3b9cb38acb4dce3c5a693a5adc9b0c08c680aa5935058e37a87da96d55f5eb16"
+  },
+  "steel.ang": {
+    "url": "https://raw.githubusercontent.com/pyxem/orix-data/fd9d2fa9b771b60b63956a0001425be7c8a5f141/sdss_ferrite_austenite/sdss_ferrite_austenite.ang",
+    "bytes": 651687,
+    "sha256": "ac2fc2fc2b8c9c598703c96f9888677bccc9cd88cddd5e78735653fd5504e371"
   }
 }

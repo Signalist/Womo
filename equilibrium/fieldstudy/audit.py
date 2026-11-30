@@ -1,7 +1,7 @@
 import json
 from time import perf_counter,process_time
 import numpy as np
-from reference import effective
+from voxel_reference import effective
 from volumes import HERE,NAMES,volume,tickets,masks
 
 
