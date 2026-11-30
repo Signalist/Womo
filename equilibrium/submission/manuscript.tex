@@ -21,7 +21,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-When does merging two regions of a solved field force another simulation? For a finite catalogue of material scenarios, we give the sharp extrema of tail compliance risk consistent with regional energy sums from one solve. All scenarios share one unknown energy allocation. Parallel and series assemblies realize the two extremes, producing opposite decisions for the same record at interior thresholds. In 128 heterogeneous elastic designs, full energies immediately settled 38. Testing every adjacent pair on those designs found 141 merges that destroyed the decision, 126 on one design. On a connected Darcy mesh, symmetry can hide the installed orientation from every pooled energy. We selected one additional four-cell sum on Berea sandstone and froze it before transfer to a separately scanned rock. Across 1,280 held installations and targets, it reduced additional member solves from 780 to eight, versus 44 for the previous fixed sum. Each section required nine calibrating solves. In 64 complete inverse designs, exact screening and a cheaper bound bought identical sequences. The sharp bounds identify when additional information is necessary and where its precision ceases to change decisions.
+When does discarding spatial information force another simulation? We characterize the sharp extrema of finite tail compliance risk consistent with one set of regional energy sums. For a catalogue of equal-strength disjoint defects, the two endpoints solve different problems on the same region--defect incidence. One balanced allocation attains the lower endpoint for every tail size and contrast. The upper is weighted maximum coverage, NP-hard for variable tail size even for two-element regions and polynomial for ordered intervals. On connected Darcy meshes the ordered upper saved 129 physical solves across two rocks at one of six sensitivity thresholds. At three independently calibrated operating thresholds it bought the same sequences as a cheap relaxation. In a separate hidden-orientation experiment, a four-cell sum selected on one rock reduced additional solves on the other from 780 to eight at the stipulated precision. Bounded readout error and calibration-free comparisons delimit that gain. In 64 complete elastic inverse designs, exact and inexpensive screening also bought identical sequences. The results distinguish certifiable information loss from end-to-end design benefit.
 \end{abstract}
 
 \section{Introduction}
@@ -29,7 +29,7 @@ A numerical solver normally computes a displacement field before returning a sin
 
 Consider a fixed design, loads $F$, and a catalogue of $N$ positive material vectors $a_j$. Let $C_j$ be the compliance in scenario $j$. The requirement is $\R(C)\le\tau$, where $\R$ averages the largest $k$ entries. Finding one scenario with an impressive score rarely proves that requirement. An algorithm can instead obtain a field from an expensive solve, intersect the intervals it implies for all scenarios, and stop as soon as every vector still compatible with the intervals gives the same decision. A coarse optimizer can propose the designs and rank the first query.
 
-We study the information a client needs to qualify a design. For an unknown assembly, Theorem~\ref{thm:joint} characterizes the range of risk compatible with one regional record. For a calibrated Darcy installation on a known mesh, we exhibit identical regional records for which either first defect query can leave the decision unresolved. We then select one supplementary spatial sum on one rock and test the frozen choice on a separately acquired rock. Complete inverse design runs measure what these distinctions buy once alternative certificates, calibration and proposal costs are included.
+We study the information a client needs to qualify a design. For an unknown assembly, Theorem~\ref{thm:joint} characterizes the range of risk compatible with one regional record. Theorem~\ref{thm:coverage} identifies a disjoint-defect family in which one observation supports all lower tails while even the upper-tail decision encodes a combinatorial covering problem. For a calibrated Darcy installation on a known mesh, we exhibit identical regional records for which either first defect query can leave the decision unresolved. We then select one supplementary spatial sum on one rock and test the frozen choice on a separately acquired rock. Complete inverse design runs measure what these distinctions buy once alternative certificates, calibration and proposal costs are included.
 
 \section{Information available to a query}
 For linear elasticity with fixed support, write
@@ -73,6 +73,7 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \bibliography{references}
 \bibliographystyle{icml2027}
 \appendix
+\input{coverage-appendix}
 \input{decision-appendix}
 \input{historical-resolution}
 \input{legacy-query}

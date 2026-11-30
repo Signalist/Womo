@@ -1,0 +1,2 @@
+63 nonempty labeled graphs x 4 tail sizes; 108 exhaustive interval/source cases.
+64 sections x 33 independent physical checks; all 2,304 acquisition traces; 50 MILP comparisons.

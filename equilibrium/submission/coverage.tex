@@ -1,0 +1,28 @@
+\subsection{A balanced load and a coverage problem determine opposite endpoints}
+Suppose each scenario weakens one of $N$ disjoint defects by the same factor $0<\eta<1$, and the defects partition all elements. At nominal, $I_g$ is the set of defect indices intersecting group $g$. Allocate its mass $P_g$ among those indices in any proportions. Let $x_j$ be the resulting mass at defect $j$. Write $H(S)=\sum_{g:I_g\cap S\ne\varnothing}P_g$, $\beta=1-\eta$, and $\delta=1/\eta-1$.
+
+\begin{theorem}[Two endpoints of a disjoint-defect catalogue]\label{thm:coverage}
+Let $x^*$ minimize $\sum_j x_j^2$ over the feasible allocations of mass. For every $k$ and every $\eta$ the sharp normalized endpoints, interpreted in the closure for strictly positive shares, are
+\begin{align}
+ b_- &= R_k\big((1/(1-\beta x_j^*))_j\big),\nonumber\\
+ b_+ &= 1+\frac{\delta}{k}\max_{|S|=k} H(S).\label{eq:cover}
+\end{align}
+For variable $k$, computing $b_+$ is NP-hard even if each region has equal mass and contains just two elements. If every $I_g$ is an interval in a public order, both endpoints can be computed in polynomial time.
+\end{theorem}
+\begin{proof}
+The parallel and series scores of Theorem~\ref{thm:joint} are respectively $1/(1-\beta x_j)$ and $1+\delta x_j$. For a fixed tail $S$, precisely the mass in regions meeting $S$ can be assigned to it. This gives the upper formula.
+
+In a minimum-norm allocation, a group sending positive mass to $j$ has no available index of strictly smaller load. Otherwise a small transfer decreases the squared norm. For any level $t$, all mass received in $A=\{j:x_j^*>t\}$ therefore comes from groups wholly contained in $A$. Every allocation $x$ must place at least that mass in $A$. Consequently
+\[
+ \sum_j (x_j-t)_+\ \ge\ x(A)-t|A|
+ \ \ge\ \sum_j (x^*_j-t)_+.
+\]
+The total mass is fixed. These inequalities imply that $x^*$ minimizes the sum of any convex function of the coordinates (first verify for piecewise-linear convex functions, then take limits). Apply this to $(1/(1-\beta z)-\lambda)_+$ for each $\lambda$ and minimize the usual top-$k$ representation over $\lambda$ \citep{rockafellar}. This proves the lower formula simultaneously for all tails and contrasts. It specializes classical minimum-norm base theory \citep{fujishige1980}.
+
+For hardness, create one scenario per vertex of a graph and one equally weighted two-element group per edge, with one element assigned to each endpoint. The maximum in (\ref{eq:cover}) is the largest fraction of edges touched by $k$ vertices. Its equality to one decides Vertex Cover \citep{karp1972}. With interval incidences, the upper is weighted interval stabbing. For the lower, a set forcing the highest mass per index can be chosen to be an interval. Choosing a maximum-density run, removing it, and iterating gives the balanced loads. Appendix~\ref{app:coverage} proves this step and gives both algorithms.
+\end{proof}
+
+For example, take the six edges on four vertices, $k=2$ and $\eta=1/2$. Summing independent local tail maxima gives $3/2$, as does taking the largest two coordinate uppers. Any two vertices touch only five edges, so the sharp upper is $17/12$. The balanced load is $1/4$ at every vertex, giving a lower of $8/7$. A requirement of $1.45C_0$ is already certified by the regional record. The hardness is about variable catalogue and tail size over the unknown-assembly class. It is compatible with direct enumeration for fixed small $k$ and with tighter answers from a known assembly.
+
+\paragraph{When does the exact ordered tail change a purchase?}
+We evaluated Theorem~\ref{thm:coverage} on a different set of 32 Darcy sections per rock. Each has 32 vertical strip defects, a top-eight requirement, and released regions meeting contiguous strips. There are 10,518,300 eight-member tails. The ordered algorithm handles each post-solve source through interval coverage. We compared it with a cheap regional certificate along the same upper-first acquisition order. All four interfaces and both threshold panels are detailed in Appendix~\ref{app:coverage}. At the three operating requirements derived from separate development sections, exact and cheap bought identical sequences on all 192 cases (4,638 total solves each). The scalar and full-field comparators bought 6,280 and 1,901. Across the six sensitivity cutoffs the exact upper changed 57 of 384 paths. All 57 were at $1.20C_0$, where it settled all 64 sections at nominal and reduced total solves from 193 to 64. At that cutoff online times fell from 117 to 69 ms over the 64 cases. Across the whole sensitivity grid the ordered method took 3.97 s online versus 3.45 s for the cheap bound. This comparison prices the identification of an unnecessary solve as well as the solve itself.
