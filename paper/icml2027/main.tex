@@ -52,7 +52,14 @@ OpenAI Codex contributed substantively to literature search, hypotheses, experim
 
 \bibliography{refs}
 \bibliographystyle{icml2027}
+\clearpage
 \appendix
+\section{Additional flow comparisons}\label{sec:flowdetails}
+\begin{figure*}[t]
+\centering\includegraphics[width=.96\textwidth]{flow_rankings.pdf}
+\caption{Does a better deployed model gain more from the readings? Horizontal position gives its reduction in measured error or native cost relative to the competitor (positive favors the fine-tuned DeepONet, U-Net or GPPO). Vertical position gives its extra benefit from actual readings relative to its matched reference (positive favors the same model). Points represent a Reynolds number, convection trajectory or pair of initial flows. Diamonds mark paired means. The cylinder and convection experiments resolve opposite mean benefit rankings. HydroGym resolves the cost advantage and leaves the benefit difference uncertain. Each panel uses its own units and scale.}
+\label{fig:flowrank}
+\end{figure*}
 \input{appendix.tex}
 \input{matched_plants.tex}
 \section{Detailed schedule and model comparisons}
