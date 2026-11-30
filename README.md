@@ -2,6 +2,7 @@
 
 当前成果是有限制造情形下的分级弹性设计验收。一次平衡场求解给整个情形目录提供柔顺度区间，再据此决定是否需要下一次真实求解。论文、冻结实验和可执行的验收入口均在 equilibrium 目录。
 
+- [九块砂岩上的共同风险下界、折衷损失和最强基线](equilibrium/reuse/REPORT.md) · [下一步计划](STATUS.md)
 - [重叠缺陷何时可以共用一次分配、固定流量的完整设计与连续压降核验](equilibrium/throughflow/REPORT.md)
 - [研究决定与推进判据](STATUS.md) · [九块砂岩上的有界误差选点对照](equilibrium/multirock/REPORT.md)
 - [共享能量下的尾部锐界、精确计算的难度与读数误差](equilibrium/margins/REPORT.md)

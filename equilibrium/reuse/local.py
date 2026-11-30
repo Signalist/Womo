@@ -1,6 +1,5 @@
 """One exact common-tail certificate, versus individual tail programs."""
 import argparse
-import itertools
 import json
 import random
 from fractions import Fraction
@@ -92,7 +91,7 @@ def validate(mass,background,record):
 def select(mass,background,method):
     m=np.array(mass)
     b=np.array(background)
-    if not any(b):
+    if not any(b) and sum(mass)==Q:
         fast=balanced_parities(m)
         if fast is not None:
             return dict(decision='yes',allocation=dict(denominator=272,numerators=fast)),0

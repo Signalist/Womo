@@ -7,10 +7,10 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newcommand{\R}{R_k}
 \newcommand{\tr}{\operatorname{tr}}
-\icmltitlerunning{How Much Spatial Information Does a Risk Certificate Need?}
+\icmltitlerunning{When Do Tail-Risk Bounds Share a Physical Witness?}
 \begin{document}
 \twocolumn[
-\icmltitle{How Much Spatial Information Does a Risk Certificate Need?}
+\icmltitle{When Do Tail-Risk Bounds Share a Physical Witness?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -21,7 +21,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-When does discarding spatial information force another simulation? We characterize the sharp extrema of finite tail compliance risk consistent with one set of regional energy sums. For equal-strength disjoint defects, one balanced allocation attains the lower endpoint for all tails and contrasts. The upper is weighted maximum coverage, NP-hard in general and tractable for ordered intervals. For overlapping defects of fixed multiplicity within each region, one allocation per record works across tails and contrasts for every known single-hit background exactly when each region's footprints satisfy matroid basis exchange. Each failed exchange yields two conflicting tail sizes at all contrasts under one explicit background. A moving blockage violates exchange yet admits reuse on 32 individual Darcy records. On connected Darcy meshes the exact upper saved 129 solves at one sensitivity threshold and none at three independently calibrated operating thresholds. In a fixed-flow design search it matched a cheap bound on all 32 problems. Independent continuum pressure enclosures then overturned four of 31 coarse-grid candidate acceptances. A separate nine-specimen experiment found that a label-blind rule matched decision-aware selection of a read under bounded error.
+Regional energy sums constrain the response of a structure to many defects at once. Can the same allocation of the unobserved energy attain the sharp lower risk for every tail objective? For equal-strength defects with arbitrary overlap, we give a criterion that depends only on the catalogue. In every region, its inclusion-minimal sets of affected scenarios must form the bases of a matroid. This is necessary and sufficient for reuse under every known single-scenario background. A failed exchange specifies two tail sizes, a background supported in one region, and a positive lower bound on the cost of any compromise at each contrast. A test on a given record requires just the load-level cuts of one candidate allocation. On measured textures from nine sandstones, all 144 digital Darcy records admit reuse for the two-column component of a simulated tapered blockage. Including its single-column component from the same flow field breaks reuse on 117 sections. In a separate constructed stress test on two rocks, the best compromise costs 0.25--0.45\% of nominal response at half strength. A fixed-flow design search found no saving over inexpensive screening.
 \end{abstract}
 
 \section{Introduction}
@@ -29,7 +29,7 @@ A numerical solver normally computes a displacement field before returning a sin
 
 Consider a fixed design, loads $F$, and a catalogue of $N$ positive material vectors $a_j$. Let $C_j$ be the compliance in scenario $j$. The requirement is $\R(C)\le\tau$, where $\R$ averages the largest $k$ entries. Finding one scenario with an impressive score rarely proves that requirement. An algorithm can instead obtain a field from an expensive solve, intersect the intervals it implies for all scenarios, and stop as soon as every vector still compatible with the intervals gives the same decision. A coarse optimizer can propose the designs and rank the first query.
 
-We study the information a client needs to qualify a design. For an unknown assembly, Theorem~\ref{thm:joint} characterizes the range of risk compatible with one regional record. Theorem~\ref{thm:coverage} identifies a disjoint-defect family in which one observation supports all lower tails while even the upper-tail decision encodes a combinatorial covering problem. Theorem~\ref{thm:overlap} characterizes which overlapping catalogues retain a common lower allocation under known background energy. For a calibrated Darcy installation on a known mesh, we exhibit identical regional records for which either first defect query can leave the decision unresolved. We then select one supplementary spatial sum on one rock and test the frozen choice on a separately acquired rock. Complete inverse design runs measure what these distinctions buy once alternative certificates, calibration and proposal costs are included.
+We study the information a client needs to qualify a design. For an unknown assembly, Theorem~\ref{thm:joint} characterizes the range of risk compatible with one regional record. Theorem~\ref{thm:coverage} identifies a disjoint-defect family in which one observation supports all lower tails while even the upper-tail decision encodes a combinatorial covering problem. Theorem~\ref{thm:overlap} characterizes overlapping catalogues that retain a common lower allocation under every known background. For one record the test reduces to counting how many scenario indices each footprint hits above each distinct load level. Quantifying the excess of a common allocation distinguishes exact mathematical incompatibility from a costly decision. For a calibrated Darcy installation on a known mesh, we exhibit identical regional records for which either first defect query can leave the decision unresolved. We then select one supplementary spatial sum on one rock and test the frozen choice on a separately acquired rock. Complete inverse design runs measure what these distinctions buy once alternative certificates, calibration and proposal costs are included.
 
 \section{Information available to a query}
 For linear elasticity with fixed support, write
@@ -51,12 +51,13 @@ The lower bound optimizes over multiples of $u_0$. The upper uses the same balan
 \input{resolution}
 \input{joint}
 
-\section{Selecting one additional observation}\label{sec:transfer}
-\input{readout}
+\paragraph{What can one more observation buy?}
+On a separate calibrated hidden-orientation problem, at nominal precision a four-cell energy read fixed on Berea reduced paid member solves on held-out Bei from 780 to eight. Direct member tests were cheaper on cold deployments. At a bounded read error, a label-blind rule and a decision-aware rule chose the same four cells on nine external rocks (Appendix~\ref{sec:transfer}).
 \section{Consequences for inverse design}
 \input{decision-results}
 
 \section{Relation to prior work and scope}
+Finite translations exposing nested coordinate sums and the existence of a common optimum on translated base polyhedra have direct precedents \citep{schoot}. Appendix~\ref{app:exchange} identifies the implication for constant-size footprints. Our obstruction works for a specified physical response at each contrast, locates the two conflicting objectives in one region and bounds the price of their incompatibility.
 Equilibrated internal forces have been used for conservative reciprocal-stiffness compliance approximations \citep{peeters}. Certified reduced bases reconstruct displacement and stress fields with error control \citep{hoang}. Risk-averse PDE optimization also benefits from locally adapted reduced models \citep{zou}. \citet{fujiyama} optimize worst-case compliance CVaR over uncertain load distributions. Here the scenario weights and loads are fixed; the unknown is the spatial distribution of energy consistent with one released record. We build on the classical variational bounds. The regional theorem characterizes the endpoints after discarding within-region energies. Theorem~\ref{thm:joint} accounts for the same unknown allocation across all scenarios; separately sharp coordinate intervals can admit an impossible tail. Two policies that share the same regional observations can still require substantially different resolutions once query choices depend on those observations.
 
 \citet{sui} use score intervals to certify top-set selection with expected-shortfall scores, compute a minimum hindsight certificate for a realized instance, and discuss shared primitives. We use a physical law to constrain other coordinates after a query; Theorem~\ref{thm:width} chooses a list before any of its answers to guarantee a residual diameter across all answers. Its pivot calculation shares standard expected-shortfall machinery with earlier methods. Instance-dependent packing analyses also appear in certified zeroth-order Lipschitz optimization \citep{bachoc}. Here the prospective bound takes a measured energy box and a binary requirement as input. A topology generator or a learned ranking can supply proposals, but cannot alone certify this finite fine-grid requirement.
@@ -75,6 +76,8 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \appendix
 \input{coverage-appendix}
 \input{exchange-appendix}
+\section{Selecting one additional observation}\label{sec:transfer}
+\input{readout}
 \input{decision-appendix}
 \input{historical-resolution}
 \input{legacy-query}
