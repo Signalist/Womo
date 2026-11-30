@@ -1,0 +1,6 @@
+first decision proposal 0.0024148523807525635
+first decision old_fd 0.0063495934009552
+first decision exact 0.013335168361663818
+first decision coarse 0.0038179010152816772
+first decision reuse 0.0034512393176555634
+completed historical_replay 20

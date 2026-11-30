@@ -1,0 +1,25 @@
+stage,group,case,count,n,seeds
+test,A,passive_success_ambiguous,48,48,711000 711001 711002 711003 711004 711005 711006 711007 711008 711009 711010 711011 711012 711013 711014 711015 711016 711017 711018 711019 711020 711021 711022 711023 711024 711025 711026 711027 711028 711029 711030 711031 711032 711033 711034 711035 711036 711037 711038 711039 711040 711041 711042 711043 711044 711045 711046 711047
+test,A,fixed_more_first_information_but_costlier,30,48,711001 711003 711004 711005 711006 711007 711008 711009 711010 711011 711012 711013 711014 711018 711019 711022 711024 711025 711026 711027 711029 711032 711033 711034 711035 711041 711042 711043 711045 711046
+test,A,dual_more_first_information_lower_continuation_and_total,0,48,
+test,A,using_first_observation_saves_over_10pct_continuation,3,48,711003 711008 711040
+test,A,outside_confident_and_costlier_than_feedback_minimax,0,48,
+test,A,outside_confident_and_costlier_than_oracle,0,48,
+test,B,passive_success_ambiguous,0,48,
+test,B,fixed_more_first_information_but_costlier,30,48,711001 711003 711004 711005 711006 711007 711008 711009 711010 711011 711012 711013 711014 711018 711019 711022 711024 711025 711026 711027 711029 711032 711033 711034 711035 711041 711042 711043 711045 711046
+test,B,dual_more_first_information_lower_continuation_and_total,0,48,
+test,B,using_first_observation_saves_over_10pct_continuation,4,48,711027 711036 711037 711038
+test,B,outside_confident_and_costlier_than_feedback_minimax,0,48,
+test,B,outside_confident_and_costlier_than_oracle,0,48,
+outside,A,passive_success_ambiguous,24,24,712000 712001 712002 712003 712004 712005 712006 712007 712008 712009 712010 712011 712012 712013 712014 712015 712016 712017 712018 712019 712020 712021 712022 712023
+outside,A,fixed_more_first_information_but_costlier,7,24,712003 712007 712014 712015 712016 712021 712022
+outside,A,dual_more_first_information_lower_continuation_and_total,0,24,
+outside,A,using_first_observation_saves_over_10pct_continuation,1,24,712011
+outside,A,outside_confident_and_costlier_than_feedback_minimax,0,24,
+outside,A,outside_confident_and_costlier_than_oracle,0,24,
+outside,B,passive_success_ambiguous,0,24,
+outside,B,fixed_more_first_information_but_costlier,0,24,
+outside,B,dual_more_first_information_lower_continuation_and_total,0,24,
+outside,B,using_first_observation_saves_over_10pct_continuation,0,24,
+outside,B,outside_confident_and_costlier_than_feedback_minimax,3,24,712000 712001 712011
+outside,B,outside_confident_and_costlier_than_oracle,24,24,712000 712001 712002 712003 712004 712005 712006 712007 712008 712009 712010 712011 712012 712013 712014 712015 712016 712017 712018 712019 712020 712021 712022 712023

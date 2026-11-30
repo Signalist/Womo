@@ -1,0 +1,5 @@
+{'method': 'proposal', 'process_total_ms': 644.0145671367645, 'first_ms': 1.1269599199295044, 'resident_median_ms': 0.5642343312501907}
+{'method': 'old_fd', 'process_total_ms': 2617.8215704858303, 'first_ms': 1778.1982757151127, 'resident_median_ms': 5.255473777651787}
+{'method': 'exact', 'process_total_ms': 4101.400822401047, 'first_ms': 3333.907388150692, 'resident_median_ms': 3.3140182495117188}
+{'method': 'reuse', 'process_total_ms': 2512.0974220335484, 'first_ms': 1763.860333710909, 'resident_median_ms': 2.354191616177559}
+{'method': 'coarse', 'process_total_ms': 4243.722751736641, 'first_ms': 3470.8755053579807, 'resident_median_ms': 2.6439260691404343}

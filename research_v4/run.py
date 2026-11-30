@@ -30,12 +30,13 @@ log = dict(command=cmd, cwd=folder.name, timestamp=datetime.now(timezone.utc).is
            python=platform.python_version(), libraries={p:metadata.version(p) for p in ['numpy','scipy','numba','torch']},
            cpu=next(x.split(':')[-1].strip() for x in Path('/proc/cpuinfo').read_text().splitlines() if x.startswith('model name')),
            threads=1, workers=1, gpu_seconds=0, timeout_seconds=580)
+baseline = resource.getrusage(resource.RUSAGE_CHILDREN)
 start = time.perf_counter()
 with (dest/'stdout.txt').open('w') as out, (dest/'stderr.txt').open('w') as err:
     status = subprocess.run(['timeout','580',*cmd], cwd=folder, env=env, stdout=out, stderr=err).returncode
 usage = resource.getrusage(resource.RUSAGE_CHILDREN)
-log.update(wall_s=time.perf_counter()-start,user_s=usage.ru_utime,system_s=usage.ru_stime,exit_code=status)
+log.update(wall_s=time.perf_counter()-start,user_s=usage.ru_utime-baseline.ru_utime,system_s=usage.ru_stime-baseline.ru_stime,
+           cpu_accounting="child counter delta",exit_code=status)
 (dest/'execution.json').write_text(json.dumps(log, indent=2)+'\n')
 print(task,label,status,log['wall_s'])
 sys.exit(status)
-

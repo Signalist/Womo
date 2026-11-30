@@ -1,0 +1,3 @@
+test 960 episodes reproduced incl. observations, actions and costs
+outside 480 episodes reproduced incl. observations, actions and costs
+transfer 288 episodes reproduced incl. observations, actions and costs

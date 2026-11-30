@@ -1,0 +1,164 @@
+{
+  "experiment_commands": 17,
+  "command_wall_sum_s": 108.13346603512764,
+  "cpu_user_plus_system_upper_bound_s": 149.339349,
+  "cpu_note": "First 15 runs recorded the end value of RUSAGE_CHILDREN. A shell can pass in counters from previous subprocesses through exec. Files are preserved; the sum is a conservative upper bound. Both complete replays use end minus start for exact command-level CPU accounting.",
+  "full_replays": {
+    "task_02_information_for_control": {
+      "wall_s": 20.440375957638025,
+      "user_s": 20.108079000000004,
+      "system_s": 0.20744,
+      "cpu_accounting": "child counter delta"
+    },
+    "task_01_amortized_response": {
+      "wall_s": 11.055632516741753,
+      "user_s": 10.750824,
+      "system_s": 0.23445099999999996,
+      "cpu_accounting": "child counter delta"
+    }
+  },
+  "parallelism": "Each experiment uses one local process and one configured numerical thread. The startup benchmark launches five separate Python processes sequentially. Held-out timing runs were sequential.",
+  "gpu_count": 0,
+  "gpu_s": 0,
+  "training_data_or_weights_download_bytes": 0,
+  "numba_cache_retained_bytes": 1463454,
+  "runs": [
+    {
+      "path": "task_01_amortized_response/runs/adjoint/execution.json",
+      "exit": 0,
+      "wall_s": 8.627084955573082,
+      "user_s": 7.938992,
+      "system_s": 0.47420799999999996,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_01_amortized_response/runs/dev/execution.json",
+      "exit": 0,
+      "wall_s": 5.711644731462002,
+      "user_s": 5.342441,
+      "system_s": 0.334532,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_01_amortized_response/runs/figure/execution.json",
+      "exit": 0,
+      "wall_s": 1.1868426501750946,
+      "user_s": 14.791892,
+      "system_s": 1.040486,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_01_amortized_response/runs/historical_replay/execution.json",
+      "exit": 0,
+      "wall_s": 1.6894255727529526,
+      "user_s": 1.5686749999999998,
+      "system_s": 0.104095,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_01_amortized_response/runs/replay/execution.json",
+      "exit": 0,
+      "wall_s": 11.055632516741753,
+      "user_s": 10.750824,
+      "system_s": 0.23445099999999996,
+      "cpu_accounting": "child counter delta"
+    },
+    {
+      "path": "task_01_amortized_response/runs/selection/execution.json",
+      "exit": 0,
+      "wall_s": 3.2250271029770374,
+      "user_s": 4.142271,
+      "system_s": 3.409806,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_01_amortized_response/runs/startup/execution.json",
+      "exit": 0,
+      "wall_s": 14.771497305482626,
+      "user_s": 13.626937999999999,
+      "system_s": 0.9396639999999999,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_01_amortized_response/runs/summaries/execution.json",
+      "exit": 0,
+      "wall_s": 0.491405226290226,
+      "user_s": 0.35847599999999996,
+      "system_s": 0.086583,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_01_amortized_response/runs/test/execution.json",
+      "exit": 0,
+      "wall_s": 10.575309861451387,
+      "user_s": 10.477753,
+      "system_s": 0.076016,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_02_information_for_control/runs/dev/execution.json",
+      "exit": 0,
+      "wall_s": 6.249568980187178,
+      "user_s": 5.924366,
+      "system_s": 0.288759,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_02_information_for_control/runs/outside/execution.json",
+      "exit": 0,
+      "wall_s": 5.64553564786911,
+      "user_s": 27.704063,
+      "system_s": 0.40918299999999996,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_02_information_for_control/runs/replay/execution.json",
+      "exit": 0,
+      "wall_s": 20.440375957638025,
+      "user_s": 20.108079000000004,
+      "system_s": 0.20744,
+      "cpu_accounting": "child counter delta"
+    },
+    {
+      "path": "task_02_information_for_control/runs/selection/execution.json",
+      "exit": 1,
+      "wall_s": 0.9180993996560574,
+      "user_s": 0.876914,
+      "system_s": 0.081383,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_02_information_for_control/runs/selection_retry/execution.json",
+      "exit": 0,
+      "wall_s": 2.470772407948971,
+      "user_s": 2.392505,
+      "system_s": 0.11422199999999999,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_02_information_for_control/runs/summaries/execution.json",
+      "exit": 0,
+      "wall_s": 1.2386718317866325,
+      "user_s": 1.585791,
+      "system_s": 0.15503799999999998,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_02_information_for_control/runs/test/execution.json",
+      "exit": 0,
+      "wall_s": 10.006451427936554,
+      "user_s": 9.88207,
+      "system_s": 0.10346899999999999,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    },
+    {
+      "path": "task_02_information_for_control/runs/transfer/execution.json",
+      "exit": 0,
+      "wall_s": 3.8301204591989517,
+      "user_s": 3.575055,
+      "system_s": 0.23290899999999998,
+      "cpu_accounting": "cumulative child counters at command exit; upper bound"
+    }
+  ],
+  "external_compute": false
+}

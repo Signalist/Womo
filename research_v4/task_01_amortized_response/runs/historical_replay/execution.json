@@ -1,0 +1,39 @@
+{
+  "command": [
+    "/usr/bin/python",
+    "-u",
+    "audit.py",
+    "historical_replay"
+  ],
+  "cwd": "task_01_amortized_response",
+  "timestamp": "2026-11-30T00:58:38.347186+00:00",
+  "revision": "9f9252e8fa0165126dfef5c002849b53a7e2e108",
+  "hashes": {
+    "run.py": "c3f944eb774c05300af66560fbb0cb6c1fc5a6e492e7f7ed81682b7e6a9c008f",
+    "task_02_information_for_control/experiment.py": "9c8852e33cae7915fa93b34a1f8855b48cde6b29545468fed51d86d081c81dd2",
+    "task_02_information_for_control/policy.py": "d8356e49d807bb5d85a25f7c86dd4afc0906a9cf051060cd824cb64088e20091",
+    "task_01_amortized_response/response.py": "2f375773f19178bb7fe51d76b26077c406a28cf10527580f604ebf3909f8a691",
+    "task_01_amortized_response/adjoint_check.py": "d9199c4cfdaa6eac45c4d54c673b24452643a4a5740085e73aaf2a5aaedf7ed8",
+    "task_01_amortized_response/audit.py": "dba242f50269554b3797377a2c27d342040082d8c9bd76460cc1c791309e593d",
+    "task_02_information_for_control/protocol.json": "b555559af2a65adda4de5d43587c644c570f78aad813e7c6236763d3ef8535e1",
+    "task_01_amortized_response/protocol.json": "36fa66a7ee056992956367a65dce3a5ade59334e2428ea7eeec3647a6963f89d",
+    "task_02_information_for_control/selection.json": "c1b4b51a030afcf9b9d33121b01d17fccce94c272f7f4e43bcf5cdcf1efe9abc",
+    "task_01_amortized_response/selection.json": "7d6fde57be5aac92ba72798454faa18d247381d5530850edfaf77be2292eb74c"
+  },
+  "python": "3.12.3",
+  "libraries": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "numba": "0.59.1",
+    "torch": "2.8.0a0+5228986c39.nv25.6"
+  },
+  "cpu": "INTEL(R) XEON(R) GOLD 6530",
+  "threads": 1,
+  "workers": 1,
+  "gpu_seconds": 0,
+  "timeout_seconds": 580,
+  "wall_s": 1.6894255727529526,
+  "user_s": 1.5686749999999998,
+  "system_s": 0.104095,
+  "exit_code": 0
+}

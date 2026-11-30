@@ -1,0 +1,6 @@
+first decision proposal 0.0008376911282539368
+first decision old_fd 0.005063895136117935
+first decision exact 0.012139622122049332
+first decision coarse 0.0025627315044403076
+first decision reuse 0.0021125711500644684
+completed test 32
