@@ -1,0 +1,26 @@
+{
+  "cal": {
+    "phase_rows": 5400,
+    "max_phase_rmse_difference": 2.4712479250454944e-09
+  },
+  "test": {
+    "phase_rows": 16200,
+    "max_phase_rmse_difference": 2.963890098628408e-09
+  },
+  "independently_fetched_and_recomputed_menu_rows": 210,
+  "phase_sse_rows": 21600,
+  "distinct_confirmatory_records": 30,
+  "validation_records": 30,
+  "distinct_confirmatory_re": 10,
+  "max_unbiased_design_identity_error": 8.673617379884035e-19,
+  "independently_recomputed_phase_errors": {
+    "B": 45,
+    "S": 45,
+    "O": 45
+  },
+  "max_phase_rmse_difference": {
+    "B": 3.8619625379598954e-10,
+    "S": 1.2613953406098721e-09,
+    "O": 9.391410722009441e-10
+  }
+}

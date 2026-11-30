@@ -96,7 +96,8 @@ def evaluate(job):
                 cell=lattice==phase
                 dr,dc=residual[:,cell],change[:,cell]
                 response.append(dict(sim=sim,start=start,window=r["window"],re=re,model=name,phase=phase,
-                                     count=dr.size,delta_squared=np.square(dc).sum(),dot=np.sum(dr*dc)))
+                                     count=dr.size,delta_squared=np.square(dc).sum(),dot=np.sum(dr*dc),
+                                     self_squared=np.square(dr).sum(),observed_squared=np.square(dr-dc).sum()))
         for branch,v in pred.items():
             assert v.shape==truth.shape and np.isfinite(v).all()
             sq=(truth-v)**2
