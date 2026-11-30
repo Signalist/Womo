@@ -1,0 +1,22 @@
+{
+  "fiber.tif": {
+    "url": "https://raw.githubusercontent.com/nasa/puma/65a05d7d693924590e8433f2f402c04c5031845c/python/pumapy/data/200_fiberform.tif",
+    "bytes": 8032481,
+    "sha256": "161d8a26f91538ca0edcf2924e676154e4b17111edd1cd3e3db363abdf0b1f8e"
+  },
+  "nmc.tif": {
+    "url": "https://raw.githubusercontent.com/NREL/MATBOX_Microstructure_analysis_toolbox/a45bd9625b99d86ffd83ab9047844b41c8ef409c/Data_example/From%20computed%20tomography/nmc-1-cal-blackisporepluscbd.tif",
+    "bytes": 11435844,
+    "sha256": "35e52d0dadcabb8705b8ea73c60b5fa0ab2290bc2b5fd63a6f453822cc03c294"
+  },
+  "graphite.tif": {
+    "url": "https://raw.githubusercontent.com/NREL/MATBOX_Microstructure_analysis_toolbox/a45bd9625b99d86ffd83ab9047844b41c8ef409c/Data_example/From%20computed%20tomography/graphite-5-cal-blackisporepluscbd.tif",
+    "bytes": 7937336,
+    "sha256": "a4a44c71a3ac29b4d1545dc21bb95f83f3cf2b53e31c64a693ea4150201ad902"
+  },
+  "Berea.7z": {
+    "url": "https://ndownloader.figshare.com/files/3216671",
+    "bytes": 3690231,
+    "sha256": "3b9cb38acb4dce3c5a693a5adc9b0c08c680aa5935058e37a87da96d55f5eb16"
+  }
+}
