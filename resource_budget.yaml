@@ -67,3 +67,6 @@ half_strength_compromise:
   scope: all 144 archived tapered sandstone sections using per-specimen normalization
   limit: 12500 small LPs, one CPU thread, 18 CPU minutes, 24 MiB compressed witnesses, no PDE solves
   stop: certified absolute width at most 1e-6 or at three grids or the resource cap
+single_allocation_controls:
+  scope: the archived aggregate witness and the classical Euclidean minimum-norm point on each of 144 records
+  limit: one CPU thread, 240 CPU seconds, 5 MiB extra witnesses, no new flow solves
