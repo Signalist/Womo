@@ -8,7 +8,7 @@ Over assemblies compatible with $(C_0,P,r)$, the infimum and supremum of $R_k(C)
  b_+ &=\max_{|S|=k}\sum_gP_g\max_{e\in g}
                   \frac1k\sum_{j\in S}r_{je}^{-1}. \label{eq:joint}
 \end{align}
-If $C_0 b_-<\tau<C_0 b_+$, two assemblies with the same release have opposite verdicts. If only a new member solve can provide information, at least one is necessary. The maximum on the right also gives a sufficient acceptance test at equality.
+If $C_0 b_-<\tau<C_0 b_+$, two assemblies with the same release have opposite verdicts. If only a new member solve can provide information, at least one is necessary. Every compatible assembly qualifies if $C_0b_+\le\tau$ and fails if $C_0b_->\tau$. At $C_0 b_-=\tau<C_0 b_+$, ambiguity requires that a compatible assembly attain the lower endpoint.
 \end{theorem}
 \begin{proof}
 Fix $p$. Monotonicity applies the two variational bounds in (\ref{eq:field}) to the entire tail. A parallel assembly with nominal stiffness shares $p$ attains all lower scores simultaneously; a series assembly with the same nominal compliance shares attains all upper scores simultaneously. Scale both to $C_0$. The upper tail maximizes over size-$k$ sets. For a fixed set each region puts all its mass on its maximizing element. Optimizing the parallel scores gives the convex lower problem. Strict witnesses persist after mixing a boundary allocation with a positive one in each positive-mass region.

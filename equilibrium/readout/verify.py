@@ -58,7 +58,9 @@ def verify_deployments():
     for name,_,size,sha in FILES:
         assert (CACHE/name).stat().st_size==size and digest(CACHE/name)==sha
     raw = {k:volume(k) for k in ('berea','bei')}
-    assert sum(int(v.sum(dtype=np.int64)) for v in raw['bei'])==66679025
+    for k,pore_label,expected in [('bei',1,66679025),('berea',0,12572994)]:
+        assert all(v.max()<=1 for v in raw[k])
+        assert sum(np.count_nonzero(v==pore_label) for v in raw[k])==expected
     p,d = load('predictions'),load('deployments')
     assert d['prediction_sha256']==digest(HERE/'predictions.json')
     selected = load('development')['selected']

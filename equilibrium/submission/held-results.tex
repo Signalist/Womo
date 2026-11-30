@@ -1,0 +1,22 @@
+\paragraph{Independent rock, frozen targets.}
+We froze five normalized thresholds from Berea, the positions, quantization at $10^{-6}$ of nominal compliance and all eight installations before evaluating a separately acquired sandstone micro-CT volume \citep{bei}. Both rocks contributed 32 sections and 1,280 deployments per interface, including constant-verdict settings. Each service rebuilt its calibration from the public template. Section-level predictions were sealed before the installations were exercised. A separate process solved the installed material and returned only the requested response. Independent quadrature checked both perturbed scores at every orientation.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.90\textwidth]{../readout/transfer.pdf}
+\caption{Left: the dark cells supply the extra scalar. Light blue cells are other members of that symmetry orbit. Right: purchased member solves per threshold across 32 sections and eight installations per rock (primary coefficient convention). Circles denote 36 pooled values, squares the historical eastern half, and triangles the frozen four-cell sum. The five thresholds were selected on Berea.}
+\label{fig:readout}\end{figure*}
+
+On the held rock, pooled feedback needed 780 member solves and the historical read needed 44. The selected subset needed eight, compared with zero on Berea (Figure~\ref{fig:readout}). At sensor precision, it distinguished all eight installations on 29 of 32 held sections. Two of the other three had identical verdicts inside every collision class at all five thresholds. On the last section, two thresholds each required four actual queries across the eight installations. Full-field and hosted decisions resolved all cases at nominal. Every verdict and predeployment worst-depth prediction agreed with observation.
+
+\begin{table}[t]\centering\small
+\caption{Held rock, primary convention. Costs are mean milliseconds per deployment. Cold includes service start, nine calibrating solves, signatures and the requested threshold tree. Reuse allocates setup over 40 installations/targets on the same section. Bytes are mean replies including member probes.}
+\label{tab:readouts}\begin{tabular}{@{}lrrrr@{}}\toprule
+Interface & Members & Bytes & Cold & Reuse\\\midrule
+Pooled & 780 & 146.4 & 19.03 & 2.85\\
+Eastern half & 44 & 148.1 & 18.75 & 1.92\\
+Selected subset & 8 & 148.0 & 17.93 & 1.75\\
+Full field & 0 & 1024.0 & 17.82 & 1.92\\
+Hosted verdict & 0 & 1.0 & 17.77 & 1.85\\
+\bottomrule\end{tabular}\end{table}
+
+The primary materials assign $0.2+1.8f$ to cells with solid fraction $f$, preserving the historical convention. A prespecified sensitivity gives the higher coefficient to the pore phase on the same sections. Under this law the held-rock counts were 1,072, 104 and zero for pooled, historical and selected feedback. Both coefficients are illustrative. The CT records phase geometry; actual permeability and sensor noise were unmeasured. With a public orientation, the calibrated verdict is a lookup and even the nominal acquisition is unnecessary. These are two individual rocks with repeated tasks. Their sections do not justify a population confidence interval.
