@@ -124,6 +124,9 @@ def statistics():
     old=pd.read_csv(native.OUT/"long_flow_actions.csv.gz").query("re==40 and step<12 and arm!='constant'").drop(columns="re").assign(seed=30)
     data=pd.concat([old,raw],ignore_index=True)
     assert len(data)==5*2*2*12*DEPTH and not data.duplicated(["seed","actor","start","arm","step"]).any()
+    assert set(data.seed)=={30,31,32,33,34} and set(data.actor)==set(ACTORS) and set(data.arm)=={"observed","donor"}
+    assert set(data.start)==set(range(12)) and set(data.step)==set(range(DEPTH))
+    assert np.isfinite(data[["cost","dissipation","penalty","a0","a1","a2","a3"]]).all().all()
     k=["seed","actor","start","step"];a=[f"a{j}" for j in range(4)]
     o=data[data.arm=="observed"].set_index(k).sort_index()
     d=data[data.arm=="donor"].copy();d.start=d.start.astype(int)^1

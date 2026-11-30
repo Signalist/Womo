@@ -8,7 +8,15 @@ def statistics():
     data=pd.read_csv(OUT/"long_flow_actions.csv.gz")
     keys=["re","actor","arm","start","step"]
     assert len(data)==3*2*3*12*96 and not data.duplicated(keys).any()
-    native=np.square(data[["a0","a1","a2","a3"]]).sum(axis=1)
+    assert set(data.re)=={32,40,48} and set(data.arm)=={"observed","donor","constant"}
+    assert set(data.start)==set(range(12)) and set(data.step)==set(range(96)) and set(data.actor)=={"ppo","gppo"}
+    assert np.isfinite(data.select_dtypes("number")).all().all()
+    from long_flow import controls
+    action_cols=["a0","a1","a2","a3"]
+    for actor,fixed in controls().items():
+        actual=data.loc[(data.actor==actor)&(data.arm=="constant"),action_cols].to_numpy()
+        np.testing.assert_allclose(actual-np.asarray(fixed)[None,:],0.,atol=5e-8,rtol=0)
+    native=np.square(data[action_cols]).sum(axis=1)
     np.testing.assert_allclose(data.penalty,native,atol=1e-7)
     np.testing.assert_allclose(data.cost,5*data.dissipation+2*data.penalty,rtol=1e-6,atol=1e-6)
     a=data[data.arm=="observed"].set_index(["re","actor","start","step"]).sort_index()
