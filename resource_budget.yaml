@@ -62,3 +62,8 @@ tapered_background:
   purpose: test all-tail reuse on single-hit observations measured in the same simulated Darcy fixture
   limit: 144 sections from nine named CT specimens, 10000 small FE solves, 750 LPs, 210 single-thread CPU seconds
   stop: record unresolved numerical cases or budget exhaustion without selecting another geometry or obstruction
+half_strength_compromise:
+  purpose: bound the optimal, fixed-contrast cost of sharing one physical witness over all 33 tails
+  scope: all 144 archived tapered sandstone sections using per-specimen normalization
+  limit: 12500 small LPs, one CPU thread, 18 CPU minutes, 24 MiB compressed witnesses, no PDE solves
+  stop: certified absolute width at most 1e-6 or at three grids or the resource cap
