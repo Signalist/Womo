@@ -74,6 +74,7 @@ def evaluate(job):
     torch.set_num_threads(threads)
     operator=None
     rows=[]
+    response=[]
     for r in records:
         start,sim=r["start"],r["sim"]
         re,setting=record_id(sim)
@@ -87,6 +88,15 @@ def evaluate(job):
         prefix=np.zeros((block,h,w,3),dtype=np.float32);prefix[...,:2]=uv[:block]
         pred=predictions(operator,prefix,uv[block:block+block//2,lattice==a],lattice==a,(re,setting))
         truth=uv[-block//2:].astype(np.float64)
+        if r["phase"]=="test":
+            residual=truth-pred["S"]
+            change=pred["O"].astype(np.float64)-pred["S"]
+            for phase in range(16):
+                if phase==a: continue
+                cell=lattice==phase
+                dr,dc=residual[:,cell],change[:,cell]
+                response.append(dict(sim=sim,start=start,window=r["window"],re=re,model=name,phase=phase,
+                                     count=dr.size,delta_squared=np.square(dc).sum(),dot=np.sum(dr*dc)))
         for branch,v in pred.items():
             assert v.shape==truth.shape and np.isfinite(v).all()
             sq=(truth-v)**2
@@ -97,7 +107,7 @@ def evaluate(job):
                                  window=r["window"],start=start,model=name,branch=branch,refresh=a,audit=b,
                                  phase=phase,count=sq[:,m].size,sse=sq[:,m].sum(),energy=(truth[:,m]**2).sum(),
                                  true_v2=(truth[:,m,1]**2).mean(),pred_v2=(v[:,m,1].astype("float64")**2).mean()))
-    return rows
+    return rows,response
 
 
 def run(scene,split,workers,threads):
@@ -111,8 +121,12 @@ def run(scene,split,workers,threads):
     cohorts=[list(group) for group in np.array_split(np.asarray(records,dtype=object),min(4,len(records)))]
     jobs=[(scene,model,g,threads) for model in candidates(scene) for g in cohorts]
     with ProcessPoolExecutor(workers) as pool:
-        rows=[r for group in pool.map(evaluate,jobs) for r in group]
-    df=pd.DataFrame(rows)
+        groups=list(pool.map(evaluate,jobs))
+    if split=="test":
+        response=pd.DataFrame([r for _,items in groups for r in items])
+        assert len(response)==len(records)*len(candidates(scene))*15
+        response.to_csv(OUT/f"{scene}_response.csv.gz",index=False,compression={"method":"gzip","mtime":0})
+    df=pd.DataFrame([r for items,_ in groups for r in items])
     assert len(df)==len(records)*len(candidates(scene))*3*15
     df.to_csv(OUT/f"{scene}_selection_{split}.csv.gz",index=False,compression={"method":"gzip","mtime":0})
 

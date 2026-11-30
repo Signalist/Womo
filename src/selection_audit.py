@@ -95,31 +95,45 @@ def native(scene):
     from realpdebench.data.data_normalizer import GaussianNormalizer
     case=next(w for w in read(CONFIG/f"{scene}_selection_windows.json") if w["phase"]=="test")
     subset=pd.read_csv(inputs(scene,"test"))
-    subset=subset[(subset.sim==case["sim"])&(subset.start==case["start"])&(subset.branch=="B")]
-    nt=BLOCK[scene];stride=SUB[scene]
-    uv=np.load(clip_path(scene,case["sim"],case["start"]))[:,::stride,::stride]
-    prefix=torch.nn.functional.pad(torch.from_numpy(uv[:nt]),(0,1))
-    if scene=="controlled_cylinder":
-        constants=torch.tensor(record_id(case["sim"]),dtype=torch.float32).expand(*prefix.shape[:-1],2)
-        prefix=torch.cat([prefix,constants],dim=-1)
-    normal=GaussianNormalizer(SimpleNamespace(dataset_dir=str(ROOT/scene)),device="cpu")
-    target=torch.nn.functional.pad(torch.from_numpy(uv[nt:]),(0,1))[None]
-    x,_=normal.preprocess(prefix[None],target)
-    n,h,w=x.shape[1:4]
-    y,xg=np.indices((h,w));ids=(y%4)*4+xg%4
-    maxerr=0.
-    for model,sub in subset[subset.model!="persistence"].groupby("model"):
-        op=Operator(scene,model,(nt,h,w))
-        prediction=op.model(x)
-        _,v=normal.postprocess(x,prediction)
-        pred=v[0,nt//2:,...,:2].numpy().astype("float64")
-        target_vel=uv[-nt//2:].astype("float64")
-        for e in sub.itertuples():
-            expected=np.sqrt(e.sse/e.count)
-            actual=np.sqrt(np.mean((pred[:,ids==e.phase]-target_vel[:,ids==e.phase])**2))
-            maxerr=max(abs(expected-actual),maxerr)
-    assert maxerr<1e-6,(scene,maxerr)
-    return float(maxerr)
+    subset=subset[(subset.sim==case["sim"])&(subset.start==case["start"])]
+    nt, stride = BLOCK[scene], SUB[scene]
+    halfway = nt // 2
+    uv = np.load(clip_path(scene,case["sim"],case["start"]))[:,::stride,::stride]
+    prefix = torch.nn.functional.pad(torch.from_numpy(uv[:nt]),(0,1))
+    normal = GaussianNormalizer(SimpleNamespace(dataset_dir=str(ROOT/scene)), device="cpu")
+    h,w = prefix.shape[1:3]
+    yy,xx = np.indices((h,w))
+    phase = 4*(yy%4) + xx%4
+    refresh, audit = phases(case)
+    assert (subset.refresh==refresh).all() and (subset.audit==audit).all()
+    errors = {key: 0. for key in ("B","S","O")}
+    counts = {key: 0 for key in errors}
+    def forward(op, fields):
+        if scene=="controlled_cylinder":
+            cond = torch.tensor(record_id(case["sim"]),dtype=fields.dtype).expand(nt,h,w,2)
+            fields = torch.cat([fields,cond],dim=-1)
+        x,_ = normal.preprocess(fields[None],torch.zeros((1,nt,h,w,3)))
+        _,result = normal.postprocess(x,op.model(x))
+        return result[0]
+    truth = uv[nt+halfway:].astype(np.float64)
+    for name,table in subset[subset.model!="persistence"].groupby("model"):
+        op = Operator(scene,name,(nt,h,w))
+        initial = forward(op,prefix)
+        middle = initial[:halfway].clone()
+        measured = torch.from_numpy(uv[nt:nt+halfway])
+        mask = torch.from_numpy(phase==refresh)
+        combined = torch.where(mask[None,:,:,None],measured,middle[...,:2])
+        observed = torch.cat([combined,middle[...,2:]],dim=-1)
+        branches = {"B":initial[halfway:], "S":forward(op,torch.cat([prefix[halfway:],middle]))[:halfway],
+                    "O":forward(op,torch.cat([prefix[halfway:],observed]))[:halfway]}
+        for row in table.itertuples():
+            sites = phase==row.phase
+            predicted = branches[row.branch][..., :2].numpy()[:,sites].astype(np.float64)
+            rmse = np.sqrt(np.mean((predicted-truth[:,sites])**2))
+            errors[row.branch] = max(errors[row.branch],abs(np.sqrt(row.sse/row.count)-rmse))
+            counts[row.branch] += 1
+    assert max(errors.values()) < 1e-6 and min(counts.values())>=3*15, (scene,errors,counts)
+    return {"independently_recomputed_phase_errors":counts,"max_phase_rmse_difference":errors}
 
 
 if __name__=="__main__":
@@ -129,6 +143,6 @@ if __name__=="__main__":
         with ThreadPoolExecutor(2) as pool:result=list(pool.map(source_check,SCENES))
     else:
         torch.set_num_threads(2)
-        result={s:{**audit_scores(s),"independent_blind_max_phase_rmse_error":native(s)} for s in SCENES}
+        result={s:{**audit_scores(s),**native(s)} for s in SCENES}
     (OUT/f"selection_{a.stage}_audit.json").write_text(json.dumps(result,indent=2)+"\n")
     print(result)

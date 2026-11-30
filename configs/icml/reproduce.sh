@@ -94,6 +94,9 @@ case "${1:-quick}" in
     python src/flow_figure.py
     python src/selection_rules.py foil report
     python src/selection_rules.py controlled_cylinder report
+    python src/forcing_duration.py stats
+    python src/selection_response.py
+    python src/selection_figure.py
     python src/grid_area.py stats
     python src/long_flow_stats.py
     python src/policy_seed_eval.py stats
@@ -132,6 +135,10 @@ case "${1:-quick}" in
     done
     "$OBS_ROOT/cache/icml/foil-env/bin/python" src/selection_audit.py source
     "$OBS_ROOT/cache/icml/foil-env/bin/python" src/selection_audit.py scores
+    "$OBS_ROOT/cache/icml/foil-env/bin/python" src/forcing_duration.py lock
+    python src/forcing_duration.py outcomes
+    "$OBS_ROOT/cache/icml/foil-env/bin/python" src/duration_audit.py "$OBS_ROOT"
+    python src/selection_response.py
     cd "$OBS_ROOT"
     python src/selection_verify.py "$output"
     ;;
