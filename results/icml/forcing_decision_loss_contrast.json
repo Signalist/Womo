@@ -1,0 +1,11 @@
+{
+  "re": 10,
+  "direct_minus_field_error_regret": 0.0,
+  "lower": 0.0,
+  "upper": 0.0,
+  "lower_regret": 0,
+  "higher_regret": 0,
+  "ties": 10,
+  "historical_direct_correct": 25,
+  "historical_menus": 30
+}
