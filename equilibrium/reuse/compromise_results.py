@@ -17,16 +17,22 @@ def inputs():
         primary = json.load(stream)
     with gzip.open(HERE/'compromise-controls.json.gz','rt') as stream:
         control = json.load(stream)
+    with gzip.open(HERE/'compromise-affine.json.gz','rt') as stream:
+        affine = json.load(stream)['rows']
+    standalone = json.loads((HERE/'affine-certificate.json').read_text())
     original = json.loads((HERE/'taper.json').read_text())['rows']
     data = []
-    for src,r,c in zip(original,primary['rows'],control['rows'],strict=True):
+    for src,r,c,a,s in zip(original,primary['rows'],control['rows'],affine,standalone,strict=True):
         assert (src['rock'],src['i'])==(r['rock'],r['i'])==(c['rock'],c['i'])
+        assert (r['rock'],r['i'])==(a['rock'],a['i'])==(s['rock'],s['i'])
+        assert s['bounds'][0] <= r['bounds'][1] and s['bounds'][1] >= a['physical'][0]
         effect = np.array(r['bounds'])/UNIT
         allowance = 4*src['rounding_l1']
         relation = 'above' if effect[0]>allowance else 'within' if effect[1]<=allowance else 'overlap'
         data.append(dict(rock=r['rock'],i=r['i'],conflict=src['arms']['full']['decision']=='no',
                          optimum=effect,aggregate=np.array(c['comparison']['aggregate'])/UNIT,
-                         minnorm=np.array(c['comparison']['minnorm'])/UNIT,
+                         minnorm=np.array(c['comparison']['minnorm'])/UNIT,affine=np.array(a['physical'])/UNIT,
+                         standalone=np.array(s['bounds'])/UNIT,
                          norm_error=c['comparison']['error']/UNIT,relation=relation))
     return data,primary,control
 
@@ -49,19 +55,19 @@ def main():
           'positive lower',sum(r['bounds'][0]>0 for r in primary['rows']),
           'min-norm error',max(r['norm_error'] for r in rows))
     conflict = [r for r in rows if r['conflict']]
-    for key in ('aggregate','minnorm'):
+    for key in ('aggregate','minnorm','affine'):
         values = [r[key] for r in conflict]
         gap = [[r[key][0]-r['optimum'][1],r[key][1]-r['optimum'][0]] for r in conflict]
         print(key,'median %',100*np.median(values,axis=0),'paired median gap %',100*np.median(gap,axis=0),
               'improvement',sum(g[0]>0 for g in gap),'tie or unresolved',sum(g[0]<=0 for g in gap))
     fig,(ax,rocks)=plt.subplots(1,2,figsize=(7.,2.6),width_ratios=(1.45,1.),layout='constrained')
-    colors={'optimum':'#17647a','minnorm':'#b34f24','aggregate':'#655482'}
-    for key,name in [('aggregate','Aggregate LP'),('minnorm','Minimum norm'),('optimum','Best compromise')]:
+    colors={'optimum':'#17647a','minnorm':'#b34f24','aggregate':'#655482','affine':'#c38b11'}
+    for key,name in [('aggregate','Aggregate LP'),('minnorm','Minimum norm'),('optimum','Best compromise'),('affine','Affine minimax')]:
         intervals = 100*np.array([r[key] for r in rows])
         x = np.unique(np.r_[1e-5,intervals[intervals>1e-5],max(1.,1.1*intervals.max())])
         low = (intervals[:,0,None]>x).sum(axis=0)
         high = (intervals[:,1,None]>x).sum(axis=0)
-        ax.step(x,low,where='post',color=colors[key],label=name,linewidth=1.35)
+        ax.step(x,low,where='post',color=colors[key],label=name,linewidth=1.35,linestyle='--' if key=='affine' else '-')
         ax.fill_between(x,low,high,step='post',color=colors[key],alpha=.20)
     ax.set(xscale='log',xlim=(1e-5,1),ylim=(-4,147),yticks=[0,36,72,108,144],
            xlabel='Allowed excess (% of nominal pressure)',ylabel='Sections exceeding tolerance')
