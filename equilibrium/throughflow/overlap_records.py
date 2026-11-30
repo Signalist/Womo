@@ -1,5 +1,6 @@
 """Exact certificates for universal lower-tail reuse on rounded Darcy records."""
 import json
+from functools import lru_cache
 from time import process_time
 
 import numpy as np
@@ -60,15 +61,22 @@ def balanced_parities(mass):
     return assignment.tolist()
 
 
-def optimize(mass, tails):
-    count = len(tails)
+@lru_cache(maxsize=2)
+def program_matrices(count):
     repeated = vstack([csr_matrix(incidence)]*count)
     intercepts = kron(eye(count),np.ones((M,1)))
     inequality = bmat([[repeated,-intercepts,-eye(count*M)]],format='csr')
-    groups = bmat([[csr_matrix(sums),csr_matrix((len(mass),count*(1+M)))]],format='csr')
-    obj = np.r_[np.zeros(allocation_count),tails,np.ones(count*M)]
+    groups = bmat([[csr_matrix(sums),csr_matrix((len(COLUMNS),count*(1+M)))]],format='csr')
     limits = [(0,None)]*allocation_count+[(None,None)]*count+[(0,None)]*(count*M)
-    solution = linprog(obj,A_ub=inequality,b_ub=np.zeros(count*M),A_eq=groups,b_eq=mass/Q,
+    return inequality,groups,limits
+
+
+def optimize(mass, tails, background=None):
+    count = len(tails)
+    inequality,groups,limits = program_matrices(count)
+    obj = np.r_[np.zeros(allocation_count),tails,np.ones(count*M)]
+    rhs = np.zeros(count*M) if background is None else -np.tile(background/Q,count)
+    solution = linprog(obj,A_ub=inequality,b_ub=rhs,A_eq=groups,b_eq=mass/Q,
                        bounds=limits,method='highs',options={'primal_feasibility_tolerance':1e-9,
                                                              'dual_feasibility_tolerance':1e-9})
     assert solution.success,solution.message
