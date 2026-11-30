@@ -89,10 +89,13 @@ def execute(policy, model, initial_filter, plant, scenario, target, last_action)
                 actions=json.dumps(actions[::BLOCK]), proposed=json.dumps(proposed))
 
 
-def episode(system, split, i, model, factory):
+def episode(system, split, i, model, factory, prefix_order=None, layouts=None):
     spectral = split != "fd"
     n = 96 if spectral else 128
     x, commands, g, masks, noise, _, _ = parameters(i, system, n, "fixed")
+    if prefix_order is not None:
+        commands = commands.copy()
+        commands[:15] = commands[prefix_order]
     physical = x[None]
     readings = []
     for k in range(16):
@@ -105,6 +108,8 @@ def episode(system, split, i, model, factory):
     scenario = (system, spectral, g[:1], masks, noise)
     rows = []
     for layout, order in bank_orders(i, spectral).items():
+        if layouts is not None and layout not in layouts:
+            continue
         filt = factory()
         for k, index in enumerate(order):
             bank = masks[0,index:index+1]
