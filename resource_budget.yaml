@@ -73,3 +73,8 @@ single_allocation_controls:
 affine_tail_control:
   scope: test whether linearized top-k minimax already suffices under the half-strength Darcy response
   limit: 4000 small LPs, one CPU thread, 150 CPU seconds, 8 MiB compressed output, no PDE solves
+continuum_spe10:
+  purpose: uniform cross-strength witness guarantee and held-out numerical tolerance transfer on native permeability
+  scope: fixed 144 CT controls and all 85 SPE10 model 2 centered layer windows
+  limit: 13000 Q1 factorizations, 12500 small LPs, one numerical thread, 18 CPU minutes, 18 MiB tracked outputs
+  stop: keep numerical and data failures unresolved without substituting layers or limits
