@@ -1,0 +1,128 @@
+[
+  {
+    "id": "S1",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 8.683,
+    "raw_sha256": "544f8f1634998ec216678b52c6bf73ee2d9e99437bd664a8743b393c394397a5",
+    "source_porosity": 0.141,
+    "voxel_porosity": 0.14130277777777778,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S2",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 4.956,
+    "raw_sha256": "3631584b756ff2327760a4b8d0df2b0425b96a5c2c9cd2e1c032f6f7d101ccef",
+    "source_porosity": 0.24600000000000002,
+    "voxel_porosity": 0.246277,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S3",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 9.1,
+    "raw_sha256": "bbb13aeeb71c7a16b58a8a578a737b6fc90cad5dc8b972cccd61f51707851e4c",
+    "source_porosity": 0.16899999999999998,
+    "voxel_porosity": 0.16857037037037037,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S4",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 8.96,
+    "raw_sha256": "bc976f35d85c5cd776220d4724094e484ddba94b0dd705f9c4ceff738cfd41b6",
+    "source_porosity": 0.171,
+    "voxel_porosity": 0.17125751851851853,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S5",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 3.997,
+    "raw_sha256": "2cab1ec6b3c99c81200dc7d90e428494dc562e19ff5b4a88602509717165bf98",
+    "source_porosity": 0.21100000000000002,
+    "voxel_porosity": 0.21130914814814813,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S6",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 5.1,
+    "raw_sha256": "7c14af6399f16864a545fb6a94cedec55d3526b0f3e74f60a4f228d11a9f8c93",
+    "source_porosity": 0.24,
+    "voxel_porosity": 0.23959288888888888,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S7",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 4.803,
+    "raw_sha256": "d4c65556df14bd5caf60278c6ceb855adf18d5741e8fe3495ff387a530060276",
+    "source_porosity": 0.251,
+    "voxel_porosity": 0.250482,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S8",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 4.892,
+    "raw_sha256": "f4770fbce843b6c69ed7b7641704ebcb37dda5cda5b2ed5db46c00f1a2cb2cc4",
+    "source_porosity": 0.34,
+    "voxel_porosity": 0.3398117407407407,
+    "pore": 0,
+    "solid": 1
+  },
+  {
+    "id": "S9",
+    "shape_zyx": [
+      300,
+      300,
+      300
+    ],
+    "pitch_um": 3.398,
+    "raw_sha256": "4fdc65d7f1e503fb11bd7045d50697c7884785ddf5475024dbec52e08a8fd242",
+    "source_porosity": 0.222,
+    "voxel_porosity": 0.22174588888888888,
+    "pore": 0,
+    "solid": 1
+  }
+]

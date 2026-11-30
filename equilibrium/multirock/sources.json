@@ -1,0 +1,137 @@
+[
+  {
+    "title": "S1 sandstone",
+    "doi": "10.6084/m9.figshare.1189274.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S1.7z",
+        "id": 3229847,
+        "size": 1015419,
+        "computed_md5": "e927a7ea11692c331fef6e532c4080b5",
+        "download_url": "https://ndownloader.figshare.com/files/3229847"
+      }
+    ]
+  },
+  {
+    "title": "S2 sandstone",
+    "doi": "10.6084/m9.figshare.1189275.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S2.7z",
+        "id": 3229817,
+        "size": 1503214,
+        "computed_md5": "fe6ab8e24fd604956e661629cacba46b",
+        "download_url": "https://ndownloader.figshare.com/files/3229817"
+      }
+    ]
+  },
+  {
+    "title": "S3 sandstone",
+    "doi": "10.6084/m9.figshare.1189276.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S3.7z",
+        "id": 3229790,
+        "size": 2420488,
+        "computed_md5": "b479fba7508d16b147f8f52047a78780",
+        "download_url": "https://ndownloader.figshare.com/files/3229790"
+      }
+    ]
+  },
+  {
+    "title": "S4 sandstone",
+    "doi": "10.6084/m9.figshare.1189280.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S4.7z",
+        "id": 3229799,
+        "size": 2360220,
+        "computed_md5": "927dc871c814752812070bec2eca4eb2",
+        "download_url": "https://ndownloader.figshare.com/files/3229799"
+      }
+    ]
+  },
+  {
+    "title": "S5 sandstone",
+    "doi": "10.6084/m9.figshare.1189281.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S5.7z",
+        "id": 3571106,
+        "size": 736861,
+        "computed_md5": "b6e51954b4953693512958a05345922d",
+        "download_url": "https://ndownloader.figshare.com/files/3571106"
+      }
+    ]
+  },
+  {
+    "title": "S6 sandstone",
+    "doi": "10.6084/m9.figshare.1189282.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S6.7z",
+        "id": 3229820,
+        "size": 798347,
+        "computed_md5": "9fc06a97a0870e637c42ec315d50823c",
+        "download_url": "https://ndownloader.figshare.com/files/3229820"
+      }
+    ]
+  },
+  {
+    "title": "S7 sandstone",
+    "doi": "10.6084/m9.figshare.1189284.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S7.7z",
+        "id": 3229862,
+        "size": 1151924,
+        "computed_md5": "622f84b14dc107818855d2f9a3dca95f",
+        "download_url": "https://ndownloader.figshare.com/files/3229862"
+      }
+    ]
+  },
+  {
+    "title": "S8 sandstone",
+    "doi": "10.6084/m9.figshare.1189285.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S8.7z",
+        "id": 3229823,
+        "size": 1445641,
+        "computed_md5": "cc8ada319b6a0bcc8bb70da843370e69",
+        "download_url": "https://ndownloader.figshare.com/files/3229823"
+      }
+    ]
+  },
+  {
+    "title": "S9 sandstone",
+    "doi": "10.6084/m9.figshare.1189286.v1",
+    "version": 1,
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "name": "S9.7z",
+        "id": 3229835,
+        "size": 798182,
+        "computed_md5": "6ca7869123814a3a9b4660bc5afd0803",
+        "download_url": "https://ndownloader.figshare.com/files/3229835"
+      }
+    ]
+  }
+]
