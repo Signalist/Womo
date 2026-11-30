@@ -1,0 +1,24 @@
+{
+  "audit_table_sha256": "adebcf0816bc6fc725dab9dc57e7f7221c6500fa01cd7512e8d94437b05b6c8e",
+  "calibration_sha256": "cd3da5d8a35619b4a9181ab9ba0da549cdbfbee666d58ad470ad4ba1ebc5f31d",
+  "choices": {
+    "global": {
+      "absolute_error": [
+        "unet-finetune",
+        "O"
+      ],
+      "absolute_gain": [
+        "unet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "unet-finetune",
+        "O"
+      ],
+      "fractional_gain": [
+        "deeponet-finetune",
+        "O"
+      ]
+    }
+  }
+}
