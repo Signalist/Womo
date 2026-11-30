@@ -31,8 +31,8 @@ def plant_step(x,a,g,system,spectral):
         return spectral_step(x,a,g,system)
     return advance(x,a,g,system,12)
 
-def run_episode(system,i,split,phys,cfg):
-    spectral=split=='confirm'
+def run_episode(system,i,split,phys,cfg,updates="joint",intervals=(1,4,8,16)):
+    spectral=split in ('confirm','mechanism')
     n=96 if spectral else 128
     x,commands,g,masks,noise,_,_=parameters(i,system,n,'fixed')
     stride=n//N
@@ -50,7 +50,7 @@ def run_episode(system,i,split,phys,cfg):
     crossed=(np.arange(16)//2)%2 if spectral else ((np.arange(16)+1)//2)%2
     records=[]
     for name,banks in [('locked',np.arange(16)%2),('crossed',crossed)]:
-        for interval in (1,4,8,16):
+        for interval in intervals:
             filt=Filter(phys,1,'joint',**cfg)
             for t,bank in enumerate(banks):
                 prefix_start=perf_counter()
@@ -58,6 +58,9 @@ def run_episode(system,i,split,phys,cfg):
                 filt.update(np.where(mask,readings[t],0),mask,commands[t-1:t] if t else None)
             last_update_s=perf_counter()-prefix_start
             theta=float(filt.x[0,-1])
+            if updates=="hold_gain":
+                filt.method="partial"
+                filt.beta=0.
             roll=actual.copy()
             actions=[];elapsed=[];timeouts=0;stage=0.
             act=float(commands[14])
@@ -66,7 +69,10 @@ def run_episode(system,i,split,phys,cfg):
                 if k:
                     mask=masks[0,15+k:16+k]
                     y=roll[:,0,::stride]+noise[15+k]
-                    filt.update(np.where(mask,y,0),mask,np.array([act]))
+                    if updates=="open_belief":
+                        filt.x=phys.step(filt.x,np.array([act]))
+                    else:
+                        filt.update(np.where(mask,y,0),mask,np.array([act]))
                 if k%interval==0:
                     proposal=plan(phys,filt.x,target,DECISIONS-k)
                     if perf_counter()-start>DEADLINE:timeouts+=1
@@ -80,6 +86,8 @@ def run_episode(system,i,split,phys,cfg):
                          J=stage+error,stage=stage,terminal=error,energy=DT*np.dot(actions,actions),
                          first=actions[0],gain_est=theta,mean_ms=1000*np.mean(elapsed),
                          peak_ms=1000*max(elapsed),timeouts=timeouts,actions=json.dumps(actions)))
+            if updates!="joint":
+                assert abs(filt.x[0,-1]-theta)<1e-12
     return records
 
 def group(job):
