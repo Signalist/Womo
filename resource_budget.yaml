@@ -70,3 +70,6 @@ half_strength_compromise:
 single_allocation_controls:
   scope: the archived aggregate witness and the classical Euclidean minimum-norm point on each of 144 records
   limit: one CPU thread, 240 CPU seconds, 5 MiB extra witnesses, no new flow solves
+affine_tail_control:
+  scope: test whether linearized top-k minimax already suffices under the half-strength Darcy response
+  limit: 4000 small LPs, one CPU thread, 150 CPU seconds, 8 MiB compressed output, no PDE solves
