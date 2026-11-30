@@ -29,6 +29,7 @@ def initialize(reynolds=40):
     p = env.default_params
     assert (env.n,float(env.flow.Re),float(p.action_time),round(float(p.dt),6)) == (64,float(reynolds),4.,.001)
     RESET = ev.reset_state()
+    assert int(RESET[1].time)==0 and int(p.max_episode_steps)==100
     def native(state, action):
         obs, nxt, reward, _, info = env.step_env(jax.random.PRNGKey(0), state, action, p)
         return obs, nxt, reward, info["mean_dissipation"], info["control_cost"]
