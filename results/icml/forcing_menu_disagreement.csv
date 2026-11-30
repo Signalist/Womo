@@ -1,0 +1,4 @@
+rule,reference,menus,different_frequency,mean_mse_difference,mean_regret_difference,same_order,opposite_order,tied_order
+absolute_gain,absolute_error,30,23,0.0025571178718995927,0.0003922959533303198,22,1,7
+fractional_gain,absolute_error,30,23,0.0025571178718995927,0.0003922959533303198,22,1,7
+choose_restart,absolute_error,30,0,0.0,0.0,0,0,30
