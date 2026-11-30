@@ -28,7 +28,7 @@ def main():
         ax.grid(axis="x",alpha=.15)
         ax.spines[["top","right"]].set_visible(False)
     axes[0].set_yticks(np.arange(4)[::-1], labels)
-    fig.supxlabel("Reduction in executed cost from fresh observations (%)", fontsize=9, y=.14)
+    fig.supxlabel("Reduction in executed cost with observation updates (%)", fontsize=9, y=.14)
     handles, texts = axes[0].get_legend_handles_labels()
     fig.legend(handles,texts,ncol=2,loc="lower center",frameon=False)
     fig.subplots_adjust(left=.26,right=.98,top=.85,bottom=.33,wspace=.16)

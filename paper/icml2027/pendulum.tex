@@ -1,0 +1,28 @@
+\section{Transfer to a published control environment}
+We repeated the intervention on Gymnasium's \texttt{Pendulum-v1} using its published reset distribution, equations and per-step rewards \citep{gymnasium}. The pendulum's mass, length and gravity are fixed. The unknown initial angle and velocity are the source of uncertainty. We wrapped the observations so that one noisy sine or cosine of the angle was available per tick and angular velocity was hidden throughout deployment. The 15 preceding torques were drawn independently. ABAB and AABB now specify which angle component is read. They have matched counts and endpoints but do not lock the sensor to a periodic input. We use a 16-step evaluation window and five torque levels and report native cumulative cost over that window.
+
+A standard 32-unit GRUCell was trained for this task on 4,096 trajectories with full offline labels and selected on 384 validation trajectories. Five fits were evaluated on the same 256 new test episodes. All policies searched the same four-block tree. A constant-commitment reference $C$ restricted the final choice at the origin to its five constant leaves. Blind ($B$), self-read ($S$) and measured ($O$) policies could use any of the 625 words. We express all components as percentages of the common mean constant-reference cost in each layout, so they sum to the measured improvement over that reference.
+
+\begin{table}[h]
+\centering\small
+\caption{Mean executed costs and contributions on the partially observed Gymnasium task. Positive percentages denote savings. Intervals on the measured-reading contribution adjust for both layouts and the prespecified absolute interaction.}
+\label{tab:pendulum}
+\begin{tabular}{lrr}
+\toprule
+& ABAB & AABB\\
+\midrule
+Constant-reference cost ($C$) & 71.684 & 71.715\\
+Blind flexible cost ($B$) & 71.258 & 71.343\\
+Self-read cost ($S$) & 71.820 & 72.034\\
+Measured cost ($O$) & 71.073 & 71.079\\
+\midrule
+Action flexibility ($C-B$), \% & 0.60 & 0.52\\
+Self-read update ($B-S$), \% & $-0.78$ & $-0.96$\\
+Measured reading ($S-O$), \% & 1.04 & 1.33\\
+Adjusted interval, \% & [0.56,1.70] & [0.81,2.02]\\
+Total ($C-O$), \% & 0.85 & 0.89\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The unaided GRU update increased cost. Access to the measured angle compensated for that increase and improved on blind propagation in both layouts. In native cost units, $(S-O)_{\rm ABAB}-(S-O)_{\rm AABB}$ was $-0.208$ [$-0.371,-0.051$]. The direction for this GRU under independent torques differs from the original physics observer's locked-history pattern. The tasks use different observers, loss units and sources of hidden state. Their common finding is that the measured-versus-self comparison detects reading value beyond the operations performed during a model update. All 2,560 blind words matched the corresponding origin words. A fresh reset and replay of all 10,240 action sequences reproduced native cumulative cost within $3\times10^{-14}$.

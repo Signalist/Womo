@@ -38,5 +38,11 @@ icml_neural_history_interaction,INCONCLUSIVE,configs/icml/neural.md,matched_firs
 icml_between_model_interaction,VERIFIED,src/matched_transfer.py,posthoc_same128,results/icml/estimator_interaction.csv,paper/icml2027/manuscript.pdf
 icml_input_order,VERIFIED,configs/icml/aperiodic.md,fd170000_fourier172000,results/icml/aperiodic.csv.gz,results/icml/aperiodic_effects.csv
 icml_physics_advantage_over_shuffle,INCONCLUSIVE,configs/icml/matched.md,secondary_random_layout,results/icml/physical_effects.csv,paper/icml2027/manuscript.pdf
-icml_external_substitution,FAILED,configs/icml/wuppertal.md,wuppertal_batches19_to_50,results/icml/wuppertal_predictions.csv.gz,results/icml/wuppertal_effects.csv
+icml_external_substitution,INCONCLUSIVE,configs/icml/wuppertal.md,wuppertal_batches19_to_50,results/icml/wuppertal_predictions.csv.gz,results/icml/wuppertal_effects.csv
 icml_external_discrimination,INCONCLUSIVE,configs/icml/wuppertal.md,zero_negative_evaluation_examples,results/icml/wuppertal_test_events.csv.gz,results/icml/wuppertal_effects.csv
+icml_matched_sensor_value,VERIFIED,configs/icml/innovation.md,fd180000_fourier182000,results/icml/innovation_fresh.csv.gz,results/icml/innovation_effects.csv
+icml_signed_response,VERIFIED,configs/icml/innovation.md,matched_fresh_signed_inputs,results/icml/innovation_response.csv.gz,results/icml/innovation_response_effects.csv
+icml_pendulum_reading,VERIFIED,configs/icml/pendulum.md,pendulum198000,results/icml/pendulum_control.csv.gz,results/icml/pendulum_effects.csv
+icml_stable_battery_reversal,FAILED,configs/icml/innovation.md,leave_one_development_cell_out,results/icml/wuppertal_dev_events.csv.gz|results/icml/wuppertal_test_events.csv.gz,results/icml/wuppertal_refits.csv
+icml_interaction_distribution,VERIFIED,configs/icml/innovation.md,512_each_original,results/icml/matched_fd.csv.gz|results/icml/matched_spectral.csv.gz,results/icml/interaction_ecdf.pdf
+icml_revision_reproducibility,VERIFIED,src/revision_verify.py,isolated_source_rebuild,results/icml/revision_replay.json,results/icml/revision_clean_replay.json

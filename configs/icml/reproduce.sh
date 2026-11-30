@@ -3,6 +3,12 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 source env.sh
 mkdir -p cache/tmp results/icml results/extension data
+use_gymnasium() {
+  export PYTHONPATH="$OBS_ROOT/cache/icml/gym${PYTHONPATH:+:$PYTHONPATH}"
+  if ! python -c 'import gymnasium as gym; assert gym.__version__ == "1.1.1"' 2>/dev/null; then
+    python -m pip install --no-deps --only-binary=:all: --require-hashes --target "$OBS_ROOT/cache/icml/gym" -r "$OBS_ROOT/configs/icml/gym.lock"
+  fi
+}
 case "${1:-quick}" in
   quick)
     python src/matched_stats.py physical
@@ -13,6 +19,30 @@ case "${1:-quick}" in
     python src/matched_aperiodic.py stats
     python src/aperiodic_replay.py
     python src/wuppertal_score.py
+    python src/revision_stats.py
+    python src/pendulum_control.py stats
+    python src/revision_figures.py
+    python src/revision_audit.py
+    ;;
+  innovation)
+    for cohort in original fresh; do python src/innovation_control.py "$cohort" --workers 4; done
+    python src/innovation_response.py
+    python src/revision_stats.py
+    ;;
+  pendulum)
+    use_gymnasium
+    python src/pendulum_control.py run --workers 4
+    python src/pendulum_native_replay.py
+    python src/pendulum_control.py stats
+    ;;
+  train-pendulum)
+    use_gymnasium
+    run_dir=$(mktemp -d "$OBS_ROOT/cache/pendulum-fit-XXXXXXXX")
+    mkdir -p "$run_dir/data"
+    cd "$run_dir"
+    python "$OBS_ROOT/src/pendulum_model.py" build
+    python "$OBS_ROOT/src/pendulum_model.py" train
+    echo "$run_dir/runs/icml/pendulum"
     ;;
   simulate)
     for split in fd spectral; do
@@ -49,5 +79,5 @@ case "${1:-quick}" in
     for split in dev room hot; do python src/battery_eval.py "$split"; done
     python src/battery_clock.py
     ;;
-  *) echo 'Choose quick, simulate, drive, train, external or nasa.' >&2; exit 2 ;;
+  *) echo 'Choose quick, simulate, innovation, pendulum, train-pendulum, drive, train, external or nasa.' >&2; exit 2 ;;
 esac

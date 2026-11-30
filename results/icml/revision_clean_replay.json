@@ -1,0 +1,19 @@
+{
+  "matched_summaries": [
+    "innovation_effects.csv",
+    "innovation_response_effects.csv",
+    "wuppertal_refits.csv",
+    "interaction_distribution.csv",
+    "matched_absolute_costs.csv",
+    "pendulum_effects.csv",
+    "revision_replay.json"
+  ],
+  "identical_replanned_rows": {
+    "innovation_fresh": 23040,
+    "innovation_original": 7680,
+    "pendulum_control": 10240
+  },
+  "identical_response_rows": 6144,
+  "identical_new_fit_hashes": 5,
+  "identical_numeric_training_epochs": 300
+}

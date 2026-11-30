@@ -4,7 +4,7 @@
 
 | 表单项 | 当前内容 |
 |---|---|
-| Title | Separating Sensor Information from Action Flexibility in Predictive Control |
+| Title | Separating Sensor Readings, Observer Updates, and Action Flexibility in Predictive Control |
 | Contribution Type | Datasets, Evaluations and Benchmarks |
 | 关键词 | model-based control, partial observability, world model evaluation, system identification |
 | 匿名主稿 | manuscript.pdf |
@@ -18,9 +18,9 @@
 
 投稿前从本目录取用上述匿名 PDF、ZIP 和摘要。内部评估与交接文件不进入审稿附件。公开录用率只能作为历史参照，不能换算成单篇稿件的客观概率。
 
-本地验收：主稿共 7 页，正文结论在第 5 页，PDF 元数据作者为 Anonymous Authors；补充 ZIP 共 93 项，逐项 SHA-256 与包内清单一致。清洁目录重跑得到的主要动作与代价、训练权重和关键统计均已核验。
+本地验收通过。PDF 含参考文献与附录共 10 页，正文结论在第 7 页，元数据作者为 Anonymous Authors。补充包共 128 项，逐项 SHA-256 已核验。修订后的神经对照、摆锤原生奖励、所有开发电芯留一结果和重跑记录均已入包。
 
 | 文件 | SHA-256 |
 |---|---|
-| manuscript.pdf | e221b595a963c01f45fd6986b1216149bdc994080681dfd4cfe3d81f4623b791 |
-| supplement.zip | 20c1ff0a5a57ae65527d35490ea9dc79bd16d6307044a152c8bb637c3b53239e |
+| manuscript.pdf | 8a707c019186fb3966e4778177cbde583eb22866a5ce60a1559c6273bfaa6963 |
+| supplement.zip | 28cf8172145e137737c2b2df484b5cf4151b2d8b8e014d738b2290d35c853582 |

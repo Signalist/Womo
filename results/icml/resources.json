@@ -11,5 +11,16 @@
   "external_source_bytes": 805989709,
   "external_unpacked_csv_bytes": 10688086512,
   "project_data_file_bytes": 18361697005,
-  "source": "Runs used local CPU. Process wall seconds overlap. Timing is not a compute billing estimate."
+  "source": "Runs used local CPU. Process wall seconds overlap. Timing is not a compute billing estimate.",
+  "observer_revision": {
+    "new_gru_fits": 5,
+    "independent_gru_refits": 5,
+    "updates_per_fit": 1920,
+    "new_pde_control_rollouts": 30720,
+    "new_gym_control_rollouts": 10240,
+    "independently_replanned_rollouts": 40960,
+    "paired_signed_response_rows": 6144,
+    "gpu_hours": 0,
+    "project_data_file_bytes": 18365121233
+  }
 }

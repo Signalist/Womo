@@ -67,6 +67,8 @@ def execute(policy, model, initial_filter, plant, scenario, target, last_action)
                 bank = masks[0, 15 + k:16 + k]
                 values = state[:, 0, ::state.shape[-1]//N] + noise[15+k]
                 filt.update(np.where(bank, values, 0.), bank, previous)
+            elif policy == "self":
+                filt.update_self(masks[0, 15 + k:16 + k], previous)
             else:
                 filt.x = model.step(filt.x, previous)
         block, offset = divmod(k, BLOCK)
@@ -89,7 +91,8 @@ def execute(policy, model, initial_filter, plant, scenario, target, last_action)
                 actions=json.dumps(actions[::BLOCK]), proposed=json.dumps(proposed))
 
 
-def episode(system, split, i, model, factory, prefix_order=None, layouts=None):
+def episode(system, split, i, model, factory, prefix_order=None, layouts=None,
+            policies=("commit", "blind", "observed")):
     spectral = split != "fd"
     n = 96 if spectral else 128
     x, commands, g, masks, noise, _, _ = parameters(i, system, n, "fixed")
@@ -114,7 +117,7 @@ def episode(system, split, i, model, factory, prefix_order=None, layouts=None):
         for k, index in enumerate(order):
             bank = masks[0,index:index+1]
             filt.update(np.where(bank, readings[k], 0.), bank, commands[k-1:k] if k else None)
-        for policy in ("commit", "blind", "observed"):
+        for policy in policies:
             r = execute(policy, model, filt, physical, scenario, target.reshape(1,-1), commands[14])
             rows.append(dict(system=system, split=split, id=i, layout=layout, **r))
     return rows

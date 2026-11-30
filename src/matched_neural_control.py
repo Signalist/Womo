@@ -60,6 +60,11 @@ class NeuralFilter:
         self.model = model
         self.x = model.initial.copy()
 
+    def update_self(self, mask, previous):
+        self.x = self.model.step(self.x, previous)
+        prediction = self.model.decode(self.x)[:, :N]
+        self.x = self.model.correct(self.x, prediction, mask)
+
     def update(self,reading,mask,previous):
         if previous is not None:
             self.x = self.model.step(self.x,previous)

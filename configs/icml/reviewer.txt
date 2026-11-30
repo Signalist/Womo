@@ -3,10 +3,19 @@ Separating Sensor Information from Action Flexibility in Predictive Control
 Open this directory in a Linux shell with Python 3.12. The recorded Python package versions are in configs/requirements.txt. Standard CPU builds of PyTorch are sufficient. External data extraction also uses the 7z command. All paths below are relative to this directory. No online service is required for the primary matched controls.
 
 bash configs/icml/reproduce.sh quick
-  Recompute paired intervals, the model contrast and figure from the episode rows. Verify the discrete action optimizer by flat enumeration and replay the executed costs and energy for every recorded trajectory. Refit and rescore the Wuppertal models from their small derived event tables. The bootstrap uses 60,000 resamples for the simulated cohorts.
+  Recompute paired intervals, the model contrast and figure from the episode rows. Verify the discrete action optimizer by flat enumeration and replay the executed costs and energy for every recorded trajectory. Refit and rescore the Wuppertal models from their small derived event tables. The bootstrap uses 60,000 resamples for the simulated cohorts. The same command recomputes the zero-innovation decomposition, signed endpoint gains, Gymnasium reward contrasts, the per-episode distribution, and the leave-one-development-cell-out fits. All replayed words and costs are independently checked.
 
 bash configs/icml/reproduce.sh simulate
   Repeat all four numerical plant evaluations and the neural evaluations using the supplied fits. This writes locally to results/icml. Use a fresh extraction if preserving the original timing fields matters. A 100 ms deadline is enforced on the local clock, so a slower machine can legitimately produce different actions on timeout. All four blocks and the shadow solver are retained.
+
+bash configs/icml/reproduce.sh innovation
+  Execute the self-reading control on the full original neural cohorts and all three policies on fresh cases. Rebuild the signed endpoint diagnostic for both observers and the paired summary tables. Frozen specifications and ID ranges are in configs/icml/innovation.md.
+
+bash configs/icml/reproduce.sh pendulum
+  Run the five supplied GRU fits against Gymnasium 1.1.1 Pendulum-v1 using its own reset, step and reward function. The wrapper selects one noisy angle component per tick and does not reveal velocity. The optional environment dependency, if absent, is installed inside this extraction under cache/ with the wheel hashes in configs/icml/gym.lock. Source and version: https://github.com/Farama-Foundation/Gymnasium/tree/v1.1.1 . The quick mode uses an independent cost replay and does not require Gymnasium.
+
+bash configs/icml/reproduce.sh train-pendulum
+  Regenerate independent training/validation trajectories via Gymnasium and train all five GRUs in an isolated local cache directory. The original five weights and learning curves are under runs/icml/pendulum.
 
 bash configs/icml/reproduce.sh drive
   Rerun the separate 256-episode input-order test per plant and solver, paired under alternating and shuffled historical drives. Reproduce the eight adjusted primary endpoints and replay each executed word.
@@ -20,6 +29,6 @@ bash configs/icml/reproduce.sh external
 bash configs/icml/reproduce.sh nasa
   Fetch the NASA Randomized Battery Usage archive (about 1.07 GB), verify the SHA-256 identity, and repeat the measured voltage example including the fixed-clock sensitivity. Device summaries and source manifests are in results/extension. The release is linked by NASA's Prognostics Center of Excellence dataset repository, https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/ . Source researchers and dataset provenance are provided in the paper.
 
-results/icml/matched_{fd,spectral}.csv.gz contain fitted-physics rows. neural_{fd,spectral}.csv.gz add the training seed. ID, layout and policy identify each paired execution within a plant and cohort. J, terminal, energy and the four executed amplitudes are scored on the digital plant. Proposed suffixes and deadline fallback counts permit auditing deviations from commitment. Supplementary results/branch_paired.csv and branches.csv contain the earlier signed forecast experiment reported for context.
+results/icml/matched_{fd,spectral}.csv.gz contain fitted-physics rows. neural_{fd,spectral}.csv.gz add the training seed. ID, layout and policy identify each paired execution within a plant and cohort. J, terminal, energy and the four executed amplitudes are scored on the digital plant. Proposed suffixes and deadline fallback counts permit auditing deviations from commitment. Fresh paired signed-response predictions in results/icml/innovation_response.csv.gz are available for each physical and neural observer, episode, layout and applicable fit. The reconstructed mean absolute calibration errors for all eight development-cell omissions are in wuppertal_refits.csv.
 
 The archive includes only the files needed for these evaluations. Manifest hashes are in SHA256SUMS. From the extracted root use sha256sum -c SHA256SUMS to verify the distributed files before recomputing them.

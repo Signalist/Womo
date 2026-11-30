@@ -4,10 +4,10 @@
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb}
-\icmltitlerunning{Separating Sensor Information from Action Flexibility in Predictive Control}
+\icmltitlerunning{Separating Sensor Readings from Observer Updates in Control}
 \begin{document}
 \twocolumn[
-\icmltitle{Separating Sensor Information from Action Flexibility in Predictive Control}
+\icmltitle{Separating Sensor Readings, Observer Updates, and Action Flexibility in Predictive Control}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -17,7 +17,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Comparing a feedback controller with one that commits to a constant action confounds the value of new measurements with the freedom to change actions. We isolate these effects by giving three controllers the same 625 admissible action sequences and measuring the cost of committing, replanning blind, or replanning with new sensors. Across two nonlinear dynamics families and two numerical solvers, new readings reduced a fitted physics controller's cost by 3.0--9.9\% after a phase-locked history and 0.5--1.4\% after a history that crossed phases, with all four interactions surviving familywise adjustment. A learned latent controller gained 4.1--10.5\% from new readings yet showed much less dependence on historical timing on the same physical episodes. Random sensor schedules performed comparably to deliberately crossing phases, and shuffling the historical commands weakened the physics controller's timing interaction in every cohort. In a separate voltage forecasting task on 152 held-out cells, a fresh reading increased the historical advantage by 1.13 mV, identifying a limit to how far new measurements can substitute for an informative history.
+When a predictive controller revises an action after a measurement, how much did the reading help? We match the available action sequences and compare blind replanning, an observer updated with its own predicted reading, and the same observer updated with the measured value. Across two nonlinear field dynamics and two numerical solvers, a fitted physics controller benefited most from feedback after a history that consistently missed one phase of the input response. A learned observer frequently changed its actions even with zero measurement innovation, yet supplying actual readings reduced executed cost by a further 5.15--12.93\% of blind cost on fresh episodes, with all eight adjusted intervals above zero. On a partially observed Gymnasium pendulum, action flexibility saved 0.52--0.60\% of constant-policy cost, running a GRU update with its own reading increased cost, and supplying actual readings saved 1.04--1.33\% relative to self-read updates on the same scale. Measured battery forecasts also benefited from historical sampling across load transitions, but the estimated interaction with a fresh reading changed sign across development-cell refits.
 \end{abstract}
 
 \section{Introduction}
@@ -27,7 +27,9 @@ One tempting test is to compare a controller that commits to a constant action f
 
 We implement this comparison with a finite set of four-block action sequences small enough to search exactly. We vary the timing of equally frequent historical measurements and whether subsequent measurements reach the estimator. In a deterministic nominal model with an additive objective, blind re-optimization must reproduce the old optimal suffix. This gives an observable implementation check on every rollout. The instrumented outcome is the cost of the actions executed on the underlying plant.
 
-A calibrated physical observer derives the greatest value from feedback after a history that confounds site and input phase. Crossing phases or randomizing their order removes most of that penalty. A neural observer trained on the same family of action sequences learns to exploit new readings while gaining comparatively little from moving the historical readings. These two outcomes coexist on identical physical episodes. This distinction matters for evaluations that use feedback improvement as evidence that a model identified the unknown dynamics from its history.
+A second attribution problem arises in learned observers. A measurement update can move the latent state even when the supplied reading agrees with the model's prediction. We execute that same update on a self-predicted reading as a control. The comparison asks whether supplying an actual sensor value changes executed cost, with the update mechanism and action search held fixed.
+
+A calibrated physical observer derives the greatest value from feedback after a history that confounds site and input phase. Crossing phases or randomizing their order removes most of that penalty. A neural observer trained on the same family of action sequences learns to exploit new readings while gaining comparatively little from moving the historical readings. Signed future-input forecasts on matched pre-decision states help interpret this difference. A transfer test on a published pendulum environment separately measures the contributions of action flexibility, the GRU update and the new sensor value. This distinction matters for evaluations that use feedback improvement as evidence that a model identified the unknown dynamics from its history.
 
 \section{Matched policies and estimands}
 \paragraph{Historical information.}
@@ -56,7 +58,7 @@ Let $e_k$ be mean squared full-field target error on the common scoring grid aft
 \[
  J=e_{16}+\Delta t\sum_{k=1}^{16}\big(e_k+0.012a_k^2\big),\qquad \Delta t=0.08 .
 \]
-Smaller is better. For a layout $l$, the absolute value of new observations is $V_l=E[J_{l,\mathrm{blind}}-J_{l,\mathrm{obs}}]$. The primary interaction $D=V_{\rm locked}-V_{\rm crossed}$ is also the reduction, after feedback, in the historical penalty for locking. Within a layout we additionally report $100 V_l/E[J_{l,\mathrm{blind}}]$ for scale. We use absolute units for $D$ so its terms share a denominator-free scale.
+Smaller is better. For a layout $l$, the absolute value of new observations is $V_l=E[J_{l,\mathrm{blind}}-J_{l,\mathrm{obs}}]$. The primary interaction $D=V_{\rm locked}-V_{\rm crossed}$ is also the reduction, after feedback, in the historical penalty for locking. For a neural policy this contrast includes activating its correction network. The self-reading intervention below separates that component. Within a layout we additionally report $100 V_l/E[J_{l,\mathrm{blind}}]$ for scale. We use absolute units for $D$ so its terms share a denominator-free scale.
 
 \section{Plants, observers and inference}
 \paragraph{Digital plants.}
@@ -70,7 +72,7 @@ Each physics cohort contains 512 independent physical episodes. The neural contr
 
 \begin{figure*}[t]
 \centering\includegraphics[width=.89\textwidth]{feedback_value.pdf}
-\caption{Reduction in executed cost attributable to new measurements. Every arm can execute the same four-block action sequences. Whiskers are paired bootstrap intervals with nominal 95\% simultaneous coverage over each model's 12 primary endpoints. The fitted physics model uses 512 physical episodes per cohort. The neural model uses the first 128 and five fits. Table~\ref{tab:interaction} compares the models on identical episodes.}
+\caption{Reduction in executed cost from enabling the full observation update. Every arm can execute the same four-block action sequences. Whiskers are paired bootstrap intervals with nominal 95\% simultaneous coverage over each model's 12 primary endpoints. The fitted physics model uses 512 physical episodes per cohort. The neural model uses the first 128 and five fits. Table~\ref{tab:interaction} compares the models on identical episodes.}
 \label{fig:feedback}
 \end{figure*}
 
@@ -79,7 +81,7 @@ Each physics cohort contains 512 independent physical episodes. The neural contr
 There were zero disagreements in 6,144 paired physics words and 7,680 paired neural words across all historical schedules. Receiving new readings changed 55.5\% and 55.9\% of physics words on FD and Fourier, and 79.4\% and 73.8\% of neural words. All boundary computations met the 100\,ms limit in these runs. Reintegrating the plants from the recorded action sequences reproduced all 41,472 executed costs and efforts to within $7\times10^{-16}$. Flat enumeration also reproduced every minimizing word in 64 independently constructed tree-search checks.
 
 \paragraph{Historical phase determines the value of feedback for the fitted physics controller.}
-In FD Burgers the blind controller with a locked history attained mean cost 0.3434. Fresh readings lowered it to 0.3093. After a crossed history, the corresponding means were 0.3139 and 0.3100. The difference between feedback benefits was 0.0302 cost units. On the other three cohorts the same interaction was positive, with all four adjusted intervals above zero (Table~\ref{tab:interaction}). After a locked history the relative cost reductions ranged from 3.04\% to 9.94\%. After a crossed history they ranged from 0.47\% to 1.40\%. The latter reduction in FD Burgers was 1.24\% with an adjusted interval of $[-0.09,2.22]\%$, so this individual effect is unresolved. Figure~\ref{fig:feedback} reports all eight comparisons.
+In FD Burgers the blind controller with a locked history attained mean cost 0.3434. Fresh readings lowered it to 0.3093. After a crossed history, the corresponding means were 0.3139 and 0.3100. The difference between feedback benefits was 0.0302 cost units. This mean benefit is concentrated in a subset of physical episodes. In FD Burgers the median paired interaction was zero, and the largest 26 of 512 interactions accounted for 76.7\% of the signed net interaction. Across cohorts 27--31\% of episodes had tied interactions (tolerance $10^{-10}$) and 18--21\% had negative interactions. Figure~\ref{fig:ecdf} shows the complete distributions. On the other three cohorts the same mean interaction was positive, with all four adjusted intervals above zero (Table~\ref{tab:interaction}). After a locked history the relative cost reductions ranged from 3.04\% to 9.94\%. After a crossed history they ranged from 0.47\% to 1.40\%. The latter reduction in FD Burgers was 1.24\% with an adjusted interval of $[-0.09,2.22]\%$, so this individual effect is unresolved. Figure~\ref{fig:feedback} reports all eight comparisons.
 
 \paragraph{Random scheduling largely recovers the historical information.}
 Before feedback, switching from locked to crossed lowered mean physical cost by 8.60\%, 2.58\%, 5.42\% and 2.68\% for FD Burgers, FD reaction--diffusion, Fourier Burgers and Fourier reaction--diffusion. Switching from crossed to random changed those costs by $-0.10\%$, $+0.09\%$, $+0.02\%$ and $+0.08\%$, with every pointwise paired 95\% interval containing zero. The largest absolute point estimate for crossed versus locked cost after feedback was 0.23\%. These results locate the large cost penalty in the schedule that systematically misses one phase at each site. They give no evidence for a general advantage of the engineered crossed order over matched random visits.
@@ -101,16 +103,24 @@ Reaction--diffusion & Fourier & 9.2 [6.6,11.9] & 6.4 & $-0.3$ [$-3.8$,4.0] & 6.7
 \end{tabular}
 \end{table*}
 
+\begin{figure*}[t]
+\centering\includegraphics[width=.9\textwidth]{interaction_ecdf.pdf}
+\caption{Complete empirical distributions of the physics controller's primary interaction in the original cohorts. At zero, approximately three in ten episodes tie. Positive values indicate a larger benefit of feedback after phase locking. The horizontal scale is linear near zero and logarithmic farther away. In cohort order FD Burgers, Fourier Burgers, FD reaction--diffusion and Fourier reaction--diffusion, the 26 largest observations account for 77\%, 58\%, 40\% and 43\% of the signed net interaction. All 512 episodes per curve enter the estimates.}
+\label{fig:ecdf}
+\end{figure*}
+
 \paragraph{Breaking the periodic drive weakens the interaction.}
 A new experiment pairs two command histories on 256 additional episodes per plant and solver. One alternates as before. For the other we randomly permute the interior 13 of 15 commands, preserving endpoints, signed totals, energy and duration. Within either command condition, the two sensor schedules see the same realized plant history. Across command conditions the fields at the decision origin can differ. All other inputs, priors and policies are shared. We froze a separate family of eight endpoints before running these episodes.
 
 Shuffling reduced $D$ by 0.0237 [0.0087, 0.0588] in FD Burgers and by 0.0156 [0.0054, 0.0274] in Fourier Burgers. The corresponding reductions for reaction--diffusion were 0.0094 [0.0062, 0.0132] and 0.0073 [0.0043, 0.0106]. All four adjusted intervals exclude zero. Shuffled $D$ point estimates ranged from $-0.00054$ to $+0.00065$. Three adjusted intervals lay within the prespecified $\pm0.003$ cost margin. Fourier Burgers remained unresolved, with interval $[-0.00429,0.00312]$. Among the 12,288 executions, two observed-policy boundary searches exceeded the deadline. Repeating those episode pairs in isolation gave the same actions and costs with no timeouts. The original executions enter all estimates.
 
-\paragraph{A model can use fresh evidence without exploiting phase in its historical evidence.}
+\paragraph{Small historical contrasts coexist with higher absolute neural costs.}
 For the learned controller all eight within-layout feedback reductions had adjusted intervals strictly above zero. They ranged from 9.65--10.52\% in Burgers and 4.12--6.50\% in reaction--diffusion. Yet for this same controller all four $D$ intervals include zero. On exactly the neural episodes, the direct physics-minus-neural contrast was positive in all four cohorts, including after adjusting for four comparisons. Comparing the two estimators on common episodes guards against inferring a difference from the significance of one result and the uncertainty of another. Neither the neural null intervals nor these direct contrasts establish that other learned observers cannot extract the historical response.
 
-\paragraph{Forecasts expose the content of the historical signal.}
-In a separate signed-command experiment, the same prefix was followed by equal-energy positive and negative sustained or alternating future inputs. The joint filter's hidden-field MSE under sustained drive on a 128-episode Fourier cohort fell from 0.09270 to 0.03599 in Burgers and from 0.03533 to 0.01316 in reaction--diffusion when crossing phases. Under alternating drive, the crossed-minus-locked differences were $+0.00137$ and $-0.00042$, with pointwise intervals spanning zero. The response-dependent forecast difference is consistent with the within-site contrast. Forecast improvement alone does not quantify action value.
+On the same 128 FD Burgers cases with crossed history, the physical and neural blind costs were 0.2958 and 0.3296. With observation updates they were 0.2903 and 0.2961. The neural observer starts with more tracking error and recovers some of the difference. Appendix Table~\ref{tab:absolute} gives the matched costs for both layouts and all cohorts.
+
+\input{control_diagnostics.tex}
+\input{pendulum.tex}
 
 \section{Measured load transitions}
 The NASA Randomized Battery Usage records provide a complementary test on measured current and voltage \citep{bole}. A common late rest voltage anchors each prediction. Each arm receives one further historical voltage reading. Its timing can be moved from the beginning of rest to just before the previous load was removed. At the start of a new recorded load, each model receives the same current features. The outcome is terminal voltage about one second later. This design gives two historical voltages per comparison, holding the known current covariates and outcome clock fixed. It tests a forecasting decision on archived records. The digital study supplies the evidence for executed tracking cost.
@@ -121,10 +131,10 @@ An identically configured tree regressor trained on eight development cells lowe
 \section{Relation to existing work and limitations}
 Periodic-input identifiability already predicts a dependence on measurement phase \citep{bittanti}. Input design for control and LQG sensing co-design explicitly score sensing choices by downstream performance \citep{hjalmarsson,tzoumas}. Decision-aware Bayesian design learns how to choose experiments for downstream utility \citep{huang}, including designs robust to uncertainty in directions irrelevant to a decision \citep{go}. In model-based reinforcement learning, \citet{mehta} already distinguished executing an optimized sequence open loop from replanning after observing the state. They optimize exploration for information about the optimal trajectory. We hold the sensing and action budgets fixed and manipulate which sparse readings reach the deployed controller. Learned state-space encoders infer a predictor's state from finite input--output histories \citep{beintema}. Our empirical contribution is the paired manipulation of historical phase and subsequent sensor access while matching the action words and optimization problem. The null check makes computation-induced differences observable, and the paired model comparison measures dependence on the sampling schedule. Existing theory supplies the ingredients for this test.
 
-The benchmark deliberately uses a parameterization in which input phase varies at the sampling frequency. Real controllers often choose richer commands, sensor locations may drift, and controls may be continuous. Across the two simulated families only one scalar response coefficient varies between episodes. The same frequency-lock mechanism is therefore replicated under two nonlinear plants, not two unrelated types of partial observability. A fixed shuffled history nearly eliminates the loss associated with locking. The shuffled-input test demonstrates sensitivity to that alignment. The sensor bandwidth was fixed throughout. The neural experiment covers one learned architecture. Different priors, supervision or training curricula could alter its response to history. Cost conditional on these fitted policies cannot identify an optimal sensing policy or the general value of feedback.
+The benchmark deliberately uses a parameterization in which input phase varies at the sampling frequency. Real controllers often choose richer commands, sensor locations may drift, and controls may be continuous. Across the two simulated families only one scalar response coefficient varies between episodes. The same frequency-lock mechanism is therefore replicated under two nonlinear plants, not two unrelated types of partial observability. A fixed shuffled history nearly eliminates the loss associated with locking. The shuffled-input test demonstrates sensitivity to that alignment. The sensor bandwidth was fixed throughout. The two learned architectures were evaluated on different tasks. The pendulum changes the plant, prefix commands, observer and native loss together. The transfer experiment probes the evaluation procedure. It cannot explain a difference between architectures. Different priors, supervision or training curricula could alter historical dependence. Cost conditional on these fitted policies cannot identify an optimal sensing policy or the general value of feedback.
 
 \section{Conclusion}
-When controllers share an exact sequence class, blind replanning reproduces commitment and the remaining observed-policy gain can be measured directly on the plant. The fitted physics controller recovers much of the cost of a phase-locked history with new readings. The learned controller achieves substantial feedback gains even where historical reordering scarcely changes its performance. Reporting both comparisons reveals which measurements a controller actually uses for its actions.
+Matching feasible action sequences makes blind replanning an executable control. Matching the update computation then reveals the additional effect of the reading. In the field simulations, a learned observer changed many action words even with zero innovation. Actual readings produced further, reproducible cost reductions. The pendulum evaluation shows why both references matter: a self-read update can impair control enough to offset part of the benefit of greater action flexibility. Historical timing strongly affected some physics-controller episodes under periodic forcing, while battery forecasting did not yield a stable direction for its interaction with new readings.
 
 \section*{Impact Statement}
 Experiments use digital plants and publicly released off-line measurements. A practitioner evaluating a sensor schedule can use the blind continuation check before attributing a cost reduction to information. The measured voltage errors provide no evidence of safe limits for operating batteries. Deployment would require task-specific validation of sensing delays, operating conditions and error costs.
@@ -136,4 +146,5 @@ OpenAI Codex contributed substantively to literature search, hypotheses, experim
 \bibliographystyle{icml2027}
 \appendix
 \input{appendix.tex}
+\input{diagnostics_appendix.tex}
 \end{document}

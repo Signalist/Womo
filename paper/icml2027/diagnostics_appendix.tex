@@ -1,0 +1,50 @@
+\section{Attributing changes in executed cost}\label{app:diagnostics}
+The self-reading intervention changes the post-prefix input to the learned correction. At a given decision path it supplies the visible entries of the propagation model's own decoder output; all masked residuals then equal zero. In the actual-reading arm, the sensor output comes from the actions that this policy actually executed on its copy of the plant. Each arm is causal. Their later trajectories can diverge after different decisions. The contrasts measure effects on the resulting policy trajectories, including these later consequences.
+
+We preserved all ten original PDE fits. The new FD cohort begins at episode 180000 and the new Fourier cohort at 182000, each with 128 cases per plant. Within each cohort we kept all training seeds paired and separately resampled the episode and seed indices. We prespecified a family of eight measured-versus-self comparisons and another eight for the signed-response diagnostic. Percentile tails are $0.025/8$. The original neural component analysis and random layouts are retrospective or descriptive. On the fresh confirmation, 23,040 neural executions cover all three layouts and three interventions. An additional 7,680 self-reading runs complete the original cohort. Neither cohort had a timeout.
+
+\begin{table*}[t]
+\centering\small
+\caption{Absolute executed costs on the \emph{same} 128 original physical episodes per cell. Neural entries average all five fits. $B$ and $O$ denote blind propagation and the ordinary measured update. Lower is better. These are descriptive means.}
+\label{tab:absolute}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+& & \multicolumn{4}{c}{Fitted physics} & \multicolumn{4}{c}{Learned latent observer}\\
+& & \multicolumn{2}{c}{Locked} & \multicolumn{2}{c}{Crossed} & \multicolumn{2}{c}{Locked} & \multicolumn{2}{c}{Crossed}\\
+Plant & Truth & $B$ & $O$ & $B$ & $O$ & $B$ & $O$ & $B$ & $O$\\
+\midrule
+Burgers & FD & .3199 & .2901 & .2958 & .2903 & .3308 & .2960 & .3296 & .2961\\
+Burgers & Fourier & .3229 & .2976 & .3005 & .2964 & .3371 & .3043 & .3368 & .3043\\
+Reaction--diffusion & FD & .3297 & .3192 & .3207 & .3194 & .3469 & .3244 & .3455 & .3249\\
+Reaction--diffusion & Fourier & .3099 & .3015 & .3034 & .3014 & .3196 & .3064 & .3194 & .3059\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{Squared error of the predicted hidden-field response to signed future commands on the fresh 128 episodes. Numbers are in $10^{-3}$ squared field units. The final columns are crossed minus locked with intervals adjusted over eight comparisons. The same physical episodes supply both observers' outcomes.}
+\begin{tabular}{llrrlrrl}
+\toprule
+& &\multicolumn{3}{c}{Fitted physics} &\multicolumn{3}{c}{Learned latent observer}\\
+Plant & Truth & Locked & Crossed & Difference [interval] & Locked & Crossed & Difference [interval]\\
+\midrule
+Burgers & FD & 78.7 & 21.7 & $-57.0$ [$-84.9,-34.9$] & 102.7 & 101.7 & $-1.0$ [$-3.0,1.0$]\\
+Burgers & Fourier & 66.5 & 22.4 & $-44.1$ [$-91.5,-18.7$] & 100.4 & 101.5 & $+1.1$ [$-0.9,3.3$]\\
+Reaction--diffusion & FD & 19.0 & 3.4 & $-15.6$ [$-21.2,-10.5$] & 36.5 & 36.4 & $-0.2$ [$-1.2,0.9$]\\
+Reaction--diffusion & Fourier & 33.3 & 4.0 & $-29.3$ [$-38.5,-21.2$] & 39.1 & 38.9 & $-0.3$ [$-1.2,0.6$]\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Each forecast uses the prefix state and a known uniform input of either $+1$ or $-1$. Let $x_+,x_-$ be the integrated endpoints and $\hat{x}_+,\hat{x}_-$ their predictions. The error vector is $[(\hat{x}_+-\hat{x}_-)-(x_+-x_-)]/2$. We average its squared entries over the 24 first-channel sites unseen throughout the prefix. In reaction--diffusion we average that number with the corresponding mean over all 32 sites in the hidden second channel. This diagnostic does not require decoding a physical parameter from the network.
+
+\section{Gymnasium task and training}
+We used Gymnasium 1.1.1 with default gravity 10, unit mass and length, time step 0.05 and angular velocity clipped to $[-8,8]$. Native step cost is the squared wrapped pre-action angle plus $0.1$ times squared angular velocity plus $0.001$ times squared torque. We sum 16 native costs following a 15-command prefix. This local maneuver differs from a full 200-step swing-up evaluation. Every policy uses torques in $\{-2,-1,0,1,2\}$. The angular sensor outputs are corrupted by Gaussian noise with SD 0.05. They are the only state inputs available during deployment. Neither the cost nor the true velocity is passed into the GRU.
+
+The GRU inputs are torque divided by two, two masked angle components, and two mask entries. A propagation step uses zero reading and mask entries. At an observed tick both self and measured policies compute the same prior from the last decision state and action. The subsequent GRU call starts from that last decision state and uses either the decoded prior angle components or the actual masked reading. A linear decoder predicts cosine, sine and velocity divided by eight. The planner recovers angle by the two-argument arctangent and applies the published native stage formula to the decoded state. Offline training uses full labels in a multistep forecast loss plus 0.2 times prefix filtering loss. Test decisions receive only the allowed observations. Training, validation and test episodes begin at 190000, 195000 and 198000, respectively. Each of the five fixed seeds trains for 60 epochs of 32 batches of size 128. Optimizer, learning-rate schedule, forecast origins and checkpoint selection follow the PDE setup. All native trajectories until the end of the evaluation window are retained. Bootstrap draws pair all policies and layouts and resample the 256 physical episodes and five training seeds on separate axes. Both sensor-reading percentages and their absolute interaction form a three-endpoint 95\% family. The other component intervals in the supplement are pointwise.
+
+\section{Sensitivity to individual development cells}
+Using the full Wuppertal calibration set, the crossed-history advantage in mean absolute error changes by $+1.13$\,mV after a fresh reading. Removing cells 4, 24, 48, 50, 51, 54, 100 and 101 in turn gives \mbox{$+3.09$}, $+2.15$, $-1.20$, $+0.96$, $+3.91$, $+7.42$, $-17.23$, and $-0.22$\,mV. Each omission refits the feature standardization and regression coefficients from the remaining records. Evaluation always covers the same 152 devices. This range summarizes a sensitivity analysis and has no confidence-interval interpretation.
+
+A separate extraction of the anonymous supplement regenerated all 40,960 new action sequences and their executed costs exactly. It also reproduced all 6,144 signed-response rows, the five new GRU checkpoint hashes, their 300 numerical learning-curve rows and seven derived summaries. These are within-project reproductions.

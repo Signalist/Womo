@@ -40,7 +40,6 @@ def replay(job):
     df=pd.read_csv(OUT/f"{name}_{split}.csv.gz")
     df=df[df.system==system]
     if "seed" not in df:df=df.assign(seed=0)
-    n=128 if split=="fd" else 96
     count=512 if name=="matched" else 128
     start=SPLITS[split][0]
     ids=np.arange(start,start+count)
@@ -49,10 +48,17 @@ def replay(job):
     assert set(df.layout)=={"locked","crossed","random"} and set(df.policy)=={"observed","commit","blind"}
     proposals=df.assign(first_word=df.proposed.map(lambda w:tuple(json.loads(w)[0])))
     assert (proposals.groupby(["id","seed","layout"]).first_word.nunique()==1).all()
+    worst = replay_executions(df, split, system, ids)
+    return dict(model=name,split=split,system=system,executions=len(df),worst_abs_error=float(worst),
+                timeouts=int(df.timeouts.sum()))
+
+
+def replay_executions(df, split, system, ids):
+    n=128 if split=="fd" else 96
     worst=0.
     def plant(x,a,g):
         return advance(x,a,g,system,12) if split=="fd" else spectral_step(x,a,g,system)
-    for block in np.array_split(ids,count//32):
+    for block in np.array_split(ids,len(ids)//32):
         x,a,g,banks,_,_,_=map(np.stack,zip(*[parameters(int(i),system,n,"fixed") for i in block]))
         for j,i in enumerate(block):
             for seq in bank_orders(int(i),n==96).values():
@@ -77,8 +83,7 @@ def replay(job):
                 integral+=DT*(error+.012*act**2)
             worst=max(worst,np.max(abs(sub.J-integral-error)),np.max(abs(sub.energy-DT*(u*u).sum(1))))
     assert worst<1e-10
-    return dict(model=name,split=split,system=system,executions=len(df),worst_abs_error=float(worst),
-                timeouts=int(df.timeouts.sum()))
+    return float(worst)
 
 
 if __name__=="__main__":
