@@ -1,0 +1,61 @@
+\section{Matched policies and estimands in the diagnostic plants}\label{sec:matchedplans}
+\paragraph{Historical information.}
+A plant has hidden state $x$, scalar input $a$, an unobserved actuator gain $g$, and sparse noisy observations of a subset of its state. A 16-reading prefix contains 15 alternating inputs. Two disjoint banks, A and B, observe four sites each. The locked schedule repeats ABAB. Each bank sees one phase of the integrated input. The crossed schedule repeats ABBA or AABB, so each bank sees both phases. All three schedules, including the randomized control, give eight visits per site. The random schedule fixes A first and B last and permutes the remaining seven A and seven B visits. The two fixed schedules share their endpoints on the Fourier cohort. ABBA ends on A in the finite-difference cohort. All arms share the post-prefix schedule, initial fields, locations, gains, target and noise draws within an episode.
+
+A simple linearization illustrates how phase can matter. For readout $y_{jt}=\alpha_j+g b_t+\epsilon_{jt}$ with unknown site offset $\alpha_j$ and known integrated drive $b_t$, the information about $g$ under independent unit-variance noise is proportional to
+\[
+  \sum_j\sum_{t\in T_j}(b_t-\bar b_j)^2 .
+\]
+It vanishes when every site sees only one drive phase. Random visits can supply substantial within-site variation. The nonlinear plants also have spatial coupling, dynamics between observations, and an initial-state prior. We therefore evaluate forecast and decision errors directly.
+
+\paragraph{Common action class.}
+Every policy can execute any $w\in\mathcal A^4$, with $\mathcal A=\{-1,-0.5,0,0.5,1\}$. Each entry lasts four steps. At the planning origin the controller searches all $5^4$ sequences over the same 16 steps. At the next three boundaries, it solves the remaining $5^3$, $5^2$, and $5$ continuations. Each roll of the nominal predictor starts at the current point estimate and uses the same stage loss, horizon end and lexicographic tie-break. We compare three policies.
+\begin{itemize}
+\item \textbf{Commit.} Execute the word selected at the origin. Perform the later suffix searches as shadow computations.
+\item \textbf{Blind replan.} Propagate the nominal state using the executed action. At each boundary execute the best suffix from that estimate.
+\item \textbf{Observed replan.} Propagate with the executed action and correct the estimate with each newly visible sparse reading. Recompute the suffix at the same boundaries.
+\end{itemize}
+In particular, the origin planner does not assign prospective value to future readings. The experiment measures the benefit of supplying feedback to these policies. A controller solving a belief-space planning problem would answer a different question.
+
+\paragraph{An exact negative control.}
+For deterministic nominal transitions, identical terminal time, additive costs, exhaustive optimization and consistent lexicographic tie-breaking, the suffix of the origin word is optimal along its own nominal trajectory. Otherwise replacing that suffix by a cheaper one would reduce the original objective. A lexicographically smaller equally cheap suffix would similarly contradict the original tie-break. Induction gives equality of the complete blind and committed words in the absence of deadline fallbacks or numerical tie changes. This is an application of optimal substructure. The falsifiable check is equality of actual words, even when the nominal model is wrong about the plant.
+
+\paragraph{Executed cost.}
+Let $e_k$ be mean squared full-field target error on the common scoring grid after step $k$. The evaluation integrates the true digital plant under its selected action. The dimensionless cost is
+\[
+ J=e_{16}+\Delta t\sum_{k=1}^{16}\big(e_k+0.012a_k^2\big),\qquad \Delta t=0.08 .
+\]
+Smaller is better. For a layout $l$, the absolute value of new observations is $V_l=E[J_{l,\mathrm{blind}}-J_{l,\mathrm{obs}}]$. The primary interaction $D=V_{\rm locked}-V_{\rm crossed}$ is also the reduction, after feedback, in the historical penalty for locking. For a neural policy this contrast includes activating its correction network. The self-reading intervention below separates that component. Within a layout we additionally report $100 V_l/E[J_{l,\mathrm{blind}}]$ for scale. We use absolute units for $D$ so its terms share a denominator-free scale.
+
+\section{Plants, observers and inference}
+\paragraph{Digital plants.}
+The first plant is a one-dimensional viscous Burgers equation. The second has two reaction--diffusion fields, only the first of which can be observed. Initial conditions, actuator gain and sensor positions vary independently. The true gain is drawn uniformly from $[0.35,1.75]$ and held fixed within an episode. The known target is a signed spatial pattern. Four of 32 common grid positions are observed at each step with independent Gaussian noise of standard deviation 0.018. The new episodes use 128-site finite differences (FD), or a separately implemented 96-site Fourier solver. Appendix~\ref{sec:plant} specifies the equations. The confirmation changes solver, episode draws and crossed schedule together.
+
+\paragraph{Observers.}
+The physics controller uses a coarse 32-site dynamics model calibrated from labeled training fields and an augmented extended Kalman filter (EKF) over the field and scalar response coefficient. It has access to the prescribed actuator shape. The learned controller uses a 48-dimensional latent state, a learned action-conditioned residual transition, linear field decoder and a correction from masked sensor innovations. It receives full fields as offline targets and only visible sensors and previous commands during evaluation. Training on four-block sequences matches the deployment horizon. Each plant has 4,096 fresh training episodes, 384 validation episodes and five random training seeds. We selected checkpoints by multistep validation loss. The two observers have different training distributions, budgets and structural knowledge. The controlled comparisons manipulate access to measurements within each observer.
+
+\paragraph{Statistical units.}
+Each physics cohort contains 512 independent physical episodes. The neural controller uses the prespecified first 128 of those episodes and all five fits. An episode contributes one paired vector across layouts and policies. Sixty thousand percentile bootstrap draws resample complete episodes. For the neural controller, separate draws resample training seeds and episodes, retaining the crossed dependence. Within each model we adjust the three primary endpoints in each of four cohorts as a family of 12 using Bonferroni tails. Random schedules and additional model comparisons are secondary. The small number of distinct training seeds limits the resolution of neural uncertainty. An agent assisted in formulating the interventions and implementing the full workflow. The executable specifications, source recordings and numerical integrators determine each scored value.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.89\textwidth]{feedback_value.pdf}
+\caption{Reduction in executed cost from enabling the full observation update. Every arm can execute the same four-block action sequences. Whiskers are paired bootstrap intervals with nominal 95\% simultaneous coverage over each model's 12 primary endpoints. The fitted physics model uses 512 physical episodes per cohort. The neural model uses the first 128 and five fits. Table~\ref{tab:interaction} compares the models on identical episodes.}
+\label{fig:feedback}
+\end{figure*}
+
+\section{Diagnostic results}
+\paragraph{Blind replanning reproduces commitment.}
+There were zero disagreements in 6,144 paired physics words and 7,680 paired neural words across all historical schedules. Receiving new readings changed 55.5\% and 55.9\% of physics words on FD and Fourier, and 79.4\% and 73.8\% of neural words. All boundary computations met the 100\,ms limit in these runs. Reintegrating the plants from the recorded action sequences reproduced all 41,472 executed costs and efforts to within $7\times10^{-16}$. Flat enumeration also reproduced every minimizing word in 64 independently constructed tree-search checks.
+
+\paragraph{History can change the reference cost.}
+In FD Burgers, the fitted physics controller's blind cost is 0.3434 after a history locked to the phase of the input and 0.3139 after a crossed history. With subsequent readings the costs are 0.3093 and 0.3100. All four plant/solver combinations show larger reading-plus-update benefits after locking. The corresponding neural interactions include zero. Randomizing the interior order of the prefix commands reduces the interaction in all four physics cohorts. Appendix Table~\ref{tab:interaction} gives the matched-episode comparisons, distributions and sensitivity to the schedule.
+
+\input{control_diagnostics.tex}
+\paragraph{A matched observer intervention.}
+On a partially observed pendulum, two GRUs share initialization, data and training budget. One is constrained to preserve its prior under its own predicted reading. This reduces the measured-versus-self benefit from 0.983 to 0.176 cost units. With actual readings the centered-minus-ordinary cost difference is $-0.018$ [$-0.068,0.039$]. Appendix~\ref{sec:pendtransfer} gives the native rewards and training design.
+
+\paragraph{Prior work and scope of the diagnostic plants.}
+Periodic-input identifiability already predicts a dependence on measurement phase \citep{bittanti}. Input design for control and LQG sensing co-design explicitly score sensing choices by downstream performance \citep{hjalmarsson,tzoumas}. Decision-aware Bayesian design learns how to choose experiments for downstream utility \citep{huang}, including designs robust to uncertainty in directions irrelevant to a decision \citep{go}. In model-based reinforcement learning, \citet{mehta} already distinguished executing an optimized sequence open loop from replanning after observing the state. They optimize exploration for information about the optimal trajectory. We hold the sensing and action budgets fixed and manipulate which sparse readings reach the deployed controller. Learned state-space encoders infer a predictor's state from finite input--output histories \citep{beintema}. The null check makes computation-induced differences observable, and the paired model comparison measures dependence on the sampling schedule. Belief-space planners already propagate nominal future observations to plan under uncertainty \citep{platt}. We substitute a predicted reading during execution and score its consequences against both blind and measured policies. An actual observation equal to its prediction can still reduce posterior covariance. Our self-reading is generated internally and supplies no external state information.
+
+The benchmark deliberately uses a parameterization in which input phase varies at the sampling frequency. Real controllers often choose richer commands, sensor locations may drift, and controls may be continuous. Across the two simulated families only one scalar response coefficient varies between episodes. The same frequency-lock mechanism is therefore replicated under two nonlinear plants, not two unrelated types of partial observability. A fixed shuffled history nearly eliminates the loss associated with locking. The shuffled-input test demonstrates sensitivity to that alignment. The sensor bandwidth was fixed throughout. The comparison of the field models with the pendulum changes the plant, prefix commands and native loss. Only the within-pendulum study isolates a single observer restriction. Its effect includes the changes to the fitted weights induced by training under that restriction. Different priors, supervision or training curricula could alter historical dependence. Cost conditional on these fitted policies cannot identify an optimal sensing policy or the general value of feedback.
+
