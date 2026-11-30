@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 from scipy.io import loadmat
 
-GROUPS={'dev':(2,3),'room':(5,7),'hot':(4,6)}
+GROUPS={'dev':(2,3),'room':(5,7),'hot':(4,6),'signed':(1,)}
 OUT=Path('data/nasa_rw')
 def extract_cell(mat,group,cell):
     steps=loadmat(io.BytesIO(mat),squeeze_me=True,struct_as_record=False)['data'].step
@@ -20,7 +20,8 @@ def extract_cell(mat,group,cell):
     for i,q in enumerate(steps[:-2]):
         time,current=np.atleast_1d(q.time),np.atleast_1d(q.current)
         if len(time)>1:throughput+=np.trapz(abs(current),time)/3600
-        if comments[i:i+3]!=['discharge (random walk)','rest (random walk)','discharge (random walk)']:continue
+        eligible={'discharge (random walk)', 'charge (random walk)'} if group==1 else {'discharge (random walk)'}
+        if comments[i] not in eligible or comments[i+1]!='rest (random walk)' or comments[i+2] not in eligible:continue
         counts['eligible_triples']+=1
         rest,new=steps[i+1:i+3]
         rt,nt=np.atleast_1d(rest.time),np.atleast_1d(new.time)
@@ -61,7 +62,7 @@ def main():
                     manifest.append(dict(group=g,cell=cell,source=member,sha256=hashlib.sha256(mat).hexdigest(),kept=len(events),**counts))
                     rows.extend(events)
     df=pd.DataFrame(rows)
-    assert df.cell.nunique()==8 and (df.time_y>df.time_origin).all()
+    assert df.cell.nunique()==(4 if split=='signed' else 8) and (df.time_y>df.time_origin).all()
     df.to_csv(OUT/f'events_{split}.csv.gz',index=False,compression=dict(method='gzip',mtime=0))
     Path(f'results/extension/battery_{split}_manifest.json').write_text(json.dumps(manifest,indent=2))
     print(df.groupby('cell').size())
