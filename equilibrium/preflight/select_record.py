@@ -135,7 +135,8 @@ def select(maps,ny,*,scope='reuse',objective='size',epsilon=None,cap=None):
     if cap is not None and cap<e//4 and scope=='fixed' and 2*n<=cap:
         return Choice('project',2*n)
     layout=plan.cap(cap) if epsilon is None else plan.tolerance(epsilon)
-    if scope=='fixed' and 2*n<layout.count and (cap is None or 2*n<=cap):
+    if (scope=='fixed' and (2*n<layout.count or (2*n==layout.count and layout.log_error>0))
+            and (cap is None or 2*n<=cap)):
         return Choice('project',2*n)
     if cap is not None and layout.count>cap:
         raise ValueError(f'Accuracy needs {layout.count} regional energy values, cap is {cap}.')
