@@ -20,7 +20,7 @@ def main():
                  "revision_audit", "pendulum_model", "pendulum_control", "pendulum_native_replay", "pendulum_observers", "icml_figures", "icml_verify", "matched_aperiodic", "aperiodic_replay", "aperiodic_timeouts", "wake_fetch", "wake_eval", "wake_stats", "wake_audit", "buoyancy_fetch", "buoyancy_eval",
                  "buoyancy_stats", "buoyancy_audit", "hydro_fetch", "hydro_eval", "hydro_stats", "hydro_audit", "flow_verify", "flow_figure",
                  "selection_data", "selection_forecasts", "selection_rules", "selection_audit",
-                 "selection_verify", "selection_response", "selection_figure", "forcing_duration", "duration_audit", "grid_area", "long_flow", "long_flow_stats",
+                 "selection_verify", "selection_tables", "selection_response", "selection_figure", "forcing_duration", "duration_audit", "grid_area", "long_flow", "long_flow_stats",
                  "flow_policy_train", "policy_seed_eval"):
         add(f"src/{stem}.py")
     for file in ("env.sh", "configs/selected.json", "configs/icml/reproduce.sh", "configs/icml/matched.md",
@@ -36,7 +36,7 @@ def main():
                  "results/burgers_fit.npz","results/reaction_fit.npz"):
         add(file)
     for path in sorted((ROOT/"results/icml").glob("*")):
-        if not path.name.startswith("wuppertal_") and path.suffix in (".csv", ".gz", ".json", ".pdf"):
+        if not path.name.startswith("wuppertal_") and path.suffix in (".csv", ".gz", ".json", ".pdf", ".tex"):
             add(path.relative_to(ROOT))
     fits = sorted((ROOT/"runs/icml/learned").glob("*/best.pt"))
     if len(fits) != 10:

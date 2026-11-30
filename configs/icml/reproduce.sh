@@ -99,6 +99,8 @@ case "${1:-quick}" in
     python src/selection_figure.py
     python src/grid_area.py stats
     python src/long_flow_stats.py
+    python src/selection_tables.py foil
+    python src/selection_tables.py control
     python src/policy_seed_eval.py stats
     ;;
   wake)
