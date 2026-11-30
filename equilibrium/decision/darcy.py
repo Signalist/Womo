@@ -13,7 +13,7 @@ from skfem import MeshQuad, Basis, ElementQuad1, BilinearForm, LinearForm, asm
 from skfem.helpers import dot, grad
 
 HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parent/'fieldstudy'))
+sys.path.append(str(HERE.parent/'fieldstudy'))
 from volumes import volume
 
 N=16
@@ -29,9 +29,9 @@ def transform(a,i):
     return np.rot90(np.fliplr(a) if i>=4 else a,i%4)
 
 
-def masks():
+def masks(corner_size=5):
     y,x=np.indices((N,N))
-    return [(x>=13)&(y>=5)&(y<=10),(x>=11)&(y>=11)]
+    return [(x>=13)&(y>=5)&(y<=10),(x>=N-corner_size)&(y>=N-corner_size)]
 
 
 def solve(a):
@@ -119,7 +119,7 @@ def different(states,yes):
     return next(([int(a),int(b)] for a in states for b in states if yes[a]!=yes[b]),None)
 
 
-def specimen(i, raw, audit, dev=False):
+def specimen(i, raw, audit, dev=False, corner_size=5):
     start,cpu=perf_counter(),process_time()
     z=1+i*11 if dev else 12+i*11
     # Development sections use separate x crops and never enter held results.
@@ -129,7 +129,7 @@ def specimen(i, raw, audit, dev=False):
     fraction=(cut>0).reshape(N,4,N,4).mean(axis=(1,3))
     material=.2+1.8*fraction
     coordinates=[z,y,x]
-    M=masks()
+    M=masks(corner_size)
     allowed=[]
     lookup={}
     for shape in M:
@@ -226,15 +226,19 @@ def specimen(i, raw, audit, dev=False):
 if __name__=='__main__':
     opt=argparse.ArgumentParser()
     opt.add_argument('--dev',action='store_true')
+    opt.add_argument('--large-corner',action='store_true',help='Reproduce the first development geometry')
     opt.add_argument('--output',type=Path,default=HERE)
     a=opt.parse_args()
+    a.output.mkdir(exist_ok=True,parents=True)
     raw=volume('berea')
     audit=Audit()
-    dest=a.output/('pilot_darcy.json' if a.dev else 'darcy.json')
+    if a.large_corner and not a.dev:
+        opt.error('--large-corner is only defined for the development crops')
+    dest=a.output/('pilot_darcy_large_corner.json' if a.large_corner else 'pilot_darcy.json' if a.dev else 'darcy.json')
     rows=json.loads(dest.read_text()) if dest.exists() else []
     assert [r['id'] for r in rows]==list(range(len(rows)))
     for i in range(len(rows),2 if a.dev else 32):
-        rows.append(specimen(i,raw,audit,a.dev))
+        rows.append(specimen(i,raw,audit,a.dev,6 if a.large_corner else 5))
         tmp=dest.with_suffix('.tmp')
         tmp.write_text(json.dumps(rows,allow_nan=False))
         tmp.replace(dest)

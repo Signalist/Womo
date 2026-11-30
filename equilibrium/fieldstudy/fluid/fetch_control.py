@@ -15,8 +15,8 @@ SELECT=[(1781,.6),(1781,1.),(1781,1.3),(8062,.7),(8062,1.),(8062,1.1),(9843,.5),
 WANTED={f'{re}_{f:.1f}.h5':(re,f) for re,f in SELECT}
 
 
-def index(entry):
-    dest=CACHE/(entry['path'].split('/')[-1]+'.json')
+def index(entry, cache=CACHE, wanted=WANTED):
+    dest=cache/(entry['path'].split('/')[-1]+'.json')
     if dest.exists():return json.loads(dest.read_text())
     url=BASE+entry['path']
     size=entry['size']
@@ -35,7 +35,7 @@ def index(entry):
         if p>=8192:load(p,min(8192,size-p))
         batch=pa.ipc.read_record_batch(pa.ipc.read_message(reader),schema)
         for row,sim in enumerate(batch.column('sim_id').to_pylist()):
-            if sim not in WANTED:continue
+            if sim not in wanted:continue
             def offset(b):return b.address-buf.address
             def scalar(name):
                 c=batch.column(name)
@@ -51,7 +51,7 @@ def index(entry):
             times=np.frombuffer(load(at,k),'<f8')
             dt=float(np.median(np.diff(times)))
             assert np.allclose(np.diff(times),dt) and dt>0
-            out.append(dict(id=sim,re=WANTED[sim][0],frequency=WANTED[sim][1],file=entry['path'],
+            out.append(dict(id=sim,re=wanted[sim][0],frequency=wanted[sim][1],file=entry['path'],
                             lfs=entry['lfs']['oid'],file_bytes=size,v_offset=start,shape=shape,
                             dt=dt,t0=float(times[0]),time_sha256=digest(times.tobytes())))
     dest.write_text(json.dumps(out))

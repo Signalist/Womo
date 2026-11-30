@@ -8,7 +8,7 @@ from time import perf_counter, process_time
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent/'resolution'))
+sys.path.append(str(HERE.parent/'resolution'))
 from fixed import run_rows
 from propose import problem, proposals
 from qualify import field, risk, coercivity, intervals

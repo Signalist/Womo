@@ -8,7 +8,7 @@ import pyarrow as pa
 import requests
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / 'fieldstudy' / 'fluid'))
+sys.path.append(str(HERE.parent / 'fieldstudy' / 'fluid'))
 from fetch_control import BASE, REV, fetch
 
 
