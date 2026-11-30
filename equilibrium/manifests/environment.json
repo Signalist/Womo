@@ -1,0 +1,22 @@
+{
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-fem": "11.0.0",
+    "matplotlib": "3.10.3"
+  },
+  "cpu_quota": "2000000 100000",
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "gpu_used": false,
+  "scheduler_job_id": null,
+  "holdout_version": "7486bb7ba2df90738ea546964d95a477ae0171e1",
+  "panel_registration": "8a51c2c",
+  "archive_code_version": "3698a2307f4096c415cceb2f0a061540e0626f61",
+  "timing": "allocated Inspire notebook, single numerical thread and a single worker per benchmark"
+}
