@@ -1,0 +1,18 @@
+bank 6.0174650475382805
+done 8 13.42665133625269
+done 16 20.84244067966938
+done 24 28.354931764304638
+1 uniform initial and final median ratio [5.944 1.003] success 12 restricted ms 38.2
+1 coarse initial and final median ratio [1.59  1.005] success 12 restricted ms 44.8
+1 interp initial and final median ratio [2.534 1.014] success 9 restricted ms 50.1
+1 retrieved initial and final median ratio [3.133 1.019] success 9 restricted ms 55.9
+1 dual4 initial and final median ratio [1.573 1.039] success 9 restricted ms 58.7
+1 dual8 initial and final median ratio [1.502 1.027] success 9 restricted ms 63.8
+1 final_only initial and final median ratio [1.557 1.036] success 8 restricted ms 62.1
+2 uniform initial and final median ratio [4.48  1.006] success 12 restricted ms 62.9
+2 coarse initial and final median ratio [1.628 1.005] success 11 restricted ms 63.5
+2 interp initial and final median ratio [1.751 1.011] success 11 restricted ms 42.7
+2 retrieved initial and final median ratio [1.952 1.028] success 7 restricted ms 70.5
+2 dual4 initial and final median ratio [1.571 1.053] success 6 restricted ms 79.5
+2 dual8 initial and final median ratio [1.478 1.049] success 6 restricted ms 84.9
+2 final_only initial and final median ratio [1.541 1.043] success 6 restricted ms 77.7

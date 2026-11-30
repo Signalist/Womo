@@ -1,0 +1,37 @@
+[
+ {
+  "name": "cas",
+  "url": "https://arxiv.org/pdf/2610.14996",
+  "sha256": "a33f266ad6d3ba81665614f74b567d7eae8eac3db2ef93b9207069520b5b3bae",
+  "bytes": 672328
+ },
+ {
+  "name": "compliance",
+  "url": "https://d-nb.info/1167761863/34",
+  "sha256": "cb0b3cfce4e7bc4b35b6527f0881c33c998a38a0416b8a522986976a0bea9dd6",
+  "bytes": 5057672
+ },
+ {
+  "name": "cre",
+  "url": "https://orbiserver.uni.lu/bitstream/10993/18972/1/Manuscript_s4.pdf",
+  "error": "HTTPSConnectionPool(host='orbiserver.uni.lu', port=443): Max retries exceeded with url: /bitstream/10993/18972/1/Manuscript_s4.pdf (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))"
+ },
+ {
+  "name": "adaptive",
+  "url": "https://arxiv.org/pdf/2502.10084",
+  "sha256": "17bab054e65ce682a2da652a663f2fcc34a19a003ee25abf79ef9da4d47f3b9c",
+  "bytes": 668138
+ },
+ {
+  "name": "stolpe",
+  "url": "https://backend.orbit.dtu.dk/ws/files/190437058/Stolpe2019_Article_Fail_safeTrussTopologyOptimiza.pdf",
+  "sha256": "5afd107118c56d7c23b2f7ac891908cf55475d1e831b1ab9de81b763131222b3",
+  "bytes": 1107787
+ },
+ {
+  "name": "activelearn",
+  "url": "https://web.mit.edu/jaillet/www/general/neurips24a.pdf",
+  "sha256": "e0a854845bec8aeada7b8006bff28c8a507c713b54bb2f1c46b2f6adca647c8a",
+  "bytes": 903045
+ }
+]
