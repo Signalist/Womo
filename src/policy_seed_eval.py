@@ -6,6 +6,7 @@ import hashlib
 import multiprocessing as mp
 from pathlib import Path
 import pickle
+import sys
 import numpy as np
 import pandas as pd
 
@@ -53,11 +54,28 @@ def init():
             native.POLICIES[(seed,actor)]=partial(infer,weights)
 
 
+
+def numpy_actor(path):
+    """Read only the three actor layers and use the publisher's independent NumPy MLP."""
+    from flax.serialization import msgpack_restore
+    sys.path.insert(0,str((native.ROOT/"policies").resolve()))
+    from load_policy import _mlp
+    params=msgpack_restore(path.read_bytes())["params"]
+    # Flax allocates the output module before evaluating its two-layer trunk.
+    layers=[(params[f"Dense_{i}"]["kernel"].astype(float),params[f"Dense_{i}"]["bias"].astype(float)) for i in (1,2,0)]
+    assert [w.shape for w,b in layers]==[(64,256),(256,256),(256,4)]
+    def infer(obs):
+        return -.125+.275*np.tanh(_mlp(layers,np.asarray(obs,dtype=float)))
+    return infer
+
+
 def execute(job):
     seed,actor,pair,replay=job
     target=CACHE/f"{seed}-{actor}-{pair}.npz"
     if replay:
         with np.load(target) as z: previous={k:z[k] for k in z.files}
+        crosscheck=numpy_actor(RUNS/actor/f"s{seed}/final.msgpack")
+        actor_error=0.
     payload={}; maxerr=0.
     for arm in ("observed","donor"):
         for i in (2*pair,2*pair+1):
@@ -66,13 +84,16 @@ def execute(job):
             elif arm=="observed":word=None
             else:word=payload[f"{i^1}_observed_action"]
             r=native.rollout(initial(i),(seed,actor),DEPTH,word)
+            if replay and arm=="observed":
+                independent=crosscheck(np.stack([record[1] for record in r]))
+                actor_error=max(actor_error,float(np.max(abs(independent-word))))
             for j,field in enumerate(("action","obs","cost","diss","penalty")):
                 values=np.stack([record[j] for record in r])
                 payload[stem+field]=values
                 if replay:maxerr=max(maxerr,float(np.max(abs(values-previous[stem+field]))))
     if replay:
-        assert maxerr<2e-6
-        return dict(seed=seed,actor=actor,pair=pair,steps=4*DEPTH,max_difference=maxerr)
+        assert maxerr<2e-6 and actor_error<2e-6
+        return dict(seed=seed,actor=actor,pair=pair,steps=4*DEPTH,max_difference=maxerr,max_numpy_actor=actor_error)
     tmp=target.with_suffix(".part.npz")
     np.savez(tmp,**payload);tmp.replace(target)
     return str(target)
