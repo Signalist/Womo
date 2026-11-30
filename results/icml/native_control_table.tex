@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering\small
+\caption{Native 96-decision feedback tests on the two released checkpoints. Per-Re entries are descriptive. The pooled estimate weights the three viscosities equally. The adjusted intervals resample the six intact start pairs jointly across viscosities. For each actor, excess is scaled by its own recipient cost.}
+\label{tab:longflow}
+\begin{tabular}{lrrrrl}\toprule
+Contrast & Re 32 & Re 40 & Re 48 & Pooled & Adjusted interval\\\midrule
+Recipient cost, GPPO $-$ PPO & -0.0930 & -0.1465 & -0.1438 & -0.1278 & [-0.1407, -0.1153]\\
+Constant excess, PPO (\%) & -0.06 & 0.85 & 3.35 & 1.41 & [-2.27, 4.67]\\
+Constant excess, GPPO (\%) & 1.46 & 1.33 & 3.76 & 2.19 & [0.81, 4.18]\\
+Donor excess, PPO (\%) & 0.07 & -0.72 & 5.28 & 1.59 & [-2.24, 4.13]\\
+Donor excess, GPPO (\%) & 0.00 & 0.41 & 0.79 & 0.40 & [-0.81, 1.59]\\
+GPPO $-$ PPO donor excess (pp) & -0.07 & 1.13 & -4.49 & -1.20 & [-3.97, 3.03]\\
+\bottomrule\end{tabular}
+\end{table*}

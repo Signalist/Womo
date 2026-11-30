@@ -4,9 +4,11 @@
 
 受迫圆柱新增了工况选择和时域检验。用独立雷诺数的稀疏校准误差选模型，30 次选择中 27 次挑中下一小段横向速度平方最低的频率；用读数收益选模型为 7 次。在另外十个完整时段封存选择后改按两秒计分，固定 0.5 Hz 选中最优 8 次，两种选模规则分别为 6 次和 5 次。第三组十个新时段比较了直接按稀疏工况代价与按场误差选模，两者逐次选择同一频率，25 毫秒均为 10/10。这些是对已分别采过样的工况作选择。[逐菜单结果](results/icml/forcing_menu_decisions.csv) · [两秒核验](results/icml/forcing_duration_contrast.json)
 
+三档黏度的完整原生流体控制回合上，两份发布权重中 GPPO 比 PPO 的平均代价低 15.0%。将 GPPO 的整段动作移交给配对初态执行，平均代价变化为 +0.40% [−0.81%, 1.59%]，落在预定 ±2% 等效界内；始终执行从开发集求得的单一动作会增加 2.19% [0.81%, 4.18%]。两种干预支付的动作代价不同。[完整回合](results/icml/long_flow_contrasts.csv) · [耗散和动作罚项](results/icml/long_flow_component_means.csv)
+
 从现有归档独立核对了 The Well 修正版剪切流和 PlanetSWE 的八个公开初值。球面速度误差随面积权重的改变可达约 21%。从项目目录运行 `python src/grid_area.py stats` 可复算，`python src/forcing_duration.py stats` 可重建十个物理菜单的两种时域评价。[原始相位数据](results/icml/grid_area_phases.csv)
 
-在项目根目录运行 `bash configs/icml/reproduce.sh flow-stats` 可离线重建这三项流体结果。将最后一个参数换成 `wake`、`convection` 或 `hydro` 可从固定的公开数据和权重运行相应实验。[完整说明](configs/icml/reviewer.txt)
+在项目根目录运行 `bash configs/icml/reproduce.sh flow-stats` 可离线重建各项流体结果。将最后一个参数换成 `wake`、`convection` 或 `hydro` 可从固定的公开数据和权重运行相应实验。[完整说明](configs/icml/reviewer.txt)
 
 ## 前期研究
 
@@ -41,7 +43,7 @@ git archive HEAD | tar -x -C "$fresh_dir"
 
 [逐项主张索引](claims.csv) · [新增冻结协议](configs/extension) · [源码](src) · [20 个模型与曲线](results/extension/training.tar.gz) · [冻结重放核对](results/extension/frozen_replay.json) · [本轮自审](results/extension/evidence_audit.json) · [完整重训练核对](results/extension/full_replay.json) · [主实验资源账本](results/extension/resources.json)
 
-完整重跑得到相同的 20 个权重文件哈希、逐轮损失和 25 个派生文件。两组正式控制、机制消融以及独立的细网格对照均复现每条代价。探索用的 768 条 pilot 执行中 1 条在重跑时触发 100 ms 回退，导致该条代价改变。正式推断不使用 pilot。本项目共有 60 个不同的神经模型训练配置与种子组合，计入重复训练为 80 次、179,200 次权重更新、0 GPU·小时。[重跑记录与差异行](results/extension/full_replay.json)
+完整重跑得到相同的 20 个权重文件哈希、逐轮损失和 25 个派生文件。两组正式控制、机制消融以及独立的细网格对照均复现每条代价。探索用的 768 条 pilot 执行中 1 条在重跑时触发 100 ms 回退，导致该条代价改变。正式推断不使用 pilot。截至该轮扩展已完成 60 个不同的神经模型训练配置与种子组合，计入重复训练为 80 次、179,200 次权重更新、0 GPU·小时。[重跑记录与差异行](results/extension/full_replay.json)
 
 ## 早期试验与原始负结果
 
