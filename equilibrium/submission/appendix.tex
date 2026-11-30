@@ -7,15 +7,17 @@ For planning, collapse any already purchased entries to their lower endpoints wh
 \paragraph{Stored information and cost.}
 At a source one element energy and the source material vector suffice for a fixed load in exact arithmetic. For loads $F_0 Z$ in a fixed port span storing the element Gram matrices gives the new energy by contraction with $ZZ^\top$. This can increase the number of right-hand sides per factor. In the archived panel experiment, retaining new port fields saved 33.9\% of factors over carrying only the same nominal port operator between goals but increased right-hand sides by 48.1\%. Mean times were 1.645 and 1.634 ms. Full-field storage and catalogue matrix--vector products also matter as the number of elements or scenarios grows.
 
-In the original holdout, calibration for both fine meshes took 0.273 s. At the observed mix this repaid its cost in roughly four deployments. Rebuilding the constant per ticket raised the capped field time to 226.8 ms against direct at 199.5 ms. Charging the archived 152.85 s of research selection increases the break-even estimate to about 2,243 deployments; this historical sensitivity excludes personnel and validation. The present test campaign adds research costs. The fixed-design trials including development used 21,687 factors on the $24\times12$ mesh and 18,548 LPs. The stopped experiment, including local references, exhaustive audits and all competing runs, used 68,688 coarse and 48,361 fine factors. Port replay used 26,245 coarse factors including exhaustive audits. These three instrumented stages consumed approximately 87, 131 and 8 CPU seconds. Additional unit checks, development pilots and post hoc replay are listed in the accompanying ledger. A deployment with a supplied engineering target needs no reference optimization.
+In the original holdout, calibration for both fine meshes took 0.273 s. At the observed mix this repaid its cost in roughly four deployments. Rebuilding the constant per ticket raised the capped field time to 226.8 ms against direct at 199.5 ms. Charging the archived 152.85 s of research selection increases the break-even estimate to about 2,243 deployments; this historical sensitivity excludes personnel and validation. The earlier scalar-control campaign added research costs. Its fixed-design trials including development used 21,687 factors on the $24\times12$ mesh and 18,548 LPs. The stopped experiment, including local references, exhaustive audits and all competing runs, used 68,688 coarse and 48,361 fine factors. Port replay used 26,245 coarse factors including exhaustive audits. These three instrumented stages consumed approximately 87, 131 and 8 CPU seconds. Additional unit checks, development pilots and post hoc replay are listed in the accompanying ledger. A deployment with a supplied engineering target needs no reference optimization.
 
+\paragraph{New cohorts and verification.}
+The resolution experiment uses seeds 95100--95227, stopped white-box comparisons 95400--95463, and pair transfer 95600--95631. Each uses an independent exhaustive assembly and public seeded material maps. Within each protocol paired bootstrap resampling retains family and tail strata; for the new results we use seed 95777. Spatial blocks are nested, aligned rectangular tiles. The 16-group shuffle applies one fixed permutation to element labels and preserves all group sizes. The solver computes the field once per purchase and releases block sums of $a^0_e\|B_eu_0\|^2$, scalar work and the same residual guard across resolutions. Nothing in the guarantee assumes that coarsening accelerates these reductions. Repeating previous observations for instrumentation has no effect on within-run online counts; the common-prefix runs actually buy their own evaluations.
 \paragraph{Reproduction.}
 The archive contains fixed problem seeds, solver and policy source, frozen design protocol, per-ticket scores and timings, and the numerical build environment. Fixed-design seeds are 93000--93127, margin probes 93200--93215, stopped seeds 94000--94063. Original load panels are 86000--86031. The width theorem was checked on 120 small boxes by enumerating every subset and every endpoint assignment on the selected list. Positive-weight constructions were checked at six network sizes up to 512. These are tests of the implementation and constructions, supplementary to the proofs.
 
 \section{Where the work occurs}
 \begin{table}[h]
 \centering
-\caption{Mean factors including the nominal solve for the 128 fixed designs. Each row has 16 cases. The conic subset has four of these per row. Positive margins denote an accepting instance.}
+\caption{Earlier scalar controls on 128 fixed designs. Mean factors include the nominal solve. Each row has 16 cases. The conic subset has four of these per row. Positive margins denote an accepting instance.}
 \small
 \begin{tabular}{rrrrr}
 \toprule
@@ -33,3 +35,45 @@ $k$ & Margin & Field, widest & Scalar ratio & Conic\\
 \end{tabular}
 \end{table}
 Direct or scalar propagation often finds a witnessed violation before it can prove that \emph{all} competitors satisfy a tight requirement. For example, on the $k=1,+1\%$ rows, dynamic ratio used 42.94 factors versus 9.56 at $-1\%$. Larger $k$ can require several high scores to establish rejection. Variability at narrow margins, and the 90th-percentile prospective budget remaining at the catalogue size, limit the use of the median as a per-ticket reservation.
+
+\section{Fixed-list budgets and their limits}
+This addresses a second operational question. Suppose we must reserve a fixed list $S$ of member queries to reduce uncertainty in the tail value to at most $\eta$. Assume first that observations are points and only their own coordinates change. Write $h^S=(\ell_S,h_{\bar S})$.
+\begin{theorem}\label{thm:width}
+The worst residual tail width over every possible joint observation $z_S\in[\ell_S,h_S]$ is exactly
+\[
+ D(S)=\R(h^S)-\R(\ell).
+\]
+A shortest fixed list with $D(S)\le\eta$ is computable from $(\ell,h,k,\eta)$ alone. Under field feedback its length still upper-bounds the calls needed to decide whenever $|\R(C)-\tau|>\eta$.
+\end{theorem}
+\begin{proof}
+For a shared coordinate $i$, holding all others fixed, the slope of the top-$k$ sum in that coordinate is one above the selection cutoff of the other entries and zero below. For $k=N$ it is always one. The cutoff in the upper vector is at least the cutoff in the lower vector. Raising any shared $z_i$ can only decrease their difference, including across ties by continuity. Its maximum is attained when every shared value equals its lower endpoint.
+
+Use the positive-part formula for empirical expected shortfall \citep{rockafellar},
+$\R(v)=\min_t\{t+k^{-1}\sum_i(v_i-t)_+\}$.
+For a given $S$ an optimum pivot is an endpoint among the original $\ell_i,h_i$. At each such $t$, querying $i$ saves $(h_i-t)_+-(\ell_i-t)_+$ in this sum. Sort those savings and take just enough to bring the expression below or equal to $\R(\ell)+\eta$. The shortest successful prefix over all pivots is optimal because it is a cheapest cardinality cover at its pivot. Extra field intersections shrink the box. A box of width at most $\eta$ containing a true risk farther than $\eta$ from $\tau$ cannot straddle the threshold.
+\end{proof}
+The plan costs $O(N^2\log N)$ in this implementation. The widest policy needs no pivot enumeration. We tested switching to the fixed list only if it is shorter than $|A|$, using $\eta=0.009\tau$. The plan stops early on a certificate and falls back to the widest rule if the list ends while the decision is unresolved. The switched budget is conditional on the margin. For solved intervals of small positive width, add their largest outward width to $\eta$ (Appendix~\ref{app:num}). This theorem concerns a fixed list and a Cartesian starting box. Unknown physics can couple coordinate values and allow earlier stopping.
+
+
+\paragraph{Performance of the optional list.}
+On the earlier 128 fixed designs the switched plan used 3.20 mean factors versus 3.17 for widest first. At $\pm0.1\%$ from the requirement on 16 separate problems the means were 6.44 and 5.19. On the earlier 64 complete deployments, every individual ticket used the same number of fine factors with the switched plan and widest first. Capped times were 112.66 and 111.42 ms, respectively. The list is useful as a worst-case reservation subject to its stated margin condition.
+\paragraph{Earlier stopped control.}
+The earlier 64-case uniform-first experiment found capped time of 108.54 ms for all-field upper-first versus 111.04 ms for single-field history and 181.68 ms for ranked direct. The paired saving over single-field was 2.25\% [1.14,3.52], with a median paired difference of 0.22 ms. The respective eight-factor hit counts were 53, 44 and zero. This separate cohort and the 64-case white-box experiment both show why factor-constrained qualification and wall time must be reported separately.
+\section{Dynamic score-only competitors}
+In the FE experiment the displacement solver is available to each method. We compare the information passed from the solver to a qualification policy. Scalar policies retain the queried material and its guarded work interval $[c_i^-,c_i^+]$. A first control intersects every observed modulus-ratio bound using stiffness monotonicity. A second also combines observed constraints. Let inequalities between material vectors be componentwise. Any nonnegative weights satisfying
+\[
+ \sum_i\alpha_i a_i\le a_j,\qquad \sum_i\beta_i/a_i\le 1/a_j
+\]
+give
+\begin{equation}
+ 1/C_j\ge \sum_i\alpha_i/c_i^+,\qquad C_j\ge\sum_i\beta_i c_i^-.
+ \label{eq:cone}
+\end{equation}
+Indeed $1/C(a)$ minimizes strain energy with $\langle F,u\rangle_F=1$, and $C(a)$ minimizes complementary energy under force balance. Both minima of positive linear forms are monotone and superadditive in their respective coefficients. Two linear programs maximize the right-hand sides. We update upper leaders lazily and retain all scalar observations within the decision. The feasible single-source choices recover the material-ratio inequalities. This control is related to successive constraint methods for stability constants \citep{huynh}; we do not assume it is an optimal FE oracle. As a check on the need for a stronger example, a former two-cluster scalar construction in the archive is settled by a single scalar observation in each cluster at all four tested sizes.
+
+
+
+\section{Timing sensitivity and resource ledger}
+The transfer experiment showed a large orientation effect on time even at equal block sizes. In a post hoc, prospectively specified implementation check on 32 archived targets, we replaced the generic reductions over reshaped arrays by direct elementwise maxima and minima for two-element groups. The algebra, factor counts and returned designs agreed in both orientations on all 32 problems. Horizontal pairs improved from 137.45 to 110.86 ms capped, a saving of 19.34\% [15.02,23.92]. Vertical pairs improved from 114.17 to 113.23 ms. Full fields took 108.34 ms, 2.28\% [0.93,3.81] less than optimized horizontal pairs and 4.32\% [2.90,6.05] less than optimized vertical pairs. Thus array reductions explain much of the observed orientation dependence. Output compression retained most of the factor saving but gave no measured end-to-end speed advantage over element records here.
+
+The fixed-resolution, new stopped, reconstructed-box, fine-grid transfer and implementation-check stages took approximately 32, 167, 7, 64 and 16 CPU seconds, respectively, on one worker and one numerical thread. The archived target was reused only in the diagnostic box and implementation checks. Including development runs, the logged stages charged 176,311 coarse and 82,179 fine factorizations, and 1,344 preconditioner applications counted per right-hand side. There was no training or GPU stage. The release includes protocols frozen before each corresponding experiment, every fixed-prefix query sequence, seeds and target construction, independently computed fine catalogue responses, per-ticket times, and commands to recompute the tables.

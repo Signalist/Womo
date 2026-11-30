@@ -51,7 +51,7 @@ def deploy(seed,family,method,target):
         c.lam=get_constant(c,HERE.parent/'results'/'mesh_constants.json')
     cc,_,_=problem(12,seed,family)
     policy=MajorPolicy('galerkin',k)
-    if method in ('1','4','16','48'):
+    if method in ('1','4','16','48') or method.startswith('half_'):
         judge=BlockJudge(Partition(24,method))
     elif method!='pcg':
         judge=Judge('transport' if method=='full' else method)
@@ -82,12 +82,12 @@ def deploy(seed,family,method,target):
                       direct_rhs=c.rhs,preconditioner_rhs=prec_rhs)
 
 
-def experiment(seed,index):
+def experiment(seed,index,methods_to_run=METHODS):
     started,cpu=perf_counter(),process_time()
     family=('iid','load','clamp','localized')[(index//2)%4]+('-worst' if index%2 else '')
     k,target,refs,checks,coarse=reference(seed,family)
     methods={}
-    for m in np.random.default_rng(seed+187000).permutation(METHODS):
+    for m in np.random.default_rng(seed+187000).permutation(methods_to_run):
         trace,row=deploy(seed,family,m,target)
         for st,rho,valid,yes,lo,hi in trace:
             ref=checks[st]
@@ -107,8 +107,14 @@ def experiment(seed,index):
 if __name__=='__main__':
     from pathlib import Path
     parser=argparse.ArgumentParser()
-    parser.add_argument('--dev',action='store_true')
+    modes=parser.add_mutually_exclusive_group()
+    modes.add_argument('--dev',action='store_true')
+    modes.add_argument('--transfer',action='store_true')
     parser.add_argument('--output',type=Path,default=HERE)
     args=parser.parse_args()
-    run_rows(args.output/('dev_stopped.json' if args.dev else 'stopped.json'),
-             95300 if args.dev else 95400,1 if args.dev else 64,experiment)
+    if args.transfer:
+        run_rows(args.output/'transfer.json',95600,32,
+                 lambda seed,i:experiment(seed,i,('1','half_x','half_y','full')))
+    else:
+        run_rows(args.output/('dev_stopped.json' if args.dev else 'stopped.json'),
+                 95300 if args.dev else 95400,1 if args.dev else 64,experiment)

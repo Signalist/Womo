@@ -20,8 +20,17 @@ class Observation:
 class Partition:
     def __init__(self, ny, level):
         self.ny, self.nx = ny, 2*ny
+        self.direct_pair = level.endswith('_pair')
+        level = level.removesuffix('_pair')
         self.level = level
-        self.gx, self.gy = (self.nx, ny) if level == 'full' else SHAPES[level]
+        if level == 'full':
+            self.gx,self.gy = self.nx,ny
+        elif level == 'half_x':
+            self.gx,self.gy = self.nx//2,ny
+        elif level == 'half_y':
+            self.gx,self.gy = self.nx,ny//2
+        else:
+            self.gx,self.gy = SHAPES[level]
         assert self.nx % self.gx == ny % self.gy == 0
         self.shuffle = None
         if level == 'shuffle16':
@@ -44,6 +53,16 @@ class Partition:
         if self.level == 'full':
             denominator = young @ (obs.energy / obs.source)
             dual = inv @ (obs.energy * obs.source)
+        elif self.direct_pair:
+            ratios = (young / obs.source).reshape(len(young),self.ny,self.nx)
+            if self.level == 'half_x':
+                first, second = ratios[:,:,::2], ratios[:,:,1::2]
+            else:
+                first, second = ratios[:,::2,:], ratios[:,1::2,:]
+            maxi = np.maximum(first,second).reshape(len(young),-1)
+            mini = np.minimum(first,second).reshape(len(young),-1)
+            denominator = maxi @ obs.energy
+            dual = (1/mini) @ obs.energy
         else:
             ratios = self.tiles(young / obs.source)
             maxi = ratios.max(axis=(2, 4)).reshape(len(young), -1)
@@ -105,18 +124,20 @@ def pivotal_count(lo, hi, k, target):
     """A lower bound on worst-case point cost for the product box."""
     if risk(lo,k) > target or risk(hi,k) <= target:
         return 0
+    eps = 64*np.finfo(float).eps * max(1.,abs(target))
+    if risk(lo,k) > target-eps:
+        return 0  # No numerically separated accepting witness at this tolerance.
     lower, upper = min(lo), max(hi)
     # The lower endpoint of bisection stays on the accepting side.
     for _ in range(64):
         middle = (lower+upper)/2
-        if risk(np.clip(middle,lo,hi),k) <= target:
+        if risk(np.clip(middle,lo,hi),k) <= target-eps:
             lower = middle
         else:
             upper = middle
     scores = np.clip(lower,lo,hi)
-    assert risk(scores,k) <= target
+    assert risk(scores,k) <= target-eps
     # Demand a strict, numerically resolved flip.
-    eps = 64*np.finfo(float).eps * max(1.,abs(target))
     count = 0
     for j in range(len(lo)):
         v = scores.copy()

@@ -1,37 +1,50 @@
 \section{Results}
-\paragraph{Dynamic scalar inference.} Counting the common nominal factor, the widest field judge used 3.17 factors on average against 29.20 for the scalar-ratio judge, a saving of 89.1\% [87.4,90.7]. It won on 126 tickets and tied on two. On the balanced 32-case subset the conic control used 26.50 versus 29.28 for ratio propagation, a 9.5\% improvement [4.7,14.0]. Field feedback used 3.00 on that subset, saving 88.7\% [84.6,91.7] against the conic control. All decisions agreed with full independent scores, including the 16 narrow-margin cases. The conic implementation ran 10,432 LPs on its 32 primary problems. The respective instrumented mean check times were 1.85 ms (field), 16.17 ms (ratio) and 1.26 s (conic, subset). Factor counts give the cleaner information comparison. After starting from the \emph{same nominal field box}, using only scalar-ratio propagation on the identical later field-query indices still left 37/128 decisions unresolved when field propagation stopped.
+\paragraph{Returning four regional totals buys little on the FE catalogue.}
+Forcing the same rank order isolates the effect of each observation: every successful early stop uses a prefix of the same member sequence. The mean number of factors, including the nominal solve, decreased from 30.88 with one total to 30.35 with four blocks, to 8.77 with all 288 elements (Figure~\ref{fig:resolution}). Four blocks retained 2.4\% [0.7,5.2] of the available mean saving; even 144 retained 72.5\% [64.9,79.7]. No tested compressed output passed the prespecified 80\% benchmark in the fixed-order test. The four-region spring result therefore does not predict sufficient FE resolution.
 
 \begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{query-budgets.png}
-\caption{Cumulative distributions on initially unresolved cases. An initial box gives a worst-case allowance larger than the number of actual solves. Port goals are nested within 32 panels.}
-\label{fig:bounds}
+\centering\includegraphics[width=\linewidth]{resolution.png}
+\caption{Same 128 designs and nominal solves. With a fixed query order, finer observations can only shorten the required prefix. Upper-first scheduling also uses the observations to change which scenarios are solved. Ribbons are pointwise 95\% case-bootstrap intervals.}
+\label{fig:resolution}
 \end{figure}
-\paragraph{Prospective budgets.}
-For 24/128 designs the first field already decided the requirement. For the remaining 104, the median $|A|$ was 9 of 48, against a median of two extra solves. Its 90th percentile was 48, and 15 budgets included all 48 members. The conditional switched budget had median 9 and 90th percentile 47. No case violated its applicable budget. The switch chose the fixed plan on 28/128 tickets. It used 3.20 factors including nominal versus 3.17 for widest, a saving of $-0.74$\% [$-3.87$,2.13]. At $\pm0.1\%$ the corresponding means were 6.44 and 5.19, versus 32.56 for dynamic ratio. A worst-case guarantee can protect a budget without achieving a shorter typical trajectory.
+\paragraph{Resolution interacts with acquisition.}
+Under the same upper-first rule, one total needed 28.29 factors, 48 blocks needed 10.23, 144 blocks needed 4.16, and all elements needed 2.94. The 144-block interface was the smallest tested partition clearing 80\%, retaining 95.2\% [94.1,96.2] versus 71.3\% [67.1,75.5] at 48. Initial risk width averaged 297\%, 51\%, 29\% and 22\% of true risk at these four resolutions, respectively. At 16 equally sized blocks, shuffling the spatial labels increased mean upper-first cost from 17.16 to 26.30; preserving spatial locality saved 34.8\% [30.1,39.6] at equal output dimension. Thresholds depend on the partition shapes, policy and test distribution. Timing includes the formation and use of the summaries. Singleton matrix--vector products were faster than the generic block-extrema reductions in this implementation.
 
-The archived 32 load panels each contain eight related goals and 96 scenarios. A port solve carries four right-hand sides, with memory of six port fields. Replaying the same 256 decisions and query counts, the earlier geometric packing bound equals 96 on 208 goals and is at least 90 on the remainder. Proposition~\ref{prop:A} gives 96 on only three goals, zero on 107, and a median of 12 on the 149 initially unresolved goals (90th percentile 59). The observed median there was three and the maximum ten. The port study is a reanalysis of the original panels, distinct from the 128 fresh tickets in the left panel of Figure~\ref{fig:bounds}.
+In an earlier disjoint set of 128 fixed designs, widest-leader element feedback used 3.17 factors versus 29.20 for dynamic scalar ratios. On the prespecified 32-case subset it used 3.00 versus 26.50 for an LP combining all observed scalar constraints (Appendix). These are savings in factor count on a fixed input. The deployment experiment below measures time to a qualified design and includes all candidate-generation work.
 
 \begin{table}[t]
 \centering
-\caption{Stopped inverse design on 64 fresh problems. Mean times in milliseconds, fine factors per problem, and qualified designs under at most eight fine and 512 coarse factors. All five methods returned the same 59 designs in 300 ms.}
-\label{tab:design}
-\small
-\begin{tabular}{@{}lrrrr@{}}
-\toprule
-Judge & Capped & Elapsed & Fine & Hits at 8\\
-\midrule
-Ranked direct &181.68&169.26&56.17&0\\
-One field + history &111.04&96.99&7.34&44\\
-Upper first &108.54&93.84&5.75&53\\
-Widest &111.42&96.78&7.19&42\\
-Width plan &112.66&98.01&7.19&42\\
-\bottomrule
+\caption{New stopped cohort of 64. Mean capped milliseconds and fine factorizations. Hits are qualified designs within eight fine and 512 coarse factors, or within 300 ms. All methods ultimately returned the same 59 designs.}
+\label{tab:design}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Judge & ms & Fine & At 8 & At 300 ms\\\midrule
+Ranked direct &169.01&53.56&0&58\\
+One total &181.44&47.08&0&57\\
+4 spatial blocks &186.17&41.33&0&55\\
+16 spatial blocks &175.54&31.47&2&58\\
+48 spatial blocks &171.78&20.98&11&57\\
+One field + history &99.46&5.61&46&59\\
+Full, upper first &97.88&4.86&54&59\\
+White-box PCG &103.69&4.38&59&59\\\bottomrule
+\end{tabular}
+\end{table}
+\paragraph{The factor budget and the wall-clock budget favor different methods.}
+All stopped methods proposed and returned the same designs at the same checkpoints, averaging 54.5 coarse factorizations. Relative to single-field screening, every-field upper-first feedback qualified eight more designs within eight fine factors (54 versus 46) and saved 1.59\% [0.69,2.73] of mean failure-capped time, or 1.58 ms. The median paired difference was 0.17 ms. Against ranked direct evaluation the time saving was 42.1\% [36.7,47.5]. These percentages answer different deployment questions.
+
+The white-box solver qualified all 59 successes under the factor limit. It used fewer full factorizations than every-field feedback (4.38 versus 4.86), together with 20.97 preconditioner applications per ticket counted by right-hand side. Mean uncapped times were 89.67 ms for PCG and 83.59 ms for every-field, a saving of 6.78\% [5.42,8.16]; capped time fell by 5.61\% [4.22,7.25]. On the archived 32-case white-box comparison, means were 101.4 and 96.3 ms uncapped, with 5.0\% [3.4,6.9] saved. The relative costs of a factorization and these triangular solves depend on mesh and hardware. The spring lower bound imposes no restriction on such a solver.
+
+\input{transfer}
+\paragraph{What the advance budget explains.}
+Among 104 initially unresolved archived problems, pooling the two tail sizes gives an eligibility budget of nine for a median of two actual extra solves. Table~\ref{tab:budget} separates the mechanisms. For $k=1$, every budget equals the pivotal point-query lower bound on the same box; field feedback breaks the independent-coordinate restriction. For $k=6$, the median budget is 32 and its 90th percentile is the full catalogue. The median pivotal count is six and leaves a substantial gap to the upper bound. Neither count estimates the actual number of subsequent full-field solves. A margin-free reservation remains conservative for the longer tail.
+\begin{table}[t]
+\centering\small
+\caption{First-field boxes on the prior fixed cohort. Each cell is median / 90th percentile of additional queries on initially unresolved cases. All 15 full-catalogue budgets occurred at $k=6$.}
+\label{tab:budget}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$k$ & Cases & Box upper & Point lower & Actual field\\\midrule
+1 & 53 & 3 / 9 & 3 / 9 & 1 / 2\\
+6 & 51 & 32 / 48 & 6 / 17 & 4 / 7\\\bottomrule
 \end{tabular}
 \end{table}
 
-\paragraph{Cost to deliver a qualified design.}
-Across the 64 fresh problems, all five judges stopped at identical checkpoints and returned identical densities. Five designs exhausted the schedule. All methods averaged 60.25 coarse factors. Ranked direct required 56.17 fine factors on average, the upper-first field judge 5.75. Failure-capped time fell by 40.3\% [35.5,45.1] versus direct and 2.25\% [1.14,3.52] versus one field with history (Table~\ref{tab:design}). Against the same single-field baseline the widest rule saved $-0.34$\% [$-1.54$,0.88] and the planned rule $-1.46$\% [$-2.87$,$-0.07$]. A post hoc budget replay reproduced the upper-first deployment's 368 fine factors. Among 323 geometry-feasible checks, 62 needed no new field. A coarse-ranked first field settled another 188. On the remaining 73 calls the median advance allowance was 13 for a median of one further solve.
-
-\paragraph{Independent supporting evidence.}
-The original frozen 128-case optimization experiment first checked the fifth update. Its capped means were 199.48 ms for direct versus 135.45 ms for every-field upper-first, a saving of 32.1\% [28.1,36.3] with identical 102 successes. The incremental gain over one fresh field with history was 1.31\% [0.67,2.03]. When exact tail membership and gradients were needed, every-field feedback matched the enumerated active set at all 2,048 matched updates. It reduced mean factors from 99.00 to 59.46 per 16-update problem, saving 39.9\% [38.3,41.5] and elapsed time 28.1\% [26.4,29.6] relative to nominal-field screening. These results use separate problem draws and a different stopping schedule from Table~\ref{tab:design}.
+On 256 archived port goals, a previous geometry-only packing bound was the full 96 on 208 goals. The eligibility budget reached 96 on three; it was zero on 107. On the 149 unresolved goals its median was 12 versus three observed queries. For tasks needing exact tail membership and gradients, archived all-field feedback reproduced 2,048 enumerated active sets and saved 39.9\% [38.3,41.5] of factors and 28.1\% [26.4,29.6] of time versus nominal-field screening. These are separate evidence about load transfer and gradient evaluation.

@@ -1,0 +1,15 @@
+\subsection{How much spatial information must leave the solver?}
+Let $\mathcal G$ be a public partition of the elements. The solver releases only $P_g=\sum_{e\in g}p_e$ for $g\in\mathcal G$, together with $C_0$. Source and target material maps are public. A single total gives $P_1=1$; singleton blocks recover the element energies. This interface controls the spatial information available per paid observation without changing the solve.
+
+\begin{theorem}[Sharp regional interval]\label{thm:groups}
+Let $m_g=\min_{e\in g}r_e$ and $M_g=\max_{e\in g}r_e$. Given only $(C_0,(P_g),r)$ and positive linear elasticity, the sharp lower and upper endpoints are
+\begin{equation}
+ L_{\mathcal G}=\frac{C_0}{\sum_g P_g M_g},\qquad
+ U_{\mathcal G}=C_0\sum_g P_g/m_g . \label{eq:blocks}
+\end{equation}
+Refining a partition gives nested intervals for every common query transcript.
+\end{theorem}
+\begin{proof}
+Each block contributes at most $P_g M_g$ to the primal denominator in (\ref{eq:field}) and at most $P_g/m_g$ to the dual sum. Concentrating each block's energy on an element attaining its maximum ratio and using the parallel-spring construction attains the lower endpoint. Concentrating at the minimum ratio in a series network attains the upper. If every element must carry strictly positive energy, take limits of positive allocations. Refinement decreases the maxima and increases the minima, including after intersection over previous observations.
+\end{proof}
+For a known assembly there may be additional constraints. The sharpness statement ranges over assemblies compatible with the released information. The upper-endpoint penalty is at most $C_0\sum_g P_g(\max_{e\in g}r_e^{-1}-\min_{e\in g}r_e^{-1})$. Thus compression can cost little when the material ratio is nearly constant within blocks carrying substantial energy. A certificate at the source still encloses the queried score because all its ratios are one. Numerically, the provider releases the block sums of unnormalized source energy, work and a common residual norm. The judge subsequently reads only those observations and public material vectors. Source assembly, compression, and subsequent block extrema all incur wall-clock cost.
