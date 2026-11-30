@@ -43,3 +43,10 @@ darcy_throughflow_development:
   smoke: three layered analytic cases plus a blocked strip, conservation, and alternative assembly before deployments
   limit: 100000 small Q1 solves including at most 1200 refined checks, one numeric thread, 18 CPU minutes, 80 MiB tracked results
   stop: physics failure, cap, or optimistic avoided solve time below exact-screening overhead
+throughflow_continuum_audit:
+  trigger: Berea section 0 first coarse return crossed 100 Pa on refinement
+  limit: 40000 small trial solves including at most 2048 on 128-square meshes, one numeric thread, 12 CPU minutes
+  stop: bracket resolves or at 128-square grid or cap, retain unresolved cases
+overlap_theorem_checks:
+  value: verify local exchange characterization and a physical failure of universal load reuse
+  limit: one numeric thread, 180 CPU seconds, enumerated four-scenario families and finite small records

@@ -32,7 +32,7 @@ class Library:
             self.tables[source] = (ratios.max(axis=-1),q.max(axis=-1),local_tail,
                 (ratios*valid).sum(axis=-1)/valid.sum(axis=-1),ratios,cover)
 
-def qualify(solver,mat,arm,target,lib):
+def qualify(solver,mat,arm,target,lib,*,physical_bounds=None):
     start = perf_counter()
     lo,hi = np.zeros(N),np.full(N,np.inf)
     low,high = 1/(1-(1-WEAK)/N),1+DELTA/K
@@ -42,6 +42,11 @@ def qualify(solver,mat,arm,target,lib):
         c,en = solver.solve(mat if source<0 else mat*MAPS[source])
         if source<0:
             scale = c
+            if physical_bounds is not None:
+                # The fixed-flow fixture supplies pressures and an absolute pump ceiling.
+                lo = physical_bounds[0]/scale-PAD
+                hi = physical_bounds[1]/scale+PAD
+                target = target/scale
         c /= scale
         if arm=='scalar':
             mass = np.array([c])
