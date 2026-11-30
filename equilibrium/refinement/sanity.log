@@ -1,0 +1,2 @@
+PASS: 120 exact minimax plans and endpoint assignments, 120 conic enclosures, 6 hidden-network sizes.
+PASS: strictly positive indistinguishable alternatives across tail sizes and a strict conic gain.

@@ -1,0 +1,35 @@
+\section{Numerical decisions and costs}\label{app:num}
+\paragraph{Outward guards.}
+For an approximate field, form a dual trial $q_e=a^0_e B_eu$ and its free residual $r=F-\sum_e B_e^\top q_e$. The upper bound is the square of the sum of the trial complementary-energy norm and $\|r\|_F/\sqrt{\min_e a_e\,\lambda_*}$, with an outward rounding allowance. A mesh-specific $\lambda_*$ lower-bounds the smallest eigenvalue of the unit-material stiffness. The lower bound optimizes the scale of the computed displacement. Intersections retain the maximum lower and minimum upper. A guarded unresolved tie can exhaust eligible pending entries and return undecided. The ideal oracle is exact; guards and independent checks in double precision supply the numerical evidence.
+
+For planning, collapse any already purchased entries to their lower endpoints while selecting a list. On a completed list take the final guarded lower values as the point observations. All are within the starting coordinate intervals. The actual final upper can differ at the purchased entries by at most their largest residual width $g$. Elsewhere field propagation can only tighten the bounds. The top-$k$ mean is 1-Lipschitz in the maximum norm, so the final diameter is at most $D(S)+g$. A deterministic guard bound may be used in advance if available. Our planning length is computed before querying; applicability of the strict-margin guarantee on experimental tickets is checked against audited truth and the observed guard afterward. The decision test itself only reads the current intervals.
+
+\paragraph{Stored information and cost.}
+At a source one element energy and the source material vector suffice for a fixed load in exact arithmetic. For loads $F_0 Z$ in a fixed port span storing the element Gram matrices gives the new energy by contraction with $ZZ^\top$. This can increase the number of right-hand sides per factor. In the archived panel experiment, retaining new port fields saved 33.9\% of factors over carrying only the same nominal port operator between goals but increased right-hand sides by 48.1\%. Mean times were 1.645 and 1.634 ms. Full-field storage and catalogue matrix--vector products also matter as the number of elements or scenarios grows.
+
+In the original holdout, calibration for both fine meshes took 0.273 s. At the observed mix this repaid its cost in roughly four deployments. Rebuilding the constant per ticket raised the capped field time to 226.8 ms against direct at 199.5 ms. Charging the archived 152.85 s of research selection increases the break-even estimate to about 2,243 deployments; this historical sensitivity excludes personnel and validation. The present test campaign adds research costs. The fixed-design trials including development used 21,687 factors on the $24\times12$ mesh and 18,548 LPs. The stopped experiment, including local references, exhaustive audits and all competing runs, used 68,688 coarse and 48,361 fine factors. Port replay used 26,245 coarse factors including exhaustive audits. These three instrumented stages consumed approximately 87, 131 and 8 CPU seconds. Additional unit checks, development pilots and post hoc replay are listed in the accompanying ledger. A deployment with a supplied engineering target needs no reference optimization.
+
+\paragraph{Reproduction.}
+The archive contains fixed problem seeds, solver and policy source, frozen design protocol, per-ticket scores and timings, and the numerical build environment. Fixed-design seeds are 93000--93127, margin probes 93200--93215, stopped seeds 94000--94063. Original load panels are 86000--86031. The width theorem was checked on 120 small boxes by enumerating every subset and every endpoint assignment on the selected list. Positive-weight constructions were checked at six network sizes up to 512. These are tests of the implementation and constructions, supplementary to the proofs.
+
+\section{Where the work occurs}
+\begin{table}[h]
+\centering
+\caption{Mean factors including the nominal solve for the 128 fixed designs. Each row has 16 cases. The conic subset has four of these per row. Positive margins denote an accepting instance.}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$k$ & Margin & Field, widest & Scalar ratio & Conic\\
+\midrule
+1 & $-5\%$ & 2.00 & 8.81 & 5.50\\
+1 & $-1\%$ & 2.31 & 9.56 & 10.50\\
+1 & $+1\%$ & 2.38 & 42.94 & 38.25\\
+1 & $+5\%$ & 1.44 & 42.56 & 38.00\\
+6 & $-5\%$ & 4.31 & 13.94 & 12.25\\
+6 & $-1\%$ & 7.44 & 27.44 & 24.50\\
+6 & $+1\%$ & 4.31 & 44.94 & 43.75\\
+6 & $+5\%$ & 1.19 & 43.44 & 39.25\\
+\bottomrule
+\end{tabular}
+\end{table}
+Direct or scalar propagation often finds a witnessed violation before it can prove that \emph{all} competitors satisfy a tight requirement. For example, on the $k=1,+1\%$ rows, dynamic ratio used 42.94 factors versus 9.56 at $-1\%$. Larger $k$ can require several high scores to establish rejection. Variability at narrow margins, and the 90th-percentile prospective budget remaining at the catalogue size, limit the use of the median as a per-ticket reservation.

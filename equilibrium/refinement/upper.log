@@ -1,0 +1,1 @@
+PASS: reproduced all 64 stopped fine-factor totals; all post-initialization upper-first queries were initially eligible.

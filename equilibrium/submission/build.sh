@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -eo pipefail
+cd "$(dirname "$0")"
+# Standard TeX Live includes forloop. The original minimal environment
+# also provides it under the project's private cache.
+export TEXINPUTS="../../.tmp/texdeps/forloop//:$TEXINPUTS:"
+if ! kpsewhich forloop.sty >/dev/null; then
+    deps=../../.tmp/texdeps
+    mkdir -p "$deps"
+    curl -fsSL https://mirrors.ctan.org/macros/latex/contrib/forloop.zip -o "$deps/forloop.zip"
+    (cd "$deps" && echo 'da991d5eef9d4c3b1b4ae1f8b8777218afc52040c2c6e169b7668e886f36a3b2  forloop.zip' | sha256sum -c - && unzip -oq forloop.zip)
+    (cd "$deps/forloop" && latex -interaction=batchmode -halt-on-error forloop.ins)
+fi
+pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
+bibtex manuscript
+pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
+pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex

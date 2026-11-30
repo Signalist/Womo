@@ -53,10 +53,12 @@ def experiment(seed, index, modes, difficult=False):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('split',choices=['dev','test','boundary'])
+    p.add_argument('--output-dir',type=Path,default=HERE)
     args=p.parse_args()
+    args.output_dir.mkdir(parents=True,exist_ok=True)
     first,n={'dev':(92000,8),'test':(93000,128),'boundary':(93200,16)}[args.split]
     rows=[]
-    dest=HERE/(args.split+'_states.json')
+    dest=args.output_dir/(args.split+'_states.json')
     if dest.exists():
         rows=json.loads(dest.read_text())
         assert [r['seed'] for r in rows]==list(range(first,first+len(rows)))

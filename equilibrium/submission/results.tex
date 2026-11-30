@@ -1,0 +1,37 @@
+\section{Results}
+\paragraph{Dynamic scalar inference.} Counting the common nominal factor, the widest field judge used 3.17 factors on average against 29.20 for the scalar-ratio judge, a saving of 89.1\% [87.4,90.7]. It won on 126 tickets and tied on two. On the balanced 32-case subset the conic control used 26.50 versus 29.28 for ratio propagation, a 9.5\% improvement [4.7,14.0]. Field feedback used 3.00 on that subset, saving 88.7\% [84.6,91.7] against the conic control. All decisions agreed with full independent scores, including the 16 narrow-margin cases. The conic implementation ran 10,432 LPs on its 32 primary problems. The respective instrumented mean check times were 1.85 ms (field), 16.17 ms (ratio) and 1.26 s (conic, subset). Factor counts give the cleaner information comparison. After starting from the \emph{same nominal field box}, using only scalar-ratio propagation on the identical later field-query indices still left 37/128 decisions unresolved when field propagation stopped.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{query-budgets.png}
+\caption{Cumulative distributions on initially unresolved cases. An initial box gives a worst-case allowance larger than the number of actual solves. Port goals are nested within 32 panels.}
+\label{fig:bounds}
+\end{figure}
+\paragraph{Prospective budgets.}
+For 24/128 designs the first field already decided the requirement. For the remaining 104, the median $|A|$ was 9 of 48, against a median of two extra solves. Its 90th percentile was 48, and 15 budgets included all 48 members. The conditional switched budget had median 9 and 90th percentile 47. No case violated its applicable budget. The switch chose the fixed plan on 28/128 tickets. It used 3.20 factors including nominal versus 3.17 for widest, a saving of $-0.74$\% [$-3.87$,2.13]. At $\pm0.1\%$ the corresponding means were 6.44 and 5.19, versus 32.56 for dynamic ratio. A worst-case guarantee can protect a budget without achieving a shorter typical trajectory.
+
+The archived 32 load panels each contain eight related goals and 96 scenarios. A port solve carries four right-hand sides, with memory of six port fields. Replaying the same 256 decisions and query counts, the earlier geometric packing bound equals 96 on 208 goals and is at least 90 on the remainder. Proposition~\ref{prop:A} gives 96 on only three goals, zero on 107, and a median of 12 on the 149 initially unresolved goals (90th percentile 59). The observed median there was three and the maximum ten. The port study is a reanalysis of the original panels, distinct from the 128 fresh tickets in the left panel of Figure~\ref{fig:bounds}.
+
+\begin{table}[t]
+\centering
+\caption{Stopped inverse design on 64 fresh problems. Mean times in milliseconds, fine factors per problem, and qualified designs under at most eight fine and 512 coarse factors. All five methods returned the same 59 designs in 300 ms.}
+\label{tab:design}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Judge & Capped & Elapsed & Fine & Hits at 8\\
+\midrule
+Ranked direct &181.68&169.26&56.17&0\\
+One field + history &111.04&96.99&7.34&44\\
+Upper first &108.54&93.84&5.75&53\\
+Widest &111.42&96.78&7.19&42\\
+Width plan &112.66&98.01&7.19&42\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Cost to deliver a qualified design.}
+Across the 64 fresh problems, all five judges stopped at identical checkpoints and returned identical densities. Five designs exhausted the schedule. All methods averaged 60.25 coarse factors. Ranked direct required 56.17 fine factors on average, the upper-first field judge 5.75. Failure-capped time fell by 40.3\% [35.5,45.1] versus direct and 2.25\% [1.14,3.52] versus one field with history (Table~\ref{tab:design}). Against the same single-field baseline the widest rule saved $-0.34$\% [$-1.54$,0.88] and the planned rule $-1.46$\% [$-2.87$,$-0.07$]. A post hoc budget replay reproduced the upper-first deployment's 368 fine factors. Among 323 geometry-feasible checks, 62 needed no new field. A coarse-ranked first field settled another 188. On the remaining 73 calls the median advance allowance was 13 for a median of one further solve.
+
+\paragraph{Independent supporting evidence.}
+The original frozen 128-case optimization experiment first checked the fifth update. Its capped means were 199.48 ms for direct versus 135.45 ms for every-field upper-first, a saving of 32.1\% [28.1,36.3] with identical 102 successes. The incremental gain over one fresh field with history was 1.31\% [0.67,2.03]. When exact tail membership and gradients were needed, every-field feedback matched the enumerated active set at all 2,048 matched updates. It reduced mean factors from 99.00 to 59.46 per 16-update problem, saving 39.9\% [38.3,41.5] and elapsed time 28.1\% [26.4,29.6] relative to nominal-field screening. These results use separate problem draws and a different stopping schedule from Table~\ref{tab:design}.

@@ -1,0 +1,140 @@
+\documentclass{article}
+\usepackage{microtype,graphicx,booktabs}
+\usepackage{hyperref}
+\usepackage{icml2027}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{R_k}
+\newcommand{\tr}{\operatorname{tr}}
+\icmltitlerunning{What One Equilibrium Solve Reveals About a Finite Risk Constraint}
+\begin{document}
+\twocolumn[
+\icmltitle{What One Equilibrium Solve Reveals About a Finite Risk Constraint}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous Author}{anonymous@example.org}
+\icmlkeywords{structured feedback, active evaluation, finite risk, inverse design}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+\begin{abstract}
+A structure may need to pass a compliance requirement under dozens of possible material variations. How many finite-element solves does it take to establish that the design passes? In a parallel-spring family with public material perturbations and hidden load participation, a single nominal energy field certifies an instance on which every exact scalar-only algorithm needs at least $\lceil 2N/3\rceil$ member queries. For general finite catalogues we bound future queries from the observed intervals and the decision threshold. On 128 independently audited elastic designs, field feedback used 89.1\% fewer factorizations than dynamic scalar bounds, while on 64 separate stopped design problems its simplest deployment saved 40.3\% of failure-capped time over ranked direct evaluation and 2.25\% over one fresh field plus history. A more elaborate query plan improved some advance budgets and did not accelerate design.
+\end{abstract}
+
+\section{Introduction}
+A numerical solver normally computes a displacement field before returning a single compliance. Two evaluations can have identical scalar answers while their strain energy is distributed over different elements. This matters for design qualification. Weakening an element carrying little energy can have a small effect even when a scalar bound based on the largest modulus change is wide.
+
+Consider a fixed design, loads $F$, and a catalogue of $N$ positive material vectors $a_j$. Let $C_j$ be the compliance in scenario $j$. The requirement is $\R(C)\le\tau$, where $\R$ averages the largest $k$ entries. Finding one scenario with an impressive score rarely proves that requirement. An algorithm can instead obtain a field from an expensive solve, intersect the intervals it implies for all scenarios, and stop as soon as every vector still compatible with the intervals gives the same decision. A coarse optimizer can propose the designs and rank the first query.
+
+We give three quantitative answers. First, we separate two observation channels even when both algorithms know the material actions and the scalar algorithm can jointly interpret its entire adaptive transcript. Second, we bound the number of further solves from the present intervals, including a guarantee for a fixed list chosen before its answers are known. Third, we measure the savings at two distinct units of work. Paying for fewer scenario evaluations gives large savings against dynamic scalar propagation. When a competing design loop can already reuse a single field, further propagation saves a few milliseconds per ticket. The default deployment uses one rule, querying the pending scenario with largest upper bound.
+
+\section{Information available to a query}
+For linear elasticity with fixed support, write
+\[
+ K(a)=\sum_e a_e B_e^\top B_e,\qquad
+ C(a)=\tr(F^\top K(a)^{-1}F).
+\]
+Assume $K(a)$ is positive definite and $F$ is nonzero. The nominal solve at $a^0$ gives $u_0=K(a^0)^{-1}F$ and $C_0=C(a^0)$. Define its normalized element energies and the target ratios by
+\[
+ p_e=\frac{a^0_e\|B_e u_0\|_F^2}{C_0},\qquad r_e=a_e/a_e^0.
+\]
+The $p_e$ sum to one and equal the negative elasticities $-\partial\log C/\partial\log a_e$ at the source. Scaled displacement and equilibrated stress trials give
+\begin{equation}
+ \frac{C_0}{\sum_e p_e r_e}\ \le\ C(a)\ \le\ C_0\sum_e p_e/r_e .
+ \label{eq:field}
+\end{equation}
+The lower bound optimizes over multiples of $u_0$. The upper uses the same balanced element forces $a^0_e B_eu_0$ at the target stiffness. Given only $(C_0,p,r)$, parallel springs with reference stiffnesses $p_e$ attain the lower endpoint, and series springs with reference compliances $p_e$ attain the upper, after normalizing $C_0=1$. Thus either endpoint can be forced if the topology beyond the signature is unknown. Computing the two bounds over a catalogue is matrix--vector multiplication after a single solve. We use residual-corrected versions for numerical decisions (Appendix~\ref{app:num}).
+
+\subsection{A separation against arbitrary scalar inference}
+Here only the perturbation catalogue, force, parametric family, and parameter constraints are public. Hidden positive constants $\theta_e$ sum to one. Under a unit force, $N$ parallel springs have scalar stiffness $K_\theta(a)=\sum_e\theta_e a_e$. The nominal action is $\mathbf 1$, and catalogue action $j$ halves multiplier $j$ alone. Both algorithms can query the nominal or a member. The scalar oracle returns exact compliance. The field oracle additionally supplies $p$. Count unit-cost member solves, and give the nominal scalar to both sides for free when proving the lower bound.
+
+\begin{theorem}\label{thm:sep}
+Let $N>5k$ and $\tau_k=1+1/(5k)$. On the uniform accepting instance $\theta_e=1/N$, every always-correct scalar algorithm needs at least $\lceil 2N/3\rceil$ distinct member queries. A single nominal field is sufficient. For $k=1$ the scalar bound on this transcript is exact.
+\end{theorem}
+\begin{proof}
+At nominal settings $C_0=1$ and $p_e=\theta_e$. On the uniform instance (\ref{eq:field}) gives $U_j=1+1/N<\tau_k$ simultaneously. A scalar observation $C_j=(1-\theta_j/2)^{-1}$ reveals precisely $\theta_j$. After $q$ distinct queries on the uniform transcript, mass $1-q/N$ remains unconstrained except for positivity. If $q<\lceil 2N/3\rceil$, this mass exceeds $1/3$. Assign more than $1/3$ to one unseen spring and share the rest positively among the others. All answers, and therefore the next adaptive decision, are identical. The unseen score exceeds $1.2$, and every other score is at least one. The mean of the largest $k$ exceeds $\tau_k$. Thus no certified acceptance is possible at this transcript. For $k=1$ and $q=\lceil 2N/3\rceil$ the entire unobserved mass is at most $1/3$, so scalar inference can certify acceptance.
+\end{proof}
+
+The conclusion allows unlimited computation and shared physical knowledge within this observation model. An always-correct randomized policy faces the same indistinguishability for each sound transcript (a finite set of challenging alternatives suffices). Known assembly coefficients would disclose $\theta$ directly. Allowing off-catalogue group queries also changes the result: if $4$ divides $N$, halve all springs in each of three disjoint quarters in turn. The returned scalars and the known total reveal all four group masses. On the uniform instance each is $1/4$, and positivity alone certifies the $k=1$ decision. The price of the field in Theorem~\ref{thm:sep} is one solve returning $N$ energies. It is a query separation, with no lower bound on arithmetic, storage, or white-box reanalysis time.
+
+\subsection{Two score-only competitors for finite elements}
+In the FE experiment the displacement solver is available to each method. We compare the information passed from the solver to a qualification policy. Scalar policies retain the queried material and its guarded work interval $[c_i^-,c_i^+]$. A first control intersects every observed modulus-ratio bound using stiffness monotonicity. A second also combines observed constraints. Let inequalities between material vectors be componentwise. Any nonnegative weights satisfying
+\[
+ \sum_i\alpha_i a_i\le a_j,\qquad \sum_i\beta_i/a_i\le 1/a_j
+\]
+give
+\begin{equation}
+ 1/C_j\ge \sum_i\alpha_i/c_i^+,\qquad C_j\ge\sum_i\beta_i c_i^-.
+ \label{eq:cone}
+\end{equation}
+Indeed $1/C(a)$ minimizes strain energy with $\langle F,u\rangle_F=1$, and $C(a)$ minimizes complementary energy under force balance. Both minima of positive linear forms are monotone and superadditive in their respective coefficients. Two linear programs maximize the right-hand sides. We update upper leaders lazily and retain all scalar observations within the decision. The feasible single-source choices recover the material-ratio inequalities. This control is related to successive constraint methods for stability constants \citep{huynh}; we do not assume it is an optimal FE oracle. As a check on the need for a stronger example, a former two-cluster scalar construction in the archive is settled by a single scalar observation in each cluster at all four tested sizes.
+
+\section{A query budget from the current decision}
+Let $\ell,h$ be finite coordinatewise lower and upper bounds and let $P$ contain the pending indices. Accept when $\R(h)\le\tau$, reject when $\R(\ell)>\tau$. Updated intervals are intersections. Count queries from this point on. Let $v_{(k)}$ denote the $k$th largest entry and let $H_{k-1}(v_{-j})$ be the sum of the $k-1$ largest entries other than $j$, with $H_0=0$.
+
+\begin{proposition}\label{prop:A}
+At an unresolved box define
+\[
+ A=\{j\in P:h_j\ge\ell_{(k)},\
+ h_j+H_{k-1}(h_{-j})>k\tau\}.
+\]
+Set $A=\varnothing$ at a decided box. A policy that queries a pending upper-tail leader until it decides makes at most $|A|$ further queries, irrespective of the true margin.
+\end{proposition}
+\begin{proof}
+Before stopping, the largest $k$ uppers sum to more than $k\tau$. Every member of that tail therefore satisfies both tests. Later uppers decrease and later lowers increase, so later eligible sets are subsets of the initial one. Each query removes a distinct index. With exact point queries, if every upper leader has already been solved then the two tail means agree. Thus both widest-relative-interval among upper leaders and largest pending upper can implement this rule. An arbitrary coarse-ranked initialization is charged separately.
+\end{proof}
+Compute $A$ in linear selection time. For $s=\sum_{\mathrm{top}\ k}h$ and $b=h_{(k)}$, the constrained sum in the second test is $s+\min(0,h_j-b)$. This budget uses the actual threshold, load and previously observed fields. A distance-only alternative based on $\max_e\log(a_{je}/a_{ie})-\min_e\log(a_{je}/a_{ie})$ can be loose even when almost all scenarios are ruled out.
+
+\paragraph{How much can a fixed list guarantee?}
+This addresses a second operational question. Suppose we must reserve a fixed list $S$ of member queries to reduce uncertainty in the tail value to at most $\eta$. Assume first that observations are points and only their own coordinates change. Write $h^S=(\ell_S,h_{\bar S})$.
+\begin{theorem}\label{thm:width}
+The worst residual tail width over every possible joint observation $z_S\in[\ell_S,h_S]$ is exactly
+\[
+ D(S)=\R(h^S)-\R(\ell).
+\]
+A shortest fixed list with $D(S)\le\eta$ is computable from $(\ell,h,k,\eta)$ alone. Under field feedback its length still upper-bounds the calls needed to decide whenever $|\R(C)-\tau|>\eta$.
+\end{theorem}
+\begin{proof}
+For a shared coordinate $i$, holding all others fixed, the slope of the top-$k$ sum in that coordinate is one above the selection cutoff of the other entries and zero below. For $k=N$ it is always one. The cutoff in the upper vector is at least the cutoff in the lower vector. Raising any shared $z_i$ can only decrease their difference, including across ties by continuity. Its maximum is attained when every shared value equals its lower endpoint.
+
+Use the positive-part formula for empirical expected shortfall \citep{rockafellar},
+$\R(v)=\min_t\{t+k^{-1}\sum_i(v_i-t)_+\}$.
+For a given $S$ an optimum pivot is an endpoint among the original $\ell_i,h_i$. At each such $t$, querying $i$ saves $(h_i-t)_+-(\ell_i-t)_+$ in this sum. Sort those savings and take just enough to bring the expression below or equal to $\R(\ell)+\eta$. The shortest successful prefix over all pivots is optimal because it is a cheapest cardinality cover at its pivot. Extra field intersections shrink the box. A box of width at most $\eta$ containing a true risk farther than $\eta$ from $\tau$ cannot straddle the threshold.
+\end{proof}
+The plan costs $O(N^2\log N)$ in this implementation. The widest policy needs no pivot enumeration. We tested switching to the fixed list only if it is shorter than $|A|$, using $\eta=0.009\tau$. The plan stops early on a certificate and falls back to the widest rule if the list ends while the decision is unresolved. The switched budget is conditional on the margin. For solved intervals of small positive width, add their largest outward width to $\eta$ (Appendix~\ref{app:num}). This theorem concerns a fixed list and a Cartesian starting box. Unknown physics can couple coordinate values and allow earlier stopping.
+
+\section{Experimental design}
+\paragraph{Independent unit and truth.}
+Each ticket draws one support/load/material problem in a prespecified stratum. Scenario scores, queries and optimizer steps within a ticket are dependent. Positive modulus maps on a $2{:}1$ plane-stress rectangle modulate a cubic filtered-density law. Four families use harmonic variations, a shorter clamp, localized variations, or two load columns. Each catalogue has 48 members unless otherwise stated. A separate scikit-fem assembly validates the entire catalogue with independent element numbering and traction integration. Only requirements and public problem data reach the policies. Comparisons use 5,000 paired problem bootstraps stratified by family and $k$. Intervals are percentile 95\% intervals for one minus the ratio of means. We report the complete frozen sets, including failures.
+
+\paragraph{Fixed-design information experiment.}
+After eight development tickets we froze 128 fresh seeds in a balanced crossing of four families, $k=1,6$, and $\pm1\%,\pm5\%$ margins. At the sixteenth Galerkin checkpoint on a $24\times12$ mesh, the independent audit sets $\tau$ to its true tail risk times one plus the prescribed margin. All judges start with the nominal member-independent solve and share the same public catalogue. All 128 compare the field to dynamic ratio propagation. The first complete factorial block of 32 also compares the more expensive conic control. An additional 16 seeds at $\pm0.1\%$ stress the plan outside its promised margin; their margin sign is coupled to family. States and test difficulties were frozen before inspecting the new held-out data.
+
+\paragraph{Stopped inverse design.}
+On 64 additional problems we check the uniform initial design and six Galerkin checkpoints through update 48. Coarse proposals use $24\times12$ elements. Qualification doubles both dimensions and reevaluates the material variations at fine cell centers. The continuous graded density must have mean $\le0.430001$ and a path of cells with density $\ge0.25$ from each traction patch to the clamp. The target is 1.08 times the best feasible graded risk across the prescribed local references, including the uniform fallback. Every judge receives only the threshold. Fine direct evaluation uses the coarse ranking and stops early on certain rejection. The single-field baseline uses all inherited fields (up to six), propagates one fresh field per new unresolved design and then checks individual scores. The simple every-field judge propagates each observation and chooses the highest pending upper after the coarse-ranked first query. Two other policies use the widest rule or the width plan. A new judge with available history can begin directly with its own query order. Thus the stopped comparison is of entire policies; the fixed-design comparison controls initialization exactly.
+
+Each method actually runs until first success or exhaustion in a randomized within-ticket order on one CPU thread. We check every reached decision and the returned density against the independent trajectory after the timer stops. Time includes setup, coarse proposals, geometric screening and online fine qualification. The main endpoint assigns 300 ms to failures and caps longer successes there. The common reference calculation and the exhaustive evaluation used to score the benchmark are accounted for separately. Field policies read a precomputed mesh coercivity bound. No offline learning is needed.
+
+\input{results}
+\section{Relation to prior work and scope}
+Equilibrated internal forces have been used for conservative reciprocal-stiffness compliance approximations \citep{peeters}. Certified reduced bases reconstruct displacement and stress fields with error control \citep{hoang}. Risk-averse PDE optimization also benefits from locally adapted reduced models \citep{zou}. The single-field inequality and the FE solver embody these established mechanical principles. Our separation asks what their element-level observables buy over the entire transcript of an algorithm returning scalar work alone.
+
+\citet{sui} use score intervals to certify top-set selection with expected-shortfall scores, compute a minimum hindsight certificate for a realized instance, and discuss shared primitives. We use a physical law to constrain other coordinates after a query; Theorem~\ref{thm:width} chooses a list before any of its answers to guarantee a residual diameter across all answers. Its pivot calculation shares standard expected-shortfall machinery with earlier methods. Instance-dependent packing analyses also appear in certified zeroth-order Lipschitz optimization \citep{bachoc}. Here the prospective bound takes a measured energy box and a binary requirement as input. A topology generator or a learned ranking can supply proposals, but cannot alone certify this finite fine-grid requirement.
+
+\paragraph{Limits.}
+The scalar lower bound applies to the declared catalogue oracle with hidden participation. In the FE experiments assembly is known, so white-box methods such as preconditioner reuse remain relevant. The threshold and finite catalogue define the guarantee. A finer $72\times36$ audit of 12 archived endpoints changed one risk decision. None of 384 archived endpoints met the original volume, path and risk tests simultaneously after thresholding the density at 0.5. Real manufactured specimens, population failure probabilities, other constitutive laws and cross-physics transfer remain untested. The calibrated mesh matters: rebuilding each ticket reversed the archived time advantage. Closed-loop gains over strong physical screening are correspondingly modest.
+
+\section*{Impact Statement}
+Fewer redundant finite-element solves can reduce compute for screening graded structural designs. A certificate about a finite mesh and catalogue can be misapplied to a manufactured structure facing different loads, defects or numerical discretization. The mesh and binary-design checks quantify two concrete ways a design can lose its qualification.
+
+\section*{AI Disclosure Statement}
+OpenAI Codex contributed substantively to the research questions, literature search, mathematical constructions and proofs, experimental design, code, execution, analysis, figures and manuscript. Numerical data were computed by seeded mechanical solvers. Query decisions were checked with a separate finite-element implementation, small certificate problems with exhaustive enumeration, and reported statistics against saved per-problem outcomes. The recorded checks are computational. Human author review of this draft is pending.
+
+\bibliography{references}
+\bibliographystyle{icml2027}
+\appendix
+\input{appendix}
+\end{document}
