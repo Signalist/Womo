@@ -29,7 +29,9 @@ git archive HEAD | tar -x -C "$fresh_dir"
 (cd "$fresh_dir" && bash configs/extension/reproduce.sh full)
 ```
 
-[逐项主张索引](claims.csv) · [新增冻结协议](configs/extension) · [源码](src) · [20 个模型与曲线](results/extension/training.tar.gz) · [冻结重放核对](results/extension/frozen_replay.json) · [本轮自审](results/extension/evidence_audit.json) · [累计资源](results/extension/resources.json)
+[逐项主张索引](claims.csv) · [新增冻结协议](configs/extension) · [源码](src) · [20 个模型与曲线](results/extension/training.tar.gz) · [冻结重放核对](results/extension/frozen_replay.json) · [本轮自审](results/extension/evidence_audit.json) · [完整重训练核对](results/extension/full_replay.json) · [主实验资源账本](results/extension/resources.json)
+
+完整重跑得到相同的 20 个权重文件哈希、逐轮损失和 25 个派生文件。两组正式控制、机制消融以及独立的细网格对照均复现每条代价。探索用的 768 条 pilot 执行中 1 条在重跑时触发 100 ms 回退，导致该条代价改变。正式推断不使用 pilot。本项目共有 60 个不同的神经模型训练配置与种子组合，计入重复训练为 80 次、179,200 次权重更新、0 GPU·小时。[重跑记录与差异行](results/extension/full_replay.json)
 
 ## 早期试验与原始负结果
 

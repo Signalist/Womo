@@ -1,0 +1,112 @@
+{
+  "matched_files": {
+    "battery_dev_predictions.csv.gz": "d91ef41d3b22ba69548fd49cc1f32415db7343d82da6f04cc5f365fb889efa31",
+    "battery_hot_predictions.csv.gz": "e3dd6dc9a8e5e1948df75b45208b4c1b2464f66de216386068641561dd1b8d80",
+    "battery_room_predictions.csv.gz": "cfc641b5e0a907e35e7b1324461f82a1ccef46acf8d42ba6d7676b0acb2898d0",
+    "battery_hot_history.csv.gz": "f3bca3287148f78bbe059c13177d7a7a23d0bd28121b2c1808548cc61ad3eeac",
+    "battery_room_history.csv.gz": "29c68e39d6f5a013ca8f98ecd364cb4d092503fb443fdf0456c30d462a34f990",
+    "battery_dev_manifest.json": "5f844bae9825ecdeb616e129475eeb4d98cb87ed480c5dfa992972ca8470a2a1",
+    "battery_hot_manifest.json": "bac104a5810105a35651b3b49bffe0e9eebd7619410a1993c9b1edb5128c189d",
+    "battery_room_manifest.json": "7c50570a51bb6dbf551d42029499d6c890336ad2d8b0cd6f00b0c27e6105fd87",
+    "battery_signed_manifest.json": "9e2bdf75984aa8bd6f784864082e9a37506c5d68e04278fc30b86956d60357f8",
+    "battery_clock_cells.csv": "5ff977e011e722f2c91b749e5ed19fbd48a847c7f4ef53516a46d5ea14487b99",
+    "battery_phase_current.csv": "160def3bfe1dc18995968d8613da106976a2897b8e7fd06d0f92cfab4b398c85",
+    "battery_source_replay.json": "69ab6a56cb71a0ddc00cdd8f2aadf7f333494d6cdc0b42039465648c75f80266",
+    "battery_summary.csv": "33fd384df396f9ac39291c9cc40b52936593d7c7db82f226703258baa3d19283",
+    "battery_cells.csv": "6ddddfe067144103102b791ef74774a6d12558d9b110dc884e767594b553a699",
+    "battery_offsets.csv.gz": "22c9f6eb0f9cd69f2d8f14f42ec1a6598849aa9cb1afb086db9863f0b55ed3a0",
+    "battery_release.json": "4304b1e015ddec95f65c0414cd15e8d0214db98aae82173a95c84710f2f2b82c",
+    "long.csv.gz": "779c2ce1985751c6a83b668c26fea50f0ffec9e4a9c47395a28b625dd2ff6688",
+    "long_summary.csv": "cc5839bdc1a89c65c48d6f24ee15e55e3e3efb3a91ee786aded4207b6c9233d1",
+    "load_cells.csv": "635f3a66e7648c3cf8e479c3b57ec6cef1a6cbd4d401e46b6aca6a9d6b8f4439",
+    "load_predictions.csv.gz": "715320c3637e559f5b0e476ce5a22e20e00e53f61be9a2f171a36ec6e8a78bb4",
+    "load_coefficients.json": "cea2922b9ab7d310b4f24c7a02c8bfd96756aa022d85bad626ff01776cd73721",
+    "action_replay.json": "24b84c25054178114fe8e4c3d5e4aff117e0650efb25e33e7e52eccd8fcc86e5",
+    "action_grid_replay.json": "f9bd362ecfe3e681710893e8cc274fde75f58f7154df170802ce0eb068aa61f7",
+    "integrator.csv": "f8d9b78c3f83d68b4082ef702b2c9f29b2a026af8e801e56b9d97bcf9b23e3f4",
+    "derived_manifest.json": "a86ee480b2636b43b2a169ceec5768dbee2f20f12977a59c69b7d7ebf6875e73"
+  },
+  "controllers": {
+    "feedback_pilot.csv": {
+      "executions": 768,
+      "identical_scientific_rows": 767,
+      "archived_timeouts": 0,
+      "repeat_timeouts": 1,
+      "altered_costs": 1,
+      "deadline_affected_rows": [
+        {
+          "system": "burgers",
+          "id": 100019,
+          "layout": "locked",
+          "interval": 4,
+          "J": 1.1744160219548163,
+          "timeouts": 1,
+          "actions": "[0.6831991643520978, 0.6831991643520978, 0.6831991643520978, 0.6831991643520978, -1.0, -1.0, -1.0, -1.0, -0.625, -0.625, -0.625, -0.625, -1.0, -1.0, -1.0, -1.0]"
+        }
+      ],
+      "fields_omitted": [
+        "mean_ms",
+        "peak_ms"
+      ]
+    },
+    "feedback_test.csv": {
+      "executions": 12288,
+      "identical_scientific_rows": 12288,
+      "archived_timeouts": 0,
+      "repeat_timeouts": 0,
+      "altered_costs": 0,
+      "deadline_affected_rows": [],
+      "fields_omitted": [
+        "mean_ms",
+        "peak_ms"
+      ]
+    },
+    "feedback_confirm.csv": {
+      "executions": 12288,
+      "identical_scientific_rows": 12288,
+      "archived_timeouts": 0,
+      "repeat_timeouts": 0,
+      "altered_costs": 0,
+      "deadline_affected_rows": [],
+      "fields_omitted": [
+        "mean_ms",
+        "peak_ms"
+      ]
+    },
+    "feedback_mechanism.csv": {
+      "executions": 9216,
+      "identical_scientific_rows": 9216,
+      "archived_timeouts": 0,
+      "repeat_timeouts": 0,
+      "altered_costs": 0,
+      "deadline_affected_rows": [],
+      "fields_omitted": [
+        "mean_ms",
+        "peak_ms"
+      ]
+    },
+    "action_grid.csv": {
+      "executions": 6144,
+      "identical_scientific_rows": 6144,
+      "archived_timeouts": 0,
+      "repeat_timeouts": 0,
+      "altered_costs": 0,
+      "deadline_affected_rows": [],
+      "fields_omitted": [
+        "mean_ms",
+        "peak_ms"
+      ]
+    }
+  },
+  "matched_checkpoints": 20,
+  "matched_training_epochs": 1800,
+  "experiment_version": "94e935d",
+  "action_grid_supplement_version": "c5cbd2b",
+  "unique_research_configurations_and_seeds": 60,
+  "neural_training_executions_including_clean_rerun": 80,
+  "neural_updates_including_clean_rerun": 179200,
+  "sum_all_neural_training_wall_s": 5263.833728432655,
+  "repeated_training_updates": 57600,
+  "sum_repeated_training_wall_s": 668.8341133743525,
+  "note": "Scientific values checked against a fresh export on the same machine and dependency stack. Per-run timings may differ."
+}

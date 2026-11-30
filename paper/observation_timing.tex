@@ -131,7 +131,7 @@ A planner-free execution replay reproduced cost and energy on all 24,576 primary
 
 \clearpage
 \section*{Appendix. Evaluation units and sample provenance}
-Simulation IDs index independent draws of the initial field, actuator gain, trajectory inputs, layouts and noise within a plant. Two numerical engines implement the test plants. A new ID cohort tests reproducibility over simulated episodes. Devices from the same battery archive supply empirical replication across cells and protocols, with dependence within each physical cell.
+Each simulation ID samples the initial field, gain, inputs, sensor positions and noise independently of other IDs within its plant. In the hardware data, repeated transitions are nested within a physical cell and cells are grouped by source batch.
 
 \begin{center}\small
 \begin{tabular}{lll}
@@ -150,7 +150,9 @@ Bidirectional transfer & 4 cells, 143,026 transitions & RW9--12\\\bottomrule
 \end{center}
 The simulation input histories have a fixed number of reads in all primary arms. In the measured protocol, sampling cost counts historical voltage values, and currents and event clocks are shared covariates. The budget excludes the cost of acquiring an input-current stream or physically moving a sensor. None of the repeated time points, control alternatives, neural seeds or command branches adds to the count of independent physical units.
 
-The public archive contains the original MATLAB time series. The release records its full SHA-256 digest, all seven member checksums and the per-cell inclusion counts. Within each retained transition the forecast origin is the first current on the new load. The two candidate historical voltages and the common anchor precede that origin. In a fixed-timer stress test a near-end reading is scheduled while the previous pulse is still in progress. In an input-poisoning test, changing the hidden auxiliary voltage, future labels or future observations leaves earlier predictor features identical.
+The release records the NASA archive digest, seven member checksums and per-cell exclusions. Both candidate voltages and the common anchor precede the forecast origin. Poisoning a withheld voltage, future label or future plant observation leaves the corresponding predictor inputs unchanged.
+
+A full clean CPU rebuild reproduced the 20 checkpoint hashes, all 1,800 training epochs' numerical losses, and 25 derived files byte for byte. All costs matched in the main, mechanism and action-grid cohorts. In one of 768 pilot rollouts a decision took 125.64\,ms during the rebuild. The specified fallback changed its cost. The pilot is excluded from the confirmatory estimates.
 
 {\small
 \begin{thebibliography}{9}\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}

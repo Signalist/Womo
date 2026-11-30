@@ -30,3 +30,4 @@ claim,status,freeze_or_config,run_id,raw_result,table_or_figure
 从放电迁移至新电芯的充电和换向,VERIFIED,configs/extension/load_transfer.md,RW9-12,results/extension/load_predictions.csv.gz,results/extension/load_cells.csv
 从独立冻结导出完整重跑谱控制和放电预测,VERIFIED,src/frozen_replay.py,b3c4caf+97eb991,results/extension/frozen_replay.json,results/extension/evidence_audit.json
 细化至65个动作的单次承诺代价与逐步等效效应仍在,VERIFIED,configs/extension/action_grid.md,134000-134383,results/extension/action_grid.csv,results/extension/action_grid_summary.csv
+完整重训的20个权重与1800轮损失复现且正式动作代价逐行一致,VERIFIED,configs/extension/reproduce.sh,clean-full-94e935d+c5cbd2b,results/extension/training.csv,results/extension/full_replay.json

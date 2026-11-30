@@ -46,7 +46,14 @@ def compare(source, rebuild):
         paths=[r.parent.parent/"runs/extension/long"/name/"curve.csv" for r in (source,rebuild)]
         expected,actual=[pd.read_csv(p).drop(columns=["wall_s"]) for p in paths]
         pd.testing.assert_frame_equal(expected,actual,check_exact=True)
+    primary=json.loads((source/"resources.json").read_text())
+    earlier=json.loads(Path("results/resources.json").read_text())
     result.update(matched_checkpoints=len(a),matched_training_epochs=len(a)*90,
+                  experiment_version="94e935d",action_grid_supplement_version="c5cbd2b",
+                  unique_research_configurations_and_seeds=primary["total_neural_runs"],
+                  neural_training_executions_including_clean_rerun=primary["total_neural_runs"]+len(b),
+                  neural_updates_including_clean_rerun=primary["total_updates"]+int(b.updates.sum()),
+                  sum_all_neural_training_wall_s=earlier["sum_training_process_wall_s"]+float(a.wall_s.sum())+float(b.wall_s.sum()),
                   repeated_training_updates=int(b.updates.sum()),sum_repeated_training_wall_s=float(b.wall_s.sum()),
                   note="Scientific values checked against a fresh export on the same machine and dependency stack. Per-run timings may differ.")
     return result
