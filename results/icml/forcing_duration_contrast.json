@@ -1,0 +1,13 @@
+{
+  "n_re": 10,
+  "long_regret_difference": 0.00010095255432353001,
+  "percentile_interval": [
+    -0.00023276574137977993,
+    0.0005778412048191199
+  ],
+  "positive": 3,
+  "negative": 2,
+  "tied": 5,
+  "exact_sign_pvalue": 1.0,
+  "oracle_changes": 3
+}
