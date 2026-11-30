@@ -10,9 +10,9 @@
 | 匿名主稿 | manuscript.pdf |
 | 匿名代码及数据附件 | supplement.zip |
 | 英文摘要 | submission_abstract.txt，与主稿源文件的摘要同步 |
-| 投稿元数据 | 需全体作者英文姓名、顺序、OpenReview profile ID 与机构，以及通讯作者。需作者核对版本、贡献、利益冲突、重复投稿和适用的 reciprocal reviewing 声明。署名和个人声明须来自实际作者。 |
+| 投稿元数据 | 需全体作者英文姓名、顺序、OpenReview profile ID 与机构，以及通讯作者。摘要登记时须指定一名合资格的作者承担互惠审稿；若全体作者均不具备资格，适用会方豁免及其投稿配额。需作者核对资格、版本、贡献、利益冲突和重复投稿声明。[互惠审稿及豁免规则](https://icml.cc/Conferences/2027/ReciprocalReviewingAndSubmissionQuotas) 署名和个人声明须来自实际作者。 |
 
-2027-01-08 开放提交；摘要截止 2027-01-14 23:59 AoE（北京时间 1 月 15 日 19:59），全文和补充材料截止 2027-01-22 23:59 AoE（北京时间 1 月 23 日 19:59）。摘要截止前须填完整标题、摘要与全部作者，作者列表其后锁定。ICML 建议尚无 OpenReview 账号的作者在 2026-12-31 AoE 前注册。[官方征稿](https://icml.cc/Conferences/2027/CallForPapers) · [OpenReview 会场](https://openreview.net/group?id=ICML.cc/2027/Conference)
+2027-01-08 开放提交；摘要截止 2027-01-14 23:59 AoE（北京时间 1 月 15 日 19:59），全文和补充材料截止 2027-01-22 23:59 AoE（北京时间 1 月 23 日 19:59）。摘要截止前须填完整标题、摘要与全部作者。截止后仅可调整署名顺序，不能增删作者。ICML 建议尚无 OpenReview 账号的作者在 2026-12-31 AoE 前注册。[官方征稿](https://icml.cc/Conferences/2027/CallForPapers) · [OpenReview 会场](https://openreview.net/group?id=ICML.cc/2027/Conference)
 
 会方要求匿名 PDF、正文最多 8 页、主稿最多 50 MB，并要求在参考文献前披露生成式 AI 的实质参与。本文披露 Codex 在提出假设、实验设计、实现与运行、文献、统计、图表、写作中的作用，并说明哪些数据核验实际完成。主稿与代码包均不带作者资料。[作者须知](https://icml.cc/Conferences/2027/AuthorInstructions) · [贡献类型](https://icml.cc/Conferences/2027/ContributionTypes) · [AI 披露政策](https://icml.cc/Conferences/2027/UseOfGenerativeAIByAuthors)
 
