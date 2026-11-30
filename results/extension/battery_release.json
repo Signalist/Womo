@@ -1,0 +1,44 @@
+{
+  "url": "https://phm-datasets.s3.amazonaws.com/NASA/11.+Randomized+Battery+Usage+Data+Set.zip",
+  "etag": "\"8d5766832cc5c6d76c5f9a5926582889-63\"",
+  "bytes": 1065821095,
+  "sha256": "c3743204a076fa7b2f488d6aa179b955d40cc3fe5c8e04ca3a5c7a565f73249e",
+  "license": "NASA catalog links to US government works terms",
+  "members": [
+    {
+      "name": "11. Randomized Battery Usage Data Set/1. Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post.zip",
+      "bytes": 446404182,
+      "crc32": "0xce2d7aa4"
+    },
+    {
+      "name": "11. Randomized Battery Usage Data Set/2. Battery_Uniform_Distribution_Discharge_Room_Temp_DataSet_2Post.zip",
+      "bytes": 120125009,
+      "crc32": "0x9530f9e3"
+    },
+    {
+      "name": "11. Randomized Battery Usage Data Set/3. Battery_Uniform_Distribution_Variable_Charge_Room_Temp_DataSet_2Post.zip",
+      "bytes": 140923718,
+      "crc32": "0xb2f10fd"
+    },
+    {
+      "name": "11. Randomized Battery Usage Data Set/4. RW_Skewed_High_40C_DataSet_2Post.zip",
+      "bytes": 59243451,
+      "crc32": "0xc0522812"
+    },
+    {
+      "name": "11. Randomized Battery Usage Data Set/5. RW_Skewed_High_Room_Temp_DataSet_2Post.zip",
+      "bytes": 89847431,
+      "crc32": "0x89103fa6"
+    },
+    {
+      "name": "11. Randomized Battery Usage Data Set/6. RW_Skewed_Low_40C_DataSet_2Post.zip",
+      "bytes": 94436415,
+      "crc32": "0x13e38f42"
+    },
+    {
+      "name": "11. Randomized Battery Usage Data Set/7. RW_Skewed_Low_Room_Temp_DataSet_2Post.zip",
+      "bytes": 114796907,
+      "crc32": "0xa1229f41"
+    }
+  ]
+}

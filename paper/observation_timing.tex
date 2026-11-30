@@ -1,0 +1,164 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.88in,top=.76in,bottom=.77in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,xcolor}
+\definecolor{ink}{HTML}{184F57}
+\usepackage[colorlinks=true,linkcolor=ink,urlcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdftitle={When does observing the response to an input change a decision?}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\textfloatsep}{7pt}\setlength{\intextsep}{7pt}
+\newcommand{\subhead}[1]{\par\smallskip\textbf{#1}\enspace}
+\newcommand{\mse}{\operatorname{MSE}}
+\newcommand{\rd}{reaction--diffusion}
+\begin{document}
+{\centering
+{\Large\bfseries When does observing the response to an input\\[2pt] change a decision?\par}
+\vspace{4pt}
+{\large Sparse observation timing, future commands, and opportunities for feedback\par}
+\vspace{5pt}
+{\small Research manuscript \enspace$\cdot$\enspace November 2026\par}}
+\bigskip
+
+\textbf{Abstract.} Two sensors can visit the same sites equally often and still provide different evidence about how a system responds to its input. We compare histories in which each site is observed at one or both phases of a prescribed alternating command. Across two nonlinear partial differential equations, crossing phases improves prediction of hidden fields under sustained future commands. How much of this improvement reaches an executed decision depends on when the action can next be revised. At a fixed horizon of 16 steps, committing to one amplitude reduces mean tracking cost by 8.76--10.01\% in Burgers and 2.90--2.94\% in a partially observed reaction--diffusion system when the historical schedule crosses phases. With revision every step, all four paired confidence intervals lie inside a prespecified $\pm1\%$ margin. In a separate measured-input test, moving one of two earlier voltage readings across a load interruption improves one-second voltage prediction on all 16 held-out NASA cells. The two alternative readings are only 10\,ms apart at the median. A further four bidirectional cells test transfer to charging after training exclusively on discharge. These results quantify when a measurement of local input response survives the subsequent prediction or decision process. The control evidence concerns simulated plants and the hardware evidence concerns forecasting recorded loads.
+
+\section{Which downstream error should an observation reduce?}
+A sparse reading can change an estimate of the current state, of the response to an input, or of both. A model can therefore benefit on a parameter benchmark and gain little on its deployment loss. We study two choices that can be varied after the same physical history. One is the temporal pattern of a future input. The other is the number of opportunities to correct a chosen action. Both change the effect of an initial error in the response estimate.
+
+A minimal example explains the sensing intervention. Let $y_{jt}=\alpha_j+g b_t+\epsilon_{jt}$, with an unknown offset for every sampled site $j$ and known integrated drive $b_t$ alternating between 0 and 1. If each site is visited at only one phase, changing $g$ can be absorbed into its offset. Visiting each site at both phases permits an offset-free within-site difference. More generally, for a whitened local model $y=A\delta x+b\delta g+\epsilon$, the measurement information about scalar $g$ after fitting the unknown state is $b^\top(I-AA^+)b$. A dynamical prior may supply information even when this quantity vanishes. The expression describes local, conditional distinguishability.
+
+Goal-oriented inverse design scores uncertainty about a quantity of interest \cite{attia}. Sensing and control co-design links a sensing budget to control loss in LQG systems \cite{tzoumas}. Intermittent control gives an explicit role to the interval between decisions \cite{loram}. Here we hold the estimator and planner fixed, counterbalance the measurement times, and measure both benefits and failures on independently generated episodes. A matched-budget test on measured voltages asks whether crossing an input transition also has predictive value outside the simulator.
+
+\clearpage
+\section{A controlled test on hidden future fields}
+We use a $2\pi$-periodic domain, $f(x)=0.8\cos x+0.35\sin(2x)$, control $|a|\leq1$, and scalar $g\sim U[0.35,1.75]$. The two plants obey
+\begin{align*}
+ u_t&=0.043u_{xx}-(u^2/2)_x+gaf(x) &&\text{(Burgers)},\\
+ u_t&=0.055u_{xx}+0.42u-0.38u^3-0.7v+gaf(x)(1+0.25u)+0.07af(x),\\
+ v_t&=0.032v_{xx}+0.52u-0.44v &&\text{(reaction--diffusion)}.
+\end{align*}
+Initial Fourier coefficients, drive, gain, sensor locations and Gaussian measurement noise have separate random streams. Two disjoint banks each contain four of 32 scoring sites, observing only $u$ with noise SD 0.018 every 0.08 time units. Fifteen alternating inputs of random initial sign and amplitude give 16 readouts. The locked order is ABAB. ABBA and AABB cross the phases of the integrated drive, preserving the eight sites and eight visits per site. AABB also matches the initial and final banks of ABAB. Each paired comparison shares a realized physical episode. The response and control experiments keep its gain fixed.
+
+A 32-site joint extended Kalman filter (EKF) uses coarse dynamics fitted to full training fields, with noise parameters selected on validation trajectories. Test truth comes from 128-site finite differences with midpoint time integration (FD) or a separate 96-site Fourier/RK4 implementation. Scores cover the 24 never-observed $u$ sites and, for reaction--diffusion, the entire hidden $v$ field, with equal channel weights. Future samples never enter a forecast. Neural encoders receive sparse readings, masks and past actions. Full-field training supplies the same labels to both neural comparators.
+
+\subhead{Signed future branches.} Each history branches into positive and negative sustained and alternating commands of equal energy. Averaging signed-branch squared error retains both a common field error and an input-response error. At 16 steps the joint filter's hidden-field MSE on a first cohort of 128 episodes per system fell from .06696 to .04035 (Burgers) and .02882 to .01175 (reaction--diffusion) under sustained drive. The independent Fourier cohort gave .09270 to .03599 and .03533 to .01316. Its crossed-minus-locked effect under alternating drive was $+.00137$ and $-.00042$ respectively, with both intervals covering zero. On further episodes, exchanging the estimated gain between two posterior states accounted for most of the sustained improvement in these coordinates.
+
+\subhead{Can a learned predictor use the same information?} We trained paired 96-unit GRUs with the same decoder, initializations, optimizer and validation criterion. One decoder input is either zero or a scalar slope estimated from the visible history after regressing out a per-site offset and trend. This deterministic feature uses the known actuator shape and coarse train-fitted coefficients. Each model trained on 4,096 new full-field episodes per system, with 256 validation episodes, five seeds and 90 epochs. Each test cohort has 256 fresh episodes per system. Numbers below are crossed-history sustained MSE, averaged over signs, episodes and seeds.
+
+\begin{center}\small
+\begin{tabular}{llrrr}
+\toprule Plant & Truth & Plain GRU & GRU with slope & Joint EKF\\ \midrule
+Burgers & FD & .09346 & .05975 & .02955\\
+ & Fourier & .10333 & .06498 & .03478\\
+Reaction--diffusion & FD & .05156 & .03257 & .01051\\
+ & Fourier & .05612 & .03766 & .01038\\ \bottomrule
+\end{tabular}
+\end{center}
+On Fourier truth the paired slope-minus-plain changes were $-.0384$ [$-.0436,-.0333$] and $-.0185$ [$-.0215,-.0154$]. Shuffling slopes across episodes raised error to .13282 and .07073. The plain GRU's schedule-by-future-command interval included zero in every cohort. The scalar makes the structural prior useful to this predictor. The calibrated physics estimator retained the lowest error.
+
+\clearpage
+\section{Executed decisions at a common planning horizon}
+Every controller sees the same signed target $u^*=\pm0.55 f$ (and $v^*=0$), the same future observation-bank schedule and the same action candidates. Each decision evaluates 17 equally spaced constant amplitudes on $[-1,1]$ over \emph{all} remaining steps. The chosen amplitude is held for $K=1,4,8,16$ steps before replanning. Hidden plant states score the integrated spatial tracking MSE plus $0.012a^2$, and a terminal tracking MSE. States and measurements evolve under the executed actions. Across $K$, the first command is identical within each episode and observation arm. The same initial planning problem can therefore lead to different realized costs only after the action hold takes effect.
+
+We fixed the protocol after 48 pilot episodes per system. Each formal set contains 768 new episodes per system. The independent confirmation changes both integration scheme and crossed scan order. Define $\Delta_K=E[J_{\rm cross}-J_{\rm locked}]$. We resample whole paired episodes 6,000 times, retaining the pairing across $K$. Figure~\ref{fig:control} gives $100\Delta_K/E[J_{\rm locked}]$ and pointwise 95\% percentile intervals. The prespecified margin for a negligible change at $K=1$ was $\pm1\%$.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=.92\linewidth]{results/extension/control_intervals.pdf}
+\caption{Change in executed mean cost as revisions become less frequent. The shaded band is the equivalence margin. At $K=8$ the controller takes two decisions. At $K=16$ it takes a single decision after its observation history. Intervals are paired by physical episode.}\label{fig:control}
+\end{figure}
+
+At $K=16$ the FD and Fourier intervals were respectively $[-13.23,-7.04]\%$ and $[-12.49,-5.64]\%$ for Burgers, and $[-3.40,-2.51]\%$ and $[-3.38,-2.44]\%$ for reaction--diffusion. All four $\Delta_{16}-\Delta_1$ intervals lay below zero. At $K=1$ the four intervals lay inside the equivalence margin. At $K=8$ the intervals excluded zero for Burgers on both solvers, and included it for reaction--diffusion. With a discrete command grid, 39.7--42.8\% of paired commitment costs tied and the median difference was zero in every set. The mean advantage persisted after removing the outer 5\% of paired differences at each tail.
+
+\subhead{What feedback corrects.} On 384 further spectral episodes per system we fixed the estimated gain after the prefix and continued updating the state. The interaction $\Delta_{16}-\Delta_1$ remained negative for Burgers ($-.0204$ [$-.0277,-.0138$]) and reaction--diffusion ($-.0093$ [$-.0122,-.0066$]). Allowing only deterministic propagation of the initial belief still gave smaller negative interactions ($-.0053$, $-.0026$). Continuing gain re-identification is unnecessary for the main attenuation. State feedback and replanning from the propagated belief can both matter.
+
+\clearpage
+\section{A two-voltage test on measured randomized loads}
+The NASA PCoE Randomized Battery Usage release contains seven four-cell batches with recorded current, voltage, temperature and event clocks \cite{nasa,bole}. We fit on eight room-temperature uniform-discharge cells (RW1--8, 35,133 transitions). Two entire discharge cohorts are held out by device and load protocol. RW13--20 cover two room-temperature skewed-load batches, RW21--28 cover two batches near $40\,^\circ$C. Each eligible example is an adjacent loaded step, brief rest and new discharge. We require increasing measurement times, at least two samples per step and at most 5\,s from the old loaded endpoint to the new-step origin. The target is the new step's second measured voltage, 0.85--1.15\,s after its first current measurement. We hide the voltage simultaneous with that current.
+
+Both arms receive the last rest voltage $V_r$. One receives the preceding loaded endpoint $V_l$, the other the first rest voltage $V_0$. This gives exactly two voltage values for each forecast. The different samples $V_l$ and $V_0$ are 0.01\,s apart at the median in both cohorts. The first and final rest samples have zero logged current throughout the retained data. Both predictors also receive the old and newly applied currents, timing, temperature and cumulative absolute throughput up through the preceding load. Device identity and future voltage are excluded. A common matched regressor (160 boosting iterations, 15 leaves) can use $(V_r-V_{\rm aux})/I_{\rm old}$ and its product with the new current in either arm.
+
+\begin{figure}[h!]\centering
+\includegraphics[width=.94\linewidth]{results/extension/measured_cells.pdf}
+\caption{Each segment is one physically distinct cell. Both predictions target the same measured next voltage under the same recorded current. Colors distinguish the two source batches in each temperature cohort.}\label{fig:cells}
+\end{figure}
+
+Across 128,987 room-temperature and 111,491 hot transitions, equal-cell RMSE fell from 38.07 to 8.03\,mV and from 51.85 to 14.40\,mV. We average each cell's MSE before taking the square root. The mean paired MSE differences in mV$^2$ were $-1{,}385$ [$-1{,}887,-1{,}071$] and $-2{,}481$ [$-4{,}557,-1{,}273$]. Each interval resamples four cells within each of the two source batches, 6,000 times. All eight cell differences favored crossing in each cohort. A one-sided sign-flip sensitivity over the eight differences gives $1/256$ per cohort under sign exchangeability. Shared batch conditions limit population inference.
+
+We prespecified a future-load interaction. Subtracting the low-load ($I_{\rm new}\le1.55$\,A) paired MSE effect from the high-load ($I_{\rm new}\ge2.95$\,A) effect gave $-1{,}781$ [$-2{,}281,-1{,}421$] and $-3{,}470$ [$-5{,}909,-1{,}962$] mV$^2$. All devices agreed on the direction. Dividing error by current squared changed this interaction to $+21.9$ and $-64.1$ mV$^2$/A$^2$ across cohorts. The common high-load finding applies on the physical voltage-error scale. The recorded load distribution does not identify a hardware counterfactual.
+
+\clearpage
+\section{What transfers across acquisition rules and current direction?}
+\subhead{Clock and history controls.} Using the old loaded endpoint in a retrospective record presumes it can be sampled when the load switches. We repeated the analysis with a fixed pulse timer. We request the first tick at or after nominal pulse duration minus 1.1\,s, and retain completed, clock-aligned pulses. The common reading is now the \emph{first} rest sample. The locked arm receives the second rest sample, which is more recent. Old and new currents are rounded to the nearest 0.5\,A. This check changes the clock rule, anchor and current precision together. Of 240,478 primary test transitions, 240,477 remained. All 16 cells improved, with RMSE 36.91 to 14.14\,mV at room temperature and 58.35 to 31.34\,mV at $40\,^\circ$C. The size of the advantage is sensitive to the acquisition rule.
+
+Giving each arm a causal history of permitted measurements left a similar ordering. For crossing every transition, every eighth transition and never, equal-cell RMSE was 8.50, 18.39 and 54.00\,mV at room temperature and 14.51, 35.88 and 59.76\,mV under heat. A matched standardized ridge regression using the original current and clock features gave 5.96 and 6.23\,mV with crossing. Its locked counterparts gave 27.03 and 75.81\,mV. Much of the effect can be read with simple algebra.
+
+\subhead{Transfer to charging with one measured response.} For a short interval, write loaded voltage approximately as a local baseline minus a current-dependent drop. If $d=V_r-V_{\rm aux}$, an unfitted forecast from the crossed readings is
+\[
+  \widehat V=V_r-I_{\rm new}\frac{d}{I_{\rm old}}.
+\]
+A calibrated version $\widehat V=V_r+c_1d-c_2I_{\rm new}-c_3I_{\rm new}d/I_{\rm old}$ fits three coefficients, weighting each development cell equally. Crossed coefficients from discharge alone are $(0.0525,0.00655,0.9680)$ in the native volt/ampere units. The locked fit receives its own three coefficients. Such pulse-response measurements are standard in cell characterization and depend on sampling timescale \cite{barai}. Here their value is judged by prediction under a later input.
+
+After inspecting the primary discharge results, we froze this transfer test before inspecting the remaining four bidirectional cells RW9--12. All 143,026 retained transitions met the conditioning threshold $|I_{\rm old}|,|I_{\rm new}|\ge0.25$\,A. Rows below are overlapping subgroups. Each of the four cells favored the calibrated crossed fit over both the matched locked fit and a two-current affine baseline in each subgroup.
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule New input & Events & Currents only & Locked fit & Crossed fit & Crossed unfitted\\\midrule
+Charge & 69,997 & 69.14 & 52.64 & 36.35 & 30.85\\
+Sign reversal & 84,830 & 70.84 & 57.50 & 34.09 & 34.00\\\bottomrule
+\end{tabular}
+\end{center}
+Entries are equal-cell RMSE (mV). The unfitted expression transferred especially well to charging. Four cells support a directional replication in this batch. These recordings contain no independent label for the response coefficient or for its electrochemical components.
+
+On the already inspected room-temperature and hot discharge cohorts, the three-coefficient crossed predictor gave 7.02 and 7.01\,mV, and the unfitted rule gave 10.14 and 5.45\,mV. These follow-up comparisons on familiar cohorts are descriptive. The bidirectional protocol tests the stronger implication that the sign of the new current can be changed without fitting any coefficients on charging steps. Separate old and new currents are essential for this interpretation.
+
+\clearpage
+\section{Why earlier error can matter less with revisions}
+Consider $x_{t+1}=x_t+g u_t$, terminal squared tracking error, unrestricted amplitude, exact state at each revision, and fixed estimated gain $\hat g\ne0$. With $m$ equal blocks remaining, each of length $k$, the nominal constant command to hit the target is $u=(x^*-x)/(mk\hat g)$. One executed block multiplies the signed target gap by $1-\rho/m$, $\rho=g/\hat g$. With $M$ blocks, terminal gap divided by initial gap is $\prod_{m=1}^{M}(1-\rho/m)$. At $\rho=1+\delta$ this is $-\delta/M+O(\delta^2)$, since $\prod_{m=2}^{M}(1-1/m)=1/M$. The local squared-error contribution scales as $\delta^2/M^2$. The derivation permits state correction with the same incorrect gain throughout. Constraints, running costs and hidden state in the PDEs preclude inferring that exponent from their measured interactions.
+
+\section{Interpretation and reproducibility}
+Across the paired interventions, improving a response estimate matters most when the future input exposes that response and the controller has limited opportunities to correct its consequences.
+
+\subhead{Limits of the comparison.} The main nonlinear experiments use two one-dimensional plants, a known actuator map, fixed gain over the decision window, a finite action grid and prescribed excitation. The archived changing-gain experiments (slow, jump and return) improved initial gain estimates, but four-step predictive gains were inconsistent. A proposed information-weighted partial update also failed to beat the tuned joint filter across both plants. On measured cylinder flow with no synchronized commanded input, a simulation-trained reduced-order filter lost to a spatial interpolation baseline. Sparse-only neural training and full-field supervision have separate score tables. Related hidden-parameter recurrent state-space models and context adaptation have much broader architectures \cite{shaj,kirchmeyer}. These comparisons identify a specific usable contrast and several conditions under which it loses downstream value.
+
+The battery experiments share a source laboratory, generation of cells, equipment and pulse protocols. They test one-second forecasting conditional on a measured new current. The small number of devices and batches, temperature shift, qualifying pulse windows and instrument timing bound generalization. The response estimate can include relaxation, polarization and time-varying state. The data support neither recovery of constituent cell parameters nor a claim about the cost of operating real devices. The simulated control intervals quantify one planner's response to different revision budgets.
+
+\subhead{What can be independently rerun.} The archive contains public data references, source hashes, paired records, actions, cell-level counts and exclusions, all 20 new checkpoints and their 1,800 learning-curve rows. Protocol snapshots for control, neural prediction, measured forecasting and sign transfer are respectively \texttt{b3c4caf}, \texttt{c3734e8}, \texttt{97eb991} and \texttt{c860b4d}. All estimates are paired within a physical episode or device. Neural intervals resample episodes and matched training seeds on separate axes. Intervals are pointwise. Each formal gate requires agreement across the separately specified cohorts. Follow-up probes use new episodes or explicitly reuse the primary recordings for sensitivity analysis.
+
+A planner-free execution replay reproduced cost and energy on all 24,576 primary rollouts to $4.45\times10^{-16}$. In separate clean exports of the frozen code, a new planning run reproduced all 12,288 spectral rollout rows after excluding wall-clock durations, and fresh extraction and fitting reproduced all 240,478 primary measured prediction rows exactly after parsing. Source replay checked 418,637 retained transitions against the original MATLAB clocks, currents and voltages. The checks were run within this project. Independent laboratory replication and hardware control remain open. The bundled shell entry point \texttt{bash configs/extension/reproduce.sh quick} regenerates the primary tables, figures and evidence audit on CPU.
+
+\clearpage
+\section*{Appendix. Evaluation units and sample provenance}
+Simulation IDs index independent draws of the initial field, actuator gain, trajectory inputs, layouts and noise within a plant. Two numerical engines implement the test plants. A new ID cohort tests reproducibility over simulated episodes. Devices from the same battery archive supply empirical replication across cells and protocols, with dependence within each physical cell.
+
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule Experiment & Units per system or cohort & Independent indexing\\\midrule
+Decision interval, pilot & 48 episodes per PDE & 100000--100047\\
+Decision interval, FD & 768 episodes per PDE & 102000--102767\\
+Decision interval, Fourier & 768 episodes per PDE & 104000--104767\\
+Post-prefix gain/state ablation & 384 episodes per PDE & 106000--106383\\
+Neural train and validation & 4,096 and 256 per PDE & starts 120000 and 125000\\
+Neural FD and Fourier tests & 256 per PDE per set & starts 126000 and 127000\\
+Measured fit & 8 cells, 35,133 transitions & RW1--8\\
+Measured discharge tests & 8 $+$ 8 cells, 240,478 transitions & RW13--20 and RW21--28\\
+Bidirectional transfer & 4 cells, 143,026 transitions & RW9--12\\\bottomrule
+\end{tabular}
+\end{center}
+The simulation input histories have a fixed number of reads in all primary arms. In the measured protocol, sampling cost counts historical voltage values, and currents and event clocks are shared covariates. The budget excludes the cost of acquiring an input-current stream or physically moving a sensor. None of the repeated time points, control alternatives, neural seeds or command branches adds to the count of independent physical units.
+
+The public archive contains the original MATLAB time series. The release records its full SHA-256 digest, all seven member checksums and the per-cell inclusion counts. Within each retained transition the forecast origin is the first current on the new load. The two candidate historical voltages and the common anchor precede that origin. In a fixed-timer stress test a near-end reading is scheduled while the previous pulse is still in progress. In an input-poisoning test, changing the hidden auxiliary voltage, future labels or future observations leaves earlier predictor features identical.
+
+{\small
+\begin{thebibliography}{9}\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+\bibitem{attia} A. Attia, A. Alexanderian and A. Saibaba. \href{https://arxiv.org/abs/1802.06517}{Goal-oriented optimal design of experiments for large-scale Bayesian linear inverse problems}. Inverse Problems, 2018.
+\bibitem{tzoumas} V. Tzoumas, L. Carlone, G. Pappas and A. Jadbabaie. \href{https://arxiv.org/abs/1802.08376}{LQG control and sensing co-design}. IEEE Transactions on Automatic Control.
+\bibitem{loram} I. Loram et al. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC3405763/}{Identification of intermittent control in man and machine}. Journal of the Royal Society Interface, 2012.
+\bibitem{nasa} NASA PCoE. \href{https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/}{Randomized Battery Usage Data Set}. NASA Prognostics Data Repository, seven batches.
+\bibitem{bole} B. Bole, C. Kulkarni and M. Daigle. \href{https://doi.org/10.36001/phmconf.2014.v6i1.2490}{Adaptation of an electrochemistry-based Li-ion battery model to account for deterioration observed under randomized use}. PHM Society, 2014.
+\bibitem{barai} A. Barai et al. \href{https://doi.org/10.1038/s41598-017-18424-5}{A study of the influence of measurement timescale on internal resistance characterisation methodologies for lithium-ion cells}. Scientific Reports, 2018.
+\bibitem{shaj} V. Shaj et al. \href{https://arxiv.org/abs/2206.14697}{Hidden parameter recurrent state space models for changing dynamics scenarios}. ICLR, 2022.
+\bibitem{kirchmeyer} M. Kirchmeyer et al. \href{https://proceedings.mlr.press/v162/kirchmeyer22a.html}{Generalizing to new physical systems via context-informed dynamics model}. ICML, 2022.
+\end{thebibliography}}
+\end{document}
+

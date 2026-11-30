@@ -1,0 +1,98 @@
+{
+  "controls": [
+    {
+      "split": "test",
+      "system": "burgers",
+      "episodes": 768,
+      "ties_commit": 0.3971354166666667,
+      "median_commit_delta": 0.0,
+      "trim5_each_tail_delta": -0.014666984263865444
+    },
+    {
+      "split": "test",
+      "system": "reaction",
+      "episodes": 768,
+      "ties_commit": 0.3984375,
+      "median_commit_delta": 0.0,
+      "trim5_each_tail_delta": -0.007892961546654451
+    },
+    {
+      "split": "confirm",
+      "system": "burgers",
+      "episodes": 768,
+      "ties_commit": 0.4283854166666667,
+      "median_commit_delta": 0.0,
+      "trim5_each_tail_delta": -0.012048274360940029
+    },
+    {
+      "split": "confirm",
+      "system": "reaction",
+      "episodes": 768,
+      "ties_commit": 0.42578125,
+      "median_commit_delta": 0.0,
+      "trim5_each_tail_delta": -0.007544442322337788
+    }
+  ],
+  "measured": [
+    {
+      "split": "room",
+      "events": 128987,
+      "cells": 8,
+      "fixed_timer_cross_rmse": 14.143245184037662,
+      "fixed_timer_locked_rmse": 36.90529707031109
+    },
+    {
+      "split": "hot",
+      "events": 111491,
+      "cells": 8,
+      "fixed_timer_cross_rmse": 31.33733794249857,
+      "fixed_timer_locked_rmse": 58.35219781552278
+    }
+  ],
+  "signed_counts": {
+    "charge": 69997,
+    "reversal": 84830
+  },
+  "masked_and_future_field_poisoning": "VERIFIED battery deployment covariates and neural inputs under future-plant intervention",
+  "executed_action_replay": 24576,
+  "independent_frozen_replays": [
+    {
+      "run": "control",
+      "file": "feedback_confirm.csv",
+      "freeze": "b3c4caf",
+      "rows": 12288,
+      "canonical_sha256": "fc20ef68952b742fc9c1cf85a78834aa00501ddb4841a8c65d3f29c5d7a8926b",
+      "bitwise_equal_parsed_columns": true,
+      "excluded_wall_clock": [
+        "mean_ms",
+        "peak_ms"
+      ]
+    },
+    {
+      "run": "measured",
+      "file": "battery_room_predictions.csv.gz",
+      "freeze": "97eb991",
+      "rows": 128987,
+      "canonical_sha256": "d6cd6cfaf72cc6273e810c23c7d329ce93f060fcc54b4fd0d4fc3726c6f2fdf4",
+      "bitwise_equal_parsed_columns": true,
+      "excluded_wall_clock": []
+    },
+    {
+      "run": "measured",
+      "file": "battery_hot_predictions.csv.gz",
+      "freeze": "97eb991",
+      "rows": 111491,
+      "canonical_sha256": "a15b2e8eb0a9747bd7da71e186b1c1706a7a9ca23467c598828b668384d0e439",
+      "bitwise_equal_parsed_columns": true,
+      "excluded_wall_clock": []
+    }
+  ],
+  "additional_neural_updates": 57600,
+  "direct_gru_general_interaction": "FAILED",
+  "superiority_to_joint_filter": "FAILED",
+  "replicated_two_decision_benefit_across_both_families": "FAILED",
+  "universal_control_advantage": "UNSUPPORTED",
+  "external_lab_replication": "NOT_RUN",
+  "hardware_control": "NOT_RUN",
+  "gpu": "BLOCKED"
+}

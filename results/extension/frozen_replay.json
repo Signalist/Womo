@@ -1,0 +1,32 @@
+[
+  {
+    "run": "control",
+    "file": "feedback_confirm.csv",
+    "freeze": "b3c4caf",
+    "rows": 12288,
+    "canonical_sha256": "fc20ef68952b742fc9c1cf85a78834aa00501ddb4841a8c65d3f29c5d7a8926b",
+    "bitwise_equal_parsed_columns": true,
+    "excluded_wall_clock": [
+      "mean_ms",
+      "peak_ms"
+    ]
+  },
+  {
+    "run": "measured",
+    "file": "battery_room_predictions.csv.gz",
+    "freeze": "97eb991",
+    "rows": 128987,
+    "canonical_sha256": "d6cd6cfaf72cc6273e810c23c7d329ce93f060fcc54b4fd0d4fc3726c6f2fdf4",
+    "bitwise_equal_parsed_columns": true,
+    "excluded_wall_clock": []
+  },
+  {
+    "run": "measured",
+    "file": "battery_hot_predictions.csv.gz",
+    "freeze": "97eb991",
+    "rows": 111491,
+    "canonical_sha256": "a15b2e8eb0a9747bd7da71e186b1c1706a7a9ca23467c598828b668384d0e439",
+    "bitwise_equal_parsed_columns": true,
+    "excluded_wall_clock": []
+  }
+]

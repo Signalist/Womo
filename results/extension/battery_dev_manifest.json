@@ -1,0 +1,90 @@
+[
+  {
+    "group": 2,
+    "cell": "RW3",
+    "source": "Battery_Uniform_Distribution_Discharge_Room_Temp_DataSet_2Post/data/Matlab/RW3.mat",
+    "sha256": "f396291daf142d0cf9b59c6fa1344adb4156e4259a6e1129a8486fda2cfa60a4",
+    "kept": 4535,
+    "eligible_triples": 4640,
+    "too_short_or_bad_clock": 33,
+    "long_gap": 72,
+    "nonfinite": 0
+  },
+  {
+    "group": 2,
+    "cell": "RW4",
+    "source": "Battery_Uniform_Distribution_Discharge_Room_Temp_DataSet_2Post/data/Matlab/RW4.mat",
+    "sha256": "8505a7734995c89487be9769403011d5643f0b025631b2cd707fa11f32177437",
+    "kept": 3823,
+    "eligible_triples": 3919,
+    "too_short_or_bad_clock": 28,
+    "long_gap": 68,
+    "nonfinite": 0
+  },
+  {
+    "group": 2,
+    "cell": "RW5",
+    "source": "Battery_Uniform_Distribution_Discharge_Room_Temp_DataSet_2Post/data/Matlab/RW5.mat",
+    "sha256": "b6c63d59cccf30b397ab1e4ccf00edf68d46026765c748b9a82b123209148ded",
+    "kept": 4106,
+    "eligible_triples": 4200,
+    "too_short_or_bad_clock": 29,
+    "long_gap": 65,
+    "nonfinite": 0
+  },
+  {
+    "group": 2,
+    "cell": "RW6",
+    "source": "Battery_Uniform_Distribution_Discharge_Room_Temp_DataSet_2Post/data/Matlab/RW6.mat",
+    "sha256": "81b5a55896ad7dffa8f4124fc3b27c83b185f238d53fb95f78acd7da70887b92",
+    "kept": 2511,
+    "eligible_triples": 2568,
+    "too_short_or_bad_clock": 39,
+    "long_gap": 18,
+    "nonfinite": 0
+  },
+  {
+    "group": 3,
+    "cell": "RW1",
+    "source": "Battery_Uniform_Distribution_Variable_Charge_Room_Temp_DataSet_2Post/data/Matlab/RW1.mat",
+    "sha256": "33bffc7d8462b074cb1ee9aa58ceeff8a8043e61fb9810f47b4295b584cf855e",
+    "kept": 5163,
+    "eligible_triples": 5375,
+    "too_short_or_bad_clock": 113,
+    "long_gap": 99,
+    "nonfinite": 0
+  },
+  {
+    "group": 3,
+    "cell": "RW2",
+    "source": "Battery_Uniform_Distribution_Variable_Charge_Room_Temp_DataSet_2Post/data/Matlab/RW2.mat",
+    "sha256": "4d4a15616de790f5ed537b84c138a4366fd440d83cec806282a8133ada5c5f33",
+    "kept": 5026,
+    "eligible_triples": 5200,
+    "too_short_or_bad_clock": 48,
+    "long_gap": 126,
+    "nonfinite": 0
+  },
+  {
+    "group": 3,
+    "cell": "RW7",
+    "source": "Battery_Uniform_Distribution_Variable_Charge_Room_Temp_DataSet_2Post/data/Matlab/RW7.mat",
+    "sha256": "0bf66751d7cf776ed426b909b9785275439222b85b00e42cb6366fff173377b3",
+    "kept": 5220,
+    "eligible_triples": 5402,
+    "too_short_or_bad_clock": 54,
+    "long_gap": 128,
+    "nonfinite": 0
+  },
+  {
+    "group": 3,
+    "cell": "RW8",
+    "source": "Battery_Uniform_Distribution_Variable_Charge_Room_Temp_DataSet_2Post/data/Matlab/RW8.mat",
+    "sha256": "658bef94404b679e38c7cc4b64704a8477a314bf0157b33a63d28687dc4f27b2",
+    "kept": 4749,
+    "eligible_triples": 4915,
+    "too_short_or_bad_clock": 53,
+    "long_gap": 113,
+    "nonfinite": 0
+  }
+]

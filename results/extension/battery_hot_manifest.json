@@ -1,0 +1,90 @@
+[
+  {
+    "group": 4,
+    "cell": "RW25",
+    "source": "RW_Skewed_High_40C_DataSet_2Post/data/Matlab/RW25.mat",
+    "sha256": "862a5fe55b3c4fc41c93be27c4ab5654c2234346a66e27a45536f5c3a1e1f001",
+    "kept": 8700,
+    "eligible_triples": 8852,
+    "too_short_or_bad_clock": 143,
+    "long_gap": 9,
+    "nonfinite": 0
+  },
+  {
+    "group": 4,
+    "cell": "RW26",
+    "source": "RW_Skewed_High_40C_DataSet_2Post/data/Matlab/RW26.mat",
+    "sha256": "d586e7e2240847f0f9e7841155ab03cbd630ff784f96858a6f0ca9ec034e869b",
+    "kept": 6592,
+    "eligible_triples": 6797,
+    "too_short_or_bad_clock": 196,
+    "long_gap": 9,
+    "nonfinite": 0
+  },
+  {
+    "group": 4,
+    "cell": "RW27",
+    "source": "RW_Skewed_High_40C_DataSet_2Post/data/Matlab/RW27.mat",
+    "sha256": "5c628bb53a5bade85056ad15039671143844d898c48b021ffde8ff648f6cec3a",
+    "kept": 10292,
+    "eligible_triples": 10444,
+    "too_short_or_bad_clock": 146,
+    "long_gap": 6,
+    "nonfinite": 0
+  },
+  {
+    "group": 4,
+    "cell": "RW28",
+    "source": "RW_Skewed_High_40C_DataSet_2Post/data/Matlab/RW28.mat",
+    "sha256": "eff03426b9c0d0ee6d4bfd810da1521d3d26a5255b2ce9f0d60c3c1414f9716b",
+    "kept": 9022,
+    "eligible_triples": 9162,
+    "too_short_or_bad_clock": 134,
+    "long_gap": 6,
+    "nonfinite": 0
+  },
+  {
+    "group": 6,
+    "cell": "RW21",
+    "source": "RW_Skewed_Low_40C_DataSet_2Post/data/Matlab/RW21.mat",
+    "sha256": "1f0d75dce5ddfe7903261c2e052cb4792b2610757c4148cc77cf774321401a41",
+    "kept": 20023,
+    "eligible_triples": 20145,
+    "too_short_or_bad_clock": 103,
+    "long_gap": 19,
+    "nonfinite": 0
+  },
+  {
+    "group": 6,
+    "cell": "RW22",
+    "source": "RW_Skewed_Low_40C_DataSet_2Post/data/Matlab/RW22.mat",
+    "sha256": "df30390b250f47b7238cd4ecc61c5ad1bd86490301688d4d883ae5efa0c13603",
+    "kept": 18515,
+    "eligible_triples": 18620,
+    "too_short_or_bad_clock": 79,
+    "long_gap": 26,
+    "nonfinite": 0
+  },
+  {
+    "group": 6,
+    "cell": "RW23",
+    "source": "RW_Skewed_Low_40C_DataSet_2Post/data/Matlab/RW23.mat",
+    "sha256": "eb6c745853638009f4aa615b4830c862a7890422b2f90c986336c50fea177a7d",
+    "kept": 19536,
+    "eligible_triples": 19670,
+    "too_short_or_bad_clock": 103,
+    "long_gap": 31,
+    "nonfinite": 0
+  },
+  {
+    "group": 6,
+    "cell": "RW24",
+    "source": "RW_Skewed_Low_40C_DataSet_2Post/data/Matlab/RW24.mat",
+    "sha256": "255a30dd15a7b65897505947d533931078c31cc5a6cb6dece465473ca353e62b",
+    "kept": 18811,
+    "eligible_triples": 18970,
+    "too_short_or_bad_clock": 141,
+    "long_gap": 18,
+    "nonfinite": 0
+  }
+]

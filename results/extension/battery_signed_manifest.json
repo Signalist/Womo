@@ -1,0 +1,46 @@
+[
+  {
+    "group": 1,
+    "cell": "RW10",
+    "source": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW10.mat",
+    "sha256": "7c53dae256f93f161d19366e352d84f3be51ffe3cc63f096b03092f9d571fdd7",
+    "kept": 37242,
+    "eligible_triples": 54926,
+    "too_short_or_bad_clock": 15594,
+    "long_gap": 2090,
+    "nonfinite": 0
+  },
+  {
+    "group": 1,
+    "cell": "RW11",
+    "source": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW11.mat",
+    "sha256": "2bf4342813c7977dea3020263540147dab90e58112bd029e7667fe82a5614992",
+    "kept": 36787,
+    "eligible_triples": 54204,
+    "too_short_or_bad_clock": 15468,
+    "long_gap": 1949,
+    "nonfinite": 0
+  },
+  {
+    "group": 1,
+    "cell": "RW12",
+    "source": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW12.mat",
+    "sha256": "b69c3c006aaae292c0afd96e63be3afd944e244a486cc2e80d13ed96a0762103",
+    "kept": 31702,
+    "eligible_triples": 54476,
+    "too_short_or_bad_clock": 21382,
+    "long_gap": 1392,
+    "nonfinite": 0
+  },
+  {
+    "group": 1,
+    "cell": "RW9",
+    "source": "Battery_Uniform_Distribution_Charge_Discharge_DataSet_2Post/data/Matlab/RW9.mat",
+    "sha256": "8169a09a539f350dcffa51a3fa3865279c57d627e80c6ad4ba53960399bea4a1",
+    "kept": 37295,
+    "eligible_triples": 56301,
+    "too_short_or_bad_clock": 16927,
+    "long_gap": 2079,
+    "nonfinite": 0
+  }
+]

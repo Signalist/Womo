@@ -1,0 +1,62 @@
+[
+  {
+    "file": "data/long_burgers_confirm.npz",
+    "bytes": 2340288,
+    "sha256": "d0e06947b07db9a48da73fd90bfb9350eb8a15371ee710a735e263d840b22ce9"
+  },
+  {
+    "file": "data/long_burgers_test.npz",
+    "bytes": 2340288,
+    "sha256": "18018dc0f3df0fd3663f5f304ac23175ec9de2329919a2661e79c52ae7bd4e3f"
+  },
+  {
+    "file": "data/long_burgers_train.npz",
+    "bytes": 37422528,
+    "sha256": "bc84936f0fb53968ea3664e03bece81d3bb565519abeb1a6ca98a16e4bb81eaf"
+  },
+  {
+    "file": "data/long_burgers_val.npz",
+    "bytes": 2340288,
+    "sha256": "b3b016dfcdb8a9dec14132200760f674a99a542dbb01f2bc94122e14d1b70f59"
+  },
+  {
+    "file": "data/long_reaction_confirm.npz",
+    "bytes": 2471360,
+    "sha256": "6ff981b348253e284cb9adc7dfd29240e3dbf02223569738041f9bd805c69636"
+  },
+  {
+    "file": "data/long_reaction_test.npz",
+    "bytes": 2471360,
+    "sha256": "6c428a1d3e77dc24ffff2b115bc5f0769aa857358c1b59f4f1a9197e099ec80e"
+  },
+  {
+    "file": "data/long_reaction_train.npz",
+    "bytes": 39519680,
+    "sha256": "3ae86771ed939fc28043b30ddf1f1b5c798c7dbf8c2b1766fac4b0f64f9ccef2"
+  },
+  {
+    "file": "data/long_reaction_val.npz",
+    "bytes": 2471360,
+    "sha256": "d6ab0fd3c77578d81efd2e0656a4f64e271ca7fe2b8cf489c1f722f3be8feb94"
+  },
+  {
+    "file": "data/nasa_rw/events_dev.csv.gz",
+    "bytes": 1469892,
+    "sha256": "c74640b82406cb9e7b52a90954da2fd3f45d140a22c0ffc67df3b4ea0afabc3d"
+  },
+  {
+    "file": "data/nasa_rw/events_hot.csv.gz",
+    "bytes": 4524938,
+    "sha256": "fb84616b3f3c59a39544b99211d12e34c7871775546d5cf5fb72bf24e595417d"
+  },
+  {
+    "file": "data/nasa_rw/events_room.csv.gz",
+    "bytes": 5197948,
+    "sha256": "006e5acb48872ff0e6503acacf0fb21ca5c7a84b769eaf16d88af9339cad5ff7"
+  },
+  {
+    "file": "data/nasa_rw/events_signed.csv.gz",
+    "bytes": 5909927,
+    "sha256": "e3925c7e5d5a6ed564457423a837743a5e2aa771e17376d65aeef7611c364af6"
+  }
+]

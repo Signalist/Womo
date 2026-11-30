@@ -8,6 +8,7 @@ import requests
 URL='https://phm-datasets.s3.amazonaws.com/NASA/11.+Randomized+Battery+Usage+Data+Set.zip'
 ETAG='"8d5766832cc5c6d76c5f9a5926582889-63"'
 SIZE=1065821095
+SHA256='c3743204a076fa7b2f488d6aa179b955d40cc3fe5c8e04ca3a5c7a565f73249e'
 ROOT=Path('data/nasa_rw')
 def main():
     ROOT.mkdir(parents=True,exist_ok=True)
@@ -22,10 +23,13 @@ def main():
                     f.write(chunk)
                     if f.tell()>SIZE:raise ValueError('oversize')
         if part.stat().st_size!=SIZE:raise ValueError('incomplete object')
-        os.replace(part,out)
-    with out.open('rb') as f:checksum=hashlib.file_digest(f,'sha256').hexdigest()
+    candidate=out if out.exists() else part
+    with candidate.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
+    if candidate.stat().st_size!=SIZE or actual!=SHA256:
+        raise ValueError(f'archive identity mismatch: {candidate}')
+    if candidate!=out:os.replace(candidate,out)
     with zipfile.ZipFile(out) as z:members=[dict(name=i.filename,bytes=i.file_size,crc32=hex(i.CRC)) for i in z.infolist() if not i.is_dir()]
-    meta=dict(url=URL,etag=ETAG,bytes=SIZE,sha256=checksum,license='NASA catalog links to US government works terms',members=members)
+    meta=dict(url=URL,etag=ETAG,bytes=SIZE,sha256=actual,license='NASA catalog links to US government works terms',members=members)
     Path('results/extension/battery_release.json').write_text(json.dumps(meta,indent=2))
-    print(checksum,[(x['name'],x['bytes']) for x in members[:12]],flush=True)
+    print(actual,[(x['name'],x['bytes']) for x in members[:12]],flush=True)
 if __name__=='__main__':main()

@@ -1,0 +1,14 @@
+{
+  "exact_source_rows": {
+    "signed": 143026,
+    "dev": 35133,
+    "hot": 111491,
+    "room": 128987
+  },
+  "timed_pulse_rows": {
+    "signed": 61071,
+    "dev": 35132,
+    "hot": 111491,
+    "room": 128986
+  }
+}

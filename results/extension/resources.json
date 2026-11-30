@@ -1,0 +1,14 @@
+{
+  "new_neural_runs": 20,
+  "new_updates": 57600,
+  "total_neural_runs": 60,
+  "total_updates": 121600,
+  "sum_new_training_wall_s": 618.9848952144384,
+  "old_release_bytes": 5493269976,
+  "new_downloaded_release_bytes": 1065821095,
+  "project_data_payload_bytes": 6747230248,
+  "gpu_jobs": 0,
+  "gpu_hours": 0,
+  "gpu_preflight": "BLOCKED expired qzcli native OAuth; no GPU job submitted",
+  "training_time_basis": "Sum of wall seconds across individual neural training processes. Runs overlap. CPU billing not metered."
+}
