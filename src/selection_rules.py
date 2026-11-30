@@ -205,7 +205,10 @@ def forcing():
                                 same_order=int((error*regret>0).sum()),opposite_order=int((error*regret<0).sum()),
                                 tied_order=int((error*regret==0).sum())))
     pd.DataFrame(comparisons).to_csv(OUT/"forcing_menu_disagreement.csv",index=False)
-    menu=s.groupby(["re","setting","window"]).true_v2.first().reset_index()
+    menu=s.groupby(["re","setting","window"],as_index=False).agg(true_v2=("true_v2","first"),start=("start","first"))
+    spread=menu.groupby(["re","window"]).start.agg(["min","max"])
+    spread["spread_frames"]=spread["max"]-spread["min"]
+    spread.to_csv(OUT/"forcing_menu_clocks.csv")
     menu.to_csv(OUT/"forcing_menu_truth.csv",index=False)
 
 
