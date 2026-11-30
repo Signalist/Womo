@@ -37,3 +37,9 @@ refinement_reference:
   scope: independent diagnostic only, 128 finer-grid uniform-start 90-step reference runs at physical filter radius held fixed
   limit: 11520 64x32 Q4 solves plus 128 independent final verification solves; 290 CPU seconds
   output: final/hitting designs relative to a mesh-matched feasible best-known witness per condition, no refitting and no fine-grid time-to-target inference
+darcy_throughflow_development:
+  problems: 32 CT sections from two development cores, 16 equal-area placements and 32 strip obstructions
+  purpose: absolute pump-pressure gate with a geometry-aware classical comparator
+  smoke: three layered analytic cases plus a blocked strip, conservation, and alternative assembly before deployments
+  limit: 100000 small Q1 solves including at most 1200 refined checks, one numeric thread, 18 CPU minutes, 80 MiB tracked results
+  stop: physics failure, cap, or optimistic avoided solve time below exact-screening overhead
