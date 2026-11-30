@@ -1,5 +1,4 @@
 """Fetch only the pinned model inputs and measured velocity byte ranges for the wake audit."""
-import argparse
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
@@ -45,8 +44,8 @@ def fetch(url, size, span=None):
             time.sleep(1 + attempt)
 
 
-def asset(entry):
-    dest = ROOT / entry["local"]
+def install_asset(entry, root=ROOT):
+    dest = root / entry["local"]
     if dest.exists() and digest(dest.read_bytes()) == entry["sha256"]:
         return
     data = fetch(entry["url"], entry["size"])
@@ -90,7 +89,7 @@ def prepare():
     assets = json.loads((CONFIG / "wake_assets.json").read_text())
     cases = json.loads((CONFIG / "wake_windows.json").read_text())
     with ThreadPoolExecutor(6) as pool:
-        list(pool.map(asset, assets))
+        list(pool.map(install_asset, assets))
         list(pool.map(prepare_clip, ((c,w) for c in cases for w in c["clips"])))
 
 

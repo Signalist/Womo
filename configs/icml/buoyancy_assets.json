@@ -1,0 +1,100 @@
+{
+  "assets": [
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/benchmark/models/unet_classic/__init__.py",
+      "local": "upstream/the_well/benchmark/models/unet_classic/__init__.py",
+      "size": 5625,
+      "sha256": "83e3e77869d4a98ece4a452eef7e2f3ae0860ebd72c8ff297a441d6ce15386e2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/benchmark/models/fno/__init__.py",
+      "local": "upstream/the_well/benchmark/models/fno/__init__.py",
+      "size": 3350,
+      "sha256": "44c32411845769825cd2ecad491afa735e9d558e42278c3de2331b888281e456"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/benchmark/models/common.py",
+      "local": "upstream/the_well/benchmark/models/common.py",
+      "size": 1937,
+      "sha256": "462c17078d7e706314e3708f360d0cee68762d83b19b57b98c9a1cd7d7264bf2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/data/data_formatter.py",
+      "local": "upstream/the_well/data/data_formatter.py",
+      "size": 2768,
+      "sha256": "fd378d18e55821d90e0a7254b82726f79c26e3cd6907cbaadd2dfc2a998dcdad"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/LICENSE",
+      "local": "upstream/LICENSE",
+      "size": 1508,
+      "sha256": "714e789efb1453e42fafd50d4f02e6f73d516e345a93b4c9238cf8f203f34caf"
+    },
+    {
+      "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/resolve/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/stats.yaml",
+      "local": "stats.yaml",
+      "size": 579,
+      "sha256": "5785f305979e5a123bb17abb2512dd5ac0919329b5a20392bcf8b8403b7f6359"
+    },
+    {
+      "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/resolve/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/rayleigh_benard.yaml",
+      "local": "rayleigh_benard.yaml",
+      "size": 591,
+      "sha256": "2e137e370363740fc582ccdb523d4f4d8c2a29460fd298df419b57946fb07ac8"
+    },
+    {
+      "url": "https://huggingface.co/polymathic-ai/FNO-rayleigh_benard/resolve/9975702db32232c3dce6dd9cfc45dfc049523c39/config.json",
+      "local": "FNO/config.json",
+      "size": 214,
+      "sha256": "c9f7b43e2fbd744a675bd14caed768ef63462bed27a4f0310e6031635ee5648d"
+    },
+    {
+      "url": "https://huggingface.co/polymathic-ai/FNO-rayleigh_benard/resolve/9975702db32232c3dce6dd9cfc45dfc049523c39/model.safetensors",
+      "local": "FNO/model.safetensors",
+      "size": 76048656,
+      "sha256": "5b50d7093e813b682535b59bc5c4c7a79fd4fe6533720e4dd17f437dc5598075"
+    },
+    {
+      "url": "https://huggingface.co/polymathic-ai/UNetClassic-rayleigh_benard/resolve/b72b1213dade391e4620476d1410c1bbe7103c1d/config.json",
+      "local": "UNetClassic/config.json",
+      "size": 163,
+      "sha256": "e329f66a2e6bfa1b023dfe567c2950c8c844493990b34bd5fcf25387c60a9b1a"
+    },
+    {
+      "url": "https://huggingface.co/polymathic-ai/UNetClassic-rayleigh_benard/resolve/b72b1213dade391e4620476d1410c1bbe7103c1d/model.safetensors",
+      "local": "UNetClassic/model.safetensors",
+      "size": 69915304,
+      "sha256": "923f5db2904680880b87d01c2feeef58eb803f08628441bf8ac8ce1745ca379c"
+    }
+  ],
+  "data": [
+    {
+      "log_ra": 6,
+      "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/resolve/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/data/test/rayleigh_benard_Rayleigh_1e6_Prandtl_1.hdf5",
+      "size": 1082130432,
+      "lfs_sha256": "da1c78cad663c59a5b43d1554848aeb8bf236935acde8c08e6246e818911ff6e",
+      "field_sha256": "823f3dee1497f1b2796c4de96791769682e5a06e6678b1476129803c25e5a35b"
+    },
+    {
+      "log_ra": 7,
+      "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/resolve/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/data/test/rayleigh_benard_Rayleigh_1e7_Prandtl_1.hdf5",
+      "size": 1082130432,
+      "lfs_sha256": "734425525ebb936f0e7c4ce7111937e610aa734e2483e3dc3b102694f6834143",
+      "field_sha256": "37422f8b92f2f4e6c2afe5c770d7227463f717e519bd3954f4a9dabdc2349d45"
+    },
+    {
+      "log_ra": 8,
+      "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/resolve/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/data/test/rayleigh_benard_Rayleigh_1e8_Prandtl_1.hdf5",
+      "size": 1082130432,
+      "lfs_sha256": "908214776178ce578d2e2ab6d9f7346c9852753b8f7b8241225bf479662d7e35",
+      "field_sha256": "77689a880f4e22c4ea9089bb8425a6b9388649b73891689b23a6359c37f1ec4e"
+    },
+    {
+      "log_ra": 10,
+      "url": "https://huggingface.co/datasets/polymathic-ai/rayleigh_benard/resolve/10e143ebedae8a9b1c699b95d5b1eb8feaae09b5/data/test/rayleigh_benard_Rayleigh_1e10_Prandtl_1.hdf5",
+      "size": 1082130432,
+      "lfs_sha256": "a09c1cd47a92ca1c1e3461d2a10d9ce9549e4330a85390d0d6a22a478e138006",
+      "field_sha256": "65664255dc54d393f836894abd6040876b46e9e5619041330b93520556c7ceec"
+    }
+  ]
+}
