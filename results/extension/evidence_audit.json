@@ -33,6 +33,23 @@
       "trim5_each_tail_delta": -0.007544442322337788
     }
   ],
+  "grid_resolution": {
+    "commitment_both": "VERIFIED",
+    "plants": [
+      {
+        "system": "burgers",
+        "estimate": -9.971509960400136,
+        "lo": -16.316485368910524,
+        "hi": -4.679756323954442
+      },
+      {
+        "system": "reaction",
+        "estimate": -2.614938652905558,
+        "lo": -3.143806033232965,
+        "hi": -2.1137169548834627
+      }
+    ]
+  },
   "measured": [
     {
       "split": "room",

@@ -1,5 +1,6 @@
 """Render vector manuscript figures from the published episode and cell tables."""
 from pathlib import Path
+from datetime import datetime, timezone
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -13,7 +14,8 @@ plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.rig
 
 def save(fig, stem):
     for ext in ("pdf", "png"):
-        fig.savefig(OUT / f"{stem}.{ext}", dpi=180, bbox_inches="tight")
+        metadata = {"CreationDate": datetime(2026, 11, 30, tzinfo=timezone.utc)} if ext == "pdf" else {}
+        fig.savefig(OUT / f"{stem}.{ext}", dpi=180, bbox_inches="tight", metadata=metadata)
     plt.close(fig)
 
 def feedback():

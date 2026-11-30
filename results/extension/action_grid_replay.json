@@ -1,0 +1,26 @@
+[
+  {
+    "system": "burgers",
+    "split": "grid_17",
+    "rollouts": 1536,
+    "worst_abs_diff": 2.220446049250313e-16
+  },
+  {
+    "system": "burgers",
+    "split": "grid_65",
+    "rollouts": 1536,
+    "worst_abs_diff": 2.220446049250313e-16
+  },
+  {
+    "system": "reaction",
+    "split": "grid_17",
+    "rollouts": 1536,
+    "worst_abs_diff": 2.220446049250313e-16
+  },
+  {
+    "system": "reaction",
+    "split": "grid_65",
+    "rollouts": 1536,
+    "worst_abs_diff": 2.220446049250313e-16
+  }
+]

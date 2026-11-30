@@ -21,16 +21,31 @@ case "$mode" in
     for split in pilot test confirm; do python src/feedback.py "$split"; done
     python src/feedback_mechanism.py
     python src/action_replay.py
+    python src/action_grid.py
+    python src/action_replay.py --grid
     python src/long_model.py build
     python src/long_model.py train
     python src/long_model.py test_data
     python src/long_eval.py
     python src/extension_release.py
     ;;
+  paper)
+    mkdir -p cache/tex
+    export SOURCE_DATE_EPOCH=1795996800
+    for pass in 1 2; do
+      pdflatex -interaction=nonstopmode -halt-on-error -output-directory=cache/tex paper/observation_timing.tex >cache/tex/build.log
+    done
+    cp cache/tex/observation_timing.pdf paper/observation_timing.pdf
+    exit 0
+    ;;
   quick) ;;
-  *) echo 'Expected quick or full' >&2; exit 2 ;;
+  *) echo 'Expected quick, full or paper' >&2; exit 2 ;;
 esac
 python src/extension_stats.py all
 python src/extension_figures.py
-python src/extension_verify.py
+if [[ "$mode" == "full" ]]; then
+  python src/extension_verify.py --new-timings
+else
+  python src/extension_verify.py
+fi
 

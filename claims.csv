@@ -8,10 +8,25 @@ claim,status,freeze_or_config,run_id,raw_result,table_or_figure
 持续与交替未来命令有不同的布局效应,VERIFIED,configs/branch-protocol.md,branch1+branch2,results/branches.csv,results/branch_paired.csv
 跨求解器复验且冻结版本逐回合重放相同,VERIFIED,configs/branch-protocol.md,clean-replay,results/branches.csv,results/replay.json
 新回合坐标交换把持续预测差定位于增益,VERIFIED,configs/additional.md,swap-87000,results/swap.csv,paper.md
-闭环真实行动代价得到稳定改善,FAILED,configs/protocol.md,control-61000,results/raw/control.csv.gz,results/secondary.csv
+原四步规划每步修正的数字闭环代价稳定改善,FAILED,configs/protocol.md,control-61000,results/raw/control.csv.gz,results/secondary.csv
 真实速度模拟迁移击败廉价插值,FAILED,src/real.py,real-28+44,results/real.csv,paper.md
 稀疏部署的学习模型经实际多种子训练,VERIFIED,configs/train.sh,gru+context+hip,results/training_curves.csv,results/validation.png
 已知模型族中隐藏反应率可从可见组分得到约束,VERIFIED,src/reaction_shift.py,reaction-89000,results/reaction_shift.csv,paper.md
 真实压力恢复或真实设备控制,NOT_RUN,NA,NA,NA,paper.md
 启智GPU端到端CUDA检查,BLOCKED,workspace AGENT.md,qz-native-status,runs/qz-auth.log,results/resources.json
 全局唯一动力学辨识或自然场景普适效应,HYPOTHESIS,NA,NA,NA,paper.md
+16步单次承诺平均代价的时序效应跨求解器复现,VERIFIED,configs/extension/feedback.md,102000+104000,results/extension/feedback_confirm.csv,results/extension/feedback_summary.csv
+逐步修正的相对代价落入预定±1%等效范围,VERIFIED,configs/extension/feedback.md,102000+104000,results/extension/feedback_test.csv,results/extension/control_intervals.pdf
+两次决定下对两系统均有稳定收益,FAILED,configs/extension/feedback.md,102000+104000,results/extension/feedback_confirm.csv,results/extension/control_intervals.pdf
+冻结增益后修正频度与历史时序的交互保留,VERIFIED,configs/extension/mechanism.md,106000,results/extension/feedback_mechanism.csv,results/extension/feedback_summary.csv
+规划器之外独立重放所有实际命令与能量,VERIFIED,src/action_replay.py,24576-rollouts,results/extension/feedback_confirm.csv,results/extension/action_replay.json
+长时GRU读取固定斜率后优于匹配直接预测器,VERIFIED,configs/extension/long.md,126000+127000,results/extension/long.csv.gz,results/extension/long_summary.csv
+加入斜率的GRU优于调参的联合物理滤波器,FAILED,configs/extension/long.md,126000+127000,results/extension/long.csv.gz,results/extension/long_summary.csv
+20个新增训练的模型与曲线一致性,VERIFIED,configs/extension/long.md,long-20,results/extension/training.tar.gz,results/extension/training.csv
+跨卸载电压降低室温及高温逐电芯下一秒MSE,VERIFIED,configs/extension/battery.md,RW13-20+RW21-28,results/extension/battery_cells.csv,results/extension/measured_cells.pdf
+高负载在电压平方误差尺度上兑现更多收益,VERIFIED,configs/extension/battery.md,RW13-20+RW21-28,results/extension/battery_cells.csv,results/extension/battery_summary.csv
+历史读取频次与实测的预测误差有关,VERIFIED,src/battery_history.py,RW13-20+RW21-28,results/extension/battery_hot_history.csv.gz,results/extension/battery_summary.csv
+定时采样和量化电流后16个电芯方向一致,VERIFIED,src/battery_clock.py,clock-16,results/extension/battery_clock_cells.csv,results/extension/evidence_audit.json
+从放电迁移至新电芯的充电和换向,VERIFIED,configs/extension/load_transfer.md,RW9-12,results/extension/load_predictions.csv.gz,results/extension/load_cells.csv
+从独立冻结导出完整重跑谱控制和放电预测,VERIFIED,src/frozen_replay.py,b3c4caf+97eb991,results/extension/frozen_replay.json,results/extension/evidence_audit.json
+细化至65个动作的单次承诺代价与逐步等效效应仍在,VERIFIED,configs/extension/action_grid.md,134000-134383,results/extension/action_grid.csv,results/extension/action_grid_summary.csv

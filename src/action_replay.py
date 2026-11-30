@@ -11,6 +11,7 @@ ROOT=Path('results/extension')
 def verify(group):
     split,s,df=group
     n=128 if split=='test' else 96
+    count=int(df.candidates.iloc[0]) if 'candidates' in df else 17
     def plant(x,a,g):
         if n==96:return spectral_step(x,a,g,s)
         return advance(x,a,g,s,12)
@@ -25,7 +26,7 @@ def verify(group):
         for (layout,K),sub in df[df.id.isin(ids)].groupby(['layout','interval']):
             sub=sub.set_index('id').loc[ids]
             commands=np.stack(sub.actions.map(json.loads))
-            assert np.max(abs(commands))<=1 and np.all(np.isin(commands,np.linspace(-1.,1.,17)))
+            assert np.max(abs(commands))<=1 and np.all(np.isin(commands,np.linspace(-1.,1.,count)))
             assert np.all(np.diff(commands,axis=1)[:,np.arange(1,16)%K!=0]==0)
             current=x.copy()
             integral=np.zeros(len(ids))
@@ -38,9 +39,20 @@ def verify(group):
     assert max(maxima)<1e-10
     return dict(system=s,split=split,rollouts=total,worst_abs_diff=max(maxima))
 if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--grid",action="store_true")
+    grid_mode=parser.parse_args().grid
     tasks=[]
-    for split in ('test','confirm'):
-        df=pd.read_csv(ROOT/f'feedback_{split}.csv')
-        tasks.extend((split,s,g) for s,g in df.groupby('system'))
+    if grid_mode:
+        rows=pd.read_csv(ROOT/"action_grid.csv")
+        for (s,count),g in rows.groupby(["system","candidates"]):
+            tasks.append((f"grid_{count}",s,g))
+        name="action_grid_replay.json"
+    else:
+        for split in ("test","confirm"):
+            df=pd.read_csv(ROOT/f"feedback_{split}.csv")
+            tasks.extend((split,s,g) for s,g in df.groupby("system"))
+        name="action_replay.json"
     with ProcessPoolExecutor(4) as pool:rows=list(pool.map(verify,tasks))
-    (ROOT/'action_replay.json').write_text(json.dumps(rows,indent=2))
+    (ROOT/name).write_text(json.dumps(rows,indent=2))

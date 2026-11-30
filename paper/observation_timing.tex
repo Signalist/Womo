@@ -28,7 +28,7 @@ A sparse reading can change an estimate of the current state, of the response to
 
 A minimal example explains the sensing intervention. Let $y_{jt}=\alpha_j+g b_t+\epsilon_{jt}$, with an unknown offset for every sampled site $j$ and known integrated drive $b_t$ alternating between 0 and 1. If each site is visited at only one phase, changing $g$ can be absorbed into its offset. Visiting each site at both phases permits an offset-free within-site difference. More generally, for a whitened local model $y=A\delta x+b\delta g+\epsilon$, the measurement information about scalar $g$ after fitting the unknown state is $b^\top(I-AA^+)b$. A dynamical prior may supply information even when this quantity vanishes. The expression describes local, conditional distinguishability.
 
-Goal-oriented inverse design scores uncertainty about a quantity of interest \cite{attia}. Sensing and control co-design links a sensing budget to control loss in LQG systems \cite{tzoumas}. Intermittent control gives an explicit role to the interval between decisions \cite{loram}. Here we hold the estimator and planner fixed, counterbalance the measurement times, and measure both benefits and failures on independently generated episodes. A matched-budget test on measured voltages asks whether crossing an input transition also has predictive value outside the simulator.
+Bittanti derived local identifiability conditions for linear systems under periodic test signals and scattered measurement times \cite{bittanti}. Goal-oriented inverse design scores uncertainty about a quantity of interest \cite{attia}. Sensing and control co-design links a sensing budget to control loss in LQG systems \cite{tzoumas}. Intermittent control gives an explicit role to the interval between decisions \cite{loram}. Here we hold the estimator and planner fixed, counterbalance the measurement times, and measure both benefits and failures on independently generated episodes. A matched-budget test on measured voltages asks whether crossing an input transition also has predictive value outside the simulator.
 
 \clearpage
 \section{A controlled test on hidden future fields}
@@ -69,6 +69,8 @@ We fixed the protocol after 48 pilot episodes per system. Each formal set contai
 \end{figure}
 
 At $K=16$ the FD and Fourier intervals were respectively $[-13.23,-7.04]\%$ and $[-12.49,-5.64]\%$ for Burgers, and $[-3.40,-2.51]\%$ and $[-3.38,-2.44]\%$ for reaction--diffusion. All four $\Delta_{16}-\Delta_1$ intervals lay below zero. At $K=1$ the four intervals lay inside the equivalence margin. At $K=8$ the intervals excluded zero for Burgers on both solvers, and included it for reaction--diffusion. With a discrete command grid, 39.7--42.8\% of paired commitment costs tied and the median difference was zero in every set. The mean advantage persisted after removing the outer 5\% of paired differences at each tail.
+
+On 384 further spectral episodes per plant, increasing action resolution from 17 to 65 amplitudes lowered commitment ties to 16.1\% and 20.1\%. Mean commitment effects on the finer grid were $-9.97\%$ [$-16.32,-4.68$] and $-2.61\%$ [$-3.14,-2.11$] respectively. Both per-step intervals again fit inside $\pm1\%$. Thus action quantization explains many ties on the original grid, while both resolutions preserve the dependence on the revision interval.
 
 \subhead{What feedback corrects.} On 384 further spectral episodes per system we fixed the estimated gain after the prefix and continued updating the state. The interaction $\Delta_{16}-\Delta_1$ remained negative for Burgers ($-.0204$ [$-.0277,-.0138$]) and reaction--diffusion ($-.0093$ [$-.0122,-.0066$]). Allowing only deterministic propagation of the initial belief still gave smaller negative interactions ($-.0053$, $-.0026$). Continuing gain re-identification is unnecessary for the main attenuation. State feedback and replanning from the propagated belief can both matter.
 
@@ -140,6 +142,7 @@ Decision interval, Fourier & 768 episodes per PDE & 104000--104767\\
 Post-prefix gain/state ablation & 384 episodes per PDE & 106000--106383\\
 Neural train and validation & 4,096 and 256 per PDE & starts 120000 and 125000\\
 Neural FD and Fourier tests & 256 per PDE per set & starts 126000 and 127000\\
+Action-grid sensitivity & 384 episodes per PDE & 134000--134383\\
 Measured fit & 8 cells, 35,133 transitions & RW1--8\\
 Measured discharge tests & 8 $+$ 8 cells, 240,478 transitions & RW13--20 and RW21--28\\
 Bidirectional transfer & 4 cells, 143,026 transitions & RW9--12\\\bottomrule
@@ -151,8 +154,9 @@ The public archive contains the original MATLAB time series. The release records
 
 {\small
 \begin{thebibliography}{9}\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+\bibitem{bittanti} S. Bittanti. \href{https://www.sciencedirect.com/science/article/pii/0005109882901091}{Local identifiability of time-invariant linear systems by periodic test signals}. Automatica, 1982.
 \bibitem{attia} A. Attia, A. Alexanderian and A. Saibaba. \href{https://arxiv.org/abs/1802.06517}{Goal-oriented optimal design of experiments for large-scale Bayesian linear inverse problems}. Inverse Problems, 2018.
-\bibitem{tzoumas} V. Tzoumas, L. Carlone, G. Pappas and A. Jadbabaie. \href{https://arxiv.org/abs/1802.08376}{LQG control and sensing co-design}. IEEE Transactions on Automatic Control.
+\bibitem{tzoumas} V. Tzoumas, L. Carlone, G. Pappas and A. Jadbabaie. \href{https://arxiv.org/abs/1802.08376}{LQG control and sensing co-design}. arXiv:1802.08376, 2018.
 \bibitem{loram} I. Loram et al. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC3405763/}{Identification of intermittent control in man and machine}. Journal of the Royal Society Interface, 2012.
 \bibitem{nasa} NASA PCoE. \href{https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/}{Randomized Battery Usage Data Set}. NASA Prognostics Data Repository, seven batches.
 \bibitem{bole} B. Bole, C. Kulkarni and M. Daigle. \href{https://doi.org/10.36001/phmconf.2014.v6i1.2490}{Adaptation of an electrochemistry-based Li-ion battery model to account for deterioration observed under randomized use}. PHM Society, 2014.

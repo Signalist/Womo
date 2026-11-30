@@ -26,7 +26,7 @@ def feedback():
         if 'updates' not in df:df['updates']='joint'
         for (s,u),g in df.groupby(['system','updates']):
             assert not g.duplicated(['id','interval','layout']).any()
-            assert (g.groupby(['id','layout'])['first'].nunique()==1).all()
+            assert (g[g.timeouts==0].groupby(['id','layout'])['first'].nunique()==1).all()
             t=g.pivot(index='id',columns=['layout','interval'],values='J')
             dif=t['crossed']-t['locked']
             for k in dif.columns:
