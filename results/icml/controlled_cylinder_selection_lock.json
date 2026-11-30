@@ -1,0 +1,186 @@
+{
+  "audit_table_sha256": "c152b32074cf6051243a0282a1d07fa4d81b4a63f8d1048e8b32f474354da1b6",
+  "calibration_sha256": "d0ae496c9b4ab422e57dde53b2c6e844c4163ec8a8c91ef6c5c851cf71b5f2ca",
+  "choices": {
+    "1781": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "2625": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "3562": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "4406": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "5343": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "6281": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "7125": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "8062": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "9000": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    },
+    "9843": {
+      "absolute_error": [
+        "persistence",
+        "O"
+      ],
+      "absolute_gain": [
+        "deeponet-numerical",
+        "O"
+      ],
+      "choose_restart": [
+        "persistence",
+        "B"
+      ],
+      "fractional_gain": [
+        "deeponet-numerical",
+        "O"
+      ]
+    }
+  }
+}

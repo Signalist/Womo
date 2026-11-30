@@ -1,0 +1,16 @@
+[
+  {
+    "scene": "foil",
+    "whole_shard_sha256": "5797ff232299d1a26129324da3f71b0fd262fce87ed31c5ac9fab12e76247da1",
+    "bytes": 1046513464,
+    "original_channels_checked": 4,
+    "example_sim": "11562_10.0.h5"
+  },
+  {
+    "scene": "controlled_cylinder",
+    "whole_shard_sha256": "df51284f1bf6f8241dbe47e4491393c229a97adb78b4118eeb74225eaca7bd36",
+    "bytes": 261654312,
+    "original_channels_checked": 8,
+    "example_sim": "9843_1.3.h5"
+  }
+]
