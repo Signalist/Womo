@@ -19,6 +19,7 @@ class Plenum:
         nodes = np.zeros((n + 1, n + 1), dtype=int)
         nodes[:, 1:-1] = 1 + np.arange(self.size - 1).reshape(n - 1, n + 1).T
         nodes[:, -1] = self.size
+        self.nodes = nodes
         self.dofs = np.stack([nodes[:-1, :-1], nodes[:-1, 1:],
                               nodes[1:, 1:], nodes[1:, :-1]], axis=-1).reshape(-1, 4)
         rows, cols = np.broadcast_arrays(self.dofs[:, :, None], self.dofs[:, None, :])

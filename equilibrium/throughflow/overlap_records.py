@@ -4,7 +4,7 @@ from time import process_time
 
 import numpy as np
 from scipy.optimize import linprog
-from scipy.sparse import bmat, block_diag, csr_matrix, eye, kron, vstack
+from scipy.sparse import bmat, csr_matrix, eye, kron, vstack
 from scipy.sparse.csgraph import maximum_flow
 
 from development import section
