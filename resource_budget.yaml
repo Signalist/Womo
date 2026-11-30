@@ -1,0 +1,25 @@
+unit: one CPU process, one BLAS thread, allocated Inspire Studio notebook
+stage_a:
+  smoke: up to 6 small references + 4 solver variants, 10 CPU seconds
+  development: 32 independent problems, meshes 32x16 and 16x8, up to 12000 Q4 factorizations or 180 CPU seconds
+  information: validate solver, compare uniform, random, retrieval and coarse starts and profile opportunity
+  stop: stop on physics errors or exhausted budget
+asset_audit:
+  limit: primary-source documents, code metadata and one OpenTO NITO_test shard, 220 MB
+gpu_jobs: 0
+initial_bank:
+  count: 40 independently seeded 32x16 conditions x 55 solves, single process, 30 CPU seconds
+  purpose: historical designs for nearest-start baseline and fixed-pool comparison
+development_cap_amendment:
+  reason: enumerating all four retrieval branches and two random starts adds 288 evaluations per condition across these eight 36-step paths including uniform and coarse; continuation adds 36
+  limit: 15000 factorizations across both mesh sizes and checks, 180 CPU seconds unchanged
+  timing: before exhausting the original 12000 cap; includes reference trajectories
+stage_b:
+  response_labels: 5 x 48 independent conditions x 5 designs. One extra triangular backsolve on four nonuniform designs per condition; up to 15 CPU seconds for labels, 12 for fitting
+  selection: 16 independent problems x (90 reference + 6 x 36 fine + 22 coarse + 13 validators), 45 CPU seconds
+  purpose: separate predictor fidelity, first-action utility and hindsight correction horizons; freeze first, then run one holdout
+stage_e:
+  test: 128 independent problems x (90 reference + 6 x 36 fine + 22 coarse + 13 independent checks), plus scoring diagnostics
+  limit: 50000 factorizations, 420 single-core seconds for all test paths and primary score calculation, 160 MiB trajectories
+  stop: terminate upon failed solver validation, dataset leakage or exceeded resource cap
+  value: paired uncertainty on selection cost vs predeclared material thresholds

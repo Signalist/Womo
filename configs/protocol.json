@@ -1,0 +1,17 @@
+{
+  "stage": "post-development, before selection and independent test",
+  "hypothesis": "One initial finite-response ranking of the four condition-nearest prior designs reduces the cost of reaching an independently verified 5% compliance target relative to nearest-only retrieval.",
+  "fallback": "Fit the number of local solves to target directly, using only prior trajectories. Test once when initial compliance and downstream fastest branch differ.",
+  "design": "Graded filtered density, 2:1 rectangle, 32x16 Q4, nu=.3 plane stress, unit E/traction resultant/thickness, Emin=1e-9, p=3, volume and four-connected material with rho>=.25 from clamp to right edge cells with midpoint on traction patch. No binary fabrication claim.",
+  "bank": [2000,2039], "development_and_downstream_training": [1000,1031], "selection": [4000,4015], "test": [10000,10127],
+  "response_training": "5 independent fixed training banks of 48 new conditions at 30000+100*s+[0,47], four retrieved starts + uniform anchor each. Deterministic RBF fits.",
+  "features": "2x4 element block means (64 values) scaled by sqrt(64) and the four exposed condition coordinates. RBF width .38, ridge 1e-4. No test tuning.",
+  "comparison": "nearest, uniform, coarse-to-fine, best initial fine-FEM (paid and free ranking), coarse forward, first order, scalar, forward field difference, derivative-informed field, finite-change field, after-the-fact fastest branch. Random multistart and continuation screened on dev. No changes to the candidate pool during reranking.",
+  "reference": "lowest feasible exact compliance among the separate 90-step uniform run's last state and all 36-step evaluated branches; labels constructed after unrolling, never used for start/score/update. Target 1.05 x reference.",
+  "primary": "relative reduction of mean restricted time-to-verified-target at 100 ms vs nearest, and relative reduction of mean restricted fine solves at 37 (including independent verify). Failure charged full budget. Success separately at both budgets.",
+  "progress": "2x time-to-quality, or at least 25% fewer fine solves with positive time saving, or >=10 percentage points success gain at matched cost. Predeclared granular margins capture practically actionable gains over cheap nearest retrieval; no objective or feasibility relaxation.",
+  "inference": "paired problem bootstrap 10000, seeded 711; percentile 95% intervals for ratios of means and paired rates, separate for each predeclared endpoint. Primary mechanism negative if upper bounds exclude all gates; mixed endpoints reported as inconclusive. Correlated candidates are never treated as replicates.",
+  "conditioning": "One new in-distribution load, support and volume per test seed. Support span .5/.75/1 each reported separately. No withheld geometry claim.",
+  "profiling": "charge common mesh, loading separately, selector overhead, all candidate projections and screening, local optimization and independent solve. Cached deployment is the primary setting. Also report from-scratch creation and cold start.",
+  "policy_choice": "selection decides best of deployable immediate-response scores by mean restricted time, then success, fixed model seed 0 for main test, other four data seeds sensitivity. Independent future-cost model single fit from 32 dev families. No fine-label access at deployment."
+}

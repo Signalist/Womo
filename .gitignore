@@ -1,0 +1,6 @@
+.venv/
+.cache/
+.tmp/
+__pycache__/
+sources/
+*.private
