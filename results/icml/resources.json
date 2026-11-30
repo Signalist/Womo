@@ -99,6 +99,17 @@
       "velocity_bytes": 25165824,
       "publisher_refetches": 1,
       "scored_models": 2
+    },
+    "direct_decision_loss_check": {
+      "new_windows": 30,
+      "new_re": 0,
+      "short_menus": 10,
+      "long_menus": 9,
+      "future_transverse_frames": 10815,
+      "scout_bytes_per_fetch": 29491200,
+      "target_bytes_per_fetch": 354385920,
+      "source_fetches": 2,
+      "independently_checked_frequency_choices": 70
     }
   }
 }

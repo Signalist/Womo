@@ -1,0 +1,12 @@
+{
+  "whole_shard": "df51284f1bf6f8241dbe47e4491393c229a97adb78b4118eeb74225eaca7bd36",
+  "example": "9843_1.3.h5",
+  "verified_scout_frames": 15,
+  "verified_target_frames": 400,
+  "independent_re": 10,
+  "independent_source_target_ranges": 30,
+  "identical_frequency_choices": true,
+  "identical_full_outcome_scores": true,
+  "identical_calibration_choices": true,
+  "long_duration_re": 9
+}

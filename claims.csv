@@ -59,3 +59,4 @@ GPPO优势来自对当前流场的更大依赖,HYPOTHESIS,3b9d910; configs/icml/
 按稀疏校准误差与按读数收益选模在三频率短时工况中分别选对27与7次,VERIFIED,233ff4a / 81117a4,forcing-10re-30menus,results/icml/controlled_cylinder_selection_test.csv.gz,results/icml/forcing_menu_decisions.csv
 十个新同步时段上的短时选择与两秒运行目标存在可复核的排序边界,VERIFIED,6024eed / 3237a10,forcing-duration-10re,results/icml/forcing_duration_outcomes.csv,results/icml/forcing_duration_means.csv
 两种选模规则在两秒工况选择中具有稳定的代价差,INCONCLUSIVE,6024eed / 3237a10,forcing-duration-10re,results/icml/forcing_duration_pairs.csv,results/icml/forcing_duration_contrast.json
+直接按稀疏实测选频代价选策略与按场误差选模在十组新菜单上频率逐一相同,VERIFIED,configs/icml/forcing_decision_loss.md,decision-loss-0ffc60c,results/icml/forcing_decision_loss_decisions.csv,results/icml/forcing_decision_loss_means.csv
