@@ -9,7 +9,7 @@ class Operator:
     strain_gram: np.ndarray
     source: np.ndarray
     work: np.ndarray
-    residual: np.ndarray
+    residual_gram: np.ndarray
     roundoff: float
 
     def specialize(self,Z):
@@ -18,7 +18,7 @@ class Operator:
         strain=np.maximum(strain,0.)
         work=float(np.sum(self.work*cov))
         return Field(strain*self.source**2,strain,work,
-                     np.linalg.norm(self.residual@Z)+self.roundoff*np.linalg.norm(Z),self.source)
+                     np.sqrt(max(0.,np.sum(self.residual_gram*cov)))+self.roundoff*np.linalg.norm(Z),self.source)
 
 
 def operator(c,a):
@@ -35,7 +35,8 @@ def operator(c,a):
     f=c.sys.ports.copy()
     for j in range(f.shape[1]):
         f[:,j]-=np.bincount(ids,local[:,:,j].ravel(),minlength=len(f))
-    return Operator(grams,a.copy(),c.sys.ports.T@u,f[c.sys.mesh.free],
+    residual=f[c.sys.mesh.free]
+    return Operator(grams,a.copy(),c.sys.ports.T@u,residual.T@residual,
                     192*np.finfo(float).eps*(np.linalg.norm(local)+np.linalg.norm(c.sys.ports)))
 
 
