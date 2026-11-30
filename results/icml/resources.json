@@ -60,5 +60,45 @@
     "NS_preroll_decisions_per_full_evaluation": 256,
     "NS_CFD_steps_per_decision": 4000,
     "notes": "Sums describe data payloads or scored solver steps. Source-discovery traffic, HTTP retries, Python dependencies and file-system overhead are additional. Prefix generation on both policies repeats each physical start."
+  },
+  "prospective_physical_data": {
+    "foil_model_checkpoints": 6,
+    "forced_cylinder_model_checkpoints": 3,
+    "foil_calibration_recordings": 12,
+    "foil_test_recordings": 20,
+    "foil_test_re": 14,
+    "foil_velocity_bytes_per_fresh_fetch": 671088640,
+    "forced_cylinder_velocity_bytes_per_fresh_fetch": 157286400,
+    "shared_and_model_assets_bytes_per_fresh_fetch": 364974284,
+    "whole_shards_for_source_audit_bytes": [
+      1046513464,
+      261654312
+    ],
+    "operating_point_screen": {
+      "re": 10,
+      "frequencies_hz": [
+        0.5,
+        0.8,
+        1.3
+      ],
+      "physical_recordings": 30,
+      "menus": 30
+    },
+    "operating_duration_check": {
+      "new_windows": 30,
+      "new_re": 0,
+      "future_frames_per_window": 400,
+      "native_Hz": 200,
+      "scout_bytes_per_fetch": 29491200,
+      "target_bytes_per_fetch": 393216000,
+      "source_fetches": 2
+    },
+    "area_check": {
+      "archived_test_initial_states": 8,
+      "source_frames": 24,
+      "velocity_bytes": 25165824,
+      "publisher_refetches": 1,
+      "scored_models": 2
+    }
   }
 }

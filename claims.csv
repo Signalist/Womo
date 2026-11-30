@@ -55,3 +55,7 @@ icml_within_task_reproduction,VERIFIED,src/pendulum_observers.py,independent_sou
 浮力热对流20条轨迹上一致的双重模型排序,VERIFIED,09a6512; configs/icml/buoyancy.md,well-rb-4ra,results/icml/buoyancy_trajectories.csv,results/icml/buoyancy_contrasts.csv
 相同动作序列分布下公开GPPO执行代价较低而匹配流场收益差异未解,VERIFIED,3b9d910; configs/icml/kolmogorov.md,hydrogym-re40-pair16,results/icml/hydro_actions.csv.gz,results/icml/hydro_contrasts.csv
 GPPO优势来自对当前流场的更大依赖,HYPOTHESIS,3b9d910; configs/icml/kolmogorov.md,hydrogym-re40-pair16,results/icml/hydro_actions.csv.gz,results/icml/hydro_contrasts.csv
+球面模拟速度按格点等权计分可使得分相对面积计分改变负6.76%至正20.82%,VERIFIED,dbe76ec / configs/icml/grid_area.md,well-archived-8,results/icml/grid_area_phases.csv,results/icml/grid_area_checks.csv
+按稀疏校准误差与按读数收益选模在三频率短时工况中分别选对27与7次,VERIFIED,233ff4a / 81117a4,forcing-10re-30menus,results/icml/controlled_cylinder_selection_test.csv.gz,results/icml/forcing_menu_decisions.csv
+十个新同步时段上的短时选择与两秒运行目标存在可复核的排序边界,VERIFIED,6024eed / 3237a10,forcing-duration-10re,results/icml/forcing_duration_outcomes.csv,results/icml/forcing_duration_means.csv
+两种选模规则在两秒工况选择中具有稳定的代价差,INCONCLUSIVE,6024eed / 3237a10,forcing-duration-10re,results/icml/forcing_duration_pairs.csv,results/icml/forcing_duration_contrast.json
