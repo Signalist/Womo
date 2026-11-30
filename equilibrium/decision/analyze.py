@@ -90,7 +90,15 @@ def main():
     costs['darcy']['online']=sum(p['member']+p['nominal'] for r in D for t in r['thresholds'] for p in t['policies'].values())
     amb={name:{m:dict(Counter(x['tests'][name][m]['label'] for x in A['rows'] if name in x['tests']))
                         for m in ('four','split','full')} for name in ('near','declared')}
-    print(json.dumps(dict(elastic=elastic_report(E),stopped=designs_report(S),darcy=darcy_report(D),ambiguity=amb,
+    P,R=load('pairs'),load('pair_replay')
+    for name,obj in [('pairs',P),('pair_replay',R)]:
+        costs[name]={k:obj[k] for k in ('wall','cpu')}
+        costs[name]['proposer']=sum(x.get('proposer',0) for x in obj['rows'])
+        costs[name]['factors']=sum(x.get('nominal',x.get('paid',0)) for x in obj['rows'])
+    pivotal=dict(initially_decisive=sum(x['full']!='opposite' for x in P['rows']),
+                 affected=sum(bool(x['pivotal']) for x in P['rows']),merges=sum(len(x['pivotal']) for x in P['rows']),
+                 additional=dict(Counter(len(m['ids'])-1 for x in R['rows'] for m in x['merges'] if m['pivotal'])))
+    print(json.dumps(dict(pair_merge=pivotal,elastic=elastic_report(E),stopped=designs_report(S),darcy=darcy_report(D),ambiguity=amb,
                           cost=costs),indent=2,allow_nan=False))
 
 

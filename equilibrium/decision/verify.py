@@ -126,6 +126,56 @@ def darcy():
     print(n,'Darcy installations/thresholds verified, including both possible first probes.')
 
 
+def pairs():
+    from scipy.optimize import minimize_scalar
+    items=load('pairs')['rows']
+    replays={r['seed']:r for r in load('pair_replay')['rows']}
+    observed={r['seed']:r for r in load('elastic')}
+    grid=np.arange(288).reshape(12,24)
+    neighbors=[(int(a),int(b)) for x,y in [(grid[:,:-1],grid[:,1:]),(grid[:-1],grid[1:])]
+               for a,b in zip(x.ravel(),y.ravel())]
+    count=0
+    for r in items:
+        if r['full']=='opposite':
+            assert not r['pivotal']
+            continue
+        seed=r['seed']
+        o=observed[seed]
+        c,_=catalogue(12,seed,o['family'],o['defect'])
+        des=proposals(seed,o['family'],'galerkin',16,[16],count=N)[0]
+        base=1e-9+(1-1e-9)*des['rho']**3
+        w=field(c,base)
+        en=base*w.primal
+        en/=en.sum()
+        target=r['target']
+        found=set()
+        for a,b in neighbors:
+            m=en[a]+en[b]
+            left=en.copy()
+            left[a],left[b]=0.,m
+            right=en.copy()
+            right[a],right[b]=m,0.
+            upper=max(np.sort((1/c.maps)@v)[-K:].mean() for v in (left,right))
+            if upper<target:
+                continue
+            def parallel(z):
+                return np.sort(1/(c.maps@((1-z)*left+z*right)))[-K:].mean()
+            if r['full']=='accept' or min(parallel(0.),parallel(1.),minimize_scalar(
+                    parallel,bounds=(0,1),method='bounded',options={'xatol':1e-13}).fun)<target:
+                found.add((a,b))
+        assert found=={tuple(v['pair']) for v in r['pivotal']}
+        if found:
+            rr=replays[seed]
+            assert rr['full']==[-1] and len(rr['merges'])==len(found)+1
+            for row in rr['merges']:
+                assert (len(row['ids'])>1)==(tuple(row['pair']) in found)
+                for j,(lo,hi) in enumerate(row['intervals']):
+                    assert lo<=o['risk']+1e-8 and hi>=o['risk']-1e-8
+                    assert (lo<=o['targets']['near']['target']<hi)==(j+1<len(row['ids']))
+            count+=len(found)
+    print(count,'pivotal single merges verified against all 540 neighbors on every initially decisive record.')
+
+
 def piv():
     data=load('piv')
     old={r['id'] for r in json.loads((HERE.parent/'fieldstudy/fluid/controlled_sources.json').read_text())}
@@ -144,7 +194,7 @@ def piv():
 if __name__=='__main__':
     import argparse
     p=argparse.ArgumentParser()
-    p.add_argument('parts',nargs='*',default=['fixed','stopped','darcy','piv'])
-    jobs={'fixed':fixed,'stopped':stopped,'darcy':darcy,'piv':piv}
+    p.add_argument('parts',nargs='*',default=['fixed','stopped','darcy','pairs','piv'])
+    jobs={'fixed':fixed,'stopped':stopped,'darcy':darcy,'pairs':pairs,'piv':piv}
     for name in p.parse_args().parts:
         jobs[name]()

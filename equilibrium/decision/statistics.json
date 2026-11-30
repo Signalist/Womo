@@ -1,4 +1,13 @@
 {
+  "pair_merge": {
+    "initially_decisive": 38,
+    "affected": 4,
+    "merges": 141,
+    "additional": {
+      "1": 138,
+      "2": 3
+    }
+  },
   "elastic": {
     "near_smooth": {
       "n": 64,
@@ -744,6 +753,18 @@
       "wall": 5.617652676999569,
       "proposer": 6272,
       "nominal": 128
+    },
+    "pairs": {
+      "wall": 1.881454735994339,
+      "cpu": 1.880732652,
+      "proposer": 1862,
+      "factors": 38
+    },
+    "pair_replay": {
+      "wall": 0.4656311944127083,
+      "cpu": 0.4649146559999999,
+      "proposer": 196,
+      "factors": 293
     }
   }
 }
