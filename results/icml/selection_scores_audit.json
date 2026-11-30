@@ -1,0 +1,36 @@
+{
+  "foil": {
+    "phase_sse_rows": 20160,
+    "distinct_confirmatory_records": 20,
+    "validation_records": 12,
+    "distinct_confirmatory_re": 14,
+    "max_unbiased_design_identity_error": 1.0842021724855044e-19,
+    "independently_recomputed_phase_errors": {
+      "B": 90,
+      "S": 90,
+      "O": 90
+    },
+    "max_phase_rmse_difference": {
+      "B": 2.168404344971009e-18,
+      "S": 3.469446951953614e-18,
+      "O": 3.469446951953614e-18
+    }
+  },
+  "controlled_cylinder": {
+    "phase_sse_rows": 21600,
+    "distinct_confirmatory_records": 30,
+    "validation_records": 30,
+    "distinct_confirmatory_re": 10,
+    "max_unbiased_design_identity_error": 8.673617379884035e-19,
+    "independently_recomputed_phase_errors": {
+      "B": 45,
+      "S": 45,
+      "O": 45
+    },
+    "max_phase_rmse_difference": {
+      "B": 3.8619625379598954e-10,
+      "S": 1.2613953406098721e-09,
+      "O": 9.391410722009441e-10
+    }
+  }
+}

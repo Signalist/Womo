@@ -110,6 +110,14 @@
       "target_bytes_per_fetch": 354385920,
       "source_fetches": 2,
       "independently_checked_frequency_choices": 70
+    },
+    "score_rows_including_calibration_and_confirmation": {
+      "foil": 20160,
+      "controlled_cylinder": 21600
+    },
+    "publisher_preprocessing_phase_scores_checked": {
+      "foil": 270,
+      "controlled_cylinder": 135
     }
   }
 }
