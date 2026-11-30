@@ -95,6 +95,7 @@ case "${1:-quick}" in
     python src/selection_rules.py foil report
     python src/selection_rules.py controlled_cylinder report
     python src/forcing_duration.py stats
+    python src/forcing_decision_loss.py stats
     python src/selection_response.py
     python src/selection_figure.py
     python src/grid_area.py stats
@@ -141,6 +142,11 @@ case "${1:-quick}" in
     "$OBS_ROOT/cache/icml/foil-env/bin/python" src/selection_audit.py scores
     "$OBS_ROOT/cache/icml/foil-env/bin/python" src/forcing_duration.py lock
     python src/forcing_duration.py outcomes
+    python src/forcing_decision_loss.py lock
+    "$OBS_ROOT/cache/icml/foil-env/bin/python" src/forcing_decision_loss.py scout
+    python src/forcing_decision_loss.py outcomes
+    python src/forcing_decision_loss.py stats
+    "$OBS_ROOT/cache/icml/foil-env/bin/python" src/duration_audit.py "$OBS_ROOT" --direct-loss
     "$OBS_ROOT/cache/icml/foil-env/bin/python" src/duration_audit.py "$OBS_ROOT"
     python src/selection_response.py
     cd "$OBS_ROOT"

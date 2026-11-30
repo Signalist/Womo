@@ -57,19 +57,19 @@ def mask(row):
     return ((y%4)*4+x%4)==row["phase"]
 
 
-def lock():
+def seal_scouts(rows, choices, windows_file, prefix, lock_path):
     import torch
     from selection_forecasts import Operator,predictions
     torch.set_num_threads(2)
-    rows=check_windows()
-    choices=check_lock(SCENE)
+    inputs=OUT/f"{prefix}_scout_hashes.csv"
+    predictions_path=OUT/f"{prefix}_predictions.csv"
     def load(row):
         u,hu=field(row,"u",0,15)
         v,hv=field(row,"v",0,15)
         return np.stack([u,v],axis=-1),dict(sim=row["sim"],start=row["start"],u_sha256=hu,v_sha256=hv)
     with ThreadPoolExecutor(4) as pool:
         scouts=list(pool.map(load,rows))
-    pd.DataFrame([s[1] for s in scouts]).to_csv(INPUTS,index=False)
+    pd.DataFrame([s[1] for s in scouts]).to_csv(inputs,index=False)
     models={}
     scored=[]
     for r,(uv,_) in zip(rows,scouts):
@@ -78,7 +78,7 @@ def lock():
         prefix=np.pad(uv[:10],[(0,0),(0,0),(0,0),(0,1)])
         scores={"past_mean":np.square(uv[:10,~observed,1].astype(float)).mean()}
         requested=choices[str(re)]
-        for name in sorted({s[0] for s in requested.values()}):
+        for name in sorted({s[0] for s in requested.values() if not s[0].startswith("fixed-")}):
             if name not in models:
                 models[name]=Operator(SCENE,name,(10,64,128))
             forecast=predictions(models[name],prefix,uv[10:15,observed],observed,(re,f))
@@ -88,31 +88,46 @@ def lock():
         for rule,value in scores.items():
             scored.append(dict(re=re,frequency=f,rule=rule,forecast_v2=value))
     predictions_frame=pd.DataFrame(scored).sort_values(["re","rule","frequency"])
-    predictions_frame.to_csv(PREDICTIONS,index=False)
+    predictions_frame.to_csv(predictions_path,index=False)
     selections={}
     for re,part in predictions_frame.groupby("re"):
         selections[str(re)]={rule:float(g.loc[g.forecast_v2.idxmin(),"frequency"]) for rule,g in part.groupby("rule")}
+        for rule,(policy,_) in choices[str(re)].items():
+            if policy.startswith("fixed-"):
+                frequency=float(policy.removeprefix("fixed-"))
+                assert frequency in part.frequency.unique()
+                selections[str(re)][rule]=frequency
         selections[str(re)]["low_frequency"]=.5
-    payload=dict(windows_sha256=sha(CONFIG_FILE),scout_sha256=sha(INPUTS),forecast_sha256=sha(PREDICTIONS),selected=selections)
+    payload=dict(windows_sha256=sha(windows_file),scout_sha256=sha(inputs),forecast_sha256=sha(predictions_path),selected=selections)
     text=json.dumps(payload,indent=2,sort_keys=True)+"\n"
-    if LOCK.exists() and text!=LOCK.read_text():
+    if lock_path.exists() and text!=lock_path.read_text():
         raise ValueError("Scout forecasts differ from the previous lock")
-    LOCK.write_text(text)
+    lock_path.write_text(text)
     print(selections)
 
 
-def outcomes():
-    sealed=read(LOCK)
-    assert [sealed[k] for k in ("windows_sha256","scout_sha256","forecast_sha256")]==list(map(sha,(CONFIG_FILE,INPUTS,PREDICTIONS)))
+def lock():
+    seal_scouts(check_windows(),check_lock(SCENE),CONFIG_FILE,"forcing_duration",LOCK)
+
+
+def measure(rows, windows_file, prefix, lock_path):
+    sealed=read(lock_path)
+    files=(windows_file,OUT/f"{prefix}_scout_hashes.csv",OUT/f"{prefix}_predictions.csv")
+    assert [sealed[k] for k in ("windows_sha256","scout_sha256","forecast_sha256")]==list(map(sha,files))
     def compute(r):
-        v,checksum=field(r,"v",15,400)
+        length=r.get("future_frames",400)
+        v,checksum=field(r,"v",15,length)
         hidden=v[:,~mask(r)].astype(float)
         re,f=record_id(r["sim"])
         return [dict(re=re,frequency=f,start=r["start"],frames=n,v2=np.square(hidden[:n]).mean(),sha256=checksum)
-                for n in (5,400)]
+                for n in sorted({5,length})]
     with ThreadPoolExecutor(4) as pool:
-        rows=[x for result in pool.map(compute,check_windows()) for x in result]
-    pd.DataFrame(rows).to_csv(OUT/"forcing_duration_outcomes.csv",index=False)
+        measured=[x for result in pool.map(compute,rows) for x in result]
+    pd.DataFrame(measured).to_csv(OUT/f"{prefix}_outcomes.csv",index=False)
+
+
+def outcomes():
+    measure(check_windows(),CONFIG_FILE,"forcing_duration",LOCK)
     summarize()
 
 

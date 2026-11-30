@@ -21,7 +21,7 @@ def main():
                  "revision_audit", "pendulum_model", "pendulum_control", "pendulum_native_replay", "pendulum_observers", "icml_figures", "icml_verify", "matched_aperiodic", "aperiodic_replay", "aperiodic_timeouts", "wake_fetch", "wake_eval", "wake_stats", "wake_audit", "buoyancy_fetch", "buoyancy_eval",
                  "buoyancy_stats", "buoyancy_audit", "hydro_fetch", "hydro_eval", "hydro_stats", "hydro_audit", "flow_verify", "flow_figure",
                  "selection_data", "selection_forecasts", "selection_rules", "selection_audit",
-                 "selection_verify", "selection_tables", "selection_response", "selection_figure", "forcing_duration", "duration_audit", "grid_area", "long_flow", "long_flow_stats",
+                 "selection_verify", "selection_tables", "selection_response", "selection_figure", "forcing_duration", "forcing_decision_loss", "duration_audit", "grid_area", "long_flow", "long_flow_stats",
                  "flow_policy_train", "policy_seed_eval"):
         add(f"src/{stem}.py")
     for file in ("env.sh", "configs/selected.json", "configs/icml/reproduce.sh", "configs/icml/matched.md",
@@ -31,6 +31,7 @@ def main():
                  "configs/icml/buoyancy_assets.json","configs/icml/convection-requirements.txt","configs/icml/hydro-requirements.txt",
                  "configs/icml/selection_assets.json", "configs/icml/foil_selection_windows.json",
                  "configs/icml/controlled_cylinder_selection_windows.json", "configs/icml/prospective_flow.md",
+                 "configs/icml/forcing_decision_loss.md", "configs/icml/forcing_decision_loss_windows.json",
                  "configs/icml/forcing_duration.md", "configs/icml/forcing_duration_windows.json", "configs/icml/reading_response.md",
                  "configs/icml/foil-requirements.txt", "configs/icml/long_flow_control.md", "configs/icml/policy_seeds.md",
                  "configs/icml/grid_area.md", "configs/icml/grid_area_assets.json",
@@ -51,7 +52,7 @@ def main():
     for fit in fits + external_fits + matched_fits:
         add(fit.relative_to(ROOT))
         add(fit.with_name("curve.csv").relative_to(ROOT))
-    required_scores = ("foil_selection_contrasts.csv", "forcing_duration_audit.json",
+    required_scores = ("foil_selection_contrasts.csv", "forcing_duration_audit.json", "forcing_decision_loss_audit.json", "forcing_decision_loss_contrast.json",
                        "selection_reproduction.json", "selection_scores_audit.json",
                        "long_flow_contrasts.csv", "long_flow_replay.csv", "policy_seed_contrasts.csv",
                        "policy_seed_replay.csv", "policy_seed_training.csv", "selection_outcomes.pdf",

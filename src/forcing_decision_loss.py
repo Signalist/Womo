@@ -3,7 +3,7 @@ import argparse
 import json
 import numpy as np
 import pandas as pd
-from forcing_duration import CONFIG, CONFIG_FILE, read, record_id
+from forcing_duration import CONFIG, CONFIG_FILE, read, record_id, seal_scouts, measure
 from selection_rules import check_lock, inputs, sha
 from wake_stats import OUT
 
@@ -88,8 +88,75 @@ def freeze():
     print(text)
 
 
+def checked_choices():
+    sealed=read(LOCK)
+    assert sealed["calibration_sha256"]==sha(inputs(SCENE,"cal"))
+    assert sealed["fold_cost_sha256"]==sha(OUT/"forcing_decision_loss_folds.csv")
+    rules=check_lock(SCENE)
+    for re,policy in sealed["selected"].items():
+        rules[re]["direct_loss"]=[policy,"O"]
+    return rules
+
+
+FREQUENCY_LOCK = OUT/"forcing_decision_loss_frequencies.json"
+
+
+def scout():
+    rules=checked_choices()
+    seal_scouts(choose_windows(),rules,WINDOWS,PREFIX,FREQUENCY_LOCK)
+
+
+def outcomes():
+    checked_choices()
+    measure(choose_windows(),WINDOWS,PREFIX,FREQUENCY_LOCK)
+
+
+def statistics():
+    policies=checked_choices()
+    early=pd.read_csv(inputs(SCENE,"test"))
+    obs=early[early.branch=="O"]
+    pre=policy_options(obs[["re","window","model","setting","pred_v2"]])
+    targets=obs.groupby(["re","window","setting"],as_index=False).true_v2.mean()
+    targets["best_v2"]=targets.groupby(["re","window"]).true_v2.transform("min")
+    historical=pre[pre.apply(lambda r: r.model==policies[str(r.re)]["direct_loss"][0],axis=1)]
+    historical=historical.merge(targets,on=["re","window","setting"],validate="one_to_one")
+    assert len(historical)==30
+    historical["regret"]=historical.true_v2-historical.best_v2
+    historical.to_csv(OUT/f"{PREFIX}_historical.csv",index=False)
+
+    sealed=read(FREQUENCY_LOCK)
+    files=[WINDOWS,OUT/f"{PREFIX}_scout_hashes.csv",OUT/f"{PREFIX}_predictions.csv"]
+    assert [sealed[k] for k in ("windows_sha256","scout_sha256","forecast_sha256")]==list(map(sha,files))
+    outcomes=pd.read_csv(OUT/f"{PREFIX}_outcomes.csv")
+    assert len(outcomes)==57 and not outcomes.duplicated(["re","frames","frequency"]).any()
+    records=[]
+    for (re,frames),group in outcomes.groupby(["re","frames"]):
+        truth=group.set_index("frequency").v2
+        assert set(truth.index)==set(FREQUENCIES)
+        for rule,frequency in sealed["selected"][str(re)].items():
+            records.append(dict(re=re,frames=frames,rule=rule,frequency=frequency,v2=truth[frequency],
+                                best_v2=truth.min(),regret=truth[frequency]-truth.min(),
+                                correct=bool(truth[frequency]==truth.min())))
+    decisions=pd.DataFrame(records)
+    decisions.to_csv(OUT/f"{PREFIX}_decisions.csv",index=False)
+    summary=decisions.groupby(["frames","rule"]).agg(re_count=("re","nunique"),correct=("correct","sum"),
+                                                   mean_regret=("regret","mean"),mean_best=("best_v2","mean"))
+    summary["relative_regret"]=summary.mean_regret/summary.mean_best
+    summary.to_csv(OUT/f"{PREFIX}_means.csv")
+    primary=decisions[decisions.frames==5].pivot(index="re",columns="rule",values="regret")
+    delta=(primary.direct_loss-primary.absolute_error).to_numpy()
+    assert len(delta)==10 and summary.loc[(400,"direct_loss"),"re_count"]==9
+    rng=np.random.default_rng(114317)
+    lo,hi=np.quantile(rng.choice(delta,size=(60000,10)).mean(axis=1),[.025,.975])
+    result=dict(re=10,direct_minus_field_error_regret=float(delta.mean()),lower=float(lo),upper=float(hi),
+                lower_regret=int((delta<0).sum()),higher_regret=int((delta>0).sum()),ties=int((delta==0).sum()),
+                historical_direct_correct=int((historical.regret==0).sum()),historical_menus=len(historical))
+    (OUT/f"{PREFIX}_contrast.json").write_text(json.dumps(result,indent=2)+"\n")
+    print(summary.to_string(),result)
+
+
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
-    parser.add_argument("mode",choices=["lock","windows"])
-    mode=parser.parse_args().mode
-    (freeze if mode=="lock" else choose_windows)()
+    modes={"lock":freeze,"windows":choose_windows,"scout":scout,"outcomes":outcomes,"stats":statistics}
+    parser.add_argument("mode",choices=modes)
+    modes[parser.parse_args().mode]()
