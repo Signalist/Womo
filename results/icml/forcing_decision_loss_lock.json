@@ -1,0 +1,17 @@
+{
+  "calibration_sha256": "d0ae496c9b4ab422e57dde53b2c6e844c4163ec8a8c91ef6c5c851cf71b5f2ca",
+  "equivalent_existing_rules": [],
+  "fold_cost_sha256": "a1f22559c52d6e147309f37a34e2b10d2c32637b66f96caa9d2f3b5f3535ced4",
+  "selected": {
+    "1781": "persistence",
+    "2625": "persistence",
+    "3562": "deeponet-real",
+    "4406": "persistence",
+    "5343": "persistence",
+    "6281": "deeponet-finetune",
+    "7125": "persistence",
+    "8062": "persistence",
+    "9000": "persistence",
+    "9843": "persistence"
+  }
+}
