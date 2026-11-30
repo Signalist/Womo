@@ -9,7 +9,7 @@ import pyarrow as pa
 
 from wake_fetch import CONFIG, DATASET, ROOT, clip_path, digest, fetch
 
-SOURCE = Path("cache/icml/fluid-upstream")
+SOURCE = ROOT / "indices"
 INDEX = Path("configs/real_index.json")
 
 

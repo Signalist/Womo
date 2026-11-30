@@ -1,0 +1,17 @@
+{
+  "wake": {
+    "rows": 720,
+    "max_component_rmse_difference": 3.651706076412964e-09,
+    "max_primary_summary_difference": 2.820355999525598e-10
+  },
+  "convection": {
+    "rows": 180,
+    "max_component_rmse_difference": 0.0,
+    "max_primary_summary_difference": 0.0
+  },
+  "hydrogym": {
+    "native_scored_steps": 1836,
+    "max_native_value_difference": 0.0,
+    "max_numpy_actor_difference": 1.5298604325031384e-07
+  }
+}

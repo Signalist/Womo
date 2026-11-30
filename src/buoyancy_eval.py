@@ -69,12 +69,12 @@ def score(job):
         self_prediction=advance(model,blind[:4].clone(),4)
         torch.testing.assert_close(blind[4:],self_prediction,rtol=0,atol=0)
         catch=blind[:4].clone()
-        catch[:,mask,2:]=(native[4:8,mask,2:]-mu[2:])/sd[2:]
+        catch[...,2:][:,mask]=(native[4:8,...,2:][:,mask]-mu[2:])/sd[2:]
         observed=advance(model,catch,4)
-        truth=native[8:12,~mask,2:].double()
+        truth=native[8:12,...,2:][:,~mask].double()
         energy=float(truth.square().sum())
         for policy,pred in (("blind",blind[4:]),("self",self_prediction),("observed",observed)):
-            result=pred[:,~mask,2:]*sd[2:]+mu[2:]
+            result=pred[...,2:][:,~mask]*sd[2:]+mu[2:]
             diff=result.double()-truth
             sq=diff.square().sum(dim=(0,1)).tolist()
             assert np.isfinite(sq).all() and energy>0

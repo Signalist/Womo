@@ -12,7 +12,6 @@ from sklearn.preprocessing import StandardScaler
 from innovation_control import COUNT, FRESH
 from matched_control import OUT
 from matched_stats import DRAWS
-from wuppertal_score import features
 
 
 def crossed_bootstrap(table,keys,rng,reduce):
@@ -100,6 +99,7 @@ def cost_distributions():
 
 
 def calibration():
+    from wuppertal_score import features
     dev,test=[pd.read_csv(OUT/f"wuppertal_{s}_events.csv.gz") for s in ("dev","test")]
     assert len(test)==test.cell.nunique()
     rows=[]
@@ -129,4 +129,6 @@ if __name__=="__main__":
     innovation()
     signed_response()
     cost_distributions()
-    calibration()
+    import sys
+    if "--fluid-suite" not in sys.argv:
+        calibration()

@@ -33,5 +33,32 @@
     "native_executions": 15360,
     "independently_replanned_executions": 15360,
     "gpu_hours": 0
+  },
+  "public_flow_validation": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "new_training_runs": 0,
+    "frozen_neural_checkpoints": 6,
+    "PIV_conditions": 20,
+    "PIV_windows": 60,
+    "PIV_field_range_bytes_per_fresh_fetch": 157286400,
+    "PIV_complete_shard_for_source_audit_bytes": 392398648,
+    "convection_parameter_values": 4,
+    "convection_trajectories": 20,
+    "convection_frames_each": 12,
+    "convection_hdf5_transfer_bytes_per_fresh_fetch": 252706816,
+    "assets_bytes_per_fresh_fetch": {
+      "wake": 28245642,
+      "convection": 146082343,
+      "hydrogym": 3032108
+    },
+    "NS_canonical_episodes": 3,
+    "NS_perturbed_initial_flows": 32,
+    "NS_matched_pairs": 16,
+    "NS_scored_decisions": 1836,
+    "NS_replayed_decisions": 1836,
+    "NS_preroll_decisions_per_full_evaluation": 256,
+    "NS_CFD_steps_per_decision": 4000,
+    "notes": "Sums describe data payloads or scored solver steps. Source-discovery traffic, HTTP retries, Python dependencies and file-system overhead are additional. Prefix generation on both policies repeats each physical start."
   }
 }

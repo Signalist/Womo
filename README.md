@@ -1,6 +1,8 @@
-# 稀疏观测何时会改变预测和决策？
+# 稀疏流场读数能否用来给预测器和控制器排序？
 
-**ICML 2027 评测稿。** 本分支包含配平动作序列和校正计算的反馈试验、公开摆锤环境的独立验证和配平预算的观测器比较，以及实测电芯的校准敏感性分析。拟投主会 Datasets, Evaluations and Benchmarks。论文材料和结论评估如下。[匿名论文](paper/icml2027/manuscript.pdf) · [匿名复现包](paper/icml2027/supplement.zip) · [显著性、创新性与录用判断](paper/icml2027/assessment_zh.md) · [评审稿与复现材料](paper/icml2027/submission_zh.md)
+**ICML 2027 评测稿。** 在 20 个实测圆柱尾流工况上，只按读数带来的绝对误差降幅，会选中最终预测更差的 DeepONet。在 20 条 Rayleigh–Bénard 测试轨迹上，U-Net 的最终误差和读数收益两项均优于 FNO。在 HydroGym 的 32 个二维 Navier–Stokes 初态上，GPPO 的实际代价低于 PPO，但两者对当前流场读数的依赖差异仍未分出。[英文稿](paper/icml2027/manuscript.pdf) · [三组配对结果图](results/icml/flow_rankings.pdf) · [显著性、创新性与中稿判断](paper/icml2027/assessment_zh.md) · [复现材料](paper/icml2027/submission_zh.md)
+
+在项目根目录运行 `bash configs/icml/reproduce.sh flow-stats` 可离线重建这三项流体结果。将最后一个参数换成 `wake`、`convection` 或 `hydro` 可从固定的公开数据和权重运行相应实验。[完整说明](configs/icml/reviewer.txt)
 
 ## 前期研究
 
@@ -15,7 +17,7 @@
 
 **研究状态**　机制与基准论文已可供审阅。电芯证据来自 NASA 公开记录的离线预测，执行代价来自数字系统。独立回合、数值实现与冻结快照的干净重放均在本项目内完成。跨实验室复验和实机行动尚待检验。
 
-## 复现本轮论文
+## 复现前期论文
 
 Python 3.12，数值环境见 [环境锁定](configs/environment.lock)。在项目根目录运行以下命令可离线从逐回合和逐事件记录重算表图，验证签名数据迁移、因果接口、动作重放账本、逐设备统计和训练检查点。
 

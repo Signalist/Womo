@@ -1,6 +1,5 @@
 """Condition-paired statistics for the frozen measured cylinder forecasts."""
 from pathlib import Path
-import json
 import numpy as np
 import pandas as pd
 
@@ -45,6 +44,17 @@ def summarize():
     stats=pd.DataFrame(dict(contrast=endpoints,finetuned_minus_numerical=diff.mean().to_numpy(),
                             lower=lower,upper=upper,positive_conditions=(diff>0).sum().to_numpy()))
     stats.to_csv(OUT/"wake_contrasts.csv",index=False)
+    # A scale sensitivity examined after the primary analysis. Average per-condition
+    # fractional gains, preserving the same stratum pairing as the primary family.
+    saved=100*native.reading/native.self
+    relative=saved.unstack("model")
+    difference=relative.finetune-relative.numerical
+    rng=np.random.default_rng(4116)
+    batches=[a.values[rng.integers(10,size=(60000,10))].mean(1) for _,a in difference.groupby(level=0)]
+    lo,hi=np.quantile(np.mean(batches,axis=0),[.025,.975])
+    pd.DataFrame([dict(finetuned_pct=relative.finetune.mean(),numerical_pct=relative.numerical.mean(),
+                       difference_pp=difference.mean(),pointwise_lower=lo,pointwise_upper=hi,
+                       positive_conditions=(difference>0).sum())]).to_csv(OUT/"wake_relative_sensitivity.csv",index=False)
     print(stats.to_string(index=False))
 
 

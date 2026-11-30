@@ -17,19 +17,18 @@ def main():
     for stem in ("world", "observer", "branches", "feedback", "matched_control", "matched_learning",
                  "matched_neural_control", "matched_stats", "matched_transfer", "matched_audit",
                  "innovation_control", "innovation_response", "revision_stats", "revision_figures",
-                 "revision_audit", "revision_verify", "pendulum_model", "pendulum_control", "pendulum_native_replay", "pendulum_observers", "icml_figures", "icml_verify", "matched_aperiodic", "aperiodic_replay", "aperiodic_timeouts", "battery_events", "battery_fetch", "battery_eval", "battery_clock",
-                 "wuppertal_fetch", "wuppertal_events", "wuppertal_score", "wuppertal_audit"):
+                 "revision_audit", "pendulum_model", "pendulum_control", "pendulum_native_replay", "pendulum_observers", "icml_figures", "icml_verify", "matched_aperiodic", "aperiodic_replay", "aperiodic_timeouts", "wake_fetch", "wake_eval", "wake_stats", "wake_audit", "buoyancy_fetch", "buoyancy_eval",
+                 "buoyancy_stats", "buoyancy_audit", "hydro_fetch", "hydro_eval", "hydro_stats", "hydro_audit", "flow_verify", "flow_figure"):
         add(f"src/{stem}.py")
     for file in ("env.sh", "configs/selected.json", "configs/icml/reproduce.sh", "configs/icml/matched.md",
                  "configs/icml/innovation.md", "configs/icml/pendulum.md", "configs/icml/pendulum_observers.md", "configs/icml/gym.lock",
-                 "configs/icml/neural.md", "configs/icml/aperiodic.md", "configs/icml/wuppertal.md","configs/extension/battery.md",
+                 "configs/icml/neural.md", "configs/icml/aperiodic.md", "configs/icml/cylinder_wake.md","configs/icml/buoyancy.md","configs/icml/kolmogorov.md",
+                 "configs/icml/wake_assets.json","configs/icml/wake_windows.json","configs/icml/hydro_assets.json",
+                 "configs/icml/buoyancy_assets.json","configs/icml/convection-requirements.txt","configs/icml/hydro-requirements.txt",
                  "results/burgers_fit.npz","results/reaction_fit.npz"):
         add(file)
-    for name in ("battery_cells.csv","battery_clock_cells.csv","battery_release.json","battery_source_replay.json",
-                 "battery_dev_manifest.json","battery_room_manifest.json","battery_hot_manifest.json"):
-        add(f"results/extension/{name}")
     for path in sorted((ROOT/"results/icml").glob("*")):
-        if path.suffix in (".csv", ".gz", ".json", ".pdf"):
+        if not path.name.startswith("wuppertal_") and path.suffix in (".csv", ".gz", ".json", ".pdf"):
             add(path.relative_to(ROOT))
     fits = sorted((ROOT/"runs/icml/learned").glob("*/best.pt"))
     if len(fits) != 10:

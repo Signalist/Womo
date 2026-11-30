@@ -50,3 +50,8 @@ icml_within_task_reading_gap,VERIFIED,configs/icml/pendulum_observers.md,pendulu
 icml_within_task_measured_cost_order,INCONCLUSIVE,configs/icml/pendulum_observers.md,pendulum209000,results/icml/pendulum_observers.csv.gz,results/icml/pendulum_observer_effects.csv
 icml_within_task_reading_layout_interaction,INCONCLUSIVE,configs/icml/pendulum_observers.md,pendulum209000,results/icml/pendulum_observers.csv.gz,results/icml/pendulum_observer_effects.csv
 icml_within_task_reproduction,VERIFIED,src/pendulum_observers.py,independent_source_export,results/icml/pendulum_observer_replay.json,results/icml/pendulum_observer_clean.json
+实测尾流的绝对读数收益排序与稀疏更新后速度误差排序相反,VERIFIED,a6edf5f; configs/icml/cylinder_wake.md,wake-v201-20re,results/icml/wake_windows.csv.gz,results/icml/wake_contrasts.csv
+按各工况自身误差归一后读数收益差异方向未分出,VERIFIED,post-hoc scale sensitivity,wake-v201-relative,results/icml/wake_conditions.csv,results/icml/wake_relative_sensitivity.csv
+浮力热对流20条轨迹上一致的双重模型排序,VERIFIED,09a6512; configs/icml/buoyancy.md,well-rb-4ra,results/icml/buoyancy_trajectories.csv,results/icml/buoyancy_contrasts.csv
+相同动作序列分布下公开GPPO执行代价较低而匹配流场收益差异未解,VERIFIED,3b9d910; configs/icml/kolmogorov.md,hydrogym-re40-pair16,results/icml/hydro_actions.csv.gz,results/icml/hydro_contrasts.csv
+GPPO优势来自对当前流场的更大依赖,HYPOTHESIS,3b9d910; configs/icml/kolmogorov.md,hydrogym-re40-pair16,results/icml/hydro_actions.csv.gz,results/icml/hydro_contrasts.csv

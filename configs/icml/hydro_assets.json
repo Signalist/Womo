@@ -1,0 +1,176 @@
+[
+  {
+    "local": "LICENSE",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/LICENSE",
+    "sha256": "05eb4ebda9ab3aabcd89ab823111191dd3021429676e9ae8db6dda472d8c11da",
+    "size": 1071
+  },
+  {
+    "local": "examples/jax/kolmogorov_gppo/evaluate.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/examples/jax/kolmogorov_gppo/evaluate.py",
+    "sha256": "9d158e7d760b90a13fbf87ddeb9a6542697a80232c25a4f7fea9876a54b74785",
+    "size": 19032
+  },
+  {
+    "local": "examples/jax/kolmogorov_gppo/ppo.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/examples/jax/kolmogorov_gppo/ppo.py",
+    "sha256": "fc82ab18e2692ab1e2c70c951a2bee575755c76a29779e517e2ce22593581d68",
+    "size": 12767
+  },
+  {
+    "local": "examples/jax/kolmogorov_gppo/requirements.txt",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/examples/jax/kolmogorov_gppo/requirements.txt",
+    "sha256": "a71067271d5fcab8df71e60e947d15b60703b99361b01302e2d68791be5aac7f",
+    "size": 348
+  },
+  {
+    "local": "examples/jax/released_policies/run_policy.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/examples/jax/released_policies/run_policy.py",
+    "sha256": "2a443d04ac247402c860d1b4e3ac42b03d3a7614301a9f3c9f640c856d62fb44",
+    "size": 7764
+  },
+  {
+    "local": "hydrogym/__init__.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/__init__.py",
+    "sha256": "d87ed4404731678a04bf510b04df4424d40fa88fa974847c49068b3946b0740b",
+    "size": 1183
+  },
+  {
+    "local": "hydrogym/core.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/core.py",
+    "sha256": "6430c5d03d5c62ff8a73c5902351209c7198c8278bf7a2ceeea2ea80432ccc16",
+    "size": 31374
+  },
+  {
+    "local": "hydrogym/core_external.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/core_external.py",
+    "sha256": "fcae64dcdd2b262b9cdfc4a67853b01b95d954365df0f371c079f9e4559e0775",
+    "size": 9130
+  },
+  {
+    "local": "hydrogym/data_manager.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/data_manager.py",
+    "sha256": "6db42c2f864679e255a2be4f8cf5fd0936ca6232e025ca5291e870ef424078c6",
+    "size": 43683
+  },
+  {
+    "local": "hydrogym/hf_env_mixin.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/hf_env_mixin.py",
+    "sha256": "e79f5d5686a820f165cc5e84855aaa5400f4d3d8a2f7d3b5713961754680db15",
+    "size": 7478
+  },
+  {
+    "local": "hydrogym/jax/__init__.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "local": "hydrogym/jax/env_core.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/env_core.py",
+    "sha256": "48c1923fa5a3b0ec602d17935e7291b81e7dda72fda41f3938b7b92de5de3528",
+    "size": 41076
+  },
+  {
+    "local": "hydrogym/jax/envs/__init__.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/envs/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "local": "hydrogym/jax/envs/channel.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/envs/channel.py",
+    "sha256": "13f880458eb15edd6b3699b798db81b2afc4579e22c8724abb91f84e748aab6f",
+    "size": 51584
+  },
+  {
+    "local": "hydrogym/jax/envs/kolmogorov.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/envs/kolmogorov.py",
+    "sha256": "b650f7f71f8ecf457b50ba7896ab5afb13d02dc0cb7e3b291e2084799ec07d43",
+    "size": 42031
+  },
+  {
+    "local": "hydrogym/jax/equation.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/equation.py",
+    "sha256": "476800588505aa91f0327bb3f8fce731428bff6d22fe5a1f526ad10b3b1ccc5a",
+    "size": 3263
+  },
+  {
+    "local": "hydrogym/jax/solvers/base.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/solvers/base.py",
+    "sha256": "c9a36afe7f8bbe7d760b3ca1bd615c290435093befa6094442400f6f6be47146",
+    "size": 14898
+  },
+  {
+    "local": "hydrogym/jax/utils/io.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/utils/io.py",
+    "sha256": "cc4987054e20a8fbcfc58ce880953e69d3d44b11338d54e3bbbe4b04cbb8b8dc",
+    "size": 1926
+  },
+  {
+    "local": "hydrogym/jax/utils/power.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/utils/power.py",
+    "sha256": "b89c16bcb7323edf67969c8daa7e830262104d2a2b1c4e9911bae00aaaf0889d",
+    "size": 1848
+  },
+  {
+    "local": "hydrogym/jax/utils/utils.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/jax/utils/utils.py",
+    "sha256": "95e1b011591d022c0966010b000d8c99e385cab4c5177d324a1a8512ae122c07",
+    "size": 7107
+  },
+  {
+    "local": "hydrogym/lfs.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/lfs.py",
+    "sha256": "81c5cf15753486ee684875eaa7ed7a316aadcfa056e5107f0b47d71588ba2794",
+    "size": 1341
+  },
+  {
+    "local": "hydrogym/power.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/power.py",
+    "sha256": "3e14e681afaa5cf4817c35846fdf60765ceefb33905e4355fc141490df114ed9",
+    "size": 10218
+  },
+  {
+    "local": "hydrogym/registration.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/hydrogym/registration.py",
+    "sha256": "f535ae4d9a939748fc2ad03ebb6958d1a2549fbf16e53d6d742e61356be1fb3b",
+    "size": 9566
+  },
+  {
+    "local": "policies/MANIFEST.yaml",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/policies/MANIFEST.yaml",
+    "sha256": "ed067020652c638c021b02fcb791ddd85726c5bdba04f9c717ab430bd30d08e5",
+    "size": 19736
+  },
+  {
+    "local": "policies/kolmogorov_re40/gppo/seed30/params.msgpack",
+    "url": "https://media.githubusercontent.com/media/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/policies/kolmogorov_re40/gppo/seed30/params.msgpack",
+    "sha256": "6f229f2051f9f1d0c83371ef525ab4f6f49a04a514b95f5b6ad285b67f439d9d",
+    "size": 665029
+  },
+  {
+    "local": "policies/kolmogorov_re40/gppo/seed30/policy.npz",
+    "url": "https://media.githubusercontent.com/media/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/policies/kolmogorov_re40/gppo/seed30/policy.npz",
+    "sha256": "35eac76a953d35af22771536a7cc12915df7cde9c2df6bc5d19d7714703d6eab",
+    "size": 670792
+  },
+  {
+    "local": "policies/kolmogorov_re40/ppo/seed30/params.msgpack",
+    "url": "https://media.githubusercontent.com/media/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/policies/kolmogorov_re40/ppo/seed30/params.msgpack",
+    "sha256": "7ead21b8e27915bcb7eeb88ca8126a13d0c063cdd06dda2019db43cbbdebaeea",
+    "size": 665029
+  },
+  {
+    "local": "policies/kolmogorov_re40/ppo/seed30/policy.npz",
+    "url": "https://media.githubusercontent.com/media/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/policies/kolmogorov_re40/ppo/seed30/policy.npz",
+    "sha256": "be1864162c0a85eae2994ed6d75b3c90159d9a3dc59670dc7ff49cd79f04b44e",
+    "size": 670792
+  },
+  {
+    "local": "policies/load_policy.py",
+    "url": "https://raw.githubusercontent.com/dynamicslab/hydrogym/0c063d9d98a40af0fe410ce6115dc2327dd7851c/policies/load_policy.py",
+    "sha256": "af340546ab9718899f507495bd0a1d4d1fcf97d78c526c66f917e28f99be4c06",
+    "size": 22042
+  }
+]

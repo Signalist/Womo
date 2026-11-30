@@ -1,0 +1,31 @@
+\section{Forecasting with sparse velocity updates}
+Let $B$ be the loss of the original forecast, $S$ that of restarting from the model's own intermediate predictions, and $O$ that of the same restart with the available readings inserted. The reading benefit is $S-O$. The net improvement from restarting with data is $(B-S)+(S-O)$. For models 1 and 2, the difference in reading benefit is $(S_1-S_2)-(O_1-O_2)$. The self-reference can thus determine the ordering. The unresolved empirical question is how often this matters for existing models and what decision it changes.
+
+\paragraph{Cylinder wake measurements.}
+RealPDEBench provides measured planar velocities behind a stationary cylinder and released DeepONet checkpoints trained in simulation and fine-tuned on real data \citep{realpde}. We use the unit-corrected v2.0.1 arrays. At each of the 20 official unseen Reynolds numbers (10 in range and 10 out of range), we take the first, middle and last disjoint 40-frame test windows. Native fields are $64\times128$ with 5\,ms between stored frames. Both models see the first 20 full velocity fields. Each predicts 20 frames directly. At frame 29 we restart with ten prefix frames and ten predicted frames. For $O$ we replace both velocity components at one of every 16 grid points in each predicted frame. All other inputs, including the model's estimate of pressure, are unchanged between $S$ and $O$. We score frames 30--39 only on the other 15/16 of the grid. RMSE pools the three windows within a condition, then weights the 20 conditions equally.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Forecast errors and reading benefits for released models. Wake entries are $10^3$ times native velocity RMSE. Convection entries are $10^3$ times trajectory-relative velocity error. Each block has its own units.}
+\label{tab:flows}
+\begin{tabular}{lrrrr}
+\toprule
+Model & $B$ & $S$ & $O$ & $S-O$\\
+\midrule
+Wake, simulation fit &55.12&59.03&57.35&1.683\\
+Wake, fine-tuned &21.99&23.40&22.88&0.525\\
+Wake, persistence &36.94&36.94&36.94&0\\
+\midrule
+Convection, FNO &1013.71&1013.71&1012.91&0.798\\
+Convection, U-Net &310.70&310.70&299.86&10.847\\
+Convection, persistence &784.84&784.84&784.84&0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The fine-tuned predictor has lower measured-update error in all 20 conditions, yet the simulation-trained predictor has 3.2 times its mean reading benefit (Table~\ref{tab:flows}). Fine-tuned minus simulation-trained RMSE is $-0.03313$ [$-0.03904,-0.02716$] blind and $-0.03447$ [$-0.03924,-0.02973$] with the measured update. The reading-benefit difference is $-0.00116$ [$-0.00174,-0.00062$]. Only four conditions favor the fine-tuned model on that criterion. For both checkpoints, the restart penalty exceeds the benefit from inserting readings. A user minimizing mean error with these options would retain the fine-tuned model and its original forecast. As a post-hoc scale check we divide each reading benefit by that model's self-reference RMSE before averaging conditions. The simulation-trained model gains 3.35\% and the fine-tuned model gains 2.59\%. Their fine-tuned-minus-simulation difference, $-0.76$ percentage points [$-1.73,0.15$], is unresolved (pointwise interval). The evident separation concerns absolute velocity errors. The primary interval family uses 60,000 paired bootstrap draws of complete conditions, stratified by test group with tails $0.025/3$.
+
+The released dynamic mode decomposition (DMD) gives mean $B,S,O$ of 0.0627, 105.18 and 0.0652. Its self-refit inverts the full set of snapshot singular values before selecting ten modes. The median condition number rises from $4.2\times10^2$ to $3.6\times10^7$ on self-generated histories. The resulting numerical sensitivity limits interpretation of its exceptionally large apparent reading benefit. A full Arrow shard verified against its publisher hash reproduced the sampled velocities and times. For 180 blind window-model comparisons, reproducing the publisher's additional input/output scaling round trip changed native RMSE by at most $9.7\times10^{-6}$.
+
+\paragraph{Rayleigh--Bénard convection.}
+The Well provides simulated buoyancy-driven flow and trained four-frame FNO and U-Net Classic predictors \citep{thewell}. We take frames 80--91 for all five test trajectories at each of four fixed Rayleigh numbers ($10^6,10^7,10^8,10^{10}$, Prandtl number 1). Each model sees four complete native $512\times128$ fields of buoyancy, pressure and two velocity components and predicts eight further frames autoregressively. We replace velocity on a 1/16 lattice in the first four predictions, preserve the model's other fields, and score the subsequent four frames on the remaining sites. Here the one-step autoregressive architecture gives $S=B$ exactly. U-Net has lower error and larger reading benefit on all 20 trajectories. FNO minus U-Net relative $L^2$ is $+0.7030$ [$0.6853,0.7187$] blind, $+0.7131$ [$0.6951,0.7288$] after the update, and $-0.01005$ [$-0.01080,-0.00924$] for the reading benefit. We resample complete trajectories within the four fixed strata, with the same three-endpoint adjustment. These short windows and individual released checkpoints support conditional comparisons. Neither benchmark tests a learned data-assimilation operator. Both provide full initial context before thinning later measurements.

@@ -1,9 +1,21 @@
-Separating Sensor Readings, Observer Updates, and Action Flexibility in Predictive Control
+Can Measurement Benefit Rank Flow Predictors and Controllers?
 
-Open this directory in a Linux shell with Python 3.12. The recorded Python package versions are in configs/requirements.txt. Standard CPU builds of PyTorch are sufficient. External data extraction also uses the 7z command. All paths below are relative to this directory. No online service is required for the primary matched controls.
+From the extracted directory verify the files with sha256sum -c SHA256SUMS. The recorded core packages are in configs/requirements.txt. Python 3.12 with ordinary CPU PyTorch, numpy, pandas, scipy, scikit-learn and matplotlib suffices for the offline tables and figures.
+
+bash configs/icml/reproduce.sh flow-stats
+  Recompute every public flow comparison, the paired bootstrap intervals and the primary ranking figure from supplied scores, without network access.
 
 bash configs/icml/reproduce.sh quick
-  Recompute paired intervals, the model contrast and figure from the episode rows. Verify the discrete action optimizer by flat enumeration and replay the executed costs and energy for every recorded trajectory. Refit and rescore the Wuppertal models from their small derived event tables. The bootstrap uses 60,000 resamples for the simulated cohorts. The same command recomputes the zero-innovation decomposition, signed endpoint gains, Gymnasium reward contrasts, the per-episode distribution, and the leave-one-development-cell-out fits. All replayed words and costs are independently checked.
+  Also recompute the matched physical-observer and neural-controller summaries, action checks and prior digital experiments from the included records.
+
+bash configs/icml/reproduce.sh wake
+  Fetch the hashed cylinder velocity windows (150 MiB total), preprocessing and two checkpoints. Re-evaluate all interventions. The final audit also downloads one complete 375 MiB Arrow shard for comparison. Additional dependencies are requests, pyarrow, torch, tqdm and matplotlib. See configs/icml/cylinder_wake.md. Data and weights are obtained from the publisher subject to its terms.
+
+bash configs/icml/reproduce.sh convection
+  Download four short native test slices and the released FNO and U-Net weights. Recompute all hidden-velocity errors and check the original formatter and scaling in a separate rollout. Requires h5py, pyyaml, einops, safetensors and torch in the base Python. Installs isolated neuraloperator dependencies under cache/icml. Data and checkpoints are retrieved from the publisher; see configs/icml/buoyancy_assets.json.
+
+bash configs/icml/reproduce.sh hydro
+  Fetch the pinned HydroGym source and both public weight formats and install the CPU environment in cache/icml. Execute the canonical 100-action tests and the 32 perturbed starts for both policies. Replay all scored native steps and independently check the action map. The raw per-step records include actions, costs, dissipation and penalty. See configs/icml/kolmogorov.md.
 
 bash configs/icml/reproduce.sh simulate
   Repeat all four numerical plant evaluations and the neural evaluations using the supplied fits. This writes locally to results/icml. Use a fresh extraction if preserving the original timing fields matters. A 100 ms deadline is enforced on the local clock, so a slower machine can legitimately produce different actions on timeout. All four blocks and the shadow solver are retained.
@@ -29,12 +41,4 @@ bash configs/icml/reproduce.sh drive
 bash configs/icml/reproduce.sh train
   Generate neural training data, then fit ten models in a new local cache/fit-* directory. The packaged fits are preserved. The raw epoch losses and selected weights for the original runs are under runs/icml/learned. To score a refit, use it in place of the corresponding supplied fit in a fresh extracted copy.
 
-bash configs/icml/reproduce.sh external
-  Download approximately 806 MB from the University of Wuppertal public HPPC release, verify the archive identities, unpack about 10.7 GB locally and repeat extraction and device-balanced analysis. Source: Alexander Popp, Utz Spaeth and Benedikt Schmuelling (2024), Samsung INR21700-50E Capacity and HPPC tests, version 1.0, https://doi.org/10.5281/zenodo.10891871 . The original data and derived measurement tables are subject to CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). The supplementary event tables select and align timestamped values, with voltage change, errors and fitted values added by the evaluation. Original full instrument files are accessed from the publisher. The development set is Batch1, the evaluation set is the separately released combined Batch19Batch50 archive.
-
-bash configs/icml/reproduce.sh nasa
-  Fetch the NASA Randomized Battery Usage archive (about 1.07 GB), verify the SHA-256 identity, and repeat the measured voltage example including the fixed-clock sensitivity. Device summaries and source manifests are in results/extension. The release is linked by NASA's Prognostics Center of Excellence dataset repository, https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/ . Source researchers and dataset provenance are provided in the paper.
-
-results/icml/matched_{fd,spectral}.csv.gz contain fitted-physics rows. neural_{fd,spectral}.csv.gz add the training seed. ID, layout and policy identify each paired execution within a plant and cohort. J, terminal, energy and the four executed amplitudes are scored on the digital plant. Proposed suffixes and deadline fallback counts permit auditing deviations from commitment. Fresh paired signed-response predictions in results/icml/innovation_response.csv.gz are available for each physical and neural observer, episode, layout and applicable fit. The reconstructed mean absolute calibration errors for all eight development-cell omissions are in wuppertal_refits.csv.
-
-The archive includes only the files needed for these evaluations. Manifest hashes are in SHA256SUMS. From the extracted root use sha256sum -c SHA256SUMS to verify the distributed files before recomputing them.
+To compare an independently re-downloaded and scored set of forecasts, run python src/flow_verify.py /path/to/fresh/project from the distributed directory. The reference reproduction summary is results/icml/flow_reproduction.json.

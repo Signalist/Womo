@@ -70,5 +70,17 @@
     "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/resolve/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/cylinder/out_dist_test_params_real.json",
     "size": 304,
     "sha256": "070551d4a973b3eef897cdbeacbbebf3ba68fb01a8a6f8c139653b9b907e3a68"
+  },
+  {
+    "local": "upstream/realpdebench/data/data_normalizer.py",
+    "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/RealPDEBench/469217ee515097e9519ece925075b325d605724e/realpdebench/data/data_normalizer.py",
+    "size": 6188,
+    "sha256": "c454c78ce3a1644f9ec3bff5bdb19041f533f9141d94654b891e4641ab35ba8a"
+  },
+  {
+    "local": "upstream/realpdebench/eval.py",
+    "url": "https://raw.githubusercontent.com/AI4Science-WestlakeU/RealPDEBench/469217ee515097e9519ece925075b325d605724e/realpdebench/eval.py",
+    "size": 14978,
+    "sha256": "d4768fd7069d3080e2fbecb2fc16c871a84d6f458a37ab9ed561f7ff261a4a92"
   }
 ]

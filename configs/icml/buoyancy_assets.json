@@ -65,6 +65,36 @@
       "local": "UNetClassic/model.safetensors",
       "size": 69915304,
       "sha256": "923f5db2904680880b87d01c2feeef58eb803f08628441bf8ac8ce1745ca379c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/data/normalization.py",
+      "local": "upstream/the_well/data/normalization.py",
+      "size": 12378,
+      "sha256": "178e07485a38f98ccfe3de723e92bf5ca1ce900bdfae748cbe7fb3b6c84296d7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/data/datasets.py",
+      "local": "upstream/the_well/data/datasets.py",
+      "size": 47131,
+      "sha256": "03ca89cc8b7e3695a85952fb1452bd0016395d2e80a663ba82f21b66205bf238"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/data/utils.py",
+      "local": "upstream/the_well/data/utils.py",
+      "size": 4325,
+      "sha256": "17ecf745fd529d011521da44bee9d315cce3cc17a446005ad1b8c0b71d8f5c74"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/utils/export.py",
+      "local": "upstream/the_well/utils/export.py",
+      "size": 10436,
+      "sha256": "ba07ec0139efe7e96aaaf135830a4278c43e28f107d32fc17c2f0499d5a5be3a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PolymathicAI/the_well/aac88c0b5eb9cbe4b7b2797eaaa550a43706fb44/the_well/benchmark/trainer/training.py",
+      "local": "upstream/the_well/benchmark/trainer/training.py",
+      "size": 27378,
+      "sha256": "4c6e45477644dd67ba2f602b17f0f96ef1625b9f4e1d42cf09174b051b97874b"
     }
   ],
   "data": [

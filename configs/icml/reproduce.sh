@@ -11,6 +11,7 @@ use_gymnasium() {
 }
 case "${1:-quick}" in
   quick)
+    bash configs/icml/reproduce.sh flow-stats
     python src/matched_stats.py physical
     python src/matched_stats.py neural
     python src/matched_transfer.py
@@ -18,8 +19,7 @@ case "${1:-quick}" in
     python src/matched_audit.py
     python src/matched_aperiodic.py stats
     python src/aperiodic_replay.py
-    python src/wuppertal_score.py
-    python src/revision_stats.py
+    python src/revision_stats.py --fluid-suite
     python src/pendulum_control.py stats
     python src/pendulum_observers.py stats
     python src/revision_figures.py
@@ -28,7 +28,7 @@ case "${1:-quick}" in
   innovation)
     for cohort in original fresh; do python src/innovation_control.py "$cohort" --workers 4; done
     python src/innovation_response.py
-    python src/revision_stats.py
+    python src/revision_stats.py --fluid-suite
     ;;
   pendulum)
     use_gymnasium
@@ -80,20 +80,37 @@ case "${1:-quick}" in
     python "$OBS_ROOT/src/matched_learning.py" train --workers 4
     echo "$run_dir/runs/icml/learned"
     ;;
-  external)
-    python src/wuppertal_fetch.py
-    7z x -y -odata/wuppertal/dev data/wuppertal/Batch1.7z '*.csv' -r
-    7z x -y -odata/wuppertal/test data/wuppertal/Batch19Batch50.7z '*.csv' -r
-    python src/wuppertal_events.py dev
-    python src/wuppertal_events.py test
-    python src/wuppertal_audit.py
-    python src/wuppertal_score.py
+  flow-stats)
+    python src/wake_stats.py
+    python src/buoyancy_stats.py
+    python src/hydro_stats.py
+    python src/flow_figure.py
     ;;
-  nasa)
-    python src/battery_fetch.py
-    for split in dev room hot signed; do python src/battery_events.py "$split"; done
-    for split in dev room hot; do python src/battery_eval.py "$split"; done
-    python src/battery_clock.py
+  wake)
+    python src/wake_fetch.py
+    python src/wake_eval.py
+    python src/wake_stats.py
+    python src/wake_audit.py
     ;;
-  *) echo 'Choose quick, simulate, innovation, pendulum, observers, train-observers, train-pendulum, drive, train, external or nasa.' >&2; exit 2 ;;
+  convection)
+    python src/buoyancy_fetch.py
+    if [[ ! -x cache/icml/well-env/bin/python ]]; then
+      python -m venv --system-site-packages cache/icml/well-env
+    fi
+    cache/icml/well-env/bin/python -m pip install -r configs/icml/convection-requirements.txt
+    cache/icml/well-env/bin/python src/buoyancy_eval.py --workers 3 --threads 2
+    cache/icml/well-env/bin/python src/buoyancy_audit.py
+    python src/buoyancy_stats.py
+    ;;
+  hydro)
+    python src/hydro_fetch.py
+    if [[ ! -x cache/icml/hydro-env/bin/python ]]; then
+      python -m venv cache/icml/hydro-env
+    fi
+    cache/icml/hydro-env/bin/python -m pip install -r configs/icml/hydro-requirements.txt
+    cache/icml/hydro-env/bin/python src/hydro_eval.py
+    cache/icml/hydro-env/bin/python src/hydro_audit.py
+    python src/hydro_stats.py
+    ;;
+  *) echo 'Choose quick, simulate, innovation, pendulum, observers, train-observers, train-pendulum, drive, train, flow-stats, wake, convection or hydro.' >&2; exit 2 ;;
 esac

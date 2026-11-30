@@ -1,0 +1,10 @@
+{
+  "full_shard_re": 9656,
+  "full_shard_bytes": 392398648,
+  "sha256": "7aad4d6169d853b4781b4af85811ba2a9227ab0d8e5a5f8ca85c0dd59b8f7a28",
+  "blind_scores": 180,
+  "max_abs_rmse_recompute": 1.4878978327192982e-09,
+  "author_scaling_max_abs_rmse": 9.636665354167961e-06,
+  "dmd_median_prefix_condition": 416.8200378417969,
+  "dmd_median_self_condition": 36293050.0
+}
