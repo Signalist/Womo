@@ -1,0 +1,26 @@
+{
+  "womo-trans": {
+    "continuation/src/rb_galerkin.py": "19ca6b14361545605250f801ce816994fd6cd4552781fe0d9934e12403c9311b",
+    "continuation/src/resident.py": "5fddb2a4778b37b97ecbad30813f2787fb4f8181fc775ad8074757332a7ef2e0",
+    "continuation/src/native_rb.py": "7cd4eb676fb84d6dfce377a8a5fd1bfcdde1272d31c867b0b4d5c94f4d501d24",
+    "continuation/src/native_frontier.py": "a4e4650686e2d9a1836dc832fe6543b5ebd90b8d7c8640f3e5f7e82d988b88f4",
+    "continuation/src/high_cases.py": "5f02ee70647faf607e7f27212e205cf77622a10e40f67de98141c13941a82edf",
+    "continuation/src/high_confirm.py": "f5c7c3e1440565ab1d27536943d27bd60bffbf3f1e2c04837e83a495d08cd088",
+    "continuation/src/rb_fields.py": "9a0764a5ce0a1c78c6fe7e25daf5a8d02b3af722c2a1093496597d40c3b44dc4",
+    "continuation/results/raw_manifest.csv": "147a9c0737ac1f4152d76a4236eec286534210cd086f328173b11b1bcadfcc9a",
+    "continuation/runs/high_confirm/ref_0.npz": "ca4eae8766d4004bea1011f150dbb318f5fa9d77f5105d361dab113f068fdda5",
+    "continuation/runs/high_confirm/audit_0.npz": "9928e8b614d81d4f2049899e97332e0b53bd8a1062f5f2616c77fce73905f012",
+    "continuation/runs/high_confirm/ref_1.npz": "8b7d91782b620560794347a131b3fdf42d51408a389fdfa059e73e54b1ac173e",
+    "continuation/runs/high_confirm/audit_1.npz": "a2e16a794ef0e809c1125213b37097012cc1c0c27e3bd0b24b6e77d04f576e56",
+    "continuation/runs/high_confirm/ref_2.npz": "df6d29b24df810766301f1173709fa802491b163eff6080755540f3ed9de5461",
+    "continuation/runs/high_confirm/audit_2.npz": "f77ab9c29337039217f9eaf02f2ead081de155744fdfcf77e2cf190138130f41",
+    "continuation/runs/high_confirm/dedalus_0_17.npz": "2819347a9d50d90253bd0fc449f4f2d5b94877bd665ce9859f203c30f277fee6",
+    "continuation/runs/high_confirm/dedalus_1_17.npz": "b6d16e93291b915b7e048693cf6eb3fcef77a40d3f13f02b82549e6ce6d1d0a0",
+    "continuation/runs/high_confirm/dedalus_2_17.npz": "b214108eb123371a5bf2df7c659fdf92a6eaef4c2e48c5c6fcdc52b986ce8ca8"
+  },
+  "womo-obser": {
+    "src/wake_fetch.py": "9fcade0254ec3c736bf9857f0e02de0c7076298aee5bb425de05007e223c6159",
+    "configs/icml/wake_windows.json": "b89728b0a91d9947cbc79a62dccc6cb1cc057904f7a110e01e073ad5a000b9dc",
+    "configs/real_index.json": "6e48c0e41ae039c5d1ddff5df663580c4eab3866e14e8c88e8ff04da5c874b5f"
+  }
+}

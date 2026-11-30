@@ -1,0 +1,299 @@
+[
+  {
+    "id": "1781_0.6.h5",
+    "re": 1781,
+    "frequency": 0.6,
+    "file": "controlled_cylinder/hf_dataset/real/data-00000-of-00051.arrow",
+    "lfs": "32231768f178842763e292a6ab73996f6762c0800bc510acd9a61668ca530ad8",
+    "file_bytes": 523306536,
+    "v_offset": 392235600,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 418450000,
+        "bytes": 26214400,
+        "sha256": "30ce5711aca58481e3a96552a7a3de0adf25903491cb9ce5954613abc11a5f7f",
+        "local": "1781_0.6.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 483986000,
+        "bytes": 26214400,
+        "sha256": "8c491dfb561540cdd7ef7f9c98e1ce99c3dc80e24d83b2212af4c088d130e9f4",
+        "local": "1781_0.6.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "1781_1.0.h5",
+    "re": 1781,
+    "frequency": 1.0,
+    "file": "controlled_cylinder/hf_dataset/real/data-00002-of-00051.arrow",
+    "lfs": "e3b42c749f2d1dc67eb4e7510d5ab670078adfd2ae10e8b120ee6ea8e6a01658",
+    "file_bytes": 523306080,
+    "v_offset": 392235600,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 418450000,
+        "bytes": 26214400,
+        "sha256": "cbf67919676bb18c9a9ce41f6e3dc4955b5e07fa2562bdb1105ef81ccad354e6",
+        "local": "1781_1.0.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 483986000,
+        "bytes": 26214400,
+        "sha256": "2908f144475987548308cffd48dcb04a17eea0c23aa7b5d54186292e3f48a55b",
+        "local": "1781_1.0.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "1781_1.3.h5",
+    "re": 1781,
+    "frequency": 1.3,
+    "file": "controlled_cylinder/hf_dataset/real/data-00004-of-00051.arrow",
+    "lfs": "04f40eb2b91af4f44fea9ae684ee38c35fc8126091e76c703678359810bca4d6",
+    "file_bytes": 523306080,
+    "v_offset": 261491280,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 287705680,
+        "bytes": 26214400,
+        "sha256": "0196c4ddf110a9a446ebd3df7ba25b949b4dd7a75ea57352a39d93c91884a7ee",
+        "local": "1781_1.3.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 353241680,
+        "bytes": 26214400,
+        "sha256": "1a0c3f269206fd40243d6468e4bc6587944081b01ec8aebccd54f2cbc1683cbd",
+        "local": "1781_1.3.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "8062_0.7.h5",
+    "re": 8062,
+    "frequency": 0.7,
+    "file": "controlled_cylinder/hf_dataset/real/data-00034-of-00051.arrow",
+    "lfs": "ca0e308da5e4bbe7de5da0ae2004fbf0efe80d4bdcdb7df924ab64bebeefe24c",
+    "file_bytes": 523306080,
+    "v_offset": 392235600,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 418450000,
+        "bytes": 26214400,
+        "sha256": "96b2ccc03a0e84f4a5fb862653c0d5d40c3a42259ea19382612022dbdf87a418",
+        "local": "8062_0.7.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 483986000,
+        "bytes": 26214400,
+        "sha256": "3e7cbb967882e8036a3966cb3225955787c082132af15f030eaa50f96e9cdaa8",
+        "local": "8062_0.7.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "8062_1.0.h5",
+    "re": 8062,
+    "frequency": 1.0,
+    "file": "controlled_cylinder/hf_dataset/real/data-00036-of-00051.arrow",
+    "lfs": "b4f774a9b229a430fd1346a1e66101edd6559534fec81f22126dfb7a63937b16",
+    "file_bytes": 523306080,
+    "v_offset": 261491280,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 287705680,
+        "bytes": 26214400,
+        "sha256": "044c0bd06e8fefb5316a30bc6cbeb4dafcc7a421a9b5b6d668f250164e7999a9",
+        "local": "8062_1.0.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 353241680,
+        "bytes": 26214400,
+        "sha256": "832252109d413fd2e2f8b6121426b77454443da7665399013a87f64ef5481a4c",
+        "local": "8062_1.0.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "8062_1.1.h5",
+    "re": 8062,
+    "frequency": 1.1,
+    "file": "controlled_cylinder/hf_dataset/real/data-00036-of-00051.arrow",
+    "lfs": "b4f774a9b229a430fd1346a1e66101edd6559534fec81f22126dfb7a63937b16",
+    "file_bytes": 523306080,
+    "v_offset": 392235600,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 418450000,
+        "bytes": 26214400,
+        "sha256": "991268f7755de86bd1f4e3d58e36ac866b4484272c753b75ea235f8691ae0e07",
+        "local": "8062_1.1.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 483986000,
+        "bytes": 26214400,
+        "sha256": "cd38aeabea3adf847c58fd2eadf574e6741e7a7370018faba98ee4744943efa1",
+        "local": "8062_1.1.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "9843_0.5.h5",
+    "re": 9843,
+    "frequency": 0.5,
+    "file": "controlled_cylinder/hf_dataset/real/data-00043-of-00051.arrow",
+    "lfs": "decb1fbe8f725d904d7fe835c72f8c7f74b04da54495b55a85df81260137a7c4",
+    "file_bytes": 523306080,
+    "v_offset": 392235600,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 418450000,
+        "bytes": 26214400,
+        "sha256": "b16be18c973f0a62ea4d06f05b046a50df3fde30cb137678e8c6a26d2907d436",
+        "local": "9843_0.5.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 483986000,
+        "bytes": 26214400,
+        "sha256": "7629a34e093a678c0a93dbd8867d14d1832dfd3dc04d7a09a3dddeb68eda9ec1",
+        "local": "9843_0.5.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "9843_1.1.h5",
+    "re": 9843,
+    "frequency": 1.1,
+    "file": "controlled_cylinder/hf_dataset/real/data-00048-of-00051.arrow",
+    "lfs": "6b08636410180a06d06299143afbd100e0b8c6b0ff542b99164d468ee1320c0c",
+    "file_bytes": 261654352,
+    "v_offset": 130746912,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 156961312,
+        "bytes": 26214400,
+        "sha256": "6445d93bc6e4e7fd8fb1d3a900f5e1f9033d2e3ba12ce8e86b233edfd3e40511",
+        "local": "9843_1.1.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 222497312,
+        "bytes": 26214400,
+        "sha256": "9aba2185ff230bbdc0372e1efb8b37344312e7abcf88345e433d53320506d96b",
+        "local": "9843_1.1.h5_2800.f32"
+      }
+    ]
+  },
+  {
+    "id": "9843_1.2.h5",
+    "re": 9843,
+    "frequency": 1.2,
+    "file": "controlled_cylinder/hf_dataset/real/data-00049-of-00051.arrow",
+    "lfs": "2c5c18bfc1f2caf95a989c07d13b61a5d0e4aa6c11bf794cdf63ffe9567fa0e4",
+    "file_bytes": 261654336,
+    "v_offset": 130746896,
+    "shape": [
+      3990,
+      64,
+      128
+    ],
+    "dt": 0.004999999999999893,
+    "t0": 0.05,
+    "time_sha256": "3263ba713fc4d0b03a89546d420fdaae0c6c16186bef4388704057f9093d50fd",
+    "segments": [
+      {
+        "start": 800,
+        "offset": 156961296,
+        "bytes": 26214400,
+        "sha256": "204d8344fd50e8e46ea323ea33e2c7bd2c2c435a06a9f2690b4224d4320c27b9",
+        "local": "9843_1.2.h5_800.f32"
+      },
+      {
+        "start": 2800,
+        "offset": 222497296,
+        "bytes": 26214400,
+        "sha256": "3fead6fe03efa6760324bdb9dff7c815e366b54b4fab5e360710900e2aed692f",
+        "local": "9843_1.2.h5_2800.f32"
+      }
+    ]
+  }
+]

@@ -14,8 +14,8 @@ def accepted(value,name,threshold):
     return bool(value<=threshold if name=='fiber' else value>=threshold)
 
 
-def run():
-    destination=HERE/'audit.json'
+def run(destination):
+    destination.parent.mkdir(parents=True,exist_ok=True)
     rows=json.loads(destination.read_text()) if destination.exists() else {}
     pilot=json.loads((HERE/'pilot.json').read_text())
     for name in NAMES:
@@ -38,4 +38,9 @@ def run():
         print(name,len(data),flush=True)
 
 
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import argparse
+    from pathlib import Path
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--output',type=Path,default=HERE/'audit.json')
+    run(parser.parse_args().output)

@@ -1,0 +1,14 @@
+{
+  "host": "cefo--54a7936e8186-od5wwoxtsj",
+  "client_pid": 214551,
+  "worker_pid": 214553,
+  "worker_startup": 3.636932250112295,
+  "client_load": 3.8949974849820137,
+  "link": {
+    "rtt_ms": 0.020872801542282104,
+    "bytes_per_s": 4251630969.588786,
+    "seconds": 0.0022145360708236694,
+    "sent": 243,
+    "received": 2949255
+  }
+}

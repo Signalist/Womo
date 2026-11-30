@@ -48,7 +48,7 @@ def mechanics(ny,maps):
 def lift(rho):return rho.reshape(4,8).repeat(2,0).repeat(2,1).ravel()
 
 
-def candidates(m):
+def candidates(m,loaded_only=False):
     small=m.reshape(4,4,2,8,2).mean(axis=(2,4)).reshape(4,-1)
     c=mechanics(4,small)
     p=MajorPolicy('galerkin',1)
@@ -57,7 +57,15 @@ def candidates(m):
         _,ids,_,nx,_=p.run(c,x)
         if st in CHECKS:
             rho=c.modulus(x)[0]
-            valid=bool(connection(rho,4,1.)[0] and rho.mean()<=.430001)
+            if loaded_only:
+                from scipy.ndimage import label
+                cc,_=label(rho.reshape(4,8)>=.25)
+                seen=np.unique(cc[:,0])
+                patch=np.abs((np.arange(4)+.5)/4-.8)<=.125
+                connected=bool(np.any(np.isin(cc[patch,-1],seen[seen>0])))
+            else:
+                connected=connection(rho,4,1.)[0]
+            valid=bool(connected and rho.mean()<=.430001)
             yield st,rho,int(ids[0]),valid,c.solves
         x=nx
 
@@ -140,7 +148,7 @@ def serve():
                 send(sock,op,result)
 
 
-def deploy(s,idx,m,threshold,method,lam):
+def deploy(s,idx,m,threshold,method,lam,loaded_only):
     calls=sent=received=0
     def rpc(cmd,body):
         nonlocal calls,sent,received
@@ -156,7 +164,7 @@ def deploy(s,idx,m,threshold,method,lam):
     hist=History(choice,lam)
     rpc(SET,bytes([idx,METHODS.index(method)])+(choice.layout.codes.tobytes() if choice.layout else b''))
     steps=[]
-    for st,rho,first,valid,coarse in candidates(m):
+    for st,rho,first,valid,coarse in candidates(m,loaded_only):
         yes=False
         d=None
         if valid:
@@ -181,7 +189,7 @@ def deploy(s,idx,m,threshold,method,lam):
     return dict(**row,steps=steps,fine=audit['fine'],worker_cpu=audit['cpu'])
 
 
-def run(dev,out):
+def run(dev,out,loaded_only=False):
     libs=libraries()
     validator=Validator(8,1.)
     z=np.array([[1.],[0.],[0.],[0.]])
@@ -198,13 +206,13 @@ def run(dev,out):
             origin,m=libs[i]
             threshold=(.7,.45)[i%2]*uniform
             truth={}
-            for st,rho,first,valid,coarse in candidates(m):
+            for st,rho,first,valid,coarse in candidates(m,loaded_only):
                 scores=validator.values(lift(rho),m,z)
                 truth[st]=dict(scores=scores.tolist(),valid=valid,yes=bool(valid and scores.max()<=threshold),
                                rho=hashlib.sha256(rho.tobytes()).hexdigest())
             methods={}
             for method in np.random.default_rng(73001+i).permutation(METHODS):
-                row=deploy(s,i,m,threshold,str(method),lam)
+                row=deploy(s,i,m,threshold,str(method),lam,loaded_only)
                 for rec in row['steps']:
                     tr=truth[rec['step']]
                     assert rec['rho']==tr['rho'] and rec['yes']==tr['yes'] and rec['valid']==tr['valid']
@@ -229,8 +237,9 @@ def run(dev,out):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--worker',action='store_true')
+    p.add_argument('--loaded-only',action='store_true')
     p.add_argument('--dev',action='store_true')
     p.add_argument('--output',type=__import__('pathlib').Path)
     a=p.parse_args()
     if a.worker:serve()
-    else:run(a.dev,a.output or HERE/('steel_dev.json' if a.dev else 'steel.json'))
+    else:run(a.dev,a.output or HERE/('steel_loaded.json' if a.loaded_only else 'steel_dev.json' if a.dev else 'steel.json'),a.loaded_only)

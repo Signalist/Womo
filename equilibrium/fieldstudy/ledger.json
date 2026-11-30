@@ -1,0 +1,76 @@
+{
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "threads": 1,
+  "gpu": 0,
+  "scheduler_job_id": null,
+  "costs": {
+    "runs": {
+      "deployments": 640,
+      "material_solves": 2051,
+      "seconds": 25.842072803527117,
+      "worker_cpu": 22.497882874000023,
+      "client_cpu": 3.146525634000008
+    },
+    "published": {
+      "deployments": 640,
+      "material_solves": 1785,
+      "seconds": 24.116877369582653,
+      "worker_cpu": 20.423776640999996,
+      "client_cpu": 3.005785522000001
+    },
+    "transport_audits": {
+      "independent_stencil_solves": 864,
+      "cpu": 54.80411901600001
+    },
+    "larger_scale": {
+      "solves": 8,
+      "cpu": 130.365472783
+    },
+    "steel_dev": {
+      "ref_coarse": 66,
+      "deployment_coarse": 198,
+      "deployment_fine": 6,
+      "reference_fine": 49,
+      "seconds": 0.15270134806632996,
+      "worker_cpu": 0.01725098199999997,
+      "client_cpu": 0.13499590299999997
+    },
+    "steel": {
+      "ref_coarse": 528,
+      "deployment_coarse": 1584,
+      "deployment_fine": 48,
+      "reference_fine": 385,
+      "seconds": 1.0855741947889328,
+      "worker_cpu": 0.1312020550000001,
+      "client_cpu": 0.951329834999999
+    },
+    "steel_loaded": {
+      "ref_coarse": 528,
+      "deployment_coarse": 480,
+      "deployment_fine": 138,
+      "reference_fine": 385,
+      "seconds": 0.49934765323996544,
+      "worker_cpu": 0.15114676800000015,
+      "client_cpu": 0.3433659649999986
+    },
+    "fluid_tcp": {
+      "catalogue_requests": 270,
+      "new_PDE_trajectories": 0,
+      "seconds": 0.7591031529009342,
+      "worker_cpu": 0.45598373100000034,
+      "client_cpu": 0.3704093800000006
+    },
+    "fluid_live": {
+      "catalogue_requests": 4,
+      "new_PDE_trajectories": 16,
+      "seconds": 112.87390607967973,
+      "worker_cpu": 112.80408111,
+      "client_cpu": 0.0017053360000005569
+    },
+    "separate_reintegration": 7.056467290967703,
+    "controlled_source_payload_bytes": 471859200
+  },
+  "exclusions": "Staged network acquisition, pilot debug runs, full-trajectory checks, compilation and human time are not included in matched online costs."
+}

@@ -123,9 +123,9 @@ def stage(client,items,name,threshold,rng,outfile,reference):
 PUBLISHED={'fiber':.21,'nmc':.368/2.99,'graphite':.388/5.47,'berea':1/25.22}
 
 
-def main(folder,published=False):
+def main(folder,published=False,reference_path=HERE/'audit.json'):
     folder.mkdir(parents=True,exist_ok=True)
-    audit=json.loads((HERE/'audit.json').read_text())
+    audit=json.loads(reference_path.read_text())
     pilot=json.loads((HERE/'pilot.json').read_text())
     c=Client()
     try:
@@ -149,5 +149,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--output',type=Path,default=HERE/'runs')
     p.add_argument('--published',action='store_true')
+    p.add_argument('--reference',type=Path,default=HERE/'audit.json')
     args=p.parse_args()
-    main(args.output,args.published)
+    main(args.output,args.published,args.reference)
