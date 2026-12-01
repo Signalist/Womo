@@ -1,0 +1,29 @@
+[
+  {
+    "device": "ifo001",
+    "sha256": "d5d886c7643daf0bb5e6dc44240bfc9dc6ceb022b6b9faf820f89cedad878542",
+    "bytes": 134217728,
+    "topics": {
+      "autopilot": "/mavros/imu/data_raw",
+      "camera": "/camera/imu"
+    }
+  },
+  {
+    "device": "ifo002",
+    "sha256": "36ff68d28a0c49952e262bd8c1141f7a6db7ce33555e89ec262ec0d6eca7cc36",
+    "bytes": 134217728,
+    "topics": {
+      "autopilot": "/mavros/imu/data_raw",
+      "camera": "/camera/imu"
+    }
+  },
+  {
+    "device": "ifo003",
+    "sha256": "92aa61333fcd30608970885f37d1755b3590781a13b21f1831706a0066cb4bde",
+    "bytes": 134217728,
+    "topics": {
+      "autopilot": "/mavros/imu/data_raw",
+      "camera": "/camera/imu"
+    }
+  }
+]
