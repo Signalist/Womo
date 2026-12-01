@@ -13,19 +13,22 @@ def main():
         "packet_data", "packet_forecasts", "packet_stats", "directional_audit", "three_direction",
         "imu_audit", "sensor_transfer", "channel_verification", "channel_figure", "channel_tail", "acoustic_audit", "acoustic_replay",
         "biased_three_check", "bias_figure", "bias_transfer", "bias_validation", "bias_replay", "mri_bias", "mri_source", "mri_planes", "mri_verify", "cook_source", "cook_decision", "cook_check", "rank_three_check", "rank_three_field", "channel_spectrum", "spectrum_audit", "spectrum_figure", "configurable_acoustic",
+        "panel_data", "panel_audit", "panel_replay", "panel_minimax", "panel_allocation", "panel_complete",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("biased_rank_three.md", "bias_frontier.md", "mri_planes.md", "rank_three_check.md", "cook_decision.md", "acoustic_channels.md", "acoustic_source.json", "design-requirements.txt", "packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
+    for name in ("panel_audit.md", "biased_rank_three.md", "bias_frontier.md", "mri_planes.md", "rank_three_check.md", "cook_decision.md", "acoustic_channels.md", "acoustic_source.json", "design-requirements.txt", "packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
                  "sensor_transfer.md", "hapt_source.json", "pamap_source.json", "channel_analysis.sh",
                  "replay_channels.sh", "foil_selection_windows.json", "fsi_windows.json", "selection_assets.json",
                  "fsi_assets.json", "buoyancy_assets.json", "foil-requirements.txt", "convection-requirements.txt"):
         paths.append(f"configs/icml/{name}")
-    for name in ("main.tex", "channel_theory.tex", "channel_evaluation.tex", "spectrum_appendix.tex", "rank_two_appendix.tex", "acoustic_appendix.tex", "cohort_appendix.tex", "refs.bib", "build.sh"):
+    for name in ("main.tex", "channel_theory.tex", "channel_evaluation.tex", "spectrum_appendix.tex", "rank_two_appendix.tex", "acoustic_appendix.tex", "cohort_appendix.tex", "panel_appendix.tex", "panel_evaluation.tex", "refs.bib", "build.sh"):
         paths.append(f"paper/icml2027/{name}")
     paths.extend(str(p.relative_to(ROOT)) for p in (ROOT/"paper/icml2027/style").glob("*") if p.is_file())
     paths.extend(("env.sh",))
-    for name in ("bias_cost.pdf", "biased_three_validation.csv", "biased_three_stress.csv.gz", "mri_biased_optimal.csv", "bias_windows.csv.gz", "bias_subjects.csv", "bias_summary.csv", "bias_replay.json", "bias_rank_two_validation.csv", "mri_bias.csv", "mri_calibration.json", "mri_windows.csv", "mri_summary.csv", "mri_verification.json", "rank_three_validation.csv", "rank_three_field.csv", "cook_fit.json", "cook_scout.json", "cook_blocks.csv", "cook_summary.csv", "cook_check.json", "acoustic_fit.json", "acoustic_pilot.json", "acoustic_windows.csv.gz", "acoustic_summary.csv",
+    for name in ("panel_calibration_sources.csv", "panel_test_sources.csv", "panel_pilot.json", "panel_windows.csv.gz",
+                 "panel_decisions.csv.gz", "panel_primary.json", "panel_summary.csv", "panel_choices.csv",
+                 "panel_replay.json", "panel_minimax.csv", "panel_allocation.csv", "panel_complete.csv", "bias_cost.pdf", "biased_three_validation.csv", "biased_three_stress.csv.gz", "mri_biased_optimal.csv", "bias_windows.csv.gz", "bias_subjects.csv", "bias_summary.csv", "bias_replay.json", "bias_rank_two_validation.csv", "mri_bias.csv", "mri_calibration.json", "mri_windows.csv", "mri_summary.csv", "mri_verification.json", "rank_three_validation.csv", "rank_three_field.csv", "cook_fit.json", "cook_scout.json", "cook_blocks.csv", "cook_summary.csv", "cook_check.json", "acoustic_fit.json", "acoustic_pilot.json", "acoustic_windows.csv.gz", "acoustic_summary.csv",
                  "acoustic_configurable.csv", "acoustic_configurable_summary.csv", "acoustic_spectra.csv", "acoustic_coverage.csv",
                  "acoustic_verification.json", "spectrum_checks.json", "spectrum_conic.csv", "spectrum_regimes.pdf", "imu_pilot.json", "imu_raw.csv.gz", "imu_subjects.csv", "imu_summary.csv", "imu_test_sources.json",
                  "imu_transfer_lock.json", "imu_transfer_coverage.csv", "imu_transfer_subjects.csv", "imu_transfer_summary.csv",

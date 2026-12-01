@@ -217,5 +217,17 @@
     "conic_programs": 19,
     "finite_covariances_checked": 140,
     "noise_frontier_points_checked": 42
+  },
+  "independent_panels": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "source_zip_bytes": 44583390,
+    "calibration_participants": 4,
+    "test_participants": 10,
+    "complete_panels": 120,
+    "test_windows": 15949,
+    "panel_moment_programs": 30,
+    "unequal_window_residual_programs": 9,
+    "replay_draws_per_switched_full_panel": 65536
   }
 }

@@ -1,0 +1,9 @@
+{
+  "full_panels": 120,
+  "leading_errors": 0,
+  "second_draws": 65536,
+  "regret_difference": 1.0125582768808224e-05,
+  "monte_carlo_se": 4.272142842478098e-07,
+  "discrepancy_in_combined_mc_se": 0.15023016101231293,
+  "subjects_with_positive_replayed_difference": 5
+}

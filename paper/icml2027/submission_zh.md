@@ -2,6 +2,8 @@
 
 Comparing Vector Forecasts with One Fixed Measurement Direction 面向 ICML 的理论贡献评审。论文证明任意秩的精确阈值，给出所有秩三谱的精确方差和实现该方差的抽样规则，区分最坏残差方差、白噪声放大与采到某类数据时的实际评分误差。在实验室焦点测点的 51 个秩三预测上，44 个可直接用前两个奇异值写出最优残差界。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
 
+多窗口定理刻画了秩二下无偏性的代价如何随窗口数变化，并将不同预测差的汇总风险化为带权单窗口问题。等标量预算下，固定方向与自适应整窗采样存在严格的最坏评分风险差距，谱不平衡时还可保证选错代价的分离。预先锁定的 USC-HAD 检验中，十名留出参与者的 120 个完整活动记录上，评分 RMSE 降 28%，但固定第一主方向在全部 120 组均选对胜者。[定理](panel_evaluation.tex) · [主检验](../../results/icml/panel_primary.json)
+
 库克湾现场补验把早期评分与五分钟后的选模效果分开。即使早期用完整阵列评分，后续平均预测误差仍比一直使用校准期选定的模型高 4.12%，限于一天的 96 个时间块。[逐块结果](../../results/icml/cook_blocks.csv)
 
 秩二允许偏差时有精确公式与三个可达设置；秩三由三个配对约束精确刻画。十人穿戴留出检验与 MRI 回放呈现不同的平均风险排序。[预设检验](../../configs/icml/bias_frontier.md) · [结果](../../results/icml/bias_summary.csv)

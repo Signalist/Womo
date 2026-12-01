@@ -1,0 +1,13 @@
+{
+  "subjects": 10,
+  "panels": 120,
+  "switched": 67,
+  "improved_mse_when_switched": 39,
+  "paired_regret_difference": 9.930889316631698e-06,
+  "lower": 4.860882385865706e-07,
+  "upper": 2.351841372935375e-05,
+  "paired_monte_carlo_se": 1.2235278949705392e-06,
+  "reps": 8192,
+  "min_n": 24,
+  "max_n": 516
+}

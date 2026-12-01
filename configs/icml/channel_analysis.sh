@@ -5,6 +5,8 @@ source env.sh
 mkdir -p results/icml cache/tmp
 case "${1:-stats}" in
   stats)
+    python src/panel_audit.py stats
+    python src/panel_complete.py
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -23,6 +25,13 @@ case "${1:-stats}" in
     python src/three_direction.py stats
     python src/channel_tail.py stats
     python src/channel_figure.py
+    ;;
+  panel)
+    python src/panel_data.py fit
+    python src/panel_data.py test
+    python src/panel_audit.py panels
+    python src/panel_audit.py stats
+    python src/panel_replay.py
     ;;
   acoustic)
     python src/acoustic_audit.py fit
@@ -71,6 +80,8 @@ case "${1:-stats}" in
     cache/icml/design-env/bin/python src/rank_three_check.py
     cache/icml/design-env/bin/python src/bias_validation.py
     cache/icml/design-env/bin/python src/biased_three_check.py
+    cache/icml/design-env/bin/python src/panel_minimax.py
+    cache/icml/design-env/bin/python src/panel_allocation.py
     python src/spectrum_figure.py
     ;;
   wearables)
@@ -87,5 +98,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

@@ -18,20 +18,22 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-How accurately can two vector forecasts be compared if the verifier may keep only one measurement direction throughout a window? For squared loss, the singular values of the forecast difference determine the cost of this restriction. With an unbiased linear readout, the smallest worst-direction residual variance equals the product of the leading two singular values exactly when the third is at most half the second. We give an exact scalar solution for every rank-three spectrum. Removing unbiasedness can change the answer by an unbounded factor: at rank two, with singular values $p\ge q$, the noiseless minimax squared error falls from $pq$ to $(p+q-\sqrt{p^2+q^2})^2$. Three possible directions suffice in both rank-two cases. At rank three the biased optimum reduces to three pair constraints and an explicit sampler. On ten previously unseen accelerometer participants, the biased rule had 52\% of the realized score RMSE of unbiased minimax. A single deterministic leading direction did better still on average. On a laboratory four-beam array, retaining one installed beam gave 1.89 times the RMSE of reading all beams less frequently. The guarantees distinguish the cost of unbiased scoring from the cost imposed by the available measurement directions.
+How accurately can two vector forecasts be compared using one measurement direction held throughout each window? For squared loss, the singular values of the forecast difference determine the cost of this constraint. An unbiased linear readout attains worst-case residual variance equal to the product of the leading two singular values exactly when the third is at most half the second. At rank two, allowing bias reduces the noiseless single-window minimax squared error from $pq$ to $(p+q-\sqrt{p^2+q^2})^2$, with three possible measurement settings. For independent repetitions the cost of unbiasedness changes on the scale $n\sim p/q$, where $n$ is the number of windows. We characterize the exact panel optimum and reduce unequal contrasts to one-window problems. At the same scalar budget, buying complete windows can incur much larger worst-case score error and winner regret, even with adaptive selection. On a sealed test of 120 accelerometer panels, choosing the measurement rule based on panel length reduced score RMSE by 28\%. A fixed leading-direction rule still chose the correct winner on all 120 panels. The results distinguish guarantees for estimating a score difference from the empirical requirements for using it to rank forecasts.
 \end{abstract}
 \input{channel_theory.tex}
+\input{panel_evaluation.tex}
 \input{channel_evaluation.tex}
 \section*{Impact Statement}
-The MRI phantom comparison uses a separately acquired scalar scan. Configurable projections are emulated on public experimental recordings and simulation outputs. The acceleration analysis compares forecast scores without using activity labels. It makes no health or participant-level performance assessment.
+The MRI phantom comparison uses a separately acquired scalar scan. Configurable projections are emulated on public experimental recordings and simulation outputs. The acceleration forecasts use sensor prefixes. The USC-HAD measurement rule can use the designated activity to index its pilot estimates. It makes no health or participant-level performance assessment.
 \section*{AI Disclosure Statement}
-OpenAI Codex contributed to hypotheses, proofs, literature search, experiment specification, software, figures and writing. Computational checks of the acceleration results use a separate variance-formula implementation on the archived signals. Both implementations were produced within this project.
+OpenAI Codex contributed to hypotheses, proofs, literature search, experiment specification, software, figures and writing. Separate implementations within this project check the acceleration variance formulas and repeat the full-panel decisions with independent draws.
 \bibliography{refs}
 \bibliographystyle{icml2027}
 \clearpage
 \appendix
 \input{spectrum_appendix.tex}
 \input{rank_two_appendix.tex}
+\input{panel_appendix.tex}
 \input{acoustic_appendix.tex}
 \input{cohort_appendix.tex}
 \section{Data and implementation details}

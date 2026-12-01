@@ -40,6 +40,14 @@ Write $J=U^\top R V$, $g=(J_{11}-J_{22},J_{12}+J_{21})^\top$. A given residual i
 \end{figure*}
 
 \section{Optimal biased readout at rank two}\label{app:bias}
+
+\paragraph{Theorem 4 (three components, arbitrary bias).}
+At rank three, the optimum noiseless squared error equals the smallest $t$ for which a vector $u$ with $\|u\|^2\le t$ satisfies
+\[
+s_i s_j-s_i u_j-s_j u_i\le t/2 \qquad(i<j).
+\]
+At most seven scalar quadratics give the value, and a three-column moment factor yields an attaining measurement rule. For a flat spectrum $(1,1,1)$ it gives $0.4503$, compared with $1.2$ under unbiasedness and $2$ for a deterministic readout. Figure~\ref{fig:biascost} shows the resulting cost of unbiasedness. The proof below includes nonsymmetric rank-one atoms and the case in which two pair constraints bind.
+
 Write $s=(p,q)^\top$, $w=(q,p)^\top$, $N=\|s\|$, and $d=2pq/(p+q+N)$. In the singular frame a rank-one realization is $A=U^\top X V$. Put $z=(A_{11},A_{22})^\top$, $e=z-s$, $B=\mathbb E ee^\top$. Worst squared error uses the uncentered moment of $A-\mathrm{diag}(s)$. If its largest eigenvalue is $t$, then $B\preceq tI$ and the off-diagonal second moment $\mathbb E A_{12}A_{21}$ is at most $t/2$ (subtract $tI/2$ from its two-coordinate compression).
 
 \paragraph{Lower bound.}

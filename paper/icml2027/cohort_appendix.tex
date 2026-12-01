@@ -52,3 +52,36 @@ Convection, U-Net Classic & 20 & 1.012 [0.989,1.037]\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\section{Field and transfer diagnostics}\label{app:external_audit}
+\paragraph{Does a more accurate audit improve the next choice?}
+On one separately recorded Cook Inlet field day \citep{cooklander}, a fixed readout was emulated on four native beams at 5.5~m range. The first six hours fit ridge, the next two selected between ridge and persistence, and the final sixteen supplied the test. Ridge won on the pilot. Each of 96 ten-minute test blocks used two early forecast windows to select a model for two new windows five minutes later. Selection probabilities were sealed before evaluating the later velocities. Both budgeted designs used eight scalars per early window. Sampling all beams at two leads cut early score RMSE from 0.01894 (one native beam) to 0.00827. Against always using pilot-selected ridge, future loss rose by 7.17\% with one native beam and 5.34\% with time sampling. Even exact scores for both early windows gave 4.12\% more future loss than fixed ridge. Choosing with knowledge of the later outcomes could improve on fixed ridge by at most 3.90\% for these model pairs. This separates measurement error from the limited predictive value of recent wins on this day; the blocks share one deployment. Retrospectively applying Theorem~2 to the same 192 early windows sharpened the lifted worst-case bound on 55, by a median 17.5\% among these. The configurable-channel score RMSE was 0.00517 versus 0.00516 for the lifted rule.
+
+\paragraph{Do the worst-case gains predict average accuracy elsewhere?}
+We also evaluated two-lead acceleration forecasts and planar flow forecasts, whose difference matrices have rank at most two. With the same two scalar transmissions, the prespecified HAPT pilot rule achieved 0.669 [0.605,0.733] times the RMSE of a training-optimized native-axis lottery. The balanced oblique two-axis rule nonetheless had lower RMSE than either (0.0153 versus 0.0237 and 0.0354). On the independent PAMAP2 study, the transferred pilot rule gave 1.001 [0.999,1.038] times the RMSE of the better two-axis comparator. Each study has nine test participants \citep{haptdata,pamapdata}. On two measured flows and one simulated flow, the three-direction RMSE ratios to the better same-budget time or site subsampling rule were 1.003, 1.031 and 1.012 \citep{realpde,thewell}. The ability to guard an arbitrary residual direction confers no general mean-risk advantage on these records. Appendix~\ref{app:cohorts} gives the prespecified comparisons, sampling units, confidence intervals, wrong-winner risks and an exploratory tail analysis.
+
+
+\section{Prespecified USC-HAD ranking test}\label{app:usc}
+The forecast weights were fixed on HAPT. The new four-person pilot used USC-HAD subjects 1, 4, 7 and 10. All 12 activities and five repeated trials per activity entered the data manifest. The 100 Hz acceleration readings were subsampled to 50 Hz and divided into disjoint 64-frame windows within trials. As on HAPT, forecasts use a common prefix through frame 31 and score frames 35 and 47. For each held-out participant and activity we concatenate the issued forecasts in trial order after construction. From a complete panel we drop its final one or two windows if needed to form complete triplets. There are 15,949 individual test windows and 120 full panels. Forecasts use no activity input. The pilot can use the activity as a stratum for choosing a measurement design or a fixed forecast.
+
+The pilot predicts the mean-score MSE at length $n$ as $(A-B)/n+B$. For component rules $A$ is the mean single-window MSE and $B$ is the squared mean signed error within a participant and activity. Both coefficients are averaged equally across pilot participants. For triplet sampling $B=0$ and $A$ is three times the average within-triplet variance of the dense score. We evaluate each method by its exact conditional score MSE and expected regret, the absolute dense score gap times the chance of a wrong winner. We estimate that chance using 8,192 independent draws of the entire sequence of directions, with common randomness across rules. Zero gaps favor persistence. Panels are averaged within participant before averaging participants. The prespecified paired bootstrap uses 20,000 participant draws. The replay uses 65,536 draws per switched full panel with an independent seed and sampler. Five participants contribute positive regret differences in the replay. The fixed leading-direction rule is deterministic and has zero errors on the 120 full panels. On the full panels ridge won 73 times and persistence 47 times. In two of the 12 activities both models won for at least one participant. The pilot-fixed forecast made three errors. This cohort supplies 10 resampling units. Its estimate does not measure the performance on future activities or instruments.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Full USC-HAD panels. The pilot estimates a mean score by choosing a design before verification. The fixed pilot forecast assigns the same winner to all panels of an activity and supplies no score estimate. Regret is mean excess squared loss, in units of $10^{-6}$.}
+\label{tab:usc}
+\begin{tabular}{lrrr}
+\toprule
+Design & RMSE & Wrong (\%) & Regret\\
+\midrule
+Leading direction & 0.01809 & 0.000 & 0.00\\
+Biased minimax & 0.01881 & 0.005 & 4.65\\
+Unbiased minimax & 0.02760 & 0.621 & 148.69\\
+Full-vector triplets & 0.08764 & 3.046 & 1152.63\\
+Pilot design & 0.01306 & 0.306 & 9.93\\
+Fixed pilot forecast & \textemdash & 2.500 & 3.96\\
+\bottomrule
+\end{tabular}
+\end{table}
+Additional disjoint panels of length 1, 3, 12 and 48 number 15,949, 5,285, 1,278 and 280, respectively. At length 48 the pilot decreased RMSE from 0.01646 to 0.01347 relative to the leading direction. Its wrong-winner probability increased from zero to 0.266\%. At length 12 the two RMSEs were both 0.02135 to five decimals and the wrong-winner probabilities were 1.06\% (pilot) and 0.92\% (leading). The panel test evaluates an independently calibrated choice among single-window designs. Theorem~5 concerns a worst-case design built directly for the pooled error.

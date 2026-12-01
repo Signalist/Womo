@@ -1,4 +1,31 @@
 \section{Higher-rank details}\label{app:highrank}
+\paragraph{Theorem 2 (the exact rank-three value).}
+For a trial variance $t>0$, form the three numbers
+\[
+(a,b,c)=\big(2(s_1s_2,s_1s_3,s_2s_3)/t-\mathbf1\big)_+.
+\]
+They are in descending order. With $h=(a^2+b^2)^{1/2}$ define
+\[
+g(a,b,c)=
+\begin{cases}
+ h,& ch\le ab,\\[1mm]
+ (ab/c+ac/b+bc/a)/2,& ch>ab .
+\end{cases}
+\]
+At rank three the optimum is the unique $t$ with $g=1$. An optimal sampler uses at most three nonnegative mass vectors and the same random signs as Theorem~1. The calculation needs only a scalar root and a three-dimensional Cholesky factor. For $(1,1,1)$ it gives $6/5$; the all-rank lower and upper bounds are approximately $1.172$ and $2$. The isotropic case is consistent with optimal randomized trace estimation \citep{wimmertrace}. The unequal-spectrum case distinguishes two different optimal covariance structures. For any higher rank this same $t$ is still exact whenever $2s_1s_4\le t$. Appendix~\ref{app:highrank} gives the certificates for both cases. This result minimizes the residual term alone.
+
+\paragraph{When noise and residual protection conflict.}
+The ability to minimize both terms of~\eqref{eq:minimax} with one design can disappear as soon as there are three nonzero singular values. Consider $(a,b,\ldots,b)$ with $m\ge2$ copies of $b>0$ and $a\ge4b$. The minimum residual coefficient is $2ab/(1+1/\sqrt m)$. Among minimum-noise designs it rises to $2ab(m+1)/(m+3)$, strictly larger. More generally the full efficient boundary for residual coefficient $t$ and noise coefficient $n$ is
+\begin{align}
+t(\theta)&=\frac{2ab}{1+\sin(2\theta)/\sqrt m},\nonumber\\
+n(\theta)&=(a+mb)^2+
+t(\theta)(\cos\theta-\sqrt m\sin\theta)^2,\label{eq:spike}\\
+&\hspace{3mm}\arctan(1/\sqrt m)\le\theta\le\pi/4.\nonumber
+\end{align}
+The left endpoint minimizes noise, the right minimizes residual amplification. For singular values $(1,.2,.2)$ the residual coefficient falls from $.2400$ to $.2343$ while noise sensitivity increases from $1.9600$ to $1.9801$. The loss in simultaneous optimality has an exact magnitude even though its size in this example is small.
+
+To attain~\eqref{eq:spike}, let $h=(\cos\theta,-\sin\theta/\sqrt m,\ldots,-\sin\theta/\sqrt m)$ and take two nonnegative mass vectors on the line $s+zh$ with $\mathbb Ez=0$, $\mathbb Ez^2=t(\theta)$. Use the same signed square roots and decoder as in Theorem~1. The argument below proves optimality against all unbiased linear readouts.
+
 \paragraph{Proof of the noise--residual boundary.}
 Let $w=(1,\ldots,1)/\sqrt m$ in the last $m$ coordinates. Project the diagonal covariance into the two-dimensional frame $(e_1,w)$. Its compression $K$ satisfies $0\preceq K\preceq t I$ and $K_{12}\le-k$, where $k=\sqrt m(ab-t/2)$, by summing the rank-one minor inequalities. For any rank-one atom $\|a_{\rm dec}\|\ge|\mathrm{tr}(U^\top X V)|$ by the dual norm bound. Thus its noise coefficient is at least $(a+mb)^2+(1,\sqrt m)K(1,\sqrt m)^\top$.
 

@@ -1,0 +1,11 @@
+scale,small,panel,count,improved_mse
+one,leading,leading,15949,0
+three,leading,leading,5285,0
+twelve,leading,leading,1102,0
+twelve,leading,unbiased,176,81
+forty_eight,leading,biased,17,11
+forty_eight,leading,leading,219,0
+forty_eight,leading,unbiased,44,30
+full,leading,biased,10,5
+full,leading,leading,53,0
+full,leading,unbiased,57,34

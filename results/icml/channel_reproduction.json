@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 171,
+  "review_archive_members": 192,
   "sha256_for_every_offline_member_matched": true,
   "deleted_and_rebuilt_products": 8,
-  "review_archive_sha256": "4c8e5cbbb4c2eb0154ea0cd64e8b4a431dd96cc99e0499b18540b9eadbdce4fc",
+  "review_archive_sha256": "f5d162768315172a9417e1254de0ce22eb116fc0d1487cc7c0b2d4a5e9527c8e",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -109,5 +109,28 @@
     "bias_rank_two_validation.csv": "c05ceaeef4c46a63ef7bd5996d07bb4e9811c50e92d2ca959827a6dc17f53c2a",
     "rank_three_validation.csv": "62d10334726a8c7d361356b3d9767f4e4fc3327d3dcc0a54c3e56c37629bdb3f",
     "rank_three_field.csv": "a9f6f745dfee618d38dbb8855ebb48458a7ce9068731384407a3a570ff00ca92"
+  },
+  "independent_panels_release_check": {
+    "archive_from_original_source": "USC-HAD",
+    "publisher_archive_sha256": "7b9c1ff39aa5a7055656aa2dbdbb17283a9f1abcf467a8605ec5315b67111341",
+    "same_sha256_after_clean_source_replay_and_offline_stats": true,
+    "all_manifest_members_verified": 191,
+    "all_panel_results": {
+      "panel_allocation.csv": "009f5ac1aa7f4e73839c1554fde75ed87f9d6fae5606898359469711c8615eb7",
+      "panel_calibration_sources.csv": "8fd66d3605b5c0dcf7241790f35cf982ee74652ae78340e88baf45475c92045b",
+      "panel_choices.csv": "e4573caf58be8b6d2b39b697c8e261a5aeca2a0c3f8396e7e22cdbf556d63dfd",
+      "panel_complete.csv": "f43b0c586a279e570e8458a0202b49a55335d60d72dd5c540f18a50a482764b9",
+      "panel_decisions.csv.gz": "e068d9e605449045daa5f24644a5c023927d5ecf629411df33de08b5a3e3e199",
+      "panel_minimax.csv": "b9232c94ee74ab2eb83c24814ae3521963cee349c10b25cdbd34a4741206d3b5",
+      "panel_pilot.json": "702144d9045ef5ce0aaa1968897613fdcce77681aa871f152abb8aec3e2ec218",
+      "panel_primary.json": "890f63ba04685a64a7f96b134be5a031bff5a077940e24c3f7505aa339792f0f",
+      "panel_replay.json": "a6fd9339544270b269bdcc5d6745dc3a19a05c01a2c9079c1592a8e79b82b84c",
+      "panel_summary.csv": "796977d3d672cd5e72eba6ac15353109814f325ac45f3a7aa7600263ff97ce24",
+      "panel_test_sources.csv": "e00eb3d3f0e991f0fadb13a9133610668b2c4625a1674017dc5fd68e78bcb981",
+      "panel_windows.csv.gz": "5d572f8daa06ddbd5e2d881c607d22b19d63cff0e31c4dbea95e6e1f19a0c1cb"
+    },
+    "conic_replay_identical": true,
+    "latex_rebuilt_from_review_zip": true,
+    "paper_sha256": "907e501827e5dfb09f0f8ce5e756645164fee56acb9098ccf540516dc118bd41"
   }
 }

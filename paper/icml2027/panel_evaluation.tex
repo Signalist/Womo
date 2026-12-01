@@ -1,0 +1,22 @@
+\section{Scoring several windows}\label{sec:panels}
+A verifier may need a mean score across many windows. Independent draws reduce measurement variance, while the signed bias contributions can add coherently. The result below compares the best possible worst-case mean squared error with and without an unbiasedness requirement.
+
+\paragraph{Theorem 5 (the exact price over a panel).}
+Suppose $n$ windows have a common rank-two contrast with singular values $p\ge q>0$. Residuals can differ across windows and have unit Frobenius norm or less. With noiseless independent readouts drawn from the same distribution, the minimum worst-case squared error of the mean score is $\delta^2$, where
+\begin{align}
+ pq=\frac{n\delta^2}{2}+\max_{0\le\theta\le\pi/2}\Big[
+ &\delta(q\cos\theta+p\sin\theta)\nonumber\\
+ &+(n-1)\delta^2\sin\theta\cos\theta\Big].
+ \label{eq:panel-root}
+\end{align}
+Three axes suffice. Unbiased rules have minimum risk $pq/n$. The ratio $pq/(n\delta^2)$ grows without bound when $n/(p/q)\to0$ and tends to one when $n/(p/q)\to\infty$. For $p/q=10$, the ratios at $n=1,4,16,256$ are 11.08, 3.71, 1.91 and 1.17. Appendix~\ref{app:panels} proves the result and gives an exact reduction for windows with different known contrasts. That reduction uses the same scalar equation for each rank-two window.
+
+\paragraph{When should the verifier spread its readings?}
+Compare the fixed-axis channel to a budget that only purchases entire windows, at least two scalars per lead per purchased window. It can access at most $m\le n/2$ windows, with adaptive choice of which to read and any decoder. For the common-contrast setting above, let $s=\sqrt{p^2+q^2}$ and $c=(n-m)/(m(n-1))$. The smallest worst-case mean-score MSE under complete-window acquisition is $s^2c/(1+\sqrt c)^2$ \citep{hodges1982minimax}. It strictly exceeds the fixed-axis optimum in~\eqref{eq:panel-root}. For a fixed fraction $m/n\to f\le1/2$ the ratio tends to $(f^{-1}-1)(p^2+q^2)/(pq)$ as $n$ grows at fixed $p/q$.
+
+The separation can also hold for choosing a winner. The complete-window minimax wrong-winner regret is at least $s(\mathbb E|S_n|-\mathbb E|S_m|)/(2n)$, where $S_j$ sums $j$ independent fair signs. The unbiased fixed-axis rule has worst regret at most $\sqrt{pq/n}/2$. The ratio of these bounds grows proportionally to $\sqrt{p/q}$ at large $n$ and fixed sampling fraction. Appendix~\ref{app:complete} gives the lower bounds. They compare two acquisition constraints, including policies that know both forecasts and select complete windows adaptively.
+
+\paragraph{Does a more accurate mean select a better winner?}
+Before opening the test signals, we used four USC-HAD participants to choose among four ways of estimating the mean of the scores \citep{uschad}. A simple variance-plus-squared-bias model selects a measurement rule for each activity and panel size. It compares the deterministic first singular direction, the two randomized single-window minimax designs, and an unbiased equal-budget comparator that reads the complete future vector in one random window per triplet. All rules use the same frozen HAPT ridge and persistence forecasts for two leads. Raw signals are recorded vectors and projection is emulated.
+
+Ten held-out participants each provided 12 activity panels of 24 to 516 windows. The measurement rule selected at length one was always the first singular direction. At full length the pilot switched away from it in 67 panels, reducing the exact conditional MSE in 39 of those. Across all panels, the RMSE fell from 0.01809 to 0.01306. The first direction nevertheless got all 120 panel winners right. Switching increased the expected excess loss due to a wrong winner by $9.93\times10^{-6}$, with a participant bootstrap interval of $[0.49,23.52]\times10^{-6}$. A second Monte Carlo implementation gave $10.13\times10^{-6}$. The data show that reducing mean-score error can be insufficient for selection even when the same measurements decide both. The inference is at the participant level and covers one transfer cohort. Appendix~\ref{app:usc} reports all comparators and panel lengths.
