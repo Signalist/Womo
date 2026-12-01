@@ -338,3 +338,9 @@ four_channel_shared_loss:
   observed_cpu_seconds: 3.70
   verification: 392 independent branch-conductance LPs, exact interval witnesses for the original figure
   gpu: 0
+
+four_channel_conditional_read:
+  budget: 120 serial local CPU seconds per resolution, no new simulation
+  observed_cpu_seconds: 7.94 coarse and 43.27 fine with continuum validation
+  verification: 2230 independent normalized LP objectives and 1770 exact physical endpoint tests
+  gpu: 0
