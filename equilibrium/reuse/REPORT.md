@@ -1,5 +1,58 @@
 # 同一份区域观测何时能支持全部风险目标
 
+## 一次局部能量读数能提前保证什么
+
+给定流量，服务端保存名义流场，使用者先拿到区域耗散总量。使用者只能再取一个局部和，之后才会知道堵塞强度以及要平均最坏的几个位置。下面的“达标”表示选一次与记录相容的能量分配，其风险下界相对逐个目标最优下界的超额对所有强度都在名义压降的 0.06522% 以内。回复回来后可以选分配，同一回复下不能随目标换分配。
+
+| 数字记录 | 范围及需补读数 | 按价格选点，实际回复／全部可能回复 | 固定位置，实际回复／全部可能回复 |
+|---|---|---:|---:|
+| 既有 CT 与 SPE10 中的开发难例 | 从 229 份中取已证不可达的 18 份 | 18／18 | 13／13 |
+| SPE10 空间不重叠的新窗口 | 85 层中主试先判不可达的 15 层 | 15／14 | 7／7 |
+| 新 Berea、Bei 各 16 个截面 | 32 份中需补读 1 份 | 1／未测 | 1／未测 |
+| Herten、Descalvado 的实地测绘剖面 | 两处共 100 窗，需补读各 1 窗 | 2／2 | 2／2 |
+
+SPE10 主试补读前另有 69 层可达、1 层暂不能判。后续更精细的对偶证明第 49 层也不可达，两种策略在它的实际回复上均成功。这一层单列。15 个主试难例中，逐题把 62 个位置全部判清，930 种位置与记录组合里有 60 种在已知真实回复后可证通过，仅 24 种能在回复前保证通过。第 38 层每个位置都可给出一个使所有分配失败的相容回复；第 39 层的第一个全区间检验曾留下一个位置未决。更精细的有理证书覆盖 10 个回复区间、11 个高强度矩形，证实原选点可以保证达标。穷举下，任何单读策略最多保证 14 层，任何单一固定位置最多保证 7 层。取最大区域、复制最近开发记录和取分配差异最大位置分别保证 5、7、1 层。近邻和分配差异是主试后的对照。[冻结规则](read-one-protocol.md) · [逐题两种目标和五种策略](read-guarantees.csv) · [主试完整读数](read-one.csv) · [选点图](read-guarantees.pdf)
+
+**数学上为什么能在看见数值前签发证书。** 插值两个回复的可行分配得到中间回复的可行分配。对固定回复或固定强度，尾部压降成本都是凸函数；四个角给出整个矩形上的双线性上界。对单个目标的最优值，用相同权重的压降切线给出双线性下界。上下界之差在角点即可核验。只看四个角上实际遗憾会漏掉内部失败。三个相邻的双命中堵塞已能构造一个例子，读中间位置时两端回复均零遗憾，半质量回复却让所有分配损失至少 1.81% 名义压降。对单条三边路径推导出的充要条件，与独立求各前缀最小值的 581 次比较全部一致。对任意区域单纯形，若真实最坏回复的最小遗憾与容差严格分离，有限矩形足以证明可达；不可达时，一个相容回复和最多 d+1 个强度与尾长组合就够，d 是该回复下命中份额的仿射维数。实现保留有限计算预算下的未决状态。[定理和证明](../submission/exchange-appendix.tex) · [全区间协议](before-read-protocol.md) · [三边目录](before-read-path.csv) · [第 39 层证书](before-read-39.json.gz)
+
+**名义耗散的舍入。** 简单的总误差余量只保留 14 个储层正例中的 10 个。另用两种独立名义流动装配的未舍入区域值，对每个假想回复按同一区域份额重新核验。开发和储层合计 2,046 个位置、两个露头另 4 个位置，每种装配均得到相同的正反分类，合计 4,100 次，70 次名义求解、零个 LP、90.2 CPU 秒。这里仍假设能准确读取局部份额；带噪仪器只能返回区间时，需要另建条件集合。[每个装配和位置的界](read-guarantees-unrounded.csv)
+
+**成本和流体工程增益。** 选择下一读点在已有粗证书时约 1.5 ms。对该读点额外给出回复前保证或反例，在原 33 个难例上中位耗时 2.58 CPU 秒。逐题检查所有 62 个位置的中位时间是 6.61 秒。数字主计算用 40,513 个小 LP、387.3 单线程 CPU 秒；临界层另用 759 个 LP、16.2 秒。原开发真值重放中，找实际半强度最坏堵塞，区域粗量／价格读数／逐题免费事后最优位置／完整名义能量分别用 271／257／239／44 次成员求解，名义场共同另计。[完整候选开发与实际压力重放](read-one-pressure.csv)
+
+Herten 用 6 个原生露头面共 72 窗；Descalvado 用 5 个面共 28 窗。输入是按实测岩相赋值的水力传导率，分别保持 0.05 米和 0.10 米原生格距。每窗均在相同规定流量下计算名义状态和全部 33 个半强度堵塞，用两种装配复核，6,800 次名义及堵塞求解，4,998 个 LP，59.2 CPU 秒。两装配的逐成员归一化压降差均小于 2.5×10⁻¹²。对真实最坏堵塞，区域粗量／价格读数／固定读数／完整名义能量各用 2,636／2,635／2,636／418 次成员求解，共同的 100 个名义解另计。两个来源均只有一窗触发，固定与自适应在认证目标上打平。原 32 题泵压设计两臂各买 246 次求解的局部 NO_GO 保留。相容回复属于信息模型，未在野外实际施加这些堵塞。[水力数据来源，Bayer 等 2015，CC BY 3.0](https://doi.org/10.1594/PANGAEA.844167) · [揭晓前冻结的露头协议](aquifer-protocol.md) · [逐窗结果](aquifer.csv) · [源文件指纹](aquifer-sources.json)
+
+森林上的固定读数还给出一个与正容差不同的问题。当每区域的双命中覆盖构成森林，且要求对任何背景及返回的质量都存在精确共同最优分配，区域内固定且互不重叠的额外和的最少数量是最小顶点覆盖数减一。当前目录需 20 个读数，完全指定所有局部质量需 42 个。五个标号顶点上 290 个非空森林的穷举与两种计数都一致。另对 117 个新 Darcy 记录用有理数重建共同分配并核对所有上水平集。结论限定于这种分区读数接口。[逐记录核验](forest-reads.csv)
+
+在项目根目录执行下列命令。全计算入口、单线程环境和扫描按原协议固定。
+
+```bash
+source equilibrium/env.sh
+python equilibrium/reuse/read_one_study.py development
+python equilibrium/reuse/read_one_study.py lock
+python equilibrium/reuse/read_one_study.py holdout
+python equilibrium/reuse/read_one_study.py rocks
+python equilibrium/reuse/read_one_study.py hindsight
+python equilibrium/reuse/read_one_controls.py late
+python equilibrium/reuse/read_one_controls.py
+python equilibrium/reuse/read_one_precision.py
+python equilibrium/reuse/read_one_pressure.py
+python equilibrium/reuse/forest_reads.py
+python equilibrium/reuse/before_read_path.py
+python equilibrium/reuse/before_read.py public
+python equilibrium/reuse/before_read.py run
+python equilibrium/reuse/before_read_verify.py
+python equilibrium/reuse/reply_precision.py run
+python equilibrium/reuse/reply_precision.py verify
+python equilibrium/reuse/aquifer_sources.py
+python equilibrium/reuse/aquifer_study.py run
+python equilibrium/reuse/aquifer_study.py summary
+python equilibrium/reuse/reply_audit.py
+python equilibrium/reuse/reply_audit.py summary
+python equilibrium/reuse/reply_unrounded.py
+python equilibrium/reuse/read_one_figure.py --guarantees
+bash equilibrium/submission/build.sh
+```
+
 ## 直接以压降选分配 · 2026-12-01
 
 **在同一份区域记录下，能否选出一个分配，使未来任何堵塞强度和尾部风险的损失都低于旧容差？** 容差沿用先前的 0.06522% 名义压降。这里的损失是该分配相对同一记录下逐个目标最优下界的超额。公开的线性前缀最低值给出一个共同下轮廓；把它代入最强堵塞的极限，就有一项能覆盖全部强度的压降上界。在这个上界上优化一次，再用有理数校验。最强端点的可行备选和支撑平面对所有可能的分配给出另一侧下界。

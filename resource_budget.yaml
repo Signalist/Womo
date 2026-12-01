@@ -89,3 +89,20 @@ absolute_pressure:
 borderline_mass_verification:
   scope: reprice an unchanged allocation and prefix duals only on the two records left undecided by the mass allowance
   limit: two nominal solves per assembly, two assemblies, no obstructed solves and no LPs
+one_local_read:
+  scope: independently assembled nominal fields, 18 development exclusions, spatially separated 85-layer SPE10 panel and 32 later rock windows
+  budget: one CPU thread; see equilibrium/reuse/read-one-protocol.md and read-one-followup.md for per-panel stops
+  outcome: development 17204 LPs in 131.06 CPU s, prospective 3876 in 30.178 s, rock controls 1156 in 9.491 s, hindsight 6630 in 52.251 s
+before_reply:
+  scope: 33 coarse public records, 62 choices, real reply interval and all strengths
+  budget: initial and amended caps in equilibrium/reuse/before-read-protocol.md, one CPU thread
+  outcome: pilot stopped at 207 CPU s, 26690 LPs in six completed records plus discarded partial; full run 40513 LPs in 387.27 s; independent optimization-free verification 22.11 s
+  last_layer: 759 LPs in 16.17 CPU s; diagnostic of three knots charged separately at 207 LPs, independent rational audit
+mapped_aquifers:
+  source: Bayer et al. (2015), PANGAEA 844167, CC BY 3.0
+  scope: 11 mapped faces, 100 native windows, two sites; 20 MiB fetch cap and 1200 CPU s main-study cap
+  outcome: 433844 compressed archive range bytes for complete fetch excluding metadata scouting; 6800 FE calls and 4998 LPs in 59.242 CPU s; separate two-window smoke used 136 calls and 68 LPs in 1.582 s
+unrounded_reply_audit:
+  scope: preserve measured mass fractions and reprice already frozen proofs on each independent nominal field
+  budget: 400 single-thread CPU seconds per replay, two nominal solves per eligible record, no LP or blocked-flow call
+  outcome: 70 nominal solves, all 4100 location/assembly classifications reproduced, 90.18 CPU seconds

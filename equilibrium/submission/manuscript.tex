@@ -7,10 +7,10 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newcommand{\R}{R_k}
 \newcommand{\tr}{\operatorname{tr}}
-\icmltitlerunning{When Do Tail-Risk Bounds Share a Physical Witness?}
+\icmltitlerunning{Which Local Energies Make Tail-Risk Bounds Reusable?}
 \begin{document}
 \twocolumn[
-\icmltitle{When Do Tail-Risk Bounds Share a Physical Witness?}
+\icmltitle{Which Local Energies Make Tail-Risk Bounds Reusable?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -21,7 +21,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-A client observes regional energies from a flow solve and later chooses a blockage strength and a tail-risk objective. Can one allocation of the hidden energies witness the lowest compatible pressure for every choice? For equal-strength overlapping defects, worst regret in units of response sensitivity reduces exactly to linear minimax on hit shares. When regret is measured in pressure units, the same allocation can be arbitrarily worse than optimal, even for three defects. We bound the absolute decision by one convex problem at the strong-contrast endpoint and give independently checkable certificates of feasibility and impossibility. At half strength, a numerical tolerance frozen on sandstone transfers to 82 of 85 reservoir layers. Requiring the same tolerance at every strength, we certify that a suitable allocation exists on 132 of 144 sandstone sections and 79 of 85 reservoir layers; on each remaining record every allocation fails. These results concern pressure bounds inferred from a regional record. A separate fixed-geometry check locates most of the gap to directly simulated pressure in flow redistribution after blockage.
+A porous-flow solver releases the energy dissipated in each region. A client can ask for one additional local sum before learning the blockage strength or tail-risk objective. Which sum guarantees that one compatible energy allocation can approximate the sharp lower pressure bound for every objective? We characterize exact reuse, select a read using the disagreement between active objectives and certify its performance over every possible reply. With a strict margin, finitely many reply--strength rectangles certify success, while one reply and a dimension-bounded set of objectives certify failure. Two successful extreme replies can hide a failing interior reply. On disjoint windows of a reservoir model, the locked selection recovered the tolerance on all 15 initially excluded layers after observing the actual replies. It guaranteed recovery before the reply on 14, versus seven for the best fixed location. On the remaining layer every one of the 62 reads admitted a defeating reply. Only two of 100 windows on mapped aquifer outcrops needed more information, and both policies certified both. The guarantees concern compatible-system pressure bounds. A separate fixed-flow pump-design test found equal solve counts for two regional screening rules.
 \end{abstract}
 
 \section{Introduction}
@@ -29,10 +29,10 @@ Suppose a flow solver releases the energy dissipated in each region of a porous 
 
 We characterize the range of risk compatible with a released energy record (Theorem~\ref{thm:joint}). A classical majorization theorem yields the qualitative condition for universal reuse. Our local construction identifies conflicting objectives and prices their loss (Theorem~\ref{thm:overlap}). For an observed record, Proposition~\ref{prop:continuum} gives an exact criterion in units of response sensitivity. A client specifying a pressure tolerance faces a different decision. Proposition~\ref{prop:absolute} separates the criteria and bounds the widest interval of pressure thresholds that one compatible witness can miss across strengths and tail objectives.
 
-We test the distinction on digital records from measured sandstone textures. A separate design search checks whether sharper regional risk bounds reduce the cost of finding a design below a fixed pressure limit. These experiments use different decision criteria. The former asks what a record permits; the latter verifies the design on its specified mesh and in a continuous pressure enclosure.
+If the coarse record fails, our decision is where to read once. The coarse optimization prices disagreement between risk objectives about hidden locations. Its choice costs milliseconds. A separate certificate answers a stronger question before the measurement is taken: whichever value comes back, can the client then choose a single allocation for all future objectives? For each of 62 locations we can prove a positive answer by covering the reply interval, or a negative answer by exhibiting one defeating reply. A direct calculation of pressure on a fixed geometry provides an independent measure of the engineering value of this information.
 
 \section{Information available to a query}
-For linear elasticity with fixed support, write
+In fixed-flow Darcy flow, the weak form has conductivity-weighted stiffness $K(a)$. The work for a single plenum source equals imposed flow times the pressure drop. At unit flow this gives the pressure drop, and the element work is the local dissipation. The same notation covers elasticity with fixed supports:
 \[
  K(a)=\sum_e a_e B_e^\top B_e,\qquad
  C(a)=\tr(F^\top K(a)^{-1}F).
@@ -51,29 +51,29 @@ The lower bound optimizes over multiples of $u_0$. The upper uses the same balan
 \input{resolution}
 \input{joint}
 
-\paragraph{What can one more observation buy?}
-On a separate calibrated hidden-orientation problem, at nominal precision a four-cell energy read fixed on Berea reduced paid member solves on held-out Bei from 780 to eight. Direct member tests were cheaper on cold deployments. At a bounded read error, a label-blind rule and a decision-aware rule chose the same four cells on nine external rocks (Appendix~\ref{sec:transfer}).
-\section{Consequences for inverse design}
-\input{decision-results}
+\section{What does a read save on a fixed geometry?}
+In the 18 development exclusions we searched for the actual highest pressure among 33 half-strength blockages. The coarse record required 271 member solves. One priced read reduced this to 257. Even choosing the best of all 62 realized replies on each case retrospectively required 239 under the same upper-bound and stopping rule. The full nominal-energy upper needed 44. Each of these methods also requires the nominal flow field. On the two mapped aquifers, the corresponding counts across all 100 windows were 2,636 for coarse, 2,635 for priced and 418 for full energy. These queries find a fixed physical maximum. The compatible-system certificate answers a different question about all future risk objectives. A 32-problem pump-design comparison bought 246 solves with both regional screens (Appendix~\ref{app:pump}).
 
 \section{Relation to prior work and scope}
 The qualitative exchange criterion for arbitrary footprint sizes follows from translated weak majorization \citep{schoot}. Prefix infima and multiplicative simultaneous approximations have direct precedents \citep{bosyk,goelmeyerson}. \citet{massri} characterize extremal probability vectors in fixed-total norm balls. Our pressure criterion concerns a single feasible allocation, converts the additive deficit through the material law, and separates the normalized and absolute optima on the same catalogue. Appendix~\ref{app:exchange} gives the local obstruction and its antecedents.
 Equilibrated internal forces have been used for conservative reciprocal-stiffness compliance approximations \citep{peeters}. Certified reduced bases reconstruct displacement and stress fields with error control \citep{hoang}. Risk-averse PDE optimization also benefits from locally adapted reduced models \citep{zou}. \citet{fujiyama} optimize worst-case compliance CVaR over uncertain load distributions. Here the scenario weights and loads are fixed; the unknown is the spatial distribution of energy consistent with one released record. We build on the classical variational bounds. The regional theorem characterizes the endpoints after discarding within-region energies. Theorem~\ref{thm:joint} accounts for the same unknown allocation across all scenarios; separately sharp coordinate intervals can admit an impossible tail. Two policies that share the same regional observations can still require substantially different resolutions once query choices depend on those observations.
 
-\citet{sui} use score intervals to certify top-set selection with expected-shortfall scores, compute a minimum hindsight certificate for a realized instance, and discuss shared primitives. We use a physical law to constrain other coordinates after a query; Theorem~\ref{thm:width} chooses a list before any of its answers to guarantee a residual diameter across all answers. Its pivot calculation shares standard expected-shortfall machinery with earlier methods. Instance-dependent packing analyses also appear in certified zeroth-order Lipschitz optimization \citep{bachoc}. Here the prospective bound takes a measured energy box and a binary requirement as input. A topology generator or a learned ranking can supply proposals, but cannot alone certify this finite fine-grid requirement.
+Regret-based elicitation selects observations under uncertainty \citep{boutilierread}. Piecewise-affine adjustable policies interpolate decisions after information arrives \citep{bentaladjust}. Our pressure-specific step certifies an interpolated allocation against a comparator that itself changes with the reply and material strength. Score-interval selection also has hindsight certificates \citep{sui}. The comparison here includes all replies attainable under the released regional masses.
 
 \paragraph{Limits.}
-The scalar lower bound (Appendix) applies to the declared catalogue oracle with hidden participation. Our matrix-based comparator uses a known assembly; other preconditioners, recycled subspaces or low-rank updates could change the ranking. The historical resolution sweep uses nested rectangular partitions. The prospective optimum permits any partition within a four-element design tile and applies to that class of reusable sums. Appendix~\ref{app:resolution-experiments} gives the material-only resolution theorem and full cost comparisons. The measured fraction of returned energies does not give an information-theoretic lower bound in bits or optimality over other partitions. The threshold and finite catalogue define the guarantee. A finer $72\times36$ audit of 12 archived endpoints changed one risk decision. None of 384 archived endpoints met the original volume, path and risk tests simultaneously after thresholding the density at 0.5. Measured microstructure and PIV extensions test finite, declared objectives. Physical acceptance of manufactured components, population failure probabilities, and transfer of the elastic theorem to nonlinear flow remain unverified. The calibrated mesh matters: rebuilding each ticket reversed the archived time advantage. Closed-loop gains over strong physical screening are correspondingly modest.
+The service must be able to return a regional or local nominal-energy sum. These are computed readouts. The alternative replies range over compatible energy allocations. The observed conductivity map and boundary conditions define one actual flow. The threshold measures error in a reusable pressure bound as a fraction of nominal pressure. An engineering pressure ceiling would require a separate specification. The 85 reservoir layers share a geological model, and two mapped aquifer sites gave only two cases requiring a read. They support checks of the certificates but provide little evidence about how frequently targeting helps across sites. A client with the full nominal field can use a stronger physical screen.
 
 \section*{Impact Statement}
-Fewer redundant finite-element solves can reduce compute for screening graded structural designs. A certificate about a finite mesh and catalogue can be misapplied to a manufactured structure facing different loads, defects or numerical discretization. The mesh and binary-design checks quantify two concrete ways a design can lose its qualification.
+A remote flow solver can certify how much a compact energy record reveals about a family of blockage risks. The interpretation depends on the prescribed material law, measurement interface and boundary conditions. A claim about pressure on an installed device requires its own physical validation.
 
 \section*{AI Disclosure Statement}
-OpenAI Codex contributed substantively to the research questions, literature search, mathematical constructions and proofs, experimental design, code, execution, analysis, figures and manuscript. Numerical data were computed by seeded mechanical solvers. Query decisions were checked with a separate finite-element implementation, small certificate problems with exhaustive enumeration, and reported statistics against saved per-problem outcomes. The recorded checks are computational. Human author review of this draft is pending.
+OpenAI Codex contributed substantively to the research questions, literature search, mathematical constructions and proofs, experimental design, code, execution, analysis, figures and manuscript. Numerical pressures were computed on public geological inputs using deterministic Darcy solvers. Earlier simulated design studies used fixed seeds. Query decisions were checked with a separate finite-element implementation, small certificate problems with exhaustive enumeration, and reported statistics against saved per-problem outcomes. The recorded checks are computational. Human author review of this draft is pending.
 
 \bibliography{references}
 \bibliographystyle{icml2027}
 \appendix
+\section{Disjoint defects and an ordered coverage calculation}
+\input{coverage}
 \input{coverage-appendix}
 \input{exchange-appendix}
 \section{Selecting one additional observation}\label{sec:transfer}

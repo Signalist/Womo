@@ -61,7 +61,32 @@ We then tested absolute all-strength regret on the same records using one joint 
 
 The optimum regional endpoint can still fall substantially below pressure on a specified mesh. At half strength, redistribution of the flow after blockage accounts for more of this gap than regional aggregation on 227 of 229 sections at the worst blockage (Appendix~\ref{app:geometry}).
 
+\subsection{Which additional energy should the client request?}
+Suppose a region of mass $q$ permits several columns $C$. Each column is hit by two adjacent blockage positions. The server can reveal the energy $s$ in one column $c$ of that region. This fixes its contribution to both positions and leaves mass $q-s$ on $C\setminus\{c\}$. Each policy receives one scalar. The tolerance stays fixed, and the per-tail optimum is recomputed among systems compatible with the refined observation.
+
+The coarse pressure program already supplies a mixture of active tail objectives with weights $\pi_k$. Its supporting prices give a cost $a_{kc}$ for allocating a unit to column $c$ under tail $k$. Put
+\[
+ J(C)=\min_{c\in C}\sum_k\pi_k a_{kc}
+      -\sum_k\pi_k\min_{c\in C}a_{kc}.
+\]
+This is the extra linear cost of making the objectives share a location. Before the read, the region contributes $qJ(C)$ to this fixed-mixture disagreement. After reading $c$, its contribution is exactly $(q-s)J(C\setminus\{c\})$: all fixed costs cancel. We choose the read maximizing $q[J(C)-J(C\setminus\{c\})]$, the reduction under the least favorable reply for these prices. The nonlinear pressure result is checked afresh after the actual reply. Regret-based query selection has antecedents in utility elicitation \citep{boutilierread}.
+
+On the 18 development failures this rule recovered all 18. We also tested every location and locked the strongest fixed one (13 recoveries). Without changing either rule, we moved the window from the center of each SPE10 layer to a disjoint strip in the same layer. The registered test certified 69 of 85 records immediately, excluded every allocation on 15, and initially left one unresolved. The price rule recovered all 15 exclusions with one read, versus seven for the locked position and eight for the largest-region read. Exactly 60 of the 930 possible location--record pairs were certified positive. Even counting inconclusive pairs favorably, no single location could recover an eighth record (Figure~\ref{fig:oneread}). A finer numerical check subsequently resolved the outstanding layer as a sixteenth failure. The price and fixed rules both recovered it. These are paired finite-panel results within one reservoir model.
+
 \begin{figure*}[t]
-\centering\includegraphics[width=.93\textwidth]{../reuse/compromise.pdf}
-\caption{Left, number of full tapered-blockage records whose worst missed threshold interval exceeds a given fraction of nominal pressure. Lines use certified lower endpoints, with shading to upper endpoints. Right, best compromise on all 16 sections per sandstone, with diamonds at specimen medians. Repeated sections of one rock share a source.}\label{fig:compromise}
+\centering\includegraphics[width=.96\textwidth]{../reuse/read-guarantees.pdf}
+\caption{One read on each initially excluded reservoir layer. Dark green guarantees recovery for every reply. Light green recovers on the observed reply but has a certified counterexample. Circles mark the selected location and the dotted line the fixed read. White omits redundant complements. The horizontal boundary separates the two geological formations.}\label{fig:oneread}
 \end{figure*}
+\paragraph{Is recovery guaranteed before the reply?}
+Fix the location $c$. For each compatible reply $s$, an allocation may depend on $s$ and must meet the same tolerance for all strengths and tails. Checking only the extreme replies is insufficient: on a three-edge path, both can have zero regret while an interior reply incurs at least $1.81\%$ of nominal pressure for every allocation. Either outer read guarantees zero regret on that path (Appendix~\ref{app:prereply}).
+
+\begin{proposition}[Finite certificates before a read]\label{prop:prereply}
+For a fixed scalar read on regional simplices with all hit shares bounded by $U<1$, let $W$ be its worst-reply minimum all-strength regret. If $W<\epsilon$, finitely many reply--strength rectangles certify the tolerance using piecewise-affine allocations and pressure tangents. If $W>\epsilon$, one reply and at most $d+1$ strength--tail pairs exclude every allocation, where $d$ is the affine dimension of that reply's feasible loads.
+\end{proposition}
+The positive certificate accounts for the change in the individual optimum when either the reply or the strength changes. The negative uses convex separation and Helly's theorem; two distinct strengths can be necessary already in dimension one (Appendix~\ref{app:completeness}).
+
+We certify a positive answer by interpolating allocations between replies. Convexity bounds their pressure cost by endpoint costs, and a supporting plane bounds the best conditional pressure from below. A single reply with a strict lower bound on every allocation certifies a negative answer. The test covered 1,116 development and 930 reservoir location--record pairs. The priced location guarantees recovery on all 18 development records and 14 of the 15 reservoir records. The best fixed location guarantees seven reservoir recoveries, even if selected in hindsight. The largest-region and nearest-record rules guarantee five and seven. Layer 38 admits a defeating reply for every location despite successful recovery under its observed reply. Layer 39 initially remained undecided. A finer certificate covering the entire reply--strength domain settled it (Appendix~\ref{app:prereply}). These are complete finite-menu counts for the digital releases.
+
+On independent mapped outcrops we used the published facies-assigned hydraulic conductivities in 72 Herten and 28 Descalvado windows \citep{aquiferdata}. Only one window per site was excluded by the coarse record. The priced and fixed reads both guaranteed the tolerance on both windows. This prospective check transfers the guarantee to two groundwater settings and supplies no separation between the policies there.
+
+A fixed instrumentation scheme can also target zero regret for every background. For two-hit footprints forming a forest in each region, the minimum number of additional disjoint partition sums in a positive-mass region is its minimum vertex-cover size minus one (Appendix~\ref{app:readone}). Thus twenty extra sums guarantee exact reuse on this geometry for all readings and backgrounds, compared with 42 to specify the full within-region column allocation.
