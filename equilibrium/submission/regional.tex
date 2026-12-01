@@ -572,6 +572,31 @@ The first factor increases with $t$, by comparing the log derivatives of the int
 
 Exact calibration can resolve the law given $P_0$ and the shares. Two exact nontrivial blocked pressures with distinct surviving fractions $u<v<1$ give the increment ratio $(u^{-n}-1)/(v^{-n}-1)$. It is strictly increasing in $n>0$: with $A=-\log u>B=-\log v>0$, its log derivative is $A/(1-e^{-nA})-B/(1-e^{-nB})>0$. The ratio determines $n$ and either pressure determines $S$. This exact-data identification and the chart-limited ambiguity both concern the stated pressure-law family.
 
+\paragraph{From exact identification to finite calibration accuracy.}
+\label{app:four-channel-pressure-accuracy}
+Keep complete nominal shares and $P_0$ exact. Consider remeasuring only the non-target blocked pressures at the same flow. For case 5, one measured pressure is insufficient even if the choice depends on the nominal record and the read itself is exact. We give one source-compatible nominal vector and law with case-5 pressure $2723.68$ mbar. For each of the four possible read locations, an opposing law shares the nominal vector, exactly matches the chosen pressure and fits the other calibration intervals. All four opposing case-5 pressures are below $2420$ mbar. To enforce equality at a chosen mask $i$, set the opposing residual head to $(P_i-P_0)/(W_i^{-n}-1)$ at its chosen exponent $n$. This identity fixes the selected pressure. The remaining pressure and nonnegative-loss inequalities are checked with outward rational powers.
+
+Two sufficiently accurate calibration pressures do suffice. Write $D_k=P_k-P_0=A(e^{n a_k}-1)$ with $A=P_0-S$ and $a_k=-\log W_k$. The chart intervals for case 4 force the reference exponent to exceed the opposing exponent at case 5: their respective ratios $D_5/D_4$ are strictly ordered. Take two calibration masks $i,j$ with disjoint ordered pressure intervals, $a_5>a_i>a_j$. Define
+\[
+ K(n)=\frac{L_n(a_5)-L_n(a_j)}{L_n(a_i)-L_n(a_j)},\qquad
+ L_n(a)=\frac{a}{1-e^{-na}} .
+\]
+This is the slope of $\log(D_5/D_j)$ as a function of $\log(D_i/D_j)$. With $y=e^{na}-1$, $n L_n(a)=(1+1/y)\log(1+y)$. Its derivative in $y$ equals $\int_0^1 t/(1+yt)\,dt$ and decreases. Concavity yields
+\[
+ K(n)\le \frac{e^{n(a_5-a_j)}-1}{e^{n(a_i-a_j)}-1}.
+\]
+The right side increases with $n$ by the increment-ratio argument. Thus $K$ between the two exponents is at most the ratio at the reference exponent, bounded by
+$(P_5^+-P_j^+)/(P_i^- - P_j^+)$ using the printed pressure intervals. Integrating the slope with upper bound $\bar K$ gives a bound on the log ratio of the two target increments. If the two model pressures at each calibration mask are within $2e$, their target increments must satisfy
+\[
+ \frac{D_5^{\mathrm{ref}}}{D_5^{\mathrm{opp}}}
+ \le \left(1+\frac{2e}{P_i^- -P_0}\right)^{\bar K}
+     \left(1+\frac{2e}{P_j^- -P_0}\right)^{\bar K-1}.
+\]
+The required ratio to cross the cap is at least
+$(P_5^- -P_0)/(2500-P_0)$. For cases 4 and 2 the rational choice $\bar K=23/4$ gives a strictly smaller right side at $e=1.25$ mbar. Thus no single pair of measurements with that error radius can fit both verdicts on the matched nominal record. A physical-model witness gives ambiguity at a common radius of $3.62$ mbar for these same masks. These bounds leave an intermediate accuracy range open.
+
+The lower cap behaves differently under the observed intervals. At one compatible normalized vector and fixed exponent, choose the shared loss so that case 3 lies exactly on the 1000 mbar cap and all four other blocked pressures lie strictly inside their chart intervals. Small opposite changes in shared loss produce opposite strict verdicts while leaving all four calibration pressures arbitrarily close. Consequently no positive error radius suffices uniformly over models compatible with that chart, even for four remeasurements. This is a consequence of the observed interval reaching the cap. \texttt{four\_channel\_pressure\_accuracy.py} verifies the shared nominal witness, the cap-crossing interior, and each rational accuracy certificate.
+
 \paragraph{Independent gravimetric checks on local branch flow.}
 \citet{kandlikar2009} weighed flow from each of four parallel water tubes and also estimated individual flow from local entrance-pressure measurements. We replayed the two published numerical vectors from Tables 3 and 4. The first uses a $34$ mm addition on tube 1. The second adds another $23$ mm on tube 2, keeping the first addition. The inlet setting was $50$ mL/min, and the sums of the printed weighed branch flows were $48.313$ and $47.482$ mL/min. Normalizing each vector by its measured sum, a branch law with resistance proportional to length predicts that the second tube's share changes from $28.46\%$ to $23.73\%$. The measured final share was $19.41\%$. The authors' calibrated local-pressure method estimates $18.28\%$ from measurements taken in the changed state. Among the unmodified tubes, the largest change in their within-group shares was $0.34$ percentage points. Thus an unchanged-branch model captures much of the structure, while the tube-length-only change misses the measured response magnitude. The added-length factor is $0.782$ under that model, compared with an effective conductance factor $0.605$ inferred retrospectively from both weighed vectors. The pressure-proxy shares differ from the weighed shares by at most $1.17$ percentage points in these two published vectors. These discrepancies are observed errors from calibrated pressure readings, separate from the mathematical error budget for individual shares. The study reports entrance pressure and branch flux for local calibration. It supplies no paired system-pressure decision or probe timing for this comparison.
 \paragraph{Pressure qualification on separate mapped windows.}\label{app:heldout-pressure-acceptance}

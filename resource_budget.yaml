@@ -350,3 +350,9 @@ four_channel_matched_flow:
   observed_cpu_seconds: 14.63
   verification: 782 law points, four joint LPs, twelve exact matched vectors, 444 continuous loss bins and tail bound
   gpu: 0
+
+four_channel_pressure_accuracy:
+  budget: 120 serial local CPU seconds, published figure replay only
+  observed_cpu_seconds: 0.56
+  verification: five rational two-mask tolerances, four independent fixed-mask LPs, four exact adaptive anchor equalities
+  gpu: 0
