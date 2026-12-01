@@ -325,3 +325,10 @@ regional_independent_blockage:
   observed_cpu_seconds: 44.81
   verification: 468 settings, 22212 original-footprint reply LPs, 3744 policy-class LPs
   gpu: 0
+
+regional_read_calibration:
+  budget: 60 serial local CPU seconds, no training or PDE solves
+  observed_cpu_seconds: 6.87
+  verification: 35 settings, 5684 original-footprint pressure LPs
+  data_audit: Lehigh 2265766 published bytes, normal-operation sheet only
+  gpu: 0
