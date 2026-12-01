@@ -1,0 +1,54 @@
+\subsection{Which regions must adjust to a read?}\label{app:regional}
+At fixed strength, write $O_k(t)$ for the minimum top-$k$ pressure over all allocations compatible with reply $t$. A policy is judged on its largest excess over $O_k(t)$ over replies and requested tails. Put $m_g(t)$ for the remaining mass in region $g$, and $C_g$ for its footprint choices. Call a region responsive when its proportions can change with $t$. Constant proportions in the queried region still allocate less total mass as the read increases. A globally affine \emph{allocation} in that region has constant proportions, since every column mass vanishes at the upper endpoint.
+
+\begin{proposition}[Pricing a responsive region]\label{prop:regional}
+Choose finitely many reply--tail pairs, nonnegative weights summing to one, and, at each pair, a pressure supporting plane and a compatible competing allocation. Subtract the competitor's pressure from the plane. Collect the weighted constant and known background terms in $b$, and denote the resulting aggregate linear price of footprint $c$ at reply $t$ by $p_{gc}(t)$. Add all terms at an identical reply before pricing its allocation. Define
+\[
+\begin{aligned}D_g&=\min_{c\in C_g}\sum_t m_g(t)p_{gc}(t),\\
+ A_g&=\sum_t m_g(t)\min_{c\in C_g}p_{gc}(t).\end{aligned}
+\]
+If only regions $S$ can adjust their proportions, their smallest possible worst excess is at least
+\[
+ b+\sum_g D_g-\sum_{g\in S}(D_g-A_g).
+\]
+For a background of globally affine allocations, replace $D_g$ by
+\[
+ \sum_{e=0}^1 m_g(e)\min_{c\in C_g}\sum_t h_e(t)p_{gc}(t),
+ \qquad (h_0,h_1)=(1-t,t).
+\]
+For fixed $S$, the supremum of these bounds over finite challenges equals the best worst excess when the regions in $S$ can respond arbitrarily.
+\end{proposition}
+
+\begin{proof}
+Each supporting plane minorizes the actual tail pressure, and the competitor costs at least $O_k(t)$. Thus any policy's maximum excess dominates their weighted difference. On a simplex the smallest linear price is attained by placing its mass on a cheapest footprint. A constant proportion chooses this footprint once, an affine allocation chooses one per endpoint, and a free region chooses one per distinct reply. This realizes the displayed minimum simultaneously in the product of the regional simplices. With a free exchange limited to some columns, combine them into one choice with their pointwise minimum price. In particular, subtracting the $r$ largest savings bounds every support of size at most $r$ for the same challenge.
+
+For the converse fix a tolerance strictly below the infimum for $S$. For each reply, the background endpoint parameters admitting some free allocation meeting all targets form a compact convex set by projection of the closed convex constraints on products of mass simplices. These sets have empty intersection, since feasible free allocations could otherwise be chosen separately at every reply. Compactness of the background parameter domain yields finitely many conflicting replies. On this finite product the maximum excess exceeds the tolerance at every feasible point. At each point take the active top-$k$ subset, its reciprocal tangents and an optimal compatible competitor. The resulting affine excess exceeds the tolerance there and on a relative open neighborhood. A finite subcover suffices. Finite convex minimax for the resulting affine functions gives a probability mixture whose minimum over allocations still exceeds the tolerance. This proves the supremum claim, including arbitrarily small strict gaps.
+\end{proof}
+
+The price decomposition is linear optimization over simplices. The finite separation uses standard compactness and convex minimax. Mixed static and adjustable variables are classical, and \citet{weizhang} characterize zero adjustability for robust linear programs. \citet{zhenadjust} eliminate selected adjustable variables from linear constraints. Here the comparator changes at every physical reply, one allocation serves both concealed pressure objectives, and the competing costs have the reciprocal Darcy law. The lower holds even if every untested region reacts arbitrarily. Our constructive upper uses clipped equalization wherever two adjacent footprints exchange mass. With affine background hits $a(t),b(t)$ at the two affected scenarios and affine pool mass $r(t)$, set $x(t)=\min\{r(t),\max\{0,(b(t)-a(t))/2\}\}$. The constant-sum argument above applies at each reply; other targets and the optimum still range over the original full interface.
+
+\paragraph{The two necessary regions in a reservoir.}
+For SPE10 layer 24 the read discloses column 11 of region 15. Its remaining columns 12 and 13 both enter blockage 13, so moving mass changes only hits 12 and 14, in opposite directions. Forcing region 15 to remain affine gives a worst-excess lower bound of $0.10242\%$ even with the other 21 regions free. Another finite challenge bounds the excess by at least $0.07670\%$ if region 4 keeps fixed proportions, even with region 15 free. A feasible policy keeps 20 regions fixed, varies region 4 affinely and balances the two hits in region 15. Its single bend is at $t=0.62161$ (rounded); the continuous upper is $0.064412\%$ of nominal pressure on both native assemblies. Thus the least number of responsive regions is two, and only region 15 needs nonlinear allocation. The same certificates give this classification throughout the tolerance interval $[0.064412\%,0.07670\%)$. The support of a good policy can be small even when the compatible hit space has high dimension.
+
+\paragraph{Changing the read moves the necessary bend.}
+Of 28 previously examined reservoir and aquifer locations, the archived challenges force one identified region to bend at 18, with all other regions free. In 17 cases it is the read region. The exception is a mapped conductivity window from Descalvado. Both reads considered here disclose part of the same region 21. Reading column 29 forces region 8 to bend, on the highest-two target alone. Its columns 25 and 26 span different blockages from the read. Reading column 31 forces region 21 itself to bend. The table gives conservative bounds across the digital and two native assemblies. In both cases the upper comes from balancing one adjacent pair with every other region affine. The lower allows every other region arbitrary motion. These matched upper and lower bounds identify the unique region that can supply the sole bend at each read. The two targets share one rule in each column.
+\begin{center}
+\small\begin{tabular}{@{}lrr@{}}
+\toprule
+Read column in region 21 & 29 & 31\\\midrule
+Region forced to bend & 8 & 21\\
+Balanced common upper (\%) & 0.062754 & 0.064530\\
+Common lower with affine region (\%) & 0.070652 & 0.221773\\
+Top-two lower with affine region (\%) & 0.070652 & 0.120390\\
+\bottomrule
+\end{tabular}
+\end{center}
+The other ten archived locations have no such strict lower from these challenges. The comparison uses modeled blockages on mapped aquifer facies and two reads of one window.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.9\textwidth]{../reuse/regional-aquifer.pdf}
+\caption{At left, grayscale gives log relative conductivity in the Descalvado window; outlines mark the named regions and vertical strokes mark the two read columns. At right, each deployed policy's nonlinear part gives the mass in column 25 of region 8 (solid) or column 29 of region 21 (dashed), divided by that region's original mass. The other regions have affine column masses.}\label{fig:regional}
+\end{figure*}
+
+\paragraph{Effect of the observation interface.}
+We restored all 22 regional simplices and 33 tapered positions on the same 48 scanned-rock sections used above, freezing read 41, half strength and the tolerance before examining these outcomes. The first pass certified 47 common affine rules. A finer interval check certified the last Doddington rule at $0.065167\%$. All 48 therefore admit affine use for both targets. Fixed proportions across all regions suffice on exactly 19 sections (10 sandstone, 6 Ketton, 3 Estaillades); explicit challenges exclude them on the other 29. For seven of those 29 sections, one affine-responsive region provably suffices. The remaining 22 have lower and upper bounds on the number required. The two tests change both the energy readout and the blockage catalogue. They share three material volumes. Pressure and local energy were computed by the flow model.

@@ -1,0 +1,49 @@
+rock,index,z,sha256,initial_common,final_common,fixed_lo_min,responsive_regions_min_lower,responsive_regions_min_upper,witness_regions,max_upper,disclosure_crossing
+doddington,0,17,40baccd91963f936073930fc840087aaf3fdaf25973c042633e446ba8f7d99c9,shared affine passes,shared affine passes,0,0,0,,3698428,0
+doddington,1,53,7456a300c24d40ea9024a96332d5836d396d79ccf57b64382e2ceca8faed0874,shared affine passes,shared affine passes,0,0,0,,1551062,0
+doddington,2,89,56e9e66e8de4544faa9fc9c2a536a70b677cefd9c69523c20072da1df0b095f4,unresolved,shared affine passes,691807869,1,10,3 4 5 6 7 8 16 17 18 20,651669560,0
+doddington,3,125,a45000909e7d578243fe4d84e0215941b76a6263d7eef5f8083b3a80c3ef2aea,shared affine passes,shared affine passes,1365246681,1,13,0 1 2 3 4 5 6 7 12 13 14 16 17,4952978,0
+doddington,4,161,f80961799f0b5d1955d7bcbabc6137c246ef38c941254a9e16b5d0955e6dd6dc,shared affine passes,shared affine passes,0,0,0,,2072625,0
+doddington,5,197,f0f6ea9098c72a529c4aee70aefc21466258c8825ee54de6703a0e8513182519,shared affine passes,shared affine passes,0,0,0,,3242599,0
+doddington,6,233,dd1a80c80f95fd81255b16cac211f99445f25f2c343900c68c9ce8c5ae5a1c2e,shared affine passes,shared affine passes,0,0,0,,2890204,0
+doddington,7,269,532adea9d9fd3252761fdf1278d76ed64282edf4b298d5c77bd1d73dd7904f91,shared affine passes,shared affine passes,0,0,0,,623167299,0
+doddington,8,305,5d10414b997c27822896bb62b97c47d707951cc1eb52929a6478f86f382ed36f,shared affine passes,shared affine passes,0,0,0,,5439120,0
+doddington,9,341,28a4aa214f60877a10b11273040321662013d765574dd4f9a0469cdfa62722c4,shared affine passes,shared affine passes,0,0,0,,297860988,0
+doddington,10,377,4a63fe166380e4a3b70ca4669161e18017375c7efe317cea2837a1efde211bac,shared affine passes,shared affine passes,1758259085,1,12,1 2 3 4 5 6 9 12 13 14 16 17,455171144,0
+doddington,11,413,82861782b93e9761e3717bc26c46eadccd98daa9eaaea4800adaacabad47777b,shared affine passes,shared affine passes,0,0,0,,82592573,0
+doddington,12,449,82dff02958c6bfa62c42d5e7247887d5b85f9a328a748155692a77e1e6e01fe9,shared affine passes,shared affine passes,0,0,0,,613960319,0
+doddington,13,485,388fc6ca6600d81910ef51fecf6ff6bae70a7445b31f694baabb9c579ba487ae,shared affine passes,shared affine passes,1699930762,1,1,3,588729347,0
+doddington,14,521,1c99d33a1350903be8d3d62b2636ac0f94920cceec19441c365edd4ada45d272,shared affine passes,shared affine passes,3126584493,1,1,3,451347457,0
+doddington,15,557,6ad6397cdf2e913bed5667146372dc70ce114a13dfc4f94d106a6d1628bb6b5a,shared affine passes,shared affine passes,916116900,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,444468843,0
+ketton,0,17,ed0b8110f54ec7f472eeb080ae26650d2ae281cb713673d33d9ba66e635e507d,shared affine passes,shared affine passes,1773667907,1,9,0 1 2 3 4 12 13 14 16,535212244,0
+ketton,1,53,da2b11861bdb1a2c45333771577e0c2edf7433076d97be745f002d348753208d,shared affine passes,shared affine passes,0,0,0,,638798310,0
+ketton,2,89,c9cc3e9c7c64321f357da4609f885b2c083eff389ca200b6eb73cad9d6291c1e,shared affine passes,shared affine passes,1221429367,1,14,3 4 5 6 7 8 9 14 16 17 18 19 20 21,485016724,0
+ketton,3,125,6cdc76a2aaab5ee40497c1505c918d9cf58c64923212cec6c72a388f9f6bab77,shared affine passes,shared affine passes,0,0,0,,2922647,0
+ketton,4,161,b0b9618382638da9f2a5c53612f74428fb7981ce76b36a030c24267a1854b9ad,shared affine passes,shared affine passes,964314091,1,3,3 4 14,498731775,0
+ketton,5,197,efcbb2102cb219f6ee051282d729090cffdf29e2e59f8cc412ab97d7605f92cd,shared affine passes,shared affine passes,1468425809,1,14,0 1 2 3 4 5 6 7 12 13 14 16 17 18,584089896,0
+ketton,6,233,bc41a8459334283c30f15627c9ff6780bc3994231e3ca04a9bb4774345f3dd0d,shared affine passes,shared affine passes,1540955575,1,1,3,419306637,0
+ketton,7,269,57a44e743f5b1c0cad134601c783535b38f0d26931466e764cc63e9ae8f0b6b6,shared affine passes,shared affine passes,0,0,0,,4014682,0
+ketton,8,305,6cf8f4478f8fda411555b970dddd58df82cf69559ab9aaf38006c539a7c3bb0a,shared affine passes,shared affine passes,739706499,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,205535454,0
+ketton,9,341,257e62cb37e7d2ff4e07f7fdcfc68ec28128642e48927a24d1d223645c2071fc,shared affine passes,shared affine passes,1031448527,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,575088441,0
+ketton,10,377,766c4d539d1a8477e4d552a136f6d2974688366ff578b43d86c942ac0e939fc2,shared affine passes,shared affine passes,0,0,0,,282037959,0
+ketton,11,413,81812bd441f736eac616f77577a670a6034e130acf0a887b6d064761c9a320f1,shared affine passes,shared affine passes,1651194408,1,9,0 1 2 3 4 5 13 14 16,646172300,0
+ketton,12,449,2975cf03c2365b6e7bcd307a5724f521883d94b18ed45abfb894891c0f7a33ca,shared affine passes,shared affine passes,1817443911,1,11,1 2 3 4 5 6 12 13 14 16 17,619020362,0
+ketton,13,485,794eee2ffff0c84fbaa7b28f548c47f60768f3cabdd4d4a8e35dfb3f0bbdb742,shared affine passes,shared affine passes,0,0,0,,3622024,0
+ketton,14,521,90a606cc4708bdd14c057eec5a25bb727cd4aece1dba27fa78fc393a5a5fde97,shared affine passes,shared affine passes,0,0,0,,3264189,0
+ketton,15,557,a1119cb29b7f28aea352e22047c3da3e07c8f4d2e57ae16dd31d54e5fc7b85ed,shared affine passes,shared affine passes,1015774771,1,1,14,613442705,0
+estaillades,0,17,de22f09edc87f648174f7fb5e5a6a611a30ea798ea2af7a75b7be33fd5dbe1b0,shared affine passes,shared affine passes,1120825296,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,585982418,0
+estaillades,1,53,ab8f43789ba6826b03b3a50257fa1304c1a01e5eda8c035f734039bb9fdfea0b,shared affine passes,shared affine passes,1101693649,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,296299741,0
+estaillades,2,89,b796b381fbb3c35a84e8f5ffcb94e9fe11c6b1be725bd5e4d11c1e4e1c99e56d,shared affine passes,shared affine passes,1054075387,1,1,14,582562701,0
+estaillades,3,125,279c690efb68cae6a554d758470be8582b90c2db528fa2f723ab57b836fd2ffc,shared affine passes,shared affine passes,1027698248,1,1,3,638858454,0
+estaillades,4,161,6a1ec6743166cf17475f082ab9d731c98b640bbff557334058aad1b5762406cc,shared affine passes,shared affine passes,1387193567,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,516792620,0
+estaillades,5,197,4c102c964b8e796b9441e59d50cd9303dddb74e420e6ccd16c6969f4226e7b17,shared affine passes,shared affine passes,1213729782,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,542512562,0
+estaillades,6,233,d1ef3ede7cddc439b3959a6fc94951e74cf8156be729dfc4108880c2274ed6b3,shared affine passes,shared affine passes,1034561657,1,15,0 1 2 3 4 7 9 12 13 14 16 18 19 20 21,128493266,0
+estaillades,7,269,534e3e84d0a5b9ec2a8b2a15675b7d775a4f0472ade73af67e9ec1ac4bdbf0be,shared affine passes,shared affine passes,929291672,1,19,0 1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20 21,600213759,0
+estaillades,8,305,c3d6797d57f7ca6aeb15405146fc36a2b064f3113b88164969dbd8eab70760ef,shared affine passes,shared affine passes,721912874,1,1,4,592231337,0
+estaillades,9,341,2624b9c023d136567c8102610124cc6e32924f3a180c7b55c9644d4949dd8916,shared affine passes,shared affine passes,1691828100,1,15,0 1 2 3 4 6 7 8 9 12 13 14 16 19 21,609680690,0
+estaillades,10,377,83a96f1fdbbaa6ad2f4bd3821839fb12170b6158c3f3015669a86297ea875d50,shared affine passes,shared affine passes,655720561,1,18,0 1 2 3 4 5 6 7 9 12 13 14 16 17 18 19 20 21,337582460,0
+estaillades,11,413,a68b6ae1da918aba68432f9cb74323f83cc1eacefeaae94164e5ced056ba9bc4,shared affine passes,shared affine passes,771136325,1,17,1 2 3 4 5 6 7 8 9 12 13 14 16 17 18 19 20,638288682,0
+estaillades,12,449,5038db475d59dfc30bf62d47fd45d745de7d977c8e3656bfc010ebe274345d36,shared affine passes,shared affine passes,0,0,0,,3572535,0
+estaillades,13,485,eb053e5aaa9925b71309f5dbe80e03369a2bfa3a71663b2a63dcc18e10157821,shared affine passes,shared affine passes,0,0,0,,576817982,0
+estaillades,14,521,c9f90332913aa8594917bd3665bb280872559cb90a18d570afee53b8fe5048c8,shared affine passes,shared affine passes,734856125,1,15,2 3 4 5 6 7 8 9 13 14 16 17 18 19 20,619818784,0
+estaillades,15,557,c955440a32ef60663f4d63c2658fbbe822dd3f3fa75a3e78e80e9ee3f09b4ecd,shared affine passes,shared affine passes,0,0,0,,474688354,0

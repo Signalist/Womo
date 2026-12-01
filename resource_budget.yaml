@@ -154,3 +154,12 @@ single_exchange:
   source_archives_bytes: [9616647, 6142905, 6188043]
   reused_pump_raw_reconstruction: {flow_solves: 36423, lp: 3111, cpu_s: 186.32}
   clean_replay: {nominal_solves: 96, input_archives_redownloaded: 3, transfer_cpu_s: 2.64, free_hinge_cpu_s: 3.33}
+regional_response_20261201:
+  discovery_cap: 18000 LPs and 540 single-thread CPU seconds
+  discovery_used: 937 primary LPs and 24.73 CPU seconds plus 487 off-order diagnostic LPs and 10.79 CPU seconds; 8 nominal verification calls including repeats
+  panel_repricing: 28 archived reads, 32 nominal calls, 4.53 single-thread CPU seconds
+  matched_aquifer: 3269 of 4000 LPs and 50.45 of 150 CPU seconds, 4 nominal calls across 2 distinct fields
+  ct_cap_per_rock: 8000 LPs and 360 single-thread CPU seconds, repeated verification assemblies counted separately
+  ct_primary: 6277 LPs, 86.22 CPU seconds, 96 nominal calls on 48 sections of three volumes
+  ct_secondary_and_last: 5613 LPs, 64.93 CPU seconds, 60 repeated nominal calls
+  independent_witness_checks: 2 nominal calls on discovery, 96 for CT and 2 for paired aquifer; separate from fitting and clean replay
