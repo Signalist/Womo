@@ -1,0 +1,11 @@
+{
+  "archive_url": "https://archive.ics.uci.edu/static/public/447/condition%2Bmonitoring%2Bof%2Bhydraulic%2Bsystems.zip",
+  "sha256": {
+    "configs/icml/hydraulic_guard.md": "a4e929b0b318cd60b0156f1bdc4bd436731bd7b6bc54a61e7c2f1f56656dd732",
+    "src/hydraulic_guard.py": "ed2d7ce0d29cae2334b9ebce3e0824ecb919a0697c710975ffa3ddbeb1a73c1e",
+    "src/spectral_guard.py": "807d24cdd7ecb48d91c3d9018f163df67c616ef21b8ac547077eb805552fe281",
+    "src/joint_decode.py": "a66c50642921c4563186e582773e112cdb7498dd1bd72b2d931136e8680e9232",
+    "src/joint_decode_experiment.py": "fba359aa8e1ac765767fd9ab44fdf0a851595b8f09017e3ba009c1571daf58a1",
+    "src/joint_decode_data.py": "27eda4efda0320558f9528e99804905e5cea2fe9bc721507fa75f78538f6af59"
+  }
+}
