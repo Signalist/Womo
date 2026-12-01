@@ -77,11 +77,9 @@ def series(archive, name):
     valid = [row for row in schedule if all(t in matched and t not in repeated for t in row)]
     windows = [np.stack([matched[t] for t in row]) for row in valid]
     if not windows:
-        raise ValueError(f"No complete time-grid windows in {name}")
+        return np.empty((0, len(OFFSETS), 6)), .01
     raw = np.stack(windows)
     keep = np.isfinite(raw).all(axis=(1,2))
-    if not keep.any():
-        raise ValueError(f"No valid complete windows in {name}")
     return raw[keep], .01
 
 
@@ -97,14 +95,24 @@ def example(values):
 
 
 def development(archive, manifest, board):
-    return [series(archive, manifest[k])[0] for k in sorted(manifest) if k[0] == board]
+    used, excluded = [], []
+    for key in sorted(manifest):
+        if key[0] != board:
+            continue
+        name = manifest[key]
+        raw, _ = series(archive, name)
+        if len(raw):
+            used.append(raw)
+        else:
+            excluded.append(Path(name).name)
+    return used, excluded
 
 
 def fit():
     ensure_sealed()
     with ZipFile(ARCHIVE) as z:
         manifest = members(z)
-        training, pilot = (development(z, manifest, board) for board in (1, 2))
+        (training, no_train), (pilot, no_pilot) = (development(z, manifest, board) for board in (1, 2))
     center = np.mean([raw[:, :6].mean(axis=(0,1)) for raw in training], axis=0)
     sd = np.sqrt(np.mean([((raw[:, :6]-center)**2).mean(axis=(0,1)) for raw in training], axis=0))
     if np.any(sd <= 0):
@@ -114,26 +122,28 @@ def fit():
     moments = calibrate(cal, model)
     lock = {"archive_sha256": digest(ARCHIVE), "archive_bytes": ARCHIVE.stat().st_size, "signature": signature(),
             "mean": center.tolist(), "std": sd.tolist(), "model": model, "moments": moments,
-            "development_runs": [len(train), len(cal)],
+            "development_runs": [len(train), len(cal)], "development_exclusions": [no_train, no_pilot],
             "development_windows": [sum(len(x.future) for x in batch) for batch in (train,cal)]}
     write(FIT, lock)
     print("training and pilot runs", lock["development_runs"], "windows", lock["development_windows"], flush=True)
 
 
 def summary(table, lock):
-    per_board = table.groupby(["board","condition"])[["sse_baseline","sse_coupling"]].mean()
+    eligible = table.loc[table.windows.gt(0)]
+    per_board = eligible.groupby(["board","condition"])[["sse_baseline","sse_coupling"]].mean()
     means = per_board.groupby("condition").mean()
     if tuple(per_board.index.get_level_values("board").unique()) != (3,4,5):
         raise ValueError("The held-out board indices do not match the protocol")
-    if len(means) != 40 or len(per_board) != 120:
-        raise ValueError("The original matched operating conditions are required")
+    complete = len(means) == 40 and len(per_board) == 120
     draws = np.random.default_rng(361203).integers(len(means), size=(50_000,len(means)))
     frames = means.to_numpy()[draws].mean(axis=1)
     by_board = per_board.groupby("board").mean()
     both = means.mean()
     interval = np.quantile(np.sqrt(frames[:,1]/frames[:,0]), [.025,.975])
     board_ratios = np.sqrt(by_board.sse_coupling/by_board.sse_baseline)
-    result = {"archive_sha256": lock["archive_sha256"], "heldout_runs": len(table),
+    result = {"archive_sha256": lock["archive_sha256"], "heldout_runs_scheduled": len(table),
+              "heldout_runs": len(eligible), "complete_condition_census": complete,
+              "excluded_empty_runs": table.loc[table.windows.eq(0), "source"].tolist(),
               "heldout_windows": int(table.windows.sum()), "condition_count": len(means),
               "heldout_boards": [3,4,5], "audit_rmse_baseline": float(np.sqrt(both.sse_baseline)),
               "audit_rmse_coupled": float(np.sqrt(both.sse_coupling)),
@@ -143,7 +153,7 @@ def summary(table, lock):
               "maximum_worst_ratio": float(table.max_worst_ratio.max()),
               "maximum_white_noise_difference": float(table.max_noise_difference.max()),
               "median_seconds_per_row": float(table.seconds_per_row.median()),
-              "primary_confirmed": bool(interval[1] < 1 and board_ratios.max() < 1)}
+              "primary_confirmed": bool(complete and interval[1] < 1 and board_ratios.max() < 1)}
     write(SUMMARY, result)
     print(json.dumps(result, indent=2), flush=True)
 
@@ -160,9 +170,12 @@ def test():
             if board <= 2:
                 continue
             raw, spacing = series(z, name)
-            sample = example((raw-lock["mean"])/lock["std"])
-            rows.append({"board": board, "condition": condition, "repeat": repeat, "windows": len(raw),
-                         "seconds_per_row": spacing, **score(sample, lock["model"], lock["moments"])})
+            row = {"board": board, "condition": condition, "repeat": repeat, "windows": len(raw),
+                   "seconds_per_row": spacing, "source": Path(name).name}
+            if len(raw):
+                sample = example((raw-lock["mean"])/lock["std"])
+                row.update(score(sample, lock["model"], lock["moments"]))
+            rows.append(row)
     table = pd.DataFrame(rows)
     table.to_csv(TABLE, index=False)
     summary(table, lock)
