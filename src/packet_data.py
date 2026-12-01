@@ -1,6 +1,6 @@
 """Acquire chronologically separated pilot and confirmation windows from pinned releases."""
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor,ThreadPoolExecutor
 import hashlib
 import json
 from pathlib import Path
@@ -75,7 +75,8 @@ def inputs(scene,stage):
         verify_lock(scene)
     j = STAGES.index(stage)*2
     jobs = [(scene,r,stage,t) for r in cases(scene) for t in STARTS[scene][j:j+2]]
-    with ThreadPoolExecutor(6) as pool:
+    executor = ProcessPoolExecutor if scene=="convection" else ThreadPoolExecutor
+    with executor(6) as pool:
         hashes = list(pool.map(prepare,jobs))
     report=OUT/f"packet_{scene}_{stage}_inputs.csv"
     data=pd.DataFrame(hashes).sort_values(["sim","start"]).to_csv(index=False)

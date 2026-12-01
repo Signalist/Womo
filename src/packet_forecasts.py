@@ -74,6 +74,7 @@ def run(scene,stage,threads):
     bank_hash = pd.read_csv(OUT/f"packet_{scene}_bank.csv").set_index(["sim","model"]).sha256 if stage!="bank" else None
     records = []
     swaps = []
+    directional = []
     bank_info = []
     models = {m:Native(scene,m) for m in (*MODELS[scene],"persistence")}
     for r in cases(scene):
@@ -102,10 +103,10 @@ def run(scene,stage,threads):
                         mean = .5*(delta+cached.pop(model))
                         file.parent.mkdir(exist_ok=True,parents=True)
                         np.save(file,mean)
-                        bank_info.append(dict(**base,sha256=hashlib.sha256(mean).hexdigest(),spread=mse(delta[:,~refresh]-mean[:,~refresh])))
+                        bank_info.append(dict(**base,sha256=hashlib.sha256(np.ascontiguousarray(mean)).hexdigest(),spread=mse(delta[:,~refresh]-mean[:,~refresh])))
                     continue
                 bank = np.load(file,mmap_mode="r")
-                assert hashlib.sha256(bank).hexdigest()==bank_hash.loc[(sim,model)]
+                assert hashlib.sha256(np.ascontiguousarray(bank)).hexdigest()==bank_hash.loc[(sim,model)]
                 mean = bank[:,label]
                 vals = {name:v[:,label] for name,v in p.items()}
                 vals["K"] = vals["C"]+mean
@@ -117,6 +118,11 @@ def run(scene,stage,threads):
                     assert len(set(losses.values()))==1 and mse(innov)==0.
                 records.append(dict(**base,start=t,**losses,a=inner(err,innov),v=mse(innov)))
                 if stage=="test":
+                    if model!="persistence":
+                        from directional_audit import score_window
+                        sigma = .01*np.sqrt(mse(velocity[:n].astype(float)))
+                        design = score_window(velocity[n+k:n+2*k],velocity[n-1],p["O"],p["C"]+bank,refresh,sigma)
+                        directional.extend(dict(**base,start=t,**v) for v in design)
                     e=truth-vals["C"]
                     if w==0:
                         cached[model] = (e,d)
@@ -134,7 +140,9 @@ def run(scene,stage,threads):
         pd.DataFrame(bank_info).to_csv(OUT/f"packet_{scene}_bank.csv",index=False)
     else:
         pd.DataFrame(records).to_csv(OUT/f"packet_{scene}_{stage}.csv",index=False)
-        if swaps: pd.DataFrame(swaps).to_csv(OUT/f"packet_{scene}_swap.csv",index=False)
+        if swaps:
+            pd.DataFrame(swaps).to_csv(OUT/f"packet_{scene}_swap.csv",index=False)
+            pd.DataFrame(directional).to_csv(OUT/f"packet_{scene}_directions.csv",index=False)
 
 
 if __name__=="__main__":
