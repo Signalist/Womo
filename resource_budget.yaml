@@ -280,3 +280,9 @@ noisy_objectives_and_pneumatic_control:
   measured_control: five pressure pairs parsed from a checksum-pinned publisher PDF
   hardware: serial local CPU, no PDE solves and no training
   gpu: 0
+
+regional_read_shift:
+  main: four bounded sensor radii and exact rational transport integrals
+  verification: twelve four-quadrant LPs on binned joint laws and physically feasible reversal witnesses
+  hardware: serial local CPU, no PDE solves and no training
+  gpu: 0

@@ -194,6 +194,27 @@ With $a$ measured, use reports $z,p$ with exact optimal hit $p$. At $z$, the con
 
 For the true pressure verdict at $h=2/3$, one report always allows a passing state. A report of $c$ can be forced to be ambiguous precisely when $c>h-r-2d$ at the true state. The factor two allows both the true report error and a distinct compatible state. The analogous conditions are $x>h-q-2d$ for either remote read and $a<1-h+2d$ or $b<1-h+2d$ for the other local reads. These follow by maximizing $c+x$ with the selected share in its possible $2d$ interval. Under the previous uniform split law, put $v=(1-h+2d)/q$. The worst-over-report fallback probabilities are $v^2$ for column 2, $2v-v^2$ for columns 0 and 1, and $qv/r$ for either remote column. Column 2 uniquely minimizes fallback throughout the error interval. At $d=.01$ its fallback probability is $2809/8100$, compared with $53/60$ for a remote certificate-optimal read. The probabilities average over true states and maximize over reports at each state. They use a bounded-error sensitivity, without assuming that a lab instrument has this radius.
 
+\paragraph{Sharp robustness of the placement conflict to flow redistribution.}\label{app:read-shift}
+At the high cap, put $u=h-r-2d$, $v=h-q-2d$ and assume both lie in the interior of their regions. The worst-report fallback score of a true state is $\mathbf1\{c>u\}$ for reading $c$ and $\mathbf1\{x>v\}$ for either remote read. Because $a,b\le q-c$, their respective fallback sets contain that of $c$. Thus the score difference $J=\mathbf1\{x>v\}-\mathbf1\{c>u\}$ suffices to test the preference across the full probe menu, for any joint law. Changing cross-region dependence at fixed marginals preserves this difference.
+
+Measure displacement between full share vectors by half their $\ell_1$ distance. This is the fraction of nominal flow moved between branches. Every move costs at least $|c-c'|+|x-x'|$ by the two mass balances. Equality is attainable for any target $c',x'$ by splitting $q-c'$ in the old $a:b$ proportion, and using $r-x'$ for the fifth share. If the old local remainder is zero, any new proportion attains equality. The projected distance therefore captures the minimum physical transport cost needed to change the two relevant marginals.
+
+Let the initial law have $\Delta=\mathbb E[J]>0$. A beneficial crossing increases $c$ through $u$ or decreases $x$ through $v$, each lowering $J$ by one. For prospective costs up to $t$, the available crossing mass is
+\[
+ M(t)=\Pr(u-t\le c\le u)+\Pr(v<x\le v+t).
+\]
+The two moves can be applied together, and their costs add. Any law with $\mathbb E[J]\le0$ requires an expected count of at least $\Delta$ beneficial crossings in a coupling. Minimizing the cost selects the cheapest $\Delta$ units from $M$, by the same transport-ordering argument used for robust chance constraints \citep{chen2024chance}. More precisely, take all crossings of costs below the first cutoff $\tau$ with $M(\tau)\ge\Delta$, and just enough of the cost-$\tau$ mass to reach $\Delta$. Conversely, these selections give a feasible flow redistribution. Move the selected $c$ values to just above $u$ and the selected $x$ values to $v$. The resulting arbitrarily small cost overhead at the open boundary gives the infimum in the full-state transport distance, with fractional selection at any atom. Both the cutoff and the infimum use only the two marginals.
+
+For the uniform-split reference law and the paper's original $q,h$, let $L=1-h+2d$. Then $\Delta=L/r-L^2/q^2$. The cutoff is inside both regions, and it satisfies
+\[
+ \frac{2L\tau+\tau^2}{q^2}+\frac{\tau}{r}=\Delta.
+\]
+Integration gives the sharp redistribution radius
+\[
+ \rho_* = \left(\frac{L}{q^2}+\frac{1}{2r}\right)\tau^2+\frac{2\tau^3}{3q^2}.
+\]
+Below the radius, $c$ remains preferable to either remote read. The infimum itself cannot be attained for this continuous reference because some cheapest local mass must cross strictly above $u$. For any budget above the radius, move a little extra mass around the cutoff to make the remote read strictly preferable. Differentiating the cutoff equation gives $d\rho_*/dL=\tau(1/r-(2L+\tau)/q^2)>0$ on $0\le d\le.01$, since the cutoff is below $.15$ there. Thus the radius increases from $3.0170\%$ to $3.0801\%$ of nominal flow as the report error rises from zero to one percent. These are distribution-shift distances relative to the specified reference law. More generally, with budget $\rho<\rho_*$, replace $\tau$ by the cutoff whose integrated cost equals $\rho$. The infimum remaining fallback gap is $\Delta-M(\tau)$ by the same cheapest-crossing argument. At $d=.01$ and $\rho=.01$, the gap is at least $23.3740$ percentage points. A separate calculation transports binned joint laws to all four threshold quadrants. Midpoint binning with $n$ bins per coordinate changes the reference law by at most $1/(4n)$, since the two marginal densities are affine and the mean absolute distance to a bin midpoint is one quarter of its width. The triangle inequality gives the same bound on the distance to reversal. The bin limits and a feasible reversal near $\rho_*$ are independently checked.
+
 \paragraph{Exact decisions from an arbitrary feasible report.}\label{app:interval-branch-decisions}
 Intersect each report's error interval with the physical share range. Unread shares have their full physical ranges. Write $[\ell_z,u_z]$ for these intervals, with $y=r-x$. The remote interval becomes
 \[
