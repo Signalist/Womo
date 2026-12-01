@@ -21,11 +21,14 @@ DESIGNS = ("combined", *BASELINES, "two_settings")
 
 
 def pair_data(path, start):
-    d = np.load(path)
-    clock = d["ts"] - d["ts"][0]
-    vectors = d["xyz"]
-    if not (np.diff(clock) > 0).all():
-        raise ValueError(f"Nonmonotonic topic timestamps: {path}")
+    with np.load(path) as d:
+        clock = d["ts"]
+        vectors = d["xyz"]
+    clock = clock - clock[0]
+    order = np.argsort(clock, kind="stable")
+    clock = clock[order]
+    last = np.r_[clock[1:] != clock[:-1], True]
+    clock, vectors = clock[last], vectors[order[last]]
     if clock[-1] < (start + 599.60) * SECOND_NS:
         raise ValueError(f"Compressed prefix does not reach the frozen time split: {path}")
     seconds = np.arange(start, start + 600)
@@ -144,7 +147,7 @@ def stats(frame):
             "test_pairs": len(data), "complete_30_second_blocks": len(complete),
             "projected_pilot_noise_variance_ratio": float(variances[1] / variances[0]),
             "locked_comparator": baseline,
-            "pilot_modeled_regret_ratio": modeled["combined"] / modeled[baseline],
+            "pilot_modeled_mixed_risk_ratio": modeled["combined"] / modeled[baseline],
             "test_mixed_risk_by_rule": mean.to_dict(),
             "test_primary_ratio": mean["combined"] / mean[baseline],
             "test_primary_ratio_descriptive_interval": interval.tolist(),

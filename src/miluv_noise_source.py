@@ -60,8 +60,7 @@ def fetch_member(source, member, repeat):
             data = checked_range(source, low, min(low + step, start + expected) - 1)
             out.write(data)
     if repeat:
-        if hashlib.file_digest(temporary.open("rb"), "sha256").hexdigest() != hashlib.file_digest(
-                path.open("rb"), "sha256").hexdigest():
+        if file_hash(temporary) != file_hash(path):
             raise ValueError(f"Independently requested prefixes differed: {device}")
         temporary.unlink()
     else:
@@ -69,9 +68,18 @@ def fetch_member(source, member, repeat):
     return device
 
 
+def file_hash(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
 def fetch(repeat=False):
     source = json.loads(SPECS.read_text())
     DATA.mkdir(parents=True, exist_ok=True)
+    end = source["full_zip_size"]
+    tail = checked_range(source, end - 65536, end - 1)
+    if hashlib.sha256(tail).hexdigest() != source["index_tail_sha256"]:
+        raise ValueError("Archive directory digest changed")
     with ThreadPoolExecutor(max_workers=3) as pool:
         for device in pool.map(lambda member: fetch_member(source, member, repeat), source["members"]):
             print("Verified publisher byte range for", device, flush=True)
@@ -182,13 +190,37 @@ def parse():
     logs = [parse_prefix(m["name"].split("/")[1]) for m in members]
     (DATA / "sources.json").write_text(json.dumps(logs, indent=2) + "\n")
 
+def verify_messages():
+    from rosbags.typesys import Stores, get_typestore
+
+    codec = get_typestore(Stores.ROS1_NOETIC)
+    checked = 0
+    for record in json.loads((DATA / "sources.json").read_text()):
+        device = record["device"]
+        with np.load(DATA / f"{device}-raw-samples.npz") as samples:
+            for kind in record["topics"]:
+                with np.load(DATA / f"{device}-{kind}.npz") as series:
+                    for name in (key for key in samples if key.startswith(kind + "_")):
+                        msg = codec.deserialize_ros1(samples[name].tobytes(), "sensor_msgs/msg/Imu")
+                        index = int(name.split("_")[-1])
+                        stamp = msg.header.stamp.sec * SECOND_NS + msg.header.stamp.nanosec
+                        vec = msg.angular_velocity
+                        np.testing.assert_array_equal([vec.x, vec.y, vec.z], series["xyz"][index])
+                        assert stamp == series["ts"][index]
+                        checked += 1
+    details = {"decoded_samples_identical": checked, "independent_decoder": "rosbags 0.11.2"}
+    Path("results/icml/miluv_directional_noise_decoder.json").write_text(json.dumps(details, indent=2) + "\n")
+    print(details)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("phase", choices=("fetch", "fetch-again", "parse"))
+    parser.add_argument("phase", choices=("fetch", "fetch-again", "parse", "verify-messages"))
     args = parser.parse_args()
     if args.phase == "parse":
         parse()
+    elif args.phase == "verify-messages":
+        verify_messages()
     else:
         fetch(repeat=args.phase == "fetch-again")
 
