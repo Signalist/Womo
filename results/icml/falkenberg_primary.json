@@ -1,0 +1,19 @@
+{
+  "valid_days": 21,
+  "eligible_windows": 110,
+  "scored_windows": 96,
+  "ridge_winner_days": 15,
+  "complete_rule": "largest",
+  "mean_difference": -0.006351393733904691,
+  "interval": [
+    -0.019913216321290242,
+    0.005473041805770638
+  ],
+  "three_retained_day_block_interval": [
+    -0.019871018500418287,
+    0.004819184254979424
+  ],
+  "days_selection_headroom": 0.07035662457140039,
+  "instrument_vector_rmse": 0.49961467461129444,
+  "maximum_elevation_drift": 0.0400009155274005
+}

@@ -95,3 +95,6 @@ USC-HAD分差RMSE下降时选错胜者的代价也下降,FAILED,configs/icml/pan
 USC-HAD主效应由第二种抽样实现复现,VERIFIED,configs/icml/panel_audit.md,USC-panel-replay,src/panel_replay.py,results/icml/panel_replay.json
 在秩二共谱同预算下固定方向严格优于自适应整窗采样的最坏评分均方误差,VERIFIED,paper/icml2027/panel_appendix.tex,panel-whole-window,src/panel_complete.py,results/icml/panel_complete.csv
 固定方向与自适应整窗的最坏选错代价可随奇异值比增长而分离,VERIFIED,paper/icml2027/panel_appendix.tex,panel-whole-window-regret,src/panel_complete.py,results/icml/panel_complete.csv
+Falkenberg实采单束相对冻结的不读数估计降低选错代价,VERIFIED,configs/icml/falkenberg.md,falkenberg-readout,results/icml/falkenberg_test_days.csv,results/icml/falkenberg_replay.json
+Falkenberg实采单束相对冻结等预算整窗降低选错代价,INCONCLUSIVE,configs/icml/falkenberg.md,falkenberg-primary,results/icml/falkenberg_test_days.csv,results/icml/falkenberg_primary.json
+Falkenberg整窗使用直接物理重建时的等预算选错损失,EXPLORATORY,src/falkenberg_replay.py,falkenberg-direct-full,results/icml/falkenberg_exact_days.csv,results/icml/falkenberg_replay.json

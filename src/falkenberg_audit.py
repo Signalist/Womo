@@ -232,7 +232,7 @@ def stats():
     for rule in ("one", *COMPLETE_RULES, "baseline", "fixed", "full", "lidar"):
         metrics = {k: daily[k].mean() for k in daily if k.startswith(rule + "_")}
         if rule + "_mse" in metrics:
-            metrics[rule + "_mse"] = np.sqrt(metrics[rule + "_mse"])
+            metrics[rule + "_rmse"] = np.sqrt(metrics.pop(rule + "_mse"))
         table.append(
             dict(
                 rule=rule, **{k.removeprefix(rule + "_"): v for k, v in metrics.items()}

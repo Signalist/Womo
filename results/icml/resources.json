@@ -229,5 +229,18 @@
     "panel_moment_programs": 30,
     "unequal_window_residual_programs": 9,
     "replay_draws_per_switched_full_panel": 65536
+  },
+  "falkenberg_field": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "lidar_publisher_archive_bytes": 147230913,
+    "independent_range_archive_bytes": 147230913,
+    "local_sonic_files": 52,
+    "local_sonic_bytes": 1814696,
+    "ridge_training_pairs": 1660,
+    "pilot_days": 7,
+    "test_paired_windows": 110,
+    "test_budget_windows": 96,
+    "test_days": 21
   }
 }

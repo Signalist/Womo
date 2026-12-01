@@ -1,0 +1,39 @@
+{
+  "audited_windows": 110,
+  "maximum_source_score_discrepancy": 4.381717211288105e-12,
+  "tower_to_vertical_lidar_metres": [
+    91.31742153161204,
+    91.31742153161204
+  ],
+  "exact_primary_difference": -0.006351393733904698,
+  "exact_against_no_read": {
+    "difference": -0.04566922690089772,
+    "interval": [
+      -0.08758296806675643,
+      -0.012520312831396683
+    ]
+  },
+  "exact_regret": {
+    "full_chronological": 0.035137711298381766,
+    "lidar_chronological": 0.015430194721140161,
+    "full_sorted": 0.03384771161559531,
+    "lidar_sorted": 0.014870252667308818,
+    "full_largest": 0.026101927256778654,
+    "lidar_largest": 0.01631648943462936,
+    "one": 0.019750533522873953,
+    "baseline": 0.06541976042377166
+  },
+  "primary_mc_mean_abs_discrepancy": {
+    "chronological": 0.00022598467157285512,
+    "sorted": 0.00023329311592359272,
+    "largest": 1.6521175961683877e-17
+  },
+  "retrospective_full_rule": "lidar_largest",
+  "retrospective_difference": {
+    "difference": 0.003434044088244593,
+    "interval": [
+      -0.009988210819631393,
+      0.016668272539468735
+    ]
+  }
+}

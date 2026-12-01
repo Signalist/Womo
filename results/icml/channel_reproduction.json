@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 192,
+  "review_archive_members": 208,
   "sha256_for_every_offline_member_matched": true,
   "deleted_and_rebuilt_products": 8,
-  "review_archive_sha256": "f5d162768315172a9417e1254de0ce22eb116fc0d1487cc7c0b2d4a5e9527c8e",
+  "review_archive_sha256": "5850b2b5df80befa33146126811fa047005c033f085e4888fdfa3e3e823a5be6",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -132,5 +132,27 @@
     "conic_replay_identical": true,
     "latex_rebuilt_from_review_zip": true,
     "paper_sha256": "907e501827e5dfb09f0f8ce5e756645164fee56acb9098ccf540516dc118bd41"
+  },
+  "falkenberg_release_check": {
+    "lidar_original_sha256": "b873354e573083d3a9a00c014b5863d25b1b29c5d99538a9712c9e6e22a46165",
+    "lidar_independent_range_retrieval_sha256": "b873354e573083d3a9a00c014b5863d25b1b29c5d99538a9712c9e6e22a46165",
+    "fresh_sonic_files": 43,
+    "all_manifest_entries_verified_before_and_after_replay": 207,
+    "all_score_files_replayed": {
+      "falkenberg_exact_days.csv": "4b68bfd066f4614807531c1a12acd5757a4eaec7a3d3bec7c27b1a9ff336e4de",
+      "falkenberg_fit.json": "e64ab1ff02930a5cdf59baf6c2e663f6f526a1fd39ed50032db4fd57cabab1a0",
+      "falkenberg_fit_sources.csv": "3e1634250da7f31fca7f83cad3ec5f0f670c0f77c34e75068c381650afd872af",
+      "falkenberg_pilot.json": "0846a5bba6150c71ebab796b92c479db9712558cafaad6bb1457a1846b39deab",
+      "falkenberg_pilot_sources.csv": "1690dcc8f4fef2b8a9bd3b2a33b830f6994e27ed6a4f96476ec55cfbf3700194",
+      "falkenberg_pilot_windows.csv": "5662fca94b55946c7824a6a77a3e9c85398fcf06c51cb8cec9b2c2890e7a9446",
+      "falkenberg_primary.json": "d06dece3380d21a0b90f927978cf62bc6adafc64351c8ccf31439f7c4482c04b",
+      "falkenberg_replay.json": "7bb3dcfeab393607d0d38618a5bbb48fcf9eeeb5aa5aeb4d25663b98719aba2d",
+      "falkenberg_summary.csv": "9660d5f3424282ef3a0f38c78a5c6bf2a27085080778222f1960b6b6c20a526c",
+      "falkenberg_test_days.csv": "f3cc657775170b0ae8bb7bf50438effef38ffcc0734344a73616635be0598b20",
+      "falkenberg_test_sources.csv": "90e22ad6546f4546afe9d83f10456d3ceb1690a43955d2c7598eb723f7cfb1ad",
+      "falkenberg_test_windows.csv": "9c07981d61434433c3433faa35b2fa0959721311f6769bad924d650130184fcb"
+    },
+    "latex_rebuilt_from_review_zip": true,
+    "paper_sha256": "e13999235a2cc2c9a02a32429c15d74cd46bde9a048d4c8f3a8059a987053faa"
   }
 }

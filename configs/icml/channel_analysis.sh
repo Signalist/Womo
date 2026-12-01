@@ -6,6 +6,7 @@ mkdir -p results/icml cache/tmp
 case "${1:-stats}" in
   stats)
     python src/panel_audit.py stats
+    python src/falkenberg_audit.py stats
     python src/panel_complete.py
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
@@ -32,6 +33,13 @@ case "${1:-stats}" in
     python src/panel_audit.py panels
     python src/panel_audit.py stats
     python src/panel_replay.py
+    ;;
+  falkenberg)
+    python src/falkenberg_audit.py fetch
+    python src/falkenberg_audit.py fit
+    python src/falkenberg_audit.py pilot
+    python src/falkenberg_audit.py test
+    python src/falkenberg_replay.py
     ;;
   acoustic)
     python src/acoustic_audit.py fit
@@ -98,5 +106,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac
