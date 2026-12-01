@@ -15,9 +15,10 @@ from simplex_cover import Simplex, Vertex
 
 BETA = F(1, 2)
 OUTPUT = HERE / 'reveal-39.json.gz'
+PRICE_OUTPUT = HERE / 'reveal-price-39.json.gz'
 
 
-def cover(row, loc, endpoints, tails, budget):
+def cover(row, loc, endpoints, tails, budget, tolerance, depth_limit):
     """One global rule; splitting intervals refines only its verification."""
     q = row['mass'][loc[0]]
     ends = [shares(condition(row, loc, s), x) for s, x in zip((0, q), endpoints, strict=True)]
@@ -35,10 +36,10 @@ def cover(row, loc, endpoints, tails, budget):
     while pending:
         a, b, depth = pending.pop()
         solver = Simplex([vertex(a), vertex(b)])
-        proofs = [solver.propose(k, budget, repair=True) for k in tails]
+        proofs = [solver.propose(k, budget, repair=True, tolerance=tolerance) for k in tails]
         if any(p is None for p in proofs):
             return None
-        if max(p['cap'] for p in proofs) > LIMIT and depth < 5 and b-a > 1:
+        if max(p['cap'] for p in proofs) > tolerance and depth < depth_limit and b-a > 1:
             m = (a+b)//2
             pending.extend([(m, b, depth+1), (a, m, depth+1)])
         else:
@@ -46,14 +47,16 @@ def cover(row, loc, endpoints, tails, budget):
     return cells
 
 
-def fit(row, idx, tails, budget):
+def fit(row, idx, tails, budget, *, price=False):
     loc = MENU[idx]
-    divisions, steps = 16, 60
+    divisions, steps = (64, 120) if price else (16, 60)
     if budget['lp']+(divisions+1)*len(tails)+steps > budget['max_lp']:
         return dict(tails=tails, status='unresolved', reason='LP cap')
-    model = synthesize(row, loc, (BETA,), divisions, steps, tail_sizes=tails)
+    model = synthesize(row, loc, (BETA,), divisions, steps, tail_sizes=tails,
+                       stop_at_exclusion=not price)
     budget['lp'] += model['reference_lps'] + model['master_lps']
-    cells = cover(row, loc, model['endpoints'], tails, budget)
+    tolerance = model['lower']+10**7 if price else LIMIT
+    cells = cover(row, loc, model['endpoints'], tails, budget, tolerance, 8 if price else 5)
     upper = max(p['cap'] for c in cells for p in c['proofs']) if cells else None
     lower = model['lower']
     status = 'pass' if upper is not None and upper <= LIMIT else 'unresolved'
@@ -65,17 +68,18 @@ def fit(row, idx, tails, budget):
                 reference_lps=model['reference_lps'], master_lps=model['master_lps'])
 
 
-def run(path):
-    budget = dict(start=process_time(), lp=0, max_lp=2000, cpu_cap=120)
+def run(path, price=False):
+    budget = dict(start=process_time(), lp=0, max_lp=3000 if price else 2000, cpu_cap=120)
     row = next(row for panel, _, i, idx, row in cases()
                if (panel, i, idx) == ('reservoir', '39', 44))
     cuts = read(DISCOVERY.name)['cuts']
     assert {c['k'] for c in cuts} == {1, 2}
     lower = check(row, MENU[44], cuts, BETA)
     assert lower > LIMIT
-    results = [fit(row, 44, [k], budget) for k in (1, 2)]
+    menus = ([2], [1, 2]) if price else ([1], [2])
+    results = [fit(row, 44, tails, budget, price=price) for tails in menus]
     elapsed = process_time()-budget['start']
-    assert elapsed <= 120 and budget['lp'] <= 2000
+    assert elapsed <= budget['cpu_cap'] and budget['lp'] <= budget['max_lp']
     write(path, dict(index='39', idx=44, beta=str(BETA), common_lower=lower,
                      results=results, lp=budget['lp'], cpu_seconds=elapsed))
     print('shared lower', lower, 'individual bounds',
@@ -85,5 +89,7 @@ def run(path):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--out', type=Path, default=OUTPUT)
-    run(parser.parse_args().out)
+    parser.add_argument('--out', type=Path)
+    parser.add_argument('--price', action='store_true')
+    args = parser.parse_args()
+    run(args.out or (PRICE_OUTPUT if args.price else OUTPUT), args.price)

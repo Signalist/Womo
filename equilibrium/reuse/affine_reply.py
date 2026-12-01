@@ -71,7 +71,8 @@ def exact_lower(row,loc,active):
     return floor(UNIT*offset)
 
 
-def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None,tail_sizes=range(1,M+1)):
+def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None,tail_sizes=range(1,M+1),
+               stop_at_exclusion=True):
     start=process_time()
     tails=np.asarray(tail_sizes,dtype=int)
     assert len(tails)>0 and list(tails)==sorted(set(tails)) and min(tails)>=1 and max(tails)<=M
@@ -153,7 +154,7 @@ def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None,tail_sizes=r
             value=exact_lower(row,loc,proposal)
             if value>lower:
                 lower,certificate=value,proposal
-            if lower>LIMIT:
+            if stop_at_exclusion and lower>LIMIT:
                 break
     endpoints=[allocated(e,x) for e,x in zip(ends,np.split(pair,2),strict=True)]
     for e,x in zip(ends,endpoints,strict=True):

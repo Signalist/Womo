@@ -127,7 +127,7 @@ class Simplex:
         chord=sum(w*v.cost[k-1] for w,v in zip(weights,self.vertices,strict=True))
         return chord-tail_costs(z)[k-1]
 
-    def propose(self,k,budget,repair=False):
+    def propose(self,k,budget,repair=False,*,tolerance=LIMIT):
         cost=np.zeros(self.n)
         cost[:self.nv]=[-float(v.cost[k-1]) for v in self.vertices]
         cost[-M-1]=1
@@ -158,13 +158,13 @@ class Simplex:
                     cap,t=stronger,equivalent
             if best is None or cap<best['cap']:
                 best=dict(cap=cap,w=w,t=t)
-            if cap<=LIMIT:
+            if cap<=tolerance:
                 break
             # Even the actual feasible comparator found in this relaxed LP can
             # sometimes disqualify the chord test; refinement is bounded.
             if repair:
                 lower=self.primal_gap(k,result.x)
-                if ceil_units(lower)>LIMIT+1:
+                if ceil_units(lower)>tolerance+1:
                     best['primal_lower']=int(lower*10**12)
                     break
             points.append(hit)
