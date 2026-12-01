@@ -57,7 +57,7 @@ def members(archive):
 def series(archive, name):
     schedule = [[start+offset for offset in OFFSETS] for start in range(0, 60_000, 2000)]
     wanted = set(tick for window in schedule for tick in window)
-    matched = {}
+    matched, repeated = {}, set()
     with TextIOWrapper(archive.open(name), encoding="ascii") as stream:
         for line in stream:
             if not (fields := line.split(maxsplit=1)):
@@ -69,10 +69,13 @@ def series(archive, name):
             if tick not in wanted:
                 continue
             values = np.fromstring(fields[1], sep=" ")
-            if values.shape != (8,) or abs(time-tick/100) > 5e-5 or tick in matched:
+            if values.shape != (8,) or abs(time-tick/100) > 5e-5:
                 raise ValueError(f"Unexpected native sample in {name}")
+            if tick in matched:
+                repeated.add(tick)
             matched[tick] = values[[0,1,2,4,5,6]]
-    windows = [np.stack([matched[t] for t in row]) for row in schedule if all(t in matched for t in row)]
+    valid = [row for row in schedule if all(t in matched and t not in repeated for t in row)]
+    windows = [np.stack([matched[t] for t in row]) for row in valid]
     if not windows:
         raise ValueError(f"No complete time-grid windows in {name}")
     raw = np.stack(windows)
