@@ -1,0 +1,28 @@
+{
+  "signature": {
+    "configs/icml/native_neighbors.md": "20c6078df448d5c5423556e8e4ac09aca0ad9984f47faccbedffdaa65c8a7e41",
+    "configs/icml/native_air_fit.json": "86f8432978323b57005033d0de7a660c299de740b4f895a80b642d6b4d6127f6",
+    "src/native_air.py": "59822f1b8b34d02449ff9eb1b2c3688b48c1554433373b7ecf75c2438014bdb5",
+    "src/native_exchange.py": "55e559e5628b70f6537d8a010ed175934baa9d27e7aa131e82822bfef409f944",
+    "src/native_exchange_weather.py": "906c2e9ea32599d77535ea3f6c2798f597a668af08419966c281a78cd975bb76",
+    "src/native_menu.py": "3cc987d40b804994c6d8ac4798d87f261851d37ad4887187c7096ee4e1a12b26",
+    "src/joint_decode.py": "a66c50642921c4563186e582773e112cdb7498dd1bd72b2d931136e8680e9232",
+    "src/native_slack.py": "6ccdeca26d324880713b836347bce2d170f08acae045bfe2085048ad7eed8a57",
+    "src/native_neighbors.py": "273461273849543b5ea29e522307e161500b6ea60358d4bd3034844b7e2d9352",
+    "src/native_neighbors_air.py": "aac886e6a5adaf28dd95e221ffe75767eef1e26397ada97af1c3b1ae7716e0cb"
+  },
+  "pairs": [
+    [
+      "Gucheng",
+      "Wanliu"
+    ],
+    [
+      "Guanyuan",
+      "Wanshouxigong"
+    ],
+    [
+      "Nongzhanguan",
+      "Tiantan"
+    ]
+  ]
+}
