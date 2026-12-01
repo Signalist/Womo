@@ -153,3 +153,4 @@ single_exchange:
   independent_exclusion_checks: {affine: 178, unrestricted_two_piece: 14}
   source_archives_bytes: [9616647, 6142905, 6188043]
   reused_pump_raw_reconstruction: {flow_solves: 36423, lp: 3111, cpu_s: 186.32}
+  clean_replay: {nominal_solves: 96, input_archives_redownloaded: 3, transfer_cpu_s: 2.64, free_hinge_cpu_s: 3.33}
