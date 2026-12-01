@@ -8,6 +8,9 @@ Rebuilds the main cohort summaries and figure, and checks the geometry against f
 Acoustic source mode: bash configs/icml/channel_analysis.sh acoustic
 Downloads the pinned MAT file directly from the original repository (source credit and checksum in configs/icml/acoustic_source.json). It refits ridge on the first 40% of the record, recreates the pilot and independently checks native velocity reconstruction and all 1,785 scored design/window/cell rows using a different linear solver and variance formula. Do not infer hardware energy from the simulated readout budget. The separate idealized directions use the composite Cartesian target; no raw instrument signals are copied into this archive.
 
+Field source mode: bash configs/icml/channel_analysis.sh cook
+Rebuilds the training fit, pilot choice, sealed scout probabilities and later model losses for the July 2 Signature500 day in the Cook Inlet release (Kilcher and McVey, DOI 10.15473/1876584, CC BY 4.0). The range downloader retrieves this day's netCDF from the publisher ZIP and checks its CRC. The reader checks SHA256 before analysis. An independent implementation within this project uses augmented least squares and reconstructs the raw-menu, time-sampling and full-audit choices. Only one field day contributes. Derived block scores are included for offline summaries.
+
 Mathematical solver check: bash configs/icml/channel_analysis.sh optimize
 The optional environment uses CVXPY 1.6.7 with Clarabel 0.11.1. It solves the complete rank-three orthant moment program on six spectra and six noise budgets and evaluates the seven off-threshold acoustic windows. The analytic claims are proved in the paper. Ordinary offline stats enumerates atoms up to rank seven and the all-rank bounds and figure can be used without a conic solver.
 

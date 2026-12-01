@@ -80,3 +80,7 @@ Re-downloaded the new operating and FSI recordings, native weights and code into
 ## 任意秩的达界条件与原生波束
 
 在接触声学未来标签前固定阈值、谱族、档案来源、分段与等预算对照，Git 51a35cd；用前两段封存回归与概率，Git 8629d3e。后续从方差行范数和秩一子式证明充要条件，构造保持最小白噪声的高秩估计器，并对单个大奇异值和重复尾部给出完整权衡曲线。51 个全秩测试窗口有 44 个满足阈值。原始波束的强时间抽样对照获胜。其余七个谱的独立优化及自由测量能力下的经验比较列为次要分析。
+
+## 2026-12-01 — Does an accurate audit help with later forecast choices?
+
+The field archive contains instrument-coordinate ADV velocities and native Signature500 beam returns. Only the latter were used. Before reading beam values, b61276a fixed the day, cell, horizons, budgets and decision delay. Commit 403961b locked the six-hour fit and two-hour pilot; c16161d sealed scout probabilities before scoring later windows. All 96 ten-minute test blocks contributed. Native/time/full early audits led to 7.17%/5.34%/4.12% higher future MSE than pilot-fixed ridge. The future oracle could save at most 3.90%. This is a temporal transfer failure on one deployment day. The native source file occupies 464 MiB. The separately inspected ADV netCDF occupies 969 MiB and supplies no scientific result here. Work used local CPU. The official deployment record is https://doi.org/10.15473/1876584.

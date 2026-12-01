@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 106,
+  "review_archive_members": 140,
   "sha256_for_every_offline_member_matched": true,
-  "deleted_and_rebuilt_products": 12,
-  "review_archive_sha256": "de67b458a609439d170ac319b1029f3a151800b5d4e3ba4ca310883f94f8908a",
+  "deleted_and_rebuilt_products": 8,
+  "review_archive_sha256": "3704f287fb9e6db5e133d86b2d7a018bd96f04624cfa66d58fcf56fc2d3b9758",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -32,7 +32,54 @@
       "packet_fsi_swap.csv": "0a3d57eb498ad9f8c82f97e989171cf0271c4cd74e943dc2fd939ea13979c2dd",
       "packet_fsi_test.csv": "be26f8bf3a3d098551531b4ba6be5fb0818826162965ee52f63c41e271e12ad8",
       "packet_fsi_test_inputs.csv": "9ea369ec5a3f1076c00333ecbcde3dcd893495fdd0fdb35ead2e7ca221e92480"
+    },
+    "convection": {
+      "packet_convection_axis_lock.json": "5920b3a28c04aba2a9fb8e41af5e0a8d7b64b1867d23cb95f41b7a6ceddff9e2",
+      "packet_convection_axis_pilot.csv": "7b9ee9a7eb6ff9e979877e753a677a989fe648e8b3ea9a1c7c8b5d0f8506a462",
+      "packet_convection_bank.csv": "a5f2af1e538dfbdfeb065b0b85c433eafc2616f31e853ce1a36c8519f3a46af1",
+      "packet_convection_bank_inputs.csv": "36abb23f22f8b36d174595fbc19834d759e349adaef1b1078020634b260c18c5",
+      "packet_convection_confirm_directions.csv": "b8f19612353b41f4e2f312f5fc1b1a34257bd1f61f433624b12fe97e510651dc",
+      "packet_convection_confirm_inputs.csv": "a6002c88596ed4bdb2eb4dc48369ddbfc88b8e232d79a87b7fe4028247b151dd",
+      "packet_convection_directions.csv": "afe0a2b1280d76f020d3a05ad62c3ada114732aed3cf06fc97bc98c476904a2d",
+      "packet_convection_lock.json": "3e00e0483bf8254ca64619467ada78581febb8e45abee1dab31cbd7b50cbf56a",
+      "packet_convection_pilot.csv": "5d5e2c1662eb9301c62e96f379e49a944c187faf5488d9184c4e3ef2c6ca9f49",
+      "packet_convection_pilot_inputs.csv": "5143f14a9c86c148180f1d3eff39743d16e8b35332c94d9379a5a7d5d229245f",
+      "packet_convection_swap.csv": "5789be40d1f76b83624e731c085b89e3de1402e9e67bc162672b3a33e78d0d3d",
+      "packet_convection_test.csv": "a8ff59e0e24d696e2de7d2ad29ed2dab18922f228f3e9b8bb599a2062e7e7740",
+      "packet_convection_test_inputs.csv": "52cd12ab3886561702a9cd23818044d050c1d216029e153d317d766b6977f457"
+    },
+    "foil": {
+      "packet_foil_axis_lock.json": "43b184cb4dd3d2deafd43c36943da33e84892c09e06556ebec80df9e845492f1",
+      "packet_foil_axis_pilot.csv": "4e0e046214fb45ba65e486a910294b29d451de25911a047251856bfdebfd8ac6",
+      "packet_foil_bank.csv": "a1592f8d3e2cdd567a11cd05f4f6be2b57002f771e2e3520ef606790f1639b81",
+      "packet_foil_bank_inputs.csv": "5ed6444e34911186ab01c3f2a66f9c93cffdb9be33ed6640f80d5640e3188785",
+      "packet_foil_confirm_directions.csv": "4d3b942a1fed5c66e5d15c7561a5e2c30885882a040f6f3977ec2f091141bd06",
+      "packet_foil_confirm_inputs.csv": "1a3effc1636164117953e87a129221e35278dc39a28015a64aa8c7c92a34b614",
+      "packet_foil_directions.csv": "0b449dba098a21cd5cd9ef54274f089eee05e6aaf383c47746dbbcbb0e60ddef",
+      "packet_foil_lock.json": "e3bc190882a22c6db4d8b2882bb1a0c291394ab8b237b715a9cc3be04320fa9b",
+      "packet_foil_pilot.csv": "4cec31f44a4d674adad487ac35d1d871326f591a0050b0d6a76818a555b216c3",
+      "packet_foil_pilot_inputs.csv": "fa26e5396d9721b0dd143491d22a802a7c84e503bfaa34e436112c176a4b58b2",
+      "packet_foil_swap.csv": "543b1c04aaf742e77d77966109f170017903c49dcab67153c2538a92f2ce7e4c",
+      "packet_foil_test.csv": "76889ccdd306c5a2d45fb93646af61dc7e4a7fd50d37e767b4baeaa7d40c8629",
+      "packet_foil_test_inputs.csv": "2f9cf4dab7a19c0ded490c4a367feacd2c999ac234ac38a8e6079f3768c7d3fc"
     }
   },
-  "note": "Separate code within the same team audited the wearable matrix variances. Flow source replays download fresh inputs and use the same inference implementation."
+  "note": "Separate code within the same team audited the wearable matrix variances. Flow source replays download fresh inputs and use the same inference implementation.",
+  "acoustic_source_rebuilt": {
+    "acoustic_configurable_summary.csv": "5db36a77af7851bdf1e758400eaa47dd99e74f5b197f4669e82af2f2c1e9bb91",
+    "acoustic_coverage.csv": "ef09030461ad468513ba9d8b844ceb89cf4ca59a06e52193e9404066a7b434a3",
+    "acoustic_pilot.json": "e928963a2836d0361566c31d3edd949809d3c06aa1c10d1d7edb7b11199995c0",
+    "acoustic_summary.csv": "0796ccd56a97d9fbb18b2ce05a839fd426f629cb933724547eee29758330a85a",
+    "acoustic_configurable.csv": "4befb0d6382b04feac4c6c0ed6ccb20305d9fc14f08be990df59c7975c1b6bbb",
+    "acoustic_windows.csv.gz": "936a6bc9ab771d0a6c00cac2b21cb9fbe7fb01140027cf6aeadadc2f07c9b060",
+    "acoustic_verification.json": "38ea21ecb52539bb6d2d4c506388e5bf62ad940fd8689d9715b7b5b3ee5328cd",
+    "acoustic_fit.json": "6951fb54ec10edbc2c996000cc95977a4afdfac845cae8250b806cf3691861a2"
+  },
+  "cook_rebuilt_from_archived_netcdf": {
+    "cook_check.json": "5e67b0175e1690ad1884c66d266047a170addc24bed4fc34a7100b963b0e9a82",
+    "cook_summary.csv": "4564845a27aad0431b5db8600ae04e494299026f0838cefaa2f5a3829873491a",
+    "cook_fit.json": "8f0dde892dec9ab760a6a4b448f974896fcd05a6c986fead97a35983072f3e2d",
+    "cook_blocks.csv": "ca966ea87099e11f1ef888a9dcc119dea6fd9356c1a19a3b2dbbbc8060bca383",
+    "cook_scout.json": "11e4de3f2cf0cf724aeb7eeb8f86ef62529b9b199731cd4c6130f8708675e82a"
+  }
 }

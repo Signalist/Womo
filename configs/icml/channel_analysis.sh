@@ -6,6 +6,7 @@ mkdir -p results/icml cache/tmp
 case "${1:-stats}" in
   stats)
     python src/spectrum_audit.py check
+    python src/cook_decision.py stats
     python src/acoustic_audit.py stats
     python src/configurable_acoustic.py stats
     python src/spectrum_figure.py
@@ -28,6 +29,16 @@ case "${1:-stats}" in
     python src/acoustic_replay.py
     python src/configurable_acoustic.py raw
     python src/configurable_acoustic.py stats
+    ;;
+  cook)
+    if [[ ! -f data/packet_value/cook_inlet/THEOM_DEPLOY.2021-07-02.nc ]]; then
+      python src/cook_source.py THEOM.Sig500.20210701.nc.zip THEOM_DEPLOY.2021-07-02.nc
+    fi
+    python src/cook_decision.py fit
+    python src/cook_decision.py scout
+    python src/cook_decision.py future
+    python src/cook_decision.py stats
+    python src/cook_check.py
     ;;
   optimize)
     if [[ ! -x cache/icml/design-env/bin/python ]]; then
@@ -52,5 +63,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, acoustic, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, acoustic, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

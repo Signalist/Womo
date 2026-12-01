@@ -1,0 +1,11 @@
+{
+  "source_sha256": "438030b21cd4fc24bfa25e07fd0ae6f9c7f5ea0015eec3fadd0fdd7f3efcc2cb",
+  "blocks": 96,
+  "compared_values": 768,
+  "maximum_absolute_difference": 9.992007221626409e-16,
+  "checked_designs": [
+    "native",
+    "sparse_times",
+    "full"
+  ]
+}

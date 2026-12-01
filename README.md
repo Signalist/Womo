@@ -3,6 +3,7 @@
 当前论文给出任意秩的充要判据。预测差的第三奇异值不超过第二奇异值的一半时，固定方向无偏评分可同时达到精确的最坏残差方差界与最小白噪声放大。在其余谱上有严格下界，并给出两项风险不能同时最小的解析族。[稿件](paper/icml2027/manuscript.pdf) · [中文评估](paper/icml2027/assessment_zh.md)
 
 - 实验室四波束数据上，51 个秩三留出窗口中有 44 个满足判据；在同一个固定原生波束上连续读数的平均评分误差为等预算隔时读取完整波束的 1.89 倍。[结果](results/icml/acoustic_summary.csv)
+- 库克湾海底仪器一天的 96 个时间块中，即使完整知道早先两次预测的胜负，五分钟后按此选模的误差仍比校准期固定的岭回归高 4.12%。等预算隔时读四束与固定读一束分别高 5.34% 与 7.17%。[全部结果](results/icml/cook_summary.csv) · [预先锁定的设计](configs/icml/cook_decision.md)
 - HAPT 的校准方法相对原生轴抽样的误差比为 0.669；在独立 PAMAP2 上与较强双方向基线的比为 1.0014。三个流场的主比较都未显示平均误差优势。[穿戴设备](results/icml/imu_transfer_summary.csv) · [流场](results/icml/three_direction_summary.csv)
 - 运行 bash configs/icml/channel_analysis.sh stats 可重建主要统计与图。acoustic 从声学原始数据复算；optimize 运行秩三凸规划。逐组重建见运行说明。[复算说明](configs/icml/reviewer.txt) · [复现包](paper/icml2027/supplement.zip)
 
