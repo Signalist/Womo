@@ -46,7 +46,7 @@ The $p_e$ sum to one and equal the negative elasticities $-\partial\log C/\parti
  \frac{C_0}{\sum_e p_e r_e}\ \le\ C(a)\ \le\ C_0\sum_e p_e/r_e .
  \label{eq:field}
 \end{equation}
-The lower bound optimizes over multiples of $u_0$. The upper uses the same balanced element forces $a^0_e B_eu_0$ at the target stiffness. Given only $(C_0,p,r)$, parallel springs with reference stiffnesses $p_e$ attain the lower endpoint, and series springs with reference compliances $p_e$ attain the upper, after normalizing $C_0=1$. Thus either endpoint can be forced if the topology beyond the signature is unknown. Computing the two bounds over a catalogue is matrix--vector multiplication after a single solve. The sharpness class allows any compatible assembly and loading realization with these summaries. Within each realization the loads are fixed across material scenarios. The abstract witnesses use a scalar load. Our elastic inverse-design evaluations use residual-corrected bounds (Appendix~\ref{app:num}).
+The lower bound optimizes over multiples of $u_0$. The upper uses the same balanced element forces $a^0_e B_eu_0$ at the target stiffness. Given only $(C_0,p,r)$, parallel springs with reference stiffnesses $p_e$ attain the lower endpoint, and series springs with reference compliances $p_e$ attain the upper, after normalizing $C_0=1$. Thus either endpoint can be forced if the topology beyond the signature is unknown. Computing the two bounds over a catalogue is matrix--vector multiplication after a single solve. The sharpness class allows any compatible assembly and loading realization with these summaries. Within each realization the loads are fixed across material scenarios. The abstract witnesses use a scalar load. For the prescribed-flow experiments, we compute the nominal dissipation independently from fixed-head and fixed-flow assemblies.
 
 \input{resolution}
 \input{joint}
@@ -76,10 +76,6 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \input{coverage}
 \input{coverage-appendix}
 \input{exchange-appendix}
-\section{Selecting one additional observation}\label{sec:transfer}
-\input{readout}
-\input{decision-appendix}
-\input{historical-resolution}
-\input{legacy-query}
-\input{appendix}
+\section{Reproducing the pressure results}
+The accompanying code uses fixed public material releases and a single CPU thread. From the repository root, source \texttt{equilibrium/env.sh}; the following scripts are in \texttt{equilibrium/reuse/}. For the original panel, \texttt{read\_one\_study.py} takes the modes \texttt{development}, \texttt{lock}, \texttt{holdout}, \texttt{rocks} and \texttt{hindsight}, in that order. For conditional guarantees, run \texttt{before\_read.py public} to project the coarse information, then \texttt{before\_read.py run}. The search reads the coarse projection and the fixed policy, with no access to realized local energies. \texttt{before\_read\_verify.py} checks the stored certificates independently of the LP solver. \texttt{reply\_precision.py run} refines the single pending layer. \texttt{aquifer\_sources.py} downloads the mapped sections against a hashed manifest; \texttt{aquifer\_study.py run} builds the new panel. \texttt{reply\_audit.py} and \texttt{reply\_unrounded.py} check the refined and transported certificates. Pre-read protocols and all per-window physical solve counts accompany the compressed primal and dual witnesses.
 \end{document}
