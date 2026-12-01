@@ -1,0 +1,352 @@
+{
+  "replayed_noise_design": "sign-symmetrized stationary gyro increments",
+  "signal_windows": 8895,
+  "noise": {
+    "ifo001-autopilot": {
+      "pilot_blocks": 600,
+      "test_blocks": 600,
+      "pilot_axis_rms": [
+        0.0010678521979183568,
+        0.0010635118027333466,
+        0.0010362411476396972
+      ],
+      "pilot_cross_norm": 0.0001725740532471458,
+      "test_cross_norm": 0.00014491640676215413,
+      "test_normalized_cross_norm": 0.18186961844643554,
+      "pilot_to_test_cross_distance": 0.0002098179677725321
+    },
+    "ifo001-camera": {
+      "pilot_blocks": 600,
+      "test_blocks": 600,
+      "pilot_axis_rms": [
+        0.0015116393928490453,
+        0.0018017466394952717,
+        0.0017476305652606697
+      ],
+      "pilot_cross_norm": 0.00013431336513909311,
+      "test_cross_norm": 0.00018045297949161485,
+      "test_normalized_cross_norm": 0.18740780696858542,
+      "pilot_to_test_cross_distance": 0.0002190269326651365
+    },
+    "ifo002-autopilot": {
+      "pilot_blocks": 600,
+      "test_blocks": 600,
+      "pilot_axis_rms": [
+        0.0009957351143883497,
+        0.0010347516466197612,
+        0.0009482437511537196
+      ],
+      "pilot_cross_norm": 0.0001351270665088918,
+      "test_cross_norm": 0.00014037240481973553,
+      "test_normalized_cross_norm": 0.17972293705679587,
+      "pilot_to_test_cross_distance": 0.00018799484751357956
+    },
+    "ifo002-camera": {
+      "pilot_blocks": 600,
+      "test_blocks": 600,
+      "pilot_axis_rms": [
+        0.0015640482968527502,
+        0.002119395582002998,
+        0.0016945330379643932
+      ],
+      "pilot_cross_norm": 0.0001479980614660912,
+      "test_cross_norm": 0.00012927670502158105,
+      "test_normalized_cross_norm": 0.11919863776208232,
+      "pilot_to_test_cross_distance": 0.00018699758229568964
+    },
+    "ifo003-autopilot": {
+      "pilot_blocks": 599,
+      "test_blocks": 600,
+      "pilot_axis_rms": [
+        0.0010728072924607714,
+        0.0009909792424634468,
+        0.0009101635400118955
+      ],
+      "pilot_cross_norm": 0.00013554615628706698,
+      "test_cross_norm": 0.00014758630260247832,
+      "test_normalized_cross_norm": 0.16701706181728107,
+      "pilot_to_test_cross_distance": 0.00021104822526124767
+    },
+    "ifo003-camera": {
+      "pilot_blocks": 600,
+      "test_blocks": 600,
+      "pilot_axis_rms": [
+        0.0019901940999213423,
+        0.0019333674070704087,
+        0.001657041801837706
+      ],
+      "pilot_cross_norm": 0.0001851989881911609,
+      "test_cross_norm": 0.00017200906714310833,
+      "test_normalized_cross_norm": 0.19183472610757654,
+      "pilot_to_test_cross_distance": 0.00028999976102366736
+    }
+  },
+  "results_by_strength": {
+    "0.0": {
+      "equal_source_median_rmse_ratio": 0.9221426274871507,
+      "noise_sources": {
+        "ifo001-autopilot": {
+          "independent_rmse": 0.015566623405269727,
+          "coupled_rmse": 0.014354647008038405,
+          "coupled_to_independent_rmse": 0.9221426274871507,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9051852796219401,
+            0.9402837069033965
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.208080008063929e-08
+        },
+        "ifo001-camera": {
+          "independent_rmse": 0.015566623405269727,
+          "coupled_rmse": 0.014354647008038405,
+          "coupled_to_independent_rmse": 0.9221426274871507,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9049853010172862,
+            0.9403398617738497
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.691131787962236e-09
+        },
+        "ifo002-autopilot": {
+          "independent_rmse": 0.015566623405269727,
+          "coupled_rmse": 0.014354647008038405,
+          "coupled_to_independent_rmse": 0.9221426274871507,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9053779164069617,
+            0.9403569342092127
+          ],
+          "change_in_noise_mse_at_unit_strength": -6.780047035465447e-09
+        },
+        "ifo002-camera": {
+          "independent_rmse": 0.015566623405269727,
+          "coupled_rmse": 0.014354647008038405,
+          "coupled_to_independent_rmse": 0.9221426274871507,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9051904358426411,
+            0.94058554282922
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.125386046803958e-09
+        },
+        "ifo003-autopilot": {
+          "independent_rmse": 0.015566623405269727,
+          "coupled_rmse": 0.014354647008038405,
+          "coupled_to_independent_rmse": 0.9221426274871507,
+          "coupled_rmse_ratio_condition_interval": [
+            0.905175938429669,
+            0.9407518754784456
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.0264852669998057e-08
+        },
+        "ifo003-camera": {
+          "independent_rmse": 0.015566623405269727,
+          "coupled_rmse": 0.014354647008038405,
+          "coupled_to_independent_rmse": 0.9221426274871507,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9051952868694465,
+            0.9404867098117676
+          ],
+          "change_in_noise_mse_at_unit_strength": 4.964556910145105e-10
+        }
+      }
+    },
+    "0.5": {
+      "equal_source_median_rmse_ratio": 0.9223521663542953,
+      "noise_sources": {
+        "ifo001-autopilot": {
+          "independent_rmse": 0.015586454763218066,
+          "coupled_rmse": 0.014376045296593828,
+          "coupled_to_independent_rmse": 0.9223422205362157,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9054578857309593,
+            0.9408016273148306
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.208080008063929e-08
+        },
+        "ifo001-camera": {
+          "independent_rmse": 0.015588099769776277,
+          "coupled_rmse": 0.014378000685051481,
+          "coupled_to_independent_rmse": 0.9223703271985048,
+          "coupled_rmse_ratio_condition_interval": [
+            0.905327520717513,
+            0.9408515108175906
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.691131787962236e-09
+        },
+        "ifo002-autopilot": {
+          "independent_rmse": 0.015585028727924236,
+          "coupled_rmse": 0.014374545277063876,
+          "coupled_to_independent_rmse": 0.9223303676886079,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9052403968445615,
+            0.9405152181192314
+          ],
+          "change_in_noise_mse_at_unit_strength": -6.780047035465447e-09
+        },
+        "ifo002-camera": {
+          "independent_rmse": 0.015587149236583038,
+          "coupled_rmse": 0.014376965227540802,
+          "coupled_to_independent_rmse": 0.9223601448427828,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9055405428926471,
+            0.9406289502834599
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.125386046803958e-09
+        },
+        "ifo003-autopilot": {
+          "independent_rmse": 0.015586849023317145,
+          "coupled_rmse": 0.014376488540196792,
+          "coupled_to_independent_rmse": 0.9223473274611363,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9054691405048804,
+            0.9406648337337115
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.0264852669998057e-08
+        },
+        "ifo003-camera": {
+          "independent_rmse": 0.015587202985493013,
+          "coupled_rmse": 0.014376965865883511,
+          "coupled_to_independent_rmse": 0.9223570052474541,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9055018861121138,
+            0.9408753830204036
+          ],
+          "change_in_noise_mse_at_unit_strength": 4.964556910145105e-10
+        }
+      }
+    },
+    "1.0": {
+      "equal_source_median_rmse_ratio": 0.9229739741845312,
+      "noise_sources": {
+        "ifo001-autopilot": {
+          "independent_rmse": 0.015645798017963116,
+          "coupled_rmse": 0.014440049906517378,
+          "coupled_to_independent_rmse": 0.9229347004185147,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9063753433238144,
+            0.9412089386209794
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.2080800080639287e-08,
+          "noise_informed_rmse": 0.014240373552295106
+        },
+        "ifo001-camera": {
+          "independent_rmse": 0.01565235205985104,
+          "coupled_rmse": 0.014447835222662445,
+          "coupled_to_independent_rmse": 0.9230456334880027,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9064497839910826,
+            0.9415795774905691
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.691131787962236e-09,
+          "noise_informed_rmse": 0.014457186900801574
+        },
+        "ifo002-autopilot": {
+          "independent_rmse": 0.015640114739873895,
+          "coupled_rmse": 0.014434075499084792,
+          "coupled_to_independent_rmse": 0.9228880822904482,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9061252884465414,
+            0.9408996692180993
+          ],
+          "change_in_noise_mse_at_unit_strength": -6.780047035465445e-09,
+          "noise_informed_rmse": 0.014443514177402585
+        },
+        "ifo002-camera": {
+          "independent_rmse": 0.01564856519204143,
+          "coupled_rmse": 0.014443712972761263,
+          "coupled_to_independent_rmse": 0.9230055788186299,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9063722692460452,
+            0.941335357806429
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.12538604680396e-09,
+          "noise_informed_rmse": 0.014454250031334754
+        },
+        "ifo003-autopilot": {
+          "independent_rmse": 0.01564736901776962,
+          "coupled_rmse": 0.014441814941671327,
+          "coupled_to_independent_rmse": 0.9229548383035364,
+          "coupled_rmse_ratio_condition_interval": [
+            0.90614925253636,
+            0.9412758949001166
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.0264852669998054e-08,
+          "noise_informed_rmse": 0.014271840367160539
+        },
+        "ifo003-camera": {
+          "independent_rmse": 0.01564877934279142,
+          "coupled_rmse": 0.014443715514332208,
+          "coupled_to_independent_rmse": 0.922993110065526,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9063949229850806,
+            0.9414407610230716
+          ],
+          "change_in_noise_mse_at_unit_strength": 4.964556910145105e-10,
+          "noise_informed_rmse": 0.014403112149759019
+        }
+      }
+    },
+    "2.0": {
+      "equal_source_median_rmse_ratio": 0.9253633667198709,
+      "noise_sources": {
+        "ifo001-autopilot": {
+          "independent_rmse": 0.015880953678892223,
+          "coupled_rmse": 0.014693280540256912,
+          "coupled_to_independent_rmse": 0.9252139913855502,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9089708708459137,
+            0.9433931863263699
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.208080008063929e-08
+        },
+        "ifo001-camera": {
+          "independent_rmse": 0.015906766085462435,
+          "coupled_rmse": 0.014723861528439621,
+          "coupled_to_independent_rmse": 0.9256351322030253,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9095144752188634,
+            0.943687874539636
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.691131787962236e-09
+        },
+        "ifo002-autopilot": {
+          "independent_rmse": 0.01585854544342605,
+          "coupled_rmse": 0.014669780839431852,
+          "coupled_to_independent_rmse": 0.9250394931719929,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9088893190339047,
+            0.9429103407571646
+          ],
+          "change_in_noise_mse_at_unit_strength": -6.780047035465447e-09
+        },
+        "ifo002-camera": {
+          "independent_rmse": 0.015891855698873192,
+          "coupled_rmse": 0.014707675056986069,
+          "coupled_to_independent_rmse": 0.9254850620138031,
+          "coupled_rmse_ratio_condition_interval": [
+            0.909376832653808,
+            0.9432718652698485
+          ],
+          "change_in_noise_mse_at_unit_strength": 7.125386046803958e-09
+        },
+        "ifo003-autopilot": {
+          "independent_rmse": 0.01588714373285999,
+          "coupled_rmse": 0.014700217789603221,
+          "coupled_to_independent_rmse": 0.9252901614528858,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9090409637109815,
+            0.9433844122136541
+          ],
+          "change_in_noise_mse_at_unit_strength": -1.0264852669998057e-08
+        },
+        "ifo003-camera": {
+          "independent_rmse": 0.015892699171412866,
+          "coupled_rmse": 0.014707685040810665,
+          "coupled_to_independent_rmse": 0.9254365719868558,
+          "coupled_rmse_ratio_condition_interval": [
+            0.9093720714630955,
+            0.9435205454902639
+          ],
+          "change_in_noise_mse_at_unit_strength": 4.964556910145105e-10
+        }
+      }
+    }
+  }
+}

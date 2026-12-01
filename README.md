@@ -7,6 +7,7 @@
 - 无噪声且每组仅保留一个原生通道时，独立抽样能达到顺序自适应和非线性无偏解码的同一最坏风险下界。一个解析族在该界处给出任意大的平均风险相对改善。两批已打开的天气数据中，实测顺序规则的误差仍高于固定协同抽样。[定理与证明](paper/icml2027/joint_decode_appendix.tex) · [天气回放](results/icml/native_adaptive_weather.json)
 - 组间独立高斯噪声下，若边际读数概率对所有信号固定，顺序采集的最坏总 MSE 由精确残差项和噪声项相加，达到该界的无偏解码只能是逆概率加权。若仅固定零残差边际，两组顺序采集有精确的严格改进判据与全域反例。[证明](paper/icml2027/joint_decode_appendix.tex) · [合成核验](results/icml/native_gaussian.json)
 - 固定相同原生通道边际概率与六标量预算时，协同抽样可同时守住最坏残差方差和最低白噪声系数。三块独立留出的实体传感器板上，8,895 窗的评分 RMSE 降低 7.8%（按 40 个工况重采样区间 6.0%–9.5%），三块均改善。[冻结检验](results/icml/twin_native_noise.json) · [独立复算](results/icml/twin_native_noise_replay.json)
+- 固定协同的未知跨组噪声有精确的鲁棒半径。六条静止陀螺留出扰动回放在预设幅度下保留 7.7% 的中位评分 RMSE 收益，事后放大至扰动 MSE 等于清洁信号评分 MSE 时为 3.85%。[主检验](results/icml/native_colored.json) · [复盘](results/icml/native_colored_balance.json)
 - 36 个液压台留出设置共 5,990 窗，沿用逐窗最坏方差保证，平均评分未改善。固定原生通道边际概率和逆概率权重也可通过协同抽样改善校准风险，保持最低白噪声系数。已打开的天气记录上探索性 RMSE 降低 3.5%。[液压台留出](results/icml/hydraulic_guard.json) · [联合抽样定理](paper/icml2027/joint_decode_appendix.tex) · [探索结果](results/icml/native_noise.json)
 - 两台同步原生传感器各固定一个轴时，保持相同边际选轴概率并调整一次联合抽样，可保留无偏性和精确方差上限。外部 HAR70+ 的评分 RMSE 降低 0.70%，内部 HARTH 降低 1.02%，两批共 26 位留出参与者的平均 MSE 均降低。后续选模代价几乎相同。[证明](paper/icml2027/native_pair_appendix.tex) · [留出结果](results/icml/native_pair_results.json)
 - 去掉无偏约束后，秩二预测差的无噪声最坏均方误差从 pq 降至 (p+q−√(p²+q²))²。三分量场允许偏差时，三个配对约束给出精确最优风险和抽样方案。MHEALTH 十位留出参与者上，新规则相对无偏方案的评分 RMSE 比为 0.518，固定第一主方向为 0.288。[队列结果](results/icml/bias_summary.csv) · [证明](paper/icml2027/rank_two_appendix.tex)

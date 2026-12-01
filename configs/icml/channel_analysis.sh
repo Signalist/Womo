@@ -3,6 +3,16 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 source env.sh
 mkdir -p results/icml cache/tmp
+fetch_twin() {
+    mkdir -p data/packet_value/twin_native_noise
+    local twin_zip=data/packet_value/twin_native_noise/twin.zip
+    if [[ ! -f "$twin_zip" ]]; then
+      curl -fsSL --retry 2 --max-time 300 'https://archive.ics.uci.edu/static/public/361/twin%2Bgas%2Bsensor%2Barrays.zip' -o "$twin_zip.part"
+      mv "$twin_zip.part" "$twin_zip"
+    fi
+    local twin_sha=$(python -c 'import json; print(json.load(open("configs/icml/twin_native_noise_fit.json"))["archive_sha256"])')
+    printf '%s  %s\n' "$twin_sha" "$twin_zip" | sha256sum -c -
+}
 case "${1:-stats}" in
   stats)
     python src/panel_audit.py stats
@@ -24,6 +34,9 @@ case "${1:-stats}" in
     python src/twin_native_noise.py stats
     python src/native_adaptive_weather.py stats
     python src/native_gaussian_check.py
+    python src/native_colored_replay.py stats
+    python src/native_colored_check.py
+    python src/native_colored_balance.py
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -78,14 +91,7 @@ case "${1:-stats}" in
     python src/native_noise_study.py test
     ;;
   twin-noise)
-    mkdir -p data/packet_value/twin_native_noise
-    twin_zip=data/packet_value/twin_native_noise/twin.zip
-    if [[ ! -f "$twin_zip" ]]; then
-      curl -fsSL --retry 2 --max-time 300 'https://archive.ics.uci.edu/static/public/361/twin%2Bgas%2Bsensor%2Barrays.zip' -o "$twin_zip.part"
-      mv "$twin_zip.part" "$twin_zip"
-    fi
-    twin_sha=$(python -c 'import json; print(json.load(open("configs/icml/twin_native_noise_fit.json"))["archive_sha256"])')
-    printf '%s  %s\n' "$twin_sha" "$twin_zip" | sha256sum -c -
+    fetch_twin
     python src/twin_native_noise.py fit
     python src/twin_native_noise.py test
     python src/twin_native_replay.py
@@ -95,6 +101,13 @@ case "${1:-stats}" in
     ;;
   native-gaussian)
     python src/native_gaussian_check.py
+    ;;
+  native-colored)
+    fetch_twin
+    python src/native_colored_source.py
+    python src/native_colored_replay.py test
+    python src/native_colored_check.py
+    python src/native_colored_balance.py
     ;;
   native-pair)
     python src/native_pair.py fit
@@ -196,5 +209,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

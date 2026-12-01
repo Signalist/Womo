@@ -1,0 +1,80 @@
+{
+  "ifo001-autopilot": {
+    "pilot_blocks": 600,
+    "test_blocks": 600,
+    "pilot_axis_rms": [
+      0.0010678521979183568,
+      0.0010635118027333466,
+      0.0010362411476396972
+    ],
+    "pilot_cross_norm": 0.0001725740532471458,
+    "test_cross_norm": 0.00014491640676215413,
+    "test_normalized_cross_norm": 0.18186961844643554,
+    "pilot_to_test_cross_distance": 0.0002098179677725321
+  },
+  "ifo001-camera": {
+    "pilot_blocks": 600,
+    "test_blocks": 600,
+    "pilot_axis_rms": [
+      0.0015116393928490453,
+      0.0018017466394952717,
+      0.0017476305652606697
+    ],
+    "pilot_cross_norm": 0.00013431336513909311,
+    "test_cross_norm": 0.00018045297949161485,
+    "test_normalized_cross_norm": 0.18740780696858542,
+    "pilot_to_test_cross_distance": 0.0002190269326651365
+  },
+  "ifo002-autopilot": {
+    "pilot_blocks": 600,
+    "test_blocks": 600,
+    "pilot_axis_rms": [
+      0.0009957351143883497,
+      0.0010347516466197612,
+      0.0009482437511537196
+    ],
+    "pilot_cross_norm": 0.0001351270665088918,
+    "test_cross_norm": 0.00014037240481973553,
+    "test_normalized_cross_norm": 0.17972293705679587,
+    "pilot_to_test_cross_distance": 0.00018799484751357956
+  },
+  "ifo002-camera": {
+    "pilot_blocks": 600,
+    "test_blocks": 600,
+    "pilot_axis_rms": [
+      0.0015640482968527502,
+      0.002119395582002998,
+      0.0016945330379643932
+    ],
+    "pilot_cross_norm": 0.0001479980614660912,
+    "test_cross_norm": 0.00012927670502158105,
+    "test_normalized_cross_norm": 0.11919863776208232,
+    "pilot_to_test_cross_distance": 0.00018699758229568964
+  },
+  "ifo003-autopilot": {
+    "pilot_blocks": 599,
+    "test_blocks": 600,
+    "pilot_axis_rms": [
+      0.0010728072924607714,
+      0.0009909792424634468,
+      0.0009101635400118955
+    ],
+    "pilot_cross_norm": 0.00013554615628706698,
+    "test_cross_norm": 0.00014758630260247832,
+    "test_normalized_cross_norm": 0.16701706181728107,
+    "pilot_to_test_cross_distance": 0.00021104822526124767
+  },
+  "ifo003-camera": {
+    "pilot_blocks": 600,
+    "test_blocks": 600,
+    "pilot_axis_rms": [
+      0.0019901940999213423,
+      0.0019333674070704087,
+      0.001657041801837706
+    ],
+    "pilot_cross_norm": 0.0001851989881911609,
+    "test_cross_norm": 0.00017200906714310833,
+    "test_normalized_cross_norm": 0.19183472610757654,
+    "pilot_to_test_cross_distance": 0.00028999976102366736
+  }
+}

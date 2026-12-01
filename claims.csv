@@ -139,3 +139,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 信号不变边际下独立高斯块的顺序总极小极大值为残差加噪声且无偏解码唯一,VERIFIED,configs/icml/native_gaussian.md,native-gaussian-invariant,paper/icml2027/joint_decode_appendix.tex,results/icml/native_gaussian.json
 第一组主导且只固定零残差边际时高斯顺序采集严格改善有充要条件,VERIFIED,configs/icml/native_gaussian.md,native-gaussian-criterion,paper/icml2027/joint_decode_appendix.tex,results/icml/native_gaussian.json
 只固定零残差边际的两组高斯反例全域最坏MSE至少改善1除8192,VERIFIED,configs/icml/native_gaussian.md,native-gaussian-counterexample,results/icml/native_gaussian.json,paper/icml2027/joint_decode_appendix.tex
+固定协同保有最低最坏残差方差时跨组矩不确定性的精确半径,VERIFIED,configs/icml/native_colored_noise.md,native-colored-radius,paper/icml2027/joint_decode_appendix.tex,results/icml/native_colored_check.json
+预定强度的六条新留出陀螺扰动回放保留7.7%中位评分RMSE收益,VERIFIED,configs/icml/native_colored_noise.md,native-colored-replay,results/icml/native_colored_runs.csv.gz,results/icml/native_colored.json
+事后令实测扰动MSE与基线信号MSE等量得到3.85%中位改善,EXPLORATORY,src/native_colored_balance.py,native-colored-balanced,results/icml/native_colored_runs.csv.gz,results/icml/native_colored_balance.json

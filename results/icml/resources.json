@@ -409,5 +409,17 @@
     "synthetic_gated_cases": 12,
     "independent_quadrature_resolutions_for_counterexample": 2,
     "clean_gaussian_check_wall_seconds": 0.54
+  },
+  "native_colored_revision": {
+    "gpu_hours": 0,
+    "ordered_miluv_streams": 6,
+    "stationary_pilot_blocks": 3599,
+    "stationary_test_blocks": 3600,
+    "frozen_signal_windows": 8895,
+    "tested_robust_rank_one_cases": 40,
+    "paired_mask_noise_sign_checks": 108,
+    "extended_compressed_prefix_bytes": 402653184,
+    "refetched_signal_archive_bytes": 204012393,
+    "clean_source_and_replay_wall_seconds": 214.56
   }
 }

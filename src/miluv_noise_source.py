@@ -38,9 +38,9 @@ def checked_range(source, low, high):
             time.sleep(attempt + 1)
 
 
-def fetch_member(source, member, repeat, data=DATA):
+def fetch_member(source, member, repeat, destination=DATA):
     device = member["name"].split("/")[1]
-    path = data / f"{device}.deflate"
+    path = destination / f"{device}.deflate"
     offset = member["header_offset"]
     expected = source["prefix_bytes"]
     if path.is_file() and path.stat().st_size == expected and not repeat:
