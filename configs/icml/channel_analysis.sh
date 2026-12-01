@@ -39,6 +39,7 @@ case "${1:-stats}" in
     python src/cook_decision.py future
     python src/cook_decision.py stats
     python src/cook_check.py
+    python src/rank_three_field.py
     ;;
   optimize)
     if [[ ! -x cache/icml/design-env/bin/python ]]; then
@@ -47,6 +48,7 @@ case "${1:-stats}" in
     fi
     cache/icml/design-env/bin/python src/spectrum_audit.py optimize
     cache/icml/design-env/bin/python src/spectrum_audit.py acoustic
+    cache/icml/design-env/bin/python src/rank_three_check.py
     python src/spectrum_figure.py
     ;;
   wearables)

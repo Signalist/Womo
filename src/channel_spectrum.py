@@ -133,3 +133,34 @@ def rank_three_exact(s):
     def residual(x):
         return rank_three_radius(np.maximum(2 * ratios / x - 1, 0)) - 1
     return s[0] * s[1] * brentq(residual, 1., 2., xtol=1e-14)
+
+
+def rank_three_masses(s):
+    """Construct at most three nonnegative mass vectors attaining the residual optimum."""
+    s = np.asarray(s, dtype=float)
+    t = rank_three_exact(s)
+    if s[2] <= s[1] / 2:
+        return lifted(s)
+    a, b, c = np.maximum(2 * np.array([s[0]*s[1], s[0]*s[2], s[1]*s[2]]) / t - 1, 0.)
+    h = np.hypot(a, b)
+    if c * h <= a * b:
+        completion = np.array([[0., a, b], [a, -c*b/a, c], [b, c, -c*a/b if b else 0.]])
+        normal = np.array([1., a/h, b/h])
+    else:
+        normal = np.sqrt([a*b/c, a*c/b, b*c/a])
+        completion = np.outer(normal, normal) - np.eye(3)
+    moment = np.outer(s, s) + (t/2) * (np.eye(3) - completion)
+    scale = np.sqrt(np.diag(moment))
+    pairs = ((0, 1), (0, 2), (1, 2))
+    j, k = max(pairs, key=lambda pair: moment[pair] / (scale[pair[0]] * scale[pair[1]]))
+    order = [3-j-k, j, k]
+    # The largest correlation stays positive after the first elimination.
+    permuted = moment[np.ix_(order, order)]
+    first = permuted[:, 0] / np.sqrt(permuted[0, 0])
+    tail = permuted[1:, 1:] - np.outer(first[1:], first[1:])
+    second = tail[:, 0] / np.sqrt(tail[0, 0])
+    third = np.sqrt(max(0., tail[1, 1] - second[1]**2))
+    factor = np.column_stack((first, np.r_[0., second], [0., 0., third]))[np.argsort(order)]
+    roots = normal @ factor / (normal @ s)
+    keep = roots > 0
+    return roots[keep]**2, (factor[:, keep] / roots[keep]).T

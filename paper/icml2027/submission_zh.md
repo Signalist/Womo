@@ -1,6 +1,6 @@
 # 当前匿名研究稿
 
-Comparing Vector Forecasts with One Fixed Measurement Direction 面向 ICML 的理论贡献评审。论文证明任意秩的精确阈值，区分最坏残差方差、白噪声放大与采到某类数据时的实际评分误差。在实验室焦点测点的 51 个秩三预测上，44 个可直接用前两个奇异值写出最优残差界。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
+Comparing Vector Forecasts with One Fixed Measurement Direction 面向 ICML 的理论贡献评审。论文证明任意秩的精确阈值，给出所有秩三谱的精确方差和实现该方差的抽样规则，区分最坏残差方差、白噪声放大与采到某类数据时的实际评分误差。在实验室焦点测点的 51 个秩三预测上，44 个可直接用前两个奇异值写出最优残差界。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
 
 库克湾现场补验把早期评分与五分钟后的选模效果分开。即使早期用完整阵列评分，后续平均预测误差仍比一直使用校准期选定的模型高 4.12%，限于一天的 96 个时间块。[逐块结果](../../results/icml/cook_blocks.csv)
 

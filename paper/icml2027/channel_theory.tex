@@ -57,6 +57,21 @@ Only the leading two singular directions change their variances. This explains h
 \paragraph{What happens at rank two?}
 The construction above has three possible undirected axes at rank two. All randomized unbiased rules limited to two possible axes incur at least $2s_1s_2$ residual variance, with equality attainable at the same noise sensitivity. The extra option halves worst-direction variance while each window still uses one scalar at each lead. Appendix~\ref{app:ranktwo} gives the support lower bound and the complete noise-optimal covariance family used by the pilot comparison.
 
+\paragraph{Theorem 2 (the exact rank-three value).}
+For a trial variance $t>0$, form the three numbers
+\[
+(a,b,c)=\big(2(s_1s_2,s_1s_3,s_2s_3)/t-\mathbf1\big)_+.
+\]
+They are in descending order. With $h=(a^2+b^2)^{1/2}$ define
+\[
+g(a,b,c)=
+\begin{cases}
+ h,& ch\le ab,\\[1mm]
+ (ab/c+ac/b+bc/a)/2,& ch>ab .
+\end{cases}
+\]
+At rank three the optimum is the unique $t$ with $g=1$. An optimal sampler uses at most three nonnegative mass vectors and the same random signs as Theorem~1. The calculation needs only a scalar root and a three-dimensional Cholesky factor. For $(1,1,1)$ it gives $6/5$; the all-rank lower and upper bounds are approximately $1.172$ and $2$. The isotropic case is consistent with optimal randomized trace estimation \citep{wimmertrace}. The unequal-spectrum case distinguishes two different optimal covariance structures. For any higher rank this same $t$ is still exact whenever $2s_1s_4\le t$. Appendix~\ref{app:highrank} gives the certificates for both cases. This result minimizes the residual term alone.
+
 \section{When noise and residual protection conflict}\label{sec:spike}
 The ability to minimize both terms of~\eqref{eq:minimax} with one design can disappear as soon as there are three nonzero singular values. Consider $(a,b,\ldots,b)$ with $m\ge2$ copies of $b>0$ and $a\ge4b$. The minimum residual coefficient is $2ab/(1+1/\sqrt m)$. Among minimum-noise designs it rises to $2ab(m+1)/(m+3)$, strictly larger. More generally the full efficient boundary for residual coefficient $t$ and noise coefficient $n$ is
 \begin{align}

@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 140,
+  "review_archive_members": 145,
   "sha256_for_every_offline_member_matched": true,
   "deleted_and_rebuilt_products": 8,
-  "review_archive_sha256": "3704f287fb9e6db5e133d86b2d7a018bd96f04624cfa66d58fcf56fc2d3b9758",
+  "review_archive_sha256": "ba7269a9468fb68a53df901a8e63eb2f46d1b136ffa925f71ab786e88fbd3c4c",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -81,5 +81,9 @@
     "cook_fit.json": "8f0dde892dec9ab760a6a4b448f974896fcd05a6c986fead97a35983072f3e2d",
     "cook_blocks.csv": "ca966ea87099e11f1ef888a9dcc119dea6fd9356c1a19a3b2dbbbc8060bca383",
     "cook_scout.json": "11e4de3f2cf0cf724aeb7eeb8f86ef62529b9b199731cd4c6130f8708675e82a"
+  },
+  "exact_rank_three_rebuilt": {
+    "rank_three_validation.csv": "62d10334726a8c7d361356b3d9767f4e4fc3327d3dcc0a54c3e56c37629bdb3f",
+    "rank_three_field.csv": "a9f6f745dfee618d38dbb8855ebb48458a7ce9068731384407a3a570ff00ca92"
   }
 }

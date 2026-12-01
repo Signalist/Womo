@@ -80,3 +80,5 @@ PAMAP2守护设计在平均误差上优于较强双方向基线,UNRESOLVED,confi
 焦点声学阵列51个谱中44个满足阈值,VERIFIED,configs/icml/acoustic_channels.md,FREEFORM-cell11,results/icml/acoustic_windows.csv.gz,results/icml/acoustic_summary.csv
 固定原生波束在实测平均损失上优于等预算时间取样,FAILED,configs/icml/acoustic_channels.md,FREEFORM-cell11,results/icml/acoustic_windows.csv.gz,results/icml/acoustic_summary.csv
 库克湾单日依早先两个窗口选模可改善五分钟后预测相对校准固定模型的误差,FAILED,configs/icml/cook_decision.md,Cook-Signature500-20210702,results/icml/cook_blocks.csv,results/icml/cook_summary.csv
+所有秩三谱的精确最坏残差方差与可达构造,VERIFIED,configs/icml/rank_three_check.md,rank-three-exact,paper/icml2027/spectrum_appendix.tex,results/icml/rank_three_validation.csv
+在已使用海上数据中回放秩三最优方案,EXPLORATORY,src/rank_three_field.py,cook-scout-reanalysis,results/icml/cook_scout.json,results/icml/rank_three_field.csv
