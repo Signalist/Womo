@@ -1,0 +1,93 @@
+[
+  {
+    "site": "Guanyuan",
+    "windows": 617,
+    "scheduled": 728,
+    "mean_pilot_ray_gain": 7.568209509487045e-05,
+    "mean_pilot_lower_bound": 0.00015989007005499307,
+    "mean_pilot_upper_bound": 0.00015989066736298195,
+    "maximum_relative_gap": 9.910134742225105e-06,
+    "average_lp_iterations": 10.110210696920584,
+    "maximum_lp_iterations": 33,
+    "maximum_variance_ratio": 1.0099999999999691,
+    "maximum_white_noise_difference": 7.37257477290143e-18
+  },
+  {
+    "site": "Gucheng",
+    "windows": 615,
+    "scheduled": 728,
+    "mean_pilot_ray_gain": 6.749996192026271e-05,
+    "mean_pilot_lower_bound": 0.00015496398687675527,
+    "mean_pilot_upper_bound": 0.0001549645345119763,
+    "maximum_relative_gap": 9.92392454089712e-06,
+    "average_lp_iterations": 9.517073170731708,
+    "maximum_lp_iterations": 33,
+    "maximum_variance_ratio": 1.0099999999999638,
+    "maximum_white_noise_difference": 9.540979117872439e-18
+  },
+  {
+    "site": "Nongzhanguan",
+    "windows": 602,
+    "scheduled": 728,
+    "mean_pilot_ray_gain": 7.316899398699266e-05,
+    "mean_pilot_lower_bound": 0.0001543255292986678,
+    "mean_pilot_upper_bound": 0.00015432606544683815,
+    "maximum_relative_gap": 9.929465633703228e-06,
+    "average_lp_iterations": 9.780730897009967,
+    "maximum_lp_iterations": 28,
+    "maximum_variance_ratio": 1.0099999999999671,
+    "maximum_white_noise_difference": 7.37257477290143e-18
+  },
+  {
+    "site": "Shunyi",
+    "windows": 439,
+    "scheduled": 728,
+    "mean_pilot_ray_gain": 7.382929980120487e-05,
+    "mean_pilot_lower_bound": 0.00015219278637316339,
+    "mean_pilot_upper_bound": 0.00015219338084100198,
+    "maximum_relative_gap": 9.983646963624488e-06,
+    "average_lp_iterations": 9.915717539863326,
+    "maximum_lp_iterations": 25,
+    "maximum_variance_ratio": 1.0099999999999703,
+    "maximum_white_noise_difference": 2.0816681711721685e-17
+  },
+  {
+    "site": "Tiantan",
+    "windows": 633,
+    "scheduled": 728,
+    "mean_pilot_ray_gain": 7.379684418783812e-05,
+    "mean_pilot_lower_bound": 0.00016930410286160083,
+    "mean_pilot_upper_bound": 0.00016930471333740738,
+    "maximum_relative_gap": 9.994757550123522e-06,
+    "average_lp_iterations": 9.843601895734597,
+    "maximum_lp_iterations": 37,
+    "maximum_variance_ratio": 1.0099999999999618,
+    "maximum_white_noise_difference": 6.938893903907228e-18
+  },
+  {
+    "site": "Wanliu",
+    "windows": 522,
+    "scheduled": 728,
+    "mean_pilot_ray_gain": 7.304083262181906e-05,
+    "mean_pilot_lower_bound": 0.00015143479992085637,
+    "mean_pilot_upper_bound": 0.00015143536180745,
+    "maximum_relative_gap": 9.979748592166663e-06,
+    "average_lp_iterations": 9.988505747126437,
+    "maximum_lp_iterations": 40,
+    "maximum_variance_ratio": 1.0099999999999671,
+    "maximum_white_noise_difference": 5.421010862427522e-18
+  },
+  {
+    "site": "Wanshouxigong",
+    "windows": 617,
+    "scheduled": 728,
+    "mean_pilot_ray_gain": 7.059876349453472e-05,
+    "mean_pilot_lower_bound": 0.00014713516379929347,
+    "mean_pilot_upper_bound": 0.00014713566645029817,
+    "maximum_relative_gap": 9.939788454321786e-06,
+    "average_lp_iterations": 9.839546191247974,
+    "maximum_lp_iterations": 30,
+    "maximum_variance_ratio": 1.0099999999999645,
+    "maximum_white_noise_difference": 1.0408340855860843e-17
+  }
+]

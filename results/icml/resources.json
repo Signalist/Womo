@@ -456,5 +456,17 @@
     "physical_test_windows": 8895,
     "independently_reparsed_windows": 894,
     "clean_source_and_replay_wall_seconds": 92
+  },
+  "native_air_revision": {
+    "gpu_hours": 0,
+    "new_ridge_fits": 2,
+    "new_pilot_audit_to_later_maps": 1,
+    "train_windows": 3154,
+    "calibration_windows": 1191,
+    "test_windows": 4045,
+    "independently_reparsed_windows": 91,
+    "publisher_archive_bytes": 8192212,
+    "clean_download_and_exact_refit_wall_seconds": 4,
+    "clean_raw_scoring_and_replay_wall_seconds": 25
   }
 }

@@ -597,5 +597,36 @@
         0.05265087540405777
       ]
     }
+  },
+  "native_air_release": {
+    "release_members": 383,
+    "hashes_matched_before_and_after": 382,
+    "archive_sha256": "e4afce65198f83b3bf4f7ea59ea53ddf50a0b3ca77c7f4703a51d34192a09fa0",
+    "publisher_uci_501_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+    "rebuilt_fit_sha256": "86f8432978323b57005033d0de7a660c299de740b4f895a80b642d6b4d6127f6",
+    "rebuilt_product_shas": {
+      "native_air.json": "ccc269b09e771932dcb51125b0dca574dff511133ceb571af1b3980f2ad7e45e",
+      "native_air_checks.json": "dcb65e60c6a88e686eea0fcb6d67ce26ded93129d4b5ac3b88bc031ba74a47c3",
+      "native_air_later.csv": "355fb4c903ef5c4fff945098ce959955def86ad7b38a1446c3e9c335cc909f5e",
+      "native_air_panels.csv": "59621ab12ba4a1dfa548cc4e0a4084e5d1826ffbef9bce6ea8f4520a3d414a22",
+      "native_air_replay.json": "e6033135da9a6df965f01df4629542c6048daa29ec8dd141ec9f94944d9e0541"
+    },
+    "independent_later_computations_on_two_batches": [
+      {
+        "source": "Guanyuan",
+        "windows": 45,
+        "maximum_later_regret_difference": 1.1796119636642288e-16
+      },
+      {
+        "source": "Gucheng",
+        "windows": 46,
+        "maximum_later_regret_difference": 4.85722573273506e-17
+      }
+    ],
+    "paper_sha256": "4389d39b343f3f9a39ad8736f17a673696b049ce33cf45fb42ec9a64529ebde0",
+    "clean_paper_sha256": "0ce9bf2e4d9273fcc33cb073fea41fb92c776bad25507eef81b2cd62bb9f4371",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 43,
+    "text_members_inspected_for_workspace_identifiers": 364
   }
 }

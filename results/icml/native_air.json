@@ -1,0 +1,291 @@
+{
+  "sites": 7,
+  "windows": 4045,
+  "scheduled_windows": 5096,
+  "panels": {
+    "28": {
+      "bias": {
+        "independent": 1.3649902158786507e-34,
+        "ray": 1.3767588778933552e-34,
+        "certified": 1.3693772670499088e-34,
+        "conditional": 7.195595536497635e-05
+      },
+      "variance": {
+        "independent": 9.899807089212805e-05,
+        "ray": 9.696803469381362e-05,
+        "certified": 9.352042271513988e-05,
+        "conditional": 4.015892841244488e-05
+      },
+      "window_mse": {
+        "independent": 0.004306951109105431,
+        "ray": 0.004212704844603451,
+        "certified": 0.004054892428617223,
+        "conditional": 0.0027350699719112617
+      },
+      "rmse": {
+        "independent": 0.009949777429275896,
+        "ray": 0.009847234875527933,
+        "certified": 0.009670595778706702,
+        "conditional": 0.010588431601395045
+      },
+      "rmse_ratio": {
+        "independent": {
+          "ratio": 0.9719409150050192,
+          "interval": [
+            0.9588557191501766,
+            0.9836628814152554
+          ],
+          "clusters_improved": 12
+        },
+        "ray": {
+          "ratio": 0.9820620611720952,
+          "interval": [
+            0.9732807520542304,
+            0.9900033059218655
+          ],
+          "clusters_improved": 13
+        },
+        "conditional": {
+          "ratio": 0.9133171127471403,
+          "interval": [
+            0.8248262208257895,
+            1.0823396606809998
+          ],
+          "clusters_improved": 4
+        }
+      },
+      "batch_regret_simulated": {
+        "independent": 0.0006480235108595586,
+        "ray": 0.0006367316189837177,
+        "certified": 0.0006171337357306582,
+        "conditional": 0.0007264521510579464
+      }
+    },
+    "7": {
+      "bias": {
+        "independent": 6.9462219632351025e-34,
+        "ray": 6.9482893216753275e-34,
+        "certified": 6.973981913904494e-34,
+        "conditional": 0.00016579324176316183
+      },
+      "variance": {
+        "independent": 0.0004166518243666988,
+        "ray": 0.0004084308410651267,
+        "certified": 0.000393662885043699,
+        "conditional": 0.00016853442399853373
+      },
+      "window_mse": {
+        "independent": 0.004340594951059068,
+        "ray": 0.004246521087056981,
+        "certified": 0.004085276839546199,
+        "conditional": 0.002761969107520622
+      },
+      "rmse": {
+        "independent": 0.020412050959340143,
+        "ray": 0.0202096719682712,
+        "certified": 0.01984093962098819,
+        "conditional": 0.01828462922133494
+      },
+      "rmse_ratio": {
+        "independent": {
+          "ratio": 0.9720208743604658,
+          "interval": [
+            0.9582945832955628,
+            0.9849330635817205
+          ],
+          "clusters_improved": 12
+        },
+        "ray": {
+          "ratio": 0.9817546594589999,
+          "interval": [
+            0.9725015192409819,
+            0.9899984576798538
+          ],
+          "clusters_improved": 13
+        },
+        "conditional": {
+          "ratio": 1.0851157757050556,
+          "interval": [
+            1.0102659870089405,
+            1.210153419671196
+          ],
+          "clusters_improved": 1
+        }
+      }
+    },
+    "1": {
+      "bias": {
+        "independent": 5.724992453478685e-33,
+        "ray": 5.7154898464042136e-33,
+        "certified": 5.716125820908428e-33,
+        "conditional": 0.0007073186236453334
+      },
+      "variance": {
+        "independent": 0.002760240103860833,
+        "ray": 0.0026932528061964197,
+        "certified": 0.0026026601412032983,
+        "conditional": 0.00109983356091009
+      },
+      "window_mse": {
+        "independent": 0.004327730149043389,
+        "ray": 0.004227270307384332,
+        "certified": 0.004073532879244654,
+        "conditional": 0.0027562499183334424
+      },
+      "rmse": {
+        "independent": 0.05253798724599976,
+        "ray": 0.051896558712465894,
+        "certified": 0.05101627329787328,
+        "conditional": 0.042510612610916626
+      },
+      "rmse_ratio": {
+        "independent": {
+          "ratio": 0.9710359298501231,
+          "interval": [
+            0.9569820646447303,
+            0.9844459372733082
+          ],
+          "clusters_improved": 12
+        },
+        "ray": {
+          "ratio": 0.9830376919697151,
+          "interval": [
+            0.9749759760110601,
+            0.9904682830780447
+          ],
+          "clusters_improved": 13
+        },
+        "conditional": {
+          "ratio": 1.2000832301525672,
+          "interval": [
+            1.1472127989058034,
+            1.289719040821812
+          ],
+          "clusters_improved": 0
+        }
+      }
+    }
+  },
+  "later": {
+    "mapped": {
+      "regret": {
+        "independent": 0.05896621296271717,
+        "ray": 0.05894982306628925,
+        "certified": 0.058743213165559756
+      },
+      "certified_minus_independent_interval": [
+        -0.0004258503438555898,
+        9.626266739910573e-07
+      ]
+    },
+    "direct": {
+      "regret": {
+        "independent": 0.04007009575333175,
+        "ray": 0.03988940282100487,
+        "certified": 0.03963569497637701
+      },
+      "certified_minus_independent_interval": [
+        -0.0008733610163451635,
+        -6.348324894613137e-05
+      ]
+    }
+  },
+  "maximum_variance_ratio": 1.0099999999999703,
+  "maximum_white_noise_difference": 2.0816681711721685e-17,
+  "maximum_relative_gap": 9.994757550123522e-06,
+  "maximum_lp_iterations": 40,
+  "clusters": 13,
+  "tested_sites": [
+    {
+      "site": "Guanyuan",
+      "windows": 617,
+      "scheduled": 728,
+      "mean_pilot_ray_gain": 7.568209509487045e-05,
+      "mean_pilot_lower_bound": 0.00015989007005499307,
+      "mean_pilot_upper_bound": 0.00015989066736298195,
+      "maximum_relative_gap": 9.910134742225105e-06,
+      "average_lp_iterations": 10.110210696920584,
+      "maximum_lp_iterations": 33,
+      "maximum_variance_ratio": 1.0099999999999691,
+      "maximum_white_noise_difference": 7.37257477290143e-18
+    },
+    {
+      "site": "Gucheng",
+      "windows": 615,
+      "scheduled": 728,
+      "mean_pilot_ray_gain": 6.749996192026271e-05,
+      "mean_pilot_lower_bound": 0.00015496398687675527,
+      "mean_pilot_upper_bound": 0.0001549645345119763,
+      "maximum_relative_gap": 9.92392454089712e-06,
+      "average_lp_iterations": 9.517073170731708,
+      "maximum_lp_iterations": 33,
+      "maximum_variance_ratio": 1.0099999999999638,
+      "maximum_white_noise_difference": 9.540979117872439e-18
+    },
+    {
+      "site": "Nongzhanguan",
+      "windows": 602,
+      "scheduled": 728,
+      "mean_pilot_ray_gain": 7.316899398699266e-05,
+      "mean_pilot_lower_bound": 0.0001543255292986678,
+      "mean_pilot_upper_bound": 0.00015432606544683815,
+      "maximum_relative_gap": 9.929465633703228e-06,
+      "average_lp_iterations": 9.780730897009967,
+      "maximum_lp_iterations": 28,
+      "maximum_variance_ratio": 1.0099999999999671,
+      "maximum_white_noise_difference": 7.37257477290143e-18
+    },
+    {
+      "site": "Shunyi",
+      "windows": 439,
+      "scheduled": 728,
+      "mean_pilot_ray_gain": 7.382929980120487e-05,
+      "mean_pilot_lower_bound": 0.00015219278637316339,
+      "mean_pilot_upper_bound": 0.00015219338084100198,
+      "maximum_relative_gap": 9.983646963624488e-06,
+      "average_lp_iterations": 9.915717539863326,
+      "maximum_lp_iterations": 25,
+      "maximum_variance_ratio": 1.0099999999999703,
+      "maximum_white_noise_difference": 2.0816681711721685e-17
+    },
+    {
+      "site": "Tiantan",
+      "windows": 633,
+      "scheduled": 728,
+      "mean_pilot_ray_gain": 7.379684418783812e-05,
+      "mean_pilot_lower_bound": 0.00016930410286160083,
+      "mean_pilot_upper_bound": 0.00016930471333740738,
+      "maximum_relative_gap": 9.994757550123522e-06,
+      "average_lp_iterations": 9.843601895734597,
+      "maximum_lp_iterations": 37,
+      "maximum_variance_ratio": 1.0099999999999618,
+      "maximum_white_noise_difference": 6.938893903907228e-18
+    },
+    {
+      "site": "Wanliu",
+      "windows": 522,
+      "scheduled": 728,
+      "mean_pilot_ray_gain": 7.304083262181906e-05,
+      "mean_pilot_lower_bound": 0.00015143479992085637,
+      "mean_pilot_upper_bound": 0.00015143536180745,
+      "maximum_relative_gap": 9.979748592166663e-06,
+      "average_lp_iterations": 9.988505747126437,
+      "maximum_lp_iterations": 40,
+      "maximum_variance_ratio": 1.0099999999999671,
+      "maximum_white_noise_difference": 5.421010862427522e-18
+    },
+    {
+      "site": "Wanshouxigong",
+      "windows": 617,
+      "scheduled": 728,
+      "mean_pilot_ray_gain": 7.059876349453472e-05,
+      "mean_pilot_lower_bound": 0.00014713516379929347,
+      "mean_pilot_upper_bound": 0.00014713566645029817,
+      "maximum_relative_gap": 9.939788454321786e-06,
+      "average_lp_iterations": 9.839546191247974,
+      "maximum_lp_iterations": 30,
+      "maximum_variance_ratio": 1.0099999999999645,
+      "maximum_white_noise_difference": 1.0408340855860843e-17
+    }
+  ]
+}

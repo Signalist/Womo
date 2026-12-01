@@ -150,3 +150,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 有限方差额度下固定边际协同的最优目标可由四变量线性规划给出上下界,VERIFIED,configs/icml/native_exchange.md,native-exchange-oracle,paper/icml2027/joint_decode_appendix.tex,results/icml/native_exchange_oracle.json
 23个新站点同一1%方差额度与最低白噪声系数下联合评分RMSE比闭式法降低3.76%,VERIFIED,configs/icml/native_exchange.json,native-exchange-weather,results/icml/native_exchange_weather_units.csv,results/icml/native_exchange_weather.json
 同预算三模型优化降低天气后续错选损失而实体板的当期到后续迁移区间跨零,VERIFIED,configs/icml/native_exchange.md,native-exchange-later,results/icml/native_exchange_weather.json,results/icml/native_exchange_physical.json
+污染物独立留出中固定六读数与1%方差额度下认证抽样28天联合评分RMSE比独立抽样低2.81%,VERIFIED,configs/icml/native_air.json,native-air-audit,results/icml/native_air_panels.csv,results/icml/native_air.json
+28天联合评分确定低于同掩码有偏对照,INCONCLUSIVE,configs/icml/native_air.md,native-air-primary,results/icml/native_air_panels.csv,results/icml/native_air.json
+独立掩码使多窗联合评分风险等于平均偏差平方加逐窗方差和,VERIFIED,configs/icml/native_air.md,native-air-panel-decomposition,paper/icml2027/joint_decode_appendix.tex,results/icml/native_air_replay.json

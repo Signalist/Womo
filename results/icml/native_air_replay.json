@@ -1,0 +1,20 @@
+{
+  "synthetic": {
+    "enumerated_mask_sequences": 729,
+    "absolute_mse_discrepancy": 1.6653345369377348e-16
+  },
+  "raw_panel_replay": [
+    {
+      "site": "Guanyuan",
+      "start": 0,
+      "windows": 45,
+      "maximum_panel_mse_discrepancy": 4.54009659728305e-19
+    },
+    {
+      "site": "Gucheng",
+      "start": 0,
+      "windows": 46,
+      "maximum_panel_mse_discrepancy": 1.4230153513872246e-19
+    }
+  ]
+}
