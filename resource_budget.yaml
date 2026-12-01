@@ -306,3 +306,10 @@ heldout_pressure_moments:
   verification: two reference assemblies on refinements and recorded independent coarse pressures
   hardware: local serial CPU, no training
   gpu: 0
+
+cached_pressure_qualification:
+  primary: 6912 timed request sequences, 66.21 serial CPU seconds
+  ordering_ablation: 12096 timed request sequences, 75.96 serial CPU seconds
+  verification: six mixed requests per sequence, dual assembly at each mesh, exact interval-contraction extrema
+  hardware: local serial CPU, no training
+  gpu: 0

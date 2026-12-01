@@ -13,6 +13,7 @@ from heldout_pressure_moments import (CAPS, GAMMA, GUARD, Catalogue, diagonal_co
 from pressure_gap import HERE, read
 
 METHODS = ('direct','field','cg','progressive')
+ABLATION = METHODS + ('field-gap','cg-gap','progressive-gap')
 ORDERS = tuple(permutations(CAPS[:3]))
 OUTPUT = HERE/'cached-pressure-qualification.csv'
 
@@ -20,7 +21,43 @@ OUTPUT = HERE/'cached-pressure-qualification.csv'
 def tail(values, k):
     if k == 1:
         return values.max()
-    return np.partition(values,-2)[-2:].sum()/2
+    return np.partition(values,-k)[-k:].sum()/k
+
+
+
+def cutoff_without_each(values, k):
+    largest = np.partition(values, -k-1)[-k-1:]
+    cutoff = largest[1:].min()
+    return np.where(values>=cutoff, largest[0], cutoff)
+
+
+def gap_contractions(lo, hi, k):
+    """Minimum and maximum contraction scales, multiplied by k."""
+    extremes = []
+    for values in (hi,lo):
+        threshold = cutoff_without_each(values,k)
+        extremes.append(np.maximum(hi,threshold)-np.maximum(lo,threshold))
+    return tuple(extremes)
+
+
+def verify_contractions():
+    rng = np.random.default_rng(10561)
+    for _ in range(100):
+        lo = rng.integers(0,9,size=12).astype(float)
+        hi = lo+rng.integers(0,7,size=12)
+        for k in (1,2,4):
+            down,up = gap_contractions(lo,hi,k)
+            old = tail(hi,k)-tail(lo,k)
+            for i in range(len(lo)):
+                a,b = lo.copy(),hi.copy()
+                for exact in (lo[i], (lo[i]+hi[i])/2, hi[i]):
+                    a[i] = b[i] = exact
+                    reduction = k*(old-tail(b,k)+tail(a,k))
+                    assert down[i]-1e-9<=reduction<=up[i]+1e-9
+                    if exact == lo[i]:
+                        assert abs(reduction-down[i])<1e-9
+                    if exact == hi[i]:
+                        assert abs(reduction-up[i])<1e-9
 
 
 def requests(caps):
@@ -31,7 +68,9 @@ def requests(caps):
 
 class Window:
     def __init__(self, catalogue, material, method):
-        self.catalogue, self.material, self.method = catalogue,material,method
+        self.catalogue, self.material = catalogue,material
+        self.gap_priority = method.endswith('-gap')
+        self.method = method.removesuffix('-gap')
         self.rhs = self.exact = self.third = 0
         self.stage = np.zeros(len(catalogue.mask),dtype=np.int8)
         self.saved = {}
@@ -96,7 +135,8 @@ class Window:
     def reply(self, k, cap):
         while tail(self.lo,k)<=cap<tail(self.hi,k):
             assert np.any(self.stage<3)
-            choice = int(np.argmax(np.where(self.stage<3,self.hi,-np.inf)))
+            score = (sum(gap_contractions(self.lo,self.hi,k)) if self.gap_priority else self.hi)
+            choice = int(np.argmax(np.where(self.stage<3,score,-np.inf)))
             self.refine(choice)
         return tail(self.hi,k)<=cap
 
@@ -125,14 +165,14 @@ def check(state, outcomes, caps, truth):
         assert (tail(head,k)<=cap)==(tail(flow,k)<=cap)==verdict
 
 
-def summarize(rows):
+def summarize(rows, methods):
     for n in (32,64):
         print(n)
         by_order = defaultdict(lambda: defaultdict(list))
         for row in rows:
             if int(row['size'])==n:
                 by_order[row['method'],row['order']][row['sha256']].append(row)
-        for method in METHODS:
+        for method in methods:
             order_times = []
             total_work = np.zeros(4,dtype=int)
             for order in range(len(ORDERS)):
@@ -145,14 +185,17 @@ def summarize(rows):
                   'per-order seconds',[round(t,6) for t in order_times], 'work',total_work.tolist())
 
 
-def replay(verify):
+def replay(verify,ablation):
     diagonal_controls()
+    verify_contractions()
+    methods = ABLATION if ablation else METHODS
+    archive = HERE/'cached-pressure-order-ablation.csv' if ablation else OUTPUT
     start = process_time()
     references = {row['sha256']:row for row in read('heldout-pressure-truth.json.gz')}
     catalogue = {n:Catalogue(n) for n in (32,64)}
     stored = {}
     if verify:
-        with OUTPUT.open() as stream:
+        with archive.open() as stream:
             stored = {(int(r['size']),r['sha256'],int(r['order']),r['method']):r
                       for r in csv.DictReader(stream) if r['repeat']=='0'}
     counts = defaultdict(int)
@@ -165,8 +208,8 @@ def replay(verify):
             truth = reference(n,material,references[digest],catalogue[n])
             for order,caps in enumerate(ORDERS):
                 for repeat in range(1 if verify else 3):
-                    shift = (index+order+repeat)%len(METHODS)
-                    for method in METHODS[shift:]+METHODS[:shift]:
+                    shift = (index+order+repeat)%len(methods)
+                    for method in methods[shift:]+methods[:shift]:
                         result,outcomes,free,elapsed = timed(catalogue[n],material,method,caps)
                         check(result,outcomes,caps,truth)
                         payload = dict(status=''.join(str(int(v)) for v in outcomes),nominal=1,
@@ -177,17 +220,19 @@ def replay(verify):
                         rows.append(dict(size=n,source=source,y=y,x=x,sha256=digest,order=order,
                                          repeat=repeat,method=method,elapsed_ns=elapsed,**payload))
             assert process_time()-start<180,'frozen local CPU budget reached'
-    assert len(rows)==96*6*len(METHODS)*(1 if verify else 3) and not stored
+    assert len(rows)==96*6*len(methods)*(1 if verify else 3) and not stored
     if not verify:
-        with OUTPUT.open('w',newline='') as stream:
+        with archive.open('w',newline='') as stream:
             writer = csv.DictWriter(stream,fieldnames=list(rows[0]),lineterminator='\n')
             writer.writeheader()
             writer.writerows(rows)
-        summarize(rows)
+        summarize(rows,methods)
     print('Validated',len(rows),'request sequences in',round(process_time()-start,2),'CPU seconds')
 
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--verify',action='store_true',help='Recompute outcomes without rewriting archived times')
-    replay(parser.parse_args().verify)
+    parser.add_argument('--ablation',action='store_true',help='Run the registered candidate ordering test')
+    args = parser.parse_args()
+    replay(args.verify,args.ablation)
