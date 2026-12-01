@@ -106,3 +106,11 @@ unrounded_reply_audit:
   scope: preserve measured mass fractions and reprice already frozen proofs on each independent nominal field
   budget: 400 single-thread CPU seconds per replay, two nominal solves per eligible record, no LP or blocked-flow call
   outcome: 70 nominal solves, all 4100 location/assembly classifications reproduced, 90.18 CPU seconds
+
+solver_side_interface:
+  protocol: equilibrium/reuse/interface-protocol.md
+  unit: two loopback processes, one BLAS thread each, local CPU, no GPU
+  smoke: 2 windows, 321 flow solves, 68 certificate LPs, 2.457 wall seconds
+  first_full: 100 windows, 45869 flow solves, 3400 certificate LPs, 49.553 wall seconds
+  independent_full: 100 windows, 45869 flow solves, 3400 certificate LPs, 49.433 wall seconds
+  accounting: each full run has 3 randomized cold panels of 10 arms and 3 warm acquisitions per window per warm arm, including charges for nominal field preparation and offline accuracy audit
