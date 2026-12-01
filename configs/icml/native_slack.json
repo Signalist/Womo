@@ -1,0 +1,157 @@
+{
+  "members": [
+    [
+      "north_atlantic",
+      "44009",
+      2023
+    ],
+    [
+      "north_atlantic",
+      "44022",
+      2023
+    ],
+    [
+      "north_atlantic",
+      "44065",
+      2023
+    ],
+    [
+      "north_atlantic",
+      "44066",
+      2023
+    ],
+    [
+      "western_atlantic",
+      "41033",
+      2023
+    ],
+    [
+      "western_atlantic",
+      "41044",
+      2023
+    ],
+    [
+      "western_atlantic",
+      "41046",
+      2023
+    ],
+    [
+      "western_atlantic",
+      "41048",
+      2023
+    ],
+    [
+      "gulf_caribbean",
+      "42013",
+      2023
+    ],
+    [
+      "gulf_caribbean",
+      "42022",
+      2023
+    ],
+    [
+      "gulf_caribbean",
+      "42023",
+      2023
+    ],
+    [
+      "gulf_caribbean",
+      "42058",
+      2023
+    ],
+    [
+      "pacific_northwest",
+      "46098",
+      2023
+    ],
+    [
+      "pacific_northwest",
+      "46099",
+      2023
+    ],
+    [
+      "pacific_northwest",
+      "asto3",
+      2023
+    ],
+    [
+      "pacific_northwest",
+      "nwpo3",
+      2023
+    ],
+    [
+      "california",
+      "46059",
+      2023
+    ],
+    [
+      "california",
+      "46069",
+      2023
+    ],
+    [
+      "california",
+      "cecc1",
+      2023
+    ],
+    [
+      "california",
+      "ljac1",
+      2023
+    ],
+    [
+      "alaska",
+      "46071",
+      2023
+    ],
+    [
+      "alaska",
+      "46072",
+      2023
+    ],
+    [
+      "alaska",
+      "46073",
+      2023
+    ],
+    [
+      "alaska",
+      "46081",
+      2023
+    ],
+    [
+      "great_lakes",
+      "45022",
+      2023
+    ],
+    [
+      "great_lakes",
+      "45023",
+      2023
+    ],
+    [
+      "great_lakes",
+      "45024",
+      2023
+    ],
+    [
+      "great_lakes",
+      "sblm4",
+      2023
+    ]
+  ],
+  "sha256": {
+    "configs/icml/native_slack.md": "79cae22c6b43faa0009bab6922fba3ff30c54b2d45be80e962260cab94ef57d9",
+    "configs/icml/native_menu_fit.json": "e7278eb53693de5b0aa99e69d84e48f97063f296f89f5af5e2d2f826ef5318c6",
+    "configs/icml/joint_decode_weather_lock.json": "392e4658a1dcf300df1c3073554de769e45b11edaa3e8879b29d60de27065a18",
+    "src/native_slack.py": "6ccdeca26d324880713b836347bce2d170f08acae045bfe2085048ad7eed8a57",
+    "src/native_slack_weather.py": "b068585352117765daf73ef0d12efe200407ada4fc815d1c40d70174a5cccce5",
+    "src/native_menu.py": "3cc987d40b804994c6d8ac4798d87f261851d37ad4887187c7096ee4e1a12b26",
+    "src/native_menu_weather.py": "a6e6726bcf45d0dc4015556d6a2f991d670e3eb87a83dbe61ebd8b2458ff8c1b",
+    "src/joint_decode.py": "a66c50642921c4563186e582773e112cdb7498dd1bd72b2d931136e8680e9232",
+    "src/joint_decode_data.py": "27eda4efda0320558f9528e99804905e5cea2fe9bc721507fa75f78538f6af59",
+    "src/ndbc_deployment.py": "e63868b08e8fc1fbb4c9168630d212ace5ed5ba038715fa250df93f16744bec6",
+    "src/native_slack_check.py": "789ce7bbfdceda29bcf7da706ed0736c24b87e74046f5645f2025b34acf27d97"
+  }
+}
