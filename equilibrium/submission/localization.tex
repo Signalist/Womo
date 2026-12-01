@@ -47,13 +47,17 @@ Further checks (\%) & 80.25 & 80.25 & 30.86 & 83.33\\
 \end{tabular}
 \end{table}
 
-\paragraph{Unequal blockage strengths.}
-Keep weakening $\beta$ on the four adjacent branches and use $\gamma$ when a footprint hits the isolated branch. The switch between reads 0 and 2 is strict exactly when $q/2<(\gamma/\beta)(1-q)<q$. Below this range (including equality) both reads admit exact affine rules. At and above the upper endpoint, read 2 admits an exact affine rule and read 0 still requires local nonlinearity. The proof compares the isolated loss to two bounds on the losses in the queried region, and certifies nonzero tolerances (Appendix~\ref{app:unequal-blockage}).
+\paragraph{Independent blockage strengths.}
+Keep background weakening at $1/2$ and $4/7\le q<2/3$. Write $\mu$ and $\lambda$ for the cross-region and isolated strengths divided by the background strength. Put $s=\mu\lambda/(\mu+\lambda)$, $d=\lambda(1-q)$, and $u=d/\mu$. Reads 0 and 2 require different nonlinear regions exactly when
+\[
+ (\mu>1\ \text{or}\ s>q/(2-q)),\quad d+u>q,\quad u<q.
+\]
+When the first comparison fails both reads admit exact affine rules. If it holds, read 0 always requires local nonlinearity. Read 2 requires remote nonlinearity exactly when the other two comparisons hold. Thus weakening the cross-region blockage can eliminate the switch at every isolated strength. At $q=3/5$, a cross-region weakening fraction at or below $5/14$ cannot give a switch. The proof gives one-clipping policies and positive pressure bounds (Appendix~\ref{app:independent-blockage}). When $\mu=1$ the earlier interval reduces to $q/2<d<q$ (Appendix~\ref{app:unequal-blockage}).
 \begin{figure}[t]
 \centering
-\includegraphics[width=\linewidth]{../reuse/regional-unequal-blockage.pdf}
-\caption{Certified penalties as a percentage of nominal pressure when the required region must stay affine, with $q=3/5$ and $\beta=1/2$. Shading marks the exact switch interval $(0.375,0.75)$. At $0.06522\%$ tolerance, both exclusions are certified throughout $[0.38,0.745]$.}
-\label{fig:unequal-blockage}
+\includegraphics[width=\linewidth]{../reuse/regional-independent-blockage.pdf}
+\caption{Which region needs nonlinearity at $q=3/5$ as strengths vary independently. The dotted line shows the switch at the fixed cross-region weakening $\alpha=1/2$. Boundaries and equality cases follow the exact comparisons in the text.}
+\label{fig:independent-blockage}
 \end{figure}
 
 \paragraph{Regional feed losses.}

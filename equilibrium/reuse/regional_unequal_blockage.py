@@ -21,14 +21,18 @@ FOOTPRINTS = tuple(tuple(int(col in (i, i + 1)) for col in COLUMNS)
                    for i in range(-1, max(COLUMNS) + 1))
 
 
-def original_pressure(state, ratio):
+def footprint_ratios(ratio, cross_ratio):
+    return tuple(ratio if mask[-1] else cross_ratio if mask[2] and mask[3] else 1
+                 for mask in FOOTPRINTS)
+
+
+def original_pressure(state, ratio, cross_ratio=1):
     conductance = [
-        sum(mass * (1 - BETA * (ratio if mask[-1] else 1) * marked)
+        sum(mass * (1 - BETA * weight * marked)
             for mass, marked in zip(state, mask, strict=True))
-        for mask in FOOTPRINTS
+        for mask, weight in zip(FOOTPRINTS, footprint_ratios(ratio, cross_ratio), strict=True)
     ]
     return 1 / min(conductance)
-
 
 def parameters(q, ratio):
     r = 1 - q
@@ -67,10 +71,10 @@ def witness_bounds(q, ratio):
     return local_pressure, remote_pressure
 
 
-def independent_optima(q, ratio, read, replies):
+def independent_optima(q, ratio, read, replies, cross_ratio=1):
     """Build HiGHS rows from the incidence of each original geometric footprint."""
     masks = np.array(FOOTPRINTS, dtype=float)
-    masks[masks[:, -1] == 1] *= ratio
+    masks *= np.array(footprint_ratios(ratio, cross_ratio), dtype=float)[:, None]
     first = next(index for index in range(3) if index != read)
     second = next(index for index in range(3) if index not in (read, first))
     base = replies[:, None] * masks[:, read] + (q - replies[:, None]) * masks[:, second]

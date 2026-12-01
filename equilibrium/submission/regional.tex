@@ -113,6 +113,37 @@ Each witness allows arbitrary use of the other region. For either read, the pres
 
 At the earlier $1.5P_0$ cap with $q=3/5$ and $\beta=1/2$, the acceptance rule is $c+x\le2/3$ throughout the switch interval. The two local hits never exceed $q$ and the isolated hit never exceeds $d<q$. After reading $a$, the largest compatible $c+x$ is $1-a$ and some compatible split passes. After reading $c$ the largest value is $c+r$ and some split passes. Under the original uniform local split, $a<1/3$ and $c>2/3-r$ occur with probabilities $65/81$ and $25/81$. This is the difference in further checking for these two reads, based on an analytic split law.
 
+\paragraph{Independent strengths of the cross-region and isolated blockages.}
+\label{app:independent-blockage}
+Keep the background weakening $\beta=1/2$ and take $4/7\le q<2/3$. Let the cross-region footprint reduce conductance by fraction $\alpha$ and the isolated footprint by fraction $\gamma$, both in $(0,1)$. Write $\mu=\alpha/\beta$, $\lambda=\gamma/\beta$, $r=1-q$, and $d=\lambda r$. The normalized peak conductance loss and best remote contribution at fixed $c$ are
+\[
+ \begin{aligned}
+ H&=\max(q-a,q-c,x,\mu(c+x),\lambda(r-x)),\\
+ V(c)&=\min_{0\le x\le r}\max(x,\mu(c+x),\lambda(r-x))\\
+     &=\max(B,s(r+c),\mu c),\\
+ B&=d/(1+\lambda),\qquad s=\mu\lambda/(\mu+\lambda).
+ \end{aligned}
+\]
+The singleton loss $x$ keeps its original strength. The line $\lambda(r-x)$ meets $x$ at $B$ and meets $\mu(c+x)$ at $(d-\mu c)/(\mu+\lambda)$. Clipping the lesser intersection below at zero attains $V$. The parameter range gives $B<q/2$ and $s<1$.
+
+If $V(q/2)\le q/2$, then $\mu\le1$. For both reads, choose $b=0$ and keep $x$ at a minimizer for $c=q/2$. For $c\le q/2$ the remote-dependent hits remain at most $q/2$. For $c\ge q/2$ they stay at most $c$ since their slopes in $c$ are at most one. Thus both reads attain $\max(t,q-t)$ with affine allocations at every reply $t$.
+
+Otherwise the crossing $V(z)=q-z=p$ is unique, with
+\[
+ z=\min\{q/(1+\mu),(q-sr)/(1+s)\}\in(0,q/2).
+\]
+The plateau $B$ lies below the crossing. Let $u=d/\mu$ be the reply at which the cross-region and isolated balance first reaches $x=0$. With read $a=t$, choose $c=\min(z,q-t)$ and fix $x$ at its minimizing value for $c=z$. This attains $\max(t,q-t,p)$: the remote-dependent losses are at most $p$, and $\max(q-c,V(c))$ can never fall below $p$. With read $c=t$ use $b=0$. The remaining minimum is $\max(q-t,t,V(t))$. If $u\le z$, the constant $x=0$ attains it, because both dependent losses below $z$ are at most $p$ and above $z$ the cross-region loss dominates. If $u>z$, the rule $x=(d-\mu t)_+/(\mu+\lambda)$ attains it. Below $z$ this share grows at slope magnitude smaller than one as $t$ decreases, giving $x\le q-t$, and the balanced losses are at most $p$. Above $z$ the share is nonincreasing and at most $p$, and the two weighted losses attain $V(t)$. When $u\ge q$ the rule is affine on the whole reply interval.
+
+At read $a$, the replies $z$ and $p$ both have unrestricted peak $p$. The tangent to $V$ at $z$ with positive slope $m$ is a lower bound on $V$ throughout the reply range. Take $m=s$ if $z<u$ and $m=\mu$ otherwise. As with the equal-cross-strength case, an affine local rule uses $b=\theta(q-a)$. The two replies imply the worst hit excess is at least $m(p-z)z/(z+mp)$. At read $c$, if $z<u<q$, the replies $z$ and
+$t_1=\min\{u,sr/(1-s)\}$
+both bind the two balancing losses, which yield the optimum at both. Write their exactly balancing shares as $x^*(z),x^*(t_1)$ and put $v=(q-t_1)/p$. Any remote affine rule must have $x(t_1)\ge v x(z)$. For hit excess at most $D$, the isolated inequality requires $x(z)\ge x^*(z)-D/\lambda$ and the cross-region inequality requires $x(t_1)\le x^*(t_1)+D/\mu$. Thus
+\[
+ D\ge\frac{v x^*(z)-x^*(t_1)}{v/\lambda+1/\mu}>0,
+\]
+because the line through the two optimum shares extrapolates to a negative share at $q$. The numerator grows with the distance between replies while the denominator decreases, so the last reply in the balancing interval gives the strongest bound of this form. Either hit bound converts to pressure excess using $\phi(p+D)-\phi(p)$, since both optimum hits are at least $p$. These are exclusions with the other region free. Finally, $u>z$ is equivalent to $d+u>q$ because $V(u)=d$. This proves the three comparisons in the main text, including both boundaries.
+
+At cap $1.5P_0$ write $h=2/3$ in units of $\beta$, $j=h/\mu$ and $\ell=(r-h/\lambda)_+$. The two local losses and $x$ are always below $h$. Actual acceptance is therefore $x\ge\ell$ and $c+x\le j$. On the stated parameter range $\ell\le j$. A reply $a$ always admits a passing split by taking $c=0,x=\ell$ and certifies acceptance exactly if $\ell=0$ and $a\ge1-j$. A reply $c$ certifies acceptance exactly if $\ell=0$ and $c\le j-r$, and certifies rejection if $c>j-\ell$. Since $c\le q-a$, every state whose $a$ reply settles acceptance also has its $c$ reply settle acceptance. Thus the advantage in unresolved cases is nonnegative under any law on the compatible splits. Integrating the exact cutoffs with the uniform local simplex gives the reported descriptive rates.
+
 \paragraph{Separate regional feed resistances.}\label{app:regional-feed-resistance}
 Keep nominal total flow and total effective conductance at one. A region with nominal flow share $z$ and linear series resistance $R_z$ has nominal internal parallel conductance $z/(1-\alpha)$ for $\alpha=R_z z\in[0,1)$. The feed uses fraction $\alpha$ of its path's nominal pressure drop. The flow fractions within a region still equal its branch conductance fractions. Weakening a set with nominal share $u$ by $\beta$ reduces the internal conductance by fraction $\theta=\beta u/z$. The new effective conductance is $z(1-\theta)/(1-\alpha\theta)$. Write the conductance lost in the two regions as $f(u)$ and $g(u)$, both of the form
 \[

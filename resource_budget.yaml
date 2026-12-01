@@ -319,3 +319,9 @@ regional_unequal_blockage:
   observed_cpu_seconds: 12.77
   verification: 74 parameter settings, 5644 reply-optimum LPs, 592 policy-class LPs
   gpu: 0
+
+regional_independent_blockage:
+  budget: 120 serial local CPU seconds, no training or PDE solves
+  observed_cpu_seconds: 44.81
+  verification: 468 settings, 22212 original-footprint reply LPs, 3744 policy-class LPs
+  gpu: 0
