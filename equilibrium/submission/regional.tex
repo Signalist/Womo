@@ -79,6 +79,27 @@ h & a\ {\rm observed} & c\ {\rm observed}\\
 \]
 There is no ambiguity below $1/3$. The endpoints use acceptance at equality. For a uniform split of $(a,b,c)$ on the simplex with total $q$, the common marginal CDF at $s\in[0,q]$ is $D(s)=1-(1-s/q)^2$. The first row has probabilities $D(h)-D(q-h)$ and $D(\min(h,2h-r))-D(q-h)$. In the second row put $z=(1-h)/q$. The probabilities are $2z-z^2$ and $z^2$. Thus reading $c$ strictly lowers the ambiguity probability when $1/3\le h<r$ or $q\le h<1$, and ties elsewhere. Both reads still have at least one ambiguity for $1/3\le h<1$. With $q=3/5$ and $\beta=1/2$, a pressure limit of $1.5$ times nominal corresponds to $h=2/3$, giving $65/81$ and $25/81$. This calculation assumes no law for the remote split because the decision conditions on all its possible values.
 
+\paragraph{Optimal sequential certification.}\label{app:sequential-branch-reads}
+An exact branch read reveals one nominal share from $(a,b,c,x,r-x)$. A certificate must give the correct verdict for every feasible configuration with those readings. This is an instance of explorable uncertainty \citep{erlebach2021}, with two conservation constraints coupling the coordinates. We count individual reads with equal costs, allowing both early stopping and adaptive continuation.
+
+For $1/3\le h<q$, acceptance is equivalent to
+\[
+ a\ge q-h,\quad c\ge q-h,\quad x\ge r-h,\quad c+x\le h .
+\]
+Reading two of $(a,b,c)$ and one of $(x,r-x)$ fixes the outcome. To see why two reads are insufficient, take $a=q-h$, set $x=h-c$, and for $h>1/3$ choose
+\[
+ \max(q-h,h-r)<c<\min(h,2h-r).
+\]
+This interval is nonempty for $1/3<h<q$. At $h=1/3$ use $c=q-1/3$ and $x=2/3-q$. All five shares are positive at these witnesses, and both $q-a$ and $c+x$ are at the allowed cap. Any two reads omitting both remote branches leave room to increase $x$. If a remote branch was read, at most one local branch was read. With $a$ fixed, increase $c$ at the expense of $b$. With $c$ fixed, reduce $a$ and increase $b$. With $b$ fixed, transfer from $a$ to $c$. Each perturbation preserves the reads and violates the cap.
+
+For $q\le h<1$, only $c+x\le h$ can bind. Reading $c$ and $x$ always suffices. At a witness with $c+x=h$, $0<c<q$, $0<x<r$, and $a,b>0$, no single read suffices. If the first read is $a$ or $b$, any second read still leaves room to increase $x$ or $c$ as appropriate. This establishes the adaptive lower bounds. If $h<1/3$, all states fail since the three hits $a+b,c+x,r-x$ sum to one. If $h\ge1$, all pass. A device that can directly read the combined share $c+x$ can decide the high-cap regime in one aggregate call.
+
+In the regime $q\le h<1$, a read of $c$ leaves ambiguity exactly for $c>h-r$, while either remote read leaves ambiguity exactly for $x>h-q$. Both resolve ambiguity with one more read. Whenever $c>h-r$, both $a,b\le q-c<1-h$, so a first read of either $a$ or $b$ is ambiguous as well. Thus starting at $c$ pointwise costs no more reads than any policy starting at $a$ or $b$. The optimal expected count over all five start locations and adaptive continuations is
+\[
+ 1+\min\{\Pr(c>h-r),\Pr(x>h-q)\}.
+\]
+This holds under any joint distribution used to average costs, with decisions still required to be sound over the entire compatible set. For $q=3/5$ and $h=2/3$, a uniform local split gives $\Pr(c>h-r)=25/81$. A uniform remote split gives $\Pr(x>h-q)=5/6$. If instead the remote density is a mixture of $3/4$ uniform on $[0,1/30]$ and $1/4$ uniform on $[0,r]$, its tail is $5/24$. The preferred first read changes without altering the compatibility model or the pressure verdict. These distributions illustrate the sensitivity of measurement cost.
+
 \paragraph{Proof for a common branch pressure law.}\label{app:common-branch-law}
 Suppose $Q_i=G_i g(P)$ on the same parallel manifold, where $g$ is continuous and strictly increasing from zero onto the nonnegative reals. The flow fraction and the normalized work $PQ_i/(P\sum_j Q_j)$ both equal $G_i/\sum_j G_j$. The intervened footprint scales its branch coefficients by $1-\beta$. Holding total flow fixed gives
 \[
@@ -213,3 +234,13 @@ We digitized the plotted measurements in Figures 53 and 56 of \citet{wangntu2025
 \caption{Measured system pressure, normalized by each layout's open setting, and predicted pressure from unchanged-side flow. The two predictors have no fitted slope or exponent. The bars propagate raster digitization uncertainty in the pressure markers. The source experiment includes shared pipe losses and pressure-regulating valves \citep{wangntu2025}.}
 \label{fig:valve-proxies}
 \end{figure*}
+
+
+\paragraph{Fixed-flow measurements at multiple blockage positions.}
+A second experimental source varies which channels it plugs in a single four-channel water heat exchanger \citep{sadir2021}. The pressure runs used a $100$ g/min setpoint at $293.15$ K. Figure 6 reports means of three steady-state campaigns per mask. We digitized all six experimental and reported CFD pressures and matched them to the masks in Figure 3. The two masks plugging two channels had measured means of about $980$ and $1033$ mbar. An arbitrary count-only prediction for the pair has worst relative error at least $2.61\%$ on the plotted centers and $0.65\%$ after accounting for the pixel intervals. A cap between $1000$ and $1013$ mbar separates their plotted decisions after accounting for digitization. The source gives no per-run dispersion for this comparison.
+
+Open-calibrated identical-channel laws with linear or quadratic pressure loss miss at least one measured interval even if an unknown nonnegative fixed shared-loss contribution is added. As a separate control, for disjoint masks $A,B$ and a pure parallel law $Q_i=G_i P^{1/n}$, the normalized conductance inferred from pressure is proportional to $P^{-1/n}$ and obeys
+\[
+ P_{A\cup B}^{-1/n}=P_A^{-1/n}+P_B^{-1/n}-P_0^{-1/n}.
+\]
+Using three measured calibration pressures per target and withholding the union's target pressure, the linear law has $1.10\%$ and $8.80\%$ center error on the two available unions. Its digitization bands are broad and overlap both observations. The quadratic case misses the three-plug union even after propagation. Branch-flow profiles in the source are numerical. These results validate the pressure response to controlled blockage choices over the reported operating point. The placement and read-count claims would require measured local flow and regional totals alongside the pressure sweep.

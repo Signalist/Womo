@@ -236,3 +236,10 @@ parallel_valve_measurement_replay:
   controls: no fitting, no pressure solves, no training
   cpu_limit_seconds: 120
   gpu: 0
+
+fixed_flow_multimask_and_adaptive_readout:
+  experiments: six isothermal pressure mean values from the published four-channel rig, two held-mask pressure-only predictions
+  replay: original publisher figures, no fitted coefficients, no pressure solves
+  theory_check: rational enumeration of all shorter query sets and threshold decision transitions
+  cpu_caps_seconds: 60 for experimental replay and 120 for exact arithmetic
+  gpu: 0

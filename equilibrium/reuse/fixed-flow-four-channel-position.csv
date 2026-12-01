@@ -1,0 +1,3 @@
+count,lower_case,higher_case,spread_mbar,minimax_relative_error,raster_robust_relative_error,separating_cap_inclusive_mbar,separating_cap_exclusive_mbar
+1,1,2,13.157895,0.010638,0.000000,,
+2,3,4,52.631579,0.026144,0.006536,1000.000000,1013.157895

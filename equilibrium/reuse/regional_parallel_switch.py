@@ -135,6 +135,104 @@ def check_pressure_laws():
     print('The switch survives a common quadratic loss with lower bounds 4/195 and 1/40 of nominal.')
 
 
+def nominal_state(q,a,c,x):
+    shares = (a,q-a-c,c,x,1-q-x)
+    assert min(shares)>=0
+    return shares
+
+
+def maximum_hit(state):
+    return max(sum(value for col,value in zip(COLUMNS,state,strict=True) if j in (col,col+1))
+               for j in range(max(COLUMNS)+2))
+
+
+def compatible_corners(state, read):
+    """Enumerate extremes on the two residual simplexes after exact branch observations."""
+    corners = [state]
+    for group in ((0,1,2),(3,4)):
+        free = [i for i in group if i not in read]
+        if not free:
+            continue
+        remaining = sum(state[i] for i in free)
+        split = []
+        for point in corners:
+            for i in free:
+                split.append(tuple(value if j not in free else remaining if j==i else F(0)
+                                   for j,value in enumerate(point)))
+        corners = split
+    return corners
+
+
+def adaptive_witness(q,h):
+    r = 1-q
+    if h<q:
+        if h==F(1,3):
+            c = q-h
+        else:
+            lower,upper = max(q-h,h-r),min(h,2*h-r)
+            assert lower<upper
+            c = (lower+upper)/2
+        a = q-h
+    else:
+        c = (h-r+q)/2
+        a = (q-c)/2
+    return nominal_state(q,a,c,h-c)
+
+
+def check_adaptive_budget(q):
+    r = 1-q
+    queries = range(5)
+    thresholds = {F(j,48) for j in range(49)} | {q,r,1-r/2,1-F(1,4096)}
+    for h in sorted(thresholds):
+        if h<F(1,3) or h>=1:
+            continue
+        state = adaptive_witness(q,h)
+        assert maximum_hit(state)==h
+        worst_reads = 3 if h<q else 2
+        for prefix in combinations(queries,worst_reads-1):
+            assert any(maximum_hit(v)>h for v in compatible_corners(state,prefix))
+        if h>=q:
+            for first in (0,1):
+                for second in set(queries)-{first}:
+                    prefix = (first,second)
+                    assert any(maximum_hit(v)>h for v in compatible_corners(state,prefix))
+
+    # Directly check the high-threshold partitions against the original footprints.
+    for j in range(5):
+        c = q*j/4
+        for k in range(5-j):
+            a = q*k/4
+            for l in range(5):
+                x = r*l/4
+                state = nominal_state(q,a,c,x)
+                one = [max(maximum_hit(v) for v in compatible_corners(state,(i,))) for i in queries]
+                both = compatible_corners(state,(2,3))
+                for h in (q,(q+1)/2,F(1)):
+                    predicted = (a<1-h,state[1]<1-h,c>h-r,x>h-q,x>h-q)
+                    assert tuple(v>h for v in one)==predicted
+                    assert all((maximum_hit(v)<=h)==(c+x<=h) for v in both)
+                    assert not predicted[2] or predicted[0] and predicted[1]
+
+
+def compare_split_laws():
+    q,h = F(3,5),F(2,3)
+    r = 1-q
+    c_cut = h-r
+    x_cut = h-q
+    # Independently integrate the length of the nominal first-region split
+    # at the observed c. The density is proportional to q-c.
+    first_area = ((q-c_cut)**2)/2
+    c_tail = first_area/(q*q/2)
+    reference = (r-x_cut)/r
+    mixed = reference/4  # the concentrated component ends below x_cut
+    assert x_cut>F(1,30)
+    assert (c_tail,reference,mixed)==(F(25,81),F(5,6),F(5,24))
+    assert mixed<c_tail<reference
+    print(f'At hit cap 2/3 expected reads are {1+c_tail} starting at c and '
+          f'{1+reference} starting remotely. A full-support remote mixture '
+          f'changes the remote expected read count to {1+mixed}.')
+
+
 def main():
     local,remote = check(F(3,5))
     assert (local,remote) == (F(2,195),F(1,80))
@@ -149,6 +247,10 @@ def main():
     for q in (F(7,12),F(5,8)):
         check_thresholds(q)
     print(f'At 1.5 times nominal pressure the exact ambiguity falls from {a} to {c}.')
+    for q in (F(13,24),F(7,12),F(3,5),F(5,8),F(2,3)-F(1,96)):
+        check_adaptive_budget(q)
+    compare_split_laws()
+    print('Checked all shorter read sets at the two and three read boundaries.')
 
 
 if __name__ == '__main__':
