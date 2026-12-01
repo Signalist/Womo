@@ -142,5 +142,101 @@
     "method": 8,
     "crc": 2446416432,
     "offset": 4865608054
+  },
+  {
+    "name": "DATA_test_235.nc",
+    "size": 107395340,
+    "compressed": 90971103,
+    "method": 8,
+    "crc": 141370636,
+    "offset": 67152162464
+  },
+  {
+    "name": "DATA_test_236.nc",
+    "size": 107395340,
+    "compressed": 92236556,
+    "method": 8,
+    "crc": 1112093791,
+    "offset": 67243133661
+  },
+  {
+    "name": "DATA_test_237.nc",
+    "size": 107395340,
+    "compressed": 90317330,
+    "method": 8,
+    "crc": 1216816535,
+    "offset": 67335370311
+  },
+  {
+    "name": "DATA_test_238.nc",
+    "size": 107395340,
+    "compressed": 92046847,
+    "method": 8,
+    "crc": 1401039418,
+    "offset": 67425687735
+  },
+  {
+    "name": "DATA_test_239.nc",
+    "size": 107395340,
+    "compressed": 91224943,
+    "method": 8,
+    "crc": 1500830,
+    "offset": 67517734676
+  },
+  {
+    "name": "DATA_test_240.nc",
+    "size": 107395340,
+    "compressed": 89868124,
+    "method": 8,
+    "crc": 1527562195,
+    "offset": 67608959713
+  },
+  {
+    "name": "DATA_test_241.nc",
+    "size": 107395340,
+    "compressed": 90964339,
+    "method": 8,
+    "crc": 2116366890,
+    "offset": 67698827931
+  },
+  {
+    "name": "DATA_test_242.nc",
+    "size": 107395340,
+    "compressed": 90924730,
+    "method": 8,
+    "crc": 1410865376,
+    "offset": 67789792364
+  },
+  {
+    "name": "DATA_test_243.nc",
+    "size": 107395340,
+    "compressed": 89237158,
+    "method": 8,
+    "crc": 1649402823,
+    "offset": 67880717188
+  },
+  {
+    "name": "DATA_test_244.nc",
+    "size": 107395340,
+    "compressed": 91495720,
+    "method": 8,
+    "crc": 707678667,
+    "offset": 67969954440
+  },
+  {
+    "name": "DATA_test_245.nc",
+    "size": 107395340,
+    "compressed": 91249414,
+    "method": 8,
+    "crc": 1247747500,
+    "offset": 68061450254
+  },
+  {
+    "name": "DATA_test_246.nc",
+    "size": 107395340,
+    "compressed": 90942053,
+    "method": 8,
+    "crc": 1050516535,
+    "offset": 68152699762
   }
 ]
