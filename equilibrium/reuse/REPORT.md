@@ -16,6 +16,8 @@
 
 公开流体资产的用途已核对。`womo-trans` 的 SPE10 保存水平渗透率和规定的数值流动条件，可用于数值敏感性检查。本文已有的 85 层结果来自同一 SPE10 地质模型。同项目的 KIT4 来自盐水槽，但发布的输入与响应是电极电流和电压。`womo-obser` 的 RealPDEBench 翼型和圆柱具备实测平面速度，原发布结果没有目标压力。当前三份材料均缺本文所需的同一水路同步验收数据。[SPE10 协议](../../../womo-trans/continuation/protocols/65-darcy-matrix-price.md) · [KIT4 数据](https://doi.org/10.5281/zenodo.1203914) · [PIV 记录](../../../womo-obser/paper/icml2027/appendix.tex)
 
+另外两套公开台架也核对到原报告。Kentucky 配水实验同步记录两个末端的流量和网络压力，但报告中的可对齐堵塞档位同时关小两只末端阀，泵出口阀有不同档位。这批档位不构成固定总流量下的两位置配对干预。Su 等的八通道混合器在不同位置堵塞时提供压差曲线，支路速度剖面来自 CFD。两者可辅助检查量级与台架设计，现场验收比较仍缺同一水路的独立观测。[Kentucky 实验 5 与表 26–27](https://www.uky.edu/WDST/PDFs/%5B48%5D%20Laboratory%20Model%20Analysis%20Report.pdf#page=50) · [八通道压差与速度来源](https://doi.org/10.1039/C4LC00987H)
+
 ## 未知到达顺序下复用分解与压力区间
 
 每个窗口按三种现有验收帽的全部六个到达顺序查询最大压降和最高两项均值。每条序列只做一次名义分解，各方法都保存已计算区间和精算压力，没有后续请求信息。继续保留前两个矩充分时的残差响应向量，可在后来有需要时乘局部矩阵得到第三矩。全部原 80 窗口、16 细化窗口、共 6,912 条三次交错计时序列均与两套独立压力判定一致。[冻结协议](heldout-pressure-moments-protocol.md) · [主试计时](cached-pressure-qualification.csv)
