@@ -111,3 +111,25 @@ def exact_moments(prob,masses):
     if cross.size:
         largest = max(largest,2*max(cross))
     return float(largest),float(second.sum())
+
+
+def rank_three_radius(edges):
+    """Least spectral radius of a symmetric completion for sorted nonnegative edges."""
+    a, b, c = edges
+    h = np.hypot(a, b)
+    if c == 0 or c * h <= a * b:
+        return h
+    return (a * (b / c) + a * (c / b) + b * (c / a)) / 2
+
+
+def rank_three_exact(s):
+    """Exact worst-residual coefficient for one fixed channel and three singular values."""
+    s = np.asarray(s, dtype=float)
+    if s.shape != (3,) or np.any(~np.isfinite(s)) or np.any(s < 0) or np.any(np.diff(s) > 0):
+        raise ValueError("Expected three finite, nonnegative, descending singular values")
+    if s[2] <= s[1] / 2:
+        return float(s[0] * s[1])
+    ratios = np.array([1., s[2] / s[1], s[2] / s[0]])
+    def residual(x):
+        return rank_three_radius(np.maximum(2 * ratios / x - 1, 0)) - 1
+    return s[0] * s[1] * brentq(residual, 1., 2., xtol=1e-14)
