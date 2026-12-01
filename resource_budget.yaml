@@ -313,3 +313,9 @@ cached_pressure_qualification:
   verification: six mixed requests per sequence, dual assembly at each mesh, exact interval-contraction extrema
   hardware: local serial CPU, no training
   gpu: 0
+
+regional_unequal_blockage:
+  budget: 120 serial local CPU seconds, no training or PDE solves
+  observed_cpu_seconds: 12.77
+  verification: 74 parameter settings, 5644 reply-optimum LPs, 592 policy-class LPs
+  gpu: 0

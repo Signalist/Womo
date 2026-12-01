@@ -84,6 +84,35 @@ Use $b=s(q-a),x=w-d_a$ at read $a$, with the slope from the lower bound. Here $r
 
 For read $c$, set $b=0,x=k(q-c)$ with the balanced slope. The hit $q-a=c$ is below $H_*$. For $c\le z$, $c+x\le p$, and $r-x$ increases while $H_*=q-c$ decreases. For $z\le c\le r$, $L=H_*=(r+c)/2$ increases. The gap $c+x-L$ increases, so its positive pressure loss is largest at $r$. The other gap is $r-x-L=w-k/3-(1-2k)(L-p)$. Where it is positive it has the form $(1-2k)(m-L)$ with $m=p+(w-k/3)/(1-2k)\le1/2$ since $w\le1/6$. Its pressure loss is largest at $z$ by monotonicity. For $c\ge r$, $r-x\le c=H_*$ and $c+x=c+k(q-c)$, so its loss decreases. This attains $L_c$ over the full reply interval. The optimum rules in the display give zero loss when the appropriate region is free, completing its three same-region policy entries in Table~\ref{tab:read-regret}. The two-reply witnesses for $a$ remain sharp in number because the optimum split at either individual reply extends affinely over the remaining queried mass.
 
+\paragraph{Proof of the unequal-blockage phase diagram.}\label{app:unequal-blockage}
+Write $r=1-q$ and $\lambda=\gamma/\beta$. Only the isolated branch is weakened by $\gamma$. In units of $\beta$ the peak conductance loss is
+\[
+ \begin{aligned}
+ H_\lambda&=\max(q-a,q-c,c+x,\lambda(r-x)),\\
+ P/P_0&=\phi(H_\lambda),\quad \phi(h)=(1-\beta h)^{-1}.
+\end{aligned}
+\]
+The remaining footprints are dominated by the displayed ones. Put $d=\lambda r$. Balancing the two remote-dependent hits over $0\le x\le r$ gives
+\[
+ x(c)=\frac{(d-c)_+}{1+\lambda},
+ \qquad V(c)=\max\left(c,\frac{\lambda(r+c)}{1+\lambda}\right).
+\]
+If $d\le q/2$, both reads achieve the lower bound $\max(t,q-t)$ by $b=x=0$, where $t$ is the branch read. All allocations are affine.
+
+For $d>q/2$ put $p=\lambda/(1+2\lambda)$, $z=q-p$ and $w=r-p/\lambda$. Then $0<z<p<q$ and $w>0$. Since $(q-c)+(c+x)+(r-x)=1$, the three weighted hits $q-c,c+x,\lambda(r-x)$ cannot all fall below $p$. At read $a=t$, choose $c=\min(z,q-t)$ and $x=w$. This achieves $\max(q-t,t,p)$, using the two further lower bounds $q-a$ and $q-c\ge a$. Only the queried region needs a bend. At read $c=t$, use $b=0$ and $x=x(t)$ to attain $\max(q-t,V(t))$. Only the remote region depends on a clipping operation. If $d\ge q$, $x(t)$ is affine on the entire reply interval and both regions can remain affine at this read.
+
+For necessity at read $a$, an affine queried allocation has $b=\theta(q-a)$ for one $\theta\in[0,1]$. At replies $a=z,p$, both unrestricted optima have peak $p$. The first reply implies $H_\lambda\ge V(p-\theta p)\ge p+s(p-z-\theta p)$, where $s=\lambda/(1+\lambda)$. The second gives $H_\lambda\ge p+\theta z$. Minimizing the maximum of the two excesses gives a strict hit loss lower bound
+\[
+ D_a=\frac{s(p-z)z}{z+sp}>0.
+\]
+When $q/2<d<q$, read $c$ at $z$ and $d$. The unrestricted peaks are $p$ and $d$. Because the remote affine allocation must remain nonnegative up to reply $q$, it has $x(d)\ge v x(z)$, with $v=(q-d)/p$. The isolated hit at $z$ and the cross-region hit at $d$ force excesses of at least $\lambda(w-x(z))$ and $v x(z)$, respectively. Their maximum is at least
+\[
+ D_c=\frac{\lambda v w}{\lambda+v}>0.
+\]
+Each witness allows arbitrary use of the other region. For either read, the pressure excess is at least $\phi(p+D_i)-\phi(p)$ at some witness, since $d>p$ and the pressure difference for a fixed positive hit loss is increasing in its starting hit. A common tolerance strictly below the smaller bound therefore forces the switch. For $q=3/5,\beta=1/2$, rational interval bounds give a uniform pressure lower bound of $0.0662050\%$ (rounded down) for $\gamma\in[0.38,0.745]$. In each strength interval we bound the positive factors of $D_a$ and $D_c$ by endpoint values. Here $p,s,w$ increase and $z,v$ decrease with strength. The interval computation and 592 independent geometric-footprint policy feasibility LPs are reproduced by \texttt{regional\_unequal\_blockage.py}.
+
+At the earlier $1.5P_0$ cap with $q=3/5$ and $\beta=1/2$, the acceptance rule is $c+x\le2/3$ throughout the switch interval. The two local hits never exceed $q$ and the isolated hit never exceeds $d<q$. After reading $a$, the largest compatible $c+x$ is $1-a$ and some compatible split passes. After reading $c$ the largest value is $c+r$ and some split passes. Under the original uniform local split, $a<1/3$ and $c>2/3-r$ occur with probabilities $65/81$ and $25/81$. This is the difference in further checking for these two reads, based on an analytic split law.
+
 \paragraph{Separate regional feed resistances.}\label{app:regional-feed-resistance}
 Keep nominal total flow and total effective conductance at one. A region with nominal flow share $z$ and linear series resistance $R_z$ has nominal internal parallel conductance $z/(1-\alpha)$ for $\alpha=R_z z\in[0,1)$. The feed uses fraction $\alpha$ of its path's nominal pressure drop. The flow fractions within a region still equal its branch conductance fractions. Weakening a set with nominal share $u$ by $\beta$ reduces the internal conductance by fraction $\theta=\beta u/z$. The new effective conductance is $z(1-\theta)/(1-\alpha\theta)$. Write the conductance lost in the two regions as $f(u)$ and $g(u)$, both of the form
 \[

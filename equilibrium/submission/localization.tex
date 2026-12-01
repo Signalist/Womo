@@ -47,6 +47,15 @@ Further checks (\%) & 80.25 & 80.25 & 30.86 & 83.33\\
 \end{tabular}
 \end{table}
 
+\paragraph{Unequal blockage strengths.}
+Keep weakening $\beta$ on the four adjacent branches and use $\gamma$ when a footprint hits the isolated branch. The switch between reads 0 and 2 is strict exactly when $q/2<(\gamma/\beta)(1-q)<q$. Below this range (including equality) both reads admit exact affine rules. At and above the upper endpoint, read 2 admits an exact affine rule and read 0 still requires local nonlinearity. The proof compares the isolated loss to two bounds on the losses in the queried region, and certifies nonzero tolerances (Appendix~\ref{app:unequal-blockage}).
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../reuse/regional-unequal-blockage.pdf}
+\caption{Certified penalties as a percentage of nominal pressure when the required region must stay affine, with $q=3/5$ and $\beta=1/2$. Shading marks the exact switch interval $(0.375,0.75)$. At $0.06522\%$ tolerance, both exclusions are certified throughout $[0.38,0.745]$.}
+\label{fig:unequal-blockage}
+\end{figure}
+
 \paragraph{Regional feed losses.}
 Give each region its own series feed resistance upstream of the split. At $q=3/5$ and $\beta=1/2$, the same localization and zero-loss rules persist in form when each feed independently consumes up to $39\%$ of its region's nominal path pressure. A comparison of three blockage losses also gives a regime where all reads have an affine optimum. At the finite tolerance $0.06522\%$, the original three wrong-region exclusions still hold on 24 of 25 tested feed settings. At the remaining setting globally affine rules at columns 1 and 2 meet tolerance (Appendix~\ref{app:regional-feed-resistance}).
 
