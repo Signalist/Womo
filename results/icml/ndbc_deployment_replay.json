@@ -1,0 +1,17 @@
+{
+  "training_episodes": 14474,
+  "pilot_episodes": 4796,
+  "test_episodes": 21766,
+  "matched_eligible_subsets": 43532,
+  "max_forecast_parameter_discrepancy": 5.412337245047638e-16,
+  "max_calibration_covariance_discrepancy": 3.469446951953614e-17,
+  "max_true_score_gap_discrepancy": 2.4424906541753444e-15,
+  "max_decoded_gap_discrepancy": {
+    "score": 3.1086244689504383e-15,
+    "decision": 2.9976021664879227e-15,
+    "fixed": 3.1086244689504383e-15,
+    "latest": 3.1086244689504383e-15
+  },
+  "independent_primary_difference": -7.914039766243695e-05,
+  "primary_difference_discrepancy": 7.589415207398531e-19
+}

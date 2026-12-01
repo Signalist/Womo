@@ -1,0 +1,80 @@
+{
+  "episodes": 21766,
+  "archive_years": 29,
+  "sites": 16,
+  "regions": 8,
+  "strongest_control": "score",
+  "regret_difference": -7.91403976624377e-05,
+  "regret_ratio": 0.9709928628391177,
+  "regional_differences": {
+    "alaska": 5.1020226556775655e-06,
+    "california": -0.00032440099964682525,
+    "central_pacific": -4.970640787955831e-05,
+    "great_lakes": -6.821267077322191e-05,
+    "gulf": 2.0953376311669096e-05,
+    "new_england": -9.458756472711678e-05,
+    "pacific_northwest": -4.576286800755643e-05,
+    "western_atlantic": -7.650806923256964e-05
+  },
+  "regional_bootstrap_interval": [
+    -0.0001572866349945192,
+    -2.3295477490595836e-05
+  ],
+  "paired_sign_enumeration": 0.03125,
+  "ridge_winner_frequency": 0.6151437749087343,
+  "scout_and_deployment_same_subset_frequency": 0.32897154814739593,
+  "alignment": 0.8924950390574774,
+  "scout_projection_share_of_score_rule": 0.9765028197653698,
+  "score_summary_fraction_of_selected_deployment_variance": 0.8565583885440656,
+  "deployment_projection_share_of_score_rule": 0.9444692681539815,
+  "deployment_projection_share_of_decision_rule": 0.988494180283293,
+  "outcomes": {
+    "decision": {
+      "regret": 0.00264916737099125,
+      "fraction_correct": 0.7919087948345547,
+      "deployment_rmse": 0.028668858473752022,
+      "scout_rmse": 0.00352600694203313
+    },
+    "score": {
+      "regret": 0.002728307768653688,
+      "fraction_correct": 0.7861498589657026,
+      "deployment_rmse": 0.028977077568846984,
+      "scout_rmse": 0.0017892801662204292
+    },
+    "fixed": {
+      "regret": 0.002625258796289502,
+      "fraction_correct": 0.7929882676325326,
+      "deployment_rmse": 0.028131101584660454,
+      "scout_rmse": 0.00454473007680465
+    },
+    "latest": {
+      "regret": 0.002625258796289502,
+      "fraction_correct": 0.7929882676325326,
+      "deployment_rmse": 0.028131101584660454,
+      "scout_rmse": 0.00454473007680465
+    },
+    "free": {
+      "regret": 0.006087217550503355,
+      "fraction_correct": 0.6151490490591492,
+      "deployment_rmse": 0.04454080275725715
+    },
+    "global": {
+      "regret": 0.006087397486860952,
+      "fraction_correct": 0.6151437749087343
+    },
+    "full": {
+      "regret": 0.0026372744460296514,
+      "fraction_correct": 0.7932143883437721,
+      "deployment_rmse": 0.028498373535759472
+    },
+    "scout_summary": {
+      "regret": 0.003028131038490779,
+      "fraction_correct": 0.7588444496442693,
+      "deployment_rmse": 0.03105419104350523
+    },
+    "scout_winner": {
+      "regret": 0.0033736606998767986,
+      "fraction_correct": 0.7535836470308064
+    }
+  }
+}

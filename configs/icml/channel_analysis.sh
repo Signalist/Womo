@@ -11,6 +11,8 @@ case "${1:-stats}" in
     python src/mixed_budget.py
     python src/gaussian_allocation.py
     python src/turbine_power.py stats
+    python src/deployment_geometry.py
+    python src/ndbc_deployment.py stats
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -36,6 +38,11 @@ case "${1:-stats}" in
     python src/panel_audit.py panels
     python src/panel_audit.py stats
     python src/panel_replay.py
+    ;;
+  ndbc)
+    python src/ndbc_deployment.py fit --download
+    python src/ndbc_deployment.py test --download
+    python src/ndbc_deployment_replay.py
     ;;
   turbine)
     python src/turbine_source.py all
@@ -119,5 +126,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

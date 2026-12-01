@@ -1,0 +1,62 @@
+\section{From an audit score to a later forecast choice}
+\label{app:deployment}
+
+Condition on the common forecast prefix. Let $A$ be the realized squared-loss gap on the audit window and $B$ the gap on the deployment window. Let $Z$ denote all candidate audit readings, centered and whitened to covariance $I$ on their support. Write $a=\operatorname{Cov}(Z,A)$ and $b=\operatorname{Cov}(Z,B)$. A chosen subset reads a linear transform $MZ$ with row span $S$ and orthogonal projector $P_S$. The best linear estimates of the two gaps have explained variances $\|P_Sa\|^2$ and $\|P_Sb\|^2$. Under joint Gaussianity these estimates are conditional expectations. Only the source-predictable components $a,b$ appear below. If $b=0$, no Gaussian audit can improve the Bayes choice, even with all audit channels. If $a=0$, the audit gap gives no linear ranking over the measurement menu.
+
+\paragraph{How much deployment information can an accurate audit retain?}
+Assume both vectors are nonzero. Put
+\[
+\alpha=\arccos\frac{\|P_Sa\|}{\|a\|},\qquad
+\theta=\arccos\frac{|a^\top b|}{\|a\|\|b\|}.
+\]
+The fraction of available deployment variance explained by $S$ belongs to the sharp interval
+\begin{equation}
+\left[
+\cos^2\!\left(\min\{\pi/2,\alpha+\theta\}\right),
+\cos^2\!\left(\max\{0,\alpha-\theta\}\right)
+\right].
+\label{eq:deployment-envelope}
+\end{equation}
+Here sharpness ranges over readout subspaces with the stated $\alpha,\theta$ in dimension at least three. A particular finite sensor menu can narrow the interval. The acute ray-to-ray angle is a metric on lines (minimize the spherical distance over the two sign choices). The angle to a subspace is the distance to the closest line in that subspace. The triangle inequality gives $|\operatorname{dist}(b,S)-\alpha|\le\theta$. Squaring the cosine on $[0,\pi/2]$ then gives~\eqref{eq:deployment-envelope}.
+
+For sharpness, take unit vectors $a,b$ in a plane at angle $\theta$. When an endpoint is interior, rotate $a$ within their plane by $\alpha$, toward $b$ for the upper bound and away for the lower bound, and take the resulting line. If $\alpha\le\theta$, a plane containing $b$ can tune its second direction from perpendicular to the $(a,b)$-plane to within that plane, giving any squared projection of $a$ between $\cos^2\theta$ and $1$. This attains the upper endpoint $1$. If $\alpha+\theta\ge\pi/2$, a line in $b^\perp$ can be chosen to have squared projection of $a$ anywhere between $0$ and $\sin^2\theta$. This attains the lower endpoint $0$. Thus an audit can explain the entire observable audit score yet lose all deployment information when $a\perp b$. The statement depends only on second moments for linear error. Under the Gaussian model, substituting the endpoints into the regret formula of Appendix~\ref{app:gaussian-choice} gives the corresponding bounds on regret for a given mean and variance of $B$.
+
+\paragraph{When is the audit-oriented design robust?}
+Suppose the only information about the deployment direction is $\operatorname{dist}(a,b)\le\Theta$, with fixed $\|b\|$, and the eligible readout subspaces are proper and nonzero. For each $S$, its worst explained deployment fraction is exactly $\cos^2(\min\{\pi/2,\alpha+\Theta\})$. To attain it, rotate the normalized $a$ toward $S^\perp$ in the plane of its projection and residual until the angle budget is exhausted or it reaches $S^\perp$. If the projection or residual vanishes, choose any nonzero direction in the respective subspace. The lower endpoint is nondecreasing in $\|P_S a\|$, so maximizing explained audit variance is a minimax rule over this angular uncertainty class. The guarantee can be zero for every allowed readout when even the best audit subspace is far from $a$ relative to $\Theta$. With fixed deployment mean and variance and Gaussian observations, this also maximizes the worst improvement in decision risk over no reads when the decoder is told the deployment direction after the design is selected.
+
+\paragraph{When does the audit estimate suffice for the decision?}
+Let $u=P_Sa$ and $v=P_Sb$. If only the scalar $\widehat A=\mathbb E[A\mid MZ]$ survives the audit, the optimal deployment forecast can use at most
+\begin{equation}
+\frac{(u^\top v)^2}{\|u\|^2}
+\label{eq:deploy-summary}
+\end{equation}
+explained variance, with value zero when $u=0$. Indeed $\widehat A-\mathbb E A=u^\top Z$, and regression of $v^\top Z$ on this scalar projects $v$ onto $\operatorname{span}(u)$. Under joint Gaussianity and finite deployment mean, the best decision after aggregation is as good as the decision with the whole selected subset exactly when $v\in\operatorname{span}(u)$. Otherwise the missing independent Gaussian component has positive variance. Strict increase of $\mathbb E|N(\mathbb E B,\sigma^2)|$ with $\sigma$ implies strictly lower regret using the subset. At $\mathbb E B=0$, improvement over a decision without any audit reads is proportional to $\sigma$, so score aggregation retains exactly $|u^\top v|/(\|u\|\|v\|)$ of the attainable decision value when both vectors are nonzero. Using the sign of the current gap itself is a separate policy and can be worse than calibrating $B$ from the scalar.
+
+\paragraph{Forecast choice at held-out weather stations.}
+We use the United States National Data Buoy Center standard meteorological archive \citep{ndbchistorical}. Each disjoint eight-hour episode retains the latest reported value in each UTC hour for wind speed, pressure and air temperature. A three-hour common prefix issues both forecasts (persistence and multivariate ridge). The next two hours form the six-value scout menu. Each policy reads exactly three values from those six to select one issued forecast for the last three hours. Both forecasts are issued before the scout begins. Selecting the deployment forecast does not have access to a refreshed state or an independent deployment prefix. Channel scales are fixed at 5~m/s, 8~hPa and 4~$\mathrm{{}^{\circ}C}$ respectively, and the target is mean squared error in these scaled coordinates.
+
+The model was fitted on 14,474 episodes across eight stations from 2018--20. The common decoder and same-budget comparator were locked before downloading test values. The calibration uses 4,796 episodes at seven stations in 2021. The California calibration station lacks usable air temperature, and no station is substituted. We retain 21,766 complete episodes of 35,088 scheduled episodes from 2023--24, across 16 distinct held-out stations in eight regions. Of the 32 scheduled test station-years, three have no complete episode. Aggregation gives equal weight to regions, to stations within each region and to usable archive years at each station. Individual nearby stations or episodes can share weather conditions. The archive stores actual measurements, and the acquisition restriction and choice are evaluated by replay.
+
+For an episode, each of the twenty three-value subsets has a linear estimate of the audit gap and of the deployment gap under the same pilot mean and covariance. The two schedules maximize the respective explained variances. Both schedules use the \emph{deployment} decoder on their selected readings. We also compare the best fixed subset by pilot deployment regret, a fixed read of the latest three values, and the no-read decoder. The pilot chooses the audit-targeted allocation as the primary reference. It independently selects the latest three values as the best fixed subset. The last two rows of Table~\ref{tab:ndbc-deployment} restrict the readout to the audit score estimated by the audit allocation. The calibrated scalar uses~\eqref{eq:deploy-summary}; the uncalibrated policy uses the sign of the audit estimate to pick the deployment winner.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Three-value forecast selection on held-out NDBC records. The primary comparison uses the first two rows. Errors are expressed in scaled squared-loss units. Best fixed and latest are identical in this test. The full six-read decoder is included as a diagnostic.}
+\label{tab:ndbc-deployment}
+\begin{tabular}{lrrr}
+\toprule
+Readout and choice & Audit RMSE & Deployment RMSE & Regret \\
+\midrule
+Deployment allocation & 0.003526 & 0.028669 & 0.002649 \\
+Audit allocation & 0.001789 & 0.028977 & 0.002728 \\
+Latest three values & 0.004545 & 0.028131 & 0.002625 \\
+No-read decoder & -- & 0.044541 & 0.006087 \\
+Full six-read decoder & -- & 0.028498 & 0.002637 \\
+Calibrated audit summary & -- & 0.031054 & 0.003028 \\
+Sign of the audit estimate & -- & -- & 0.003374 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The primary paired regret difference is $-7.91\times10^{-5}$, with regional bootstrap interval $[-1.57\times10^{-4},-2.33\times10^{-5}]$ and sign-enumeration reference $p=0.03125$ under group sign exchangeability. Six of eight regions improve. The largest change is California. An exploratory omission of that region gives a 1.73\% reduction versus the audit allocation. The latest three-value rule has the lowest mean deployment regret in Table~\ref{tab:ndbc-deployment}. Both optimized allocations pick the same subset in only 32.9\% of episodes by the group weights. On the frozen covariance model, the audit allocation retains 97.7\% of the explained audit variance achievable with all six readings and 94.4\% of the corresponding deployment variance. The deployment allocation retains 98.8\% of the latter. Compressing the audit allocation's readings to its audit score retains 85.7\% of its explainable deployment variance. These variance shares characterize the fitted decoder. Empirical regret is computed independently using the actual future targets.

@@ -108,3 +108,7 @@ Falkenberg事后按预测分差收益重新分配方向的实际选模效果,EXP
 风洞同预算可变分配显著降低同一面板选错代价,INCONCLUSIVE,configs/icml/turbine_power.md,wind-tunnel-regret,results/icml/turbine_test_panels.csv,results/icml/turbine_primary.json
 风洞评分改善可延伸为下一面板的选模损失降低,INCONCLUSIVE,configs/icml/turbine_power.md,wind-tunnel-next,results/icml/turbine_test_panels.csv,results/icml/turbine_primary.json
 冻结风洞读出规则在新限功率试验中保持分差误差改善,VERIFIED,configs/icml/turbine_power.md,wind-tunnel-curtailment,results/icml/turbine_apc_panels.csv,results/icml/turbine_apc.json
+当期评分所保留的可解释方差与方向夹角给出未来可解释方差的锐界,VERIFIED,paper/icml2027/deployment_appendix.tex,audit-deployment-envelope,src/deployment_geometry.py,results/icml/deployment_geometry.json
+联合高斯下审计分数单值充分的充要条件为未来投影属于当期投影的张成空间,VERIFIED,paper/icml2027/deployment_appendix.tex,audit-score-sufficiency,src/deployment_geometry.py,results/icml/deployment_geometry.json
+NOAA留出站点按后续分差分配读数比锁定当期评分规则降低后续选错代价,VERIFIED,configs/icml/ndbc_deployment.md,ndbc-delayed-primary,results/icml/ndbc_deployment_regions.csv,results/icml/ndbc_deployment.json
+NOAA后续分差分配规则低于固定读取最新三个值的后续选错代价,FAILED,configs/icml/ndbc_deployment.md,ndbc-delayed-latest,results/icml/ndbc_deployment_regions.csv,results/icml/ndbc_deployment.json

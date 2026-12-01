@@ -269,5 +269,34 @@
     "transfer_common_forcing_paths": 1,
     "independently_reconstructed_panel_gaps": 156,
     "gaussian_adaptive_quadrature_cases": 20
+  },
+  "ndbc_delayed_forecast_choice": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "source_splits": {
+      "training": {
+        "publisher_archives": 24,
+        "usable_archives": 23,
+        "gzip_bytes": 10339162,
+        "eligible_episodes": 14474
+      },
+      "pilot": {
+        "publisher_archives": 8,
+        "usable_archives": 7,
+        "gzip_bytes": 3925345,
+        "eligible_episodes": 4796
+      },
+      "test": {
+        "publisher_archives": 32,
+        "usable_archives": 29,
+        "gzip_bytes": 19616993,
+        "eligible_episodes": 21766
+      }
+    },
+    "held_out_stations": 16,
+    "geographic_groups": 8,
+    "independently_recomputed_readout_choices": 43532,
+    "constructed_geometric_endpoints": 7442,
+    "random_subspaces": 16000
   }
 }
