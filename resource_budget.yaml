@@ -208,3 +208,7 @@ finite_precision_and_reanalysis:
   pressure_reanalysis: 17465 nominal or member FE solves including repeated timing, 10.99 CPU seconds
   scale_repricing: exact rational arithmetic and 12 nominal solves, 0.39 CPU seconds
   gpu: 0
+nonuniform_pressure_codes:
+  envelope_fit: 6780 LPs, 110.51 CPU seconds, 12 nominal assemblies, no changed-material solve
+  grid: 33 fitted knots, 257 candidate cut points, 12 numerical cases
+  perugia_schema: 1621606 bytes acquired by public repository API, 11 measured channels
