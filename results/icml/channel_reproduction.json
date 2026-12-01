@@ -329,5 +329,65 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "paper_sha256": "70409fc0cb475a203f63c1f4589296dc09bbbe32a983f22bc3d0d6c9ef23fef4",
     "clean_replay_pdf_sha256": "087af9e23ac6a76cc26e6f7e91da38d48d454dde75aa33c69522b8c7f06d1ed0"
+  },
+  "spectral_guard_release": {
+    "release_members": 297,
+    "hashes_matched_before_and_after": 296,
+    "review_archive_sha256": "647575a5a79e3d8099b656bab50f528f823a9bca6e29a3b81a9789370d55b986",
+    "fresh_noaa_archives_verified": {
+      "44005h2022.txt.gz": "4bcf19a9fe5ed4db096daecd8e5e5db082114106ef3ddf6b222e7cbc3cdb49e8",
+      "44017h2022.txt.gz": "b1f796281096a0aa94406407633f6fedb637d721de4bc35b9a987793849d7bc1",
+      "44018h2022.txt.gz": "95018501666116864cd449d166e4b04aebc5d576c7632b2a2e5ffd12816301fb",
+      "41008h2022.txt.gz": "2434b0d954cda07a6f2f8777b251ddd5d99e0a8914ba622d639368eb7c21793e",
+      "41040h2022.txt.gz": "c090d2bab9b9f6cfa8beec83b889e18d923bafb4dc3e2898f843721901f9d804",
+      "41049h2022.txt.gz": "5d3bd04c77d5a4303b2d1000466618eeb28c3bb184e83efddaddbb0990c4442d",
+      "42035h2022.txt.gz": "c86f69731c2e918945523786a3593d9cf40c9f98b9a33dd68ea1751414dd2336",
+      "42036h2022.txt.gz": "adcce66fa4dc9fd18a7d8290fd1993f03e075b57db62dd371d32a5f01bbfac8b",
+      "42039h2022.txt.gz": "cdc32138aaae185f08b19741c3bbbdeeaa8d344a2da9a1a5c061ddc3f902e5cc",
+      "46027h2022.txt.gz": "4efa47333bd569b0cd9b8d6db1266ea1992b3b23c51f6b430a64e88ffdde7633",
+      "46015h2022.txt.gz": "bc1e01dc2860be3ebd9f1fc04443148dda86905478d5023ce8d353c5fb87fcc6",
+      "46002h2022.txt.gz": "2d4e86f0b528f6b19c205ca597361d3bf65d7007f646b264e828a9ea985c2980",
+      "46012h2022.txt.gz": "c4095be9ea49348bde8abc0e6a4c5aaae7fe65975f66b1d06ca1e753c7be75ae",
+      "46028h2022.txt.gz": "4f21445ab27f1ff5da484b7993e6792301f139ab50d2c3b0d1cbe10f5e5ddad4",
+      "46042h2022.txt.gz": "3c23a2d7589c439bfdde380f3ca747225067159ce29c06c7bcb74d18b11cf33c",
+      "46061h2022.txt.gz": "1a75052ca39c5129030ec2aa08d9a441272fa57dddad2db744e7722849af53a6",
+      "46080h2022.txt.gz": "6bb3647becf09a843739b7397bc0ea17264486ecdacd33a70acd462f9e5169f8",
+      "46035h2022.txt.gz": "3dfff890e88127208ae3ef4d94f04495623f0c186eaa8f2de98822509d46927d",
+      "mokh1h2022.txt.gz": "39d4415c542f92dceb68227e0c52e766494a5e3e8a527ff0f8f187442a8764b3",
+      "klih1h2022.txt.gz": "3ce8d224b4ea9013f833cdd98cf99f4afe880cd29c1e3b0b0a79d111ca55e8e8",
+      "kwhh1h2022.txt.gz": "bfe84bc2a89a138f76ad76865b0217cc9a16577ec278ea43740714c9fb513ef3",
+      "45004h2022.txt.gz": "9a561914a4090840ae46202dba5a47a70f3b82efafabf72ce0889f40d18922a0",
+      "45006h2022.txt.gz": "59954725dacbaa8a4f6152284e128a81a8dc6f2229160ad6403f2c65abdaa33a",
+      "45012h2022.txt.gz": "c4af8a68e7b4bb4e3aba22c22d2c97b3bf3ee1f0bd8997a7ac5c70ee727304d2"
+    },
+    "rebuilt_product_shas": {
+      "spectral_guard.json": "71f156b357884fd9eee654b4d7bb4f078548ebae864c9a06075cfdddeaf15d58",
+      "spectral_guard_sources.csv": "5d1e946ee6e7efd410ab31e414c2611903f9419785fb39b46718d10b1fe8deac",
+      "spectral_guard_replay.json": "c6741622543e7ada668004463d37682544167a7e9df1d17eaf1b204b7525570d",
+      "spectral_guard_oracle.csv": "1e87dfeb492e5e590234ed363eff414715a0f5e183777dd24c9058aae0215bb8",
+      "spectral_guard_marginals.json": "9bf84bef37807a882427b6e01bb1759643c5f055f6de2003c7138814c3c7ee82"
+    },
+    "paper_sha256": "4e10e075fcfceacd2d7f2fe2217d1f7691ea970b0f5dd2b2d62bd7a8dd1261bc",
+    "clean_replay_pdf_sha256": "ab15acee04f2d0d5bd6837569b9e3abc2e128f39d34cbdc40a922daafe9e52b5",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 33,
+    "masked_audit_cone_checks": 24,
+    "coupling_bound_diagnostic": {
+      "independent": {
+        "cases": 8,
+        "min": 6.799627527698249e-11,
+        "max": 5.32664490293655e-09
+      },
+      "parity": {
+        "cases": 8,
+        "min": -5.329070518200751e-15,
+        "max": -1.1102230246251565e-16
+      },
+      "dependent": {
+        "cases": 8,
+        "min": 6.821432307901887e-11,
+        "max": 0.17773859094193512
+      }
+    }
   }
 }

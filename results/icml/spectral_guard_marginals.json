@@ -1,0 +1,16 @@
+{
+  "exploratory": true,
+  "stations": 24,
+  "pilot_ht": {
+    "audit_rmse": 0.03076531052588737,
+    "average_worst_variance": 0.0018212030007853895
+  },
+  "minimax_ht": {
+    "audit_rmse": 0.034043904310957676,
+    "average_worst_variance": 0.0015715827942083629
+  },
+  "minimax_guard": {
+    "audit_rmse": 0.03340083694312327,
+    "average_worst_variance": 0.0015715827942083629
+  }
+}

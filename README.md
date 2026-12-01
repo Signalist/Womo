@@ -3,7 +3,7 @@
 当前论文给出任意秩的充要判据。预测差的第三奇异值不超过第二奇异值的一半时，固定方向无偏评分可同时达到精确的最坏残差方差界与最小白噪声放大。任意秩三谱均能用一个标量方程精确求解并构造最优测量规则。在一般更高秩谱上有严格下界，并给出两项风险不能同时最小的解析族。[稿件](paper/icml2027/manuscript.pdf) · [中文评估](paper/icml2027/assessment_zh.md)
 
 - 方向噪声协方差已知时，秩二对比可用一个右预条件变换达到精确极小极大风险。等噪声预算下，两种候选方向的最坏残差方差是三种的两倍。六台惯性单元留出噪声回放中，三方向比最优两方向混合风险低 14.1%–17.2%，相对校准选出的三方向端点中位改善 0.11%。[证明](paper/icml2027/directional_noise_appendix.tex) · [留出回放](results/icml/miluv_directional_noise.json)
-- 固定相同六个原生读数和抽样概率时，联合解码保持逐信号无偏。在 14 个新天气站的八组留出记录上，分差 RMSE 降低 14.9%，后续选错代价相对相同读数的逆概率加权降低 9.7%。有偏的直接未来选择仍更强，动作数据没有复现后者的收益。[理论](paper/icml2027/joint_decode_appendix.tex) · [天气主检验](results/icml/joint_decode_weather.json)
+- 固定原生通道且各组选轴两两独立时，逆概率加权达到所有设计无偏估计器的最坏残差方差下界。新定理刻画在该下界处何时仍能降低线性解码的校准风险。24 个全新 NOAA 站点上，相同六个读数的 RMSE 降低 4.2%（地区重采样区间 3.5%–5.0%），每窗最坏残差方差保持在下界。白读数噪声仍有代价，有偏的直接未来预测有更低选错代价。[定理与证明](paper/icml2027/joint_decode_appendix.tex) · [主检验](results/icml/spectral_guard.json) · [独立复算](results/icml/spectral_guard_replay.json)
 - 两台同步原生传感器各固定一个轴时，保持相同边际选轴概率并调整一次联合抽样，可保留无偏性和精确方差上限。外部 HAR70+ 的评分 RMSE 降低 0.70%，内部 HARTH 降低 1.02%，两批共 26 位留出参与者的平均 MSE 均降低。后续选模代价几乎相同。[证明](paper/icml2027/native_pair_appendix.tex) · [留出结果](results/icml/native_pair_results.json)
 - 去掉无偏约束后，秩二预测差的无噪声最坏均方误差从 pq 降至 (p+q−√(p²+q²))²。三分量场允许偏差时，三个配对约束给出精确最优风险和抽样方案。MHEALTH 十位留出参与者上，新规则相对无偏方案的评分 RMSE 比为 0.518，固定第一主方向为 0.288。[队列结果](results/icml/bias_summary.csv) · [证明](paper/icml2027/rank_two_appendix.tex)
 - 多窗口无偏代价由窗口数与预测差的奇异值比共同决定。USC-HAD 十名留出参与者上，校准切换使平均分差估计 RMSE 降 28%，固定第一主方向已选对全部 120 组赢家。[多窗口证明](paper/icml2027/panel_appendix.tex) · [选模结果](results/icml/panel_primary.json)

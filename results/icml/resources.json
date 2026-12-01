@@ -356,5 +356,17 @@
     "dsa_archive_bytes": 170800010,
     "exact_primal_random_checks": 60,
     "cross_group_bound_checks": 60
+  },
+  "spectral_guard_revision": {
+    "gpu_hours": 0,
+    "fresh_noaa_station_archives": 24,
+    "fresh_noaa_archive_bytes": 12424209,
+    "held_out_eligible_episodes": 13180,
+    "geographic_groups": 8,
+    "independently_reparsed_episodes": 1428,
+    "calibrated_risk_oracle_cases": 24,
+    "coupling_bound_diagnostic_cases": 24,
+    "clean_source_and_replay_wall_seconds": 23.95,
+    "project_data_plus_icml_cache_bytes": 57744681738
   }
 }

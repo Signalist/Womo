@@ -1,0 +1,16 @@
+[
+  {
+    "source": "44005-2022",
+    "windows": 714,
+    "maximum_mse_discrepancy": 4.85722573273506e-17,
+    "maximum_coefficient_bias": 2.0166160408230382e-16,
+    "maximum_variance_ratio": 1.0000000000000016
+  },
+  {
+    "source": "41008-2022",
+    "windows": 714,
+    "maximum_mse_discrepancy": 5.930585883495709e-17,
+    "maximum_coefficient_bias": 3.664061241914762e-16,
+    "maximum_variance_ratio": 1.0000000000000024
+  }
+]

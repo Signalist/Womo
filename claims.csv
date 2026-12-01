@@ -125,3 +125,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 两组独立固定原生掩码下联合解码的模型风险增益受最大跨组典型相关平方限制,VERIFIED,configs/icml/joint_decode.md,joint-decode-cross-group-bound,paper/icml2027/joint_decode_appendix.tex,results/icml/joint_decode_replay.json
 2025年NOAA新站点在相同六标量下联合无偏解码降低分差RMSE,VERIFIED,configs/icml/joint_decode.md,joint-decode-weather,results/icml/joint_decode_weather_sources.csv,results/icml/joint_decode_weather.json
 固定同一审计到部署阈值下NOAA后续选择损失降低且DSA方向相反,VERIFIED,configs/icml/joint_decode.md,joint-decode-later-transfer,results/icml/joint_decode_motion.json,results/icml/joint_decode_weather.json
+各组两两独立固定原生掩码下逆概率解码达到全类无偏估计器的精确最坏残差方差,VERIFIED,configs/icml/spectral_guard.md,native-minimax,paper/icml2027/joint_decode_appendix.tex,results/icml/spectral_guard_oracle.csv
+精确最坏方差下线性解码严格平均风险改善由投影是否非零判定,VERIFIED,configs/icml/spectral_guard.md,native-minimax-projection,paper/icml2027/joint_decode_appendix.tex,results/icml/spectral_guard_oracle.csv
+2022年NOAA二十四个新站同六标量同最坏方差下评分RMSE降低4.2%,VERIFIED,configs/icml/spectral_guard.json,native-minimax-noaa,results/icml/spectral_guard_sources.csv,results/icml/spectral_guard.json
+固定审计到未来映射后的选择收益低于同掩码直接有偏规则,VERIFIED,configs/icml/spectral_guard.json,native-minimax-later,results/icml/spectral_guard_sources.csv,results/icml/spectral_guard.json

@@ -4,10 +4,10 @@
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb}
-\icmltitlerunning{Ranking Vector Forecasts with Fixed-Direction Readouts}
+\icmltitlerunning{Verifying Vector Forecasts with Fixed-Direction Readouts}
 \begin{document}
 \twocolumn[
-\icmltitle{Ranking Vector Forecasts with Fixed-Direction Readouts}
+\icmltitle{Verifying Vector Forecasts with Fixed-Direction Readouts}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -18,7 +18,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Comparing two issued vector forecasts may require keeping the same measurement direction throughout a window. For squared loss we give an exact spectral threshold for worst-case residual variance at arbitrary rank. With direction-dependent noise, a single preconditioner attains the full rank-two tradeoff, and two possible settings double the minimum residual variance at the same noise cost. For fixed native readout probabilities, a covariance-weighted linear solve gives the optimal design-unbiased decoder under a specified covariance uncertainty radius. On 14 held-out weather stations, this decoder lowers score-gap RMSE by 14.9\% and later choice regret by 9.7\% against inverse-probability weighting on the same six readings. A biased decoder that targets the later gap directly gives lower decision regret.
+How accurately can two issued vector forecasts be compared when each measurement group retains one fixed channel? With fixed marginal readout probabilities and noiseless measurements, independent choices with inverse-probability weighting minimize worst-case error among all couplings and design-unbiased estimators. We characterize exactly when a linear decoder can reduce covariance-weighted risk at this same minimax variance and construct one by projection and an eigenvalue-limited step. On 24 held-out weather stations the decoder reduces score-gap RMSE by 4.2\% using the same six readings, with no increase in any window's worst residual variance. Added white readout noise has a separate cost. When the instrument can configure a projection, the first two singular values determine the exact minimax variance precisely when the third is at most half the second. At rank two, a single preconditioner gives the optimal tradeoff under direction-dependent noise.
 \end{abstract}
 \input{channel_theory.tex}
 \input{panel_evaluation.tex}

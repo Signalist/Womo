@@ -1,0 +1,53 @@
+{
+  "sources_scheduled": 24,
+  "sources_usable": 24,
+  "groups": 8,
+  "eligible_windows": 13180,
+  "possible_windows": 17520,
+  "excluded": [],
+  "primary_audit_ratio": 0.9579247438199875,
+  "primary_audit_ratio_group_interval": [
+    0.9497859212086989,
+    0.9652536202528178
+  ],
+  "primary_by_group": {
+    "alaska": 0.9676708959683056,
+    "california": 0.9673933859979417,
+    "central_pacific": 0.9685100890036756,
+    "great_lakes": 0.958579204319296,
+    "gulf": 0.9387838393275837,
+    "new_england": 0.9477995519782766,
+    "pacific_northwest": 0.967444053459593,
+    "western_atlantic": 0.9464306934073039
+  },
+  "audit_rmse": {
+    "ht": 0.03076531052588737,
+    "joint": 0.02630804844496484,
+    "guard": 0.029470852204053023
+  },
+  "later_regret": {
+    "ht": 0.010833377572886736,
+    "joint": 0.009642710428331891,
+    "guard": 0.010512689236524604,
+    "conditional_best": 0.004522283726326163,
+    "conditional_same_masks": 0.006509703258201447
+  },
+  "later_difference": -0.0003206883363621321,
+  "later_difference_group_interval": [
+    -0.0004774736091273217,
+    -0.0001609027500631003
+  ],
+  "largest_worst_variance_ratio": {
+    "joint": 4.7170997972446465,
+    "guard": 1.0000000000000036
+  },
+  "mean_worst_variance_ratio": {
+    "joint": 1.889869476599533,
+    "guard": 1.0000000000000002
+  },
+  "mean_trace_price": 0.0006754874158467422,
+  "mean_step": 0.9586925262815762,
+  "mean_projected_fraction": 0.27463990547715783,
+  "pilot_gain_retained": 0.274967098623533,
+  "empirical_gain_retained": 0.30650937736943284
+}
