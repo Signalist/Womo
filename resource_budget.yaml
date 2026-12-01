@@ -332,3 +332,9 @@ regional_read_calibration:
   verification: 35 settings, 5684 original-footprint pressure LPs
   data_audit: Lehigh 2265766 published bytes, normal-operation sheet only
   gpu: 0
+
+four_channel_shared_loss:
+  budget: 120 serial local CPU seconds, source-image replay only
+  observed_cpu_seconds: 3.70
+  verification: 392 independent branch-conductance LPs, exact interval witnesses for the original figure
+  gpu: 0
