@@ -255,3 +255,10 @@ branch_interval_and_read_regret:
   pressure_regret: five parameter settings, three branch reads, four policy classes
   execution: serial local checks, no PDE solves and no training
   gpu: 0
+
+regional_made_transfer:
+  inputs: two published conductivity models from one site, 32 fixed nonoverlapping windows
+  solves: 64 independent nominal assemblies, 9928 conditional and policy LPs, no intervention solves
+  local_cpu_seconds: 150.77
+  caps: 900 CPU seconds and 24000 LPs
+  gpu: 0
