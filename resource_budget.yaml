@@ -132,3 +132,15 @@ reveal_pressure_objective:
   verification: exact conditional-comparator lower and upper witnesses for 28 reads on digital and both separately assembled unrounded flow records; no additional blockage scenarios
   sources: equilibrium/reuse/reveal-protocol.md and equilibrium/reuse/reveal.csv
   analytic_example: three proposed affine fits by linear programming in under one CPU second; exact five-knot and two-reply verification with rational arithmetic; no physical solves
+
+common_delivery:
+  prespecified_protocol: equilibrium/reuse/delivery-protocol.md
+  platform: one CPU process and one BLAS thread
+  original_knot_deletion: {lp: 34, cpu_s: 5.20}
+  refit_three_nodes: {lp: 659, cpu_s: 12.04}
+  pump_exhaustive_and_coarse_search: {flow_solves: 36423, lp: 3111, cpu_s: 184.98}
+  continuum_and_paid_search: {flow_solves: 7515, lp: 1575, cpu_s: 44.86}
+  diagnostic_exhaustive_continuum_only: {flow_solves: 3928, cpu_s: 5.00}
+  recovery: Two earlier incomplete continuum runs each recorded 13 rows and at least 29.08 CPU seconds; their remaining costs were not metered separately.
+  independent_replay: {refit_cpu_s: 11.93, continuum_search_cpu_s: 44.75, non_timing_fields: identical}
+  online_cost: Summarize separately by nominal, blockage and continuum solve. The raw inputs and solver topology were resident before timing the search.
