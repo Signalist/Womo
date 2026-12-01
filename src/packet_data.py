@@ -12,9 +12,9 @@ from selection_data import CONFIG,DATASET,ROOT,fetch,install_asset,read
 from wake_stats import OUT
 
 CACHE = Path("data/packet_value")
-STAGES = ("bank","pilot","test")
-STARTS = {"foil":(300,550,800,1050,1300,1900),"fsi":(300,550,800,1050,1300,1900),
-          "convection":(4,26,48,96,132,166)}
+STAGES = ("bank","pilot","test","confirm")
+STARTS = {"foil":(300,550,800,1050,1300,1900,1590,2060),"fsi":(300,550,800,1050,1300,1900,1590,2060),
+          "convection":(4,26,48,96,132,166,116,184)}
 MODELS = {"foil":("unet-finetune","deeponet-finetune"),"fsi":("deeponet-finetune","deeponet-numerical"),
           "convection":("UNetClassic","FNO")}
 
@@ -73,6 +73,9 @@ def inputs(scene,stage):
     if stage=="test":
         from packet_stats import verify_lock
         verify_lock(scene)
+    if stage=="confirm":
+        from three_direction import verify_axis
+        verify_axis(scene)
     j = STAGES.index(stage)*2
     jobs = [(scene,r,stage,t) for r in cases(scene) for t in STARTS[scene][j:j+2]]
     executor = ProcessPoolExecutor if scene=="convection" else ThreadPoolExecutor
