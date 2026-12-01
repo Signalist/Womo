@@ -19,21 +19,22 @@ PRICE_OUTPUT = HERE / 'reveal-price-39.json.gz'
 PANEL_OUTPUT = HERE / 'reveal-panel.json.gz'
 
 
-def cover(row, loc, endpoints, tails, budget, tolerance, depth_limit):
-    """One global rule; splitting intervals refines only its verification."""
-    q = row['mass'][loc[0]]
-    ends = [shares(condition(row, loc, s), x) for s, x in zip((0, q), endpoints, strict=True)]
+def cover(row, loc, endpoints, tails, budget, tolerance, depth_limit, *, span=None):
+    """Verify one affine segment; subdivision leaves its endpoints unchanged."""
+    left, right = span if span is not None else (0, row['mass'][loc[0]])
+    assert left < right
+    ends = [shares(condition(row, loc, s), x) for s, x in zip((left, right), endpoints, strict=True)]
     cache = {}
 
     def vertex(s):
         if s not in cache:
-            t = F(s, q)
+            t = F(s-left, right-left)
             hits = [(1-t)*u+t*v for u, v in zip(*ends, strict=True)]
             cache[s] = Vertex(row, loc, s, None, BETA, affine_hits=hits)
         return cache[s]
 
     cells = []
-    pending = [(0, q, 0)]
+    pending = [(left, right, 0)]
     while pending:
         a, b, depth = pending.pop()
         solver = Simplex([vertex(a), vertex(b)])

@@ -28,24 +28,29 @@ def verify_rule(row, loc, rule, raw):
     if not rule.get('cells'):
         return lower, UNIT  # At half strength every normalized surcharge lies in [0,1].
     q = row['mass'][loc[0]]
-    ends = []
-    for s, x in zip((0, q), rule['endpoints'], strict=True):
+    ends = {}
+    knots = rule.get('knots', [0, q])
+    assert knots == sorted(set(knots)) and knots[0] == 0 and knots[-1] == q
+    for s, x in zip(knots, rule['endpoints'], strict=True):
         if raw is None:
-            ends.append(shares(condition(row, loc, s), x))
+            ends[s] = shares(condition(row, loc, s), x)
         else:
             sub, _, m, b = raw_state(row, loc, s, *raw)
-            ends.append(real_shares(sub, m, b, x))
+            ends[s] = real_shares(sub, m, b, x)
     vertices = {}
     last = upper = 0
     for cell in rule['cells']:
         a, b = cell['a'], cell['b']
         assert last == a < b <= q
+        left = max(v for v in knots if v <= a)
+        right = min(v for v in knots if v >= b)
+        assert not any(a < v < b for v in knots)
         last = b
         for s in (a, b):
             if s in vertices:
                 continue
-            t = F(s, q)
-            hits = [(1-t)*u+t*v for u, v in zip(*ends, strict=True)]
+            t = F(s-left, right-left)
+            hits = [(1-t)*u+t*v for u, v in zip(ends[left], ends[right], strict=True)]
             sub = condition(row, loc, s) if raw is None else raw_state(row, loc, s, *raw)[1]
             vertices[s] = sub, tail_costs([BETA*y for y in hits])
         for k, proof in zip(tails, cell['proofs'], strict=True):
