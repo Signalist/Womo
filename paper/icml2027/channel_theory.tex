@@ -96,5 +96,18 @@ This holds for arbitrary randomized fixed-axis linear readouts. Three possible s
 
 The optimal rule intentionally shifts its mean in direction $(q,p)$ in the singular frame. When $p\ne q$, a uniform rescaling of an unbiased comparison cannot attain this optimum. For $J=U^\top R V$, the exhibited rule has pointwise MSE $d^2\|\operatorname{sym} J\|_F^2$. The unbiased three-setting rule has MSE $pq\|\operatorname{sym}_0 J\|_F^2$, where the subscript removes the trace. Allowing bias reduces error on traceless residuals but introduces error on the trace mode. Appendix~\ref{app:bias} constructs the physical axes, proves optimality, and gives its extension to small higher singular values.
 
+\paragraph{Theorem 4 (three components, arbitrary bias).}
+At rank three, the optimum noiseless squared error equals the smallest $t$ for which a vector $u$ with $\|u\|^2\le t$ satisfies
+\[
+s_i s_j-s_i u_j-s_j u_i\le t/2 \qquad(i<j).
+\]
+At most seven scalar quadratics give the value, and a three-column moment factor yields an attaining measurement rule. For a flat spectrum $(1,1,1)$ it gives $0.4503$, compared with $1.2$ under unbiasedness and $2$ for a deterministic readout. Figure~\ref{fig:biascost} plots the cost of requiring unbiasedness. Appendix~\ref{app:bias} proves sharpness against nonsymmetric rank-one atoms and describes a covariance adjustment needed when only two pair constraints bind.
+
+\begin{figure}[t]
+\centering\includegraphics[width=.96\columnwidth]{bias_cost.pdf}
+\caption{Both estimators use one fixed direction. As the leading singular component dominates, requiring an unbiased score can multiply the optimal worst squared error. Curves use the exact noiseless rules.}
+\label{fig:biascost}
+\end{figure}
+
 \paragraph{Transfer to new measurements.}
 Before scoring the UCI MHEALTH chest accelerations \citep{mhealthdata}, we froze the two rules and reused the HAPT forecast weights. All ten participants were held out from development. With two scalar projections per forecast pair, the biased/unbiased score RMSE ratio was $0.518$ [0.501, 0.534] under paired resampling by participant. Wrong-winner probabilities were 4.69\% and 7.39\%, respectively. The simpler deterministic first singular direction did better on these realized residuals, with a ratio of $0.288$ [0.255, 0.317] to unbiased minimax. Scaling the unbiased design alone gave $0.857$ and preserved every sampled winner. This experiment concerns scoring two already issued forecasts on recorded vectors; the projected readings are emulated. The exact worst-case ordering and the observed average ordering answer different questions.

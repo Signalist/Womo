@@ -64,3 +64,31 @@ A higher-rank lower bound follows by restricting any rule to the leading two sin
 To permit bias in the orthant moment program of Appendix~\ref{app:highrank}, leave its mean $m$ free and replace $B-ss^\top$ there by $B-ms^\top-sm^\top+ss^\top$. An optional bound $\|m-s\|_2\le b$ limits worst absolute bias on a unit Frobenius ball in the sign-symmetrized design. On 25 prespecified normalized rank-two spectra the unconstrained program and analytic result differed by at most $6\times10^{-11}$. One run returned the solver status optimal-inaccurate; its difference from the formula is recorded alongside the others. All atoms were also enumerated to check the error projector and 100 higher-rank extensions.
 
 The MHEALTH experiment uses all complete disjoint 64-sample chest accelerometer windows, with leads four and sixteen samples beyond the last prefix reading. The locked HAPT regression and midpoint anchor are shared. Pooling with equal participant weight gives 18,996 windows. The biased, unbiased and deterministic leading-direction score RMSEs are $0.0465,0.0897,0.0258$ in squared gravitational units. Their signed mean estimation errors are $0.00122,0,0.00206$, and estimated winner regrets are $0.00121,0.00295,0.00045$. Balanced signs gave RMSE $0.0941$. A pilot choosing the smallest predicted MSE among the five predeclared rules using only HAPT residual moments gave $0.0259$. These are within-window score decisions under emulated projections, with no reorientation fitted on MHEALTH. The transferred forecasts may themselves change quality across studies.
+
+\paragraph{Three components with unrestricted bias.}
+For positive $s=(s_1,s_2,s_3)$ let the three rows of $H$ be $h_{ij}^\top=s_j e_i^\top+s_i e_j^\top$ and $P_{ij}=s_i s_j$. The optimal squared error among all randomized one-axis linear rules is the value of
+\begin{equation}
+ \min_{t,u}\ t \quad\text{subject to}\quad
+ \|u\|^2\le t,\quad Hu\ge P-(t/2)\mathbf 1.\label{eq:biased-three}
+\end{equation}
+The coordinates of $u$ are forecast-dependent mean shifts. This expression has three pair constraints and no matrix variable.
+
+For a trial $t$, project the origin onto the three halfspaces. Their minimum-norm point $u$ is unique and the halfspaces are feasible since $s>0$. At the optimal $t>0$ this projection satisfies $\|u\|^2=t$ by continuity, and $u=H_I^\top\gamma$ with positive projection multipliers $\gamma$ on a nonempty set $I$ of tight constraints. Thus $u\ge0$. To evaluate the expression, consider each of seven possible sets $I$. The active rows are independent, and $u=H_I^\top(H_IH_I^\top)^{-1}(P_I-t\mathbf1/2)=a-tb$. Solve the quadratic $\|a-tb\|^2=t$, checking multiplier signs and the remaining inequalities. At an admissible root the derivative of the left side minus the right side is $-\mathbf1^\top\gamma-1<0$, selecting the smaller root. Monotonicity of the projection distance with $t$ makes a feasible root optimal.
+
+\emph{Lower certificate.} Write $t_*$ for the value above and $d=\sqrt{t_*}$. Normalize the active multipliers to weights $\lambda$ summing to one and extend by zeros. Form the symmetric matrix $A$ with off-diagonals $\lambda_{ij}$ and zero diagonal. Set $w=As$, $P_0=s^\top A s/2$. Then $u=dw/\|w\|$ and $P_0-d\|w\|=t_*/2$ by the tight constraints. The matrix $A$ has exactly one positive eigenvalue: it is nonzero, traceless, and its determinant is $2\lambda_{12}\lambda_{13}\lambda_{23}\ge0$. Consequently
+\[
+ ww^\top/(s^\top A s)-A\succeq0.
+\]
+Indeed decompose any test vector as $cs+y$ with $s^\top Ay=0$; $y^\top Ay\le0$ since the span of $s$ and a positive such $y$ would give two positive directions. As $d\|w\| < s^\top A s$, the same inequality holds with denominator $d\|w\|$.
+
+For any candidate rule of error at most $t_*$, let $B$ be its second moment of diagonal error about $s$. The rank-one minor bound and Cauchy--Schwarz imply that half its worst error is at least $P_0+\langle A,B\rangle/2-\sqrt{w^\top B w}$. Use $B\preceq t_*I$, the tangent bound on the square root at $t_*\|w\|^2$, and the displayed semidefinite inequality. The resulting lower bound is $P_0-d\|w\|=t_*/2$.
+
+\emph{Attainment.} Set $m=s-u$, $C=t_*I-uu^\top$, and $M=mm^\top+C$. Every $m_i$ is positive: an active pair gives $s_i s_j-s_i u_j-s_j u_i=t_*/2>0$, and an isolated vertex has $u_i=0$. All off-diagonals of $M$ are at most $t_*/2$, with equality on $I$. If one pair is active, entries involving the isolated vertex are positive. If all pairs are active, all off-diagonals are positive. With two active pairs the entry $M_{ij}$ between their leaves alone may be negative. In this case take a unit vector $n$ supported on the leaves with $(n_i,n_j)$ proportional to $(u_j,-u_i)$. Subtract $k nn^\top$ from both $C$ and $M$, increasing $k$ just until $M_{ij}=0$. This needs $k<t_*$: at $k=t_*$ that entry would be
+\[
+ m_i m_j+u_i u_j\left(\frac{t_*}{u_i^2+u_j^2}-1\right)>0 .
+\]
+Since $n\perp u$, the covariance remains positive semidefinite, with null vector $u$. Neither active pair changes.
+
+The adjusted $M$ is entrywise nonnegative and positive definite; $C$ has only the null direction $u$ and $m^\top u>0$. Use the nonnegative three-column Cholesky factor from Theorem~2 with normal $u$ and mean $m$. The resulting mass vector $z$ has mean $m$, diagonal error moment about $s$ at most $C+uu^\top\preceq t_*I$, and $2\mathbb E z_i z_j\le t_*$ for every pair. Independently signed square roots give a physical one-direction sampler. Thus the certificate and construction coincide. The single-positive-eigenvalue argument and nonnegative factorization used here are specific to three coordinates; the extension by small tails above remains available at higher rank.
+
+A separate eight-orthant optimization on 130 normalized spectra agreed with~\eqref{eq:biased-three} to within $1.3\times10^{-10}$ (one solver status optimal-inaccurate). Forty cases needed the leaf-pair correction; all three active-set sizes occurred. Direct covariance enumeration on a further 3,000 log-uniform random spectra differed from the claimed optimum by at most $6.2\times10^{-16}$.

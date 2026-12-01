@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 164,
+  "review_archive_members": 171,
   "sha256_for_every_offline_member_matched": true,
   "deleted_and_rebuilt_products": 8,
-  "review_archive_sha256": "db5f3835ecb02cc1ea6ef763a5022d4167039243bbb0330a4c5d0fa772d455a9",
+  "review_archive_sha256": "4c8e5cbbb4c2eb0154ea0cd64e8b4a431dd96cc99e0499b18540b9eadbdce4fc",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -99,5 +99,15 @@
     "bias_windows.csv.gz": "ce720cdfec7b2b441e7ce23d98be405a5d0a411528683eb98b91377c3026b4e0",
     "bias_replay.json": "fd46d9a6425b5284c41c6a27e7921c696106e9394113c0f46b782e3d7b5f5d04",
     "bias_subjects.csv": "fae00de593705cee8e3a078ede62cf6857bd7df2e70692d2e6831ab146a3e253"
+  },
+  "three_component_bias_reproduction": {
+    "biased_three_validation.csv": "1d19546eb2c72c4202eea7d4272ce91c8a2e4946df75bcef36e65054550b027a",
+    "biased_three_stress.csv.gz": "ae599b4d606f7fc77d675ab6b969fb346cb73e5aa945305b39433f487ec5690b",
+    "bias_cost.pdf": "8887c7f18b60f0812cc85d1f2d7c74a0206fad8af88d3766fac2b451d6bb2a1b",
+    "mri_biased_optimal.csv": "b803ef6f62a44be20132c42869b6d6af579723baed3b4cda1cd350937c11a45f",
+    "mri_bias.csv": "f85dbc167bbb5941cda73363c8f7fd3b571f79902e184bdccd0195cbc77ced39",
+    "bias_rank_two_validation.csv": "c05ceaeef4c46a63ef7bd5996d07bb4e9811c50e92d2ca959827a6dc17f53c2a",
+    "rank_three_validation.csv": "62d10334726a8c7d361356b3d9767f4e4fc3327d3dcc0a54c3e56c37629bdb3f",
+    "rank_three_field.csv": "a9f6f745dfee618d38dbb8855ebb48458a7ce9068731384407a3a570ff00ca92"
   }
 }

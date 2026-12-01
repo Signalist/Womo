@@ -87,3 +87,5 @@ MRI两个留出仿体的直接评分与体积参考140项复算一致,VERIFIED,s
 有偏第一奇异方向与精确无偏方案的最坏及实测风险排序,EXPLORATORY,src/mri_bias.py,AS4DF-retrospective,results/icml/mri_bias.csv,results/icml/mri_summary.csv
 秩二无噪声随机线性评分去掉无偏约束后最优均方误差精确且三方向可达,VERIFIED,configs/icml/bias_frontier.md,bias-rank-two,paper/icml2027/rank_two_appendix.tex,results/icml/bias_rank_two_validation.csv
 MHEALTH十人上有偏最优比无偏最优降低评分RMSE而固定第一主方向更低,VERIFIED,configs/icml/bias_frontier.md,MHEALTH-chest,results/icml/bias_windows.csv.gz,results/icml/bias_summary.csv
+秩三无噪声有偏随机线性最优风险化为三个配对约束且可达,VERIFIED,configs/icml/biased_rank_three.md,biased-three-exact,paper/icml2027/rank_two_appendix.tex,results/icml/biased_three_validation.csv
+秩三有偏最优在两组既有MRI仿体的回放平均分差误差高于无偏最优,EXPLORATORY,src/mri_bias.py,AS4DF-biased-three,results/icml/mri_biased_optimal.csv,results/icml/mri_summary.csv

@@ -13,9 +13,10 @@ def unrestricted(s):
     # In each orthant, moments of (1, |diag A|) are completely positive of order three.
     mass, mean, signed, absolute = 0, 0, 0, 0
     constraints = []
-    for sign in product((-1.,1.),repeat=2):
+    rank = len(s)
+    for sign in product((-1.,1.),repeat=rank):
         transform = np.diag(sign)
-        h = cp.Variable((3,3), symmetric=True)
+        h = cp.Variable((rank+1,rank+1), symmetric=True)
         constraints.extend([h >> 0, h >= 0])
         mass += h[0,0]
         mean += transform @ h[1:,0]
@@ -23,8 +24,10 @@ def unrestricted(s):
         absolute += h[1:,1:]
     t = cp.Variable()
     shifted = signed - cp.outer(mean,s) - cp.outer(s,mean) + np.outer(s,s)
-    constraints.extend([mass == 1, t*np.eye(2)-shifted >> 0,
-                        absolute[0,1]+signed[0,1] <= t, absolute[0,1]-signed[0,1] <= t])
+    constraints.extend([mass == 1, t*np.eye(rank)-shifted >> 0])
+    for i in range(rank):
+        for j in range(i+1,rank):
+            constraints.extend([absolute[i,j]+signed[i,j] <= t, absolute[i,j]-signed[i,j] <= t])
     problem = cp.Problem(cp.Minimize(t), constraints)
     problem.solve(solver="CLARABEL", tol_gap_rel=1e-10, tol_gap_abs=1e-10, tol_feas=1e-10)
     if problem.status not in ("optimal","optimal_inaccurate"):

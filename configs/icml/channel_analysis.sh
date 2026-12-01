@@ -7,6 +7,7 @@ case "${1:-stats}" in
   stats)
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
+    python src/bias_figure.py
     python src/mri_planes.py stats
     python src/cook_decision.py stats
     python src/acoustic_audit.py stats
@@ -69,6 +70,7 @@ case "${1:-stats}" in
     cache/icml/design-env/bin/python src/spectrum_audit.py acoustic
     cache/icml/design-env/bin/python src/rank_three_check.py
     cache/icml/design-env/bin/python src/bias_validation.py
+    cache/icml/design-env/bin/python src/biased_three_check.py
     python src/spectrum_figure.py
     ;;
   wearables)

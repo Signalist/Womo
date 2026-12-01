@@ -4,6 +4,6 @@ Comparing Vector Forecasts with One Fixed Measurement Direction 面向 ICML 的�
 
 库克湾现场补验把早期评分与五分钟后的选模效果分开。即使早期用完整阵列评分，后续平均预测误差仍比一直使用校准期选定的模型高 4.12%，限于一天的 96 个时间块。[逐块结果](../../results/icml/cook_blocks.csv)
 
-另有秩二允许偏差时的精确最坏均方误差、达到该值的三个测量设置与十人留出验证。[预设检验](../../configs/icml/bias_frontier.md) · [结果](../../results/icml/bias_summary.csv)
+秩二允许偏差时有精确公式与三个可达设置；秩三由三个配对约束精确刻画。十人穿戴留出检验与 MRI 回放呈现不同的平均风险排序。[预设检验](../../configs/icml/bias_frontier.md) · [结果](../../results/icml/bias_summary.csv)
 
 匿名包包含证明源码、冻结协议、逐窗口数据、复算代码与 SHA-256 清单。原始声学记录由发布方提供；项目内部的第二种实现检查了 1,785 项评分。[复现包](supplement.zip) · [重算入口](../../configs/icml/reviewer.txt) · [核查](../../results/icml/acoustic_verification.json)
