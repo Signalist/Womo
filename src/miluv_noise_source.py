@@ -38,9 +38,9 @@ def checked_range(source, low, high):
             time.sleep(attempt + 1)
 
 
-def fetch_member(source, member, repeat):
+def fetch_member(source, member, repeat, data=DATA):
     device = member["name"].split("/")[1]
-    path = DATA / f"{device}.deflate"
+    path = data / f"{device}.deflate"
     offset = member["header_offset"]
     expected = source["prefix_bytes"]
     if path.is_file() and path.stat().st_size == expected and not repeat:
@@ -138,9 +138,9 @@ def raw_records(path):
                 yield from bag_records(io.BytesIO(data))
 
 
-def parse_prefix(device):
-    prefix = DATA / f"{device}.deflate"
-    plain = DATA / f"{device}.bag.part"
+def parse_prefix(device, data_path=DATA, end_second=1381):
+    prefix = data_path / f"{device}.deflate"
+    plain = data_path / f"{device}.bag.part"
     decomp = zlib.decompressobj(-15)
     with prefix.open("rb") as src, plain.open("wb") as out:
         prefix_sha = hashlib.file_digest(src, "sha256").hexdigest()
@@ -170,17 +170,17 @@ def parse_prefix(device):
             values = gyros[kind]
             if len(values) < 2 or len(values) in (2048, 32768):
                 samples[f"{kind}_{len(values)}"] = np.frombuffer(data, dtype=np.uint8)
-            if not values or decoded[0] - values[0][0] < 1390 * SECOND_NS:
+            if not values or decoded[0] - values[0][0] < (end_second + 9) * SECOND_NS:
                 values.append(decoded)
-            if len(gyros) == len(TOPICS) and all(g[-1][0] - g[0][0] >= 1381 * SECOND_NS for g in gyros.values()):
+            if len(gyros) == len(TOPICS) and all(g[-1][0] - g[0][0] >= end_second * SECOND_NS for g in gyros.values()):
                 break
     if set(gyros) != set(TOPICS.values()):
         raise ValueError(f"Missing gyroscope topics for {device}: {metadata}")
     for kind, values in gyros.items():
         times, vectors = zip(*values)
-        np.savez(DATA / f"{device}-{kind}.npz", ts=np.asarray(times, dtype=np.int64), xyz=np.asarray(vectors))
+        np.savez(data_path / f"{device}-{kind}.npz", ts=np.asarray(times, dtype=np.int64), xyz=np.asarray(vectors))
         print(device, kind, len(times), (times[-1] - times[0]) / SECOND_NS, metadata[kind], flush=True)
-    np.savez(DATA / f"{device}-raw-samples.npz", **samples)
+    np.savez(data_path / f"{device}-raw-samples.npz", **samples)
     plain.unlink()
     return {"device": device, "sha256": prefix_sha, "bytes": prefix.stat().st_size, "topics": metadata}
 
