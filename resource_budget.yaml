@@ -299,3 +299,10 @@ heldout_pressure_acceptance:
   observed_cpu_seconds: 30.47
   hardware: local serial CPU, no training
   gpu: 0
+
+heldout_pressure_moments:
+  primary: 3456 timed decisions, 33.81 serial CPU seconds
+  ablation: 5184 timed decisions, 35.57 serial CPU seconds
+  verification: two reference assemblies on refinements and recorded independent coarse pressures
+  hardware: local serial CPU, no training
+  gpu: 0
