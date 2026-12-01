@@ -1,0 +1,55 @@
+panel,source,index,method,pass,fail,unresolved,LPs,construction_cpu_s,cover_cpu_s,selection_cpu_s,proof_bytes,priced_result,priced_ideal_min_knots
+development,S1,3,grid,0,60,2,5051,88.984847,0.143126,0.002088,3767556,unresolved,161
+development,S1,3,all_strength,0,60,2,5051,88.984847,0.143126,0.002088,3767556,unresolved,161
+development,S1,3,segments,0,60,2,5051,89.246947,0.405225,0.002088,3767556,unresolved,161
+development,S1,4,grid,0,60,2,1360,10.888284,0.134019,0.001781,145974,unresolved,56
+development,S1,4,all_strength,0,60,2,1360,10.888284,0.134019,0.001781,145974,unresolved,56
+development,S1,4,segments,2,60,0,1156,9.497561,0.32356,0.001781,616809,pass,56
+development,S2,1,grid,0,60,2,1871,15.781197,0.133067,0.001835,438869,unresolved,64
+development,S2,1,all_strength,0,60,2,1871,15.781197,0.133067,0.001835,438869,unresolved,64
+development,S2,1,segments,1,60,1,1463,12.73453,0.265448,0.001835,552992,unresolved,64
+development,S2,11,grid,0,60,2,1360,11.024789,0.132122,0.001677,150611,unresolved,46
+development,S2,11,all_strength,0,60,2,1360,11.024789,0.132122,0.001677,150611,unresolved,46
+development,S2,11,segments,2,60,0,1122,9.295259,0.305798,0.001677,634217,pass,46
+development,S3,6,grid,0,60,2,1633,14.011866,0.132875,0.001704,388486,unresolved,52
+development,S3,6,all_strength,0,60,2,1633,14.011866,0.132875,0.001704,388486,unresolved,52
+development,S3,6,segments,2,60,0,1021,9.228502,0.170581,0.001704,730576,pass,52
+development,S4,0,grid,0,60,2,1360,11.031752,0.130564,0.001661,149297,unresolved,41
+development,S4,0,all_strength,0,60,2,1360,11.031752,0.130564,0.001661,149297,unresolved,41
+development,S4,0,segments,2,60,0,1122,9.326684,0.311794,0.001661,647257,pass,41
+development,S4,10,grid,0,60,2,1360,10.813152,0.130979,0.001638,168332,unresolved,62
+development,S4,10,all_strength,0,60,2,1360,10.813152,0.130979,0.001638,168332,unresolved,62
+development,S4,10,segments,2,60,0,748,6.102608,0.169298,0.001638,507867,pass,62
+development,S5,6,grid,0,60,2,2109,17.828642,0.134919,0.001683,749062,unresolved,64
+development,S5,6,all_strength,0,60,2,2109,17.828642,0.134919,0.001683,749062,unresolved,64
+development,S5,6,segments,0,60,2,2109,18.094791,0.401068,0.001683,749062,unresolved,64
+development,S6,13,grid,0,60,2,1530,12.4953,0.144678,0.001687,293251,unresolved,55
+development,S6,13,all_strength,0,60,2,1530,12.4953,0.144678,0.001687,293251,unresolved,55
+development,S6,13,segments,2,60,0,1292,10.743379,0.312188,0.001687,678717,pass,55
+development,S7,8,grid,0,60,2,1156,9.424227,0.136634,0.001728,3468,unresolved,56
+development,S7,8,all_strength,0,60,2,1156,9.424227,0.136634,0.001728,3468,unresolved,56
+development,S7,8,segments,2,60,0,918,7.699787,0.314359,0.001728,457384,pass,56
+development,S7,13,grid,0,60,2,1326,10.865678,0.134772,0.001679,144812,unresolved,89
+development,S7,13,all_strength,0,60,2,1326,10.865678,0.134772,0.001679,144812,unresolved,89
+development,S7,13,segments,1,60,1,1054,8.823604,0.302834,0.001679,379276,pass,89
+development,S9,0,grid,0,60,2,1462,11.941387,0.131961,0.001753,230794,unresolved,73
+development,S9,0,all_strength,0,60,2,1462,11.941387,0.131961,0.001753,230794,unresolved,73
+development,S9,0,segments,2,60,0,1258,10.542831,0.33969,0.001753,616196,pass,73
+development,Tarbert,29,grid,0,60,2,1156,9.32446,0.131126,0.00165,3430,unresolved,54
+development,Tarbert,29,all_strength,0,60,2,1156,9.32446,0.131126,0.00165,3430,unresolved,54
+development,Tarbert,29,segments,0,60,2,1156,9.60296,0.409626,0.00165,3430,unresolved,54
+development,Upper Ness,38,grid,0,60,2,1428,10.981483,0.130995,0.002201,182288,unresolved,54
+development,Upper Ness,38,all_strength,0,60,2,1428,10.981483,0.130995,0.002201,182288,unresolved,54
+development,Upper Ness,38,segments,0,60,2,1428,11.251164,0.400676,0.002201,182288,unresolved,54
+development,Upper Ness,39,grid,0,60,2,1156,8.698093,0.129473,0.001661,3443,unresolved,50
+development,Upper Ness,39,all_strength,0,60,2,1156,8.698093,0.129473,0.001661,3443,unresolved,50
+development,Upper Ness,39,segments,2,60,0,1088,8.45195,0.373722,0.001661,590454,pass,50
+development,Upper Ness,41,grid,0,60,2,1156,8.843499,0.143208,0.001618,3374,unresolved,671
+development,Upper Ness,41,all_strength,0,60,2,1156,8.843499,0.143208,0.001618,3374,unresolved,671
+development,Upper Ness,41,segments,0,60,2,1156,9.10818,0.407889,0.001618,3374,unresolved,671
+development,Upper Ness,54,grid,0,60,2,1156,9.08675,0.129266,0.00165,3440,unresolved,71
+development,Upper Ness,54,all_strength,0,60,2,1156,9.08675,0.129266,0.00165,3440,unresolved,71
+development,Upper Ness,54,segments,0,60,2,1156,9.428067,0.470583,0.00165,3440,unresolved,71
+development,Upper Ness,84,grid,0,60,2,1190,9.384769,0.129152,0.001726,29692,unresolved,39
+development,Upper Ness,84,all_strength,0,60,2,1190,9.384769,0.129152,0.001726,29692,unresolved,39
+development,Upper Ness,84,segments,2,60,0,544,4.521447,0.158505,0.001726,314379,pass,39

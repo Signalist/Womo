@@ -1,0 +1,129 @@
+panel,source,record,assembly,location,lower,excludes_all_affine
+development,S1,3,head,59,-17013142700,0
+development,S1,3,head,61,-24488560,0
+development,S1,3,flow,59,-17013142700,0
+development,S1,3,flow,61,-24488560,0
+development,S1,4,head,59,-3803961830,0
+development,S1,4,head,61,-5292109,0
+development,S1,4,flow,59,-3803961830,0
+development,S1,4,flow,61,-5292109,0
+development,S2,1,head,59,-3113311910,0
+development,S2,1,head,61,-3500083176,0
+development,S2,1,flow,59,-3113311910,0
+development,S2,1,flow,61,-3500083176,0
+development,S2,11,head,59,-5940601034,0
+development,S2,11,head,61,-3317467,0
+development,S2,11,flow,59,-5940601034,0
+development,S2,11,flow,61,-3317467,0
+development,S3,6,head,59,-4107925881,0
+development,S3,6,head,61,-4667176,0
+development,S3,6,flow,59,-4107925881,0
+development,S3,6,flow,61,-4667176,0
+development,S4,0,head,59,-4682321359,0
+development,S4,0,head,61,-2759722,0
+development,S4,0,flow,59,-4682321359,0
+development,S4,0,flow,61,-2759722,0
+development,S4,10,head,59,-9721488803,0
+development,S4,10,head,61,-5376710,0
+development,S4,10,flow,59,-9721488803,0
+development,S4,10,flow,61,-5376710,0
+development,S5,6,head,59,-7961436769,0
+development,S5,6,head,61,-5892658,0
+development,S5,6,flow,59,-7961436769,0
+development,S5,6,flow,61,-5892658,0
+development,S6,13,head,59,-4488211069,0
+development,S6,13,head,61,-5630810819,0
+development,S6,13,flow,59,-4488211069,0
+development,S6,13,flow,61,-5630810819,0
+development,S7,8,head,59,-7995251680,0
+development,S7,8,head,61,-4172657,0
+development,S7,8,flow,59,-7995251680,0
+development,S7,8,flow,61,-4172657,0
+development,S7,13,head,59,-6452594845,0
+development,S7,13,head,61,432327784,0
+development,S7,13,flow,59,-6452594845,0
+development,S7,13,flow,61,432327784,0
+development,S9,0,head,59,-6477095994,0
+development,S9,0,head,61,-14461919508,0
+development,S9,0,flow,59,-6477095994,0
+development,S9,0,flow,61,-14461919508,0
+development,Tarbert,29,head,41,-7789190,0
+development,Tarbert,29,head,43,-7561766,0
+development,Tarbert,29,flow,41,-7789190,0
+development,Tarbert,29,flow,43,-7561766,0
+development,Upper Ness,38,head,3,-3875923495,0
+development,Upper Ness,38,head,5,-3867889650,0
+development,Upper Ness,38,flow,3,-3875923495,0
+development,Upper Ness,38,flow,5,-3867889650,0
+development,Upper Ness,39,head,3,-4109625,0
+development,Upper Ness,39,head,5,-5817134,0
+development,Upper Ness,39,flow,3,-4109625,0
+development,Upper Ness,39,flow,5,-5817134,0
+development,Upper Ness,41,head,3,12935054641,1
+development,Upper Ness,41,head,5,-5851058055,0
+development,Upper Ness,41,flow,3,12935054641,1
+development,Upper Ness,41,flow,5,-5851058055,0
+development,Upper Ness,54,head,41,-81072267,0
+development,Upper Ness,54,head,43,-35276865,0
+development,Upper Ness,54,flow,41,-81072267,0
+development,Upper Ness,54,flow,43,-35276865,0
+development,Upper Ness,84,head,59,-12018270,0
+development,Upper Ness,84,head,61,-23953152,0
+development,Upper Ness,84,flow,59,-12018270,0
+development,Upper Ness,84,flow,61,-23953152,0
+reservoir,Tarbert,12,head,59,-292705787,0
+reservoir,Tarbert,12,head,61,4214021551,1
+reservoir,Tarbert,12,flow,59,-292705787,0
+reservoir,Tarbert,12,flow,61,4214021551,1
+reservoir,Tarbert,23,head,59,-11219581114,0
+reservoir,Tarbert,23,head,61,-10520442,0
+reservoir,Tarbert,23,flow,59,-11219581114,0
+reservoir,Tarbert,23,flow,61,-10520442,0
+reservoir,Tarbert,24,head,41,768890627,1
+reservoir,Tarbert,24,flow,41,768890627,1
+reservoir,Tarbert,26,head,59,-4037093560,0
+reservoir,Tarbert,26,head,61,-3194033,0
+reservoir,Tarbert,26,flow,59,-4037093560,0
+reservoir,Tarbert,26,flow,61,-3194033,0
+reservoir,Tarbert,29,head,59,-14741942165,0
+reservoir,Tarbert,29,head,61,-8052267,0
+reservoir,Tarbert,29,flow,59,-14741942165,0
+reservoir,Tarbert,29,flow,61,-8052267,0
+reservoir,Tarbert,30,head,47,1340467606,1
+reservoir,Tarbert,30,flow,47,1340467606,1
+reservoir,Upper Ness,39,head,44,1729920375,1
+reservoir,Upper Ness,39,flow,44,1729920375,1
+reservoir,Upper Ness,50,head,50,-27458486,0
+reservoir,Upper Ness,50,flow,50,-27458486,0
+reservoir,Upper Ness,57,head,47,-5230801,0
+reservoir,Upper Ness,57,head,49,-4859382,0
+reservoir,Upper Ness,57,flow,47,-5230801,0
+reservoir,Upper Ness,57,flow,49,-4859383,0
+reservoir,Upper Ness,63,head,47,-1255435669,0
+reservoir,Upper Ness,63,head,49,2997113849,1
+reservoir,Upper Ness,63,flow,47,-1255435669,0
+reservoir,Upper Ness,63,flow,49,2997113849,1
+reservoir,Upper Ness,71,head,59,-14735513565,0
+reservoir,Upper Ness,71,head,61,-11839904,0
+reservoir,Upper Ness,71,flow,59,-14735513565,0
+reservoir,Upper Ness,71,flow,61,-11839904,0
+reservoir,Upper Ness,79,head,21,-34216343,0
+reservoir,Upper Ness,79,head,23,4706336985,1
+reservoir,Upper Ness,79,flow,21,-34216343,0
+reservoir,Upper Ness,79,flow,23,4706336985,1
+reservoir,Upper Ness,80,head,59,-13245108786,0
+reservoir,Upper Ness,80,head,61,-22854235286,0
+reservoir,Upper Ness,80,flow,59,-13245108786,0
+reservoir,Upper Ness,80,flow,61,-22854235286,0
+reservoir,Upper Ness,81,head,59,-166814601,0
+reservoir,Upper Ness,81,head,61,1414198443,1
+reservoir,Upper Ness,81,flow,59,-166814601,0
+reservoir,Upper Ness,81,flow,61,1414198443,1
+aquifer,Herten,section4.vti/70/160,head,59,-32141706984,0
+aquifer,Herten,section4.vti/70/160,head,61,-9489226,0
+aquifer,Herten,section4.vti/70/160,flow,59,-32141706984,0
+aquifer,Herten,section4.vti/70/160,flow,61,-9489226,0
+aquifer,Descalvado,section3.vti/13/172,head,59,-16110868075,0
+aquifer,Descalvado,section3.vti/13/172,head,61,-23915902864,0
+aquifer,Descalvado,section3.vti/13/172,flow,59,-16110868075,0
+aquifer,Descalvado,section3.vti/13/172,flow,61,-23915902864,0

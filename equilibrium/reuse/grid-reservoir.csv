@@ -1,0 +1,46 @@
+panel,source,index,method,pass,fail,unresolved,LPs,construction_cpu_s,cover_cpu_s,selection_cpu_s,proof_bytes,priced_result,priced_ideal_min_knots
+reservoir,Tarbert,12,grid,0,60,2,1190,9.630259,0.130804,0.002153,31520,unresolved,264
+reservoir,Tarbert,12,all_strength,0,60,2,1190,9.630259,0.130804,0.002153,31520,unresolved,264
+reservoir,Tarbert,12,segments,0,60,2,1190,9.905779,0.406324,0.002153,31520,unresolved,264
+reservoir,Tarbert,23,grid,0,60,2,1156,8.891673,0.133492,0.002208,3444,unresolved,100
+reservoir,Tarbert,23,all_strength,0,60,2,1156,8.891673,0.133492,0.002208,3444,unresolved,100
+reservoir,Tarbert,23,segments,0,60,2,1156,9.159592,0.401412,0.002208,3444,unresolved,100
+reservoir,Tarbert,24,grid,0,61,1,850,6.791235,0.140408,0.002337,108675,unresolved,42
+reservoir,Tarbert,24,all_strength,0,61,1,850,6.791235,0.140408,0.002337,108675,unresolved,42
+reservoir,Tarbert,24,segments,1,61,0,578,4.709331,0.116951,0.002337,321230,pass,42
+reservoir,Tarbert,26,grid,0,60,2,1156,8.672702,0.129897,0.001574,3428,unresolved,54
+reservoir,Tarbert,26,all_strength,0,60,2,1156,8.672702,0.129897,0.001574,3428,unresolved,54
+reservoir,Tarbert,26,segments,2,60,0,204,1.670368,0.041022,0.001574,154775,pass,54
+reservoir,Tarbert,29,grid,0,60,2,1156,8.83437,0.133026,0.002721,3445,unresolved,83
+reservoir,Tarbert,29,all_strength,0,60,2,1156,8.83437,0.133026,0.002721,3445,unresolved,83
+reservoir,Tarbert,29,segments,2,60,0,918,7.243896,0.306662,0.002721,340878,pass,83
+reservoir,Tarbert,30,grid,0,61,1,1190,8.883066,0.1278,0.00166,326902,unresolved,53
+reservoir,Tarbert,30,all_strength,0,61,1,1190,8.883066,0.1278,0.00166,326902,unresolved,53
+reservoir,Tarbert,30,segments,0,61,1,1190,8.956215,0.200949,0.00166,326902,unresolved,53
+reservoir,Upper Ness,38,grid,0,62,0,374,2.912486,0.129248,0.001597,124383,fail,82
+reservoir,Upper Ness,38,all_strength,0,62,0,374,2.912486,0.129248,0.001597,124383,fail,82
+reservoir,Upper Ness,38,segments,0,62,0,374,2.809422,0.026184,0.001597,124383,fail,82
+reservoir,Upper Ness,39,grid,0,61,1,886,8.774977,0.131243,0.001616,161357,unresolved,58
+reservoir,Upper Ness,39,all_strength,0,61,1,886,8.774977,0.131243,0.001616,161357,unresolved,58
+reservoir,Upper Ness,39,segments,0,61,1,886,8.861967,0.218232,0.001616,161357,unresolved,58
+reservoir,Upper Ness,50,grid,0,61,1,986,7.549873,0.134014,0.001594,109224,unresolved,117
+reservoir,Upper Ness,50,all_strength,0,61,1,986,7.549873,0.134014,0.001594,109224,unresolved,117
+reservoir,Upper Ness,50,segments,0,61,1,986,7.712887,0.297029,0.001594,109224,unresolved,117
+reservoir,Upper Ness,57,grid,0,60,2,1292,9.710643,0.128479,0.002086,80406,unresolved,47
+reservoir,Upper Ness,57,all_strength,0,60,2,1292,9.710643,0.128479,0.002086,80406,unresolved,47
+reservoir,Upper Ness,57,segments,1,60,1,1190,9.192671,0.359813,0.002086,284427,unresolved,47
+reservoir,Upper Ness,63,grid,0,60,2,1394,10.630158,0.131292,0.001621,163327,unresolved,178
+reservoir,Upper Ness,63,all_strength,0,60,2,1394,10.630158,0.131292,0.001621,163327,unresolved,178
+reservoir,Upper Ness,63,segments,0,60,2,1394,10.90145,0.402583,0.001621,163327,unresolved,178
+reservoir,Upper Ness,71,grid,0,60,2,1394,10.412991,0.130062,0.002644,133899,unresolved,108
+reservoir,Upper Ness,71,all_strength,0,60,2,1394,10.412991,0.130062,0.002644,133899,unresolved,108
+reservoir,Upper Ness,71,segments,0,60,2,1394,10.713624,0.430695,0.002644,133899,unresolved,108
+reservoir,Upper Ness,79,grid,0,60,2,1360,10.029123,0.130499,0.001634,50758,unresolved,186
+reservoir,Upper Ness,79,all_strength,0,60,2,1360,10.029123,0.130499,0.001634,50758,unresolved,186
+reservoir,Upper Ness,79,segments,0,60,2,1360,10.31049,0.411866,0.001634,50758,unresolved,186
+reservoir,Upper Ness,80,grid,0,60,2,1496,11.147424,0.1283,0.002721,178907,unresolved,190
+reservoir,Upper Ness,80,all_strength,0,60,2,1496,11.147424,0.1283,0.002721,178907,unresolved,190
+reservoir,Upper Ness,80,segments,0,60,2,1496,11.420334,0.40121,0.002721,178907,unresolved,190
+reservoir,Upper Ness,81,grid,0,60,2,1156,8.885411,0.131346,0.00158,3433,unresolved,156
+reservoir,Upper Ness,81,all_strength,0,60,2,1156,8.885411,0.131346,0.00158,3433,unresolved,156
+reservoir,Upper Ness,81,segments,0,60,2,1156,9.156832,0.402767,0.00158,3433,unresolved,156
