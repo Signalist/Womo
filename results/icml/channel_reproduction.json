@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 208,
+  "review_archive_members": 219,
   "sha256_for_every_offline_member_matched": true,
   "deleted_and_rebuilt_products": 8,
-  "review_archive_sha256": "5850b2b5df80befa33146126811fa047005c033f085e4888fdfa3e3e823a5be6",
+  "review_archive_sha256": "2ca1cae799b008bf22406965939d8d3467608cf3fb1ee3ca50fa6608c9ec0d88",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -154,5 +154,20 @@
     },
     "latex_rebuilt_from_review_zip": true,
     "paper_sha256": "e13999235a2cc2c9a02a32429c15d74cd46bde9a048d4c8f3a8059a987053faa"
+  },
+  "hard_budget_release_check": {
+    "all_manifest_members_verified_pre_and_post_replay": 218,
+    "replay_products": {
+      "falkenberg_allocation.csv": "065d6d9da2072e2066022f1c1ec96cdf5e7fa40e3d6429dc1734e131597e2ea5",
+      "falkenberg_allocation.json": "3df1496976679c4c9703259019b3c01074367f6562ad079c4ad4d0cb8c16873d",
+      "mixed_budget_enumerated.csv": "9473abbd1ace3d5e0a5c0629d0c3084ba9b73d40e40ddc2f9605fcb5d5d02a1c",
+      "mixed_budget_flat.csv": "d682457f218b0d0a3cbd03782962915ccf18fc44a7aa0f4a24a7346728a96d06",
+      "mixed_budget_noise.csv": "6c896ac64594616854d41dcdaa5ee3d40ac3ad786535446b2e5e8928902b9dc9",
+      "mixed_budget_projector_mc.csv": "77bd4b4f33ca81b17328c6f0a5116544946a4d825b70afab59ab6f6a3fa4de94",
+      "mixed_budget_ranktwo.csv": "769de5b82c97697a681e574e4acc25788ff316c51a17b0c66b7cd10932452620"
+    },
+    "field_inputs_reused_verified_publisher_copy": true,
+    "paper_rebuilt_from_anonymous_zip": true,
+    "paper_sha256": "d35bbdf0b452212569745914b668bdd1ec0ed10333bcff66f803f96c10ff5500"
   }
 }

@@ -16,6 +16,14 @@ Compare the fixed-axis channel to a budget that only purchases entire windows, a
 
 The separation can also hold for choosing a winner. The complete-window minimax wrong-winner regret is at least $s(\mathbb E|S_n|-\mathbb E|S_m|)/(2n)$, where $S_j$ sums $j$ independent fair signs. The unbiased fixed-axis rule has worst regret at most $\sqrt{pq/n}/2$. The ratio of these bounds grows proportionally to $\sqrt{p/q}$ at large $n$ and fixed sampling fraction. Appendix~\ref{app:complete} gives the lower bounds. They compare two acquisition constraints, including policies that know both forecasts and select complete windows adaptively.
 
+\paragraph{Theorem 6 (redistributing a fixed budget).}
+Suppose each of the $n\ge2$ issued contrasts has $r\ge2$ nonzero singular values all equal to $s$. Permit a total of $nb$ directions, for integer $1\le b<r$, with the number assigned to each window randomized before reading its residual. Each assigned direction stays fixed within its window. The exact minimax MSE for unbiased linear verification is $t/n$, where
+\begin{equation}
+ t=\frac{s^2r(r/b-1)}{r(r+1)/2-1/n}.
+ \label{eq:hard-budget}
+\end{equation}
+The best arbitrary-bias linear rule has risk $t/[n(1+\sqrt{t/(nrs^2)})^2]$. Both can use only $b-1$, $b$ and $b+1$ directions per window. The total is exactly $nb$ on every outcome. At flat rank two and $b=1$, reallocating directions reduces unbiased worst-case MSE by $1-2/(3-1/n)$ relative to one axis in every window. The reduction is 20\% on two windows and approaches 33\% on long panels. The allocation also attains the minimum independent white-noise contribution at the same budget. The rank-two result extends to unequal singular values when $n$ is large enough relative to $p/q$ (Appendix~\ref{app:hard-budget}).
+
 \paragraph{Does a more accurate mean select a better winner?}
 Before opening the test signals, we used four USC-HAD participants to choose among four ways of estimating the mean of the scores \citep{uschad}. A simple variance-plus-squared-bias model selects a measurement rule for each activity and panel size. It compares the deterministic first singular direction, the two randomized single-window minimax designs, and an unbiased equal-budget comparator that reads the complete future vector in one random window per triplet. All rules use the same frozen HAPT ridge and persistence forecasts for two leads. Raw signals are recorded vectors and projection is emulated.
 

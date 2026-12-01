@@ -4,6 +4,8 @@ Comparing Vector Forecasts with One Fixed Measurement Direction 面向 ICML 的�
 
 多窗口定理刻画了秩二下无偏性的代价如何随窗口数变化，并将不同预测差的汇总风险化为带权单窗口问题。等标量预算下，固定方向与自适应整窗采样存在严格的最坏评分风险差距，谱不平衡时还可保证选错代价的分离。预先锁定的 USC-HAD 检验中，十名留出参与者的 120 个完整活动记录上，评分 RMSE 降 28%，但固定第一主方向在全部 120 组均选对胜者。[定理](panel_evaluation.tex) · [主检验](../../results/icml/panel_primary.json)
 
+新增固定总预算定理给出不同窗口之间重新分配读取方向的精确最坏风险。等奇异值秩二下，无偏风险比每窗一束低 20% 到接近 33%。测量方向总数对每次抽样均固定，并同时达到白噪声项的下界。[定理与证明](mixed_budget_appendix.tex)
+
 Falkenberg 现场回放使用实采的固定径向波束，并由独立超声风速计给两种预测打分。21 个留出日上，单束降低了相对无读数预测的选错损失，和等预算整窗方案的差异仍不确定。原生记录从发布方获取，采集几何、逐窗评分和抽样结果都有独立实现可复核。[主检验](../../results/icml/falkenberg_primary.json) · [独立复算](../../results/icml/falkenberg_replay.json)
 
 库克湾现场补验把早期评分与五分钟后的选模效果分开。即使早期用完整阵列评分，后续平均预测误差仍比一直使用校准期选定的模型高 4.12%，限于一天的 96 个时间块。[逐块结果](../../results/icml/cook_blocks.csv)

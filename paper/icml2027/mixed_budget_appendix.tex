@@ -1,0 +1,64 @@
+\section{Minimax verification under a fixed total readout budget}\label{app:hard-budget}
+
+We measure a panel mean under a hard limit of $nb$ direction--window purchases. A purchase supplies one fixed projection at all leads in its window. The estimator is linear in the observations with randomized coefficients fixed before their values arrive. Write $X_i$ for its coefficient matrix before dividing the sum by $n$. If window $i$ receives $k_i$ directions then $\mathrm{rank}(X_i)\le k_i$ and $\sum_i k_i\le nb$ on every draw. Conversely, any such coefficient matrix can be implemented by taking an orthonormal basis of its row space as the directions. Projection onto the thin singular frame of each $D_i$ preserves these inequalities. Hence the lower bound can restrict the residual to that frame, and the upper bound can use only the purchased directions in that frame. The windows may have different singular vectors.
+
+\paragraph{A lower bound with arbitrary joint randomization.}
+Work in the common singular coordinates and symmetrize schedules by uniformly permuting the windows. This cannot increase the maximum over deterministic residuals whose Frobenius norms are each at most one. In the unbiased case, the common coefficient mean $M$ is the diagonal contrast. In the isotropic biased case, simultaneously rotate both frames in each window before and after applying the original design. This also cannot increase worst risk and lets us assume $M=\alpha sI$. Denote the orthogonal projection of a matrix onto symmetric traceless matrices by $\operatorname{sym}_0$. Set
+\[
+ d=\frac{r(r+1)}2-1,\qquad
+ \tau=\frac{\mathbb E\|\operatorname{sym}_0(X_i-M)\|_F^2}{d}.
+\]
+The covariance of the centered normalized traces $z_i=\operatorname{tr}(X_i-M)/\sqrt r$ is exchangeable. Let $\lambda_c$ be its eigenvalue in the constant direction and $\lambda_o$ its eigenvalue orthogonal to that direction. The marginal variance is $\gamma=(\lambda_c+(n-1)\lambda_o)/n$.
+
+For every matrix $X_i$ with at most $k_i$ purchased directions, $\|\operatorname{sym}X_i\|_F^2\ge(\operatorname{tr}X_i)^2/k_i$. For this inequality take the Frobenius inner product of $X_i$ with the projector onto its column space and apply Cauchy--Schwarz. If $k_i=0$ the quotient is defined as zero. Applying Cauchy--Schwarz across windows as well gives
+\[
+ \sum_i\|\operatorname{sym}X_i\|_F^2
+ \ \ge\ \frac{(\sum_i\operatorname{tr}X_i)^2}{nb}.
+\]
+On taking expectations and using the mean $M$, this implies
+\begin{align}
+ d\tau+\frac{n-1}{n}\lambda_o
+ &\ge \frac{(\operatorname{tr}M)^2}{b}-\|M\|_F^2
+      +\frac{r/b-1}{n}\lambda_c.
+ \label{eq:hard-moment}
+\end{align}
+Let $u$ be $n$ times the maximum squared error. Taking independent centered symmetric-traceless unit residuals gives $u\ge\tau$. For even $n$, take balanced signs times $I/\sqrt r$ in every window to obtain $u\ge\lambda_o$. For odd $n$, choose a balanced set on $n-1$ windows and one independent centered traceless unit residual in the last to obtain $u\ge[(n-1)\lambda_o+\tau]/n$. These tests have zero aggregate bias for $M=\alpha sI$. In both parities the left side of~\eqref{eq:hard-moment} is at most $(d+1-1/n)u$. At an isotropic contrast, all residuals equal to $I/\sqrt r$ also give $u\ge\lambda_c+nr s^2(1-\alpha)^2$. These inequalities prove the unbiased lower bound and imply $u\ge\max(t\alpha^2,nrs^2(1-\alpha)^2)$ for the biased case. No independence of acquisition choices was assumed in this argument.
+
+\paragraph{An optimal allocation for equal singular values.}
+Let $v=(b^2/(rs^2))(1-1/n)t$. Choose an even number of marked windows with expected count $nv$. A two-point law on zero and $2\lfloor n/2\rfloor$ suffices, since
+\[
+ 0\le v=\frac{b(r-b)(1-1/n)}{d+1-1/n}
+ \le \tfrac12(1-1/n).
+\]
+Choose the marked indices uniformly and assign $b-1$ directions to half and $b+1$ directions to the other half, uniformly. All unmarked windows get $b$. This gives $\mathbb E k_i=b$ and $\operatorname{Var}(k_i)=v$. Independently draw a uniform orthogonal projector $P_i$ of rank $k_i$ in each window given the allocation. Use $X_i=(rs/b)P_i$. Its mean is $sI$. Every conditional traceless mean is zero, so traceless errors in different windows are uncorrelated, and isotropy gives their covariance as a scalar on the symmetric traceless subspace. The normalized trace has fixed sum and variance $\gamma=(1-1/n)t$ in a window. Hence $\lambda_c=0$ and $\lambda_o=t$. Because $\mathbb E\|X_i-sI\|_F^2=s^2r(r/b-1)$, the traceless variance is $\tau=(s^2r(r/b-1)-\gamma)/d=t$. There is no cross-covariance between trace and traceless errors. The entire covariance is bounded by $tI$, which bounds the mean-score risk by $t/n$. Multiplying every decoder by $\alpha=1/(1+\sqrt{t/(nrs^2)})$ balances the two lower bounds for bias. The bias lives only in the constant trace mode and attains its chosen limit there. This proves both formulas.
+
+If instead every window must use exactly $b$ directions, the minimum unbiased scaled risk is $s^2r(r/b-1)/d$. A uniform rank-$b$ projector in each window attains it. For a matching lower bound apply the one-window trace inequality with constant $b$, then choose independent symmetric-traceless adversarial unit residuals to cancel cross-window terms. This comparison retains the same hard total number of directions and the unbiasedness requirement.
+
+\paragraph{Rank two with unequal singular values.}
+For $r=2$ and $b=1$, \eqref{eq:hard-moment} implies the lower bound $t=2pq/(3-1/n)$ for $n$ times the unbiased risk. This is attainable if
+\begin{equation}
+ x=\frac{4(n-1)pq}{(3n-1)(p+q)^2}\ \ge\ \frac{1}{n-1}.
+ \label{eq:hard-anisotropy}
+\end{equation}
+To implement it, mark an even number $J$ of windows, then randomly skip half the marked windows and buy two directions in the other half. The $J$ marks have uniform locations and their count has mean $nx$ and variance $nx(1-x)$. Thus their indicator variables are pairwise uncorrelated. For existence, use a mixture of the two laws with this mean that minimize and maximize variance on the even integers between zero and $2\lfloor n/2\rfloor$. The minimum uses the two adjacent even integers and the maximum uses the endpoints. When $nx\le2$, the minimum is $nx(2-nx)$ and the requested variance is at least this by the condition on $x$. When $nx\ge2$ the minimum is at most one, while $nx(1-x)\ge4/3$ since $x\le1/3$. The endpoint law supports the required variance for either parity. The isotropic construction already covers $p=q$ at any $n$.
+
+Use coefficient $0$ in a skipped window and $(p+q)I$ in a doubled one. Every remaining window uses a rank-one projector multiplied by $p+q$, with mean equal to $\mathrm{diag}(p,q)$ after averaging all three allocations. In the symmetric traceless plane a scaled rank-one projector traces a circle of radius $a=(p+q)/\sqrt 2$. The required conditional mean lies at $m=(p-q)/(\sqrt 2(1-x))$ on the diagonal-traceless axis. A mixture of two laws achieves off-diagonal variance $t/(1-x)$. The first law uses the two antipodal diagonal directions with probabilities giving mean $m$. The second uses the two circle points with diagonal coordinate $m$ and opposite off-diagonal coordinates. Their off-diagonal variances are zero and $a^2-m^2$. Substituting~\eqref{eq:hard-anisotropy} gives $(1-x)(a^2-m^2)\ge t$, so the mixture exists. The two diagonal laws and the oblique pair are explicit possible measurement settings.
+
+The overall traceless variance sum in one window is $(1-x)a^2-(p-q)^2/2=2pq-xa^2=2t$, so the two traceless variances both equal $t$. The traceless means depend on whether a window is marked. Pairwise uncorrelated marks remove their cross-window covariance. The trace centered at its mean is zero in unmarked windows, with opposite signs in the two equally large marked categories. Its covariance is the same constant-free trace block as in the isotropic case, with $\gamma=xa^2=(1-1/n)t$. The uniform assignments of these signs give zero covariance with traceless errors. The joint covariance is again bounded by $tI$, attaining the lower bound. The condition in~\eqref{eq:hard-anisotropy} is sufficient for this construction.
+
+Under the one-axis-per-window restriction, the exact unbiased rank-two risk remains $pq/n$ even if axes are coupled across the panel. Each marginal law has a worst residual with variance at least $pq$. Independent random signs attached to these adverse residuals cancel cross-window terms in the average risk over signs, so some fixed sign configuration attains at least $pq/n$. Independent one-axis draws attain it. Thus varying the count strictly improves upon the best such strategy whenever the construction above applies.
+
+\paragraph{Independent white measurement noise.}
+Suppose each purchased scalar has conditionally zero-mean independent readout noise of variance $\sigma^2$. Write the decoder in each window as $X_i=A_iQ_i^\top$, with unit columns of $Q_i$ for the purchased directions. After compressing the right frame, the directions can have Euclidean norms at most one. Thus Cauchy--Schwarz over all columns gives $\sum_i\|A_i\|_F^2\ge(\sum_i\operatorname{tr}X_i)^2/(nb)$. The noise term in the mean squared error is $\sigma^2\mathbb E\sum_i\|A_i\|_F^2/n^2$. By Jensen's inequality it is at least $\sigma^2(\operatorname{tr}M)^2/(nb)$. Both constructions attain this noise bound. Each uses orthonormal columns with a common decoder scale, and the total number of columns is constant. For unbiased rank two in~\eqref{eq:hard-anisotropy}, this adds exactly $\sigma^2(p+q)^2/n$ to the optimum. For flat spectra it adds exactly $\sigma^2r^2s^2/(nb)$.
+
+For arbitrary bias in the flat spectrum, use $A=nr s^2$ and $B=\sigma^2r^2s^2/b$. Symmetrization still holds and the same construction attains the lower bound $\max(t\alpha^2,A(1-\alpha)^2)+B\alpha^2$ for $n$ times the risk. Its minimum occurs at
+\[
+ \alpha=\min\!\left\{\frac{1}{1+\sqrt{t/A}},\frac{A}{A+B}\right\}.
+\]
+The first value balances residual bias and variance. The second further shrinks the decoder when the readout noise is large. A separate scalar minimization checks this expression on 90 cases.
+
+\paragraph{Correspondence with trace estimation.}
+For $sI$ in one window a projector estimator is the familiar noiseless trace estimator \citep{wimmertrace}. The hard pooled budget here concerns multiple separately bounded residual matrices. Coupling the direction counts makes the constant trace mode exact while leaving fluctuations in the contrast between windows. The worst residual can exploit those fluctuations. This is the origin of the finite-panel correction $1/n$ in~\eqref{eq:hard-budget}. A fixed rank in each window, an expected pooled cost and a hard pooled cost represent different constraints.
+
+\paragraph{Computational checks.}
+We independently solve 95 moment linear programs for the lower-bound constraints. We enumerate all the physical sketches and their full joint score covariances for five rank-two panels, including two unequal spectra. The maximum discrepancy from the analytic covariance is $5.5\times10^{-15}$. For rank three, four and seven we also check uniform projector moments numerically using 80,000 independent draws for each projector rank tested. The maximum entrywise moment discrepancy is 0.0022.

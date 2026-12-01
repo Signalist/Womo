@@ -98,3 +98,7 @@ USC-HAD主效应由第二种抽样实现复现,VERIFIED,configs/icml/panel_audit
 Falkenberg实采单束相对冻结的不读数估计降低选错代价,VERIFIED,configs/icml/falkenberg.md,falkenberg-readout,results/icml/falkenberg_test_days.csv,results/icml/falkenberg_replay.json
 Falkenberg实采单束相对冻结等预算整窗降低选错代价,INCONCLUSIVE,configs/icml/falkenberg.md,falkenberg-primary,results/icml/falkenberg_test_days.csv,results/icml/falkenberg_primary.json
 Falkenberg整窗使用直接物理重建时的等预算选错损失,EXPLORATORY,src/falkenberg_replay.py,falkenberg-direct-full,results/icml/falkenberg_exact_days.csv,results/icml/falkenberg_replay.json
+等奇异值对比在固定总束数下的无偏与有偏最坏线性评分风险精确值,VERIFIED,configs/icml/mixed_budget.md,hard-budget-flat,paper/icml2027/mixed_budget_appendix.tex,results/icml/mixed_budget_flat.csv
+一类不等奇异值秩二对比的精确固定预算最坏评分风险,VERIFIED,configs/icml/mixed_budget.md,hard-budget-rank-two,paper/icml2027/mixed_budget_appendix.tex,results/icml/mixed_budget_enumerated.csv
+固定预算规则同时达到独立白噪声项下界,VERIFIED,configs/icml/mixed_budget.md,hard-budget-noise,paper/icml2027/mixed_budget_appendix.tex,results/icml/mixed_budget_noise.csv
+Falkenberg事后按预测分差收益重新分配方向的实际选模效果,EXPLORATORY,src/falkenberg_allocation.py,falkenberg-variable-budget,results/icml/falkenberg_allocation.csv,results/icml/falkenberg_allocation.json

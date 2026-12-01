@@ -1,0 +1,21 @@
+{
+  "days": 21,
+  "windows": 96,
+  "by_cost": [
+    25,
+    47,
+    23,
+    1
+  ],
+  "median_contrast_singular_ratio": 6.376954489847214,
+  "changed_days": 19,
+  "variance_utility_ratio": 1.1482964322621267,
+  "interval_vs_fixed_one": [
+    -0.007178201485686585,
+    0.005085567680514801
+  ],
+  "winner_regret": 0.019052988921150014,
+  "fixed_one_regret": 0.019750533522873943,
+  "calibrated_complete_regret": 0.026101927256778634,
+  "rmse": 0.09523630475088825
+}

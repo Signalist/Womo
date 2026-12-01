@@ -242,5 +242,14 @@
     "test_paired_windows": 110,
     "test_budget_windows": 96,
     "test_days": 21
+  },
+  "hard_pooled_budget": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "moment_programs": 95,
+    "exhaustive_joint_covariances": 5,
+    "noise_scalar_programs": 90,
+    "independent_projector_draws": 720000,
+    "replayed_field_windows": 96
   }
 }

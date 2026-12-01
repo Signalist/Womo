@@ -8,6 +8,7 @@ case "${1:-stats}" in
     python src/panel_audit.py stats
     python src/falkenberg_audit.py stats
     python src/panel_complete.py
+    python src/mixed_budget.py
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -40,6 +41,7 @@ case "${1:-stats}" in
     python src/falkenberg_audit.py pilot
     python src/falkenberg_audit.py test
     python src/falkenberg_replay.py
+    python src/falkenberg_allocation.py
     ;;
   acoustic)
     python src/acoustic_audit.py fit

@@ -4,6 +4,7 @@
 
 - 去掉无偏约束后，秩二预测差的无噪声最坏均方误差从 pq 降至 (p+q−√(p²+q²))²。三分量场允许偏差时，三个配对约束给出精确最优风险和抽样方案。MHEALTH 十位留出参与者上，新规则相对无偏方案的评分 RMSE 比为 0.518，固定第一主方向为 0.288。[队列结果](results/icml/bias_summary.csv) · [证明](paper/icml2027/rank_two_appendix.tex)
 - 多窗口无偏代价由窗口数与预测差的奇异值比共同决定。USC-HAD 十名留出参与者上，校准切换使平均分差估计 RMSE 降 28%，固定第一主方向已选对全部 120 组赢家。[多窗口证明](paper/icml2027/panel_appendix.tex) · [选模结果](results/icml/panel_primary.json)
+- 总读数严格固定时，允许少部分窗口交换读取方向可降低最坏评分误差。等奇异值秩二的无偏最坏均方误差降 20% 到接近 33%，且构造同时达到独立白噪声项的下界。现场重新分配的事后回放尚未显示明确的选模收益。[证明](paper/icml2027/mixed_budget_appendix.tex) · [现场回放](results/icml/falkenberg_allocation.json)
 - Falkenberg 的 21 个留出日使用实采固定激光波束和独立超声风速计。单束减少相对无读数基线的选错损失，等预算整窗对比尚无明确收益。[冻结规则](configs/icml/falkenberg.md) · [主检验](results/icml/falkenberg_primary.json)
 - 实验室四波束数据上，51 个秩三留出窗口中有 44 个满足判据；在同一个固定原生波束上连续读数的平均评分误差为等预算隔时读取完整波束的 1.89 倍。[结果](results/icml/acoustic_summary.csv)
 - 斯坦福主动脉仿体的独立单方向 MRI 扫描在两个留出模型上分别复现三维参考评分的 30/35、33/35 个胜者，始终使用校准模型可分别达到 32/35、34/35。按错误代价比较时两个仿体方向相反。[逐模型结果](results/icml/mri_summary.csv) · [事前方案](configs/icml/mri_planes.md)
