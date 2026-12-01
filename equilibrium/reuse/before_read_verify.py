@@ -72,7 +72,8 @@ def verify():
                 assert 0 <= s <= q and out['lower'] > LIMIT
                 m,b = [[F(x,Q) for x in sub[k]] for k in ('mass','background')]
                 candidates = [(cert,loc)] if out['ref'] is None else [(out['ref'],None),(cert,loc)]
-                assert any(exact_price(sub,m,b,c,query)[0] >= out['lower'] for c,query in candidates)
+                assert any(exact_price(sub,m,b,c,query,extra=out.get('extra') if query is None else None)[0]
+                           >= out['lower'] for c,query in candidates)
             elif out['status'] == 'pass':
                 intervals = out['intervals']
                 assert intervals[0][0] == 0 and intervals[-1][1] == q

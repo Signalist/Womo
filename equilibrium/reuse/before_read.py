@@ -17,9 +17,12 @@ from local import M, support
 from pressure_gap import HERE, read
 from read_one import LIMIT, MENU, condition, fresh, label, policies, price, transport
 from read_one_study import LOCK, TEST, write
+from read_one_precision import exact_price, sharpen
 
 PUBLIC = HERE / 'before-read-public.json.gz'
 PROOF = HERE / 'before-read.json.gz'
+CPU_CAP = 1500
+LP_CAP = 90000
 
 
 def public_inputs():
@@ -88,7 +91,7 @@ class Location:
             self.points[value] = [bracket,None]
         bounds, ref = self.points[value]
         if refine and ref is None and bounds[0] <= LIMIT:
-            if self.budget['lp']+M+1 > 140000 or process_time()-self.budget['start'] > 1740:
+            if self.budget['lp']+M+1 > LP_CAP or process_time()-self.budget['start'] > CPU_CAP:
                 return bounds
             sub = condition(self.row,self.query,value)
             _, anchor = price(sub,self.cert,self.query)
@@ -110,6 +113,20 @@ class Location:
         bounds,ref = self.points[s]
         return dict(status='fail',reply=s,lower=bounds[0],ref=ref)
 
+    def sharpen_failure(self, value):
+        bounds, ref = self.points[value]
+        if ref is None or self.budget['lp']+M+2 > LP_CAP or process_time()-self.budget['start'] > CPU_CAP:
+            return None
+        sub = condition(self.row,self.query,value)
+        joints,individual = sharpen(sub,ref)
+        self.budget['lp'] += M+2
+        m,b = [[F(x,Q) for x in sub[k]] for k in ('mass','background')]
+        for stronger in joints:
+            lower = exact_price(sub,m,b,stronger,extra=individual)[0]
+            if lower > LIMIT:
+                return dict(status='fail',reply=value,lower=lower,ref=stronger,extra=individual)
+        return None
+
     def solve(self):
         q = self.mass
         probes = list(dict.fromkeys([0,q,q//2,q//4,(3*q)//4]))
@@ -117,6 +134,14 @@ class Location:
             for s in probes:
                 if self.point(s,refined)[0] > LIMIT:
                     return self.failure(s)
+        undecided = sorted((s for s in probes if self.points[s][0][1] > LIMIT),
+                           key=lambda s:-self.points[s][0][0])
+        if undecided:
+            for s in undecided[:2]:
+                certificate = self.sharpen_failure(s)
+                if certificate is not None:
+                    return certificate
+            return dict(status='unresolved',reply=undecided[0],bounds=self.points[undecided[0]][0])
         accepted = []
         stack = [(0,q,0)]
         while stack:
@@ -126,10 +151,13 @@ class Location:
                 accepted.append([lo,hi,cap])
                 continue
             mid = (lo+hi)//2
-            if depth == 9 or mid in (lo,hi) or process_time()-self.budget['start'] > 1740:
+            if depth == 9 or mid in (lo,hi) or process_time()-self.budget['start'] > CPU_CAP:
                 return dict(status='unresolved',interval=[lo,hi],cap=cap)
-            if self.point(mid,True)[0] > LIMIT:
+            bounds = self.point(mid,True)
+            if bounds[0] > LIMIT:
                 return self.failure(mid)
+            if bounds[1] > LIMIT:
+                return self.sharpen_failure(mid) or dict(status='unresolved',reply=mid,bounds=bounds)
             stack.extend([(mid,hi,depth+1),(lo,mid,depth+1)])
         used = sorted({s for a,b,_ in accepted for s in (a,b)})
         return dict(status='pass', intervals=sorted(accepted),
@@ -146,16 +174,20 @@ def run():
         priced = policies(row,cert['joint'])['priced']
         order = list(dict.fromkeys([priced, fixed, *range(len(MENU))]))
         answers = {}
+        timings = {}
         for idx in order:
-            if process_time()-budget['start'] > 1740:
+            tick = process_time()
+            if process_time()-budget['start'] > CPU_CAP:
                 answers[str(idx)] = dict(status='unresolved',reason='CPU cap')
                 continue
             answers[str(idx)] = Location(row,cert,idx,budget).solve()
+            timings[idx] = process_time()-tick
         result = {k:item[k] for k in ('panel','source','index')}
         result.update(priced=priced, fixed=fixed, locations=answers)
         results.append(result)
         print(result['panel'],result['source'],result['index'],Counter(x['status'] for x in answers.values()),
               'LPs',budget['lp'],'CPU',round(process_time()-budget['start'],2),flush=True)
+        print('selection CPU s, priced/fixed/search-all', *(round(v,3) for v in (timings.get(priced,0),timings.get(fixed,0),sum(timings.values()))),flush=True)
         write(PROOF,results)
     print('total LPs',budget['lp'],'CPU',round(process_time()-budget['start'],3),
           'wall',round(perf_counter()-started,3),flush=True)
