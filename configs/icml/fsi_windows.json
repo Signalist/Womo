@@ -1,0 +1,650 @@
+[
+  {
+    "file": "fsi/hf_dataset/real/data-00000-of-00051.arrow",
+    "file_size": 854758240,
+    "re": 3272,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "61d94fae611ff22f097a434f20b3ea1d1196f4b5defa43ffd36da5806f416b10",
+    "sim": "3272_18.2_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00001-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 3272,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "b45095c61f170c9bb4c13b3198881af1fbada8890c93d8c0fb472ddaae21a1c9",
+    "sim": "3272_18.2_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00002-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 3272,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "71ac11b2e03b32d465ca71d7e2400c1faca55bfa28fd5277ba8063070be2e469",
+    "sim": "3272_18.2_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00003-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 3272,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "753206d04dca9093e28097b9177e3cb042e38f04e226c8ab118accb92114aa0c",
+    "sim": "3272_20.8_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00004-of-00051.arrow",
+    "file_size": 854758040,
+    "re": 3272,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "d20bf58112f663b4916f72be016aaff3a9eaf45270228b293ab899e86a494abb",
+    "sim": "3272_20.8_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2600,
+    "v_origin": 284822064
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00005-of-00051.arrow",
+    "file_size": 854758024,
+    "re": 3272,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "c89ecb52be21ff134ecc672562eadb10ceb09cbb9bda2963b9df494eb33e7eae",
+    "sim": "3272_20.8_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2584,
+    "v_origin": 284822048
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00006-of-00051.arrow",
+    "file_size": 854757976,
+    "re": 3545,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "692d6db5f4025c746c62ac102590f2cecdbe7687643c22974cb368697c76d97d",
+    "sim": "3545_18.2_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2568,
+    "v_origin": 284822032
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00007-of-00051.arrow",
+    "file_size": 854758240,
+    "re": 3545,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "a15a5f136d487c2d170297e0dd862ab9fd363da61c0835bd07e186b712a67742",
+    "sim": "3545_18.2_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00008-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 3545,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "1bd0dc62ae40345642bb1b2e500e6867f87af5c67e8a04bce75158a86284ae7f",
+    "sim": "3545_18.2_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00015-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 3955,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "cba4ce9d770f7e0136e54d461e48ccd922a112ca5011e174ce3268ed1ecff432",
+    "sim": "3955_20.8_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00016-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 3955,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "c645a69f9e5c7294b869e04f02cf214a29e177ff3ece5dc872e2f2b10c11cb37",
+    "sim": "3955_20.8_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00017-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 3955,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "b05a5403766aa5f718c8848a2d32ef6bd837653c8f4aa09535c7f861e21bd222",
+    "sim": "3955_20.8_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00039-of-00051.arrow",
+    "file_size": 854758040,
+    "re": 6682,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "74a30f72a4c84c4709e12a509f512a5160ee306f26f781228bfefbd034f2f376",
+    "sim": "6682_18.2_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2600,
+    "v_origin": 284822064
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00040-of-00051.arrow",
+    "file_size": 854758024,
+    "re": 6682,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "03ffa4d9786959a6cfef907fea628b05fddce0f92083b80c28ad7c2a3c4f6d1c",
+    "sim": "6682_18.2_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2584,
+    "v_origin": 284822048
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00041-of-00051.arrow",
+    "file_size": 854757976,
+    "re": 6682,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "dc9ab85e74bd4fca5018c5e5b7cef3389c6bc93d2821d0cc5ed813e73a18ebcc",
+    "sim": "6682_18.2_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2568,
+    "v_origin": 284822032
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00042-of-00051.arrow",
+    "file_size": 854758240,
+    "re": 6682,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "bfb5dd685230bab377cd903c673022f49f33d307fcfcc7c08eb645696e04b0ea",
+    "sim": "6682_20.8_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00043-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 6682,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "fe097b77e0b082820b996918e1e6505c7bde78d537986001580d6fb3de68d971",
+    "sim": "6682_20.8_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00044-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 6682,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "fa44906735c6d3411f294ce706d5710700dc49b2b80f2ad7af6317dbfc309496",
+    "sim": "6682_20.8_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00045-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 9068,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "f89b16887c53e94333e6c8bd0303b5ce8f3c91b27bea4198054617141d3daa5d",
+    "sim": "9068_18.2_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00046-of-00051.arrow",
+    "file_size": 854758040,
+    "re": 9068,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "c2c41c21b6fb1c5bfc55a4cfd988e947c848415e430a8b9b13aed3fe16094b60",
+    "sim": "9068_18.2_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2600,
+    "v_origin": 284822064
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00047-of-00051.arrow",
+    "file_size": 854758024,
+    "re": 9068,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "5020469c23c06f039cd9cf9d668a650b564ae103d02b89a436932963cf7d9714",
+    "sim": "9068_18.2_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2584,
+    "v_origin": 284822048
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00048-of-00051.arrow",
+    "file_size": 854757976,
+    "re": 9068,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "2a6e7c21754b4cae26e1f9528b5687096f61758b8b1f2f60f0283b4cb59e5276",
+    "sim": "9068_20.8_0.8_1.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2568,
+    "v_origin": 284822032
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00049-of-00051.arrow",
+    "file_size": 854758024,
+    "re": 9068,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "76800254f9187139b32fe35c945180de5effe38905fd43e871ad0c87d3387505",
+    "sim": "9068_20.8_0.8_2.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2584,
+    "v_origin": 284822048
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00050-of-00051.arrow",
+    "file_size": 854757960,
+    "re": 9068,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "8dd263e50e38a7388b19cbbe43cdcc69b99076f733e77c41953185f2a397652a",
+    "sim": "9068_20.8_0.8_3.h5",
+    "split": "cal",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2568,
+    "v_origin": 284822032
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00021-of-00051.arrow",
+    "file_size": 854758240,
+    "re": 4091,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "c8f28cb6c2169f8f063b94bcffc81381ff023887a7da0116ac91905c5997b220",
+    "sim": "4091_20.8_0.8_1.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00022-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 4091,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "23eb24976d6bec729b4cedd9485c71987e93af5924a661c6a19977c92a0f0237",
+    "sim": "4091_20.8_0.8_2.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00023-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 4091,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "823e1e60e9ec194271aab16a2566171e58dca50a410d0b9a1e1f49422a14b0f6",
+    "sim": "4091_20.8_0.8_3.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00024-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 4636,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "703ae63840468a6ecd60009b7389ca1dec520954ea146198fc5cbcacda44d357",
+    "sim": "4636_18.2_0.8_1.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00025-of-00051.arrow",
+    "file_size": 854758040,
+    "re": 4636,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "554408456d34e16fee6cc2a8ac667045ffdba52be60d28109e376f0759d05c43",
+    "sim": "4636_18.2_0.8_2.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2600,
+    "v_origin": 284822064
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00026-of-00051.arrow",
+    "file_size": 854758024,
+    "re": 4636,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "5be6b6e74f55dda97a41f8dcddcbfb76e20b520bb96e4a49b3e6be5f065c3069",
+    "sim": "4636_18.2_0.8_3.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2584,
+    "v_origin": 284822048
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00027-of-00051.arrow",
+    "file_size": 854757976,
+    "re": 5045,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "3ca4eb407eb14dc41218847da3661ed0dd94b0db86b327022fb7f2a4c3b2de0b",
+    "sim": "5045_18.2_0.8_1.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2568,
+    "v_origin": 284822032
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00028-of-00051.arrow",
+    "file_size": 854758240,
+    "re": 5045,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "19458f1f5b788e402d27cb35bc2493859cd13d4febaae3b5e0becf82e7cd9fe0",
+    "sim": "5045_18.2_0.8_2.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00029-of-00051.arrow",
+    "file_size": 854758048,
+    "re": 5045,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "80b9dc25ffe7552e2c75f31cac62ddea8eada17e32d8357d40516238a2454e6b",
+    "sim": "5045_18.2_0.8_3.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00033-of-00051.arrow",
+    "file_size": 854758024,
+    "re": 5318,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "497744cd3e7b132d7d99f9b1397c6b55e9dd8cecdcf45c9a7252b3f11fc846e4",
+    "sim": "5318_18.2_0.8_1.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2584,
+    "v_origin": 284822048
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00034-of-00051.arrow",
+    "file_size": 854757976,
+    "re": 5318,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "2cd93616a8d747e57604aba0eac3bc24ce60546ed19012c999ed9c8c7e30b6d2",
+    "sim": "5318_18.2_0.8_2.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2568,
+    "v_origin": 284822032
+  },
+  {
+    "file": "fsi/hf_dataset/real/data-00035-of-00051.arrow",
+    "file_size": 854758240,
+    "re": 5318,
+    "shape": [
+      40,
+      128,
+      128
+    ],
+    "shard_sha256": "04a5ad996fa80f28fdc5db935d26ed1d1be97aba80a174249530c89cac460f60",
+    "sim": "5318_18.2_0.8_3.h5",
+    "split": "test",
+    "start": 1500,
+    "t0": 1520.0,
+    "t1": 1559.0,
+    "u_origin": 2608,
+    "v_origin": 284822072
+  }
+]

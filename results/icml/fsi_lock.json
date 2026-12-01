@@ -1,0 +1,81 @@
+{
+  "inputs": {
+    "fsi_assets.json": "81b86eeef0369f180cb2015c3edebb5b02ca9a45ff58c3c77d112e688e389ea2",
+    "fsi_cal.csv": "6920526bb00b6f70f16c73ab6f834d91efac00df6a562ee164eaa34b0ee384bb",
+    "fsi_windows.json": "8cbbc0d9eb3f35981414c2e2dc6101165cefdc51d75b64e71c917b1fc84663dc"
+  },
+  "pairs": [
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.040145105487620174,
+      "high_b": 0.08222454568103674,
+      "low_a": 0.03661075969114185,
+      "low_b": 0.07361998199640288
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.040145105487620174,
+      "high_b": 0.03996656975061542,
+      "low_a": 0.03661075969114185,
+      "low_b": 0.03840338324998153
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.040145105487620174,
+      "high_b": 0.03223528617583336,
+      "low_a": 0.03661075969114185,
+      "low_b": 0.03223528617583336
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.08222454568103674,
+      "high_b": 0.03996656975061542,
+      "low_a": 0.07361998199640288,
+      "low_b": 0.03840338324998153
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.08222454568103674,
+      "high_b": 0.03223528617583336,
+      "low_a": 0.07361998199640288,
+      "low_b": 0.03223528617583336
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03996656975061542,
+      "high_b": 0.03223528617583336,
+      "low_a": 0.03840338324998153,
+      "low_b": 0.03223528617583336
+    }
+  ]
+}

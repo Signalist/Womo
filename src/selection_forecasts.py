@@ -39,7 +39,7 @@ class Operator:
         channels=5 if scene=="controlled_cylinder" else 3
         if family=="deeponet":
             from realpdebench.model.deeponet import DeepONet
-            self.model=DeepONet((nt,h,w,channels),(nt,h,w,3),channels,3,p=256,
+            self.model=DeepONet((nt,h,w,channels),(nt,h,w,3),channels,3,p=64 if scene=="fsi" else 256,
                                 dropout_rate=0 if scene=="foil" else .1,device="cpu")
         else:
             from realpdebench.model.unet import Unet3d

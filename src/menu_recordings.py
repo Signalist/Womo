@@ -16,7 +16,7 @@ MANIFEST = CONFIG/"new_menu_windows.json"
 BASE = Path("data/new_menus")
 
 
-def index_shard(entry):
+def index_shard(entry, fsi_ids=None):
     path, size = entry["rfilename"], entry["size"]
     memory = mmap.mmap(-1, size)
     buf = pa.py_buffer(memory)
@@ -53,16 +53,25 @@ def index_shard(entry):
 
         for i in range(len(batch)):
             sim = get(*span("sim_id",i)).decode()
-            re,f = record_id(sim)
-            if f not in MENU:
+            re,f = (int(sim.split("_")[0]),float(sim.split("_")[1])) if fsi_ids is not None else record_id(sim)
+            if fsi_ids is not None and sim not in fsi_ids:
+                continue
+            if fsi_ids is None and f not in MENU:
                 continue
             t,h,w = (value(k,i) for k in ("shape_t","shape_h","shape_w"))
-            assert (h,w)==(64,128) and t>=3265
+            if fsi_ids is None:
+                assert (h,w)==(64,128) and t>=3265
             origins = {}
             for key in ("u","v"):
                 origins[key+"_origin"],length = span(key,i)
                 assert length==t*h*w*4
             clock = np.frombuffer(get(*span("t",i)),dtype="<f8")
+            if fsi_ids is not None:
+                assert len(clock)==t and t>=1540 and np.all(np.diff(clock)>0)
+                rows.append(dict(sim=sim,re=re,split=fsi_ids[sim],shape=[40,h,w],start=1500,
+                                 file=path,file_size=size,shard_sha256=entry["lfs"]["sha256"],
+                                 t0=clock[1500],t1=clock[1539],**origins))
+                continue
             assert len(clock)==t and np.allclose(np.diff(clock),.005,rtol=0,atol=1e-8)
             for j,(stage,start) in enumerate((("cal",250),("test",2250))):
                 refresh,audit = np.random.default_rng([74031,re,j]).choice(16,2,replace=False)

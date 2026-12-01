@@ -1,0 +1,38 @@
+[
+  {
+    "local": "fsi/remain_params_real.json",
+    "sha256": "73cc8309a76caf393b35a647fa2e0604588914ddd2eda3aa857b99ecd07ec109",
+    "size": 1952,
+    "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/resolve/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/fsi/remain_params_real.json"
+  },
+  {
+    "local": "fsi/out_dist_test_params_real.json",
+    "sha256": "0cce13f330890b9f8b586705c2512e06a49a37770f028ed0e207f7a3f65aae99",
+    "size": 602,
+    "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/resolve/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/fsi/out_dist_test_params_real.json"
+  },
+  {
+    "local": "fsi/mean_std.pt",
+    "sha256": "e8498884dece926bfb5190abc255c867ffe1b1ac3a4535d2b728f61c215dd075",
+    "size": 1880,
+    "url": "https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDEBench/resolve/171ca0ef05e3ea13047f0c6d1fe31ec8fb561a38/fsi/mean_std.pt"
+  },
+  {
+    "local": "fsi/deeponet/finetune.pth",
+    "sha256": "9205c235707cf6b82572c2751659d421709f3b6884f970c3fd5684ac17776082",
+    "size": 13762218,
+    "url": "https://huggingface.co/AI4Science-WestlakeU/RealPDEBench-models/resolve/58898901ae1c557f810767b03b7bf5004f6ead63/fsi/deeponet/finetune.pth"
+  },
+  {
+    "local": "fsi/deeponet/numerical.pth",
+    "sha256": "cd01e075b61be867335b6a5473f60b7200a6fa8daa1562e216240269a898d4d7",
+    "size": 13728550,
+    "url": "https://huggingface.co/AI4Science-WestlakeU/RealPDEBench-models/resolve/58898901ae1c557f810767b03b7bf5004f6ead63/fsi/deeponet/numerical.pth"
+  },
+  {
+    "local": "fsi/deeponet/real.pth",
+    "sha256": "e22e2eed74f24b44655b69f2eaecc59cf5527eaa9b1afea1288f6ad99a66cc99",
+    "size": 13762218,
+    "url": "https://huggingface.co/AI4Science-WestlakeU/RealPDEBench-models/resolve/58898901ae1c557f810767b03b7bf5004f6ead63/fsi/deeponet/real.pth"
+  }
+]
