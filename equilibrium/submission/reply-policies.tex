@@ -1,7 +1,18 @@
 \subsection{What information must the client use from the reply?}\label{app:reply-policy}
 A global affine rule specifies feasible allocations at replies $0$ and $q$ and interpolates between them. Every such interpolation is feasible. An affine rule in the resulting hit vector also has this representation, since one can pick a feasible allocation for each endpoint. Every allocation and read in this section concerns the compatible-system bound with regional information.
 
-\paragraph{An explicit separation.}
+\paragraph{Three blockages isolate the hidden objective.}\label{app:three-pressure}
+Take parallel hydraulic branches under fixed total flow and normalize total nominal conductance to one. Their energy shares equal their conductance shares. A region of mass $2r$ splits between footprints $\{1,3\}$ and $\{2\}$. Read the mass $rt$ of the first footprint, $0\le t\le2$. Another region of mass $r$ puts $rz$ on $\{1\}$ and the rest on $\{2\}$, where $0\le z\le1$. Put $r/2$ on $\{3\}$ and the remaining $1-7r/2$ outside the three blockages. The three hit masses divided by $r$ are
+\[
+ a=t+z,\qquad b=3-t-z,\qquad c=t+1/2.
+\]
+At half strength set $u=r/2$. A hit of size $rd$ gives normalized pressure $1/(1-ud)$ exactly. Write $h(v)=v/(1-v)$ for its surcharge. The rule $z_*=\min(1,\max(0,3/2-t))$ balances $a,b$ as closely as feasible. It minimizes the largest surcharge and the largest-two sum: the latter is the maximum of $h(ua)+h(ub)$ and $h(uc)+\max(h(ua),h(ub))$. Convexity at fixed $a+b$ and monotonicity establish both minima at every reply.
+
+If the tail is revealed, choose $z_1=1-t/3$ for the largest and $z_2=(2-t)/3$ for the top-two mean. In units of unscaled hit share, their respective excesses over $z_*$ are at most $1/6$ and $1/12$. To check this, evaluate the ordered sums at $t=0,1/2,1,3/2,2$. The oracle's ordered sums are affine between these knots and the candidate costs are convex there. The pressure excess for the first is at most $u/[6(1-3u)^2]$ by the derivative bound for $h$. The second is at most $u/12+9u^2/(1-3u)$ since $0\le h(v)-v\le9u^2/(1-3u)$ for all three hits.
+
+For a shared affine rule with endpoint values $A,B\in[0,1]$, the largest-pressure excess at $t=1/2$ is at least $u(1-z(1/2))$. The top-two mean excess at $t=3/2$ is at least $uz(3/2)/2$. Here $h'\ge1$, and the third scenario and the larger of the first two constitute the top pair at the second reply. Weighting the two inequalities by $3/5$ and $2/5$ gives $u(3-2A)/5\ge u/5$ for every choice of endpoints. Therefore every tolerance $\epsilon$ satisfying $\max\{u/[6(1-3u)^2],u/12+9u^2/(1-3u)\}\le\epsilon<u/5$ separates the policies. This interval is nonempty for all sufficiently small $u$, since its two endpoints divided by $u$ tend to $1/6$ and $1/5$. To place the original tolerance inside it, take $r=1/140$. The two separate upper bounds are $140/230187$ and $11/26592$ of nominal pressure, both below $0.06522\%$. The shared lower bound $1/1400$ exceeds it. All values refer to feasible pressure witnesses over the compatible parallel networks. This constructed catalogue and its scale are independent of any claimed frequency of the effect.
+
+\paragraph{Nonlinearity with one known objective.}
 Consider two blockage positions. A region of mass $q$ splits between the two single-hit footprints. The read reveals its mass $s$ at the first. A second region of mass $r$ can put any $x\in[0,r]$ on the first footprint. Let $0<r<q$ and $q+r<1$, with the remaining mass unaffected. The two hits are $s+x$ and $q+r-s-x$. Their sum is constant. For any positive strength the larger pressure is minimized uniquely by choosing $s+x$ as close as feasible to $c=(q+r)/2$. This also minimizes their mean pressure by convexity. Hence
 \[
  x^*(s)=\min\{r,\max\{0,c-s\}\}

@@ -131,3 +131,4 @@ reveal_pressure_objective:
   transfer: all 23 other successful reservoir locations and 4 mapped-site reads, 11149 of 20000 LPs, 171.16 single-core CPU seconds of 600 allowed
   verification: exact conditional-comparator lower and upper witnesses for 28 reads on digital and both separately assembled unrounded flow records; no additional blockage scenarios
   sources: equilibrium/reuse/reveal-protocol.md and equilibrium/reuse/reveal.csv
+  analytic_example: three proposed affine fits by linear programming in under one CPU second; exact five-knot and two-reply verification with rational arithmetic; no physical solves

@@ -1,7 +1,6 @@
 """Plot a clipped optimum and the certified cost of revealing the pressure objective."""
 import csv
 from datetime import datetime, timezone
-from fractions import Fraction as F
 
 import matplotlib
 matplotlib.use('Agg')
@@ -9,6 +8,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 from pressure_gap import HERE
+from reveal_example import verify
 
 
 def main():
@@ -16,22 +16,17 @@ def main():
         rows = [r for r in csv.DictReader(f) if r['assembly']=='digital'
                 and (r['record'],r['location']) in {('24','41'),('39','44')}]
     assert len(rows)==2
-    q,r=F(1,2),F(1,4)
-    c=(q+r)/2
-    assert 1/(1-(c+F(1,16))/2)-1/(1-c/2)==F(16,325)
+    verify()
     fig,(ax,bx)=plt.subplots(1,2,figsize=(6.7,2.23))
     fig.subplots_adjust(left=.09,right=.98,bottom=.23,top=.83,wspace=.51)
-    s=np.linspace(0,.5,161)
-    ax.plot(s,np.clip(3/8-s,0,.25),color='#12675e',lw=2,label='Exact policy')
-    ax.plot(s,.25-.5*s,color='#a85f20',ls='--',lw=1.65,label='Endpoint interpolation')
-    for u in [.125,.375]:
-        ax.vlines(u,min(.25-.5*u,np.clip(.375-u,0,.25)),max(.25-.5*u,np.clip(.375-u,0,.25)),
-                  color='#444',lw=1)
-    ax.set(xlim=(0,.5),ylim=(-.012,.27),xticks=[0,.125,.25,.375,.5],
-           xticklabels=['0','⅛','¼','⅜','½'],yticks=[0,.125,.25],yticklabels=['0','⅛','¼'],
-           xlabel='Local energy reply',ylabel='Allocated energy')
-    ax.legend(loc='lower left',fontsize=7,frameon=False,handlelength=1.6)
-    ax.set_title('Two-blockage construction',fontsize=10,loc='left')
+    t=np.linspace(0,2,161)
+    ax.plot(t,np.clip(1.5-t,0,1),color='#222222',lw=2,label='Exact shared rule')
+    ax.plot(t,1-t/3,color='#12675e',ls='--',lw=1.5,label='Largest')
+    ax.plot(t,(2-t)/3,color='#4377a5',ls=':',lw=1.8,label='Top-two mean')
+    ax.set(xlim=(0,2),ylim=(-.04,1.06),xticks=[0,.5,1,1.5,2],
+           yticks=[0,.5,1],xlabel='Scaled local energy $t$',ylabel='Allocation $z$')
+    ax.legend(loc='lower left',fontsize=6.7,frameon=False,handlelength=1.4)
+    ax.set_title('Three-blockage network',fontsize=10,loc='left')
     for position,row in enumerate(sorted(rows,key=lambda r:int(r['record']),reverse=True)):
         for series,offset,color,label in [
             (('tail1','tail2'),.15,'#12675e','Tail revealed'),

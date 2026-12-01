@@ -27,7 +27,7 @@ def problem():
     return item['row'],MENU[idx]
 
 
-def references(row,loc,strengths,divisions,tail_sizes,deadline):
+def references(row,loc,strengths,divisions,tail_sizes=range(1,M+1),deadline=None):
     q=row['mass'][loc[0]]
     samples=[]
     for j in range(divisions+1):
