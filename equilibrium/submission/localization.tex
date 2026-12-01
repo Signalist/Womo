@@ -23,6 +23,12 @@ Normalize the reply to $t\in[0,1]$. In the queried region a nonnegative affine a
 \end{proof}
 
 
+\subsection{An exact remote-to-local switch on five branches}
+\begin{proposition}\label{prop:five-branch-switch}
+Take five parallel Darcy branches at unit nominal conductance and unit discharge. Columns $0,1,2$ form a region of mass $q\in(1/2,2/3)$ and columns $3,5$ form a region of mass $r=1-q$. Each blockage weakens consecutive columns by the same fraction $\beta\in(0,1)$. For the maximum pressure alone, reading column 2 requires only the remote region to respond nonlinearly, and reading column 0 requires only the queried region to respond nonlinearly, at every sufficiently small tolerance. With $q=3/5$ and $\beta=1/2$, any tolerance below $2/195$ of nominal pressure works for both reads. Five branches are minimal for such a switch between two regions with a single-branch read in the same region.
+\end{proposition}
+The result fixes the footprint menu, pressure target and region being queried. The proof gives both the all-reply rules and affine exclusions (Appendix~\ref{app:five-branch-switch}). It also makes the two-reply bound for the queried region sharp. On the mapped fields the shared switch occurs for the highest-two objective, as reported below.
+
 \subsection{Changing the read can remove the entire affine penalty}
 Consider four parallel Darcy branches under unit discharge, indexed by their columns $0,1,2,4$. Their nominal conductances are $mt,x,m(1-t),r-x$, where $0<m\le1/2$ and $r=1-m$. Blockage $j$ reduces the conductance of columns $j-1,j$ by a fraction $\beta\in(0,1)$. A read of column 0 determines $t$; a read of column 1 determines $x$. In each case the other split is the unresolved allocation.
 
@@ -82,14 +88,5 @@ $128\times128$ & 0.074051 & 0.064405\\
 \end{table}
 
 
-\paragraph{Finite-precision replies.}
-The exact-reply optimum is convex in the reply. This reduces the maximum information loss from reporting a bin to two edge computations (Appendix~\ref{app:read-precision}). At four bits the oscillation of at least one pressure objective exceeds tolerance on all twelve site--mesh--read combinations. At six bits both objectives can be guaranteed on all twelve. A table compiled at nine reply knots passed 1,532 of the 1,536 bin--objective tests. Reoptimizing just the four remaining intervals passed all four. The final worst shortfall is at most $0.060636\%$ of nominal pressure. A table for both objectives occupies 512 bytes per case, in addition to the nominal pressure already in the release. The computations assume exact bin indices and exact regional totals.
-
-
-Five-bit uniform reports also fail on all twelve cases. Allowing nonuniform edges, a separate code for each case needs only four bits on three cases and five on the other nine. A common set of thresholds across all twelve needs at least 33 intervals, and we construct one with 37. It still uses six bits per reading. Its pressure tables use 296 bytes per case plus 36 shared threshold bytes, compared with 512 bytes per case for uniform bins. These are deterministic bounds for the evaluated records, with thresholds applied to the normalized read.
-
-When the nominal pressure has a symmetric uncertainty half width of $0.01\%$, 57 nonuniform intervals still suffice across all cases. A half width of $0.02\%$ forces at least 77, so six bits cannot meet the same loss tolerance. This comparison holds the normalized energy record fixed.
-
-
-\paragraph{Do fitted cuts transfer?}
-We froze both common threshold sets and evaluated 36 different windows at the same two reads. The windows came from two mapped aquifers and three scanned rock cores, with conductivities assigned from the textures. For each new record we recomputed the pressure values and kept the cut positions fixed. Both transferred sets failed in four of 72 window--read cases, and their equally sized uniform controls passed all 72. Direct reoptimization on both unrounded assemblies and the digital release confirmed all eight failures. A closed-form uniform count from the public record sufficed with at most 32 intervals at exact scale and 47 at a scale half width of $0.01\%$ over this panel. A more detailed rank-aware bound achieved the same median counts (18 and 26). Across the 12 source and 72 holdout combinations, 64 uniform bins are sufficient at both scales. The half-width $0.01\%$ construction has a worst upper bound of $0.063363\%$ of nominal pressure across the combined panel. These holdout counts test the cuts on different geological inputs, with no new laboratory pressure measurements.
+\paragraph{How precise must a scalar read be?}
+On twelve site--mesh--read cases, 32 uniform bins fail and 64 suffice with exact sensing. Case-specific bins need four or five bits. A common partition requires at least 33 intervals and has a verified construction with 37. Both fitted common partitions failed in four of 72 withheld window--read cases, while equally sized uniform bins passed all 72. When the true reply can differ from the local sensor output by $1/128$ of its range, even with exact nominal pressure the twelve cases require at least 70 common intervals. At $1/64$, a witness exceeds tolerance even with exact delivery of the sensor output. Appendix~\ref{app:read-precision} distinguishes sensing, encoding and nominal pressure calibration.

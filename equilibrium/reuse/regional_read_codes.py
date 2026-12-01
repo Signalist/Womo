@@ -83,8 +83,10 @@ def load_curves():
 
 
 class Oscillation:
-    def __init__(self, rows, retention=F(1)):
+    def __init__(self, rows, retention=F(1), *, pad=0):
         self.retention = retention
+        self.pad = pad
+        assert 0<=pad<=GRID
         assert 0<retention<=1 and retention.denominator<10**6
         curves = [c for r in rows for c in r['curves']]
         self.low = np.array([c['low'] for c in curves],dtype=np.int64)
@@ -102,7 +104,11 @@ class Oscillation:
             gap += alpha.denominator-1
         return gap//alpha.denominator
 
+    def domain(self,left,right):
+        return max(0,left-self.pad),min(GRID,right+self.pad)
+
     def upper(self, left, right):
+        left,right = self.domain(left,right)
         low = np.minimum(self.low[:,left],self.low[:,right])
         includes_min = (left<=self.turn_floor)&(self.turn_ceil<=right)
         lo = np.where(includes_min,self.minimum,low)
@@ -110,6 +116,7 @@ class Oscillation:
         return int(max(self.difference(hi,lo,outward=True))), lo
 
     def failing(self, left, right):
+        left,right = self.domain(left,right)
         hi = np.maximum(self.low[:,left],self.low[:,right])
         lo = self.high[:,left:right+1].min(axis=1)
         gaps = self.difference(hi,lo,outward=False)
@@ -168,14 +175,14 @@ def record(rows):
     return result
 
 
-def compile_common(rows, cuts, *, retention=F(1), filename="regional-code-tables.bin"):
+def compile_common(rows, cuts, *, retention=F(1), pad=0, filename="regional-code-tables.bin"):
     # Internal cut indices fit in one byte. The endpoints and dimensions are public.
     payload = bytearray(cuts[1:-1])
     groups = sorted(rows,key=lambda r:(r['site'],r['grid'],r['column']))
     packing = Struct('<'+str(2*(len(cuts)-1))+'I')
     worst = 0
     for r in groups:
-        estimator = Oscillation([r],retention)
+        estimator = Oscillation([r],retention,pad=pad)
         codes = {1:[],2:[]}
         for a,b in zip(cuts,cuts[1:]):
             _, lows = estimator.upper(a,b)
@@ -183,7 +190,8 @@ def compile_common(rows, cuts, *, retention=F(1), filename="regional-code-tables
                 mask = [label[3]==k for label in estimator.labels]
                 code = max(0,int(min(lows[mask]))//STEP)
                 # Confirm the rounded report against the whole upper chord.
-                high = int(estimator.high[mask,a:b+1].max())
+                left,right = estimator.domain(a,b)
+                high = int(estimator.high[mask,left:right+1].max())
                 cap = int(estimator.difference(high,code*STEP,outward=True))
                 assert cap<=LIMIT
                 worst = max(worst,cap)

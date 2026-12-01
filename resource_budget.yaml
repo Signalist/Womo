@@ -217,3 +217,15 @@ regional_code_transfer:
   condition_fits: 7295 LPs, 158.01 CPU seconds, 72 nominal solves
   transfer_failures_direct_audit: 216 LPs, 5.95 CPU seconds
   analytic_public_bound: 72 nominal solves, no pressure LPs
+
+regional_sensor_bounds:
+  models: 12 source site-mesh-read cases, 72 held-out window-read cases
+  discovery: 84 nominal assemblies, 3.62 CPU seconds, no pressure LPs or blockage solves
+  independent_dynamic_program: 1.5 CPU seconds, no new flow solves
+microfluidic_measurement_replay:
+  observed: 8 fabricated targets, 24 paired slopes, 3 circuits with both printed label conventions
+  replay: about 0.2 CPU seconds from pinned publisher PDF and XML, no training or flow solves
+regional_parallel_switch:
+  discovery: 78 layouts, 2106 read tests, about 4 CPU seconds, 120 CPU second cap
+  exact_verification: about 0.3 CPU seconds, exact rational half-space intersections
+  gpu: 0

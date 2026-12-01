@@ -1,4 +1,5 @@
 """Verify the interval packings and decoded reports with a separate grid dynamic program."""
+import csv
 from fractions import Fraction as F
 from math import ceil, floor
 from struct import Struct
@@ -48,7 +49,7 @@ def compare_partition(records, proof):
     assert len(proof['witnesses'])+1==proof['lower']
 
 
-def check_packet(rows, packet, cuts, ratio=F(1)):
+def check_packet(rows, packet, cuts, ratio=F(1), pad=0):
     assert sorted(set(cuts))==cuts and cuts[0]==0 and cuts[-1]==GRID
     assert list(packet[:len(cuts)-2])==cuts[1:-1]
     fmt = Struct('<'+str(2*(len(cuts)-1))+'I')
@@ -60,6 +61,7 @@ def check_packet(rows, packet, cuts, ratio=F(1)):
         index = 0
         for k in (1,2):
             for a,b in zip(cuts,cuts[1:]):
+                a,b = max(0,a-pad),min(GRID,b+pad)
                 value = codes[index]*STEP
                 for i,(_,_,_,tail,_) in enumerate(labels):
                     if tail==k:
@@ -70,6 +72,76 @@ def check_packet(rows, packet, cuts, ratio=F(1)):
                 index += 1
     assert left==len(packet)
 
+
+def verify_sensor_row(data, row):
+    low, high, minima, turns, _ = data
+    scale = {'known':F(1), '0.01pct':F(9999,10001)}[row['scale']]
+    pad = int(row['noise_index'])
+    num, den = scale.numerator, scale.denominator
+    floors = np.array([floor(t) for t in turns])[:,None]
+    ceils = np.array([ceil(t) for t in turns])[:,None]
+    lower = np.zeros((GRID+1,GRID+1), dtype=np.int64)
+    upper = np.zeros_like(lower)
+    for left in range(GRID+1):
+        a = max(0,left-pad)
+        targets = np.arange(left,GRID+1)
+        b = np.minimum(GRID,targets+pad)
+        hi = high[:,a:]
+        lower_peak = np.maximum(low[:,a,None],low[:,b])
+        upper_min = np.minimum.accumulate(hi, axis=1)[:,b-a]
+        upper_peak = np.maximum.accumulate(hi, axis=1)[:,b-a]
+        obs = (a<=floors)&(ceils<=b)
+        lower_min = np.where(obs,minima[:,None],np.minimum(low[:,a,None],low[:,b]))
+        offset = UNIT*(den-num)
+        lower[left,targets] = ((offset+lower_peak*den-upper_min*num)//den).max(axis=0)
+        upper[left,targets] = ((offset+upper_peak*den-lower_min*num+den-1)//den).max(axis=0)
+
+    position = F(row['witness_reply'])*GRID
+    assert position.denominator==1
+    strongest = int(lower.diagonal().max())
+    assert strongest==lower[int(position),int(position)]
+    assert max(0,strongest)==int(row['exact_read_lower'])
+
+    stride = GRID//64
+    for name, bound in (('lower',lower),('upper',upper)):
+        assert max(bound[j,j+stride] for j in range(0,GRID,stride))==int(row[f'uniform64_{name}'])
+
+    if strongest>LIMIT:
+        assert row['any_six_bits']=='impossible with exact symbol'
+        assert not row['lower_symbols'] and not row['upper_symbols']
+        return
+
+    # Find a longest sequence of disjoint witness interiors and a shortest certified partition.
+    packing = np.zeros(GRID+1, dtype=int)
+    cover = np.full(GRID+1, GRID+1)
+    cover[0] = 0
+    for end in range(1,GRID+1):
+        failing = lower[:end,end]>LIMIT
+        packing[end] = max(packing[end-1], 1+packing[:end][failing].max(initial=-1))
+        cover[end] = 1+cover[:end][upper[:end,end]<=LIMIT].min(initial=GRID)
+    assert packing[-1]+1==int(row['lower_symbols'])
+    assert (str(cover[-1]) if cover[-1]<=GRID else '')==row['upper_symbols']
+    status = 'sufficient' if cover[-1]<=64 else 'insufficient' if packing[-1]>=64 else 'unclassified'
+    assert status==row['any_six_bits']
+
+
+def check_sensor(rows):
+    with (HERE/'regional-code-sensor.csv').open() as report:
+        measurements = list(csv.DictReader(report))
+    assert len(measurements)==12
+    data = curves(rows)
+    for row in measurements:
+        verify_sensor_row(data,row)
+    for label, ratio in (('known',F(1)),('0.01pct',F(9999,10001))):
+        selected = max((row for row in measurements
+                        if row['scale']==label and row['any_six_bits']=='sufficient'),
+                       key=lambda row:int(row['noise_index']))
+        packet = (HERE/f'regional-noise-{label}.bin').read_bytes()
+        count = int(selected['upper_symbols'])
+        assert len(packet)==(1+8*len(rows))*count-1
+        cuts = [0,*packet[:count-1],GRID]
+        check_packet(rows,packet,cuts,ratio,int(selected['noise_index']))
+    print('12 sensor/scale settings and both padded lookup tables checked')
 
 
 def main():
@@ -90,6 +162,7 @@ def main():
         cuts = [0,*packet[:n-1],GRID]
         check_packet(rows,packet,cuts,F(9999,10001))
     print('12 cases, common partitions and all packed bounds checked')
+    check_sensor(rows)
 
 
 if __name__=='__main__':
