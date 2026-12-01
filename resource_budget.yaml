@@ -170,3 +170,13 @@ regional_certificate_transfer_20261201:
   calibration_cap: 6000 LPs and 240 single-thread CPU seconds
   witness_packaging: additional 840 comparator LPs, 168 nominal verification calls, 21.38 CPU seconds to save feasible allocations and pressure duals
   independent_repricing: 336 nominal solves, 840 stored comparator witnesses, zero LPs
+herten_all_reply_feasibility:
+  cases: 50 registered window/read pairs on 49 geometries
+  synthesis_lp: 5456
+  nominal_solves: 98
+  single_core_cpu_seconds: 94.94
+  independent_witness_check_cpu_seconds: 4.10
+  limits: 600 LP per case, 30000 total, 900 CPU seconds
+bolstern_prospective:
+  source: Zenodo 6361423 original conductivity field
+  limits: at most 100 tiles, 70000 LP, 2000 single-thread CPU seconds
