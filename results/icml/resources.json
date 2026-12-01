@@ -433,5 +433,15 @@
     "test_windows": 11216,
     "independently_reparsed_windows": 1219,
     "clean_source_and_replay_wall_seconds": 35
+  },
+  "native_slack_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "independent_cone_comparisons": 36,
+    "weather_archive_files_redownloaded": 28,
+    "weather_archive_total_bytes": 13628094,
+    "test_windows": 12570,
+    "independently_reparsed_windows": 1102,
+    "clean_source_and_replay_wall_seconds": 21
   }
 }

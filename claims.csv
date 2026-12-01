@@ -145,3 +145,5 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 固定原生边际时多评分差可把同时守住两项风险下界的协同空间压到零,VERIFIED,configs/icml/native_menu.md,native-menu-coupling-rank,paper/icml2027/joint_decode_appendix.tex,results/icml/native_menu_replay.json
 六个共享读数下三模型留出评分RMSE降低3.63%且维持逐窗最坏残差方差下界,VERIFIED,configs/icml/native_menu_fit.json,native-menu-noaa,results/icml/native_menu_sites.csv,results/icml/native_menu.json
 无偏联合评分误差控制同窗口选模代价且统一常数可达,VERIFIED,configs/icml/native_menu.md,native-menu-sharp-regret,paper/icml2027/joint_decode_appendix.tex,results/icml/native_menu_replay.json
+同时保有最低白噪声系数时小方差额度下的最优校准MSE收益按平方根恢复,VERIFIED,configs/icml/native_slack.md,native-slack-onset,paper/icml2027/joint_decode_appendix.tex,results/icml/native_slack_oracle.csv
+25个独立留出站点在1%预设方差额度内取得2.08%联合评分RMSE改善且白噪声系数不变,VERIFIED,configs/icml/native_slack.json,native-slack-primary,results/icml/native_slack_sites.csv,results/icml/native_slack.json

@@ -1,0 +1,89 @@
+{
+  "scheduled_sites": 28,
+  "usable_sites": 25,
+  "regions": 7,
+  "windows": 12570,
+  "fallbacks": 0,
+  "empty_sites": [
+    "44065-2023",
+    "nwpo3-2023",
+    "45023-2023"
+  ],
+  "independent_rmse": 0.029010098503445176,
+  "independent_regret": 0.002976921268919008,
+  "results": {
+    "tiny": {
+      "relative_cap_slack": 0.0001,
+      "rmse": 0.028418753771887018,
+      "rmse_ratio": 0.9796159005979269,
+      "rmse_ratio_interval": [
+        0.9692200989691887,
+        0.9866632789264014
+      ],
+      "regret": 0.0028832639484031473,
+      "regret_difference_interval": [
+        -0.00015068074251814705,
+        -5.02438479047314e-05
+      ],
+      "regions_improved": 7,
+      "maximum_variance_ratio": 1.0000999870952567,
+      "maximum_white_noise_difference": 2.7755575615628914e-17,
+      "pilot_gain_fraction_of_upper": 0.00842561643966494
+    },
+    "small": {
+      "relative_cap_slack": 0.001,
+      "rmse": 0.028407229786834402,
+      "rmse_ratio": 0.9792186601317752,
+      "rmse_ratio_interval": [
+        0.9686985670406457,
+        0.9862901095813181
+      ],
+      "regret": 0.0028798319184017013,
+      "regret_difference_interval": [
+        -0.00015345617002506104,
+        -5.487547697258883e-05
+      ],
+      "regions_improved": 7,
+      "maximum_variance_ratio": 1.0009984384867265,
+      "maximum_white_noise_difference": 2.7755575615628914e-17,
+      "pilot_gain_fraction_of_upper": 0.002753236349554882
+    },
+    "primary": {
+      "relative_cap_slack": 0.01,
+      "rmse": 0.02840524756825737,
+      "rmse_ratio": 0.9791503315607158,
+      "rmse_ratio_interval": [
+        0.9686111495385566,
+        0.986233176628582
+      ],
+      "regret": 0.002879250880554633,
+      "regret_difference_interval": [
+        -0.0001536414915812405,
+        -5.5589622050483144e-05
+      ],
+      "regions_improved": 7,
+      "maximum_variance_ratio": 1.009369820117085,
+      "maximum_white_noise_difference": 2.7755575615628914e-17,
+      "pilot_gain_fraction_of_upper": 0.0008726473065072677
+    },
+    "large": {
+      "relative_cap_slack": 0.05,
+      "rmse": 0.028405292265372393,
+      "rmse_ratio": 0.97915187230402,
+      "rmse_ratio_interval": [
+        0.9686220930316456,
+        0.9862306651772468
+      ],
+      "regret": 0.0028792177756704943,
+      "regret_difference_interval": [
+        -0.00015365280395403247,
+        -5.566439049312826e-05
+      ],
+      "regions_improved": 7,
+      "maximum_variance_ratio": 1.0236021375270674,
+      "maximum_white_noise_difference": 2.7755575615628914e-17,
+      "pilot_gain_fraction_of_upper": 0.0003829066475850976
+    }
+  },
+  "confirmed": true
+}

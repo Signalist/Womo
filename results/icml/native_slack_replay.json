@@ -1,0 +1,16 @@
+[
+  {
+    "station": "44009-2023",
+    "windows": 541,
+    "maximum_mse_discrepancy": 4.336808689942018e-19,
+    "maximum_regret_discrepancy": 4.336808689942018e-18,
+    "maximum_cap_discrepancy": 1.5543122344752192e-15
+  },
+  {
+    "station": "41033-2023",
+    "windows": 561,
+    "maximum_mse_discrepancy": 1.3010426069826053e-18,
+    "maximum_regret_discrepancy": 8.673617379884035e-19,
+    "maximum_cap_discrepancy": 1.1102230246251565e-15
+  }
+]

@@ -543,5 +543,22 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 40,
     "text_members_inspected_for_workspace_identifiers": 328
+  },
+  "native_slack_release": {
+    "release_members": 356,
+    "hashes_matched_before_and_after": 355,
+    "archive_sha256": "9e9c15bc2118874c8ac6de610035b3c113ac2362b518742e107129d87fdc9eb9",
+    "raw_station_files_redownloaded": 28,
+    "rebuilt_product_shas": {
+      "native_slack.json": "35e3c8853255af1b1b915b4decae9ed300bdb581449464f7221564b8edc21f75",
+      "native_slack_sites.csv": "299c97ff3f3428f61997d28cc1f2da466ed8f59fae1bd0841aa40fcbc09e6950",
+      "native_slack_replay.json": "17fce5d66b2a4a4e2e03a41df160e761b898d2202a96dea2a99e692ff0a53db7"
+    },
+    "pretest_oracle_sha256": "a349d776c2b1824e14b176d15904b777464558ab4e4d699f02e9e1dfc3b73d5a",
+    "paper_sha256": "7b877842b4781577a5899462812432dd590758faedc5696854a1a4307558924b",
+    "clean_paper_sha256": "53ccec7b80e821c3b613e6b0f377ed3adf0cf076779fcb0b3896dd07ced6d131",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 41,
+    "text_members_inspected_for_workspace_identifiers": 337
   }
 }

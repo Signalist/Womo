@@ -1,5 +1,7 @@
 # 当前匿名研究稿
 
+当独立采样是同时达到最坏残差方差与最低白噪声放大的唯一方案时，允许最坏残差方差增加一个小额度，最优校准 MSE 收益按额度的平方根恢复。闭式步骤保留原来的边际概率、读数权重、白噪声系数和六个读数。在 25 个未用过的 NOAA 站点、七个地区，预先指定的 1% 方差额度下，联合评分 RMSE 降低 2.08% [1.38%, 3.14%]，当期选错代价降低 3.28%。0.01% 额度已得到 2.04% [1.33%, 3.08%] 的 RMSE 改善。两个站点共 1,102 个窗口从原始记录独立复算。[预先协议](../../configs/icml/native_slack.md) · [留出结果](../../results/icml/native_slack.json) · [独立复算](../../results/icml/native_slack_replay.json)
+
 两组固定原生通道下，共用读数核验多模型。固定边际时，若最坏方向在第一组且唯一、第二组各通道对评分差满列秩，同时守住最坏残差方差与最低白噪声放大的联合采样自由度可精确计算。第三个预测可将自由度降为零。21 个新 NOAA 站点、八个地区的留出回放中，六读数固定法保持最坏残差界，联合评分 RMSE 降低 3.63% [2.76%, 5.08%]，白噪声系数增加 15.4%。当期选错代价降低 2.85%，同掩码有偏规则的代价更低。两站点原始记录的 1,219 个窗口独立复算吻合。[定理与证明](joint_decode_appendix.tex) · [预先协议](../../configs/icml/native_menu.md) · [留出结果](../../results/icml/native_menu.json) · [独立复算](../../results/icml/native_menu_replay.json)
 
 Verifying Vector Forecasts with Fixed-Direction Readouts 面向 ICML 的理论贡献评审。现稿以多个预测共享同一批受限读数为核心。可配置方向的精确谱阈值与秩三公式描述另一种读数约束。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
