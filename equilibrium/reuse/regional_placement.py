@@ -80,6 +80,63 @@ def physical_widths(m, beta):
                 reversed_width=str(maxima[1]), full_read_width='0')
 
 
+def threshold_ambiguity(m, beta):
+    """Compare exact threshold decisions under independent uniform splits."""
+    r = 1-m
+    first_hit = (r+m/2)/2
+    knots = {F(0), first_hit, F(1,2), 1-m/2, F(1)}
+    tests = knots | {F(j,16) for j in range(17)}
+    def phi(hit):
+        return 1/(1-beta*hit)
+    grid = [F(i,16) for i in range(17)]
+    for h in sorted(tests):
+        threshold = phi(h)
+        a = max(m/2, min(m, 2*h-r))
+        b = max(m/2, min(m, h-r))
+        split_points = sorted({F(0), 1-a/m, a/m, 1-b/m, b/m, F(1)})
+        read_points = sorted({max(F(0), min(r, x)) for x in (0,r,r-h,h-m/2,h-m)})
+        ambiguity = [F(0), F(0)]
+        for which, points in enumerate((split_points, read_points)):
+            midpoints = [(u+v)/2 for u,v in zip(points,points[1:])]
+            statuses = {}
+            for q in sorted(set(points)|set(midpoints)):
+                if which == 0:
+                    hit = m*max(q,1-q)
+                    choices = [r*x for x in grid]+[(r-hit)/2]
+                    values = [branch_pressures(m,beta,q,x)[0] for x in choices]
+                    ambiguous = (r+hit)/2 <= h < r+hit
+                else:
+                    values = [branch_pressures(m,beta,t,q)[0] for t in grid]
+                    ambiguous = max(m/2+q,r-q) <= h < max(m+q,r-q)
+                assert (min(values) <= threshold < max(values)) == ambiguous
+                statuses[q] = ambiguous
+            ambiguity[which] = sum((v-u for (u,v), q in
+                                    zip(zip(points,points[1:]),midpoints,strict=True) if statuses[q]),
+                                   F(0))
+            if which == 1:
+                ambiguity[which] /= r
+        if h < first_hit or h == 1:
+            expected = [F(0), F(0)]
+        elif h < F(1,2):
+            expected = [4*(h-first_hit)/m, 2*(h-first_hit)/r]
+        else:
+            expected = [min(F(1), 2*(1-h)/m), min(m/2,1-h)/r]
+        assert ambiguity == expected
+        # At the minimum, a single isolated reply is ambiguous despite zero probability.
+        if first_hit <= h < 1:
+            assert min(ambiguity) > 0 or h == first_hit
+            if h == first_hit:
+                split = (r-m/2)/2
+                assert branch_pressures(m,beta,F(1,2),split)[0] == threshold
+                assert branch_pressures(m,beta,F(1,2),r)[0] > threshold
+                assert branch_pressures(m,beta,F(0),split)[0] > threshold
+        if h == F(1,2):
+            result = dict(reference_threshold=str(threshold),
+                          expected_reads_original=str(1+ambiguity[0]),
+                          expected_reads_reversed=str(1+ambiguity[1]))
+    return result
+
+
 def check(m, beta):
     r = 1-m
     x, lower, upper = bounds(m, beta)
@@ -100,7 +157,8 @@ def check(m, beta):
             alt = branch_pressures(m,beta,split,r*t)
             assert all(sum(equal[:k]) <= sum(alt[:k]) for k in range(1,7))
     return dict(m=str(m), beta=str(beta), original_lower=lower, original_upper=upper,
-                reversed_upper=0, nominal_units=UNIT, **physical_widths(m,beta))
+                reversed_upper=0, nominal_units=UNIT, **physical_widths(m,beta),
+                **threshold_ambiguity(m,beta))
 
 
 def main():

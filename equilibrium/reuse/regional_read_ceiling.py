@@ -43,6 +43,8 @@ def main():
         counts = by_assembly[0]
         rows.append(dict(site=site,face=face,y=y,x=x,sha256=digest,coarse=trace['coarse'],
                          gated=trace['priced'],full=trace['full'],oracle=min(counts),
+                         gated_local_reads=int(bool(saved['selections'])),
+                         fixed_local_reads=1,oracle_local_reads=1,
                          oracle_idx=counts.index(min(counts)),
                          **{f'read_{i}':n for i,n in enumerate(counts)}))
     assert len(rows) == 100
@@ -59,6 +61,8 @@ def main():
         writer = csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
+    print('Gated local reads', sum(row['gated_local_reads'] for row in rows),
+          'compulsory read per window', len(rows))
     cpu = process_time()-start
     assert cpu <= 120
     print('CPU seconds',round(cpu,2))

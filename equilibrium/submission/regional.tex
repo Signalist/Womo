@@ -67,6 +67,20 @@ Take parallel Darcy branches at unit total conductance and unit prescribed flow.
 \]
 The maximum pressure is $P(H)=1/(1-H/2)$ with $H=\max\{m\max(t,1-t)+x,r-x\}$. Its unique optimum is $x_*(t)=(r-m\max(t,1-t))/2$. At every reply the excess hit mass is exactly $|x-x_*|$. The secant through any two points of $x_*$ has slope at most $m/2$ in magnitude. Its extension to $[0,1]$ stays within $[0,r]$ since $(r-m)/2\le x_*\le r/2$ and $r=2m$. Each pair therefore admits an affine rule attaining both optima exactly. At $0,1/2,1$, the middle optimal mass exceeds the mean endpoint optimum by $m/4$. Every affine allocation must miss one of these three values by at least $m/8$. Since $P'(H)\ge1/2$, the worst excess pressure is at least $1/48$ of nominal, whereas the nonlinear rule $x_*$ attains zero at every reply. The construction concerns worst pressure on a compatible family of parallel networks.
 
+\paragraph{Threshold decisions on the four branches.}\label{app:threshold-placement}
+Write the limit on maximum pressure as $\phi_\beta(h)$ and put $\ell=(r+m/2)/2$. A reply is ambiguous if its sharp pressure interval has lower endpoint at most the limit and upper endpoint strictly above the limit. For $t$ observed, this requires $(r+a)/2\le h<r+a$, where $a=m\max(t,1-t)$. For $x$ observed, it requires $\max(m/2+x,r-x)\le h<\max(m+x,r-x)$. At $h=\ell$ each read has an ambiguous reply, attained at $t=1/2$ or $x=(r-m/2)/2$ respectively. For any $\ell<h<1$ there is a positive length of ambiguous replies for each read, by the intervals below. The second read then fixes both splits and the exact verdict. Outside $[\ell,1)$ no additional read is needed.
+
+For independent uniform $t\in[0,1]$ and $x\in[0,r]$, the ambiguity probabilities are
+\[
+\begin{array}{c|cc}
+h & t\ {\rm observed} & x\ {\rm observed}\\
+\hline
+{}[\ell,1/2) & 4(h-\ell)/m & 2(h-\ell)/r\\
+{}[1/2,1) & \min(1,2(1-h)/m) & \min(m/2,1-h)/r .
+\end{array}
+\]
+Below $1/2$, ambiguity for $x$ is exactly $x\in[r-h,h-m/2]$. Above or at $1/2$, it requires $h-m<x\le h-m/2$ intersected with $[0,r]$. These lengths give the right column. The left column follows from $a$ uniform on $[m/2,m]$. The expected number of reads starting at either location is one plus the ambiguity probability. The law describes an analytic example. The mapped aquifer tests do not estimate this law.
+
 \paragraph{Prospective site and physical orientation.}
 Bolstern is a fluvial outcrop near the former Rhine glacier in southwest Germany. Its mapped section is $20\times7$ m at 0.05 m resolution. Conductivities were assigned from grain-size analysis \citep{bolsterndata}. We used the original conductivity grid in the authors' archive. Its header specifies 400 columns and 151 rows. The last eleven rows are a uniform extension beneath the mapped 140 rows. We checked the eight conductivity classes against the published profile in Figure 2b of R\"omhild et al. (2022, doi:10.1016/j.advwatres.2022.104322), with increasing horizontal position to the right and depth increasing down the file. Centered disjoint 32-cell squares give 48 windows starting at row 6 and column 8. Each uses the same simulated flow and 33 blockage interventions as Herten. Both reads, reply schedules, pressure tolerance, tiling and policy classes were registered before opening this site's grid. Inversion images were excluded. Windows share one mapped section.
 
