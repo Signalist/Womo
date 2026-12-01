@@ -102,3 +102,9 @@ Falkenberg整窗使用直接物理重建时的等预算选错损失,EXPLORATORY,
 一类不等奇异值秩二对比的精确固定预算最坏评分风险,VERIFIED,configs/icml/mixed_budget.md,hard-budget-rank-two,paper/icml2027/mixed_budget_appendix.tex,results/icml/mixed_budget_enumerated.csv
 固定预算规则同时达到独立白噪声项下界,VERIFIED,configs/icml/mixed_budget.md,hard-budget-noise,paper/icml2027/mixed_budget_appendix.tex,results/icml/mixed_budget_noise.csv
 Falkenberg事后按预测分差收益重新分配方向的实际选模效果,EXPLORATORY,src/falkenberg_allocation.py,falkenberg-variable-budget,results/icml/falkenberg_allocation.csv,results/icml/falkenberg_allocation.json
+联合高斯分差的最小后验方差固定方案对任意自适应同预算读出有决策充分性,VERIFIED,configs/icml/gaussian_allocation.md,gaussian-decision,paper/icml2027/mixed_budget_appendix.tex,results/icml/gaussian_allocation.csv
+匹配联合一二阶矩时混合模式仍可产生严格自适应收益,VERIFIED,configs/icml/gaussian_allocation.md,gaussian-matched-mode,src/gaussian_allocation.py,results/icml/gaussian_matched_mixture.csv
+风洞五条留出来流上可变读数分配降低分差RMSE,VERIFIED,configs/icml/turbine_power.md,wind-tunnel-power,results/icml/turbine_test_panels.csv,results/icml/turbine_primary.json
+风洞同预算可变分配显著降低同一面板选错代价,INCONCLUSIVE,configs/icml/turbine_power.md,wind-tunnel-regret,results/icml/turbine_test_panels.csv,results/icml/turbine_primary.json
+风洞评分改善可延伸为下一面板的选模损失降低,INCONCLUSIVE,configs/icml/turbine_power.md,wind-tunnel-next,results/icml/turbine_test_panels.csv,results/icml/turbine_primary.json
+冻结风洞读出规则在新限功率试验中保持分差误差改善,VERIFIED,configs/icml/turbine_power.md,wind-tunnel-curtailment,results/icml/turbine_apc_panels.csv,results/icml/turbine_apc.json

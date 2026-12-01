@@ -14,11 +14,11 @@ def main():
         "imu_audit", "sensor_transfer", "channel_verification", "channel_figure", "channel_tail", "acoustic_audit", "acoustic_replay",
         "biased_three_check", "bias_figure", "bias_transfer", "bias_validation", "bias_replay", "mri_bias", "mri_source", "mri_planes", "mri_verify", "cook_source", "cook_decision", "cook_check", "rank_three_check", "rank_three_field", "channel_spectrum", "spectrum_audit", "spectrum_figure", "configurable_acoustic",
         "panel_data", "panel_audit", "panel_replay", "panel_minimax", "panel_allocation", "panel_complete",
-        "falkenberg_data", "falkenberg_audit", "falkenberg_replay", "falkenberg_allocation", "mixed_budget",
+        "falkenberg_data", "falkenberg_audit", "falkenberg_replay", "falkenberg_allocation", "mixed_budget", "gaussian_allocation", "turbine_power", "turbine_source", "turbine_power_replay",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("mixed_budget.md", "falkenberg.md", "panel_audit.md", "biased_rank_three.md", "bias_frontier.md", "mri_planes.md", "rank_three_check.md", "cook_decision.md", "acoustic_channels.md", "acoustic_source.json", "design-requirements.txt", "packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
+    for name in ("turbine_power.md", "turbine_members.json", "gaussian_allocation.md", "mixed_budget.md", "falkenberg.md", "panel_audit.md", "biased_rank_three.md", "bias_frontier.md", "mri_planes.md", "rank_three_check.md", "cook_decision.md", "acoustic_channels.md", "acoustic_source.json", "design-requirements.txt", "packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
                  "sensor_transfer.md", "hapt_source.json", "pamap_source.json", "channel_analysis.sh",
                  "replay_channels.sh", "foil_selection_windows.json", "fsi_windows.json", "selection_assets.json",
                  "fsi_assets.json", "buoyancy_assets.json", "foil-requirements.txt", "convection-requirements.txt"):
@@ -27,7 +27,7 @@ def main():
         paths.append(f"paper/icml2027/{name}")
     paths.extend(str(p.relative_to(ROOT)) for p in (ROOT/"paper/icml2027/style").glob("*") if p.is_file())
     paths.extend(("env.sh",))
-    for name in ("mixed_budget_ranktwo.csv", "mixed_budget_flat.csv", "mixed_budget_enumerated.csv",
+    for name in ("gaussian_allocation.csv", "gaussian_matched_mixture.csv", "mixed_budget_ranktwo.csv", "mixed_budget_flat.csv", "mixed_budget_enumerated.csv",
                  "mixed_budget_projector_mc.csv", "mixed_budget_noise.csv", "falkenberg_allocation.csv", "falkenberg_allocation.json",
                  "falkenberg_exact_days.csv", "falkenberg_fit.json", "falkenberg_fit_sources.csv",
                  "falkenberg_pilot.json", "falkenberg_pilot_sources.csv", "falkenberg_pilot_windows.csv",
@@ -41,6 +41,10 @@ def main():
                  "imu_transfer_lock.json", "imu_transfer_coverage.csv", "imu_transfer_subjects.csv", "imu_transfer_summary.csv",
                  "imu_channel_verification.json", "channel_geometry_check.json", "packet_contrasts.csv", "packet_risks.csv", "packet_by_record.csv",
                  "directional_summary.csv", "directional_by_record.csv", "imu_tail_subjects.csv", "imu_tail_summary.csv", "three_direction_summary.csv", "channel_geometry.pdf"):
+        paths.append(f"results/icml/{name}")
+    for name in ("turbine_fit.json", "turbine_pilot.json", "turbine_pilot_panels.csv",
+                 "turbine_primary.json", "turbine_test_panels.csv", "turbine_test_sources.csv", "turbine_replay.json",
+                 "turbine_apc.json", "turbine_apc_panels.csv", "turbine_apc_sources.csv"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",

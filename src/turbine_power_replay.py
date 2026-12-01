@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from turbine_power import FIT, PILOT, OUT
-from turbine_source import DATA, STAGES
+from turbine_source import APC, DATA, STAGES
 
 
 def sample_run(run):
@@ -58,25 +58,11 @@ def independent_score(history, observed, fit):
     )
 
 
-def main():
-    fit = json.loads(FIT.read_text())
-    lock = json.loads(PILOT.read_text())
-    measured = {run: sample_run(run) for group in STAGES.values() for run in group}
-    audit = independent_fit([measured[k] for k in STAGES["fit"]], fit)
-    residual = np.concatenate(
-        [
-            independent_score(*measured[k][:2], fit)[1].reshape(-1, 6)
-            for k in STAGES["pilot"]
-        ]
-    )
-    center = residual.mean(axis=0)
-    cov = (residual - center).T @ (residual - center) / len(residual)
-    np.testing.assert_allclose(center, lock["residual_mean"], atol=4e-12)
-    np.testing.assert_allclose(cov, lock["residual_cov"], atol=5e-11)
-    saved = pd.read_csv(OUT / "turbine_test_panels.csv")
+def audit_panels(measured, ids, filename, fit):
+    saved = pd.read_csv(filename)
     max_panel = 0.0
     maximum = 0
-    for run in STAGES["test"]:
+    for run in ids:
         history, observed, positions = measured[run]
         target, _ = independent_score(history, observed, fit)
         matching = saved[saved.run == run]
@@ -88,9 +74,33 @@ def main():
         maximum += n
     counts = [int(saved[f"n{k}"].sum()) for k in range(4)]
     assert sum(k * c for k, c in enumerate(counts)) == maximum * 12
+    return dict(panels=maximum, max_panel_gap_discrepancy=max_panel)
+
+
+def main():
+    fit = json.loads(FIT.read_text())
+    lock = json.loads(PILOT.read_text())
+    measured = {
+        run: sample_run(run) for group in (*STAGES.values(), APC) for run in group
+    }
+    audit = independent_fit([measured[k] for k in STAGES["fit"]], fit)
+    residual = np.concatenate(
+        [
+            independent_score(*measured[k][:2], fit)[1].reshape(-1, 6)
+            for k in STAGES["pilot"]
+        ]
+    )
+    center = residual.mean(axis=0)
+    cov = (residual - center).T @ (residual - center) / len(residual)
+    np.testing.assert_allclose(center, lock["residual_mean"], atol=4e-12)
+    np.testing.assert_allclose(cov, lock["residual_cov"], atol=5e-11)
+    primary = audit_panels(
+        measured, STAGES["test"], OUT / "turbine_test_panels.csv", fit
+    )
+    transfer = audit_panels(measured, APC, OUT / "turbine_apc_panels.csv", fit)
     result = dict(
-        panels=maximum,
-        max_panel_gap_discrepancy=max_panel,
+        primary=primary,
+        transfer=transfer,
         max_ridge_coefficient_discrepancy=audit,
         covariance_discrepancy=float(np.max(abs(cov - lock["residual_cov"]))),
     )

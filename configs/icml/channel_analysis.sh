@@ -9,6 +9,8 @@ case "${1:-stats}" in
     python src/falkenberg_audit.py stats
     python src/panel_complete.py
     python src/mixed_budget.py
+    python src/gaussian_allocation.py
+    python src/turbine_power.py stats
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -34,6 +36,15 @@ case "${1:-stats}" in
     python src/panel_audit.py panels
     python src/panel_audit.py stats
     python src/panel_replay.py
+    ;;
+  turbine)
+    python src/turbine_source.py all
+    python src/turbine_source.py transfer
+    python src/turbine_power.py fit
+    python src/turbine_power.py pilot
+    python src/turbine_power.py test
+    python src/turbine_power.py transfer
+    python src/turbine_power_replay.py
     ;;
   falkenberg)
     python src/falkenberg_audit.py fetch
@@ -108,5 +119,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

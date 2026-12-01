@@ -251,5 +251,23 @@
     "noise_scalar_programs": 90,
     "independent_projector_draws": 720000,
     "replayed_field_windows": 96
+  },
+  "turbine_verification": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "primary_members": 18,
+    "transfer_members": 12,
+    "primary_compressed_member_bytes": 5151507509,
+    "primary_uncompressed_member_bytes": 7072087896,
+    "transfer_compressed_member_bytes": 1091478317,
+    "transfer_uncompressed_member_bytes": 1288744080,
+    "training_examples": 600,
+    "pilot_panels": 48,
+    "primary_test_panels": 120,
+    "primary_held_out_forcing_segments": 5,
+    "transfer_test_panels": 36,
+    "transfer_common_forcing_paths": 1,
+    "independently_reconstructed_panel_gaps": 156,
+    "gaussian_adaptive_quadrature_cases": 20
   }
 }

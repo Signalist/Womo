@@ -17,6 +17,7 @@ URL = "https://zenodo.org/api/records/18743431/files/UnsteadyWindDir.zip/content
 SIZE = 73380709533
 DATA = Path("data/packet_value/turbine")
 MANIFEST = Path("configs/icml/turbine_members.json")
+APC = tuple(range(235, 247))
 STAGES = {
     "fit": (1, 2, 10, 11),
     "pilot": (3, 4, 12, 13),
@@ -93,8 +94,8 @@ def fetch(ids, workers=5):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=(*STAGES, "all"))
+    parser.add_argument("stage", choices=(*STAGES, "all", "transfer"))
     parser.add_argument("--workers", type=int, default=5)
     cmd = parser.parse_args()
-    selected = sum(STAGES.values(), ()) if cmd.stage == "all" else STAGES[cmd.stage]
+    selected = {"all": sum(STAGES.values(), ()), "transfer": APC, **STAGES}[cmd.stage]
     print(fetch(selected, cmd.workers))

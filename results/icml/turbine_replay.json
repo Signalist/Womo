@@ -1,0 +1,12 @@
+{
+  "primary": {
+    "panels": 120,
+    "max_panel_gap_discrepancy": 6.106226635438361e-16
+  },
+  "transfer": {
+    "panels": 36,
+    "max_panel_gap_discrepancy": 6.800116025829084e-16
+  },
+  "max_ridge_coefficient_discrepancy": 9.884107421420651e-14,
+  "covariance_discrepancy": 2.220446049250313e-16
+}

@@ -169,5 +169,41 @@
     "field_inputs_reused_verified_publisher_copy": true,
     "paper_rebuilt_from_anonymous_zip": true,
     "paper_sha256": "d35bbdf0b452212569745914b668bdd1ec0ed10333bcff66f803f96c10ff5500"
+  },
+  "turbine_release_check": {
+    "all_manifest_members_verified_pre_and_post_replay": 237,
+    "review_archive_members": 238,
+    "review_archive_sha256": "15528b04a1bbb7c69ca638814c923cf99cdf376790f50ff1bab3d8152e73166c",
+    "replay_products": {
+      "gaussian_allocation.csv": "0fb76dec239e0a39c83a13e84b71b5c11e3f5f077d05d16938f96df47de29d9f",
+      "gaussian_matched_mixture.csv": "4cc189ca97eae83a8d424a28fd6bfb2a1dfa2e68486d9af6c3decaf98578f1cc",
+      "turbine_apc.json": "9d2ed3af42bb1a805200b6e247aa570aedd2ca0c1c5ea13c94d1d84cf57b16f3",
+      "turbine_apc_panels.csv": "76f491cf20c90476634b8869086b264c6bfa25c02034f09460986962f4afa22c",
+      "turbine_apc_sources.csv": "ead90f2a6dbfa66c6f3247c20716e412ba08a03522b8eef84f0da97c9ea51c95",
+      "turbine_fit.json": "fbb276a130ae6907bca78e5f465b3e90c6743f6eba6e4d133b9112a2b8a3a3bb",
+      "turbine_pilot.json": "66b3923cca66519bf04cf984f2b6488e014244dfaa1123bc6b2bf65422409ba3",
+      "turbine_pilot_panels.csv": "c53407f38a09184fac3c295b95c38d52ffab566908ce68c20637220d1bc21785",
+      "turbine_primary.json": "0bfd6e8d2c4114881f220dfb705bfea4e8c1a60d045dbf871bdf0110edf4bbf5",
+      "turbine_replay.json": "07cff268a35368d08403c848fe44dfeb621addc73fe3c413ece35fd332aad17a",
+      "turbine_test_panels.csv": "aa3661603f9a41698768817ea352702482dad2822f0a6df862777cd954cff0e7",
+      "turbine_test_sources.csv": "794009daf52f8cc6f244e401e2890a5726634ff164911927ace9b4182cc907be"
+    },
+    "publisher_inputs": "30 CRC- and size-verified members reused for clean extraction replay; no second network download",
+    "independent_score_reconstruction": {
+      "primary": {
+        "panels": 120,
+        "max_panel_gap_discrepancy": 6.106226635438361e-16
+      },
+      "transfer": {
+        "panels": 36,
+        "max_panel_gap_discrepancy": 6.800116025829084e-16
+      },
+      "max_ridge_coefficient_discrepancy": 9.884107421420651e-14,
+      "covariance_discrepancy": 2.220446049250313e-16
+    },
+    "paper_rebuilt_from_anonymous_zip": true,
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "paper_sha256": "bbe003d407acf7e52c42c857fd11b0db1fce273bc42daea98d7ef71b2d348a56",
+    "clean_replay_pdf_sha256": "842b37284fe33e246e00de4191d7791375bfff303dd13e6dd3aaba79de5378b8"
   }
 }

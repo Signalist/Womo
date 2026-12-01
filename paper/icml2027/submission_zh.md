@@ -1,10 +1,12 @@
 # 当前匿名研究稿
 
-Comparing Vector Forecasts with One Fixed Measurement Direction 面向 ICML 的理论贡献评审。论文证明任意秩的精确阈值，给出所有秩三谱的精确方差和实现该方差的抽样规则，区分最坏残差方差、白噪声放大与采到某类数据时的实际评分误差。在实验室焦点测点的 51 个秩三预测上，44 个可直接用前两个奇异值写出最优残差界。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
+Ranking Vector Forecasts with Fixed-Direction Readouts 面向 ICML 的理论贡献评审。论文证明任意秩的精确阈值，给出所有秩三谱的精确方差和实现该方差的抽样规则，区分最坏残差方差、白噪声放大与采到某类数据时的实际评分误差。在实验室焦点测点的 51 个秩三预测上，44 个可直接用前两个奇异值写出最优残差界。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
 
 多窗口定理刻画了秩二下无偏性的代价如何随窗口数变化，并将不同预测差的汇总风险化为带权单窗口问题。等标量预算下，固定方向与自适应整窗采样存在严格的最坏评分风险差距，谱不平衡时还可保证选错代价的分离。预先锁定的 USC-HAD 检验中，十名留出参与者的 120 个完整活动记录上，评分 RMSE 降 28%，但固定第一主方向在全部 120 组均选对胜者。[定理](panel_evaluation.tex) · [主检验](../../results/icml/panel_primary.json)
 
 新增固定总预算定理给出不同窗口之间重新分配读取方向的精确最坏风险。等奇异值秩二下，无偏风险比每窗一束低 20% 到接近 33%。测量方向总数对每次抽样均固定，并同时达到白噪声项的下界。[定理与证明](mixed_budget_appendix.tex)
+
+五条留出来流方向的风洞测试中，在同期实测三台风机功率上，可变分配相对事前选定的等预算整窗方案把评分 RMSE 降低 43%。主要选错代价的区间跨零。下一组预测的选模代价也不支持获益。[原始数据协议](../../configs/icml/turbine_power.md) · [测试结果](../../results/icml/turbine_primary.json)
 
 Falkenberg 现场回放使用实采的固定径向波束，并由独立超声风速计给两种预测打分。21 个留出日上，单束降低了相对无读数预测的选错损失，和等预算整窗方案的差异仍不确定。原生记录从发布方获取，采集几何、逐窗评分和抽样结果都有独立实现可复核。[主检验](../../results/icml/falkenberg_primary.json) · [独立复算](../../results/icml/falkenberg_replay.json)
 

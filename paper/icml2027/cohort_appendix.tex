@@ -85,3 +85,36 @@ Fixed pilot forecast & \textemdash & 2.500 & 3.96\\
 \end{tabular}
 \end{table}
 Additional disjoint panels of length 1, 3, 12 and 48 number 15,949, 5,285, 1,278 and 280, respectively. At length 48 the pilot decreased RMSE from 0.01646 to 0.01347 relative to the leading direction. Its wrong-winner probability increased from zero to 0.266\%. At length 12 the two RMSEs were both 0.02135 to five decimals and the wrong-winner probabilities were 1.06\% (pilot) and 0.92\% (leading). The panel test evaluates an independently calibrated choice among single-window designs. Theorem~5 concerns a worst-case design built directly for the pooled error.
+
+\section{Verification of measured wind-tunnel turbine power}\label{app:turbine}
+
+The wind-tunnel experiment records generator power from three scaled turbines under repeated, varying wind-direction forcing \citep{campagnolo2026,campagnolodynamic}. Each acquisition uses a fixed generator channel for two leads in a window. The full verification target is the three measured powers. Reading all channels in a sampled window gives its exact score gap, so this comparison uses a physical complete-window reference with no learned decoder for that window. The equal-cost analysis selects from archived channel contents. Acquisition in the original experiment was fully instrumented.
+
+We take the first nine greedy runs and the first nine yaw-control runs. Each series reuses the same nine 600-second segments derived from one 90-minute wind-direction record. We match the two runs per segment and hold out segments 5--9 from all fitting and comparator selection. Segments 1 and 2 supply 600 nonoverlapping training examples for the ridge forecast. Segments 3 and 4 supply the decoder fit and 48 pilot panels. The physical chronology and train/pilot split are fixed before reading any power values. We check the ZIP entry size and CRC before opening each file. Half-second bins average 125 measurements from the synchronous 250~Hz turbine channels and wind-tunnel inputs. Ridge and persistence share the last six binned power, pitot speed, and turntable angle vectors. Ridge predicts a two-lead correction to persistence. It uses fixed regularization $10^{-2}$ on the normalized standardized input cross-product and a training intercept. Neither forecast receives the future inflow or a control label.
+
+We score the known difference of the two issued predictions. For a subset of generator channels, the readout uses exact values for its observed residuals and the fitted conditional mean for missing ones under the common pilot covariance. The inverse observed block has ridge penalty $10^{-3}$ times its mean variance. Conditional on the issued contrasts and calibration, a candidate subset's utility is twice the estimated covariance of its score correction with the hidden score minus the variance of that correction. The variable allocation chooses the subset with greatest utility at each cost and then uses a dynamic program across windows to maximize the sum at exactly 12 purchases. The top-window comparator uses four complete windows ranked by the same utility and the prior mean in the remainder. The one-channel comparator picks the highest-utility generator in every window. A third comparator samples one complete window uniformly from each consecutive group of three and expands its correction by the sampling rate. We evaluate its exact average regret over the 81 possible choice patterns.
+
+Each held-out run supplies 12 panels, covering 144 of 150 eligible windows. The final six windows are beyond the last complete panel. All comparison rules are held fixed from the pilot. The 120 test panels therefore use 1,440 scored windows and the same budget of 2,880 scalar power values. Variable acquisition assigned 434, 612, 354, and 40 windows to zero, one, two, and three channels, respectively. Reporting weights are equal across held-out wind-direction segments, across paired runs within segments, and then across panels. Ridge won 93 panels. Independent raw data aggregation reproduces the panel true-score differences to within $6.2\times10^{-16}$. An independent linear solve reproduces the fitted ridge coefficients within $1.0\times10^{-13}$. In every run, the first panel's allocation objective also agrees with exact enumeration.
+
+\begin{table}[t]
+\centering
+\caption{Held-out wind-tunnel comparison. Each row uses the same dense forecast history. The first four rows share a budget of 24 future scalars per panel. Units are $\mathrm{W}^2$.}
+\label{tab:turbine}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+Readout & RMSE & Regret & Next regret\\
+\midrule
+Variable count & 0.01892 & 0.00098 & 0.01410\\
+One per window & 0.03318 & 0.00344 & 0.01444\\
+Top complete & 0.03338 & 0.00142 & 0.01270\\
+Random triplets & 0.08491 & 0.00878 & 0.01678\\
+No future reads & 0.08271 & 0.03223 & 0.03226\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The primary decision statistic is expected excess loss from choosing the wrong model for the purchased panel. The paired difference between the variable rule and the pilot-selected top-complete rule is $-0.000445$. Three segments favor variable allocation, one ties and one favors the comparator. A bootstrap over the five segments gives the interval in the main text and a two-sided sign enumeration gives a reference $p$-value of 0.25. The two diagnostics describe this design and have limited resolution with five segments of one forcing record. A secondary paired segment bootstrap for the score RMSE ratio gives $0.567$ with interval $[0.512,0.602]$. Always choosing the pilot-average better forecaster, ridge, gives same-panel regret 0.00401. The final column of Table~\ref{tab:turbine} instead applies each panel's preferred forecast to the next nonoverlapping panel of that run. Improving verification accuracy on the original panel did not establish a benefit for this later decision.
+
+\paragraph{Frozen transfer to active power control.}
+The same archive contains 12 runs from the 2024 campaign with a different 180-second imposed wind-direction trace. Nine use power curtailment and three combine yaw and curtailment. We run the same forecast, score decoder, and budget allocation without refitting. These runs produce 36 complete panels, with 25 ridge wins. The variable rule's RMSE is 0.04794 versus 0.06211~$\mathrm{W}^2$ for the pilot-selected complete-window rule, with lower RMSE in both control categories. Same-panel regret is 0.00105 versus 0.01003~$\mathrm{W}^2$, compared with 0.00427 for one channel per window. For the next panel the first two risks are 0.04225 and 0.04014~$\mathrm{W}^2$. The 2024 runs share one imposed trace, so we report descriptive results and keep them apart from the five-segment primary inference. An independent reconstruction checks all 36 additional panel gaps.

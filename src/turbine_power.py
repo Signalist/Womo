@@ -11,7 +11,7 @@ import pandas as pd
 from acoustic_audit import seal
 from falkenberg_allocation import allocate
 from falkenberg_data import fingerprint
-from turbine_source import DATA, MANIFEST, STAGES, check
+from turbine_source import APC, DATA, MANIFEST, STAGES, check
 from wake_stats import OUT
 
 FIT = OUT / "turbine_fit.json"
@@ -229,7 +229,7 @@ def panel_scores(data, lock):
         for i in range(0, len(d) - WINDOWS + 1, WINDOWS):
             sl = slice(i, i + WINDOWS)
             summary = score_panel(e[sl], g[sl], truth[sl], check_exhaustive=i == 0)
-            trace = ((run - 1) % 9) + 1
+            trace = "APC" if run in APC else ((run - 1) % 9) + 1
             panels.append(dict(run=run, trace=trace, start=starts[i], **summary))
     return pd.DataFrame(panels)
 
@@ -255,6 +255,19 @@ def pilot():
     print("Pilot regret:", risk, "locked:", lock["best"], flush=True)
 
 
+def next_regrets(panels):
+    grouped = panels.assign(later=panels.groupby("run").dense_gap.shift(-1)).dropna(
+        subset="later"
+    )
+    out = {}
+    for rule in RULES:
+        chosen = grouped[rule + "_vote"]
+        wrong = np.where(grouped.later > 0, 1 - chosen, chosen)
+        loss = grouped.assign(next_regret=grouped.later.abs() * wrong)
+        out[rule] = float(aggregate(loss, "next_regret").mean())
+    return out
+
+
 def stats():
     by_panel = pd.read_csv(OUT / "turbine_test_panels.csv")
     frozen = json.loads(PILOT.read_text())
@@ -267,20 +280,25 @@ def stats():
     interval = np.quantile(primary.to_numpy()[draws].mean(1), [0.025, 0.975])
     sign = np.asarray(list(product([-1, 1], repeat=len(primary))))
     sign_p = np.mean(np.abs(sign @ primary.to_numpy()) >= abs(primary.sum()) - 1e-12)
-    by_run = by_panel.copy()
-    by_run["later"] = by_run.groupby("run").dense_gap.shift(-1)
-    repeated = by_run.dropna(subset="later").copy()
-    outcomes = {}
-    for name in RULES:
-        later_win = np.where(
-            repeated.later > 0, repeated[name + "_vote"], 1 - repeated[name + "_vote"]
-        )
-        repeated["later_regret"] = abs(repeated.later) * (1 - later_win)
-        outcomes[name] = dict(
+    later = next_regrets(by_panel)
+    outcomes = {
+        name: dict(
             rmse=float(np.sqrt(aggregate(by_panel, name + "_mse").mean())),
             regret=float(aggregate(by_panel, name + "_regret").mean()),
-            later_regret=float(aggregate(repeated, "later_regret").mean()),
+            later_regret=later[name],
         )
+        for name in RULES
+    }
+    variable_mse = aggregate(by_panel, "variable_mse")
+    baseline_mse = aggregate(by_panel, chosen + "_mse")
+    rmse_ratio = np.sqrt(
+        variable_mse.to_numpy()[draws].mean(1) / baseline_mse.to_numpy()[draws].mean(1)
+    )
+    pilot = pd.read_csv(OUT / "turbine_pilot_panels.csv")
+    fixed_ridge = bool(aggregate(pilot, "dense_gap").mean() > 0)
+    by_panel["fixed_pilot_regret"] = by_panel.dense_gap.abs() * (
+        (by_panel.dense_gap > 0) != fixed_ridge
+    )
     out = dict(
         panels=len(by_panel),
         runs=int(by_panel.run.nunique()),
@@ -294,6 +312,15 @@ def stats():
         bootstrap_interval=interval.tolist(),
         paired_sign_reference=float(sign_p),
         outcomes=outcomes,
+        secondary_rmse_by_trace={
+            str(k): [float(np.sqrt(v)), float(np.sqrt(baseline_mse[k]))]
+            for k, v in variable_mse.items()
+        },
+        secondary_rmse_ratio_interval=np.quantile(rmse_ratio, [0.025, 0.975]).tolist(),
+        secondary_fixed_pilot_forecast="ridge" if fixed_ridge else "persistence",
+        secondary_fixed_pilot_regret=float(
+            aggregate(by_panel, "fixed_pilot_regret").mean()
+        ),
     )
     (OUT / "turbine_primary.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2), flush=True)
@@ -313,8 +340,42 @@ def test():
     stats()
 
 
+def transfer():
+    lock = json.loads(PILOT.read_text())
+    if lock["fit_sha"] != fingerprint(FIT.read_bytes()):
+        raise ValueError("Pilot is locked to a different forecast")
+    data, source = rows(APC)
+    panels = panel_scores(data, lock)
+    panels["control"] = np.where(
+        panels.run <= 243, "curtailment", "yaw_and_curtailment"
+    )
+    panels.to_csv(OUT / "turbine_apc_panels.csv", index=False)
+    pd.DataFrame(source).to_csv(OUT / "turbine_apc_sources.csv", index=False)
+    result = {}
+    for name, group in [
+        (label, group) for label, group in panels.groupby("control")
+    ] + [("overall", panels)]:
+        later = next_regrets(group)
+        result[name] = dict(
+            runs=int(group.run.nunique()),
+            panels=len(group),
+            ridge_winner_panels=int((group.dense_gap > 0).sum()),
+            readout_counts=[int(group[f"n{k}"].sum()) for k in range(4)],
+            outcomes={
+                rule: dict(
+                    rmse=float(np.sqrt(aggregate(group, rule + "_mse").mean())),
+                    regret=float(aggregate(group, rule + "_regret").mean()),
+                    later_regret=later[rule],
+                )
+                for rule in RULES
+            },
+        )
+    (OUT / "turbine_apc.json").write_text(json.dumps(result, indent=2) + "\n")
+    print(json.dumps(result, indent=2), flush=True)
+
+
 if __name__ == "__main__":
-    actions = dict(fit=fit, pilot=pilot, test=test, stats=stats)
+    actions = dict(fit=fit, pilot=pilot, test=test, stats=stats, transfer=transfer)
     parser = argparse.ArgumentParser()
     parser.add_argument("stage", choices=actions)
     actions[parser.parse_args().stage]()
