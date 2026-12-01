@@ -22,6 +22,15 @@ class Record:
     right: tuple
     capacity: F
 
+    def __post_init__(self):
+        if self.capacity < 0 or len(self.left) != len(self.right) or len(self.left) < 2:
+            raise ValueError('A record needs two exchange hits and a nonnegative capacity.')
+        for t in (0, 1):
+            for x in (0, self.capacity):
+                hits = self.hits(t, x)
+                if min(hits) < 0 or max(hits) > 1 or BETA*max(hits) >= 1:
+                    raise ValueError('Feasible endpoint hits must have finite physical pressures.')
+
     def base(self, t):
         return [mix(a,b,t) for a,b in zip(self.left,self.right,strict=True)]
 
@@ -91,7 +100,7 @@ def tube(rec,t,k,tol,inward):
     return max(F(0),center-radius),min(rec.capacity,center+radius)
 
 
-def line(ts, intervals):
+def slopes(ts, intervals):
     if any(v is None or v[0]>v[1] for v in intervals):
         return None
     slope_l=slope_u=None
@@ -103,7 +112,14 @@ def line(ts, intervals):
         slope_u=high if slope_u is None else min(slope_u,high)
         if slope_l>slope_u:
             return None
-    slope=(slope_l+slope_u)/2
+    return slope_l,slope_u
+
+
+def line(ts, intervals):
+    bounds=slopes(ts,intervals)
+    if bounds is None:
+        return None
+    slope=sum(bounds)/2
     intercept=max(v[0]-slope*t for t,v in zip(ts,intervals,strict=True))
     assert all(l<=intercept+slope*t<=u for t,(l,u) in zip(ts,intervals,strict=True))
     return [intercept+slope*ts[0],intercept+slope*ts[-1]]

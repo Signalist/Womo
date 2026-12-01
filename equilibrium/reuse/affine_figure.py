@@ -1,5 +1,8 @@
 """Plot a clipped optimum and the certified cost of revealing the pressure objective."""
 import csv
+import gzip
+import json
+from fractions import Fraction as F
 from datetime import datetime, timezone
 
 import matplotlib
@@ -9,6 +12,8 @@ import numpy as np
 
 from pressure_gap import HERE
 from reveal_example import verify
+from pair_rule import Record, canonical, tube
+from pair_transfer import TOL
 
 
 def main():
@@ -17,16 +22,34 @@ def main():
                 and (r['record'],r['location']) in {('24','41'),('39','44')}]
     assert len(rows)==2
     verify()
-    fig,(ax,bx)=plt.subplots(1,2,figsize=(6.7,2.23))
-    fig.subplots_adjust(left=.09,right=.98,bottom=.23,top=.83,wspace=.51)
-    t=np.linspace(0,2,161)
-    ax.plot(t,np.clip(1.5-t,0,1),color='#222222',lw=2,label='Exact shared rule')
-    ax.plot(t,1-t/3,color='#12675e',ls='--',lw=1.5,label='Largest')
-    ax.plot(t,(2-t)/3,color='#4377a5',ls=':',lw=1.8,label='Top-two mean')
-    ax.set(xlim=(0,2),ylim=(-.04,1.06),xticks=[0,.5,1,1.5,2],
-           yticks=[0,.5,1],xlabel='Scaled local energy $t$',ylabel='Allocation $z$')
-    ax.legend(loc='lower left',fontsize=6.7,frameon=False,handlelength=1.4)
-    ax.set_title('Three-blockage network',fontsize=10,loc='left')
+    with gzip.open(HERE/'pair-transfer.json.gz','rt') as stream:
+        archive=json.load(stream)
+    data=archive['rows'][1]['assemblies']['flow']
+    rock=Record(tuple(map(F,data['left'])),tuple(map(F,data['right'])),F(data['capacity']))
+    fig,(ax,mx,bx)=plt.subplots(1,3,figsize=(7.05,2.14),gridspec_kw={'width_ratios':[1,1,1.3]})
+    fig.subplots_adjust(left=.07,right=.995,bottom=.25,top=.85,wspace=.46)
+    for axis,record,label,policy in [(ax,canonical(),'Parallel network',archive['canonical'][-1]),
+                                     (mx,rock,'Doddington, plane 1',None)]:
+        replies=[F(i,200) for i in range(201)]
+        low,high=[],[]
+        for t in replies:
+            strips=[tube(record,t,k,TOL,False) for k in (1,2)]
+            low.append(float(max(v[0] for v in strips)/record.capacity))
+            high.append(float(min(v[1] for v in strips)/record.capacity))
+        x=np.array(replies,float)
+        axis.fill_between(x,low,high,color='#c4def0',label='Allowed for both')
+        if policy is None:
+            y=[float(record.balance(t)/record.capacity) for t in replies]
+            axis.plot(x,y,color='#344153',lw=1.65,label='Three pieces')
+        else:
+            nodes=list(map(F,policy['knots']))
+            vals=[F(v)/record.capacity for v in policy['values']]
+            axis.plot(list(map(float,nodes)),list(map(float,vals)),color='#12675e',lw=1.65,label='Two pieces')
+        axis.set(xlim=(0,1),ylim=(-.04,1.04),xticks=[0,.5,1],yticks=[0,.5,1],
+                 xlabel='Fraction of read region')
+        axis.set_title(label,fontsize=8.5,loc='left')
+        axis.legend(loc='lower left',fontsize=6,frameon=False,handlelength=1.2,borderaxespad=.1)
+    ax.set_ylabel('Allocation fraction')
     for position,row in enumerate(sorted(rows,key=lambda r:int(r['record']),reverse=True)):
         for series,offset,color,label in [
             (('tail1','tail2'),.15,'#12675e','Tail revealed'),
@@ -41,12 +64,12 @@ def main():
            yticks=[0,1],yticklabels=['Layer 39','Layer 24'],xticks=[0,.05,.10,.15,.20])
     bx.legend(loc='upper left',frameon=False,fontsize=7,handlelength=1.1,ncol=2,
               columnspacing=.65,borderaxespad=.15)
-    bx.set_title('Same read, two pressure objectives',fontsize=10,loc='left')
-    for axis in (ax,bx):
+    bx.set_title('Reservoir affine rules',fontsize=8.5,loc='left')
+    for axis in (ax,mx,bx):
         axis.spines[['right','top']].set_visible(False)
         axis.tick_params(labelsize=8)
-        axis.xaxis.label.set_fontsize(9)
-        axis.yaxis.label.set_fontsize(9)
+        axis.xaxis.label.set_fontsize(8)
+        axis.yaxis.label.set_fontsize(8)
     fig.savefig(HERE/'affine-reply.pdf',metadata={'CreationDate':datetime(2026,12,1,tzinfo=timezone.utc)})
     plt.close(fig)
 

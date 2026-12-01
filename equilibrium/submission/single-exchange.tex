@@ -1,0 +1,50 @@
+\subsection{A pressure test with one unresolved energy exchange}\label{app:single-exchange}
+Consider a normalized reply $t\in[0,1]$. After it arrives, $x\in[0,r]$ can move energy between two blockage hits, $a(t)+x$ and $b(t)-x$. All other hits $c_j(t)$ and the functions $a,b$ are known and affine. Assume all feasible hits $y$ satisfy $0\le y\le1$ and $\beta y<1$ for the specified strength $\beta>0$. Write $P(y)=(1-\beta y)^{-1}$ in nominal-pressure units. At fixed $t$ the pair has constant sum. Its most balanced feasible allocation is
+\[
+ x_*(t)=\min\{r,\max\{0,(b(t)-a(t))/2\}\}.
+\]
+For a subset of $k$ members containing one of the pair, its largest possible sum uses the larger member. For a subset containing both, convexity minimizes the pair sum at $x_*$. Subsets containing neither are independent of $x$. Thus $x_*$ minimizes every ordered pressure mean at this reply and has at most three affine pieces over all replies.
+
+\paragraph{The admissible allocation interval.}
+Let $O_k(t)$ be this minimum for tail $k$, let $W_j$ sum the $j$ highest known pressures among the $c_i$, and let $W_0=0$. At tolerance $e$ set $T=k(O_k+e)$, $m=(a+b)/2$, $d=1-\beta m$, and $v=x-(b-a)/2$. The allowed allocations form an interval. Besides $0\le x\le r$, its conditions are
+\begin{align*}
+ |v|&\le (1-1/(T-W_{k-1}))/\beta-m,\\
+ v^2&\le (d^2-2d/(T-W_{k-2}))/\beta^2 .
+\end{align*}
+Use each line only when a $k$-subset can contain exactly one or both pair members, respectively. The first inverts the pressure of the larger member. The second uses the pair sum $2d/(d^2-\beta^2v^2)$. Intersect the intervals for all requested tails. Separate disclosure uses one interval family per target. These operations use only the released record.
+
+\begin{proposition}\label{prop:pair}
+Partition the reply interval at the clipping points of $x_*$ and crossings of the balanced hits. On any resulting subinterval, let $l_i,u_i$ be the two endpoint hits of member $i$, and $S$ the fixed top-$k$ set on its interior. Define
+\[
+ B_{k}=\frac{\beta^2}{4k}\sum_{i\in S}
+ \frac{(u_i-l_i)^2}{[1-\beta\max(l_i,u_i)]^3}.
+\]
+At the nodes, intervals computed with tolerance $e$ contain every valid policy. Interpolating the intervals computed with tolerance $e-\max B_k$ for each tail gives a polygonal region inside which every policy is valid. The maximum is over subintervals and a negative allowance gives an empty interval.
+\end{proposition}
+\begin{proof}
+On each subinterval the balanced hits are affine and their order is fixed. The interpolation remainder, using $P''(y)=2\beta^2/(1-\beta y)^3$, bounds the chord excess of $O_k$ by $B_k$. Each point of the interpolated region is a convex combination of feasible node allocations. The candidate's ordered pressure mean is jointly convex in $(t,x)$, so its value at this combination is at most the corresponding combination of endpoint values. Subtract the oracle chord and add back its bounded excess. Subdivision reduces the padding quadratically. The outer nodewise condition follows by evaluating a valid policy at those nodes.
+\end{proof}
+
+\paragraph{Counting the required pieces.}
+For knot intervals $[L_i,U_i]$, a line $x=c+st$ exists exactly when
+\[
+ \max_{i<j}\frac{L_j-U_i}{t_j-t_i}
+ \le \min_{i<j}\frac{U_j-L_i}{t_j-t_i}
+\]
+and the intervals are nonempty. For any such slope the allowable intercepts intersect. This is the classical affine-selection test \citep{behrendsnikodem}. To allow one unrestricted hinge, split the knots into a prefix and suffix. Extrapolate all feasible lines from each side into the intervening slab. To the right of a prefix, the smallest reachable height uses the smallest feasible slope $s$ and intercept $\max_i(L_i-st_i)$: the value $\max_i(L_i+s(t-t_i))$ increases with $s$ there. The largest height uses the largest slope and upper intercept. Reverse slope choices to the left of a suffix. A lone knot imposes no extrapolation restriction in the open slab. The two reachable intervals thus have affine boundaries. Intersect them with each other and the capacity range, considering every slab. Empty intersections for outer nodes exclude every continuous two-piece rule. For a constructive test also intersect with the interpolated inner region in the slab. Lines joining a common point to each side stay inside each inner strip by convexity. A clipped balance always gives the three-piece upper. The path-counting question in a given polygon is classical \citep{suri}. Here the pressure law provides the interval boundaries, a curvature allowance, and an exact three-piece fallback.
+
+\paragraph{Pressure certificates and transfer.}
+On the parallel network above, bisection certifies the optimal worst excess of a shared affine rule between $0.072271$ and $0.072275\%$ of nominal pressure. A disclosed affine rule attains at most $0.060206\%$ for the largest pressure and $0.030106\%$ for the highest-two mean. A single bend at one quarter of the reply range attains $0.060242\%$ for both. These intervals include all replies.
+
+We then used three released micro-CT scans courtesy of Qatar Carbonates and Carbon Storage Research Centre, Imperial College London \citep{shahscans}. The finest volumes are $575^3$ voxels. We averaged $4\times4$ pore fractions $\phi$ on central $128\times128$ crops and used conductivity $0.7+1.8\phi$. The crops span $541.44$ $\mu$m at Doddington and $578.56$ $\mu$m in both carbonates. Each section has a simulated prescribed flow and three adjacent tapered blockage positions, columns 14, 15 and 16 counting from zero. One region combines the upper half of column 14 with rows 16 through 23 of column 16. The local read discloses the first part. The second region exchanges the mass in the bottom eight cells of columns 14 and 16. Other contributions are known. This restricted record was specified for the experiment. The scans provide the geometry. Doddington fixed the test for a hinge pinned at a balanced-allocation knot. Three of its 16 sections remained unresolved. We then allowed an unrestricted hinge and froze both tests before reading either carbonate.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Specimen & One piece & Two pieces & Three pieces\\\midrule
+Doddington &0&13&3\\
+Ketton &3&9&4\\
+Estaillades &1&15&0\\\bottomrule
+\end{tabular}
+\end{center}
+Counts are certified minima for the common rule at $0.06522\%$ of nominal pressure. The largest-pressure objective alone excluded an affine rule on all 44 sections where a common affine rule failed. Thus none of the 48 sections exhibited the disclosure-only crossing at that tolerance. Two flow assemblies agreed on every classification. For exclusions a separate checker bisected the original pressure inequalities using exact fractions, tested three-knot line compatibility, and clipped the possible hinge polygon for every split. The 16 slices per rock are repeated observations. The test addresses pressure bounds over the stipulated record.
+
+To check whether the earlier many-region records admit this reduction, we removed members dominated by at least two others for all allocations. For each pair the sharp minimum hit difference is the known background difference plus the sum, over regions, of mass times the smallest footprint difference. We projected onto the surviving coordinates and removed componentwise dominated footprints within each region. Replacing a dominated choice by its retained dominator preserves feasibility, commutes with affine interpolation, and lowers every ordered cost. The remaining footprint differences spanned 6--31 dimensions across all 64 previously guaranteed reads. At reservoir layer 24 the dimension was 20 on 23 retained coordinates. This sufficient reduction found no single exchange there. The general reservoir evidence uses its original higher-dimensional certificates.

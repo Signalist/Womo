@@ -144,3 +144,12 @@ common_delivery:
   recovery: Two earlier incomplete continuum runs each recorded 13 rows and at least 29.08 CPU seconds; their remaining costs were not metered separately.
   independent_replay: {refit_cpu_s: 11.93, continuum_search_cpu_s: 44.75, non_timing_fields: identical}
   online_cost: Summarize separately by nominal, blockage and continuum solve. The raw inputs and solver topology were resident before timing the search.
+
+single_exchange:
+  protocol: equilibrium/reuse/pair-protocol.md
+  external_geometry: three Figshare v1 micro-CT rock volumes, 16 sections each in one source programme
+  doddington_and_analytic: {nominal_solves: 32, diagnostic_nonlinear_programs: 68, cpu_s: 2.45}
+  free_hinge_and_carbonates: {nominal_solves: 64, new_optimizer_fits: 0, cpu_s: 3.19}
+  independent_exclusion_checks: {affine: 178, unrestricted_two_piece: 14}
+  source_archives_bytes: [9616647, 6142905, 6188043]
+  reused_pump_raw_reconstruction: {flow_solves: 36423, lp: 3111, cpu_s: 186.32}

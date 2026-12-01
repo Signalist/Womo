@@ -24,19 +24,29 @@ SOURCE='https://ndownloader.figshare.com/files/1712709'
 MD5='05dc6c1b1eb744fe2b7c040906a71fb9'
 
 
-def read_volume():
-    path=HERE.parents[1]/'.cache/doddington/volume.zip'
+def read_volume(core='doddington',url=SOURCE,md5=MD5,member='Doddington_segmented/Dodd_4.23.raw'):
+    path=HERE.parents[1]/'.cache'/core/'volume.zip'
     if not path.exists():
         path.parent.mkdir(parents=True,exist_ok=True)
-        with urlopen(SOURCE,timeout=60) as stream:
+        with urlopen(url,timeout=60) as stream:
             data=stream.read(20*1024**2+1)
-        assert hashlib.md5(data).hexdigest()==MD5
+        assert hashlib.md5(data).hexdigest()==md5
         path.write_bytes(data)
-    assert hashlib.md5(path.read_bytes()).hexdigest()==MD5
+    assert hashlib.md5(path.read_bytes()).hexdigest()==md5
     with ZipFile(path) as z:
-        data=z.read('Doddington_segmented/Dodd_4.23.raw')
+        data=z.read(member)
     assert len(data)==575**3
     return np.frombuffer(data,dtype=np.uint8).reshape((575,)*3),hashlib.sha256(data).hexdigest()
+
+
+def sections(raw):
+    for i in range(16):
+        z=(2*i+1)*575//32
+        corner=(575-128)//2
+        cut=raw[z,corner:corner+128,corner:corner+128]
+        assert np.all((cut==0)|(cut==255))
+        a=.7+1.8*(cut==0).reshape(N,4,N,4).mean(axis=(1,3))
+        yield i,z,hashlib.sha256(cut.tobytes()).hexdigest(),a
 
 
 def release(energy):
@@ -128,13 +138,8 @@ def run(out):
     raw,sha=read_volume()
     engines={'head':Independent(N),'flow':Plenum()}
     rows=[]
-    for i in range(16):
-        z=(2*i+1)*575//32
-        corner=(575-128)//2
-        cut=raw[z,corner:corner+128,corner:corner+128]
-        assert np.all((cut==0)|(cut==255))
-        a=.7+1.8*(cut==0).reshape(N,4,N,4).mean(axis=(1,3))
-        record=dict(index=i,z=z,sha256=hashlib.sha256(cut.tobytes()).hexdigest(),assemblies={})
+    for i,z,pixel_hash,a in sections(raw):
+        record=dict(index=i,z=z,sha256=pixel_hash,assemblies={})
         for name,engine in engines.items():
             p,field=nominal_field(engine,a)
             rec=release(field)
