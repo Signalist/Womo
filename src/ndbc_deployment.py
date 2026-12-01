@@ -33,7 +33,7 @@ YEARS = {"training": (2018, 2019, 2020), "pilot": (2021,), "test": (2023, 2024)}
 COLUMNS = ("WSPD", "PRES", "ATMP")
 SUBSETS = np.asarray(list(combinations(range(6), 3)))
 CONTROLS = ("score", "fixed", "latest")
-POLICIES = ("decision", *CONTROLS, "free", "global", "full", "scout_winner")
+POLICIES = ("decision", *CONTROLS, "free", "global", "full", "scout_summary", "scout_winner")
 
 
 def sha256(payload):
@@ -78,9 +78,11 @@ def episodes(key, path):
         columns[:5] = ("year", "month", "day", "hour", "minute")
         frame = pd.read_csv(stream, sep=r"\s+", comment="#", names=columns, na_values="MM")
     stamp = pd.to_datetime(frame[columns[:5]], utc=True)
-    if not (stamp.dt.year == year).all():
-        raise ValueError(f"Unexpected timestamps in {path}")
-    frame["minute_of_archive"] = stamp.astype("int64") // (60 * 10**9)
+    in_year = stamp.dt.year.eq(year)
+    n_adjacent_year = int((~in_year).sum())
+    frame = frame.loc[in_year].copy()
+    stamp = stamp.loc[in_year]
+    frame["minute_of_archive"] = stamp.astype("datetime64[ns, UTC]").astype("int64") // (60 * 10**9)
     frame["bucket"] = stamp.dt.floor("h")
     hourly = frame.sort_values("minute_of_archive", kind="stable").drop_duplicates("bucket", keep="last")
     index = pd.date_range(f"{year}-01-01", f"{year + 1}-01-01", freq="h", inclusive="left", tz="UTC")
@@ -88,7 +90,8 @@ def episodes(key, path):
     values = hourly[list(COLUMNS)].to_numpy(dtype=float).reshape(-1, 8, 3)
     minute_steps = np.diff(hourly["minute_of_archive"].to_numpy().reshape(-1, 8), axis=1)
     in_range = np.all((values >= [0, 850, -80]) & (values <= [100, 1100, 65]), axis=(1, 2))
-    complete = in_range & np.all((minute_steps >= 30) & (minute_steps <= 90), axis=1)
+    no_sentinel = np.all(values[:, :, 0] != 99.0, axis=1)
+    complete = in_range & no_sentinel & np.all((minute_steps >= 30) & (minute_steps <= 90), axis=1)
     normalized = (values[complete] - [8, 1013, 15]) / [5, 8, 4]
     origin = index[2::8][complete]
     prefix = normalized[:, :3]
@@ -99,7 +102,7 @@ def episodes(key, path):
     keys = pd.DataFrame({"region": region, "station": station, "year": year, "origin": origin})
     sources = {
         "region": region, "station": station, "year": year, "sha256": sha256(raw),
-        "gzip_bytes": len(raw), "rows": len(frame),
+        "gzip_bytes": len(raw), "rows": len(frame), "excluded_outside_year": n_adjacent_year,
         "hours_present": int(hourly["minute_of_archive"].notna().sum()),
         "possible": len(values), "episodes": len(keys),
     }
@@ -117,9 +120,8 @@ def read(phase, download=False):
     tables, features, anchors, targets, sources = zip(*(episodes(key, path) for key, path in zip(keys, paths)))
     keys = pd.concat(tables, ignore_index=True)
     sources = pd.DataFrame(sources)
-    if sources["episodes"].eq(0).any():
-        empty = sources.loc[sources.episodes.eq(0), ["station", "year"]]
-        raise ValueError(f"No complete episodes:\n{empty}")
+    if keys.region.nunique() != len(REGIONS):
+        raise ValueError(f"No complete episodes for regions {set(REGIONS) - set(keys.region)}")
     return keys, np.concatenate(features), np.concatenate(anchors), np.concatenate(targets), sources
 
 
@@ -196,6 +198,16 @@ def evaluated(data, lock):
     full_b_pred = empty_b + np.einsum("ij,ij->i", cout_b, residual[:, :6])
 
     current = audit_value.argmax(axis=1)
+    summary_coeff = np.zeros(len(current))
+    summary_share = np.zeros(len(current))
+    for i, subset in enumerate(SUBSETS):
+        selected = current == i
+        scout_cross = cross_a[selected][:, subset]
+        future_cross = cross_b[selected][:, subset]
+        covariance_subset = covariance_scout[np.ix_(subset, subset)]
+        cross = np.einsum("ij,ji->i", future_cross, np.linalg.solve(covariance_subset, scout_cross.T))
+        summary_coeff[selected] = cross / audit_value[selected, i]
+        summary_share[selected] = cross ** 2 / (audit_value[selected, i] * deployment_value[selected, i])
     future = deployment_value.argmax(axis=1)
     latest = len(SUBSETS) - 1
     index = np.arange(len(keys))
@@ -212,6 +224,8 @@ def evaluated(data, lock):
         scores[name] = pred_b[index, col]
         scores[f"a_{name}"] = pred_a[index, col]
     scores["scout_winner"] = scores["a_score"]
+    scores["scout_summary"] = empty_b + summary_coeff * (scores["a_score"] - empty_a)
+    scores["scout_summary_share"] = summary_share
     return scores, pred_a, pred_b
 
 
@@ -274,7 +288,7 @@ def summarize(scores, lock):
     scores["overlap"] = scores["best_a_subset"] == scores["best_b_subset"]
     scores["actual_ridge_winner"] = scores["true_b"] > 0
     fields = ["overlap", "actual_ridge_winner", "alignment", "a_share_from_score",
-              "b_share_from_score", "b_share_from_decision", *score_fields]
+              "b_share_from_score", "b_share_from_decision", "scout_summary_share", *score_fields]
     groups = grouped(scores, fields)
     overall = groups.mean()
     reference = lock["strongest_control"]
@@ -306,6 +320,7 @@ def summarize(scores, lock):
         "scout_and_deployment_same_subset_frequency": overall["overlap"],
         "alignment": overall["alignment"],
         "scout_projection_share_of_score_rule": overall["a_share_from_score"],
+        "score_summary_fraction_of_selected_deployment_variance": overall["scout_summary_share"],
         "deployment_projection_share_of_score_rule": overall["b_share_from_score"],
         "deployment_projection_share_of_decision_rule": overall["b_share_from_decision"],
         "outcomes": outputs,
