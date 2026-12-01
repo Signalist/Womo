@@ -243,3 +243,9 @@ fixed_flow_multimask_and_adaptive_readout:
   theory_check: rational enumeration of all shorter query sets and threshold decision transitions
   cpu_caps_seconds: 60 for experimental replay and 120 for exact arithmetic
   gpu: 0
+
+bounded_branch_and_gravimetric_replay:
+  source: SHA-256-pinned article PDF and two published four-tube water flow vectors
+  comparison: closed-form branch resistance, no fitted prediction or pressure solves
+  theory_check: exact rational overlaps and split-simplex integration
+  gpu: 0
