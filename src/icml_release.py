@@ -54,7 +54,7 @@ def main():
     for fit in fits + external_fits + matched_fits:
         add(fit.relative_to(ROOT))
         add(fit.with_name("curve.csv").relative_to(ROOT))
-    required_scores = ("new_menu_lock.json", "fsi_lock.json", "transfer_audit.json", "switch_horizon_audit.json",
+    required_scores = ("new_menu_lock.json", "fsi_lock.json", "transfer_audit.json", "transfer_reproduction.json", "switch_horizon_audit.json",
                        "foil_reselection.csv", "new_menu_horizon_contrast.json", "fsi_rank_counts.csv", "foil_selection_contrasts.csv", "forcing_duration_audit.json", "forcing_decision_loss_audit.json", "forcing_decision_loss_contrast.json",
                        "selection_reproduction.json", "selection_scores_audit.json",
                        "long_flow_contrasts.csv", "long_flow_replay.csv", "policy_seed_contrasts.csv",

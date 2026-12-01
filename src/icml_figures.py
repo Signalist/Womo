@@ -32,7 +32,7 @@ def main():
     handles, texts = axes[0].get_legend_handles_labels()
     fig.legend(handles,texts,ncol=2,loc="lower center",frameon=False)
     fig.subplots_adjust(left=.26,right=.98,top=.85,bottom=.33,wspace=.16)
-    fig.savefig(ROOT / "feedback_value.pdf", bbox_inches="tight")
+    fig.savefig(ROOT / "feedback_value.pdf", bbox_inches="tight", metadata={"CreationDate":None,"ModDate":None})
     plt.close(fig)
 
 

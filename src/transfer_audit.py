@@ -63,7 +63,7 @@ def main():
 
 
 def compare(replay_root):
-    files = sorted(p for pattern in ("new_menu_*","fsi_*","switch_horizon_*","transfer_audit.json")
+    files = sorted(p for pattern in ("new_menu_*","fsi_*","switch_horizon_*")
                    for p in OUT.glob(pattern))
     if len(files)<20:
         raise ValueError("A complete reference run is required")

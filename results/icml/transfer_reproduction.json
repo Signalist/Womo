@@ -1,0 +1,29 @@
+{
+  "matched_files": 23,
+  "sha256": {
+    "fsi_cal.csv": "6920526bb00b6f70f16c73ab6f834d91efac00df6a562ee164eaa34b0ee384bb",
+    "fsi_lock.json": "4dc93427f64b21590c4c1e5a3190fbb69c110aa50b6fe4dbdb9e919e5e2e47f1",
+    "fsi_rank_calls.csv": "ef4f2000cb99aa016c6a516da41cbcbb7dede34827fbb84c4c5c8382133d9911",
+    "fsi_rank_counts.csv": "3618fb834dc608fbe9effa8a5a83cb855df092a293d3bb9f7211e2466f243d88",
+    "fsi_risks.csv": "24aa9187079a28900f6e960480ce0fd0bca96908c2bd6fc8261e10a22597ea61",
+    "fsi_test.csv": "1f978dbe57cc100034e6b96ef77fd50c782bb95ffb571640565f2e1f511327d1",
+    "new_menu_cal_outcomes.csv": "b71ec92fbf18a8410c1857f75d5c39234958f767ac7e16192fe50c7ca681c07d",
+    "new_menu_cal_scores.csv": "acc028435f421c016b99b99148516cb7299ffb075303f360048a0b238bb608e5",
+    "new_menu_decisions.csv": "3cd1efe11bbad1983e9ab9b33a6a1134b87890960ce02d7b42d1693954cad5a4",
+    "new_menu_horizon_contrast.json": "eb4fc49e054d62dd4da251c24a0934bf916fd19251af2dcd2222b4dd9e7fa955",
+    "new_menu_lock.json": "ff57b4cc1655b8592ccd0f9dc60691350d181b79d9c845940a4d3b9ca0fa1543",
+    "new_menu_means.csv": "377d1b6d62cfe46d3ee36481aa6ea20819a372102458a0b732b7ee02190ae07f",
+    "new_menu_rank_calls.csv": "c2301aa5a68ee21086b955ef6250b373cb13857e36909a39d5ac754116928707",
+    "new_menu_rank_counts.csv": "aa7bdc8498d56a18ae7f672abc4971c0aa96b3bff1552e412e3118c0ee8b35a6",
+    "new_menu_test_outcomes.csv": "67b7777020d30745799328550753970981cd04d55ec1938433aa9a29c0d4547d",
+    "new_menu_test_scores.csv": "c9e91cc020f2779d444c65f115abf1dac2a80e0e448f0f50279a152abfcd0ffd",
+    "new_menu_test_scouts.csv": "5fda4908d34292893c44eadefcc69ddba8d51caf166369b17dc2cab980d61860",
+    "switch_horizon_audit.json": "3e599709dec821a9336b59c99a00975f0a7372827bf3f5d5f45832c1e5923558",
+    "switch_horizon_cal.csv": "8fd53aadda20ee3869bca001a3866a4798d6d4afa6375083be4713c76e53b30f",
+    "switch_horizon_decisions.csv": "fe36430d88ef9799bedbacad06b6c35e064facf35e551cb43823e8d0dd7a7fc7",
+    "switch_horizon_lock.json": "f3efc722eddf5aaaefb637a3bf212bc32b1df56de54bf14272b93d3173bde2e8",
+    "switch_horizon_means.csv": "72e88443839d52b16d73dc8334ad3c521d411bb9a5b429e7728be63338a9043e",
+    "switch_horizon_test.csv": "b028da7e94572813963cf235faa1c8995f1ad5c68e6d298b4fe3d02a21fc15b3"
+  },
+  "scope": "Fresh native velocities, weights, forecasts, pre-outcome decisions, raw costs and summaries on the recorded CPU environment."
+}
