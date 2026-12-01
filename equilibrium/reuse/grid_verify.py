@@ -96,26 +96,35 @@ def verify_simplex():
     return exact_simplex(first['cells']+second['cells'])
 
 
-def summarize(panel,verify):
+def summarize(panel,verify,audit_arm=None):
     inputs=[v for v in read(PUBLIC.name) if v['panel']==panel]
     records=read('grid-'+panel+'.json.gz')
     assert len(records)==(18 if panel=='development' else 15)
     writer=csv.writer(sys.stdout,lineterminator='\n')
-    writer.writerow(['panel','source','index','method','pass','fail','unresolved','LPs',
-                     'construction_cpu_s','cover_cpu_s','selection_cpu_s','proof_bytes','priced_result',
-                     'priced_ideal_min_knots'])
+    if audit_arm:
+        writer.writerow(['panel','source','index','method','verification_cpu_s','proofs_checked'])
+    else:
+        writer.writerow(['panel','source','index','method','pass','fail','unresolved','LPs',
+                         'construction_cpu_s','cover_cpu_s','selection_cpu_s','proof_bytes','priced_result',
+                         'priced_ideal_min_knots'])
     for case,rec in zip(inputs,records,strict=True):
         row,cert=case['row'],case['coarse']
         assert all(case[k]==rec[k] for k in ('panel','source','index'))
         assert rec['priced']==policies(row,cert['joint'])['priced'] and len(rec['locations'])==len(MENU)
+        tick=process_time()
+        checked=0
         for idx,result in enumerate(rec['locations']):
             if not verify:
                 continue
             query=MENU[idx]
             q=row['mass'][query[0]]
             proof=result['proof']
-            reply,bd=moduli(row,query)
-            assert result['ideal_minimum']==strength_free_floor(q,reply)
+            if audit_arm and result['outcome'][audit_arm]['status']=='unresolved':
+                continue
+            checked+=1
+            if not audit_arm or (audit_arm!='segments' and result['outcome'][audit_arm]['status']=='pass'):
+                reply,bd=moduli(row,query)
+                assert result['ideal_minimum']==strength_free_floor(q,reply)
             if 'counterexample' in proof:
                 d=proof['counterexample']
                 sub=condition(row,query,d['reply'])
@@ -124,7 +133,7 @@ def summarize(panel,verify):
                 if d['ref'] is not None:
                     choices.append((d['ref'],None,d.get('extra')))
                 assert any(exact_price(sub,m,b,c,loc,extra=ext)[0]>=d['lower']>LIMIT for c,loc,ext in choices)
-            for arm in ARMS:
+            for arm in ([audit_arm] if audit_arm else ARMS):
                 status=result['outcome'][arm]['status']
                 if status=='fail':
                     assert 'counterexample' in proof
@@ -151,6 +160,9 @@ def summarize(panel,verify):
                         assert r==F(v['r'])
                         intervals.append((s-r,s+r))
                     assert coverage(intervals,q)
+        if audit_arm:
+            writer.writerow([panel,rec['source'],rec['index'],audit_arm,round(process_time()-tick,6),checked])
+            continue
         for arm in ARMS:
             entries=[v['outcome'][arm] for v in rec['locations']]
             counts=Counter(v['status'] for v in entries)
@@ -171,10 +183,11 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('panel',choices=['development','reservoir','simplex'])
     p.add_argument('--verify',action='store_true')
+    p.add_argument('--audit-arm',choices=ARMS)
     args=p.parse_args()
     start=process_time()
     if args.panel=='simplex':
         print('verified simplex/tail bounds',verify_simplex())
     else:
-        summarize(args.panel,args.verify)
+        summarize(args.panel,args.verify or bool(args.audit_arm),args.audit_arm)
     print('CPU',round(process_time()-start,3),file=sys.stderr)

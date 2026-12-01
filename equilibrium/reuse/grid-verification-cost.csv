@@ -1,0 +1,100 @@
+panel,source,index,method,verification_cpu_s,proofs_checked
+development,S1,3,all_strength,1.107182,60
+development,S1,4,all_strength,0.564634,60
+development,S2,1,all_strength,0.63497,60
+development,S2,11,all_strength,0.540376,60
+development,S3,6,all_strength,0.606054,60
+development,S4,0,all_strength,0.539802,60
+development,S4,10,all_strength,0.54736,60
+development,S5,6,all_strength,0.707007,60
+development,S6,13,all_strength,0.597234,60
+development,S7,8,all_strength,0.494802,60
+development,S7,13,all_strength,0.542604,60
+development,S9,0,all_strength,0.586281,60
+development,Tarbert,29,all_strength,0.482775,60
+development,Upper Ness,38,all_strength,0.58601,60
+development,Upper Ness,39,all_strength,0.505276,60
+development,Upper Ness,41,all_strength,0.490426,60
+development,Upper Ness,54,all_strength,0.493085,60
+development,Upper Ness,84,all_strength,0.496589,60
+development,S1,3,grid,1.082223,60
+development,S1,4,grid,0.55397,60
+development,S2,1,grid,0.62827,60
+development,S2,11,grid,0.540737,60
+development,S3,6,grid,0.604707,60
+development,S4,0,grid,0.544221,60
+development,S4,10,grid,0.553459,60
+development,S5,6,grid,0.718645,60
+development,S6,13,grid,0.586872,60
+development,S7,8,grid,0.491103,60
+development,S7,13,grid,0.538787,60
+development,S9,0,grid,0.560018,60
+development,Tarbert,29,grid,0.487069,60
+development,Upper Ness,38,grid,0.583121,60
+development,Upper Ness,39,grid,0.488828,60
+development,Upper Ness,41,grid,0.485582,60
+development,Upper Ness,54,grid,0.485999,60
+development,Upper Ness,84,grid,0.508806,60
+development,S1,3,segments,1.082436,60
+development,S1,4,segments,0.716301,62
+development,S2,1,segments,0.694547,61
+development,S2,11,segments,0.67211,62
+development,S3,6,segments,0.701067,62
+development,S4,0,segments,0.656251,62
+development,S4,10,segments,0.621126,62
+development,S5,6,segments,0.700556,60
+development,S6,13,segments,0.665743,62
+development,S7,8,segments,0.592748,62
+development,S7,13,segments,0.591253,61
+development,S9,0,segments,0.646322,62
+development,Tarbert,29,segments,0.482538,60
+development,Upper Ness,38,segments,0.579,60
+development,Upper Ness,39,segments,0.6489,62
+development,Upper Ness,41,segments,0.487616,60
+development,Upper Ness,54,segments,0.486227,60
+development,Upper Ness,84,segments,0.562702,62
+reservoir,Tarbert,12,all_strength,0.539487,60
+reservoir,Tarbert,23,all_strength,0.53236,60
+reservoir,Tarbert,24,all_strength,0.566294,61
+reservoir,Tarbert,26,all_strength,0.49568,60
+reservoir,Tarbert,29,all_strength,0.565885,60
+reservoir,Tarbert,30,all_strength,0.597669,61
+reservoir,Upper Ness,38,all_strength,0.53355,62
+reservoir,Upper Ness,39,all_strength,0.544238,61
+reservoir,Upper Ness,50,all_strength,0.550734,61
+reservoir,Upper Ness,57,all_strength,0.546418,60
+reservoir,Upper Ness,63,all_strength,0.550536,60
+reservoir,Upper Ness,71,all_strength,0.637115,60
+reservoir,Upper Ness,79,all_strength,0.493469,60
+reservoir,Upper Ness,80,all_strength,0.620274,60
+reservoir,Upper Ness,81,all_strength,0.481585,60
+reservoir,Tarbert,12,grid,0.545615,60
+reservoir,Tarbert,23,grid,0.535332,60
+reservoir,Tarbert,24,grid,0.569728,61
+reservoir,Tarbert,26,grid,0.49102,60
+reservoir,Tarbert,29,grid,0.570006,60
+reservoir,Tarbert,30,grid,0.620306,61
+reservoir,Upper Ness,38,grid,0.553459,62
+reservoir,Upper Ness,39,grid,0.544862,61
+reservoir,Upper Ness,50,grid,0.58511,61
+reservoir,Upper Ness,57,grid,0.583597,60
+reservoir,Upper Ness,63,grid,0.554981,60
+reservoir,Upper Ness,71,grid,0.610693,60
+reservoir,Upper Ness,79,grid,0.491189,60
+reservoir,Upper Ness,80,grid,0.629629,60
+reservoir,Upper Ness,81,grid,0.481541,60
+reservoir,Tarbert,12,segments,0.536407,60
+reservoir,Tarbert,23,segments,0.535371,60
+reservoir,Tarbert,24,segments,0.621107,62
+reservoir,Tarbert,26,segments,0.520604,62
+reservoir,Tarbert,29,segments,0.658837,62
+reservoir,Tarbert,30,segments,0.618117,61
+reservoir,Upper Ness,38,segments,0.540905,62
+reservoir,Upper Ness,39,segments,0.55185,61
+reservoir,Upper Ness,50,segments,0.532079,61
+reservoir,Upper Ness,57,segments,0.622078,61
+reservoir,Upper Ness,63,segments,0.555191,60
+reservoir,Upper Ness,71,segments,0.621932,60
+reservoir,Upper Ness,79,segments,0.503772,60
+reservoir,Upper Ness,80,segments,0.643493,60
+reservoir,Upper Ness,81,segments,0.48804,60
