@@ -1,0 +1,43 @@
+{
+  "archive_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "cycles": {
+    "test": 599,
+    "pilot": 599,
+    "training": 1007
+  },
+  "profiles": {
+    "test": 36,
+    "pilot": 36,
+    "training": 72
+  },
+  "test_windows": 5990,
+  "test_stable_cycles": 360,
+  "primary_ratio": 1.0009945025668288,
+  "primary_profile_interval": [
+    0.9998464887161698,
+    1.0029970797295444
+  ],
+  "primary_confirmed": false,
+  "profiles_improved": 15,
+  "audit_rmse": {
+    "ht": 0.08880711377926184,
+    "joint": 0.08898072439355764,
+    "guard": 0.08889543268186798,
+    "conditional": 0.022916968344363325
+  },
+  "later_regret": {
+    "ht": 0.0003578889297184866,
+    "joint": 0.0003571369633370542,
+    "guard": 0.0003578889297184866,
+    "conditional": 4.595304722560465e-06
+  },
+  "later_difference_interval": [
+    0.0,
+    0.0
+  ],
+  "maximum_guarded_worst_ratio": 1.0000000000000027,
+  "mean_joint_worst_ratio": 1.0382915393871455,
+  "mean_trace_price": 0.01730024874926096,
+  "mean_step": 0.971027096300054,
+  "pilot_gain_retained": 0.8003589424214257
+}

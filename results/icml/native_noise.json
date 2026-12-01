@@ -1,0 +1,31 @@
+{
+  "exploratory": true,
+  "hydraulic": {
+    "groups": 36,
+    "windows": 5990,
+    "audit_rmse_inverse_probability": 0.08880711377926183,
+    "audit_rmse_noise_neutral": 0.08880162948612288,
+    "ratio": 0.9999382448893388,
+    "ratio_group_interval": [
+      0.9992511124574531,
+      1.0002967285971807
+    ],
+    "groups_improved": 16,
+    "max_worst_ratio": 1.0000000000000018,
+    "max_noise_difference": 1.2299189444675562e-15
+  },
+  "weather": {
+    "groups": 8,
+    "windows": 13180,
+    "audit_rmse_inverse_probability": 0.03076531052588737,
+    "audit_rmse_noise_neutral": 0.029686176967792924,
+    "ratio": 0.9649236903626761,
+    "ratio_group_interval": [
+      0.9559632770670073,
+      0.9752843110747943
+    ],
+    "groups_improved": 8,
+    "max_worst_ratio": 1.000000000000002,
+    "max_noise_difference": 1.0408340855860843e-17
+  }
+}

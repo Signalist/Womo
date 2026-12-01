@@ -20,10 +20,12 @@ def main():
         "native_pair", "native_pair_replay",
         "joint_decode", "joint_decode_data", "joint_decode_experiment", "joint_decode_replay",
         "spectral_guard", "spectral_guard_experiment", "spectral_guard_check",
+        "hydraulic_guard", "hydraulic_guard_replay", "native_minimax", "native_noise_study",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("spectral_guard.md", "spectral_guard.json", "joint_decode.md", "joint_decode_weather_lock.json", "joint_decode_motion_lock.json",
+    for name in ("hydraulic_guard.md", "hydraulic_guard.json", "hydraulic_guard_fit.json",
+                 "spectral_guard.md", "spectral_guard.json", "joint_decode.md", "joint_decode_weather_lock.json", "joint_decode_motion_lock.json",
                  "native_pair.md", "native_pair_lock.json", "directional_noise.md", "miluv_directional_noise.md", "miluv_noise_members.json",
                  "miluv_noise_lock.json", "ndbc_deployment.md", "ndbc_lock.json", "turbine_power.md", "turbine_members.json", "gaussian_allocation.md", "mixed_budget.md", "falkenberg.md", "panel_audit.md", "biased_rank_three.md", "bias_frontier.md", "mri_planes.md", "rank_three_check.md", "cook_decision.md", "acoustic_channels.md", "acoustic_source.json", "design-requirements.txt", "packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
                  "sensor_transfer.md", "hapt_source.json", "pamap_source.json", "channel_analysis.sh",
@@ -66,7 +68,8 @@ def main():
     for name in ("joint_decode_weather.json", "joint_decode_weather_sources.csv", "joint_decode_motion.json",
                  "joint_decode_motion_sources.csv", "joint_decode_replay.json", "spectral_guard.json",
                  "spectral_guard_sources.csv", "spectral_guard_replay.json", "spectral_guard_oracle.csv",
-                 "spectral_guard_marginals.json"):
+                 "spectral_guard_marginals.json", "hydraulic_guard.json", "hydraulic_guard_profiles.csv",
+                 "hydraulic_guard_replay.json", "native_noise.json", "native_noise_sources.csv", "native_noise_oracle.csv"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",

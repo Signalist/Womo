@@ -389,5 +389,23 @@
         "max": 0.17773859094193512
       }
     }
+  },
+  "native_noise_release": {
+    "release_members": 310,
+    "hashes_matched_before_and_after": 309,
+    "archive_sha256": "c9fde66113f23107dd38a6ae0b6480eb830d859768eb1ffc80d1f3c6a5de178d",
+    "raw_hydraulic_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+    "rebuilt_product_shas": {
+      "hydraulic_guard.json": "3745f54425fe1b8c0eb6458afae9f9545af2d526764472828cb32cf652ae03cc",
+      "hydraulic_guard_profiles.csv": "17a5e2b428a96691cacd9ae4e45b90d50065a8e35c19f915ce560fee58751971",
+      "hydraulic_guard_replay.json": "982ad6a2ffc5df256d1a55c65101d24e5fe65c3ac5a12ed3da71cdfdc7fb78b4",
+      "native_noise.json": "f9bf878f7624d2391f0c1862eed3413f55d40bd0801b60457963b9fbeaab4149",
+      "native_noise_oracle.csv": "4ced617d1a8b8848548ee9fe1c2d61b7ff6691dac54552a43228edb5488d4586",
+      "native_noise_sources.csv": "65d5c9b9899ff3dcc13b177ea0659d7ba0fe599e873d1ecc157e6aaceb4b2171"
+    },
+    "paper_sha256": "105700be713536ddd6e128952f150082340ac2c2a11b01cf50a3e728ce607fe3",
+    "clean_paper_sha256": "40b9831905caef16cc0578c01c6e424a157648503332ff6424ab3cd6b6e7911c",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 34
   }
 }

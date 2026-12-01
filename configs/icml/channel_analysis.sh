@@ -19,6 +19,8 @@ case "${1:-stats}" in
     python src/joint_decode_experiment.py stats weather
     python src/joint_decode_experiment.py stats motion
     python src/spectral_guard_experiment.py stats
+    python src/hydraulic_guard.py stats
+    python src/native_noise_study.py stats
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -63,6 +65,14 @@ case "${1:-stats}" in
   spectral-guard)
     python src/spectral_guard_experiment.py test
     python src/spectral_guard_check.py replay
+    ;;
+  hydraulic-guard)
+    python src/hydraulic_guard.py fit
+    python src/hydraulic_guard.py test
+    python src/hydraulic_guard_replay.py
+    ;;
+  native-noise)
+    python src/native_noise_study.py test
     ;;
   native-pair)
     python src/native_pair.py fit
@@ -164,5 +174,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, joint-decode, spectral-guard, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

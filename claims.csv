@@ -129,3 +129,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 精确最坏方差下线性解码严格平均风险改善由投影是否非零判定,VERIFIED,configs/icml/spectral_guard.md,native-minimax-projection,paper/icml2027/joint_decode_appendix.tex,results/icml/spectral_guard_oracle.csv
 2022年NOAA二十四个新站同六标量同最坏方差下评分RMSE降低4.2%,VERIFIED,configs/icml/spectral_guard.json,native-minimax-noaa,results/icml/spectral_guard_sources.csv,results/icml/spectral_guard.json
 固定审计到未来映射后的选择收益低于同掩码直接有偏规则,VERIFIED,configs/icml/spectral_guard.json,native-minimax-later,results/icml/spectral_guard_sources.csv,results/icml/spectral_guard.json
+液压台36个留出设置满足逐窗最坏方差界但未改善平均评分,VERIFIED,configs/icml/hydraulic_guard.json,hydraulic-guard-primary,results/icml/hydraulic_guard_profiles.csv,results/icml/hydraulic_guard.json
+联合抽样同时保持最小最坏残差方差与最低白噪声系数的校准改善有精确充要条件,VERIFIED,src/native_minimax.py,native-noise-theory,paper/icml2027/joint_decode_appendix.tex,results/icml/native_noise_oracle.csv
+天气噪声中性协同抽样在已打开样本上降低评分误差而液压台未显示改善,EXPLORATORY,src/native_noise_study.py,native-noise-replay,results/icml/native_noise_sources.csv,results/icml/native_noise.json

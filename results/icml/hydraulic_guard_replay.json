@@ -1,0 +1,13 @@
+{
+  "cycles": 599,
+  "windows": 5990,
+  "profiles": 36,
+  "maximum_window_mse_difference_between_block_solvers": 2.6645352591003757e-15,
+  "maximum_profile_mse_shift_from_sealed_solver": 4.7301663184213735e-09,
+  "block_solver_audit_rmse": {
+    "ht": 0.08880711377926183,
+    "guard": 0.08889543194283384
+  },
+  "maximum_score_bias": 2.6645352591003757e-15,
+  "maximum_guarded_worst_ratio": 1.0000000000000024
+}

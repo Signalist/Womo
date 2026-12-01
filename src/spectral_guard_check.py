@@ -36,7 +36,7 @@ def probabilities(d, covariance):
     return np.outer(*axes).ravel()
 
 
-def geometry(d, p, covariance):
+def geometry(d, p, covariance, grouped=False):
     count, width = MASKS.shape
     incidence = np.zeros((len(d), count))
     for j, mask in enumerate(MASKS):
@@ -54,7 +54,18 @@ def geometry(d, p, covariance):
     base = rawbase*np.sqrt(p)
     joint = weighted_primal(d, p, covariance, MASKS)
     target = (np.einsum("mij,mj->mi", metric, joint-ht)*np.sqrt(p)[:, None]).ravel()
-    values, eigenvectors = np.linalg.eigh(base@base.T)
+    H = base@base.T
+    if grouped:
+        # Build a basis without numerical leakage into the other independent group.
+        blocks = (slice(0, 9), slice(9, 18))
+        eigenvectors = np.zeros_like(H)
+        values = np.empty(len(d))
+        for group in blocks:
+            values[group], eigenvectors[group, group] = np.linalg.eigh(H[group, group])
+        indices = np.argsort(values)
+        values, eigenvectors = values[indices], eigenvectors[:, indices]
+    else:
+        values, eigenvectors = np.linalg.eigh(H)
     top = values[-1]
     saturated = (top-values <= 1e-10*top)
     V, U = eigenvectors[:, saturated], eigenvectors[:, ~saturated]

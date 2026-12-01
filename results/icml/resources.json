@@ -368,5 +368,17 @@
     "coupling_bound_diagnostic_cases": 24,
     "clean_source_and_replay_wall_seconds": 23.95,
     "project_data_plus_icml_cache_bytes": 57744681738
+  },
+  "native_noise_revision": {
+    "gpu_hours": 0,
+    "hydraulic_archive_bytes": 76601704,
+    "pressure_training_cycles": 1007,
+    "pressure_calibration_cycles": 599,
+    "pressure_test_cycles": 599,
+    "held_out_pressure_profiles": 36,
+    "held_out_windows": 5990,
+    "reparsed_pressure_windows": 5990,
+    "noise_neutral_oracle_cases": 32,
+    "exploratory_noise_neutral_windows": 19170
   }
 }
