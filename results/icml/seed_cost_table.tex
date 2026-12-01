@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Native 12-decision results by training seed at $\mathrm{Re}=40$. All ten final policies use the same 12 starts. Reading benefit is donor cost minus recipient cost, in thousandths of a native cost unit. Seed 30 uses published final policies. Seeds 31--34 were trained from scratch.}
+\label{tab:seeds}
+\begin{tabular}{lrrrr}\toprule
+& \multicolumn{2}{c}{Recipient cost} & \multicolumn{2}{c}{Benefit $\times 10^3$}\\
+Seed & PPO & GPPO & PPO & GPPO\\\midrule
+30 & 0.7807 & 0.7077 & -1.11 & -0.35\\
+31 & 0.7262 & 0.7315 & 0.18 & -0.04\\
+32 & 0.7148 & 0.7291 & -1.82 & 0.05\\
+33 & 0.6809 & 0.7421 & 2.03 & -0.35\\
+34 & 0.6918 & 0.7399 & -0.44 & 0.19\\
+\bottomrule\end{tabular}
+\end{table}

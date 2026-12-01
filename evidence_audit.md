@@ -54,3 +54,10 @@ NASA 证据来自原始实测电压、电流和时钟。跨相位与静置方案
 | ICLR 主会 | 5%–15% | 机制结论可信，学习部分的优势目前局限于相对同构 GRU。一般学习原理和跨任务影响仍需更强证据。ICLR 2026 官方按有效投稿计为 27.4%。[程序主席复盘](https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/) |
 
 优先考虑 L4DC。若还有一轮实验资源，优先回答“相同动作自由度下，新的传感器观测额外值多少”，其结果比增加同类训练种子更能改变这篇论文的科学定位。
+
+## 2026-12-01 · 评测稿的最终证据范围
+
+- **实测预测，VERIFIED。** 六个雷诺数上的校准先于测试选模锁定。针对 20 条翼型实测记录、14 个独立留出雷诺数，按绝对或相对读数收益选出的模型各自在全部条件上有更高隐藏速度 MSE。第二份独立下载和推理复现完整逐相位误差及选择。测量帧来自实验室 PIV，通过掩码模拟探针预算。[锁定选模](results/icml/foil_selection_lock.json) · [独立推理](results/icml/selection_reproduction.json)
+- **工况决策，VERIFIED。** 早期稀疏校准可改变后来 25 毫秒的受迫圆柱选频损失。新的等时段检验显示两秒的最优频率和短时可不同。在另一组十个新菜单中，直接按选频代价与按场误差校准的决定逐一相同。每个候选频率都有自己的已采历史。实物中途切换的反事实与真实硬件闭环为 NOT_RUN。[首轮时域复验](results/icml/forcing_duration_audit.json) · [直接代价复验](results/icml/forcing_decision_loss_audit.json)
+- **数字闭环，VERIFIED 与 FAILED。** 完整回合上，发布 GPPO 动作互换相对自身的代价变化落在预定 ±2% 界内，固定均值动作的区间跨越该界。三档黏度共用 12 个前缀指令，独立抽样单位为六对。发布 GPPO 的低代价可跨种子复现这一主张 FAILED。四对新训练全部在共同短时测试由 PPO 胜出，五对合并的绝对代价差与匹配反馈收益差区间均跨零。数字重放复现所有 23,040 个计分动作的原生代价和探针。[完整回合](results/icml/long_flow_contrasts.csv) · [跨种子对比](results/icml/policy_seed_contrasts.csv)
+- **模拟归档的作用。** 修正版剪切流和 PlanetSWE 共八个既有模拟初值验证了面积权重及稀疏抽样恒等式，属于已暴露的案例。真实传感器布局变化的实施成本、唯一辨识物理参数及跨实验室外推仍缺少验证。[面积评分](results/icml/grid_area_checks.csv)

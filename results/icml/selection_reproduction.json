@@ -1,0 +1,46 @@
+{
+  "foil": {
+    "cal": {
+      "phase_records": 7560,
+      "max_rmse_difference": 0.0,
+      "max_rms_transverse_velocity_difference": 0.0
+    },
+    "test": {
+      "phase_records": 12600,
+      "max_rmse_difference": 0.0,
+      "max_rms_transverse_velocity_difference": 0.0
+    },
+    "reading_response": {
+      "phase_records": 4200,
+      "max_per_component_difference": {
+        "delta_squared": 0.0,
+        "dot": 3.308722450212111e-25,
+        "self_squared": 8.673617379884036e-20,
+        "observed_squared": 4.336808689942018e-20
+      }
+    },
+    "identical_locked_choices": true
+  },
+  "controlled_cylinder": {
+    "cal": {
+      "phase_records": 5400,
+      "max_rmse_difference": 2.4712479250454944e-09,
+      "max_rms_transverse_velocity_difference": 3.786734918687085e-09
+    },
+    "test": {
+      "phase_records": 16200,
+      "max_rmse_difference": 2.963890098628408e-09,
+      "max_rms_transverse_velocity_difference": 5.364977608002253e-09
+    },
+    "reading_response": {
+      "phase_records": 5400,
+      "max_per_component_difference": {
+        "delta_squared": 0.0,
+        "dot": 0.0,
+        "self_squared": 0.0,
+        "observed_squared": 0.0
+      }
+    },
+    "identical_locked_choices": true
+  }
+}

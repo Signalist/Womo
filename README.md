@@ -4,7 +4,7 @@
 
 受迫圆柱新增了工况选择和时域检验。用独立雷诺数的稀疏校准误差选模型，30 次选择中 27 次挑中下一小段横向速度平方最低的频率；用读数收益选模型为 7 次。在另外十个完整时段封存选择后改按两秒计分，固定 0.5 Hz 选中最优 8 次，两种选模规则分别为 6 次和 5 次。第三组十个新时段比较了直接按稀疏工况代价与按场误差选模，两者逐次选择同一频率，25 毫秒均为 10/10。这些是对已分别采过样的工况作选择。[逐菜单结果](results/icml/forcing_menu_decisions.csv) · [两秒核验](results/icml/forcing_duration_contrast.json)
 
-三档黏度的完整原生流体控制回合上，两份发布权重中 GPPO 比 PPO 的平均代价低 15.0%。将 GPPO 的整段动作移交给配对初态执行，平均代价变化为 +0.40% [−0.81%, 1.59%]，落在预定 ±2% 等效界内；始终执行从开发集求得的单一动作会增加 2.19% [0.81%, 4.18%]。两种干预支付的动作代价不同。[完整回合](results/icml/long_flow_contrasts.csv) · [耗散和动作罚项](results/icml/long_flow_component_means.csv)
+三档黏度的完整原生流体控制回合上，两份发布权重中 GPPO 比 PPO 的平均代价低 15.0%。将 GPPO 的整段动作移交给配对初态执行，平均代价变化为 +0.40% [−0.81%, 1.59%]，落在预定 ±2% 等效界内；始终执行从开发集求得的单一动作会增加 2.19% [0.81%, 4.18%]。在 Re=40 的同一组 12 步测试上，公开种子由 GPPO 胜出，另外四对从头训练的种子全部由 PPO 胜出。五个种子的平均差区间跨零。[逐种子结果](results/icml/policy_seed_contrasts.csv)[完整回合](results/icml/long_flow_contrasts.csv) · [耗散和动作罚项](results/icml/long_flow_component_means.csv)
 
 从现有归档独立核对了 The Well 修正版剪切流和 PlanetSWE 的八个公开初值。球面速度误差随面积权重的改变可达约 21%。从项目目录运行 `python src/grid_area.py stats` 可复算，`python src/forcing_duration.py stats` 可重建十个物理菜单的两种时域评价。[原始相位数据](results/icml/grid_area_phases.csv)
 

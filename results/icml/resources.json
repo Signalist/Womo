@@ -119,5 +119,46 @@
       "foil": 270,
       "controlled_cylinder": 135
     }
+  },
+  "native_flow_replication": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "reynolds_numbers": [
+      32,
+      40,
+      48
+    ],
+    "release_seed": 30,
+    "distinct_prefix_command_sequences": 12,
+    "prefix_actions_each": 4,
+    "full_horizon_arm_trajectories": 216,
+    "scored_decisions_96_action_study": 20736,
+    "independently_replayed_full_decisions": 20736,
+    "native_max_full_replay_difference": 0.0,
+    "new_training_seeds": [
+      31,
+      32,
+      33,
+      34
+    ],
+    "new_training_fits": 8,
+    "updates_per_new_fit": 100,
+    "native_training_transitions": 32000,
+    "additional_native_simulator_gradient_queries": 400,
+    "summed_update_wall_seconds_by_recipe": {
+      "gppo": 59997.35535502434,
+      "ppo": 52994.460233449936
+    },
+    "gppo_summed_action_gradient_wall_seconds": 8138.211565732956,
+    "short_horizon_new_arm_trajectories": 192,
+    "scored_decisions_new_checkpoints": 2304,
+    "independently_replayed_new_checkpoint_decisions": 2304,
+    "independent_numpy_policy_actions_checked": 1152,
+    "native_max_new_replay_difference": 0.0,
+    "maximum_independent_action_error": 1.1076505815332817e-07,
+    "published_short_decisions_reused_from_full_study": 576,
+    "native_steps_per_action": 4000,
+    "prefix_decisions_per_execution_pass": 1632,
+    "notes": "The twelve command prefixes are shared across the three viscosities. Timing fields sum concurrent per-update wall times and are not billing estimates. Prefixes and reset spin-up are excluded from scored decisions. The published seed-30 pair is not counted as a new fit. Checkpoint hashes and complete native update curves are in policy_seed_training.csv."
   }
 }

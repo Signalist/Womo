@@ -1,15 +1,15 @@
 # ICML 评审稿与复现材料
 
-**Can Measurement Benefit Rank Flow Predictors and Controllers?** 以 ICML 2027 主会 Datasets, Evaluations and Benchmarks 类型指导写作。正文报告提前锁定的实测翼型选模、受迫圆柱选频与时域检验，并比较热对流预测和原生 Navier–Stokes 闭环。[主稿](manuscript.pdf) · [摘要](submission_abstract.txt) · [显著性、创新性与中稿判断](assessment_zh.md)
+**Can Measurement Benefit Rank Flow Predictors and Controllers?** 以 ICML 2027 主会 Datasets, Evaluations and Benchmarks 贡献类型为写作目标。[英文稿](manuscript.pdf) · [摘要](submission_abstract.txt) · [显著性、创新性与中稿判断](assessment_zh.md)
 
-| 本地交付 | 核验 |
+| 本地材料 | 核验 |
 |---|---|
-| 匿名论文 | 当前研究稿加入 14 个测试雷诺数的翼型选模，以及直接按稀疏决策代价校准的圆柱对照。PDF 作者为 Anonymous Authors。 |
-| 复现代码与记录 | [补充包](supplement.zip)，上一版补充包共 170 项，包含静止圆柱、热对流、短时闭环及诊断实验。新一轮的逐例结果与运行说明目前位于本分支。 |
-| 仅复算流体主结果 | 解包后运行 `bash configs/icml/reproduce.sh flow-stats`，从逐窗口、逐轨迹和逐动作记录复算区间与主图。 |
-| 从发布方资产复跑 | 将上述参数换为 `wake`、`convection`、`hydro`，使用项目本地缓存与 CPU 环境。[复现说明](../../configs/icml/reviewer.txt) · [源数据和模型复核](../../results/icml/flow_reproduction.json) |
+| 匿名论文 | 共 18 页。参考文献始于第 7 页，附录始于第 9 页。PDF 作者为 Anonymous Authors。 |
+| [复现包](supplement.zip) | 共 279 个文件，包括原始计分记录、冻结的窗口和规则、训练曲线、八份新策略权重，以及 SHA256SUMS。实测速度场和发布方权重可从锁定版本按需取回。 |
+| 离线复算 | 解包后先执行 `sha256sum -c SHA256SUMS`，再执行 `bash configs/icml/reproduce.sh flow-stats`。在全新解包目录中删除 19 份派生表图后，离线从原始记录重建，19 项与包内文件的 SHA-256 全部一致。`bash configs/icml/reproduce.sh quick` 另含配对控制和附录诊断，已在另一份全新解包目录中完整通过。 |
+| 从源复跑 | `prospective` 对翼型和受迫圆柱重新推理，`grid-area` 从发布方读取归档流场，`long-flow` 执行三档黏度的完整回合，`train-flow-policies`、`flow-policies` 分别重新训练和评估控制器。均作为复现脚本的参数使用。[复现说明](../../configs/icml/reviewer.txt) · [实测复验结果](../../results/icml/selection_reproduction.json) · [计算账本](../../results/icml/resources.json) |
 
 | 文件 | SHA-256 |
 |---|---|
-| manuscript.pdf | 899cf7cef8dc9120dec18906f573cae857e04c7513f645fe8661c55e998d5b6f |
-| supplement.zip | bda9140a1c95f680ed7ef3426e51c5c1cf45077f18021ad23bd7ca829935c34d |
+| manuscript.pdf | 9fb0203513b10127b547a58f9e4d2311aac882d8ab4d429f6622c0219c9799e5 |
+| supplement.zip | 72a36604bd04c274f02dd5268c8373676aadf06c1386a5661619b5802a962718 |
