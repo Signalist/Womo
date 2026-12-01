@@ -229,3 +229,10 @@ regional_parallel_switch:
   discovery: 78 layouts, 2106 read tests, about 4 CPU seconds, 120 CPU second cap
   exact_verification: about 0.9 CPU seconds including exact rational threshold replay
   gpu: 0
+
+parallel_valve_measurement_replay:
+  source: official public NTU thesis PDF, 9112671-byte wrapped download and SHA-256-pinned payload
+  observed: 46 aligned angle-layout measurements, 13 visible inlet plus two branch flow triplets
+  controls: no fitting, no pressure solves, no training
+  cpu_limit_seconds: 120
+  gpu: 0

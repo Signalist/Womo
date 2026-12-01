@@ -114,6 +114,27 @@ def check_thresholds(q):
     return fixed
 
 
+def check_pressure_laws():
+    q, beta = F(3,5),F(1,2)
+    for read in (0,2):
+        for j in range(17):
+            reply = q*j/16
+            b,x = (max(0,F(1,3)-reply),F(1,15)) if read==0 else (0,max(0,(1-q-reply)/2))
+            observed = hits(q,read,reply,b,x)
+            masses = (reply,b,q-reply-b,x,1-q-x) if read==0 else (q-reply-b,b,reply,x,1-q-x)
+            for n in (1,2,3):
+                direct = [sum(w*(1-beta if j in (i,i+1) else 1)
+                              for i,w in zip(COLUMNS,masses,strict=True))**(-n)
+                          for j in range(max(COLUMNS)+2)]
+                assert direct==[(1-beta*h)**(-n) for h in observed]
+                assert max(direct)==(1-beta*max(observed))**(-n)
+                for hit in observed:
+                    for gap in (F(4,195),F(1,40)):
+                        if hit+gap<=1:
+                            assert (1-beta*(hit+gap))**(-n)-(1-beta*hit)**(-n)>=n*beta*gap
+    print('The switch survives a common quadratic loss with lower bounds 4/195 and 1/40 of nominal.')
+
+
 def main():
     local,remote = check(F(3,5))
     assert (local,remote) == (F(2,195),F(1,80))
@@ -122,6 +143,7 @@ def main():
         check(F(1,2)+F(j,144))
     print(f'Exact pressure-loss lower bounds: local {local}, remote {remote} of nominal.')
     print('Read 0 needs only the queried region to bend; read 2 needs only the other region.')
+    check_pressure_laws()
     a,c = check_thresholds(F(3,5))
     assert (a,c)==(F(65,81),F(25,81))
     for q in (F(7,12),F(5,8)):

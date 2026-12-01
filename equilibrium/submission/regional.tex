@@ -79,6 +79,14 @@ h & a\ {\rm observed} & c\ {\rm observed}\\
 \]
 There is no ambiguity below $1/3$. The endpoints use acceptance at equality. For a uniform split of $(a,b,c)$ on the simplex with total $q$, the common marginal CDF at $s\in[0,q]$ is $D(s)=1-(1-s/q)^2$. The first row has probabilities $D(h)-D(q-h)$ and $D(\min(h,2h-r))-D(q-h)$. In the second row put $z=(1-h)/q$. The probabilities are $2z-z^2$ and $z^2$. Thus reading $c$ strictly lowers the ambiguity probability when $1/3\le h<r$ or $q\le h<1$, and ties elsewhere. Both reads still have at least one ambiguity for $1/3\le h<1$. With $q=3/5$ and $\beta=1/2$, a pressure limit of $1.5$ times nominal corresponds to $h=2/3$, giving $65/81$ and $25/81$. This calculation assumes no law for the remote split because the decision conditions on all its possible values.
 
+\paragraph{Proof for a common branch pressure law.}\label{app:common-branch-law}
+Suppose $Q_i=G_i g(P)$ on the same parallel manifold, where $g$ is continuous and strictly increasing from zero onto the nonnegative reals. The flow fraction and the normalized work $PQ_i/(P\sum_j Q_j)$ both equal $G_i/\sum_j G_j$. The intervened footprint scales its branch coefficients by $1-\beta$. Holding total flow fixed gives
+\[
+ \frac{P(H)}{P_0}=
+ \frac{g^{-1}\!\left(g(P_0)/(1-\beta H)\right)}{P_0}.
+\]
+This is strictly increasing in $H$. Thus all maximum-pressure minimizers and decision intervals follow from the same minimum and maximum hits. If a restricted rule must have hit loss at least $d>0$ at some reply, the minimum pressure difference between hits $H+d$ and $H$ on the compact possible hit domain is positive. In particular if $g(P)=P^{1/n}$, $n>0$, the normalized pressure is $(1-\beta H)^{-n}$ with derivative at least $n\beta$. Substituting $n=2$ gives the two claimed lower bounds. At a pressure cap of $1.5P_0$ with $\beta=1/2$ the hit cap becomes $2(1-\sqrt{2/3})$. For the same uniform split as above, the one-read ambiguity probabilities for columns 0 and 2 become about $22.34\%$ and $17.76\%$. This extension concerns the maximum, for which minimizing the hit commutes with a monotone pressure law.
+
 \paragraph{Sharpness of Proposition~\ref{prop:regional-helly}.}\label{app:sharp-three}
 Take parallel Darcy branches at unit total conductance and unit prescribed flow. One region splits mass $m=1/3$ between columns 0 and 2, the first with measured mass $mt$. Another splits $r=2/3$ between columns 1 and 4 as $x,r-x$. A branch in column $i$ loses half its conductance under either blockage $i$ or $i+1$. The six affected masses are
 \[
@@ -195,3 +203,13 @@ Suppose $s$ is encoded and $|s-t|\le d$, with $s,t\in[0,1]$. The true replies co
 
 \paragraph{Published laboratory measurements.}
 We separately replayed the printed microfluidic resistance and outlet-flow records of \citet{birtek2026}. A developed rectangular-duct correction using measured section dimensions had $29.94\%$ mean absolute relative resistance error on eight fabricated maze elements. The nominal target, the authors' predictor and COMSOL had $25.91\%$, $12.10\%$ and $11.84\%$, respectively. Across the 24 paired system and chip-plus-system readings in their Table 1, replacing the immediately prior system measurement with the median of the seven other devices under the same protocol produced six nonpositive inferred resistances. Two outlet target labels also differ between the article and its supplement. These comparisons verify the importance of calibration for the published resistance task. A direct experimental test of the Darcy certificate requires fixed-total-flow paired blockages and the associated local read.
+
+
+\paragraph{Paired laboratory blockage measurements.}
+We digitized the plotted measurements in Figures 53 and 56 of \citet{wangntu2025}. The experiment changes a ball valve in one branch of a single-phase parallel cooling loop. At 46 matching angle--layout settings we recovered inlet flow, unchanged-side flow, and system pressure loss. Overlapping symbols left the adjusted-side flow directly readable at thirteen settings. All plotted inlet flows lie between 4.18 and 4.58 L/min, so the 2 L/min pumping-power illustration cannot be matched to the plotted operating points. Without regulators, the paired open and highest-closure states have total flow of about 4.52 and 4.47 L/min and pressure loss of about 221 and 367 kPa. Over all sixteen bare-layout angles, a fit-free quadratic pressure proxy using the unchanged-side flow is consistent with the digitized marker intervals. A linear proxy is outside them at three angles. Across both regulator layouts the quadratic proxy misses five of thirty angles. The schematic includes common inlet and return losses. Allowing an arbitrary nonnegative fixed series contribution with the same exponent retains these five misses. These are checks on plotted system pressure and marker extraction, with measurement error bars outside the digitization intervals. The experiment perturbs one valve location and supports the observed constitutive comparison over its tested angles. Direct verification of the two-location switch would require two controlled blockage locations with branch terminal pressure and flow measured together.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.92\textwidth]{../reuse/valve-parallel-proxies.pdf}
+\caption{Measured system pressure, normalized by each layout's open setting, and predicted pressure from unchanged-side flow. The two predictors have no fitted slope or exponent. The bars propagate raster digitization uncertainty in the pressure markers. The source experiment includes shared pipe losses and pressure-regulating valves \citep{wangntu2025}.}
+\label{fig:valve-proxies}
+\end{figure*}
