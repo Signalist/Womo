@@ -1,0 +1,17 @@
+panel,source,record,guaranteed_reads_tested,affine_impossible,affine_suffices,undetermined,across_tested_reads
+reservoir,Tarbert,12,2,2,0,0,nonlinear_required
+reservoir,Tarbert,23,2,2,0,0,nonlinear_required
+reservoir,Tarbert,24,1,1,0,0,nonlinear_required
+reservoir,Tarbert,26,2,0,2,0,affine_suffices
+reservoir,Tarbert,29,2,1,1,0,affine_suffices
+reservoir,Tarbert,30,1,1,0,0,nonlinear_required
+reservoir,Upper Ness,39,1,1,0,0,nonlinear_required
+reservoir,Upper Ness,50,1,1,0,0,nonlinear_required
+reservoir,Upper Ness,57,2,0,2,0,affine_suffices
+reservoir,Upper Ness,63,2,2,0,0,nonlinear_required
+reservoir,Upper Ness,71,2,2,0,0,nonlinear_required
+reservoir,Upper Ness,79,2,2,0,0,nonlinear_required
+reservoir,Upper Ness,80,2,1,0,1,undetermined
+reservoir,Upper Ness,81,2,2,0,0,nonlinear_required
+aquifer,Herten,section4.vti/70/160,2,2,0,0,nonlinear_required
+aquifer,Descalvado,section3.vti/13/172,2,2,0,0,nonlinear_required

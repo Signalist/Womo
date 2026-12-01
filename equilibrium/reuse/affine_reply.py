@@ -71,7 +71,7 @@ def exact_lower(row,loc,active):
     return floor(UNIT*offset)
 
 
-def synthesize(row,loc,strengths,divisions,max_steps):
+def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None):
     start=process_time()
     q=row['mass'][loc[0]]
     ends=[condition(row,loc,s) for s in (0,q)]
@@ -96,7 +96,7 @@ def synthesize(row,loc,strengths,divisions,max_steps):
             pos+=len(cols)
         assert pos==n
         return nums
-    samples=references(row,loc,strengths,divisions)
+    samples=references(row,loc,strengths,divisions) if targets is None else targets
     cuts=[]
     meta=[]
     bounds=[]
@@ -131,9 +131,10 @@ def synthesize(row,loc,strengths,divisions,max_steps):
                 h=g@inc
                 cuts.append(np.r_[(1-t)*h,t*h,-1])
                 bounds.append(sample['values'][j]-intercept-g@((1-t)*backgrounds[0]+t*backgrounds[1]))
-                meta.append(dict(s=s,beta=sample['beta'],k=k,indices=ids.tolist(),points=anchor.tolist(),
-                                 competitor=sample['xs'][j]))
-        if worst<=target+2e-8 or not cuts:
+                if targets is None:
+                    meta.append(dict(s=s,beta=sample['beta'],k=k,indices=ids.tolist(),points=anchor.tolist(),
+                                     competitor=sample['xs'][j]))
+        if worst<=target+2e-8 or not cuts or (targets is not None and worst<LIMIT/UNIT-1e-8):
             break
         result=linprog(np.r_[np.zeros(2*n),1.],A_eq=eq,b_eq=rhs,A_ub=csr_matrix(cuts),
                        b_ub=bounds,bounds=(0,None),method='highs',
@@ -143,7 +144,7 @@ def synthesize(row,loc,strengths,divisions,max_steps):
         iterations+=1
         pair,target=result.x[:-1],result.x[-1]
         multipliers=np.maximum(0.,-result.ineqlin.marginals)
-        if multipliers.sum()>0.99:
+        if targets is None and multipliers.sum()>0.99:
             nonzero=np.where(multipliers>0)[0]
             rounded=partition(multipliers[nonzero],WEIGHT)
             proposal=[dict(weight=w,**meta[j]) for j,w in zip(nonzero,rounded,strict=True) if w]
@@ -156,7 +157,7 @@ def synthesize(row,loc,strengths,divisions,max_steps):
     for e,x in zip(ends,endpoints,strict=True):
         shares(e,x)
     out=dict(lower=lower,tolerance=LIMIT,cuts=certificate,endpoints=endpoints,reply_mass=q,
-             sampled_target=float(target),reference_lps=len(samples)*M,master_lps=iterations,
+             sampled_target=float(target),reference_lps=(len(samples)*M if targets is None else 0),master_lps=iterations,
              seconds=process_time()-start)
     return out
 

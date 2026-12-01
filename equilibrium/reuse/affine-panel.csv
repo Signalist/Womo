@@ -1,0 +1,85 @@
+panel,source,record,location,assembly,half_lower,strong_lower,best_tested_affine_upper,affine_decision
+reservoir,Tarbert,12,59,digital,4998317364,,,excluded
+reservoir,Tarbert,12,61,digital,6173747500,,,excluded
+reservoir,Tarbert,23,59,digital,578988019,1257316051,1902988344,excluded
+reservoir,Tarbert,23,61,digital,1950183474,,,excluded
+reservoir,Tarbert,24,41,digital,768951914,,,excluded
+reservoir,Tarbert,26,59,digital,15605074,33683351,512044973,affine_suffices
+reservoir,Tarbert,26,61,digital,15537870,33328894,512050735,affine_suffices
+reservoir,Tarbert,29,59,digital,0,0,486128482,affine_suffices
+reservoir,Tarbert,29,61,digital,655344006,,,excluded
+reservoir,Tarbert,30,47,digital,1358948066,,,excluded
+reservoir,Upper Ness,39,44,digital,1730205669,,,excluded
+reservoir,Upper Ness,50,50,digital,2084823924,,,excluded
+reservoir,Upper Ness,57,47,digital,0,0,533114558,affine_suffices
+reservoir,Upper Ness,57,49,digital,67348337,145231594,703633024,undetermined
+reservoir,Upper Ness,63,47,digital,2384103878,,,excluded
+reservoir,Upper Ness,63,49,digital,4437885367,,,excluded
+reservoir,Upper Ness,71,59,digital,361664004,797911653,1058989450,excluded
+reservoir,Upper Ness,71,61,digital,1140458776,,,excluded
+reservoir,Upper Ness,79,21,digital,2950877106,,,excluded
+reservoir,Upper Ness,79,23,digital,4706036924,,,excluded
+reservoir,Upper Ness,80,59,digital,211205168,465535391,713453609,undetermined
+reservoir,Upper Ness,80,61,digital,863880783,,,excluded
+reservoir,Upper Ness,81,59,digital,732302893,,,excluded
+reservoir,Upper Ness,81,61,digital,2084288910,,,excluded
+aquifer,Herten,section4.vti/70/160,59,digital,710759419,,,excluded
+aquifer,Herten,section4.vti/70/160,61,digital,830817854,,,excluded
+aquifer,Descalvado,section3.vti/13/172,59,digital,836638145,,,excluded
+aquifer,Descalvado,section3.vti/13/172,61,digital,1279054230,,,excluded
+reservoir,Tarbert,12,59,head,4998256453,,,excluded
+reservoir,Tarbert,12,61,head,6173583255,,,excluded
+reservoir,Tarbert,12,59,flow,4998256453,,,excluded
+reservoir,Tarbert,12,61,flow,6173583255,,,excluded
+reservoir,Tarbert,23,59,head,578915800,1257158233,1902979180,excluded
+reservoir,Tarbert,23,61,head,1950297707,,,excluded
+reservoir,Tarbert,23,59,flow,578915800,1257158233,1902979180,excluded
+reservoir,Tarbert,23,61,flow,1950297707,,,excluded
+reservoir,Tarbert,24,41,head,768890627,,,excluded
+reservoir,Tarbert,24,41,flow,768890627,,,excluded
+reservoir,Tarbert,26,59,head,15499295,33559245,511995136,affine_suffices
+reservoir,Tarbert,26,61,head,15472529,33205235,512000913,affine_suffices
+reservoir,Tarbert,26,59,flow,15499295,33559245,511995136,affine_suffices
+reservoir,Tarbert,26,61,flow,15472529,33205235,512000913,affine_suffices
+reservoir,Tarbert,29,59,head,0,0,486114964,affine_suffices
+reservoir,Tarbert,29,61,head,655247473,,,excluded
+reservoir,Tarbert,29,59,flow,0,0,486114964,affine_suffices
+reservoir,Tarbert,29,61,flow,655247473,,,excluded
+reservoir,Tarbert,30,47,head,1359102648,,,excluded
+reservoir,Tarbert,30,47,flow,1359102648,,,excluded
+reservoir,Upper Ness,39,44,head,1729920375,,,excluded
+reservoir,Upper Ness,39,44,flow,1729920375,,,excluded
+reservoir,Upper Ness,50,50,head,2084667947,,,excluded
+reservoir,Upper Ness,50,50,flow,2084667947,,,excluded
+reservoir,Upper Ness,57,47,head,0,0,533845586,affine_suffices
+reservoir,Upper Ness,57,49,head,67353015,145734668,704366821,undetermined
+reservoir,Upper Ness,57,47,flow,0,0,533845586,affine_suffices
+reservoir,Upper Ness,57,49,flow,67353015,145734668,704366821,undetermined
+reservoir,Upper Ness,63,47,head,2383903109,,,excluded
+reservoir,Upper Ness,63,49,head,4437746330,,,excluded
+reservoir,Upper Ness,63,47,flow,2383903109,,,excluded
+reservoir,Upper Ness,63,49,flow,4437746330,,,excluded
+reservoir,Upper Ness,71,59,head,361652876,797888580,1059007734,excluded
+reservoir,Upper Ness,71,61,head,1140299358,,,excluded
+reservoir,Upper Ness,71,59,flow,361652876,797888580,1059007734,excluded
+reservoir,Upper Ness,71,61,flow,1140299358,,,excluded
+reservoir,Upper Ness,79,21,head,2950793407,,,excluded
+reservoir,Upper Ness,79,23,head,4706336985,,,excluded
+reservoir,Upper Ness,79,21,flow,2950793407,,,excluded
+reservoir,Upper Ness,79,23,flow,4706336985,,,excluded
+reservoir,Upper Ness,80,59,head,211212028,465550857,713540226,undetermined
+reservoir,Upper Ness,80,61,head,863904227,,,excluded
+reservoir,Upper Ness,80,59,flow,211212028,465550857,713540226,undetermined
+reservoir,Upper Ness,80,61,flow,863904227,,,excluded
+reservoir,Upper Ness,81,59,head,732308301,,,excluded
+reservoir,Upper Ness,81,61,head,2084342062,,,excluded
+reservoir,Upper Ness,81,59,flow,732308301,,,excluded
+reservoir,Upper Ness,81,61,flow,2084342062,,,excluded
+aquifer,Herten,section4.vti/70/160,59,head,710755723,,,excluded
+aquifer,Herten,section4.vti/70/160,61,head,830924274,,,excluded
+aquifer,Herten,section4.vti/70/160,59,flow,710755723,,,excluded
+aquifer,Herten,section4.vti/70/160,61,flow,830924274,,,excluded
+aquifer,Descalvado,section3.vti/13/172,59,head,836784745,,,excluded
+aquifer,Descalvado,section3.vti/13/172,61,head,1278910080,,,excluded
+aquifer,Descalvado,section3.vti/13/172,59,flow,836784745,,,excluded
+aquifer,Descalvado,section3.vti/13/172,61,flow,1278910080,,,excluded

@@ -21,13 +21,18 @@ from read_one_precision import exact_price
 from simplex_cover import inputs
 
 
-def exact_simplex(cells, abs_x=None):
-    row,loc,x=inputs()
-    knots=sorted(x) if abs_x is None else sorted({v for c in cells for v in (c['a'],c['b'])})
+def exact_simplex(cells, context=None):
+    if context is None:
+        row,loc,x=inputs()
+        abs_x=raw=None
+    else:
+        row,loc,abs_x,raw=context
+    knots=sorted({v for c in cells for v in (c['a'],c['b'])})
     q=row['mass'][loc[0]]
     assert knots[0]==0 and knots[-1]==q
     slabs=defaultdict(list)
     verified=0
+    largest=0
     vertices={}
     def state(s,b):
         if (s,b) not in vertices:
@@ -38,6 +43,9 @@ def exact_simplex(cells, abs_x=None):
                 a,z=abs_x
                 t=F(s,q)
                 hits=[(1-t)*u+t*v for u,v in zip(a,z,strict=True)]
+            if raw is not None:
+                from reply_unrounded import raw_state
+                sub=raw_state(row,loc,s,*raw)[1]
             vertices[s,b]=sub,b,tail_costs([b*u for u in hits])
         return vertices[s,b]
     for cell in cells:
@@ -62,16 +70,21 @@ def exact_simplex(cells, abs_x=None):
                     linear=sum(v*w for v,w in zip(sub['background'],slopes,strict=True))
                     linear+=sum(m*min(slopes[c]+slopes[c+1] for c in cols)
                                 for m,cols in zip(sub['mass'],sub['columns'],strict=True))
-                    assert ceil_units(costs[k-1]-offset-beta*linear/Q)<=d['cap']<=LIMIT
+                    verified_cap=ceil_units(costs[k-1]-offset-beta*linear/Q)
+                    largest=max(largest,verified_cap)
+                    assert d['cap']<=LIMIT
+                    if raw is None:
+                        assert verified_cap<=d['cap']
                 verified+=1
-    assert set(slabs)==set(zip(knots,knots[1:]))
-    for intervals in slabs.values():
+    # A strength split can stop before its neighboring reply interval does.
+    for a,b in zip(knots,knots[1:]):
+        intervals=[interval for (u,v),band in slabs.items() if u<=a and b<=v for interval in band]
         end=F(0)
         for l,h in sorted(intervals):
             assert l==end
             end=h
         assert end==1
-    return verified
+    return verified,largest
 
 
 def verify_simplex():

@@ -33,12 +33,13 @@ def inputs():
 
 
 class Vertex:
-    def __init__(self,row,loc,s,x,beta):
+    def __init__(self,row,loc,s,x,beta,affine_hits=None):
         self.row=condition(row,loc,s)
         self.beta=beta
         self.background=[v*beta/Q for v in self.row['background']]
         self.mass=[v*beta/Q for v in self.row['mass']]
-        self.cost=tail_costs([beta*v for v in shares(self.row,x)])
+        hits=shares(self.row,x) if affine_hits is None else affine_hits
+        self.cost=tail_costs([beta*v for v in hits])
 
 
 def dual_cap(vertices,k,w,t):

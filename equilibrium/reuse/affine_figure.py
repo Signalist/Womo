@@ -1,4 +1,4 @@
-"""Plot the clipped policy and the three reservoir layers with no affine one-read rule."""
+"""Plot the clipped policy and the critical reservoir read and both mapped-site controls."""
 import csv
 from datetime import datetime, timezone
 from fractions import Fraction as F
@@ -12,13 +12,15 @@ from pressure_gap import HERE
 
 
 def main():
-    with (HERE/'affine-reply.csv').open() as f:
-        rows=[r for r in csv.DictReader(f) if r['panel']=='reservoir']
-    lowers={}
-    for r in rows:
-        lowers.setdefault(int(r['record']),[]).append(int(r['affine_lower_units'])/1e10)
-    selected={k:min(v) for k,v in lowers.items() if min(v)>.06522}
-    assert set(selected)=={24,30,39}
+    with (HERE/'affine-panel.csv').open() as f:
+        rows=[r for r in csv.DictReader(f) if r['assembly']=='digital']
+    selected={}
+    for name in ('Layer 39','Herten','Descalvado'):
+        if name=='Layer 39':
+            group=[r for r in rows if r['panel']=='reservoir' and r['record']=='39']
+        else:
+            group=[r for r in rows if r['source']==name]
+        selected[name]=min(int(r['half_lower']) for r in group)/1e10
     q,r=F(1,2),F(1,4)
     c=(q+r)/2
     assert 1/(1-(c+F(1,16))/2)-1/(1-c/2)==F(16,325)
@@ -39,8 +41,8 @@ def main():
     bx.axhline(.06522,color='#a85f20',ls='--',lw=1.3)
     bx.legend([plt.Line2D([0],[0],color='#a85f20',ls='--')],['Tolerance'],loc='upper left',
               frameon=False,fontsize=7,handlelength=1.6)
-    bx.set(xlabel='Reservoir layer',ylabel='Affine lower bound (% nominal)',ylim=(0,.20))
-    bx.set_title('Unique guaranteed read',fontsize=10,loc='left')
+    bx.set(ylabel='Affine lower bound (% nominal)',ylim=(0,max(selected.values())*1.23))
+    bx.set_title('Half-strength blockage',fontsize=10,loc='left')
     for axis in (ax,bx):
         axis.spines[['right','top']].set_visible(False)
         axis.tick_params(labelsize=8)
