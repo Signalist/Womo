@@ -84,6 +84,29 @@ Use $b=s(q-a),x=w-d_a$ at read $a$, with the slope from the lower bound. Here $r
 
 For read $c$, set $b=0,x=k(q-c)$ with the balanced slope. The hit $q-a=c$ is below $H_*$. For $c\le z$, $c+x\le p$, and $r-x$ increases while $H_*=q-c$ decreases. For $z\le c\le r$, $L=H_*=(r+c)/2$ increases. The gap $c+x-L$ increases, so its positive pressure loss is largest at $r$. The other gap is $r-x-L=w-k/3-(1-2k)(L-p)$. Where it is positive it has the form $(1-2k)(m-L)$ with $m=p+(w-k/3)/(1-2k)\le1/2$ since $w\le1/6$. Its pressure loss is largest at $z$ by monotonicity. For $c\ge r$, $r-x\le c=H_*$ and $c+x=c+k(q-c)$, so its loss decreases. This attains $L_c$ over the full reply interval. The optimum rules in the display give zero loss when the appropriate region is free, completing all entries in Table~\ref{tab:read-regret}. The two-reply witnesses for $a$ remain sharp in number because the optimum split at either individual reply extends affinely over the remaining queried mass.
 
+\paragraph{Separate regional feed resistances.}\label{app:regional-feed-resistance}
+Keep nominal total flow and total effective conductance at one. A region with nominal flow share $z$ and linear series resistance $R_z$ has nominal internal parallel conductance $z/(1-\alpha)$ for $\alpha=R_z z\in[0,1)$. The feed uses fraction $\alpha$ of its path's nominal pressure drop. The flow fractions within a region still equal its branch conductance fractions. Weakening a set with nominal share $u$ by $\beta$ reduces the internal conductance by fraction $\theta=\beta u/z$. The new effective conductance is $z(1-\theta)/(1-\alpha\theta)$. Write the conductance lost in the two regions as $f(u)$ and $g(u)$, both of the form
+\[
+ \ell_z(u)=\frac{\beta u(1-\alpha)}{1-\alpha\beta u/z}.
+\]
+They start at zero and increase strictly. The maximum pressure is $1/(1-D)$, where the original geometric footprints reduce to
+\[
+ D=\max\{f(q-a),f(q-c),f(c)+g(x),g(r-x)\}.
+\]
+The footprints containing a lone branch are dominated by footprints containing it with an adjacent branch, except for the isolated remote branch.
+
+Suppose $f(q/2)<g(r)<f(q)$. Define $V(c)=\min_{0\le x\le r}\max(f(c)+g(x),g(r-x))$. Its minimizing $x(c)$ balances the two terms when $f(c)<g(r)$, and is zero otherwise. As $c$ increases, the balance moves strictly left until saturation, so $V$ is continuous and strictly increasing. Since $V(0)=g(r/2)<f(q)$ and $V(q/2)>f(q/2)$, there is a unique $c_*\in(0,q/2)$ with $V(c_*)=f(q-c_*)=T$. Set $y_*=q-c_*$ and $x_*=x(c_*)>0$.
+
+After reading $a$, set $c=\min(c_*,q-a)$ and $x=x_*$. If $a\le y_*$, this attains $\max(f(q-a),T)$, a lower bound from the fixed hit and the unrestricted crossing. If $a>y_*$, it attains the lower bound $f(a)$. After reading $b$, set $c=\min(c_*,(q-b)/2)$ and $x=x_*$. If $b\le y_*-c_*$ the crossing value is attained. Otherwise the rule attains the lower bound $f((q+b)/2)$ from the first two hits. After reading $c$, set $b=0$ and use $x(c)$; no alternate local split can reduce $f(q-a)$ below $f(c)$.
+
+At the two replies $a=c_*$ and $a=y_*$ the optimum $T$ uniquely fixes $c=c_*$. The required values of $b$ are $y_*-c_*$ and zero, incompatible with $b=s(q-a)$. When $b$ is read the replies $0$ and $y_*-c_*$ again force $c=c_*$, incompatible with $c=t(q-b)$. When $c$ is read the replies $c_*$ and $f^{-1}(g(r))$ force $x=x_*>0$ and $x=0$, respectively. Both replies are interior, so no nonnegative affine $x$ can attain both. Compactness of the affine endpoint parameters and witness allocations gives a positive pressure gap in each case. At $q=3/5,\beta=1/2$, $\alpha\le.39$ independently in both regions ensures the assumed strict inequalities. In the regime $g(r)\le f(q/2)$, instead set $x=0$, and set $b=0$ when $a$ or $c$ is read or $a=c$ when $b$ is read. The first two hits then attain their joint optimum and dominate every other hit, so all three reads have an affine optimum.
+
+For an allowed excess $\epsilon$, an exact feasible pressure $P$ at a witness gives the necessary hit ceiling $K=1-1/(P+\epsilon)$. From the last two hits one obtains $x\ge r-g^{-1}(K)$ and $c\le f^{-1}(K-g(x))$. The second hit gives $c\ge q-f^{-1}(K)$. Intersect with physical bounds and compare the affine proportions or the two endpoint inequalities. Exact arithmetic verifies at least these lower bounds on the original footprints. The one grid point left open at $\epsilon=.0006522$ has zero local feed and $.39$ remote feed. As a follow-up on that point, use the affine middle-read rule $a=c=(q-b)/2$ and $x=1/400$. Both $T$ and $f((q+b)/2)$ are lower bounds on the optimal hit. The excess is bounded above by
+\[
+ \frac{1}{1-\max(f(q/2)+g(x),g(r-x))}-\frac{1}{1-T}.
+\]
+Using $c_*\le7481/25000$, certified by the balance projection, gives an outward pressure upper bound of $.053142\%$ of nominal. All these statements are for linear hydraulic networks with one prescribed single-phase flow and known feed resistances.
+
 \paragraph{Sharp pressure thresholds on the five branches.}\label{app:five-branch-threshold}
 Write a limit in pressure as $\phi_\beta(h)$, $0\le h\le1$. For observed $a$, the largest attainable hit is $\max(q,1-a)$. For observed $c$, it is $\max(q,c+r)$. Each follows by maximizing each of the four hits over the remaining independent splits. The smallest attainable hits are given in the preceding proof. The decision is ambiguous exactly when the smallest hit is at most $h$ and the largest strictly exceeds $h$. The read regions for ambiguity are
 \[

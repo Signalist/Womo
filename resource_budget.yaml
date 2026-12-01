@@ -262,3 +262,9 @@ regional_made_transfer:
   local_cpu_seconds: 150.77
   caps: 900 CPU seconds and 24000 LPs
   gpu: 0
+
+regional_feed_resistance:
+  theory: two independent known linear feed resistances, no changed observation budget
+  checks: 25 frozen grid settings and three boundary settings with exact rational resistor replay
+  hardware: local serial CPU, no PDE solves and no training
+  gpu: 0
