@@ -292,3 +292,10 @@ regional_total_error:
   verification: 192 randomized original-footprint LP cases plus exact three-dimensional volumes
   hardware: serial local CPU, no PDE solves and no training
   gpu: 0
+
+heldout_pressure_acceptance:
+  sources: 48 Bolstern and 32 MADE preselected windows, four frozen caps
+  evaluation: 5440 nominal and changed-material solves, 5040 small LPs
+  observed_cpu_seconds: 30.47
+  hardware: local serial CPU, no training
+  gpu: 0
