@@ -286,3 +286,9 @@ regional_read_shift:
   verification: twelve four-quadrant LPs on binned joint laws and physically feasible reversal witnesses
   hardware: serial local CPU, no PDE solves and no training
   gpu: 0
+
+regional_total_error:
+  exact: closed-form conditional acceptance extrema and 45 fixed-set witnesses
+  verification: 192 randomized original-footprint LP cases plus exact three-dimensional volumes
+  hardware: serial local CPU, no PDE solves and no training
+  gpu: 0
