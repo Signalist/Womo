@@ -5,17 +5,38 @@ from math import floor
 from time import process_time
 
 from pair_transfer import Independent, N, Plenum
-from pressure_gap import HERE, UNIT
+from pressure_gap import HERE, UNIT, read
 from read_one import LIMIT, MENU
 from regional_code_transfer import cohort
+from regional_read_codes import GRID, Oscillation
 from regional_read_precision import fit_interval
 from regional_rocks import fields
+
+
+def pooled_uniform(transfer):
+    source = read('regional-code-envelopes.json.gz')['rows']
+    results = []
+    for shared,ratio,arm in [('known',F(1),'uniform64_at37'),
+                             ('0.01pct',F(9999,10001),'uniform64_at57')]:
+        estimator = Oscillation(source,ratio)
+        stride = GRID//64
+        source_cap = max(estimator.upper(i,i+stride)[0] for i in range(0,GRID,stride))
+        saved = [int(r['upper']) for r in transfer if r['arm']==arm]
+        assert len(source)==12 and len(saved)==72 and max(source_cap,max(saved))<=LIMIT
+        results.append(dict(scale=shared,source_cases=len(source),holdout_cases=len(saved),bins=64,
+                            source_upper=source_cap,holdout_upper=max(saved)))
+    with (HERE/'regional-code-transfer-uniform.csv').open('w') as f:
+        w = csv.DictWriter(f,fieldnames=list(results[0]),lineterminator='\\n')
+        w.writeheader()
+        w.writerows(results)
 
 
 def main():
     budget = dict(start=process_time(),lp=0,limit=800,seconds=60)
     with (HERE/'regional-code-transfer.csv').open() as stream:
-        failures = [r for r in csv.DictReader(stream) if r['status']=='failed']
+        transfer = list(csv.DictReader(stream))
+    failures = [r for r in transfer if r['status']=='failed']
+    pooled_uniform(transfer)
     engines = {'head':Independent(N),'flow':Plenum()}
     cases = {}
     for identity, a in cohort():
