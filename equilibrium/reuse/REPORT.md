@@ -6,6 +6,15 @@
 
 公开试验台审计列出 Darmstadt 仓库 81 个实体文件。恒定扰动标记为 5%、15%、25%、35%、45%，每个工况据作者记录有五次重复。设备为泵向两水箱供流，通过阀门施加扰动，作者任务是维持箱压并检测偏离。配置、设备映射和 5% 样本的文件标识已从官方 API 核验。官方文件内容接口两次返回 HTTP 429，实际通道、物理单位和阀门百分比与传导率损失的对应仍待核验。另一个高层建筑试验台确有四种泵布置、28 项故障构型和预定 70% 流量门槛。公开论文的故障验证给出最大体积流量，常态给出总电功率；这些量不能直接替代被动 Darcy 区域耗散。论文主张仍以解析及数值证据为界。[数据仓库](https://tudatalib.ulb.tu-darmstadt.de/handle/tudatalib/5478) · [水箱试验定义](https://www.fst.tu-darmstadt.de/forschung_fst/pruefstaende/resilienz/resilienzpruefstand.en.jsp) · [泵布置验证](https://doi.org/10.1007/978-3-030-77256-7_7)
 
+公开试验台若恢复下载，可按下列官方 bitstream 标识读取 /server/api/core/bitstreams/标识/content。表中为出版方声明的 MD5，尚未得到可重新核对的字节。
+
+| 资产 | Bitstream 标识 | 出版方 MD5 |
+|---|---|---|
+| parameter_mapping.json | b6cd3a12-6774-4bf5-b207-09fce8338c2a | 53f8dea6850683893de7e98cae34c1ce |
+| disturbance_dataset_config_files.zip | ca15f8e5-31f1-44d3-97d8-b5155b90f8ce | 17fd0fa03384516d642aec7472c6d192 |
+| pid_decentral_blockage_constant_system_1_system_2_5pc.hdf5 | 4b2fef3f-1159-46e1-8ca4-2ff62200bbe5 | a3b0c5ec0c2426372a9cb1f70108e042 |
+
+
 ## 单区充分性、解析选点与实际求解上限
 
 Descalvado 第 31 列的两个细网格均有覆盖全部读数的单区充分性证书。按区域质量等比例搬用 32 网格规则，所得可验证上界均超出容差。重拟合仿射背景后只需第 21 区在相邻两列间平衡。跟进用了 701 次 LP、4 次名义场重建、11.65 CPU 秒和 11.26 墙钟秒。网格初试与跟进共用 4725 次 LP、73.09 CPU 秒。逐项重建两种名义场并校验必要性下界、全部读数上的可行上界、单目标归因和响应区域。三档网格的共同容差保守写作 [0.06517%, 0.06586%]。[逐项表](regional-mesh.csv)
