@@ -82,3 +82,6 @@ PAMAP2守护设计在平均误差上优于较强双方向基线,UNRESOLVED,confi
 库克湾单日依早先两个窗口选模可改善五分钟后预测相对校准固定模型的误差,FAILED,configs/icml/cook_decision.md,Cook-Signature500-20210702,results/icml/cook_blocks.csv,results/icml/cook_summary.csv
 所有秩三谱的精确最坏残差方差与可达构造,VERIFIED,configs/icml/rank_three_check.md,rank-three-exact,paper/icml2027/spectrum_appendix.tex,results/icml/rank_three_validation.csv
 在已使用海上数据中回放秩三最优方案,EXPLORATORY,src/rank_three_field.py,cook-scout-reanalysis,results/icml/cook_scout.json,results/icml/rank_three_field.csv
+独立采集MRI法向分量能普遍降低相对固定预测器的选错代价,FAILED,configs/icml/mri_planes.md,AS4DF-two-heldout-builds,results/icml/mri_windows.csv,results/icml/mri_summary.csv
+MRI两个留出仿体的直接评分与体积参考140项复算一致,VERIFIED,src/mri_verify.py,AS4DF-interpolation-check,results/icml/mri_windows.csv,results/icml/mri_verification.json
+有偏第一奇异方向与精确无偏方案的最坏及实测风险排序,EXPLORATORY,src/mri_bias.py,AS4DF-retrospective,results/icml/mri_bias.csv,results/icml/mri_summary.csv

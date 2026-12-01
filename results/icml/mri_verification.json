@@ -1,0 +1,6 @@
+{
+  "primary_values": 140,
+  "heldout_builds": 2,
+  "maximum_difference": 1.9372237147763371e-10,
+  "shared_input": "DICOM reader, source bytes and sign lock; separate image sampling and score calculations"
+}

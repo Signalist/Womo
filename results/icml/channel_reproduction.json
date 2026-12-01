@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 145,
+  "review_archive_members": 155,
   "sha256_for_every_offline_member_matched": true,
   "deleted_and_rebuilt_products": 8,
-  "review_archive_sha256": "ba7269a9468fb68a53df901a8e63eb2f46d1b136ffa925f71ab786e88fbd3c4c",
+  "review_archive_sha256": "e30f3d329e1d2aaa145500a18aba60e35beb5844d96832a1457c5c036c87955f",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -85,5 +85,12 @@
   "exact_rank_three_rebuilt": {
     "rank_three_validation.csv": "62d10334726a8c7d361356b3d9767f4e4fc3327d3dcc0a54c3e56c37629bdb3f",
     "rank_three_field.csv": "a9f6f745dfee618d38dbb8855ebb48458a7ce9068731384407a3a570ff00ca92"
+  },
+  "mri_rebuilt_from_cached_source": {
+    "mri_windows.csv": "c8eb901f5a285c311ca52567fffbbf4784a898b3560748865c50dbf53d11d8c1",
+    "mri_bias.csv": "f85dbc167bbb5941cda73363c8f7fd3b571f79902e184bdccd0195cbc77ced39",
+    "mri_calibration.json": "661f4c9ade47c7d318814fb4da29a74fb540a6ce0d5e7bc6562118f4592debdd",
+    "mri_summary.csv": "3263ed85f5d0d29d2a1ab4fa88b1cdc0a1cb4d186e2775476ca8f229e2846283",
+    "mri_verification.json": "4ff705dc02c7e9f67bd6ca2c378da69af4e78050726e0846ca4ca703ccbcfa21"
   }
 }

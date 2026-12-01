@@ -6,6 +6,7 @@ mkdir -p results/icml cache/tmp
 case "${1:-stats}" in
   stats)
     python src/spectrum_audit.py check
+    python src/mri_planes.py stats
     python src/cook_decision.py stats
     python src/acoustic_audit.py stats
     python src/configurable_acoustic.py stats
@@ -29,6 +30,18 @@ case "${1:-stats}" in
     python src/acoustic_replay.py
     python src/configurable_acoustic.py raw
     python src/configurable_acoustic.py stats
+    ;;
+  mri)
+    if [[ ! -x cache/icml/mri-env/bin/python ]]; then
+      python -m venv --system-site-packages cache/icml/mri-env
+      cache/icml/mri-env/bin/python -m pip install pydicom==3.0.1
+    fi
+    python src/mri_source.py all
+    cache/icml/mri-env/bin/python src/mri_planes.py fit
+    cache/icml/mri-env/bin/python src/mri_planes.py test
+    python src/mri_planes.py stats
+    cache/icml/mri-env/bin/python src/mri_verify.py
+    cache/icml/mri-env/bin/python src/mri_bias.py
     ;;
   cook)
     if [[ ! -f data/packet_value/cook_inlet/THEOM_DEPLOY.2021-07-02.nc ]]; then
@@ -65,5 +78,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, acoustic, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, acoustic, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

@@ -8,6 +8,9 @@ Rebuilds the main cohort summaries and figure, and checks the geometry against f
 Acoustic source mode: bash configs/icml/channel_analysis.sh acoustic
 Downloads the pinned MAT file directly from the original repository (source credit and checksum in configs/icml/acoustic_source.json). It refits ridge on the first 40% of the record, recreates the pilot and independently checks native velocity reconstruction and all 1,785 scored design/window/cell rows using a different linear solver and variance formula. Do not infer hardware energy from the simulated readout budget. The separate idealized directions use the composite Cartesian target; no raw instrument signals are copied into this archive.
 
+MRI source mode: bash configs/icml/channel_analysis.sh mri
+Replays the acquired 2D and volumetric scans from Zimmermann et al., AS4DF, https://purl.stanford.edu/dz488kx6180 (CC BY-NC 3.0). Only required DICOM series from the original ZIP are retrieved, with a pinned directory digest and member CRCs. Three phantom builds require approximately 0.8 GiB of compressed input and a local pydicom 3.0.1 environment. The separate checker shares the DICOM loader but recomputes interpolation and full/scalar scores by another implementation. Released per-window statistics contain no images.
+
 Field source mode: bash configs/icml/channel_analysis.sh cook
 Rebuilds the training fit, pilot choice, sealed scout probabilities and later model losses for the July 2 Signature500 day in the Cook Inlet release (Kilcher and McVey, DOI 10.15473/1876584, CC BY 4.0). The range downloader retrieves this day's netCDF from the publisher ZIP and checks its CRC. The reader checks SHA256 before analysis. An independent implementation within this project uses augmented least squares and reconstructs the raw-menu, time-sampling and full-audit choices. Only one field day contributes. Derived block scores are included for offline summaries.
 

@@ -7,7 +7,6 @@ import re
 
 import numpy as np
 import pandas as pd
-import pydicom
 from scipy.ndimage import map_coordinates
 
 from acoustic_audit import OUT, seal
@@ -22,6 +21,8 @@ PLANES = ["AAO","BCT","BRANCH","DAO","INLET","LSA","OUTLET"]
 
 
 def read_series(items):
+    import pydicom
+
     frames = {}
     positions = {}
     for buf in series(items):
@@ -172,7 +173,8 @@ def stats():
     for build,g in df.groupby('build'):
         delta=g.measured_gap-g.gap
         n,x,y,xx,yy,xy=g[['n','sum_x','sum_y','xx','yy','xy']].sum()
-        row=dict(build=build,windows=len(g),planes=g.plane.nunique(),gap_rmse=np.sqrt(np.mean(delta**2)),
+        row=dict(build=build,windows=len(g),planes=g.plane.nunique(),correction_wins=int((g.gap>0).sum()),
+                 fixed_agreed=int(((g.gap>0)==change).sum()),gap_rmse=np.sqrt(np.mean(delta**2)),
                  bias=delta.mean(),agreed=int(((g.gap>0)==(g.measured_gap>0)).sum()),
                  separate_regret=np.mean(abs(g.gap)*((g.gap>0)!=(g.measured_gap>0))),
                  persistence_regret=np.maximum(g.gap,0).mean(),fixed_regret=np.mean(abs(g.gap)*((g.gap>0)!=change)),
