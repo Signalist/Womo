@@ -27,7 +27,7 @@ def problem():
     return item['row'],MENU[idx]
 
 
-def references(row,loc,strengths,divisions,tail_sizes):
+def references(row,loc,strengths,divisions,tail_sizes,deadline):
     q=row['mass'][loc[0]]
     samples=[]
     for j in range(divisions+1):
@@ -38,6 +38,8 @@ def references(row,loc,strengths,divisions,tail_sizes):
             alternatives=[]
             values=[]
             for k in tail_sizes:
+                if deadline is not None and process_time()>=deadline:
+                    raise TimeoutError('individual comparator CPU cap')
                 ref,_=solver.solve(np.array([k]),None,24,inverse_contrast=float(1/beta))
                 alternatives.append(ref['x'])
                 values.append(float(tail_costs([beta*t for t in shares(sub,ref['x'])])[k-1]))
@@ -72,7 +74,7 @@ def exact_lower(row,loc,active):
 
 
 def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None,tail_sizes=range(1,M+1),
-               stop_at_exclusion=True):
+               stop_at_exclusion=True,deadline=None):
     start=process_time()
     tails=np.asarray(tail_sizes,dtype=int)
     assert len(tails)>0 and list(tails)==sorted(set(tails)) and min(tails)>=1 and max(tails)<=M
@@ -99,7 +101,7 @@ def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None,tail_sizes=r
             pos+=len(cols)
         assert pos==n
         return nums
-    samples=references(row,loc,strengths,divisions,tails) if targets is None else targets
+    samples=references(row,loc,strengths,divisions,tails,deadline) if targets is None else targets
     cuts=[]
     meta=[]
     bounds=[]
@@ -111,7 +113,7 @@ def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None,tail_sizes=r
     certificate=[]
     iterations=0
     for step in range(max_steps):
-        if process_time()-start>=175:
+        if process_time()-start>=175 or (deadline is not None and process_time()>=deadline):
             break
         y0,y1=[b+inc@x for b,x in zip(backgrounds,np.split(pair,2),strict=True)]
         worst=0.

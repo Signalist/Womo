@@ -125,3 +125,9 @@ reply_policy_comparison:
   final_80: first failed candidate consumed 20000 LPs in 129.98 CPU s; repaired selection used 462 LPs in 13.53 CPU s followed by 107 additional LPs in 3.12 CPU s; two nominal solves for verification
   recovery: a missing constant import interrupted the initial repaired selection after its first marginal LP; corrected before the complete run
   clean_replays: timings and comparable fields are documented separately in equilibrium/reuse/clean-audit.md
+reveal_pressure_objective:
+  condition: SPE10 layer 39 position 44, half strength, worst one and mean of worst two, same feasible scalar reply domain
+  discovery: primary 135 LPs of 2000 allowed in 2.838 CPU seconds; quantitative follow-up 304 of 3000 in 5.844 seconds; each cap 120 seconds
+  transfer: all 23 other successful reservoir locations and 4 mapped-site reads, 11149 of 20000 LPs, 171.16 single-core CPU seconds of 600 allowed
+  verification: exact conditional-comparator lower and upper witnesses for 28 reads on digital and both separately assembled unrounded flow records; no additional blockage scenarios
+  sources: equilibrium/reuse/reveal-protocol.md and equilibrium/reuse/reveal.csv

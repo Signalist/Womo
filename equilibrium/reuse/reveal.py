@@ -16,6 +16,7 @@ from simplex_cover import Simplex, Vertex
 BETA = F(1, 2)
 OUTPUT = HERE / 'reveal-39.json.gz'
 PRICE_OUTPUT = HERE / 'reveal-price-39.json.gz'
+PANEL_OUTPUT = HERE / 'reveal-panel.json.gz'
 
 
 def cover(row, loc, endpoints, tails, budget, tolerance, depth_limit):
@@ -50,10 +51,18 @@ def cover(row, loc, endpoints, tails, budget, tolerance, depth_limit):
 def fit(row, idx, tails, budget, *, price=False):
     loc = MENU[idx]
     divisions, steps = (64, 120) if price else (16, 60)
-    if budget['lp']+(divisions+1)*len(tails)+steps > budget['max_lp']:
+    reserved = (divisions+1)*len(tails)+steps
+    deadline = budget['start']+budget['cpu_cap']
+    if process_time() >= deadline:
+        return dict(tails=tails, status='unresolved', reason='CPU cap')
+    if budget['lp']+reserved > budget['max_lp']:
         return dict(tails=tails, status='unresolved', reason='LP cap')
-    model = synthesize(row, loc, (BETA,), divisions, steps, tail_sizes=tails,
-                       stop_at_exclusion=not price)
+    try:
+        model = synthesize(row, loc, (BETA,), divisions, steps, tail_sizes=tails,
+                           stop_at_exclusion=not price, deadline=deadline)
+    except TimeoutError:
+        budget['lp'] += (divisions+1)*len(tails)
+        return dict(tails=tails, status='unresolved', reason='CPU cap during comparator fits, reserved LPs charged')
     budget['lp'] += model['reference_lps'] + model['master_lps']
     tolerance = model['lower']+10**7 if price else LIMIT
     cells = cover(row, loc, model['endpoints'], tails, budget, tolerance, 8 if price else 5)
@@ -87,9 +96,36 @@ def run(path, price=False):
           'LPs', budget['lp'], 'CPU', round(elapsed, 3))
 
 
+def panel_study(path):
+    start = process_time()
+    results = []
+    charged = 0
+    for panel, source, index, idx, row in cases():
+        if panel == 'development' or (panel, index, idx) == ('reservoir', '39', 44):
+            continue
+        now = process_time()
+        budget = dict(start=now, cpu_cap=min(40, 600-(now-start)),
+                      lp=0, max_lp=min(2000, 20000-charged))
+        rules = [fit(row, idx, tails, budget, price=True) for tails in ([1], [2], [1, 2])]
+        elapsed = process_time()-now
+        charged += budget['lp']
+        results.append(dict(panel=panel, source=source, index=index, idx=idx,
+                            results=rules, lp=budget['lp'], cpu_seconds=elapsed))
+        write(path, results)
+        print(panel, index, idx, [r['status'] for r in rules],
+              'LPs', budget['lp'], 'CPU', round(elapsed, 2), flush=True)
+    assert len(results) == 27 and charged <= 20000
+    print('total LPs', charged, 'CPU', round(process_time()-start, 2))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path)
-    parser.add_argument('--price', action='store_true')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--price', action='store_true')
+    modes.add_argument('--panel', action='store_true')
     args = parser.parse_args()
-    run(args.out or (PRICE_OUTPUT if args.price else OUTPUT), args.price)
+    if args.panel:
+        panel_study(args.out or PANEL_OUTPUT)
+    else:
+        run(args.out or (PRICE_OUTPUT if args.price else OUTPUT), args.price)
