@@ -4,7 +4,6 @@ from decimal import Decimal
 from hashlib import sha256
 from pathlib import Path
 from subprocess import check_output
-from urllib.request import urlopen
 
 
 HERE = Path(__file__).resolve().parent
@@ -19,8 +18,7 @@ def matched_rows():
     path = HERE.parents[1]/'.cache'/'pressure-data'/'pneumatic-manifold-1681.pdf'
     if not path.is_file():
         path.parent.mkdir(parents=True, exist_ok=True)
-        with urlopen(SOURCE, timeout=60) as response:
-            data = response.read()
+        data = check_output(['curl', '-fsSL', '--max-time', '60', SOURCE])
         assert sha256(data).hexdigest() == DIGEST
         path.write_bytes(data)
     assert sha256(path.read_bytes()).hexdigest() == DIGEST
