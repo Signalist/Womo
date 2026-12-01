@@ -206,4 +206,5 @@ finite_precision_and_reanalysis:
   read_precision: 3255 LPs and 54.50 CPU seconds, preliminary 3255 LP replay separately
   read_compile: 1818 LPs and 31.19 CPU seconds; 101 LPs and 2.25 CPU seconds for repair
   pressure_reanalysis: 17465 nominal or member FE solves including repeated timing, 10.99 CPU seconds
+  scale_repricing: exact rational arithmetic and 12 nominal solves, 0.39 CPU seconds
   gpu: 0
