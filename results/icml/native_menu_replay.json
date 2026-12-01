@@ -1,0 +1,25 @@
+{
+  "raw_replays": [
+    {
+      "site": "44011-2024",
+      "windows": 496,
+      "maximum_mse_discrepancy": 2.222614453595284e-18,
+      "maximum_regret_discrepancy": 4.336808689942018e-19,
+      "maximum_bias": 2.7321894746634712e-17,
+      "maximum_variance_ratio": 1.000000000000002
+    },
+    {
+      "site": "41004-2024",
+      "windows": 723,
+      "maximum_mse_discrepancy": 8.239936510889834e-18,
+      "maximum_regret_discrepancy": 4.336808689942018e-19,
+      "maximum_bias": 2.233456475320139e-17,
+      "maximum_variance_ratio": 1.0000000000000022
+    }
+  ],
+  "controls": {
+    "scalar_coupling_constraint_rank": 2,
+    "two_contrast_coupling_constraint_rank": 4,
+    "minimum_regret_sharpness_ratio": 0.9999999998999999
+  }
+}

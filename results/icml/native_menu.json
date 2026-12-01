@@ -1,0 +1,48 @@
+{
+  "sites_scheduled": 24,
+  "sites_usable": 21,
+  "groups": 8,
+  "excluded_empty_sites": [
+    "44041-2024",
+    "45014-2024",
+    "45161-2024"
+  ],
+  "windows": 11216,
+  "audit_rmse": {
+    "ip": 0.027360794840181488,
+    "guard": 0.0263666903751589,
+    "unrestricted": 0.023569272586026844,
+    "conditional": 0.016094041518599115
+  },
+  "primary_ratio": 0.9636668279986271,
+  "primary_region_interval": [
+    0.9492387442636557,
+    0.9723610316452319
+  ],
+  "primary_confirmed": true,
+  "selection_regret": {
+    "ip": 0.002965452519454335,
+    "guard": 0.0028808653006689566,
+    "unrestricted": 0.0025859321045688826,
+    "conditional": 0.00219976918926049
+  },
+  "guard_minus_ip_regret_region_interval": [
+    -0.00015203701073705734,
+    -8.869044916110286e-06
+  ],
+  "selection_error": {
+    "ip": 0.34710714823733624,
+    "guard": 0.34123688058059687,
+    "unrestricted": 0.32353066961415605,
+    "conditional": 0.30003211167815946
+  },
+  "white_noise_coefficient": {
+    "ip": 0.003677291149088583,
+    "guard": 0.00424334003375132,
+    "unrestricted": 0.006148348534192286
+  },
+  "maximum_guard_worst_ratio": 1.0000000000000029,
+  "mean_unrestricted_worst_ratio": 1.9973737453353844,
+  "rigid_count": 11216,
+  "guard_improved_regions": 8
+}

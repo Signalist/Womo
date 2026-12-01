@@ -18,7 +18,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-We give exact limits for verifying two issued vector forecasts from fixed sensor readouts. Independent native sampling is minimax against sequential unbiased policies with noiseless reads. With Gaussian noise and signal-invariant marginals, every total-minimax decoder uses inverse-probability weights. Fixing marginals only at zero can allow a strict adaptive improvement. We characterize when calibrated risk improves at the minimax bound. The coupling problem is two-dimensional for three channels per group and has a sharp uncertainty threshold under colored noise. On three held-out physical sensor arrays this coupling reduces score-gap RMSE by 7.8\% at the same six-read budget. Fixed-law decoding lowers RMSE by 4.2\% on 24 new weather stations, and gives no detectable average gain on held-out hydraulic settings. For a configurable axis, the exact minimax variance equals the product of the first two singular values precisely when the third is at most half the second.
+We study how to verify several issued vector forecasts with a shared, limited set of sensor readings. For native channels, independent sampling and inverse-probability decoding attain the exact worst-case residual risk even against sequential unbiased rules. We characterize when coordinating the readings can improve average precision while preserving both this bound and minimum white-noise sensitivity: a third forecast can remove all coupling freedom even when two forecasts permit a strict gain. With six readings, coupling reduces two-forecast score-gap RMSE by 7.8\% on three held-out physical sensor arrays. For three forecasts on 21 held-out weather stations, changing only the decoder at the residual bound reduces joint score RMSE by 3.63\% and raises white-noise sensitivity by 15.4\%. We also give a sharp relation between joint scoring error and same-window selection regret, and characterize when a configurable axis attains its spectral lower bound.
 \end{abstract}
 \input{channel_theory.tex}
 \input{panel_evaluation.tex}
@@ -26,7 +26,7 @@ We give exact limits for verifying two issued vector forecasts from fixed sensor
 \section*{Impact Statement}
 The MRI phantom comparison uses a separately acquired scalar scan. Configurable projections are emulated on public experimental recordings and simulation outputs. The acceleration forecasts use sensor prefixes. The USC-HAD measurement rule can use the designated activity to index its pilot estimates. It makes no health or participant-level performance assessment.
 \section*{AI Disclosure Statement}
-OpenAI Codex contributed to hypotheses, proofs, literature search, experiment specification, software, figures and writing. Separate implementations within this project check the acceleration variance formulas and repeat the full-panel decisions with independent draws.
+OpenAI Codex contributed to hypotheses, proofs, literature search, experiment specification, software, figures and writing. Separate implementations check the variance formulas, reconstruct shared weather scores from raw archives, and repeat full-panel decisions with independent draws.
 \bibliography{refs}
 \bibliographystyle{icml2027}
 \clearpage

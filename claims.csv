@@ -142,3 +142,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 固定协同保有最低最坏残差方差时跨组矩不确定性的精确半径,VERIFIED,configs/icml/native_colored_noise.md,native-colored-radius,paper/icml2027/joint_decode_appendix.tex,results/icml/native_colored_check.json
 预定强度的六条新留出陀螺扰动回放保留7.7%中位评分RMSE收益,VERIFIED,configs/icml/native_colored_noise.md,native-colored-replay,results/icml/native_colored_runs.csv.gz,results/icml/native_colored.json
 事后令实测扰动MSE与基线信号MSE等量得到3.85%中位改善,EXPLORATORY,src/native_colored_balance.py,native-colored-balanced,results/icml/native_colored_runs.csv.gz,results/icml/native_colored_balance.json
+固定原生边际时多评分差可把同时守住两项风险下界的协同空间压到零,VERIFIED,configs/icml/native_menu.md,native-menu-coupling-rank,paper/icml2027/joint_decode_appendix.tex,results/icml/native_menu_replay.json
+六个共享读数下三模型留出评分RMSE降低3.63%且维持逐窗最坏残差方差下界,VERIFIED,configs/icml/native_menu_fit.json,native-menu-noaa,results/icml/native_menu_sites.csv,results/icml/native_menu.json
+无偏联合评分误差控制同窗口选模代价且统一常数可达,VERIFIED,configs/icml/native_menu.md,native-menu-sharp-regret,paper/icml2027/joint_decode_appendix.tex,results/icml/native_menu_replay.json

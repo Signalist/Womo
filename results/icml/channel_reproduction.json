@@ -514,5 +514,34 @@
     "clean_paper_sha256": "3efbda1933cc7287b9bde1e8305f92f7bee1ab04cee698082a39845c2b37dcb0",
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 39
+  },
+  "native_menu_release": {
+    "release_members": 347,
+    "hashes_matched_before_and_after": 346,
+    "archive_sha256": "080f63db79f708b4c7af07faa56d695f1d439c33b1a10489b6d9fd43f729efdd",
+    "raw_station_files_redownloaded": 24,
+    "rebuilt_product_shas": {
+      "native_menu.json": "deab03eea2c450e80704eca89331811421f8352054729c97ee38c8dbc22a2b9f",
+      "native_menu_sites.csv": "1bedc227cc1cc7221f129988b99f33b2f5ffafbb7cdea0361afa74e1f83e7429",
+      "native_menu_replay.json": "870695a3dd1f05de29b0e4880d3b077d701680b27ea17858ea8b432d667bc378"
+    },
+    "independent_reduced_ridge_refit": {
+      "archives_verified": 24,
+      "empty_training_archives": [
+        "46005-2019"
+      ],
+      "fit_windows": 9608,
+      "maximum_parameter_discrepancy": {
+        "feature_mean": 9.454242944073599e-17,
+        "feature_std": 0.0,
+        "intercept": 0.0,
+        "slope": 1.457167719820518e-15
+      }
+    },
+    "paper_sha256": "2d7838ea1db4c3a880d9ed50d0d7904ed5155b884402c96d31d706ef49e9d7a0",
+    "clean_paper_sha256": "875784aa6ab591eb721e70a7ee4db51a6cf06c1ec5b13f052bc8e4fe4bcae1aa",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 40,
+    "text_members_inspected_for_workspace_identifiers": 328
   }
 }

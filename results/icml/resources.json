@@ -421,5 +421,17 @@
     "extended_compressed_prefix_bytes": 402653184,
     "refetched_signal_archive_bytes": 204012393,
     "clean_source_and_replay_wall_seconds": 214.56
+  },
+  "native_menu_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 1,
+    "independent_forecast_refits": 1,
+    "verified_training_archives": 24,
+    "training_windows": 9608,
+    "weather_archive_files_redownloaded": 24,
+    "weather_archive_total_bytes": 14199728,
+    "test_windows": 11216,
+    "independently_reparsed_windows": 1219,
+    "clean_source_and_replay_wall_seconds": 35
   }
 }
