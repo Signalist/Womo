@@ -1,5 +1,41 @@
 # 同一份区域观测何时能支持全部风险目标
 
+## 哪些读数必须用非线性规则处理
+
+把一处补读的所有可能回复记为 `s`。全局仿射规则只存两个可行端点分配，收到回复后按比例在两者之间插值。分配可以随回复变化，但同一回复必须支持全部未来的堵塞强度和尾部目标。两处端点分配都是自由变量。因此，有效的下界排除了这整个规则类。
+
+两个堵塞位置已经能分开这两类规则。第一块的可观测质量为 1/2，第二块的可分配质量为 1/4，剩下的 1/4 在堵塞外。第二块分给第一位置的质量应取 `clip(3/8−s, 0, 1/4)`。它使最大压降与双位置平均压降在所有强度上同时最优。回复为 1/8 和 3/8 时，最优分配从 1/4 变到 0，而任一可行仿射规则在这段最多改变 1/8。至少一次有 1/16 的额外命中质量。半强度下，最大压降下界的超额至少为名义压降的 16/325。[证明及出处](../submission/reply-policies.tex) · [图](affine-reply.pdf)
+
+在 15 个储层难例中，既有独立证书判清了每层全部 62 个位置。14 层有成功位置，共 24 个位置。对这 24 个再优化两个自由端点，在十层中排除了每一个原本成功的位置上的全部仿射规则。其余位置之前已被无规则限制的反例排除。Herten 和 Descalvado 各只有一个触发补读的窗口，固定与自适应读点同样成功；这四个“窗口—位置”组合在半强度下却都需要非线性分配。两地较小的仿射损失下界分别为 0.07108% 和 0.08366%，均超过预定的 0.06522%。这里测量的是相容系统压降界在同一份分配上的超额，实际设备的达标时间另行计量。[逐窗口判定](affine-decisions.csv) · [所有端点及原始精度](affine-panel.csv) · [方案冻结顺序](affine-reply-protocol.md)
+
+最终分类覆盖主试 15 个难例的全部 930 个位置。906 个位置对任意回复规则都存在反例，24 个保证位置中 18 个必须非线性、6 个全局仿射已经够用。按层汇总，10 层必须非线性、4 层可用仿射、第 38 层没有能保证的单读。第 80 层第一个拟合规则被零回复的第四尾长反例排除。对两份旧端点策略作凸组合，选择权重 11/16 后，通过 3,531 个单纯形与尾长的逐项检查，两套未舍入流场的最坏上界均不超过名义压降的 0.064941%。[最终规则的核验](affine-frontier.csv) · [全部位置分类](affine-decisions.csv)
+
+研究先在第 39 层找到了只含两个回复的排除证书。沿用原切线与比较分配，在 1/4、1/2 和极限强度分别给出 0.08350%、0.17228% 和 0.36711% 的下界。冻结仅用零、四分之三区域回复和两个指定尾长的便宜检验后，另外 23 个已保证的储层位置中有六个被排除，分属六层。测试在四个含水层位置均无判别力。随后把同一个线性端点证书的候选增加到五种回复和所有尾长，才在两个场地取得上述排除。该扩展属于对已知位置的回顾性验证。两套 Darcy 名义场上用未舍入记录重算结论一致。[两回复证书及跨层结果](affine-reply.csv) · [独立装配检查](affine-unrounded.csv)
+
+**正证书与直接前序。** 对同一回复格上的 930 个储层位置，共用点值反例程序排除 906 个。每个位置最多 17 个回复点，带公开 Lipschitz 常数的覆盖证明 0 个成功，保留压降切线的线段覆盖证明 6 个成功。其余在这个预算下未决。对 24 个已知正例，即使点值遗憾为零，给定模数仍至少需要 42 至 264 个回复圆锥。一套更强的通用对照来自 Bemporad–Filippi 命题 3.5。参数改为强度与“强度乘回复”后，标称最优下界随参数变化的全过程可以用经典单纯形凸误差程序认证。给它第 39 层的 11 份分配、隐藏原切线与强度分块，仍能证明全部 106 个三角形 × 33 个尾长。因而单纯形认证和严格裕量下有限覆盖均按前序归属。本文的差异在一次读数、所有未来目标共用一份分配的要求，以及针对整个仿射规则类的可核验证据。[经典命题](https://doi.org/10.1007/s10589-006-6447-z) · [匹配预算](grid-protocol.md) · [储层逐例成本](grid-reservoir.csv) · [强前序验证](simplex-protocol.md)
+
+在仓库根目录运行以下命令可重放测试。耗时字段随机器负载变化。原始显式端点、反例和证书均随仓库提供。面板数字依次记录实际求解开销，覆盖验证入口可以脱离优化程序检查已有结论。
+
+```bash
+source equilibrium/env.sh
+mkdir -p .tmp
+python equilibrium/reuse/grid_study.py reservoir --out .tmp/reservoir-grid.json.gz
+python equilibrium/reuse/grid_verify.py reservoir --verify
+python equilibrium/reuse/grid_verify.py simplex
+python equilibrium/reuse/simplex_cover.py --out .tmp/layer39-simplex.json.gz
+python equilibrium/reuse/simplex_cover.py --repair --out .tmp/layer39-refinement.json.gz
+python equilibrium/reuse/affine_reply.py
+python equilibrium/reuse/affine_transfer.py
+python equilibrium/reuse/affine_recheck.py --unrounded
+python equilibrium/reuse/affine_reply.py --panel
+python equilibrium/reuse/affine_panel_check.py extend
+python equilibrium/reuse/affine_panel_check.py verify --raw
+python equilibrium/reuse/affine_positive.py
+python equilibrium/reuse/affine_frontier.py --repair
+python equilibrium/reuse/frontier_verify.py
+python equilibrium/reuse/affine_decisions.py
+```
+
 ## 一次局部能量读数能提前保证什么
 
 给定流量，服务端保存名义流场，使用者先拿到区域耗散总量。使用者只能再取一个局部和，之后才会知道堵塞强度以及要平均最坏的几个位置。下面的“达标”表示选一次与记录相容的能量分配，其风险下界相对逐个目标最优下界的超额对所有强度都在名义压降的 0.06522% 以内。回复回来后可以选分配，同一回复下不能随目标换分配。

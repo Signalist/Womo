@@ -1,6 +1,6 @@
 # 物理逆向设计与优化
 
-在固定流量下，服务端只公开各区域的名义耗散，总量不够时还可以读一次局部能量。当前论文证明怎样在读数返回前判断它能否同时保证全部堵塞强度和尾部风险。储层 15 个困难窗口里原选点保证 14 个，最佳固定位置保证 7 个；另 1 个窗口对所有 62 个读点都有失败回复。德国和巴西的 100 个露头窗口中只有 2 个需要多读，两种方法均通过。工程闭环的加速结论仍为局部 NO_GO。[当前论文](equilibrium/submission/manuscript.pdf) · [理论与实验证据](equilibrium/reuse/REPORT.md) · [逐位置比较图](equilibrium/reuse/read-guarantees.pdf)
+在固定流量下，服务端只公开各区域的名义耗散。使用者能再读一个局部和，之后才知道堵塞强度与尾部风险目标。主试 15 个储层难例中，10 层必须非线性地使用回复，4 层可以采用同一对端点的仿射分配，另 1 层无论读哪里都不能保证容差。两个实地测绘含水层各只有一窗触发补读，固定和自适应位置都成功，四个被测位置都需要非线性处理。工程闭环的加速证据仍为局部 NO_GO。[当前论文](equilibrium/submission/manuscript.pdf) · [逐层分类](equilibrium/reuse/affine-decisions.csv) · [理论与复现](equilibrium/reuse/REPORT.md)
 
 - [九块砂岩上的共同风险下界、折衷损失和最强基线](equilibrium/reuse/REPORT.md) · [下一步计划](STATUS.md)
 - [重叠缺陷何时可以共用一次分配、固定流量的完整设计与连续压降核验](equilibrium/throughflow/REPORT.md)

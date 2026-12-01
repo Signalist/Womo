@@ -114,3 +114,14 @@ solver_side_interface:
   first_full: 100 windows, 45869 flow solves, 3400 certificate LPs, 49.553 wall seconds
   independent_full: 100 windows, 45869 flow solves, 3400 certificate LPs, 49.433 wall seconds
   accounting: each full run has 3 randomized cold panels of 10 arms and 3 warm acquisitions per window per warm arm, including charges for nominal field preparation and offline accuracy audit
+
+reply_policy_comparison:
+  scope: single-thread CPU, frozen 18 development and 15 reservoir difficult records
+  matched_grid: 17 knots, 128 strength intervals; 5051 LPs in 88.07 CPU s for first development pilot; full development 28820 LPs in 295.52 CPU s, reservoir 17036 LPs in 137.40 CPU s; shared prefix accounting per arm in the CSVs
+  classical_39: 4992 LPs, 32.18 CPU s; unresolved six slabs refined with 396 LPs, 2.98 CPU s; separate verifier 5.25 CPU s
+  class_discovery: 891 reference and 1 master LP on layer 39 in 16.22 CPU s; 64 two-reply tests, 128 LPs in 3.63 CPU s; native reprice used 68 nominal solves in 4.76 CPU s
+  class_panel: 28 locations, 4930 LPs in 96.58 CPU s; eight additional strong endpoint cases, 1519 LPs in 33.73 CPU s; verified on 32 nominal solves in 15.44 CPU s
+  final_two: affirmative fit took 52 and 106 master LPs plus four nominal solves in 23.37 CPU s
+  final_80: first failed candidate consumed 20000 LPs in 129.98 CPU s; repaired selection used 462 LPs in 13.53 CPU s followed by 107 additional LPs in 3.12 CPU s; two nominal solves for verification
+  recovery: a missing constant import interrupted the initial repaired selection after its first marginal LP; corrected before the complete run
+  clean_replays: timings and comparable fields are documented separately in equilibrium/reuse/clean-audit.md
