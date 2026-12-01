@@ -52,19 +52,27 @@ def get_source(cohort, download=False):
 
 def archive_subjects(path):
     with ZipFile(path) as archive:
-        return {Path(item.filename).stem: item for item in archive.infolist() if item.filename.endswith(".csv")}
+        return {Path(item.filename).stem: item for item in archive.infolist()
+                if item.filename.endswith(".csv")
+                and (Path(item.filename).stem.isdigit() or Path(item.filename).stem[1:].isdigit())}
 
 
 def read_subject(archive, item):
     with archive.open(item) as raw:
         frame = pd.read_csv(raw, usecols=["timestamp", *CHANNELS], float_precision="round_trip")
+    timestamps = pd.to_datetime(frame["timestamp"], format="mixed").to_numpy(dtype="datetime64[ns]")
+    timestamps = timestamps.astype(np.int64)
+    if 8_000_000 <= np.median(np.diff(timestamps)) <= 12_000_000:
+        frame = frame.iloc[::2]
+        timestamps = timestamps[::2]
     n = len(frame) // WIDTH
     prefix = n * WIDTH
-    clock = pd.to_datetime(frame["timestamp"].iloc[:prefix], format="mixed").to_numpy(dtype="datetime64[ns]")
-    clock = clock.astype(np.int64).reshape(n, WIDTH)
+    clock = timestamps[:prefix].reshape(n, WIDTH)
     steps = np.diff(clock, axis=1)
     series = frame[CHANNELS].to_numpy(dtype=float)[:prefix].reshape(n, WIDTH, SHAPE[1])
     kept = np.isfinite(series).all(axis=(1, 2)) & ((steps >= 18_000_000) & (steps <= 22_000_000)).all(axis=1)
+    if not kept.any():
+        raise ValueError(f"No complete 50-Hz windows in {item.filename}")
     return make_examples(series[kept], n)
 
 
@@ -318,6 +326,8 @@ def source_readout(cohort, lock):
     path, digest = get_source(cohort, download=True)
     names = archive_subjects(path)
     subjects = HARTH_TEST if cohort == "harth" else tuple(sorted(names))
+    if cohort == "har70" and len(subjects) != 18:
+        raise ValueError("HAR70+ archive has a different count of participant records")
     outputs = []
     with ZipFile(path) as archive:
         for name in subjects:
