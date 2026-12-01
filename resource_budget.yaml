@@ -249,3 +249,9 @@ bounded_branch_and_gravimetric_replay:
   comparison: closed-form branch resistance, no fitted prediction or pressure solves
   theory_check: exact rational overlaps and split-simplex integration
   gpu: 0
+
+branch_interval_and_read_regret:
+  bounded_error: 10 rational witnesses and 218 independent LP comparisons
+  pressure_regret: five parameter settings, three branch reads, four policy classes
+  execution: serial local checks, no PDE solves and no training
+  gpu: 0
