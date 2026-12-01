@@ -163,3 +163,10 @@ regional_response_20261201:
   ct_primary: 6277 LPs, 86.22 CPU seconds, 96 nominal calls on 48 sections of three volumes
   ct_secondary_and_last: 5613 LPs, 64.93 CPU seconds, 60 repeated nominal calls
   independent_witness_checks: 2 nominal calls on discovery, 96 for CT and 2 for paired aquifer; separate from fitting and clean replay
+regional_certificate_transfer_20261201:
+  prospectively_selected: six mapped Herten faces, 28 previously omitted tiles per face, two reads per tile
+  zero_fit_repricing_and_first_reference: 336 nominal solves, 2557 LPs for the 24-case reference panel, 74.12 CPU seconds
+  calibrated_prices_and_second_reference: 336 repeated nominal solves, 840 comparator LPs plus 2321 reference LPs, 73.10 CPU seconds
+  calibration_cap: 6000 LPs and 240 single-thread CPU seconds
+  witness_packaging: additional 840 comparator LPs, 168 nominal verification calls, 21.38 CPU seconds to save feasible allocations and pressure duals
+  independent_repricing: 336 nominal solves, 840 stored comparator witnesses, zero LPs

@@ -31,16 +31,16 @@ def realized(model,allocation):
     for cols,m,q in zip(sub['columns'],mass,sub['mass'],strict=True):
         amounts=list(map(F,allocation[pos:pos+len(cols)]))
         pos+=len(cols)
-        assert min(amounts)>=0 and sum(amounts)==q*ALLOCATION and (q or not m)
+        assert min(amounts)>=0 and sum(amounts)==q*ALLOCATION
         for c,a in zip(cols,amounts,strict=True):
-            contribution=m*a/(q*ALLOCATION) if q else F(0)
+            contribution=m*a/(q*ALLOCATION) if q else m*int(c==cols[0])
             y[c]+=contribution
             y[c+1]+=contribution
     assert pos==len(allocation) and min(y)>=0 and max(y)<=1
     return y
 
 
-def lower(row,loc,cuts,raw,g,kind):
+def lower(row,loc,cuts,raw,g,kind,*,signed=False):
     """Reconstruct a minimizing response; restrict one region or a set of them."""
     if not cuts:
         return 0
@@ -94,10 +94,10 @@ def lower(row,loc,cuts,raw,g,kind):
     for s,w,target,terms in planes:
         tangent=sum(a/(2-a)+dy*(hits[s][i]-a) for i,a,dy in terms)/len(terms)
         total+=w*(tangent-target)
-    return max(0,floor(total*UNIT))
+    return total if signed else max(0,floor(total*UNIT))
 
 
-def upper(row,loc,rule,raw,tails):
+def upper(row,loc,rule,raw,tails,*,verify_saved=True):
     knots=list(map(F,rule['knots']))
     assert knots[0]==0 and knots[-1]==row['mass'][loc[0]] and knots==sorted(set(knots))
     hits=[realized(state_at(row,loc,s,raw),x) for s,x in zip(knots,rule['endpoints'],strict=True)]
@@ -127,7 +127,7 @@ def upper(row,loc,rule,raw,tails):
                           for w,u,v in zip(p['w'],anchors,optimal,strict=True))
                 cost=sum(v/(2-v) for v in sorted(y,reverse=True)[:k])/k
                 cap=ceil(UNIT*(cost-plane))
-                if raw is None:
+                if raw is None and verify_saved:
                     assert cap<=p['cap']
                 bound=max(bound,cap)
     assert prev==knots[-1]
