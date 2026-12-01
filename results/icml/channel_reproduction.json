@@ -407,5 +407,21 @@
     "clean_paper_sha256": "40b9831905caef16cc0578c01c6e424a157648503332ff6424ab3cd6b6e7911c",
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 34
+  },
+  "twin_native_noise_release": {
+    "release_members": 318,
+    "hashes_matched_before_and_after": 317,
+    "archive_sha256": "e5f3bb518a674148e2ae1361aa77ae833e2695a92772a1e9b280bbab508b3e8a",
+    "raw_twin_arrays_sha256": "e8801de3a98d3db2b48fccf0be4d681879a1441f5732ac6fbee1c48a05b49167",
+    "raw_twin_refit_sha256": "b3864571f6d4e9a4bda58ec008773960ae89d4dab87048013d43d20cc0dbef3c",
+    "rebuilt_product_shas": {
+      "twin_native_noise.json": "b98e4ac88311d9a29c313f9ca735fcda7c6838097aa948eea2482dc878d23eba",
+      "twin_native_noise_replay.json": "1c00ed72fbd9d81300767f7296eddf3d450632352e5ed2453c3c391acccccbab",
+      "twin_native_noise_runs.csv": "0df85f213207a4bbee3bfaff17fcb40e59677cf016f8bf6961e53822f1924de0"
+    },
+    "paper_sha256": "6598d3bf5c213e32d7f43c54319bc263ccab3635237cbc18733014b42280e77c",
+    "clean_paper_sha256": "60bd29f7c216a30831d5a79363f5cb9bdfcbfa42ed2214712c49c78a439603aa",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 35
   }
 }

@@ -1,0 +1,18 @@
+[
+  {
+    "run": "B3_GCO_F010_R1.txt",
+    "windows": 30,
+    "max_run_mse_difference": 3.705769144237564e-21,
+    "max_score_bias": 6.505213034913027e-19,
+    "max_variance_ratio": 1.0000000000000024,
+    "max_white_noise_difference": 1.6263032587282567e-19
+  },
+  {
+    "run": "B5_GCO_F010_R1.txt",
+    "windows": 30,
+    "max_run_mse_difference": 6.352747104407253e-22,
+    "max_score_bias": 1.734723475976807e-18,
+    "max_variance_ratio": 1.000000000000001,
+    "max_white_noise_difference": 4.0657581468206416e-20
+  }
+]

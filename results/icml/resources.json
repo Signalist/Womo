@@ -380,5 +380,17 @@
     "reparsed_pressure_windows": 5990,
     "noise_neutral_oracle_cases": 32,
     "exploratory_noise_neutral_windows": 19170
+  },
+  "twin_native_noise_confirmation": {
+    "gpu_hours": 0,
+    "array_archive_bytes": 204012393,
+    "fit_windows": 4524,
+    "pilot_windows": 4681,
+    "held_out_physical_boards": 3,
+    "held_out_runs": 320,
+    "held_out_conditions": 40,
+    "held_out_windows": 8895,
+    "independent_raw_replay_windows": 60,
+    "clean_source_and_replay_wall_seconds": 59.98
   }
 }

@@ -1,0 +1,31 @@
+{
+  "archive_sha256": "e8801de3a98d3db2b48fccf0be4d681879a1441f5732ac6fbee1c48a05b49167",
+  "heldout_runs_scheduled": 320,
+  "heldout_runs": 320,
+  "complete_condition_census": true,
+  "excluded_empty_runs": [],
+  "heldout_windows": 8895,
+  "condition_count": 40,
+  "heldout_boards": [
+    3,
+    4,
+    5
+  ],
+  "audit_rmse_baseline": 0.01556662340526973,
+  "audit_rmse_coupled": 0.014354647008038403,
+  "primary_ratio": 0.9221426274871506,
+  "primary_interval": [
+    0.90526881484518,
+    0.9404882463426502
+  ],
+  "board_ratios": {
+    "3": 0.9201228077905776,
+    "4": 0.9024316136952918,
+    "5": 0.9531816800867695
+  },
+  "conditions_improved": 27,
+  "maximum_worst_ratio": 1.0000000000000018,
+  "maximum_white_noise_difference": 8.239936510889834e-17,
+  "median_seconds_per_row": 0.01,
+  "primary_confirmed": true
+}
