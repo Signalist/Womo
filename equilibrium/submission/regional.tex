@@ -146,3 +146,13 @@ We fit supporting lines and feasible costs at 33 uniformly spaced replies for ea
 
 
 With uncertain nominal pressure, replace the oscillation by $\max_I O_k-\alpha\min_I O_k$ with $\alpha=(1-\eta)/(1+\eta)$. The best common lower bound is the minimum scaled optimum in the bin. The quantity is hereditary under interval restriction, so the same packing and covering proofs apply. For all twelve cases, the interval count is between 46 and 57 at $\eta=0.01\%$. We verify a packed 57-interval table including rounding. At $\eta=0.02\%$ disjoint failure intervals require at least 77 codes. At $\eta=0.0325\%$ the strongest of the exact-reply lower witnesses gives shortfall at least $0.068229\%$, already above tolerance. The construction and exclusions concern the stated common scale model.
+
+
+\paragraph{Choosing a uniform count from regional data.}
+Let $q$ denote the queried region's share and let $H$ bound the largest compatible hit, computed by allowing each region to concentrate its share on a column hit by the blockage. With $\phi(h)=(1-h/2)^{-1}$, hold the residual proportions fixed while changing $t$. Every hit changes by at most $q|\Delta t|$. Each $O_k$ is therefore $q\phi'(H)$-Lipschitz, and $O_k\le\phi(H)$. At retention $\alpha=C_-/C_+$ a uniform partition of size $n$ is sufficient if
+\[
+ \frac{q\phi'(H)}{n}+(1-\alpha)\phi(H)\le\epsilon .
+\]
+When the denominator is positive, use the smallest integer satisfying the inequality for each of the three release records and take the maximum. This certifies the information in the bins. A pressure report still needs a valid bound on the minimum conditional optimum in its bin.
+
+For a more detailed bound, enclose each hit on a candidate interval from the range of each region's footprint contributions and the two endpoint read fractions. If a scenario's maximum hit is below the $k$th-largest minimum hit, it cannot participate in the top-$k$ mean. When the read increases, a positive derivative is possible only if the queried column is hit and some alternative column is unhit. A negative derivative is possible only in the opposite configuration. Use the $k$ largest possible directional slopes for each direction, allowing zero slopes, and multiply the larger mean by the interval width. Convex optimization can only decrease the required change when we transport a feasible optimum from either reply. Add the scale charge at the maximum compatible pressure. This gives the rank-aware interval certificate. Its greedy certified cover used fewer bins than the simple per-record uniform bound on 8 of 72 cases at exact scale and 5 of 72 with uncertain scale, but the uniform bound had the same median and avoided the cut metadata.

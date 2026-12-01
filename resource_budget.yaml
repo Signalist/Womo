@@ -212,3 +212,8 @@ nonuniform_pressure_codes:
   envelope_fit: 6780 LPs, 110.51 CPU seconds, 12 nominal assemblies, no changed-material solve
   grid: 33 fitted knots, 257 candidate cut points, 12 numerical cases
   perugia_schema: 1621606 bytes acquired by public repository API, 11 measured channels
+regional_code_transfer:
+  cases: 36 windows from five material sources, 72 read records
+  condition_fits: 7295 LPs, 158.01 CPU seconds, 72 nominal solves
+  transfer_failures_direct_audit: 216 LPs, 5.95 CPU seconds
+  analytic_public_bound: 72 nominal solves, no pressure LPs
