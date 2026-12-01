@@ -1,8 +1,8 @@
 {
-  "review_archive_members": 155,
+  "review_archive_members": 164,
   "sha256_for_every_offline_member_matched": true,
   "deleted_and_rebuilt_products": 8,
-  "review_archive_sha256": "e30f3d329e1d2aaa145500a18aba60e35beb5844d96832a1457c5c036c87955f",
+  "review_archive_sha256": "db5f3835ecb02cc1ea6ef763a5022d4167039243bbb0330a4c5d0fa772d455a9",
   "wearable_fresh_source_scores": {
     "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
     "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
@@ -92,5 +92,12 @@
     "mri_calibration.json": "661f4c9ade47c7d318814fb4da29a74fb540a6ce0d5e7bc6562118f4592debdd",
     "mri_summary.csv": "3263ed85f5d0d29d2a1ab4fa88b1cdc0a1cb4d186e2775476ca8f229e2846283",
     "mri_verification.json": "4ff705dc02c7e9f67bd6ca2c378da69af4e78050726e0846ca4ca703ccbcfa21"
+  },
+  "bias_tables_from_fresh_source": {
+    "bias_summary.csv": "e9f89ef8051a43b5e1b1cd9cdce607ac236ab5f7f047774833199d7a15f34764",
+    "bias_rank_two_validation.csv": "c05ceaeef4c46a63ef7bd5996d07bb4e9811c50e92d2ca959827a6dc17f53c2a",
+    "bias_windows.csv.gz": "ce720cdfec7b2b441e7ce23d98be405a5d0a411528683eb98b91377c3026b4e0",
+    "bias_replay.json": "fd46d9a6425b5284c41c6a27e7921c696106e9394113c0f46b782e3d7b5f5d04",
+    "bias_subjects.csv": "fae00de593705cee8e3a078ede62cf6857bd7df2e70692d2e6831ab146a3e253"
   }
 }

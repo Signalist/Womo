@@ -38,3 +38,29 @@ Write $J=U^\top R V$, $g=(J_{11}-J_{22},J_{12}+J_{21})^\top$. A given residual i
 \caption{Left: possible directions for singular values $(2,1)$ and the probability of each setting. A single direction supplies every scalar in a window. Right: each dot compares three-direction and oblique verification RMSE for one participant; the diamond pools mean squared errors before taking the square root. A ratio above one favors the two-direction oblique design.}
 \label{fig:geometry}
 \end{figure*}
+
+\section{Optimal biased readout at rank two}\label{app:bias}
+Write $s=(p,q)^\top$, $w=(q,p)^\top$, $N=\|s\|$, and $d=2pq/(p+q+N)$. In the singular frame a rank-one realization is $A=U^\top X V$. Put $z=(A_{11},A_{22})^\top$, $e=z-s$, $B=\mathbb E ee^\top$. Worst squared error uses the uncentered moment of $A-\mathrm{diag}(s)$. If its largest eigenvalue is $t$, then $B\preceq tI$ and the off-diagonal second moment $\mathbb E A_{12}A_{21}$ is at most $t/2$ (subtract $tI/2$ from its two-coordinate compression).
+
+\paragraph{Lower bound.}
+The zero minor of $A$ and Cauchy--Schwarz give
+\[
+t/2\ \ge\ \mathbb E z_1 z_2
+\ \ge\ pq+B_{12}-\sqrt{w^\top B w}.
+\]
+Suppose $t\le d^2$ and put $H=d^2I-B\succeq0$. Let $K$ be the two-by-two matrix with unit off-diagonals and zero diagonal. The tangent bound on the square root yields
+\[
+ B_{12}-\sqrt{w^\top B w}\ \ge\ -dN
+ +\tfrac12\left\langle ww^\top/(dN)-K,H\right\rangle.
+\]
+The certificate matrix is positive definite: its diagonal is positive and its determinant is $2pq/(dN)-1>0$. Hence $t/2\ge pq-dN=d^2/2$. Equality requires $B=d^2I$ and $w^\top e=-dN$ almost surely, so $\mathbb E e=-dw/N$. In particular equality excludes scalar shrinkage of any unbiased rule at unequal singular values. At equality the saturated diagonal block has zero cross moments with the other coordinates, and the off-diagonal pair attains $\mathbb E A_{12}A_{21}=d^2/2$. Its block therefore has eigenvalues $d^2,0$ in the symmetric and skew directions. The resulting error second moment has rank three. For a menu of two axes, conditioning out decoder randomness cannot increase risk and leaves at most two atoms. Their error moment has rank at most two, proving the support claim.
+
+\paragraph{Attainment.}
+Let $m=s-dw/N$, $h=(p,-q)^\top/N$, and choose masses $z=m+\xi h$ with $\mathbb E\xi=0$ and $\mathbb E\xi^2=d^2$. Both entries of $m$ are positive. Take the upper support point $u=Nm_2/q$, where $z_2=0$, and the lower point $-d^2/u$, choosing the unique probabilities for zero mean. The second diagonal error moment equals $d^2I$ by orthogonality of $w$ and $h$. Moreover $\mathbb E z_1 z_2=pq-dN=d^2/2$, so at the lower support point $z_1=d^2/(2m_2)>0$; the other entries are nonnegative by construction. Take the rank-one atom $vv^\top$ with independently signed $v_i=\pm\sqrt{z_i}$. Its off-diagonal symmetric error eigenvalue is $2\mathbb E z_1z_2=d^2$. Its three nonzero error modes are precisely the symmetric matrices in the two-dimensional singular frame. Applying the unit-axis normalization in Theorem~1 implements it as one physical direction per window, with one undirected setting at the upper support point and two at the lower one.
+
+A higher-rank lower bound follows by restricting any rule to the leading two singular vectors. To attain it when $2m_1s_3\le d^2$, retain $z_i=s_i$ for $i\ge3$ and draw independent signs. The added diagonal errors vanish; sign symmetry separates the new off-diagonal modes, each at most $2m_1s_3$. Indeed $m_1\ge d$ since $q/N\le1/\sqrt2$ and $d\le (2-\sqrt2)p$, so this condition also implies $s_3\le m_1$. This is a sufficient higher-rank class. The $d^2$ formula assumes no added readout noise. An optimal randomized biased design at arbitrary noise level need not have these masses.
+
+\paragraph{Numerical and empirical checks.}
+To permit bias in the orthant moment program of Appendix~\ref{app:highrank}, leave its mean $m$ free and replace $B-ss^\top$ there by $B-ms^\top-sm^\top+ss^\top$. An optional bound $\|m-s\|_2\le b$ limits worst absolute bias on a unit Frobenius ball in the sign-symmetrized design. On 25 prespecified normalized rank-two spectra the unconstrained program and analytic result differed by at most $6\times10^{-11}$. One run returned the solver status optimal-inaccurate; its difference from the formula is recorded alongside the others. All atoms were also enumerated to check the error projector and 100 higher-rank extensions.
+
+The MHEALTH experiment uses all complete disjoint 64-sample chest accelerometer windows, with leads four and sixteen samples beyond the last prefix reading. The locked HAPT regression and midpoint anchor are shared. Pooling with equal participant weight gives 18,996 windows. The biased, unbiased and deterministic leading-direction score RMSEs are $0.0465,0.0897,0.0258$ in squared gravitational units. Their signed mean estimation errors are $0.00122,0,0.00206$, and estimated winner regrets are $0.00121,0.00295,0.00045$. Balanced signs gave RMSE $0.0941$. A pilot choosing the smallest predicted MSE among the five predeclared rules using only HAPT residual moments gave $0.0259$. These are within-window score decisions under emulated projections, with no reorientation fitted on MHEALTH. The transferred forecasts may themselves change quality across studies.

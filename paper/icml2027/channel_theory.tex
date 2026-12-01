@@ -83,3 +83,18 @@ t(\theta)(\cos\theta-\sqrt m\sin\theta)^2,\label{eq:spike}\\
 The left endpoint minimizes noise, the right minimizes residual amplification. For singular values $(1,.2,.2)$ the residual coefficient falls from $.2400$ to $.2343$ while noise sensitivity increases from $1.9600$ to $1.9801$. The loss in simultaneous optimality has an exact magnitude even though its size in this example is small.
 
 To attain~\eqref{eq:spike}, let $h=(\cos\theta,-\sin\theta/\sqrt m,\ldots,-\sin\theta/\sqrt m)$ and take two nonnegative mass vectors on the line $s+zh$ with $\mathbb Ez=0$, $\mathbb Ez^2=t(\theta)$. Use the same signed square roots and decoder as in Theorem~1. Appendix~\ref{app:highrank} proves optimality against all unbiased linear rules, gives a further class attaining~\eqref{eq:spectralroot}, and independently reduces the unrestricted rank-three problem to a small convex moment program.
+
+\section{The price of an unbiased score}\label{sec:bias}
+When scores will be averaged over repeated measurements, unbiasedness prevents a persistent error for a fixed target. A verifier interested in the error of one comparison may accept bias. How much can this change the best possible guarantee?
+
+\paragraph{Theorem 3 (randomized linear readout with unrestricted bias).}
+Let the forecast difference have rank two with singular values $p\ge q>0$. With no additional readout noise and unit residual radius, the optimal worst squared error is
+\[
+ d^2,\qquad d=p+q-\sqrt{p^2+q^2}.
+\]
+This holds for arbitrary randomized fixed-axis linear readouts. Three possible settings suffice and two cannot attain the optimum. Requiring unbiasedness increases the optimum to $pq$. As $q/p\to0$, the price ratio $pq/d^2$ grows like $p/q$. For $p=q$, the ratio is $1/(2-\sqrt 2)^2$. The best deterministic readout has coefficient $q^2$ (Section~\ref{sec:hardware}).
+
+The optimal rule intentionally shifts its mean in direction $(q,p)$ in the singular frame. When $p\ne q$, a uniform rescaling of an unbiased comparison cannot attain this optimum. For $J=U^\top R V$, the exhibited rule has pointwise MSE $d^2\|\operatorname{sym} J\|_F^2$. The unbiased three-setting rule has MSE $pq\|\operatorname{sym}_0 J\|_F^2$, where the subscript removes the trace. Allowing bias reduces error on traceless residuals but introduces error on the trace mode. Appendix~\ref{app:bias} constructs the physical axes, proves optimality, and gives its extension to small higher singular values.
+
+\paragraph{Transfer to new measurements.}
+Before scoring the UCI MHEALTH chest accelerations \citep{mhealthdata}, we froze the two rules and reused the HAPT forecast weights. All ten participants were held out from development. With two scalar projections per forecast pair, the biased/unbiased score RMSE ratio was $0.518$ [0.501, 0.534] under paired resampling by participant. Wrong-winner probabilities were 4.69\% and 7.39\%, respectively. The simpler deterministic first singular direction did better on these realized residuals, with a ratio of $0.288$ [0.255, 0.317] to unbiased minimax. Scaling the unbiased design alone gave $0.857$ and preserved every sampled winner. This experiment concerns scoring two already issued forecasts on recorded vectors; the projected readings are emulated. The exact worst-case ordering and the observed average ordering answer different questions.

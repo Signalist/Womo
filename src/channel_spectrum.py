@@ -164,3 +164,26 @@ def rank_three_masses(s):
     roots = normal @ factor / (normal @ s)
     keep = roots > 0
     return roots[keep]**2, (factor[:, keep] / roots[keep]).T
+
+
+def rank_two_biased(s):
+    """Optimal noiseless squared-error coefficient and nonnegative signed-atom law."""
+    s = np.asarray(s, dtype=float)
+    if s.shape != (2,) or np.any(~np.isfinite(s)) or not 0 <= s[1] <= s[0]:
+        raise ValueError("Expected two descending nonnegative singular values")
+    p, q = s
+    if q == 0:
+        return 0., (np.ones(1), s[None].copy())
+    # Work in units of p to avoid cancellation in the smaller mean.
+    ratio = q / p
+    norm = np.hypot(1., ratio)
+    den = 1 + ratio + norm
+    rate = 2 / den
+    first = 1 - rate * ratio**2 / norm
+    # The smaller mean divided by p is ratio**2 * small. Cancel the common
+    # powers analytically when forming the second atom and its probability.
+    small = (1 + ratio * (norm + 2) / ((norm + 1) * norm)) / den
+    active = 1 / (1 + (rate / (norm * small))**2)
+    masses = np.array([[p * (first + ratio * small), 0.],
+                       [p * rate**2 / (2*small), q * (ratio * small / active)]])
+    return (q*rate)**2, (np.array([1-active, active]), masses)

@@ -1,0 +1,13 @@
+{
+  "windows": 18996,
+  "quantities_per_window": 6,
+  "maximum_absolute_difference": 4.6351811278100286e-15,
+  "checks": [
+    "dense reference loss",
+    "physical biased MSE",
+    "symmetric projector MSE",
+    "physical signed bias",
+    "physical wrong-winner probability",
+    "traceless projector MSE"
+  ]
+}

@@ -6,6 +6,7 @@ mkdir -p results/icml cache/tmp
 case "${1:-stats}" in
   stats)
     python src/spectrum_audit.py check
+    python src/bias_transfer.py stats
     python src/mri_planes.py stats
     python src/cook_decision.py stats
     python src/acoustic_audit.py stats
@@ -30,6 +31,11 @@ case "${1:-stats}" in
     python src/acoustic_replay.py
     python src/configurable_acoustic.py raw
     python src/configurable_acoustic.py stats
+    ;;
+  bias)
+    python src/bias_transfer.py raw
+    python src/bias_transfer.py stats
+    python src/bias_replay.py
     ;;
   mri)
     if [[ ! -x cache/icml/mri-env/bin/python ]]; then
@@ -62,6 +68,7 @@ case "${1:-stats}" in
     cache/icml/design-env/bin/python src/spectrum_audit.py optimize
     cache/icml/design-env/bin/python src/spectrum_audit.py acoustic
     cache/icml/design-env/bin/python src/rank_three_check.py
+    cache/icml/design-env/bin/python src/bias_validation.py
     python src/spectrum_figure.py
     ;;
   wearables)
@@ -78,5 +85,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, acoustic, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac
