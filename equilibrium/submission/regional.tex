@@ -67,6 +67,18 @@ With $a$ observed, the hits give $H\ge\max(a,q-a,1/3)$ since the three hits $a+b
 
 With $c$ observed, $H\ge\max(q-c,c,(r+c)/2)$ follows from the hits $a+b,c+x,r-x$. The rule $b=0$ and $x=(r-c)_+/2$ attains that bound. The queried response is affine. At replies $c=z,r$ the optimal $H$ equals $1/3,r$ respectively. Peak-hit loss at most $d$ implies $x(z)\ge x_0-d$ and $x(r)\le d$. Any feasible affine $x$ satisfies $x(q)\ge0$, hence $x(r)\ge v x(z)$ with $v=(q-r)/(q-z)$. This requires $d\ge vx_0/(1+v)>0$. Both rules meet zero pressure excess for every reply. At $q=3/5$ and $\beta=1/2$ the resulting pressure lower bounds are $2/195$ in the queried region and $1/80$ in the remote region. A queried region needs at least two branches after a single-branch read to have any nonlinear allocation. The other region needs at least two branches to vary its allocation while holding its total fixed. This gives the five-branch lower bound for the stated construction class.
 
+\paragraph{Sharp pressure thresholds on the five branches.}\label{app:five-branch-threshold}
+Write a limit in pressure as $\phi_\beta(h)$, $0\le h\le1$. For observed $a$, the largest attainable hit is $\max(q,1-a)$. For observed $c$, it is $\max(q,c+r)$. Each follows by maximizing each of the four hits over the remaining independent splits. The smallest attainable hits are given in the preceding proof. The decision is ambiguous exactly when the smallest hit is at most $h$ and the largest strictly exceeds $h$. The read regions for ambiguity are
+\[
+\begin{array}{c|cc}
+h & a\ {\rm observed} & c\ {\rm observed}\\
+\hline
+[1/3,q) & [q-h,h] & [q-h,\min(h,2h-r)]\\
+{}[q,1] & [0,1-h) & (h-r,q] .
+\end{array}
+\]
+There is no ambiguity below $1/3$. The endpoints use acceptance at equality. For a uniform split of $(a,b,c)$ on the simplex with total $q$, the common marginal CDF at $s\in[0,q]$ is $D(s)=1-(1-s/q)^2$. The first row has probabilities $D(h)-D(q-h)$ and $D(\min(h,2h-r))-D(q-h)$. In the second row put $z=(1-h)/q$. The probabilities are $2z-z^2$ and $z^2$. Thus reading $c$ strictly lowers the ambiguity probability when $1/3\le h<r$ or $q\le h<1$, and ties elsewhere. Both reads still have at least one ambiguity for $1/3\le h<1$. With $q=3/5$ and $\beta=1/2$, a pressure limit of $1.5$ times nominal corresponds to $h=2/3$, giving $65/81$ and $25/81$. This calculation assumes no law for the remote split because the decision conditions on all its possible values.
+
 \paragraph{Sharpness of Proposition~\ref{prop:regional-helly}.}\label{app:sharp-three}
 Take parallel Darcy branches at unit total conductance and unit prescribed flow. One region splits mass $m=1/3$ between columns 0 and 2, the first with measured mass $mt$. Another splits $r=2/3$ between columns 1 and 4 as $x,r-x$. A branch in column $i$ loses half its conductance under either blockage $i$ or $i+1$. The six affected masses are
 \[

@@ -227,5 +227,5 @@ microfluidic_measurement_replay:
   replay: about 0.2 CPU seconds from pinned publisher PDF and XML, no training or flow solves
 regional_parallel_switch:
   discovery: 78 layouts, 2106 read tests, about 4 CPU seconds, 120 CPU second cap
-  exact_verification: about 0.3 CPU seconds, exact rational half-space intersections
+  exact_verification: about 0.9 CPU seconds including exact rational threshold replay
   gpu: 0

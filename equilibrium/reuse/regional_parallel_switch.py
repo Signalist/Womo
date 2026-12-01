@@ -27,7 +27,6 @@ def projection(q, read, observed, cap):
             candidate = (F(h*d-b*k,det), F(a*k-h*c,det))
             if all(u*candidate[0]+v*candidate[1]<=w for u,v,w in cons):
                 points.append(candidate)
-    assert points
     return [(min(col),max(col)) for col in zip(*points,strict=True)]
 
 
@@ -55,7 +54,7 @@ def check(q):
             b,x = policy(observed)
             assert 0<=b<=q-observed and 0<=x<=r
             assert max(hits(q,read,observed,b,x)) == peak(observed)
-            projection(q,read,observed,peak(observed))
+            assert projection(q,read,observed,peak(observed))
 
     # Compare the projected bounds at the two witness replies in each case.
     u = (q-plateau)/(q-turn)
@@ -76,6 +75,45 @@ def check(q):
     return local_gap/2,remote_gap/2
 
 
+def check_thresholds(q):
+    r = 1-q
+    def cdf(s):
+        return 1-(1-s/q)**2
+
+    thresholds = {F(i,24) for i in range(25)} | {r,q}
+    for h in sorted(thresholds):
+        cuts = {F(0),q,q-h,h,2*h-r,1-h,h-r}
+        limits = sorted(c for c in cuts if 0<=c<=q)
+        intervals = list(zip(limits,limits[1:]))
+        rates = []
+        for read in (0,2):
+            def ambiguous(s):
+                top = max(max(hits(q,read,s,b,x)) for b in (0,q-s) for x in (0,r))
+                return top>h and bool(projection(q,read,s,h))
+
+            for s in limits:
+                if h<F(1,3) or h>=1:
+                    predicted = False
+                elif h<q:
+                    high = h if read == 0 else min(h,2*h-r)
+                    predicted = q-h<=s<=high
+                else:
+                    predicted = s<1-h if read == 0 else s>h-r
+                assert ambiguous(s)==predicted
+            rates.append(sum((cdf(v)-cdf(u) for u,v in intervals if ambiguous((u+v)/2)),F(0)))
+
+        if h<F(1,3) or h>=1:
+            expected = [0,0]
+        elif h<q:
+            expected = [cdf(h)-cdf(q-h),cdf(min(h,2*h-r))-cdf(q-h)]
+        else:
+            expected = [cdf(1-h),1-cdf(h-r)]
+        assert rates==expected and rates[1]<=rates[0]
+        if h==F(2,3):
+            fixed = rates
+    return fixed
+
+
 def main():
     local,remote = check(F(3,5))
     assert (local,remote) == (F(2,195),F(1,80))
@@ -84,6 +122,11 @@ def main():
         check(F(1,2)+F(j,144))
     print(f'Exact pressure-loss lower bounds: local {local}, remote {remote} of nominal.')
     print('Read 0 needs only the queried region to bend; read 2 needs only the other region.')
+    a,c = check_thresholds(F(3,5))
+    assert (a,c)==(F(65,81),F(25,81))
+    for q in (F(7,12),F(5,8)):
+        check_thresholds(q)
+    print(f'At 1.5 times nominal pressure the exact ambiguity falls from {a} to {c}.')
 
 
 if __name__ == '__main__':
