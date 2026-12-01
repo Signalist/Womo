@@ -1,0 +1,1734 @@
+{
+  "blocks": [
+    {
+      "audit_mse": {
+        "balanced": 5.011399127339156e-06,
+        "full": 0.0,
+        "lifted": 6.512848304763253e-06,
+        "native": 0.0002129786843266116,
+        "sparse_times": 4.310395152405517e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9704269240434915,
+        "native": 0.8493247604681804,
+        "sparse_times": 0.9296875
+      },
+      "start": 115200
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.474145007185788e-06,
+        "full": 0.0,
+        "lifted": 4.639639950034612e-06,
+        "native": 3.0337969771679946e-05,
+        "sparse_times": 3.341436804267235e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.875,
+        "full": 1.0,
+        "lifted": 0.9484681820325216,
+        "native": 0.9735517195362311,
+        "sparse_times": 0.76171875
+      },
+      "start": 117600
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.781883627314295e-06,
+        "full": 0.0,
+        "lifted": 1.2174286411832069e-06,
+        "native": 1.609191126699594e-05,
+        "sparse_times": 1.4397195683740824e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.75,
+        "full": 1.0,
+        "lifted": 0.9147082730147884,
+        "native": 0.648500785785974,
+        "sparse_times": 0.5625
+      },
+      "start": 120000
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.3693724883764378e-05,
+        "full": 0.0,
+        "lifted": 1.2264117040197409e-05,
+        "native": 0.00019025439256476498,
+        "sparse_times": 3.3940346898653666e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9970137766085688,
+        "native": 0.7694127826745265,
+        "sparse_times": 1.0
+      },
+      "start": 122400
+    },
+    {
+      "audit_mse": {
+        "balanced": 9.480175799493827e-06,
+        "full": 0.0,
+        "lifted": 7.458491563960324e-06,
+        "native": 0.00010579095094180268,
+        "sparse_times": 8.737089065248427e-06
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9894366418202796,
+        "native": 0.8466825991225679,
+        "sparse_times": 1.0
+      },
+      "start": 124800
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.1902897757983863e-06,
+        "full": 0.0,
+        "lifted": 7.632467768837269e-07,
+        "native": 2.558167383463134e-05,
+        "sparse_times": 1.0779191389243608e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.5,
+        "full": 1.0,
+        "lifted": 0.34918354616824665,
+        "native": 0.44375624385573176,
+        "sparse_times": 0.50390625
+      },
+      "start": 127200
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.254617261675192e-06,
+        "full": 0.0,
+        "lifted": 1.1201918160756263e-05,
+        "native": 4.0557397158364286e-05,
+        "sparse_times": 2.7849184317141855e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.9967292429240118,
+        "sparse_times": 1.0
+      },
+      "start": 129600
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.3573702906186854e-06,
+        "full": 0.0,
+        "lifted": 7.377702956626356e-06,
+        "native": 2.8133127740581117e-05,
+        "sparse_times": 4.17096733792673e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.625,
+        "full": 1.0,
+        "lifted": 0.8244094941891462,
+        "native": 0.5117460501857539,
+        "sparse_times": 0.546875
+      },
+      "start": 132000
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.483161298129745e-06,
+        "full": 0.0,
+        "lifted": 2.2057717490751344e-06,
+        "native": 9.085374268221694e-06,
+        "sparse_times": 3.6511205628968583e-06
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.625,
+        "full": 1.0,
+        "lifted": 0.8448308354675335,
+        "native": 0.6620784637013559,
+        "sparse_times": 0.7421875
+      },
+      "start": 134400
+    },
+    {
+      "audit_mse": {
+        "balanced": 9.243450941292607e-07,
+        "full": 0.0,
+        "lifted": 7.568316092483718e-07,
+        "native": 0.00011868836402543583,
+        "sparse_times": 2.4490910997882258e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.5638739142337144,
+        "sparse_times": 0.703125
+      },
+      "start": 136800
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.3590321817877874e-06,
+        "full": 0.0,
+        "lifted": 8.01402925733074e-07,
+        "native": 1.0182506624032553e-05,
+        "sparse_times": 1.3199582748058857e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.75,
+        "full": 1.0,
+        "lifted": 0.8738376383708711,
+        "native": 0.7404682363155004,
+        "sparse_times": 0.6171875
+      },
+      "start": 139200
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.2043800396277728e-05,
+        "full": 0.0,
+        "lifted": 8.264491629259894e-05,
+        "native": 0.000393832442690058,
+        "sparse_times": 7.230081923959565e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.993641714966615,
+        "native": 1.0,
+        "sparse_times": 1.0
+      },
+      "start": 141600
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.9833136062965416e-05,
+        "full": 0.0,
+        "lifted": 5.192230265255717e-05,
+        "native": 0.0003107820397030822,
+        "sparse_times": 8.150248299599523e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.8915919287842469,
+        "native": 0.7810659160314747,
+        "sparse_times": 0.87890625
+      },
+      "start": 144000
+    },
+    {
+      "audit_mse": {
+        "balanced": 9.684345125723958e-06,
+        "full": 0.0,
+        "lifted": 1.1247809616630931e-05,
+        "native": 7.692628829568176e-05,
+        "sparse_times": 3.085044405590213e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.879409214152793,
+        "native": 0.951033401564653,
+        "sparse_times": 0.75
+      },
+      "start": 146400
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.5798265369029787e-05,
+        "full": 0.0,
+        "lifted": 1.305847827953614e-05,
+        "native": 0.0005562656073473676,
+        "sparse_times": 3.848559062214491e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.875,
+        "full": 1.0,
+        "lifted": 0.850039055128069,
+        "native": 0.5181988895390834,
+        "sparse_times": 0.7578125
+      },
+      "start": 148800
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.590520866754255e-05,
+        "full": 0.0,
+        "lifted": 3.155494648650903e-05,
+        "native": 0.00013341093612161147,
+        "sparse_times": 2.4141256770411816e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.9375,
+        "full": 1.0,
+        "lifted": 0.9501450229439359,
+        "native": 0.7072994837907528,
+        "sparse_times": 0.9453125
+      },
+      "start": 151200
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.424236095421246e-05,
+        "full": 0.0,
+        "lifted": 1.4641843998631613e-05,
+        "native": 0.00029915975160012227,
+        "sparse_times": 3.2154322608901836e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0000000000000004,
+        "native": 0.7641644620288653,
+        "sparse_times": 1.0
+      },
+      "start": 153600
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.696129695504196e-05,
+        "full": 0.0,
+        "lifted": 3.818832974827694e-05,
+        "native": 0.0003058110876910777,
+        "sparse_times": 4.12650637023411e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9933600007234571,
+        "native": 0.8390941319063776,
+        "sparse_times": 1.0
+      },
+      "start": 156000
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.3488082381684637e-05,
+        "full": 0.0,
+        "lifted": 0.0001107401579873121,
+        "native": 0.0007543276777124423,
+        "sparse_times": 0.00013128070522740903
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9466438735587417,
+        "sparse_times": 1.0
+      },
+      "start": 158400
+    },
+    {
+      "audit_mse": {
+        "balanced": 0.00010576453309809793,
+        "full": 0.0,
+        "lifted": 7.610088230926365e-05,
+        "native": 0.0007761238515376439,
+        "sparse_times": 0.00018699977383068817
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.0,
+        "full": 0.0,
+        "lifted": 0.0846311289052486,
+        "native": 0.1109099183467791,
+        "sparse_times": 0.09765625
+      },
+      "start": 160800
+    },
+    {
+      "audit_mse": {
+        "balanced": 0.00017332252966199125,
+        "full": 0.0,
+        "lifted": 0.00016995944131467202,
+        "native": 0.002412618489332821,
+        "sparse_times": 0.0001756501636177721
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.875,
+        "full": 1.0,
+        "lifted": 0.9390279494516482,
+        "native": 0.6686591754453121,
+        "sparse_times": 0.92578125
+      },
+      "start": 163200
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.2823462747124678e-05,
+        "full": 0.0,
+        "lifted": 3.11976814544192e-05,
+        "native": 0.0006934277688396516,
+        "sparse_times": 8.650528453055207e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.875,
+        "full": 1.0,
+        "lifted": 0.8975382815351506,
+        "native": 0.4824099422479057,
+        "sparse_times": 0.75390625
+      },
+      "start": 165600
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.689910761109971e-06,
+        "full": 0.0,
+        "lifted": 3.578985887666558e-05,
+        "native": 0.0006194143672851273,
+        "sparse_times": 0.00010904426281100059
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.0,
+        "full": 0.0,
+        "lifted": 0.020842408758334315,
+        "native": 0.35271896106890993,
+        "sparse_times": 0.1171875
+      },
+      "start": 168000
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.7410670135966233e-05,
+        "full": 0.0,
+        "lifted": 5.796120513486406e-05,
+        "native": 0.0003382644712957339,
+        "sparse_times": 0.0001045550583629878
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.0,
+        "full": 0.0,
+        "lifted": 0.07752454400165021,
+        "native": 0.2599243763420379,
+        "sparse_times": 0.1640625
+      },
+      "start": 170400
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.586595482448099e-05,
+        "full": 0.0,
+        "lifted": 3.670769651422548e-05,
+        "native": 0.004111071839044184,
+        "sparse_times": 0.0004496005922380172
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9962546898590571,
+        "native": 0.7219744858884184,
+        "sparse_times": 0.90625
+      },
+      "start": 172800
+    },
+    {
+      "audit_mse": {
+        "balanced": 0.00014455267141051128,
+        "full": 0.0,
+        "lifted": 7.94523153228987e-05,
+        "native": 0.0012455066880440986,
+        "sparse_times": 0.0005125565901612159
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.5,
+        "full": 1.0,
+        "lifted": 0.9257610342162601,
+        "native": 0.506248134792104,
+        "sparse_times": 0.625
+      },
+      "start": 175200
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.795547928893709e-05,
+        "full": 0.0,
+        "lifted": 3.3933364314607394e-05,
+        "native": 0.00022706890130038613,
+        "sparse_times": 1.792379948316718e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.75,
+        "full": 1.0,
+        "lifted": 0.8766168295244217,
+        "native": 0.7251226902383978,
+        "sparse_times": 0.90234375
+      },
+      "start": 177600
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.3892604103293716e-05,
+        "full": 0.0,
+        "lifted": 1.738872925291263e-05,
+        "native": 0.00024321487487002726,
+        "sparse_times": 7.180210629647229e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.3125,
+        "full": 0.0,
+        "lifted": 0.2817786200221624,
+        "native": 0.5312029174610085,
+        "sparse_times": 0.36328125
+      },
+      "start": 180000
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.928883075469479e-06,
+        "full": 0.0,
+        "lifted": 4.6280829641364505e-06,
+        "native": 8.179114114221538e-05,
+        "sparse_times": 2.0281459812124805e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9687292665143873,
+        "native": 0.9553784568578778,
+        "sparse_times": 0.9453125
+      },
+      "start": 182400
+    },
+    {
+      "audit_mse": {
+        "balanced": 8.177050464132005e-06,
+        "full": 0.0,
+        "lifted": 8.466001380488695e-06,
+        "native": 5.538729109080565e-05,
+        "sparse_times": 2.4766569271996838e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0000000000000002,
+        "native": 0.9804522918797541,
+        "sparse_times": 0.96484375
+      },
+      "start": 184800
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.345815222747229e-05,
+        "full": 0.0,
+        "lifted": 2.5996199696307677e-05,
+        "native": 0.00035217219064289507,
+        "sparse_times": 3.184400345667057e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.75,
+        "full": 1.0,
+        "lifted": 0.7892993921692186,
+        "native": 0.44661034370912356,
+        "sparse_times": 0.68359375
+      },
+      "start": 187200
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.727340428418066e-05,
+        "full": 0.0,
+        "lifted": 5.8032420746979896e-05,
+        "native": 0.0001015088059192887,
+        "sparse_times": 7.943575607218502e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.958581138954202,
+        "native": 0.9865025914433274,
+        "sparse_times": 0.98046875
+      },
+      "start": 189600
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.875685380052374e-05,
+        "full": 0.0,
+        "lifted": 3.2276408294148064e-05,
+        "native": 0.0003907489354030068,
+        "sparse_times": 3.320427365823151e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.5,
+        "full": 0.0,
+        "lifted": 0.23632065614856856,
+        "native": 0.3472672422241617,
+        "sparse_times": 0.375
+      },
+      "start": 192000
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.6124555188443774e-05,
+        "full": 0.0,
+        "lifted": 2.4560716328313495e-05,
+        "native": 0.0009579487424259171,
+        "sparse_times": 0.00012476955202809923
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9116654382057996,
+        "sparse_times": 0.859375
+      },
+      "start": 194400
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.560795035913715e-05,
+        "full": 0.0,
+        "lifted": 3.498958143839594e-05,
+        "native": 0.00032813195570406456,
+        "sparse_times": 4.807417665289003e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9884348177451678,
+        "native": 0.8643491825435851,
+        "sparse_times": 1.0
+      },
+      "start": 196800
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.6049529394448904e-05,
+        "full": 0.0,
+        "lifted": 1.2565608505240436e-05,
+        "native": 0.0003273234339313157,
+        "sparse_times": 4.086596971600538e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.125,
+        "full": 0.0,
+        "lifted": 0.06974677450504937,
+        "native": 0.1438743288406881,
+        "sparse_times": 0.2265625
+      },
+      "start": 199200
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.7276364325927243e-05,
+        "full": 0.0,
+        "lifted": 2.1195088695737146e-05,
+        "native": 4.278225227125312e-05,
+        "sparse_times": 2.2848661345959454e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.991513743555557,
+        "native": 0.9407306620369311,
+        "sparse_times": 1.0
+      },
+      "start": 201600
+    },
+    {
+      "audit_mse": {
+        "balanced": 9.503974306883724e-06,
+        "full": 0.0,
+        "lifted": 1.982056543644537e-05,
+        "native": 6.495158615188308e-05,
+        "sparse_times": 4.412287332877756e-06
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9570393726543355,
+        "native": 0.7929532751882078,
+        "sparse_times": 1.0
+      },
+      "start": 204000
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.822499375439323e-06,
+        "full": 0.0,
+        "lifted": 1.2996068810975796e-05,
+        "native": 0.0002175646332204737,
+        "sparse_times": 7.380801325774703e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0000000000000004,
+        "native": 0.9305178482229741,
+        "sparse_times": 0.9609375
+      },
+      "start": 206400
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.1221562050456092e-06,
+        "full": 0.0,
+        "lifted": 4.07209654276378e-06,
+        "native": 1.604428356239536e-05,
+        "sparse_times": 1.783820977222459e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999998,
+        "native": 0.9936983442682602,
+        "sparse_times": 1.0
+      },
+      "start": 208800
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.279518973089823e-05,
+        "full": 0.0,
+        "lifted": 3.533316959955053e-05,
+        "native": 7.496602433803285e-05,
+        "sparse_times": 3.570515857129383e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9922005979944252,
+        "native": 0.9563822680423885,
+        "sparse_times": 0.9921875
+      },
+      "start": 211200
+    },
+    {
+      "audit_mse": {
+        "balanced": 4.622792774552032e-06,
+        "full": 0.0,
+        "lifted": 4.249193320400311e-06,
+        "native": 5.784400601145236e-05,
+        "sparse_times": 1.955759180351692e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.4375,
+        "full": 0.0,
+        "lifted": 0.19293351787523014,
+        "native": 0.3471323468664401,
+        "sparse_times": 0.37890625
+      },
+      "start": 213600
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.7879990555693943e-06,
+        "full": 0.0,
+        "lifted": 4.5388124604541794e-06,
+        "native": 3.346265504695888e-05,
+        "sparse_times": 7.004315064328412e-06
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9845605672144956,
+        "native": 0.9573741680623136,
+        "sparse_times": 0.984375
+      },
+      "start": 216000
+    },
+    {
+      "audit_mse": {
+        "balanced": 6.559031239127583e-07,
+        "full": 0.0,
+        "lifted": 1.635287227258909e-06,
+        "native": 4.805510425487627e-06,
+        "sparse_times": 1.2402232871468934e-06
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9784927823059344,
+        "sparse_times": 1.0
+      },
+      "start": 218400
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.617920439688575e-05,
+        "full": 0.0,
+        "lifted": 3.858720904195681e-05,
+        "native": 0.00022548914187342977,
+        "sparse_times": 4.6855165349680526e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9938171809598688,
+        "native": 1.0,
+        "sparse_times": 1.0
+      },
+      "start": 220800
+    },
+    {
+      "audit_mse": {
+        "balanced": 4.960348037461541e-06,
+        "full": 0.0,
+        "lifted": 6.269666724360666e-06,
+        "native": 0.00018635126014818627,
+        "sparse_times": 0.0001320983900171439
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.5625,
+        "full": 1.0,
+        "lifted": 0.6006439337834294,
+        "native": 0.24699318810870766,
+        "sparse_times": 0.5703125
+      },
+      "start": 223200
+    },
+    {
+      "audit_mse": {
+        "balanced": 6.390074992189174e-06,
+        "full": 0.0,
+        "lifted": 6.41897515945488e-06,
+        "native": 1.7436660576248822e-05,
+        "sparse_times": 2.2160262165646574e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0000000000000004,
+        "native": 0.9676298257741596,
+        "sparse_times": 0.921875
+      },
+      "start": 225600
+    },
+    {
+      "audit_mse": {
+        "balanced": 6.82704607862411e-05,
+        "full": 0.0,
+        "lifted": 4.04684879838269e-05,
+        "native": 0.000345680813035324,
+        "sparse_times": 2.2789670044468858e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9050769794772568,
+        "native": 0.9999999999999998,
+        "sparse_times": 1.0
+      },
+      "start": 228000
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.3089517837105308e-05,
+        "full": 0.0,
+        "lifted": 9.753239335737762e-06,
+        "native": 2.2027981947099524e-05,
+        "sparse_times": 8.44590593997696e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9694020976949701,
+        "native": 0.9171808274540473,
+        "sparse_times": 0.765625
+      },
+      "start": 230400
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.739677832445944e-05,
+        "full": 0.0,
+        "lifted": 3.150325826244593e-05,
+        "native": 0.0010180119425858725,
+        "sparse_times": 3.843739984865342e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9592183058598222,
+        "native": 0.5907753235923503,
+        "sparse_times": 0.96875
+      },
+      "start": 232800
+    },
+    {
+      "audit_mse": {
+        "balanced": 4.838290590390208e-06,
+        "full": 0.0,
+        "lifted": 1.509071570853511e-05,
+        "native": 0.00018642035108114137,
+        "sparse_times": 4.462502488419201e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 1.0000000000000002,
+        "sparse_times": 1.0
+      },
+      "start": 235200
+    },
+    {
+      "audit_mse": {
+        "balanced": 4.486468711924143e-06,
+        "full": 0.0,
+        "lifted": 2.626501944865417e-05,
+        "native": 0.00030269011527001553,
+        "sparse_times": 1.8374007467366644e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9902040332054405,
+        "sparse_times": 1.0
+      },
+      "start": 237600
+    },
+    {
+      "audit_mse": {
+        "balanced": 4.52858582195395e-06,
+        "full": 0.0,
+        "lifted": 5.189252773281582e-06,
+        "native": 3.622473822186723e-05,
+        "sparse_times": 2.144294382396486e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.8677082110997305,
+        "sparse_times": 0.9765625
+      },
+      "start": 240000
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.0879747322085587e-05,
+        "full": 0.0,
+        "lifted": 3.2753748905998417e-05,
+        "native": 0.0004077779887968566,
+        "sparse_times": 0.00017406285225939495
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9976654733346315,
+        "native": 0.9487009229759278,
+        "sparse_times": 0.9921875
+      },
+      "start": 242400
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.17304034989962e-05,
+        "full": 0.0,
+        "lifted": 2.5487631914018018e-05,
+        "native": 0.0018866719415091225,
+        "sparse_times": 0.00026315470160243997
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.0,
+        "full": 0.0,
+        "lifted": 0.0,
+        "native": 0.513438395011367,
+        "sparse_times": 0.0625
+      },
+      "start": 244800
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.442771585864133e-06,
+        "full": 0.0,
+        "lifted": 1.6255659127496943e-05,
+        "native": 4.948657383582275e-05,
+        "sparse_times": 2.853859402332147e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.9861674679754714,
+        "sparse_times": 1.0
+      },
+      "start": 247200
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.801561081757306e-05,
+        "full": 0.0,
+        "lifted": 2.189782336968906e-05,
+        "native": 0.0007510070582629784,
+        "sparse_times": 1.8822102524370233e-05
+      },
+      "certified": 0,
+      "p_ridge": {
+        "balanced": 0.4375,
+        "full": 0.0,
+        "lifted": 0.2721720829599839,
+        "native": 0.24306330029181403,
+        "sparse_times": 0.34765625
+      },
+      "start": 249600
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.6197364297612995e-05,
+        "full": 0.0,
+        "lifted": 3.4438745232166685e-05,
+        "native": 0.0007530208286909878,
+        "sparse_times": 0.00010069876845638859
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9129067910002167,
+        "sparse_times": 1.0
+      },
+      "start": 252000
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.258310730388398e-05,
+        "full": 0.0,
+        "lifted": 1.2775914251906598e-05,
+        "native": 0.0002194675637269941,
+        "sparse_times": 2.1919953120245954e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9936894314992277,
+        "native": 0.997738480977765,
+        "sparse_times": 0.984375
+      },
+      "start": 254400
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.8345557161395187e-05,
+        "full": 0.0,
+        "lifted": 3.458577212782783e-05,
+        "native": 0.0005364647158682932,
+        "sparse_times": 5.441548813873033e-05
+      },
+      "certified": 0,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9297717541260759,
+        "native": 0.6771469011907152,
+        "sparse_times": 0.9140625
+      },
+      "start": 256800
+    },
+    {
+      "audit_mse": {
+        "balanced": 7.748990826226183e-06,
+        "full": 0.0,
+        "lifted": 1.8785699415682533e-05,
+        "native": 0.00027166340943335875,
+        "sparse_times": 7.48894491288741e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999998,
+        "native": 0.9613114431270109,
+        "sparse_times": 0.9921875
+      },
+      "start": 259200
+    },
+    {
+      "audit_mse": {
+        "balanced": 7.44692078801368e-06,
+        "full": 0.0,
+        "lifted": 9.316273325978536e-06,
+        "native": 5.568320129001388e-05,
+        "sparse_times": 1.1841266832929335e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9365566887611066,
+        "native": 0.9175585740244924,
+        "sparse_times": 0.98046875
+      },
+      "start": 261600
+    },
+    {
+      "audit_mse": {
+        "balanced": 8.273892507011928e-06,
+        "full": 0.0,
+        "lifted": 2.2858116307456332e-05,
+        "native": 0.0001285400322370409,
+        "sparse_times": 1.9259940834356684e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9393442148188056,
+        "native": 0.6672675974998374,
+        "sparse_times": 0.953125
+      },
+      "start": 264000
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.8640206419180056e-05,
+        "full": 0.0,
+        "lifted": 5.1268080094023886e-05,
+        "native": 0.00044398206712082517,
+        "sparse_times": 9.922882043817457e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.8979345310391401,
+        "sparse_times": 1.0
+      },
+      "start": 266400
+    },
+    {
+      "audit_mse": {
+        "balanced": 7.67106465351916e-06,
+        "full": 0.0,
+        "lifted": 7.401001498003444e-06,
+        "native": 7.61120917023158e-05,
+        "sparse_times": 6.384227217569125e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9659140138764679,
+        "native": 0.9881114943265636,
+        "sparse_times": 0.875
+      },
+      "start": 268800
+    },
+    {
+      "audit_mse": {
+        "balanced": 6.047477742088932e-06,
+        "full": 0.0,
+        "lifted": 2.1645862178641734e-05,
+        "native": 0.0005221117025926263,
+        "sparse_times": 7.403854586884204e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9844394913549059,
+        "native": 0.8022127886995463,
+        "sparse_times": 0.890625
+      },
+      "start": 271200
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.7570344533782728e-05,
+        "full": 0.0,
+        "lifted": 1.5890945981074024e-05,
+        "native": 0.0003301588905517966,
+        "sparse_times": 6.107368935103414e-05
+      },
+      "certified": 0,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9396817644881954,
+        "native": 0.7646111476551452,
+        "sparse_times": 0.8671875
+      },
+      "start": 273600
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.4067258173771212e-06,
+        "full": 0.0,
+        "lifted": 1.0061939075588456e-05,
+        "native": 0.00026629509883402386,
+        "sparse_times": 8.652427093933369e-05
+      },
+      "certified": 0,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.8968490931421202,
+        "sparse_times": 0.98828125
+      },
+      "start": 276000
+    },
+    {
+      "audit_mse": {
+        "balanced": 6.516076085779244e-05,
+        "full": 0.0,
+        "lifted": 0.0001172039452211404,
+        "native": 0.0006629512940723179,
+        "sparse_times": 9.167507677473286e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9772871772092855,
+        "sparse_times": 1.0
+      },
+      "start": 278400
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.2235538399889274e-06,
+        "full": 0.0,
+        "lifted": 3.1767794965875516e-06,
+        "native": 1.103216317713774e-05,
+        "sparse_times": 1.8532029636235289e-06
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.5,
+        "full": 1.0,
+        "lifted": 0.35398980288184684,
+        "native": 0.404284445779569,
+        "sparse_times": 0.59765625
+      },
+      "start": 280800
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.5121953956399327e-06,
+        "full": 0.0,
+        "lifted": 2.749022450425893e-06,
+        "native": 0.00020790385964375422,
+        "sparse_times": 4.447935706301446e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9902748812488203,
+        "native": 0.6566692142472859,
+        "sparse_times": 0.75
+      },
+      "start": 283200
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.2575608485351724e-05,
+        "full": 0.0,
+        "lifted": 4.12186910507403e-05,
+        "native": 0.0002559440396596631,
+        "sparse_times": 2.806429055275378e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.8439268157406528,
+        "native": 0.7371991682617199,
+        "sparse_times": 0.9765625
+      },
+      "start": 285600
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.1761812063722544e-06,
+        "full": 0.0,
+        "lifted": 1.2584450401002475e-05,
+        "native": 6.641404786361771e-05,
+        "sparse_times": 5.5862646485451125e-05
+      },
+      "certified": 0,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999998,
+        "native": 0.9920766175428529,
+        "sparse_times": 1.0
+      },
+      "start": 288000
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.671543043251685e-06,
+        "full": 0.0,
+        "lifted": 1.4920828240209829e-05,
+        "native": 6.723949904235174e-05,
+        "sparse_times": 2.8968369202772085e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.8581256801675671,
+        "sparse_times": 0.99609375
+      },
+      "start": 290400
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.857453318616776e-06,
+        "full": 0.0,
+        "lifted": 1.5373549591633115e-05,
+        "native": 0.00017091219588111963,
+        "sparse_times": 3.275203301903091e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9979891664174916,
+        "native": 0.7992236802607386,
+        "sparse_times": 1.0
+      },
+      "start": 292800
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.158818815333792e-06,
+        "full": 0.0,
+        "lifted": 3.356398218359474e-06,
+        "native": 4.59244379756372e-05,
+        "sparse_times": 6.921663311624518e-06
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.0625,
+        "full": 0.0,
+        "lifted": 0.13273390005878777,
+        "native": 0.515356524236502,
+        "sparse_times": 0.20703125
+      },
+      "start": 295200
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.1911600627168492e-05,
+        "full": 0.0,
+        "lifted": 1.3808906360123355e-05,
+        "native": 9.507779941768894e-05,
+        "sparse_times": 1.8661617084870578e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.9375,
+        "full": 1.0,
+        "lifted": 0.9299754537916943,
+        "native": 0.7399352316119513,
+        "sparse_times": 0.953125
+      },
+      "start": 297600
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.9471136415094435e-06,
+        "full": 0.0,
+        "lifted": 1.8478424246836198e-06,
+        "native": 2.638685068911592e-05,
+        "sparse_times": 4.6190854642753936e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9963214145638719,
+        "native": 0.8481303582012727,
+        "sparse_times": 0.80078125
+      },
+      "start": 300000
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.650945948728893e-06,
+        "full": 0.0,
+        "lifted": 2.4951264298267895e-05,
+        "native": 3.620331731621089e-05,
+        "sparse_times": 7.650059690808102e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0000000000000002,
+        "native": 1.0000000000000002,
+        "sparse_times": 1.0
+      },
+      "start": 302400
+    },
+    {
+      "audit_mse": {
+        "balanced": 4.2406471613264907e-07,
+        "full": 0.0,
+        "lifted": 8.260445685082829e-06,
+        "native": 7.332070979448374e-05,
+        "sparse_times": 2.3446546779865775e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9610797286460289,
+        "sparse_times": 1.0
+      },
+      "start": 304800
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.626152327220255e-07,
+        "full": 0.0,
+        "lifted": 1.1971962555139413e-06,
+        "native": 4.677824615988469e-05,
+        "sparse_times": 1.1448660799209503e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.6526623164417953,
+        "sparse_times": 0.890625
+      },
+      "start": 307200
+    },
+    {
+      "audit_mse": {
+        "balanced": 4.686818941496304e-07,
+        "full": 0.0,
+        "lifted": 1.2059297577009842e-06,
+        "native": 2.5588172707049433e-05,
+        "sparse_times": 1.4625882073412924e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 1.0,
+        "sparse_times": 1.0
+      },
+      "start": 309600
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.9723409667043535e-06,
+        "full": 0.0,
+        "lifted": 5.079923543294511e-06,
+        "native": 2.674951374100513e-05,
+        "sparse_times": 1.2794886815174204e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9876781436354414,
+        "native": 0.8366520265264237,
+        "sparse_times": 0.95703125
+      },
+      "start": 312000
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.502066964799908e-06,
+        "full": 0.0,
+        "lifted": 5.764360846790997e-06,
+        "native": 5.086622749901088e-05,
+        "sparse_times": 8.5433798099062e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.9675950132697784,
+        "sparse_times": 0.94921875
+      },
+      "start": 314400
+    },
+    {
+      "audit_mse": {
+        "balanced": 3.966794026680975e-06,
+        "full": 0.0,
+        "lifted": 3.298074649118268e-06,
+        "native": 2.423355418660056e-05,
+        "sparse_times": 1.3678308756643936e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.125,
+        "full": 0.0,
+        "lifted": 0.0959423534643978,
+        "native": 0.1810090522708102,
+        "sparse_times": 0.26171875
+      },
+      "start": 316800
+    },
+    {
+      "audit_mse": {
+        "balanced": 8.505659399551465e-06,
+        "full": 0.0,
+        "lifted": 2.212577746204548e-05,
+        "native": 6.576995048037057e-05,
+        "sparse_times": 0.00010618792799878837
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9939363077307535,
+        "sparse_times": 1.0
+      },
+      "start": 319200
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.039285731692694e-05,
+        "full": 0.0,
+        "lifted": 3.3321567027167504e-05,
+        "native": 0.0006918962052878642,
+        "sparse_times": 4.149117526721933e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9415600330679065,
+        "native": 0.9017305530073076,
+        "sparse_times": 0.98828125
+      },
+      "start": 321600
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.2437877347655926e-07,
+        "full": 0.0,
+        "lifted": 6.80090039917499e-06,
+        "native": 2.6622464561588197e-05,
+        "sparse_times": 1.0574484243952002e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999998,
+        "native": 0.9783558637401807,
+        "sparse_times": 1.0
+      },
+      "start": 324000
+    },
+    {
+      "audit_mse": {
+        "balanced": 2.7365714033526112e-06,
+        "full": 0.0,
+        "lifted": 5.77742701863016e-06,
+        "native": 0.00011839826657984445,
+        "sparse_times": 4.052284696376366e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9999999999999999,
+        "native": 0.9639649940572619,
+        "sparse_times": 0.99609375
+      },
+      "start": 326400
+    },
+    {
+      "audit_mse": {
+        "balanced": 1.7706084149595827e-06,
+        "full": 0.0,
+        "lifted": 1.7316445627000598e-06,
+        "native": 3.5650247201256724e-05,
+        "sparse_times": 1.9817202673272577e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 0.0,
+        "full": 0.0,
+        "lifted": 0.0,
+        "native": 0.0,
+        "sparse_times": 0.08984375
+      },
+      "start": 328800
+    },
+    {
+      "audit_mse": {
+        "balanced": 8.0712129807168e-06,
+        "full": 0.0,
+        "lifted": 1.2084276875918344e-05,
+        "native": 0.00011113111158495273,
+        "sparse_times": 4.0187725114211744e-05
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9741117814449204,
+        "native": 0.7603819565171668,
+        "sparse_times": 0.875
+      },
+      "start": 331200
+    },
+    {
+      "audit_mse": {
+        "balanced": 5.950651688287428e-05,
+        "full": 0.0,
+        "lifted": 6.654364092209715e-05,
+        "native": 0.0015791696779978491,
+        "sparse_times": 6.841640943929843e-05
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9952262936775277,
+        "native": 0.8512673238242916,
+        "sparse_times": 1.0
+      },
+      "start": 333600
+    },
+    {
+      "audit_mse": {
+        "balanced": 8.715576438859335e-06,
+        "full": 0.0,
+        "lifted": 2.7389343451068975e-05,
+        "native": 0.00035415657348006417,
+        "sparse_times": 0.00010000058139550222
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 0.0,
+        "full": 0.0,
+        "lifted": 0.11099964284775528,
+        "native": 0.4589824204767302,
+        "sparse_times": 0.1875
+      },
+      "start": 336000
+    },
+    {
+      "audit_mse": {
+        "balanced": 0.0001447256611190803,
+        "full": 0.0,
+        "lifted": 0.00017824097259219117,
+        "native": 0.0021523871837466372,
+        "sparse_times": 0.000383045251201354
+      },
+      "certified": 1,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9125523346764453,
+        "sparse_times": 1.0
+      },
+      "start": 338400
+    },
+    {
+      "audit_mse": {
+        "balanced": 0.00012212589636333805,
+        "full": 0.0,
+        "lifted": 0.0001143490406071955,
+        "native": 0.0007356652984887455,
+        "sparse_times": 0.0003641541051966868
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 0.9958075194019875,
+        "native": 0.9939506362233147,
+        "sparse_times": 1.0
+      },
+      "start": 340800
+    },
+    {
+      "audit_mse": {
+        "balanced": 9.472110274083735e-06,
+        "full": 0.0,
+        "lifted": 4.249332289892712e-05,
+        "native": 0.00022624274345172058,
+        "sparse_times": 0.00019983795192923893
+      },
+      "certified": 2,
+      "p_ridge": {
+        "balanced": 1.0,
+        "full": 1.0,
+        "lifted": 1.0,
+        "native": 0.9810822851230181,
+        "sparse_times": 0.984375
+      },
+      "start": 343200
+    }
+  ],
+  "fit_sha256": "8f0dde892dec9ab760a6a4b448f974896fcd05a6c986fead97a35983072f3e2d",
+  "scheduled": 96
+}
