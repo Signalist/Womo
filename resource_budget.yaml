@@ -344,3 +344,9 @@ four_channel_conditional_read:
   observed_cpu_seconds: 7.94 coarse and 43.27 fine with continuum validation
   verification: 2230 independent normalized LP objectives and 1770 exact physical endpoint tests
   gpu: 0
+
+four_channel_matched_flow:
+  budget: 120 serial local CPU seconds, published figure replay only
+  observed_cpu_seconds: 14.63
+  verification: 782 law points, four joint LPs, twelve exact matched vectors, 444 continuous loss bins and tail bound
+  gpu: 0

@@ -1,0 +1,11 @@
+target,restriction,full_data_candidates,opposing_grid_candidates,fine_points_tested,verified_shared_vectors
+3,free,127,128,0,3
+3,same exponent,127,128,0,0
+3,same loss,127,128,0,0
+3,fine same exponent,127,128,1,3
+3,fine same loss,127,128,1,3
+5,free,127,255,0,3
+5,same exponent,127,255,0,0
+5,same loss,127,255,0,0
+5,fine same exponent,127,255,508,0
+5,fine same loss,127,255,480,0
