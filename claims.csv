@@ -120,3 +120,8 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 原生轴协同的外部HAR70与内部HARTH评分误差下降,VERIFIED,configs/icml/native_pair.md,native-pair-primary,results/icml/native_pair_subjects.csv,results/icml/native_pair_results.json
 原生轴协同可降低未来部署的误选代价,INCONCLUSIVE,configs/icml/native_pair.md,native-pair-later,results/icml/native_pair_subjects.csv,results/icml/native_pair_results.json
 给定选轴边际与解码器的实测后验最优协同评分改善上限,EXPLORATORY,src/native_pair_replay.py,native-pair-oracle,results/icml/native_pair_subjects.csv,results/icml/native_pair_oracle.json
+固定读数概率下每个信号无偏的联合解码在协方差扰动球内有精确线性系统,VERIFIED,configs/icml/joint_decode.md,joint-decode-normal-equations,paper/icml2027/joint_decode_appendix.tex,results/icml/joint_decode_replay.json
+固定坐标掩码相对逆概率加权的噪声代价为解码器增量的均方,VERIFIED,configs/icml/joint_decode.md,joint-decode-noise-price,paper/icml2027/joint_decode_appendix.tex,results/icml/joint_decode_replay.json
+两组独立固定原生掩码下联合解码的模型风险增益受最大跨组典型相关平方限制,VERIFIED,configs/icml/joint_decode.md,joint-decode-cross-group-bound,paper/icml2027/joint_decode_appendix.tex,results/icml/joint_decode_replay.json
+2025年NOAA新站点在相同六标量下联合无偏解码降低分差RMSE,VERIFIED,configs/icml/joint_decode.md,joint-decode-weather,results/icml/joint_decode_weather_sources.csv,results/icml/joint_decode_weather.json
+固定同一审计到部署阈值下NOAA后续选择损失降低且DSA方向相反,VERIFIED,configs/icml/joint_decode.md,joint-decode-later-transfer,results/icml/joint_decode_motion.json,results/icml/joint_decode_weather.json

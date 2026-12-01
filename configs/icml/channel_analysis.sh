@@ -16,6 +16,8 @@ case "${1:-stats}" in
     python src/deployment_geometry.py
     python src/ndbc_deployment.py stats
     python src/native_pair.py stats
+    python src/joint_decode_experiment.py stats weather
+    python src/joint_decode_experiment.py stats motion
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -41,6 +43,21 @@ case "${1:-stats}" in
     python src/panel_audit.py panels
     python src/panel_audit.py stats
     python src/panel_replay.py
+    ;;
+  joint-decode)
+    mkdir -p data/packet_value/joint_decode
+    joint_decode_archive=data/packet_value/joint_decode/dsa.zip
+    if [[ ! -f "$joint_decode_archive" ]]; then
+      curl -fsSL --retry 2 --max-time 900 'https://archive.ics.uci.edu/ml/machine-learning-databases/00256/data.zip' -o "$joint_decode_archive.part"
+      mv "$joint_decode_archive.part" "$joint_decode_archive"
+    fi
+    printf '%s  %s
+' f42ad7744ecf14151c9fa3a86dfb5b24de9d7cb7ffe956ef5de242983459c77e "$joint_decode_archive" | sha256sum -c -
+    for cohort in weather motion; do
+      python src/joint_decode_experiment.py fit "$cohort"
+      python src/joint_decode_experiment.py test "$cohort"
+    done
+    python src/joint_decode_replay.py
     ;;
   native-pair)
     python src/native_pair.py fit
@@ -142,5 +159,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

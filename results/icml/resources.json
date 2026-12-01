@@ -330,5 +330,31 @@
     "independent_replay_episodes": 11819,
     "sharp_variance_checks": 1200,
     "oracle_transport_checks": 60
+  },
+  "joint_decode": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "domains": {
+      "weather": {
+        "fit_episodes": 9608,
+        "pilot_episodes": 3175,
+        "held_out_episodes": 8250,
+        "held_out_usable_sources": 14,
+        "uncertainty_groups": 8,
+        "separately_reconstructed_episodes": 1449
+      },
+      "motion": {
+        "fit_episodes": 4560,
+        "pilot_episodes": 2280,
+        "held_out_episodes": 11400,
+        "held_out_usable_sources": 5,
+        "uncertainty_groups": 5,
+        "separately_reconstructed_episodes": 4560
+      }
+    },
+    "ndbc_archive_compressed_bytes": 23911432,
+    "dsa_archive_bytes": 170800010,
+    "exact_primal_random_checks": 60,
+    "cross_group_bound_checks": 60
   }
 }

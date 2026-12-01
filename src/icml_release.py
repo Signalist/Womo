@@ -18,17 +18,19 @@ def main():
         "deployment_geometry", "ndbc_deployment", "ndbc_deployment_replay",
         "directional_noise", "miluv_noise_source", "miluv_noise_replay",
         "native_pair", "native_pair_replay",
+        "joint_decode", "joint_decode_data", "joint_decode_experiment", "joint_decode_replay",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("native_pair.md", "native_pair_lock.json", "directional_noise.md", "miluv_directional_noise.md", "miluv_noise_members.json",
+    for name in ("joint_decode.md", "joint_decode_weather_lock.json", "joint_decode_motion_lock.json",
+                 "native_pair.md", "native_pair_lock.json", "directional_noise.md", "miluv_directional_noise.md", "miluv_noise_members.json",
                  "miluv_noise_lock.json", "ndbc_deployment.md", "ndbc_lock.json", "turbine_power.md", "turbine_members.json", "gaussian_allocation.md", "mixed_budget.md", "falkenberg.md", "panel_audit.md", "biased_rank_three.md", "bias_frontier.md", "mri_planes.md", "rank_three_check.md", "cook_decision.md", "acoustic_channels.md", "acoustic_source.json", "design-requirements.txt", "packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
                  "sensor_transfer.md", "hapt_source.json", "pamap_source.json", "channel_analysis.sh",
                  "replay_channels.sh", "foil_selection_windows.json", "fsi_windows.json", "selection_assets.json",
                  "fsi_assets.json", "buoyancy_assets.json", "foil-requirements.txt", "convection-requirements.txt"):
         paths.append(f"configs/icml/{name}")
     for name in ("main.tex", "channel_theory.tex", "channel_evaluation.tex", "spectrum_appendix.tex",
-                 "directional_noise_appendix.tex", "native_pair_appendix.tex", "rank_two_appendix.tex", "acoustic_appendix.tex", "cohort_appendix.tex", "deployment_appendix.tex", "panel_appendix.tex", "panel_evaluation.tex", "mixed_budget_appendix.tex", "refs.bib", "build.sh"):
+                 "directional_noise_appendix.tex", "native_pair_appendix.tex", "joint_decode_appendix.tex", "rank_two_appendix.tex", "acoustic_appendix.tex", "cohort_appendix.tex", "deployment_appendix.tex", "panel_appendix.tex", "panel_evaluation.tex", "mixed_budget_appendix.tex", "refs.bib", "build.sh"):
         paths.append(f"paper/icml2027/{name}")
     paths.extend(str(p.relative_to(ROOT)) for p in (ROOT/"paper/icml2027/style").glob("*") if p.is_file())
     paths.extend(("env.sh",))
@@ -59,6 +61,9 @@ def main():
                  "miluv_directional_noise_diagnostics.json", "miluv_directional_noise_decoder.json"):
         paths.append(f"results/icml/{name}")
     for name in ("native_pair_subjects.csv", "native_pair_results.json", "native_pair_replay.json", "native_pair_oracle.json"):
+        paths.append(f"results/icml/{name}")
+    for name in ("joint_decode_weather.json", "joint_decode_weather_sources.csv", "joint_decode_motion.json",
+                 "joint_decode_motion_sources.csv", "joint_decode_replay.json"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",

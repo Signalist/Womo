@@ -1,0 +1,56 @@
+{
+  "cohort": "weather",
+  "sources_scheduled": 16,
+  "sources_usable": 14,
+  "excluded_empty_sources": [
+    "46089-2025",
+    "46054-2025"
+  ],
+  "groups": 8,
+  "eligible_windows": 8250,
+  "possible_windows": 11680,
+  "primary_audit_ratio": 0.8512396203575924,
+  "primary_audit_ratio_group_interval": [
+    0.8350176405659016,
+    0.8701635403394687
+  ],
+  "primary_by_group": {
+    "alaska": 0.8609841815201603,
+    "california": 0.8705434583907065,
+    "central_pacific": 0.8851972338181844,
+    "great_lakes": 0.8870069511188604,
+    "gulf": 0.8136348227262188,
+    "new_england": 0.8296385576530867,
+    "pacific_northwest": 0.8560901769050527,
+    "western_atlantic": 0.8621175348942641
+  },
+  "later_difference": -0.0009731016321849924,
+  "later_difference_interval": [
+    -0.0011344084201775112,
+    -0.0008237551610665533
+  ],
+  "max_design_unbiasedness_error": 5.551115123125783e-16,
+  "worst_variance_ratio": 1.8789805582420802,
+  "trace_price": 0.0032394623806038096,
+  "audit_rmse": {
+    "joint": 0.024051411080633252,
+    "ht": 0.028254571927149762,
+    "conditional_mask": 0.016694813997331043,
+    "conditional_best": 0.00975821744431007,
+    "free": 0.03198302987209822
+  },
+  "audit_regret": {
+    "joint": 0.0018440582386514519,
+    "ht": 0.00225504432357588,
+    "conditional_mask": 0.0014078872378830952,
+    "conditional_best": 0.0004776320654251736,
+    "free": 0.005186384755594519
+  },
+  "later_regret": {
+    "joint": 0.009088880471455106,
+    "ht": 0.010061982103640099,
+    "conditional_best": 0.004266493861329405,
+    "free": 0.013236784203402796,
+    "global": 0.013237973692364235
+  }
+}

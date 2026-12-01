@@ -18,7 +18,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Comparing two issued vector forecasts may require keeping the same measurement direction throughout a window. For squared loss we give an exact spectral threshold for worst-case residual variance at arbitrary rank. Under direction-dependent noise we obtain the full rank-two tradeoff with a single preconditioner, and prove that two possible settings double the minimum residual variance at the same noise cost. An exact pooled budget also benefits from redistributing settings across windows. When only native axes are available, the joint selection of two sensors has a sharp bound on variance inflation, and a calibrated fixed-budget rule lowered score-gap RMSE by 0.7--1.0\% on two held-out wearable cohorts. Improving the audit and selecting a forecast later remain distinct objectives in coastal, wind-tunnel and meteorological records.
+Comparing two issued vector forecasts may require keeping the same measurement direction throughout a window. For squared loss we give an exact spectral threshold for worst-case residual variance at arbitrary rank. With direction-dependent noise, a single preconditioner attains the full rank-two tradeoff, and two possible settings double the minimum residual variance at the same noise cost. For fixed native readout probabilities, a covariance-weighted linear solve gives the optimal design-unbiased decoder under a specified covariance uncertainty radius. On 14 held-out weather stations, this decoder lowers score-gap RMSE by 14.9\% and later choice regret by 9.7\% against inverse-probability weighting on the same six readings. A biased decoder that targets the later gap directly gives lower decision regret.
 \end{abstract}
 \input{channel_theory.tex}
 \input{panel_evaluation.tex}
@@ -40,6 +40,7 @@ OpenAI Codex contributed to hypotheses, proofs, literature search, experiment sp
 \input{cohort_appendix.tex}
 \input{deployment_appendix.tex}
 \input{native_pair_appendix.tex}
+\input{joint_decode_appendix.tex}
 \section{Data and implementation details}
 HAPT and PAMAP2 are distributed through the UCI Machine Learning Repository under CC BY 4.0. We take complete nonoverlapping blocks of 64 samples. With zero-based indexing, prefix frame 31 is the final observed reading and targets are frames 35 and 47. We standardize the last 16 accelerations relative to the last reading, append its three raw components, and use subject-weighted ridge regression with penalty 0.001 and an unpenalized intercept. Standardization uses training data only. The target is the future vector minus the last reading. For PAMAP2 we take even-indexed rows of the 100 Hz protocol logs. At each location we use all three $\pm16g$ channels in units of $g$, require finite values throughout the prefix and at both targets, and allow at most 2 ms deviation from 20 ms spacing through the last target.
 

@@ -1,0 +1,53 @@
+\section{Joint decoding with exact design unbiasedness}
+\label{app:joint-decode}
+
+Let $d^\top r$ be the residual contribution to an issued score gap. Outcome $j$ occurs with probability $\pi_j$ and observes $S_j r+\epsilon_j$. The finite readout menu, all probabilities and the target $d$ are known before observing the residual. The conditional noise is centered given $r,j$ with covariance $N_j$. The affine score of the anchor is added to every outcome. A linear decoder has coefficients $w_j$. Its mean over the sampling and measurement noise is correct for every $r$ exactly when $\sum_j\pi_j S_j^\top w_j=d$.
+
+\paragraph{One solve, including a covariance uncertainty radius.}
+Let $M$ denote a residual second moment about the anchor. When $M$ is positive definite and the readouts have independent rows, define
+\[
+ K_j=S_j M S_j^\top+N_j,\qquad
+ A=\sum_j \pi_j S_j^\top K_j^{-1} S_j .
+\]
+There is an unbiased decoder precisely when $d$ lies in the span of the readout rows with positive probability. For such a target the unique optimal decoder on positive-probability outcomes is
+\begin{equation}
+ w_j=K_j^{-1}S_j A^\dagger d,\qquad
+ R_M=d^\top A^\dagger d-d^\top Md .
+\label{eq:joint-decoder}
+\end{equation}
+The risk $R_M$ is the squared scoring error averaged under second moment $M$, including measurement noise. For a positive semidefinite reference moment $M_0$ and operator-norm radius $\lambda>0$, setting $M=M_0+\lambda I$ is exactly robust over $\{M'\succeq0:\|M'-M_0\|_2\le\lambda\}$ with the same $N_j$. Thus regularization has an exact risk interpretation and does not change design unbiasedness.
+
+To prove this, the mean constraint cancels the two score cross terms in the squared loss. The objective reduces to $\sum_j\pi_j w_j^\top K_jw_j-d^\top Md$. The multiplier for unbiasedness gives~\eqref{eq:joint-decoder}. The gain over any other unbiased decoder $\widetilde w$ is
+\[
+ \sum_j\pi_j(\widetilde w_j-w_j)^\top K_j(\widetilde w_j-w_j).
+\]
+The cross term vanishes by the constraint. The robust formulation follows because the residual risk is the trace pairing of $M'$ with a positive semidefinite error moment. The common upper bound $M_0+\lambda I$ is itself feasible and maximizes the criterion for every decoder. This weighted normal equation parallels the information matrix in multiresponse $c$-optimal design \citep{sagnol2011}. Here a single randomized mask observes part of one realized vector, the mean condition is for each realization, and the error deducts the full-target term $d^\top Md$.
+
+\paragraph{The exact price of changing weights for coordinate masks.}
+If masks select coordinates, let $p_i$ be the inclusion probability of coordinate $i$. The ordinary inverse-probability weight on any observed $i$ is $d_i/p_i$. Let $H(w)$ be the residual error moment of the embedded coefficient $S_j^\top w_j-d$. For any unbiased decoder,
+\begin{equation}
+ \operatorname{tr}H(w)-\operatorname{tr}H(w_{\rm IP})
+ = \sum_j\pi_j\|w_j-w_{{\rm IP},j}\|^2 .
+\label{eq:joint-decoder-price}
+\end{equation}
+For each coordinate, the inverse-probability weight is constant across masks that include it. The mean-zero difference of the two weights therefore cancels the Euclidean cross term on that coordinate. In particular a changed decoder cannot weakly reduce variance in every residual direction. Under white noise with the same coordinate variance and independent errors, the right side is also the additional noise coefficient. The inverse-probability decoder is exactly optimal for a given covariance and noise model if, on every coordinate, the local products $K_jw_{{\rm IP},j}$ agree across the masks that include it. They then come from one common Lagrange multiplier. Disjoint coordinate masks have no freedom to improve these weights. Overlapping masks can use their different co-observations while keeping every coordinate's mean weight fixed.
+
+\paragraph{How much can cross-group covariance help?}
+Consider two independently sampled groups with disjoint native choices within each group, as in the experiment below. The measurements in this calculation are noiseless. If $M_0$ is the block-diagonal part of a positive definite moment $M$, set
+\[
+ \kappa=\|M_{11}^{-1/2}M_{12}M_{22}^{-1/2}\|_2 .
+\]
+Even the optimal joint decoder can reduce risk by at most a fraction $\kappa^2$ of the inverse-probability risk under $M$. If $\kappa=0$, the joint decoder coincides with inverse-probability weighting. This is a statement about the specified moment model.
+
+To see this, denote the embedded error coefficients of inverse-probability weighting and a feasible decoder by $h_0$ and $h$. For the block-diagonal moment, the zeros outside the observed coordinates and the unbiasedness condition imply $\mathbb E[h_0^\top M_0(h-h_0)]=0$. Within a group, each coordinate is observed in the same native choice, so the local second moment times its inverse-probability decoder is independent of the other group's choice. The other group's probability-weighted difference sums to zero on that block. The two inverse-probability errors are independent and centered, hence $v=\mathbb E h_0^\top M_0h_0=\mathbb E h_0^\top M h_0$. Put $T=M_0^{-1/2}MM_0^{-1/2}$ and $u=M_0^{1/2}h_0$. The spectrum of $T$ lies in $[1-\kappa,1+\kappa]$. On that interval the secant bound for $1/x$ gives $T^{-1}\preceq (2I-T)/(1-\kappa^2)$, so $\mathbb E u^\top T^{-1}u\le v/(1-\kappa^2)$. Applying Cauchy--Schwarz to $\mathbb E h_0^\top M_0 h=v$ gives $\mathbb E h^\top M h\ge (1-\kappa^2)v$.
+
+\paragraph{Prospective tests with the mask law held fixed.}
+Both decoders in~\eqref{eq:joint-decoder} and~\eqref{eq:joint-decoder-price} are evaluated on exactly the same randomized readouts. For each audit we have two groups of three native channels and three leads per group. The experiment retains one channel over the three leads of each group, for six actual scalar readings. Every mask probability comes from the same prespecified RMS-proportional weights with a 1\% uniform floor. Both decoders use the same dense forecast prefix, forecasts, and affine score anchor. We freeze a ridge correction to persistence and the residual mean and covariance before accessing test outcomes. Joint decoding applies~\eqref{eq:joint-decoder} with $N_j=0$ and $\lambda=0.05$ times mean diagonal of the audit covariance. We enumerate all nine masks. This is an offline replay of recorded native coordinates.
+
+The primary experiment uses the NOAA NDBC standard meteorological archive \citep{ndbchistorical}. From each nonoverlapping 12-hour episode we use three hours as the prefix, two consecutive triplets as the audit, and the final triplet as the deployment window. Wind speed, pressure and temperature use fixed scales from Appendix~\ref{app:deployment}. Forecast fitting uses eight prior sites in 2018--20 and readout calibration uses sites from 2021, with seven usable stations. Sixteen new station-year files are frozen for 2025. Fourteen sites in eight geographic groups supply 8,250 valid episodes. Two scheduled sites have no complete episode. Each source is averaged over valid episodes, then equally within region and across regions.
+
+Relative to inverse-probability weighting on the same masks, audit RMSE falls from 0.02825 to 0.02405, a ratio of 0.8512 with geographic bootstrap interval $[0.8350,0.8702]$. All eight groups improve. The normalized worst-residual variance coefficient rises by a factor of 1.88 when averaged over the same episodes and sources. Exact unbiasedness holds even for these adverse directions. The data benefit and the spectral price describe different properties of the same decoder. The audit estimates from both unbiased decoders are transformed by one pilot-fitted affine rule and used to decide between the issued forecasts for a separate later window. Subsequent choice regret falls from 0.01006 to 0.00909, with equal-region difference interval $[-0.001134,-0.000824]$. A deterministic conditional linear decoder targeting the later gap directly has mean regret 0.00427 at the same scalar budget. The masked conditional decoder and the best deterministic audit pair also have lower audit RMSE in these data. These methods place a calibrated expectation on unobserved coordinates and can have bias for a given dense label.
+
+The transfer domain is the UCI Daily and Sports Activities record of synchronized inertial sensors \citep{dsadata}. The two groups now consist of the actual three torso and three right-leg acceleration axes. Each group uses the same three forecast leads at 25~Hz. Two people fit the forecast and one other calibrates the moment. The fixed pipeline scores 11,400 episodes from the remaining five people, with two episodes per five-second source segment. Under the same mask law, RMSE changes from 14.728 to 14.562, ratio 0.9888 with participant interval $[0.9732,0.9960]$, and every participant has lower average MSE. The average worst-residual coefficient is 1.05 times the comparator. Later regret increases from 1.1114 to 1.1251, with paired difference interval $[0.0070,0.0212]$. The deterministic later conditional decoder has regret 0.9287. The maximum canonical cross-group correlation in the regularized audit moments is 0.895 for the weather trial and 0.549 for the motion trial. Both cohorts use the same covariance regularization and design. The experiment reports their separate effects and their finite site or participant resampling units.
+
+Sixty independent primal weighted least-squares reconstructions on random menus verify~\eqref{eq:joint-decoder} and~\eqref{eq:joint-decoder-price}, and another sixty check the cross-group bound. Two weather stations and two motion participants are independently parsed from source. Their 6,009 windows use exact masked-score lotteries with maximum source-level MSE discrepancy $9.4\times10^{-13}$. The released lock and test table pin the source identities and every code version used in fitting or scoring.
