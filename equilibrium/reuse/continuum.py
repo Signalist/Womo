@@ -35,6 +35,29 @@ def ceil_units(value):
     return ceil_div(UNIT*value.numerator, value.denominator)
 
 
+def raw_prefixes(row, affine):
+    return [F(support(row['mass'],row['background'],weights(c['z'],k)),WEIGHT*Q)
+            for k,c in enumerate(affine['individual'],1)]
+
+
+def deployment_scalars(row, affine):
+    """Standalone peak and linear deficit; requires no concave hull or nonlinear benchmark."""
+    if affine['type']=='common':
+        cert=row['arms']['full']
+        assert cert['decision']=='yes' and validate(row['mass'],row['background'],cert)
+        chosen=cert['allocation']
+    else:
+        chosen=allocation(affine['joint']['x'])
+    y=sorted(loads(row['mass'],row['background'],chosen),reverse=True)
+    denominator=Q*chosen['denominator']
+    peak=F(y[0],denominator)
+    if affine['type']=='common':
+        return peak,F(0)
+    bounds=raw_prefixes(row,affine)
+    assert len(bounds)==len(y)==M
+    return peak,max((F(s,denominator)-b)/k for k,(s,b) in enumerate(zip(accumulate(y),bounds),1))
+
+
 def profiles(row, affine):
     m,b = row['mass'],row['background']
     if affine['type'] == 'common':
@@ -47,12 +70,25 @@ def profiles(row, affine):
     y = sorted([F(v,Q*assignment['denominator']) for v in loads(m,b,assignment)],reverse=True)
     if affine['type']=='common':
         return y,y
-    prefix = [F(support(m,b,weights(c['z'],k)),WEIGHT*Q)
-              for k,c in enumerate(affine['individual'],1)]
+    prefix = raw_prefixes(row,affine)
     v = concave_slopes(prefix)
     assert len(v)==len(y)==M and 0<=v[-1]<=v[0]<=y[0]<=1
     assert all(a<=s<=t for a,s,t in zip(prefix,accumulate(v),accumulate(y),strict=True))
+    # Each straight segment joins two certified lower prefixes. Concavity of the
+    # true prefix minima puts every interpolated value below the true minimum.
+    total=F(0)
+    floor=F(0)
+    for j,slope in enumerate(v):
+        floor=max(floor,prefix[j])
+        total+=slope
+        if j==M-1 or slope!=v[j+1]:
+            assert total==floor
     return y,v
+
+
+def scalar_cap(peak, deficit, beta):
+    effective = min(peak,deficit)
+    return beta*effective/((1-beta*peak)*(1-beta*(peak-effective)))
 
 
 def summarize(row, affine):
@@ -67,8 +103,7 @@ def summarize(row, affine):
         differences = [(a-b)/k for k,(a,b) in enumerate(zip(first,second),1)]
         assert min(differences)>=0
         price = max(differences)
-        shifted = max(F(0),y[0]-raw)
-        scalar = 1/(1-beta*y[0])-1/(1-beta*shifted)
+        scalar = scalar_cap(y[0],raw,beta)
         assert price <= scalar
         caps[str(beta)] = dict(profile=ceil_units(price),shift=ceil_units(scalar),
                                critical_k=differences.index(price)+1)
