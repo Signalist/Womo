@@ -1,0 +1,29 @@
+{
+  "independently_rebuilt": {
+    "har70": {
+      "501": {
+        "windows": 1612,
+        "max_mse_discrepancy": 3.469446951953614e-18
+      },
+      "518": {
+        "windows": 2206,
+        "max_mse_discrepancy": 2.6020852139652106e-18
+      }
+    },
+    "harth": {
+      "S022": {
+        "windows": 5216,
+        "max_mse_discrepancy": 5.204170427930421e-18
+      },
+      "S029": {
+        "windows": 2785,
+        "max_mse_discrepancy": 3.3306690738754696e-16
+      }
+    }
+  },
+  "sharp_variance_realizations": 1200,
+  "max_endpoint_discrepancy": 1.1102230246251565e-15,
+  "max_threshold_cycle_bound_violation": 4.163336342344337e-17,
+  "oracle_transport_programs": 60,
+  "max_oracle_program_scaled_discrepancy": 1.990504201563115e-13
+}

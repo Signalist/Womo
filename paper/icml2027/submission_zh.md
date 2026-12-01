@@ -10,6 +10,8 @@ Ranking Vector Forecasts with Fixed-Direction Readouts 面向 ICML 的理论贡�
 
 五条留出来流方向的风洞测试中，在同期实测三台风机功率上，可变分配相对事前选定的等预算整窗方案把评分 RMSE 降低 43%。主要选错代价的区间跨零。下一组预测的选模代价也不支持获益。[原始数据协议](../../configs/icml/turbine_power.md) · [测试结果](../../results/icml/turbine_primary.json)
 
+两台同步传感器各自只能固定读一轴时，联合抽样保持相同边际概率、六个标量预算与无偏解码。对 26 位留出参与者，平均评分 MSE 方向一致，外部和内部队列的 RMSE 分别降低 0.70% 和 1.02%，下一时段选择损失几乎不变。[理论与结果](native_pair_appendix.tex)
+
 在 NOAA 的 16 个新站点上，所有规则均在六个候选读数中保留三个，以选择接下来三个小时的模型。针对未来分差的选择规则比事前选定的当期分差基线降低 2.9% 的选错代价，固定读取最近三个值的代价仍最低。理论说明何时当前评分会丢失未来决策所需的信息。[理论与完整表格](deployment_appendix.tex) · [结果](../../results/icml/ndbc_deployment.json)
 
 Falkenberg 现场回放使用实采的固定径向波束，并由独立超声风速计给两种预测打分。21 个留出日上，单束降低了相对无读数预测的选错损失，和等预算整窗方案的差异仍不确定。原生记录从发布方获取，采集几何、逐窗评分和抽样结果都有独立实现可复核。[主检验](../../results/icml/falkenberg_primary.json) · [独立复算](../../results/icml/falkenberg_replay.json)

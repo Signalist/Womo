@@ -245,5 +245,23 @@
     "paper_text_and_45_dpi_pixels_matched": true,
     "paper_sha256": "d84f06d04f30d6914b71ca37cb25dc3c2e777585bed0232f275c9cb79f89e27b",
     "clean_replay_pdf_sha256": "6494eaa10f9dcfe46db7cb91596bee3e48b975511b9ac2698ec81b67050da28f"
+  },
+  "native_pair_release_check": {
+    "release_members_with_manifest": 274,
+    "manifest_hashes_matched_before_and_after": 273,
+    "review_archive_sha256": "205f249e4466413c4d818c931478252ac895217bb3172e99678c13fa51812b7c",
+    "source_archives_retrieved_again_in_empty_extraction": {
+      "har70.zip": "5db89b85c1a4f494f51fcc6661eb2ad41dd7efbc4799c776e794c56fb439e5c3",
+      "harth.zip": "2ab54d6b11467ddbe998dfb60355f9f1ae181b0af7a89e7c78bb7af2cf16b64a"
+    },
+    "rebuilt_products": {
+      "native_pair_oracle.json": "9e4e86dc37f4ca4c6522fda11ed8df8009e3b86a340e9e6994536af78a7eb0d3",
+      "native_pair_replay.json": "8505506acf21a62dd2b150828d4e79c79cfb98830a511eba14656e1f7edc4ac8",
+      "native_pair_results.json": "d6ab6730c5bac944f8679be9139217fb6236e646362d87166d2ecb76c18c16c0",
+      "native_pair_subjects.csv": "a2c0354402326c0b860bba3c87bcbdf709fe6afa74b046f0bc7f9d98c16fdd3f"
+    },
+    "paper_text_and_45_dpi_pixels_matched": true,
+    "paper_sha256": "6fd4c79ff5a1cf0f3bddec055066f50609d0837fd4adf3671155b0faa2424755",
+    "clean_replay_pdf_sha256": "2cb50eb94aae63d957c674c17c7fcba421cbfdc11a1a54ba1ee1538d9fece2d9"
   }
 }

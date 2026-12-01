@@ -1,0 +1,12 @@
+{
+  "har70": {
+    "guarded_one_cycle_oracle_rmse_ratio": 0.9781194450644327,
+    "unguarded_all_couplings_oracle_rmse_ratio": 0.9586745721163675,
+    "frozen_rmse_ratio": 0.9930108489707853
+  },
+  "harth": {
+    "guarded_one_cycle_oracle_rmse_ratio": 0.9645696721593423,
+    "unguarded_all_couplings_oracle_rmse_ratio": 0.9346574384633529,
+    "frozen_rmse_ratio": 0.989752980277006
+  }
+}

@@ -3,6 +3,7 @@
 当前论文给出任意秩的充要判据。预测差的第三奇异值不超过第二奇异值的一半时，固定方向无偏评分可同时达到精确的最坏残差方差界与最小白噪声放大。任意秩三谱均能用一个标量方程精确求解并构造最优测量规则。在一般更高秩谱上有严格下界，并给出两项风险不能同时最小的解析族。[稿件](paper/icml2027/manuscript.pdf) · [中文评估](paper/icml2027/assessment_zh.md)
 
 - 方向噪声协方差已知时，秩二对比可用一个右预条件变换达到精确极小极大风险。等噪声预算下，两种候选方向的最坏残差方差是三种的两倍。六台惯性单元留出噪声回放中，三方向比最优两方向混合风险低 14.1%–17.2%，相对校准选出的三方向端点中位改善 0.11%。[证明](paper/icml2027/directional_noise_appendix.tex) · [留出回放](results/icml/miluv_directional_noise.json)
+- 两台同步原生传感器各固定一个轴时，保持相同边际选轴概率并调整一次联合抽样，可保留无偏性和精确方差上限。外部 HAR70+ 的评分 RMSE 降低 0.70%，内部 HARTH 降低 1.02%，两批共 26 位留出参与者的平均 MSE 均降低。后续选模代价几乎相同。[证明](paper/icml2027/native_pair_appendix.tex) · [留出结果](results/icml/native_pair_results.json)
 - 去掉无偏约束后，秩二预测差的无噪声最坏均方误差从 pq 降至 (p+q−√(p²+q²))²。三分量场允许偏差时，三个配对约束给出精确最优风险和抽样方案。MHEALTH 十位留出参与者上，新规则相对无偏方案的评分 RMSE 比为 0.518，固定第一主方向为 0.288。[队列结果](results/icml/bias_summary.csv) · [证明](paper/icml2027/rank_two_appendix.tex)
 - 多窗口无偏代价由窗口数与预测差的奇异值比共同决定。USC-HAD 十名留出参与者上，校准切换使平均分差估计 RMSE 降 28%，固定第一主方向已选对全部 120 组赢家。[多窗口证明](paper/icml2027/panel_appendix.tex) · [选模结果](results/icml/panel_primary.json)
 - 总读数严格固定时，允许少部分窗口交换读取方向可降低最坏评分误差。等奇异值秩二的无偏最坏均方误差降 20% 到接近 33%，且构造同时达到独立白噪声项的下界。现场重新分配的事后回放尚未显示明确的选模收益。[证明](paper/icml2027/mixed_budget_appendix.tex) · [现场回放](results/icml/falkenberg_allocation.json)

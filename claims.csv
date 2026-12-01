@@ -116,3 +116,7 @@ NOAA后续分差分配规则低于固定读取最新三个值的后续选错代�
 等噪声预算下两候选设置需要恰好两倍的最坏残差方差,VERIFIED,configs/icml/directional_noise.md,directional-noise-axis-count,src/directional_noise.py,results/icml/directional_noise_atoms.csv
 MILUV六个惯性单元留出噪声下三设置相对最优两设置的混合风险,VERIFIED,configs/icml/miluv_directional_noise.md,miluv-axis-count,results/icml/miluv_directional_noise_pairs.csv.gz,results/icml/miluv_directional_noise.json
 MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度,VERIFIED,configs/icml/miluv_directional_noise.md,miluv-mixed-endpoint,results/icml/miluv_directional_noise_pairs.csv.gz,results/icml/miluv_directional_noise.json
+保持两个设备的原生轴边际概率时联合选择的方差膨胀和缩小因子可精确刻画,VERIFIED,configs/icml/native_pair.md,native-pair-spectral-guard,paper/icml2027/native_pair_appendix.tex,results/icml/native_pair_replay.json
+原生轴协同的外部HAR70与内部HARTH评分误差下降,VERIFIED,configs/icml/native_pair.md,native-pair-primary,results/icml/native_pair_subjects.csv,results/icml/native_pair_results.json
+原生轴协同可降低未来部署的误选代价,INCONCLUSIVE,configs/icml/native_pair.md,native-pair-later,results/icml/native_pair_subjects.csv,results/icml/native_pair_results.json
+给定选轴边际与解码器的实测后验最优协同评分改善上限,EXPLORATORY,src/native_pair_replay.py,native-pair-oracle,results/icml/native_pair_subjects.csv,results/icml/native_pair_oracle.json

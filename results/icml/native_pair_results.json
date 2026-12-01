@@ -1,0 +1,76 @@
+{
+  "har70": {
+    "subjects": 18,
+    "eligible_windows": 35051,
+    "possible_windows": 35296,
+    "audit_rmse": {
+      "paired": 0.10278040555331658,
+      "independent": 0.10350380930867392,
+      "time": 0.10506789243135622,
+      "conditional": 0.10540559926759036,
+      "free": 0.5504650650289141
+    },
+    "audit_regret": {
+      "paired": 0.007250928402673297,
+      "independent": 0.007288102039571408,
+      "time": 0.0025318212470965937,
+      "conditional": 0.0009462736662833258,
+      "free": 0.15334771199418334
+    },
+    "later_regret": {
+      "paired": 0.026809634612696493,
+      "independent": 0.02681095256081621,
+      "conditional": 0.026790619911625506,
+      "free": 0.06921660278754205,
+      "global": 0.06922084445397653,
+      "paired_audit": 0.007074542028481819,
+      "independent_audit": 0.007100910604693488
+    },
+    "primary_rmse_ratio": 0.9930108489707853,
+    "primary_interval": [
+      0.9908712296493225,
+      0.9946962079511612
+    ],
+    "subjects_lower_audit_mse": 18,
+    "variance_worse_window_fraction": 0.3710698866849442,
+    "largest_window_variance_ratio": 1.4964658476740664,
+    "largest_guard": 0.5000000000000003
+  },
+  "harth": {
+    "subjects": 8,
+    "eligible_windows": 24476,
+    "possible_windows": 24607,
+    "audit_rmse": {
+      "paired": 0.445467326036531,
+      "independent": 0.4500792974746652,
+      "time": 0.42192389792961904,
+      "conditional": 0.20517718814556596,
+      "free": 0.5344079552097307
+    },
+    "audit_regret": {
+      "paired": 0.024279319396688016,
+      "independent": 0.024748350859184462,
+      "time": 0.018626758693649575,
+      "conditional": 0.005920552434185372,
+      "free": 0.07424185963691579
+    },
+    "later_regret": {
+      "paired": 0.022887769204419966,
+      "independent": 0.02290349933761606,
+      "conditional": 0.02295360901104318,
+      "free": 0.037140789867058224,
+      "global": 0.03714096332639042,
+      "paired_audit": 0.03967056521527554,
+      "independent_audit": 0.04001619308392437
+    },
+    "primary_rmse_ratio": 0.989752980277006,
+    "primary_interval": [
+      0.9857075695910095,
+      0.9917686322670726
+    ],
+    "subjects_lower_audit_mse": 8,
+    "variance_worse_window_fraction": 0.4510007994282226,
+    "largest_window_variance_ratio": 1.4971346002558958,
+    "largest_guard": 0.5000000000000003
+  }
+}

@@ -1,0 +1,60 @@
+\section{Coordinating two fixed native axes}
+\label{app:native-pair}
+
+Suppose two devices each retain one native axis during a common forecast window. Their contributions to one issued score gap are $g=(g_i)$ and $h=(h_j)$ after subtracting an available anchor. The anchor score is a known constant. Let $p,q$ be strictly positive marginal probabilities on the two axis menus. If the axes $(I,J)$ have joint law $\Pi$ with those marginals, the estimated residual gap is $g_I/p_I+h_J/q_J$. It is unbiased for the dense score for every residual. The two-device case also covers two windows whose axes must be chosen before either residual is read.
+
+\paragraph{Exact variance effect.}
+Under independent draws, the variance is $V_0=V_p+V_q$, where the terms are the single-device variances. Write $P=\operatorname{diag}(p)$ and $Q=\operatorname{diag}(q)$ and define
+\[
+ B=P^{-1/2}(\Pi-pq^\top)Q^{-1/2}.
+\]
+For the same decoder and any residuals the coupled variance satisfies
+\begin{equation}
+ (1-\|B\|_2)\,V_0\ \le\ V_\Pi\ \le\ (1+\|B\|_2)\,V_0 .
+\label{eq:paired-guard}
+\end{equation}
+Both endpoints are attained when every axis has a nonzero forecast contrast.
+
+To prove this, put $u_i=g_i/p_i-\sum_k g_k$ and $v_j=h_j/q_j-\sum_k h_k$. The difference from independent sampling is $2(P^{1/2}u)^\top B(Q^{1/2}v)$. Apply the spectral norm bound and $2\sqrt{V_pV_q}\le V_p+V_q$. The matrix annihilates $\sqrt q$ on the right and $\sqrt p$ on the left. Thus its nonzero leading singular vectors give admissible mean-zero errors with equal marginal variances. A sign change gives the lower endpoint. If each contrast column is nonzero, it is possible to realize each error vector by choosing its residual projection independently along that contrast. The residuals can then be scaled to any common norm bound. The normalized operator is the finite maximal-correlation operator \citep{witsenhausen1975}, here used to give the exact pointwise inflation for a fixed native readout.
+
+\paragraph{A choice requiring only one probability transfer.}
+Consider $\Pi=pq^\top+\delta(e_i-e_k)(e_j-e_\ell)^\top$. This preserves the physical budget and every marginal inclusion probability. For fixed $i,k,j,\ell$, the constraint in~\eqref{eq:paired-guard} with tolerance $\gamma$ is
+\[
+|\delta|
+  \sqrt{p_i^{-1}+p_k^{-1}}
+  \sqrt{q_j^{-1}+q_\ell^{-1}}\le \gamma.
+\]
+Nonnegativity adds the smaller of the two cells from which the move removes mass. The change in pilot expected variance is linear in $\delta$. Its coefficient is twice the signed sum around this four-cell cycle in the matrix $C_{ij}=\mathbb E[g_i h_j]/(p_iq_j)$. Use the sign that reduces the objective and the largest feasible magnitude. With three axes on each device there are nine cycles. A pilot improvement is possible under any $\gamma>0$ exactly when $C$ has a nonzero cycle sum. Indeed, a strict cycle gives an admissible small step, and all cycle sums vanish precisely when $C_{ij}$ is a row term plus a column term, whose integral is the same under every coupling. Error-aware selection of the cycle uses the issued contrasts and joint pilot moment before seeing the two residuals. When two axes are available per device this also optimizes over all admissible couplings, since the feasible affine space has one degree of freedom.
+
+Changing the coupling can alter winner decisions even when the pointwise variance bound is small. For the additive two-device score, the absolute regret change of a single transfer is at most $|\delta|\,|\Delta|$ for a true gap $\Delta$. The four decisions are obtained by thresholding a sum of a row term and a column term. On any two-by-two block the thresholded decisions cannot form a checkerboard with ones at one diagonal and zeros at the other. Their signed cycle sum therefore has magnitude at most one. A later, separately fitted joint decoder may use interactions, so this latter bound is specific to the additive score.
+
+\paragraph{Relation to sample coordination.}
+Dependent sampling and fixed-marginal coordination have a long history in variance reduction and survey design \citep{benameur2004antithetic,tille2004coordinate}. Here the samples are native-axis settings chosen before a fixed forecast window. The score contributions depend on issued forecast contrasts. The variance comparison holds for each unobserved realization of the signal, and its sharp factor has the physical interpretation in~\eqref{eq:paired-guard}.
+
+\paragraph{Test on synchronized native accelerometers.}
+HARTH and HAR70+ each record a lower-back and thigh accelerometer at nominally 50~Hz on distinct participants \citep{harthdata,har70data}. We use the actual three axes per device and ignore activity annotations. An initial 16-frame common prefix issues both forecasts at once. The audit leads are four, eight and twelve samples after the prefix, and the deployment leads are sixteen, twenty-four and thirty-two samples after the prefix. The forecast fit uses eight HARTH subjects, a shared multivariate ridge correction to persistence, and six other subjects to calibrate the score anchor and residual moments in two prefix-motion bins. The covariance estimates and axis marginals are shared across the paired and independent policies. Each acquires exactly six scalar values. A time comparator reads each full three-axis vector on one selected audit lead, and a conditional-linear competitor can use the same two selected axes to estimate unobserved score components with bias. The paired rule uses one calibrated probability transfer with $\gamma=0.5$ in~\eqref{eq:paired-guard}.
+
+We freeze the forecast, calibration, and scoring code before the eight remaining HARTH participants and all 18 HAR70+ participants. The total is 59,527 nonoverlapping test windows. The primary result is the external ratio of root mean squared audit-gap errors, obtained by exact enumeration and equal participant weights. The paired rule gives 0.10278 versus 0.10350, ratio 0.9930 with subject bootstrap interval $[0.9909,0.9947]$. The ratio in the internal test is 0.9898 $[0.9857,0.9918]$. Every participant's average score MSE falls, though 37\% of external and 45\% of internal windows show larger conditional variance. The maximum conditional variance ratio is below $1.5$ in both cohorts. Independent parsing and direct squared-loss reconstruction match the two designs' MSEs over 11,819 test windows from four participants. The three native channels are recorded together and the restriction is emulated.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Mean score error and wrong-winner regret in the native accelerometer replay. The audit and later gaps average squared errors in $g^2$. Later comparisons use the same conditional deployment decoder for both lotteries. Time subsampling has a different within-window capability.}
+\label{tab:native-pair}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{HAR70+ external} & \multicolumn{3}{c}{HARTH internal}\\
+Rule & Audit RMSE & Audit regret & Later regret & Audit RMSE & Audit regret & Later regret \\
+\midrule
+Paired native axes & 0.10278 & 0.00725 & 0.026810 & 0.44547 & 0.02428 & 0.022888\\
+Independent native axes & 0.10350 & 0.00729 & 0.026811 & 0.45008 & 0.02475 & 0.022903\\
+Time subsampling & 0.10507 & 0.00253 & -- & 0.42192 & 0.01863 & --\\
+Conditional-linear axis pair & 0.10541 & 0.00095 & 0.026791 & 0.20518 & 0.00592 & 0.022954\\
+No reads & 0.55047 & 0.15335 & 0.069217 & 0.53441 & 0.07424 & 0.037141\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:native-pair} separates improving the exact score from using it to pick a forecast. The conditional audit decoder has the lowest audit regret in both cohorts. The later regret of the two axis lotteries is nearly the same. A secondary policy using the audit winner directly gives later regret 0.00707 (paired) and 0.00710 (independent) on external records. On internal records those values are 0.03967 and 0.04002, higher than their deployment-decoded alternatives.
+
+We also quantify the remaining room within the same fixed-marginal, fixed-decoder family. An oracle exposed to both residuals chooses the best guarded transfer separately for each window. Its external and internal RMSE ratios to independent readout are 0.9781 and 0.9646. If the oracle can choose any coupling without a variance cap, sorting the two score-error lists in opposite directions and overlapping their cumulative probability intervals gives the minimum attainable variance. Exchanging any same-order pair of positive masses toward opposite-order matches weakly decreases the cross product cost, proving optimality of this transport. Its RMSE ratios are 0.9587 and 0.9347. These hindsight calculations quantify the limited attainable gain from changing the joint randomization alone on these records.

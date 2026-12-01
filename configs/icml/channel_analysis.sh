@@ -15,6 +15,7 @@ case "${1:-stats}" in
     python src/turbine_power.py stats
     python src/deployment_geometry.py
     python src/ndbc_deployment.py stats
+    python src/native_pair.py stats
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -40,6 +41,12 @@ case "${1:-stats}" in
     python src/panel_audit.py panels
     python src/panel_audit.py stats
     python src/panel_replay.py
+    ;;
+  native-pair)
+    python src/native_pair.py fit
+    python src/native_pair.py test
+    python src/native_pair_replay.py
+    python src/native_pair_replay.py --oracle
     ;;
   miluv)
     python src/miluv_noise_source.py fetch
@@ -135,5 +142,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

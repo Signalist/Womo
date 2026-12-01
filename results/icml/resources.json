@@ -313,5 +313,22 @@
     "pilot_two_lead_noise_pairs": 3600,
     "held_out_two_lead_noise_pairs": 3600,
     "independently_decoded_messages": 24
+  },
+  "paired_native_accelerometers": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "publisher_zip_bytes": {
+      "har70.zip": 44267192,
+      "harth.zip": 310795012
+    },
+    "training_episodes": 41378,
+    "calibration_episodes": 31285,
+    "primary_external_episodes": 35051,
+    "primary_external_subjects": 18,
+    "internal_episodes": 24476,
+    "internal_subjects": 8,
+    "independent_replay_episodes": 11819,
+    "sharp_variance_checks": 1200,
+    "oracle_transport_checks": 60
   }
 }
