@@ -268,3 +268,9 @@ regional_feed_resistance:
   checks: 25 frozen grid settings and three boundary settings with exact rational resistor replay
   hardware: local serial CPU, no PDE solves and no training
   gpu: 0
+
+regional_read_objectives:
+  checks: five local totals, fixed threshold grids, all five original reads, 25 regional feed settings
+  finite_exception: 2986 exact rational reply intervals
+  hardware: serial local exact arithmetic, no PDE solve and no training
+  gpu: 0

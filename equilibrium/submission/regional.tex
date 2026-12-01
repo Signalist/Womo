@@ -82,7 +82,7 @@ When $c$ is read, an affine remote response satisfies $x(r)\ge (q-r)k$ for $k=3x
 
 Use $b=s(q-a),x=w-d_a$ at read $a$, with the slope from the lower bound. Here $r-x=p+d_a$ and $c+x=q-a+sa$. The latter decreases for $a\ge z$. For $a\le z$ its loss falls as $L=q-a$ increases, using the monotonicity with $m=q$. The hit $q-c=a+s(q-a)$ increases up to $p+d_a$ at $a=p$. For $a\ge p$ its loss against $L=a$ falls by the same argument. In both applications $L\ge p$ and $q<2/3$. The remaining hit $q-a$ is bounded by $H_*$. For read $b$, take $c=t(q-b),x=w-d_b$. The constant $r-x=p+d_b$ and the decreasing hit $c+x$ are bounded by $p+d_b$ everywhere. For $b\le w$, the two other hits $b+c,q-c$ attain their largest values at $b=w$, no larger than $p+d_b$. For $b\ge w$, $b+c\le H_*$ and $q-c=H_*+(1-2t)(q-H_*)$. The monotonicity applies again.
 
-For read $c$, set $b=0,x=k(q-c)$ with the balanced slope. The hit $q-a=c$ is below $H_*$. For $c\le z$, $c+x\le p$, and $r-x$ increases while $H_*=q-c$ decreases. For $z\le c\le r$, $L=H_*=(r+c)/2$ increases. The gap $c+x-L$ increases, so its positive pressure loss is largest at $r$. The other gap is $r-x-L=w-k/3-(1-2k)(L-p)$. Where it is positive it has the form $(1-2k)(m-L)$ with $m=p+(w-k/3)/(1-2k)\le1/2$ since $w\le1/6$. Its pressure loss is largest at $z$ by monotonicity. For $c\ge r$, $r-x\le c=H_*$ and $c+x=c+k(q-c)$, so its loss decreases. This attains $L_c$ over the full reply interval. The optimum rules in the display give zero loss when the appropriate region is free, completing all entries in Table~\ref{tab:read-regret}. The two-reply witnesses for $a$ remain sharp in number because the optimum split at either individual reply extends affinely over the remaining queried mass.
+For read $c$, set $b=0,x=k(q-c)$ with the balanced slope. The hit $q-a=c$ is below $H_*$. For $c\le z$, $c+x\le p$, and $r-x$ increases while $H_*=q-c$ decreases. For $z\le c\le r$, $L=H_*=(r+c)/2$ increases. The gap $c+x-L$ increases, so its positive pressure loss is largest at $r$. The other gap is $r-x-L=w-k/3-(1-2k)(L-p)$. Where it is positive it has the form $(1-2k)(m-L)$ with $m=p+(w-k/3)/(1-2k)\le1/2$ since $w\le1/6$. Its pressure loss is largest at $z$ by monotonicity. For $c\ge r$, $r-x\le c=H_*$ and $c+x=c+k(q-c)$, so its loss decreases. This attains $L_c$ over the full reply interval. The optimum rules in the display give zero loss when the appropriate region is free, completing its three same-region policy entries in Table~\ref{tab:read-regret}. The two-reply witnesses for $a$ remain sharp in number because the optimum split at either individual reply extends affinely over the remaining queried mass.
 
 \paragraph{Separate regional feed resistances.}\label{app:regional-feed-resistance}
 Keep nominal total flow and total effective conductance at one. A region with nominal flow share $z$ and linear series resistance $R_z$ has nominal internal parallel conductance $z/(1-\alpha)$ for $\alpha=R_z z\in[0,1)$. The feed uses fraction $\alpha$ of its path's nominal pressure drop. The flow fractions within a region still equal its branch conductance fractions. Weakening a set with nominal share $u$ by $\beta$ reduces the internal conductance by fraction $\theta=\beta u/z$. The new effective conductance is $z(1-\theta)/(1-\alpha\theta)$. Write the conductance lost in the two regions as $f(u)$ and $g(u)$, both of the form
@@ -108,16 +108,45 @@ For an allowed excess $\epsilon$, an exact feasible pressure $P$ at a witness gi
 Using $c_*\le7481/25000$, certified by the balance projection, gives an outward pressure upper bound of $.053142\%$ of nominal. All these statements are for linear hydraulic networks with one prescribed single-phase flow and known feed resistances.
 
 \paragraph{Sharp pressure thresholds on the five branches.}\label{app:five-branch-threshold}
-Write a limit in pressure as $\phi_\beta(h)$, $0\le h\le1$. For observed $a$, the largest attainable hit is $\max(q,1-a)$. For observed $c$, it is $\max(q,c+r)$. Each follows by maximizing each of the four hits over the remaining independent splits. The smallest attainable hits are given in the preceding proof. The decision is ambiguous exactly when the smallest hit is at most $h$ and the largest strictly exceeds $h$. The read regions for ambiguity are
+At a read value $t$, the range of the hit maximum $H$ has endpoints
 \[
-\begin{array}{c|cc}
-h & a\ {\rm observed} & c\ {\rm observed}\\
+\begin{array}{c|ll}
+\text{Read} & \text{Lower} & \text{Upper}\\
 \hline
-[1/3,q) & [q-h,h] & [q-h,\min(h,2h-r)]\\
-{}[q,1] & [0,1-h) & (h-r,q] .
+ a & \max(q-t,t,1/3) & \max(q,1-t)\\
+ b & \max((q+t)/2,1/3) & \max(q,1-t)\\
+ c & \max(q-t,t,(r+t)/2) & \max(q,r+t)\\
+ x & \max((q+t)/2,r-t) & q+t .
 \end{array}
 \]
-There is no ambiguity below $1/3$. The endpoints use acceptance at equality. For a uniform split of $(a,b,c)$ on the simplex with total $q$, the common marginal CDF at $s\in[0,q]$ is $D(s)=1-(1-s/q)^2$. The first row has probabilities $D(h)-D(q-h)$ and $D(\min(h,2h-r))-D(q-h)$. In the second row put $z=(1-h)/q$. The probabilities are $2z-z^2$ and $z^2$. Thus reading $c$ strictly lowers the ambiguity probability when $1/3\le h<r$ or $q\le h<1$, and ties elsewhere. Both reads still have at least one ambiguity for $1/3\le h<1$. With $q=3/5$ and $\beta=1/2$, a pressure limit of $1.5$ times nominal corresponds to $h=2/3$, giving $65/81$ and $25/81$. This calculation assumes no law for the remote split because the decision conditions on all its possible values.
+Reading $y=r-x$ gives the last row at $x=r-y$. The first three lower endpoints come from the all-reply rules above. When $x$ is known, setting $b=0$ reduces $q-a$ to $c$. Then the maximum of $q-c,c+x$ is minimized at $c=(q-x)/2$, with $r-x$ constant. This is a globally affine optimal policy, as is its version using $y$. To obtain the upper endpoints, maximize each hit separately over the remaining splits. These extrema and the convention that equality passes give the exact verdict whenever the reply determines it. A sound decision needs further verification exactly when the interval contains both a passing and a failing state.
+
+Consider the probability of an ambiguous read under a uniform local simplex and uniform remote split. The local share has CDF $F(u)=1-(1-u/q)^2$. All ambiguity probabilities vanish for $h<1/3$ or $h\ge1$. For $1/3\le h<q$, the ambiguous intervals for $a,b,c,x$ are respectively
+\[
+\begin{gathered}
+ [q-h,h],\quad [0,2h-q],\quad [q-h,\min(h,2h-r)],\\
+ [\max(0,r-h),\min(r,2h-q)] .
+\end{gathered}
+\]
+The CDF gives at least as much mass to the interval for $b$ as to the same-length interval for $a$. The interval for $c$ is a subset of that for $a$. For $1/3<h<r$, the probability at $c$ is $(3h-1)(1-h)/q^2$ while at $x$ it is $(3h-1)/r$, so $x$ wins exactly when $h<1-q^2/r$. This lower-cap crossover lies strictly between $1/3$ and $r$ if $q<(\sqrt7-1)/3$. For $r\le h<q$, the probability at $c$ equals $(2h-q)/q$, below $\min(1,(2h-q)/r)$ at $x$. At $h=1/3$, both $c$ and $x$ have zero ambiguity probability even though there are ambiguous replies of measure zero. For $q\le h<1$, put $z=(1-h)/q$. The probabilities are $2z-z^2,2z-z^2,z^2,(1-h)/r$ for $a,b,c,x$. This follows from the intervals $[0,1-h)$ at $a,b$, $(h-r,q]$ at $c$, and $(h-q,r]$ at $x$. Here $c$ is strictly best under the specified law. The example $q=3/5,\beta=1/2,h=2/3$ yields the exact rates in Table~\ref{tab:read-regret}. Under a different split law the ambiguity intervals still hold, and their probabilities change.
+
+\paragraph{A joint constraint on certificate and acceptance readout.}\label{app:read-objective-conflict}
+With regional feed fractions $\alpha_L,\alpha_R$, use the $f,g$ of Appendix~\ref{app:regional-feed-resistance}. Put $E=f(q)$, $G=g(r)$, and write the cap as $1/(1-K)$. For $\max(E,G)\le K<E+G$, only $f(c)+g(x)\le K$ can bind. Define the normalized lengths
+\[
+ A=1-f^{-1}(K-G)/q,\qquad B=1-g^{-1}(K-E)/r .
+\]
+For a read of $c$, a passing state always exists and a failure is possible exactly if $c>q(1-A)$. If $a$ or $b$ is read at $t$, a passing state uses $c=0$ and failure is possible exactly if $t<qA$. If the remote split is read, the ambiguity event is $x>r(1-B)$. Integrating under the same law gives $A^2,2A-A^2,B$ for these three cases. A read of $x$ or $y$ can attain the certificate optimum with only the original local region nonlinear. Set $b=0$ and balance $f(q-c)$ and $f(c)+g(x)$ over $[0,q]$, clipping $c$ to zero if $g(x)\ge f(q)$. The other remote hit is constant. The remote allocation is determined by the read and therefore affine.
+
+Take $q=3/5$, $\beta=1/2$, $K=1/3$, and $0\le\alpha_L,\alpha_R\le.39$. In this square the individual losses satisfy $\max(E,G)\le K<E+G$, and $f(q/2)<G<E$ excludes a zero-certificate-excess policy at $c$ when the remote region is affine. The other locations can attain zero. To bound the acceptance cost, write $\delta=E+G-K$, $\lambda=\alpha_L/2$, and $\mu=\alpha_R/2$. Inverting the loss functions gives $A=\delta(1-\lambda)/(E-\lambda\delta)$ and $B=\delta(1-\mu)/(G-\mu\delta)$. Since $\delta\le\min(E,G)$, $A\le\delta/E$ and $B\ge\delta(1-\mu)/G$. Using $(E-2(K-G))^2\ge0$ then gives
+\[
+ \frac{A^2}{B}\le\frac{G\delta}{(1-\mu)E^2}
+ \le\frac{G}{4(1-\mu)(K-G)}\le\frac38 .
+\]
+The last bound follows from $G/(1-\mu)\le1/5$ and $K-G\ge2/15$. Both $A$ and $B$ decrease in each feed fraction because the loss functions decrease at fixed hit. The square endpoints give $1/6\le A\le5/9$ and $B>32/125$. Thus $c$ uniquely minimizes ambiguity. Restricting to the zero-excess reads increases the probability by
+\[
+ \min\{2A(1-A),B-A^2\}>.16 .
+\]
+At the 25 fixed feed settings the increase ranges from $22.88$ to $49.93$ percentage points, rounded. At a certificate tolerance of $.06522\%$, the $c$-read exclusion remains certified at 24 of those settings. At the remaining setting $(\alpha_L,\alpha_R)=(0,.39)$, the globally affine rule $b=0$, $x=1009(q-c)/200000$ gives excess at most $.0649\%$ for every reply. To check it, subdivide $[0,q]$ into intervals $[l,u]$. The candidate pressure is convex in $c$, so its maximum on each interval is at an endpoint. The conditional optimum hit is at least $\max(f(q-u),V(l))$. A feasible balance trial at $l$ bounds $V(l)$ below by the smaller of its two hits, or by $f(l)$ when the balance clips at zero. With exact rational evaluations 2,986 intervals cover the reply domain. Thus $c$ meets both criteria at that finite-tolerance setting. The fallback in this comparison verifies the threshold verdict independently after one read. It can require measuring multiple blockage pressures. The result specifies no elapsed time or prevalence on a physical device.
 
 \paragraph{Optimal sequential certification.}\label{app:sequential-branch-reads}
 An exact branch read reveals one nominal share from $(a,b,c,x,r-x)$. A certificate must give the correct verdict for every feasible configuration with those readings. This is an instance of explorable uncertainty \citep{erlebach2021}, with two conservation constraints coupling the coordinates. We count individual reads with equal costs, allowing both early stopping and adaptive continuation.

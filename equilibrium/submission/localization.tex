@@ -28,25 +28,27 @@ Normalize the reply to $t\in[0,1]$. In the queried region a nonnegative affine a
 Take five parallel Darcy branches at unit total nominal conductance and unit discharge. Columns $0,1,2$ form a region of mass $q\in(1/2,2/3)$, and columns $3,5$ form a region of mass $1-q$. Each blockage weakens consecutive columns by the same fraction $\beta\in(0,1)$. For maximum pressure, each exact single-branch read in the three-branch region has a strictly positive minimum worst-reply excess if both regions must respond affinely. For columns $0,1$, this excess vanishes exactly when the queried region is allowed to respond nonlinearly. For column $2$ it vanishes exactly when the remote region is allowed to do so. Five branches are minimal for such a switch between two regions with a single-branch read in the same region.
 \end{proposition}
 
-At the same one-read budget, fixing where nonlinearity is allowed changes which read can attain a given tolerance. Table~\ref{tab:read-regret} gives the exact continuous-reply optima for one setting. The zero-loss rules use just one clipping operation. The proof gives two-reply witnesses and attaining policies for all $q,\beta$ in the proposition (Appendix~\ref{app:five-branch-switch}).
+At the same one-read budget, fixing where nonlinearity is allowed changes which read can attain a given tolerance. Table~\ref{tab:read-regret} gives the exact continuous-reply optima for one setting. The same-region zero-loss rules use one clipping operation. The proof gives two-reply witnesses and attaining policies for all $q,\beta$ in the proposition (Appendix~\ref{app:five-branch-switch}).
 
 \begin{table}[ht]
 \centering\small
-\caption{Minimum worst-reply maximum-pressure excess at $q=3/5,\ \beta=1/2$, in percent of nominal pressure. All policies use one exact read. Positive values are rounded.}\label{tab:read-regret}
-\begin{tabular}{@{}lrrr@{}}
+\caption{One-read comparison at $q=3/5,\ \beta=1/2$. The policy rows give minimum worst-reply certificate excess in percent of nominal pressure. The last row gives the probability of extra verification at a $1.5P_0$ cap with uniform splits. Positive entries are rounded.}\label{tab:read-regret}
+\begin{tabular}{@{}lrrrr@{}}
 \toprule
-Policy class & Column 0 & Column 1 & Column 2\\
+ & Col. 0 & Col. 1 & Col. 2 & 3 or 5\\
 \midrule
-Both affine & 1.495 & 0.773 & 1.922\\
-Only local may bend & 0 & 0 & 1.922\\
-Only remote may bend & 1.495 & 0.773 & 0\\
-Both may bend & 0 & 0 & 0\\
+Both affine & 1.495 & 0.773 & 1.922 & 0\\
+Only local may bend & 0 & 0 & 1.922 & 0\\
+Only remote may bend & 1.495 & 0.773 & 0 & 0\\
+Both may bend & 0 & 0 & 0 & 0\\
+\midrule
+Further checks (\%) & 80.25 & 80.25 & 30.86 & 83.33\\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \paragraph{Regional feed losses.}
-Give each region its own series feed resistance upstream of the split. At $q=3/5$ and $\beta=1/2$, the same localization and zero-loss rules persist in form when each feed independently consumes up to $39\%$ of its region's nominal path pressure. A comparison of three blockage losses also gives a regime where all reads have an affine optimum. At the finite tolerance $0.06522\%$, the original three wrong-region exclusions still hold on 24 of 25 tested feed settings. At the remaining setting a globally affine middle-read rule meets tolerance (Appendix~\ref{app:regional-feed-resistance}).
+Give each region its own series feed resistance upstream of the split. At $q=3/5$ and $\beta=1/2$, the same localization and zero-loss rules persist in form when each feed independently consumes up to $39\%$ of its region's nominal path pressure. A comparison of three blockage losses also gives a regime where all reads have an affine optimum. At the finite tolerance $0.06522\%$, the original three wrong-region exclusions still hold on 24 of 25 tested feed settings. At the remaining setting globally affine rules at columns 1 and 2 meet tolerance (Appendix~\ref{app:regional-feed-resistance}).
 
 \subsection{From pressure bounds to acceptance decisions}
 Write the five nominal branch shares as $(a,b,c,x,r-x)$, with $a+b+c=q$. The largest affected share over the blockage menu is
@@ -54,6 +56,9 @@ Write the five nominal branch shares as $(a,b,c,x,r-x)$, with $a+b+c=q$. The lar
  H=\max(q-a,q-c,c+x,r-x).
 \]
 An upper pressure limit corresponds to $H\le h$. Unlike the shared-allocation problem, this decision asks whether the actual flow passes the cap. With exact individual reads the optimal worst-case count is $3$ for $1/3\le h<q$, $2$ for $q\le h<1$, and $0$ otherwise. At a high cap $H\le h$ reduces to $c+x\le h$. The optimal first read in expectation compares two tail probabilities, whose order can reverse when the split distribution changes (Appendix~\ref{app:sequential-branch-reads}).
+
+\paragraph{Which read serves both goals?}
+At the $1.5P_0$ cap, column 2 uniquely minimizes the chance of further verification over all five reads under independent uniform regional splits. Minimizing the globally affine certificate excess instead chooses either remote column, raising the chance of further verification from $25/81$ to $5/6$. If nonlinearity is allowed in the original three-branch region only, the best read attaining the $0.06522\%$ certificate tolerance still needs verification with probability $65/81$. With separate regional feeds consuming up to $39\%$ of each path's nominal pressure, the penalty for requiring zero certificate excess with the original remote region held affine is at least 16 percentage points at the same pressure cap. At the finite certificate tolerance, the penalty remains on 24 of 25 feed settings (Appendix~\ref{app:read-objective-conflict}). These are probabilities under an illustrative distribution. The verdict itself is sound for every compatible split.
 
 \paragraph{What does sensor error change?}
 For a given true flow at high cap, reading $c,x$ matches the worst-error certifiability of measuring all five. This guarantee quantifies over all admissible reports of that flow. For a particular set of reports, extra measurements can still settle a decision. At low cap with $q=0.60$, $h=0.35$ and error radius $0.01$ of nominal total flow, four fixed branch reads are necessary and sufficient to match the all-read worst-error guarantee. At $h=0.342$ there is a feasible set of reports for which all five reads are necessary to obtain the all-read verdict. Appendix~\ref{app:interval-branch-decisions} gives the sharp interval test and explicit opposite-state witnesses. The results assume known regional totals. A strictly increasing common branch law changes the conversion from $h$ to pressure while preserving the maximum-pressure decisions (Appendix~\ref{app:common-branch-law}).
