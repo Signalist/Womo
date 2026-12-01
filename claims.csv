@@ -70,3 +70,8 @@ GPPO优势来自对当前流场的更大依赖,HYPOTHESIS,3b9d910; configs/icml/
 共享初态下稀疏探针动作选择的短期优势和较长时域代价,VERIFIED,configs/icml/new_menus.md,switch-bdcfb0e,results/icml/switch_horizon_test.csv,results/icml/switch_horizon_audit.json
 新频率记录上五秒与短时校准选择同一动作且固定低频平均超额较低,VERIFIED,configs/icml/new_menus.md,menu-af6afdb,results/icml/new_menu_test_outcomes.csv,results/icml/new_menu_means.csv
 受迫圆柱上区间警报能识别部分成对排序反转且与简单基线逐项比较,VERIFIED,configs/icml/new_menus.md,menu-af6afdb,results/icml/new_menu_test_scores.csv,results/icml/new_menu_rank_counts.csv
+秩二无偏线性固定轴的最坏方差与候选轴最小数,VERIFIED,configs/icml/three_direction.md,rank-two-proof,paper/icml2027/channel_theory.tex,results/icml/channel_geometry.pdf
+三方向对同预算完整向量抽样普遍有优势,FAILED,configs/icml/three_direction.md,flow-confirm,results/icml/packet_foil_confirm_directions.csv,results/icml/three_direction_summary.csv
+HAPT守护设计降低相对原始传感器轴的评分RMSE,VERIFIED,configs/icml/rank_two_frontier.md,hapt-official-test,results/icml/imu_raw.csv.gz,results/icml/imu_summary.csv
+PAMAP2守护设计在平均误差上优于较强双方向基线,UNRESOLVED,configs/icml/sensor_transfer.md,pamap2-protocol,results/icml/imu_transfer_subjects.csv,results/icml/imu_transfer_summary.csv
+最难窗口的事后尾部分析,EXPLORATORY,src/channel_tail.py,tail-5pct,results/icml/imu_tail_subjects.csv,results/icml/imu_tail_summary.csv

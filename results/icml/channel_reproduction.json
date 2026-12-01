@@ -1,0 +1,38 @@
+{
+  "review_archive_members": 106,
+  "sha256_for_every_offline_member_matched": true,
+  "deleted_and_rebuilt_products": 12,
+  "review_archive_sha256": "de67b458a609439d170ac319b1029f3a151800b5d4e3ba4ca310883f94f8908a",
+  "wearable_fresh_source_scores": {
+    "imu_channel_verification.json": "35588214d0d726fabc90ff9bd676a4252a753061266baf5a6c1f3f2bf73873f0",
+    "imu_pilot.json": "51d66cf82c068ce20a21646f6bc1faf157fb7ad4723c6ec78aa918c6702abb9b",
+    "imu_raw.csv.gz": "e2245234686ff9903a20d3380e9fbf7b68ba3d01bc2094565d45a5980a9ebf0c",
+    "imu_subjects.csv": "a64d0989a0731575bb9f3413ab904808968a2e61117b349ea4c3a6907924f873",
+    "imu_summary.csv": "12e90ae409af8a2d6be411c258fb110d430e438564ba4a492843d576fa00e7f2",
+    "imu_tail_subjects.csv": "6383a5e0b6d95fed2fa9de6610aba8868779dc0654712c3a495d87ffc8852670",
+    "imu_tail_summary.csv": "240fb1fff06ea556c4fdb142a0a4223987a804756f8c0fc4e04ee3f72bcd6679",
+    "imu_test_sources.json": "f4dc7842295a7a587a28d974ff8bed806ab07cfe2d86d335f4dc4096a5257906",
+    "imu_transfer_coverage.csv": "c024ba3b586357d6be879ca38ea3f2ff9120e2a1b5fd979a1de25d73600da376",
+    "imu_transfer_lock.json": "27b4136ed267d0f0b5faf6489c50cc325dfaaf1dce88d4d8af43464b5ef63828",
+    "imu_transfer_subjects.csv": "9b124d1bf211aebd64268737509e67bdd2ed40ad13102baa021be98298218cd1",
+    "imu_transfer_summary.csv": "12eca8a271da6821b4c078118ba569215b039afd5e91befb88dbfae27f6bd0d7"
+  },
+  "complete_flow_source_replays": {
+    "fsi": {
+      "packet_fsi_axis_lock.json": "60959fc24459fae41d8cd35cbb2d8e66c26e30f7f48194fb92f9b9658c6a6c24",
+      "packet_fsi_axis_pilot.csv": "2e24c8af8fe7cde7cbabea574d83ee21170938a6468af0ddbe0816343b04f94f",
+      "packet_fsi_bank.csv": "21115f51f309027ef8ca4596be08ae1c291d74e700a9625ff92e7386de692a3e",
+      "packet_fsi_bank_inputs.csv": "e277feed11a1e9825c579647a44d682aa892b250837ac2796e85e77d827ece15",
+      "packet_fsi_confirm_directions.csv": "394ca365d93c9e2e19b5b6c22a907cb095ca9709239bd6ee6d8463935c5fd29f",
+      "packet_fsi_confirm_inputs.csv": "5d95666dc17b34280ec7b2dcf85ff974196876bfac04ca627e1eb14a17dfa76b",
+      "packet_fsi_directions.csv": "e2143e69ad317735153dd07562e554c44c0ca1418685e1eb8ab81bf0b6deed54",
+      "packet_fsi_lock.json": "7facdcdcd80670e339f38a701ba639d032a90a0ecb7f4984d51951f430780322",
+      "packet_fsi_pilot.csv": "8d971c65ebc4e793287068b9668de3d4a78c41ffca2ff3e195a72c3d0f872d55",
+      "packet_fsi_pilot_inputs.csv": "b2226c77155b5d8a0c9e32bf4c6c257f54fff66b2a0cbe55d446f84168324a74",
+      "packet_fsi_swap.csv": "0a3d57eb498ad9f8c82f97e989171cf0271c4cd74e943dc2fd939ea13979c2dd",
+      "packet_fsi_test.csv": "be26f8bf3a3d098551531b4ba6be5fb0818826162965ee52f63c41e271e12ad8",
+      "packet_fsi_test_inputs.csv": "9ea369ec5a3f1076c00333ecbcde3dcd893495fdd0fdb35ead2e7ca221e92480"
+    }
+  },
+  "note": "Separate code within the same team audited the wearable matrix variances. Flow source replays download fresh inputs and use the same inference implementation."
+}

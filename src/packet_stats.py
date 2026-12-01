@@ -92,7 +92,10 @@ def stats():
                 lo,hi=np.quantile(ratios,[alpha,1-alpha])
                 rows.append(dict(scene=scene,model=m,metric=metric,raw=values[metric],relative=values[metric]/values.O,
                                  lower=lo,upper=hi,family=6 if alpha<.025 else 1,n_groups=len(joined.groupby("group")),n_records=len(joined)))
-            details.append(dict(scene=scene,model=m,**q,**values[scores.columns].to_dict()))
+            setup = dict(q)
+            setup["choice_at_zero"] = setup.pop("at_zero")
+            setup["choice_at_one"] = setup.pop("at_one")
+            details.append(dict(scene=scene,model=m,**setup,**values[scores.columns].to_dict()))
             paired.append(joined.reset_index().assign(scene=scene,model=m))
     pd.concat(paired,ignore_index=True).to_csv(OUT/"packet_by_record.csv",index=False)
     pd.DataFrame(details).to_csv(OUT/"packet_risks.csv",index=False)

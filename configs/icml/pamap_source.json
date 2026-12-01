@@ -1,0 +1,7 @@
+{
+  "url": "https://archive.ics.uci.edu/static/public/231/pamap2+physical+activity+monitoring.zip",
+  "sha256": "76b3580bd5a804121f507717cb498c66a312ef5c774f4a78ac470e6558add352",
+  "size": 688226940,
+  "catalog": "https://archive.ics.uci.edu/dataset/231",
+  "license": "CC BY 4.0"
+}

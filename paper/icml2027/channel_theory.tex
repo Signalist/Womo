@@ -1,0 +1,53 @@
+\section{What must the instrument measure?}
+Two teams issue vector forecasts of the same future trajectory. A verifier wants to determine which forecast had smaller squared error. At each lead it can retain one signed projection of the future vector. If it can rotate between leads, it can recover the score difference exactly. The more restrictive case is a transducer or linear readout configured once for a whole measurement window. Which direction should it use, and how much precision does this constraint cost? We study the information in the measurements after the forecasts have been issued. Neither the forecast computation nor the choice of a future control action receives a future label.
+
+Let $F,G,Y\in\mathbb R^{T\times p}$ be the two issued forecasts and their future verification target. Write $\ell_Y(F)=\|Y-F\|_F^2/(Tp)$. For any anchor $Z$ known before verification, set $D=G-F$, $R=Y-Z$, and $\Delta_Y=\ell_Y(F)-\ell_Y(G)$. Then
+\begin{equation}
+\Delta_Y=\Delta_Z+\frac{2}{Tp}\langle R,D\rangle_F .\label{eq:target}
+\end{equation}
+In particular, the midpoint $Z=(F+G)/2$ gives $\Delta_Z=0$. All measurements below estimate the unnormalized inner product. For errors in $\Delta_Y$, square the scale factor in~\eqref{eq:target}.
+
+A direction proportional to the row $D_t$ recovers that lead's contribution from a single scalar, including the zero-contrast case with zero decoding weight. More generally, for forecasts $F^{(1)},\ldots,F^{(m)}$, exact verification of every score difference at lead $t$ requires the row space of the deterministic linear measurement to contain every $F^{(j)}_t-F^{(1)}_t$. Sufficiency follows from~\eqref{eq:target}. For necessity, a missing contrast component gives two targets differing along the null space with identical readings and different scores. If the measurement subspace must stay fixed, it must contain the span across leads as well. A single fixed channel therefore suffices exactly for one forecast pair when $\mathrm{rank}(D)\leq1$. The need for randomization first arises at rank two.
+
+\section{One channel held through the window}
+Given $D$, draw a unit direction $q\in\mathbb R^p$ and weights $a\in\mathbb R^T$ before observing $Y$. At lead $t$ the instrument supplies $R_tq+\epsilon_t$ by subtracting the known projected anchor. The verifier returns $a^\top(Rq+\epsilon)$. The noise has conditional mean zero and covariance $\sigma^2 I$. Designs may depend on the forecasts and on separate pilot data. Conditional on them, unbiasedness for every $R$ means $\mathbb E X=D$ for $X=aq^\top$. For $\|R\|_F\le L$ the largest mean squared estimation error is
+\begin{equation}
+L^2\lambda_{\max}\!\left(\mathrm{Cov}(\mathrm{vec}\,X)\right)
+       +\sigma^2\mathbb E\|a\|_2^2 . \label{eq:minimax}
+\end{equation}
+A direction and its negative are the same physical axis when the decoder changes sign. The number of available axes counts possible settings conditional on the issued forecasts. Only one is sampled and used in a window.
+
+\paragraph{The sharp rank-two bound.}
+Suppose the thin singular value decomposition is $D=U\,\mathrm{diag}(s_1,s_2)V^\top$ with $s_1\ge s_2>0$. The minimum of~\eqref{eq:minimax} over all randomized unbiased linear designs is
+\begin{equation}
+\boxed{L^2s_1s_2+\sigma^2(s_1+s_2)^2.} \label{eq:opt}
+\end{equation}
+Three possible axes attain both terms simultaneously. With at most two axes the optimal residual-variance coefficient increases to $2s_1s_2$, with the same optimal noise coefficient. At rank one a deterministic query along the right singular direction incurs only the noise term. At rank zero the contrast is known.
+
+\paragraph{Construction.}
+Put $s=s_1+s_2$ and $c=\sqrt{s_1/(2s)}$. Choose $b=(1,0)$ with probability $s_1/(s_1+2s_2)$; choose each of $(c,\pm\sqrt{1-c^2})$ with probability $s_2/(s_1+2s_2)$. Set $q=Vb$ and $a=sUb$. The receiver needs only the chosen direction, temporal weights and the scalar readings. For $s_1=s_2$ the three undirected axes are separated by $60^\circ$. The design also handles two acceleration leads in three dimensions and any number of planar velocity leads.
+
+\paragraph{Proof.}
+Project each realized rank-one matrix to $A=U^\top X V$. Write $S=\mathrm{diag}(s_1,s_2)$ and $E=A-S$. Expanding the determinant and using $\mathbb E A=S$ gives $\mathbb E\det E=-s_1s_2$. On the four-dimensional Frobenius space of real $2\times2$ matrices the determinant is a quadratic form with eigenvalues $+1/2,+1/2,-1/2,-1/2$. Its negative eigenspace consists of symmetric trace-zero matrices. The trace of the covariance of $E$ on that subspace is at least $2s_1s_2$. Hence some unit residual has variance at least $s_1s_2$. With at most two axes we replace the decoder by its conditional mean given the axis, choosing a consistent sign. This reduces covariance, retains unbiasedness and leaves only two realized matrices. Their centered covariance has rank at most one, so the same trace bound now forces largest eigenvalue at least $2s_1s_2$.
+
+For the noise term, $\mathbb E\|a\|^2=\mathbb E\|X\|_*^2\geq\|\mathbb E X\|_*^2=s^2$. Here $\|\cdot\|_*$ is the nuclear norm. Under the proposed rule $A=sbb^\top$, $\mathbb E A=S$, and $E$ has entries $(u,v;v,-u)$ in row order. Direct substitution gives $\mathbb E u^2=\mathbb E v^2=s_1s_2/2$ and $\mathbb E uv=0$. In an orthonormal Frobenius basis the two nonzero covariance eigenvalues are both $s_1s_2$. Taking the two singular axes with probabilities $s_i/s$ instead gives one eigenvalue of $2s_1s_2$ and the same decoder norm. This proves both optima.
+
+\paragraph{A fixed menu supplied by the instrument.}
+For two preinstalled orthogonal planar axes, the price of the hardware restriction is computable from the forecasts alone. Let $d_x,d_y$ be the two columns of $D$ in that frame, both nonzero. Unbiasedness fixes the temporal weights on the two outcomes to $d_x/p$ and $d_y/(1-p)$. The covariance has rank one. Its only nonzero eigenvalue is
+\[
+\frac{1-p}{p}\|d_x\|^2+\frac{p}{1-p}\|d_y\|^2.
+\]
+Both this quantity and the white-noise coefficient are minimized at $p=\|d_x\|/(\|d_x\|+\|d_y\|)$. The best worst-direction variance coefficient is $2\|d_x\|\|d_y\|$. With $\rho=\langle d_x,d_y\rangle/(\|d_x\|\|d_y\|)$, the identity $\det(D^\top D)=s_1^2s_2^2$ makes its ratio to the three-direction bound
+\[
+\frac{2}{\sqrt{1-\rho^2}}.
+\]
+This ratio applies for rank two. It is a forecast-only price in worst-case variance; it requires no pilot labels. Large values occur when the two temporal column profiles are nearly parallel. The realized residual distribution can still make the native axes economical. This two-atom calculation uses the same norm-proportional sampling principle as atomic sparsification \citep{atomo}.
+
+\section{What a pilot can improve}\label{sec:frontier}
+Among designs that minimize the white-noise term, the entire remaining choice is a two-dimensional covariance. Equality in the nuclear-norm bound requires $\|a\|=s$ almost surely and $\langle UV^\top,aq^\top\rangle=\|a\|$. Equality in Cauchy--Schwarz therefore forces $q=Vb$ and $a=sUb$ for a unit $b$ up to the common sign. Unbiasedness centers the coefficients $(u,v)$ above. As $\det(S+E)=0$, taking expectations gives
+\[
+M=\mathbb E (u,v)^\top(u,v),\qquad M\succeq0,\qquad \mathrm{tr}\,M=s_1s_2 .
+\]
+Every such covariance is attainable. For a unit $h=(h_1,h_2)$ let $H$ have rows $(h_1,h_2)$ and $(h_2,-h_1)$. The line $S+tH$ intersects the rank-one cone at the roots of $s_1s_2+(s_2-s_1)h_1t-t^2=0$. Both matrices are positive semidefinite with trace $s$. Randomizing between the two roots to give $\mathbb Et=0$ yields $\mathbb Et^2=s_1s_2$. This realizes $M=s_1s_2hh^\top$. Mixing along the eigenvectors of $M$ gives every covariance with the stated trace.
+
+Write $J=U^\top R V$, $g=(J_{11}-J_{22},J_{12}+J_{21})^\top$. A given residual incurs variance $g^\top M g$, while its supremum over the unit Frobenius ball is $2\lambda_{\max}(M)$. If a pilot estimates $C=\mathbb E gg^\top$, minimizing $\mathrm{tr}(MC)$ subject to a worst-direction bound $\kappa s_1s_2$, $1\le\kappa\le2$, places fraction $\kappa/2$ of the variance along the smaller eigenvector of $C$ and the remainder along its orthogonal complement. This follows by diagonalizing $C$ and allocating as much trace as the cap permits to its less costly direction. At $\kappa=1$ the pilot has no effect. At $\kappa=2$ one can put all the variance in a rarely excited direction. The two-atom designs along $h=(1,0)$ and $(0,1)$ give the spectral and balanced oblique baselines. Each can beat the minimax design on a particular residual distribution.

@@ -1,0 +1,7 @@
+{
+  "axis": {
+    "deeponet-finetune": 1,
+    "unet-finetune": 1
+  },
+  "pilot_sha256": "4e0e046214fb45ba65e486a910294b29d451de25911a047251856bfdebfd8ac6"
+}

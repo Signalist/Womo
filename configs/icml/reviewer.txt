@@ -1,63 +1,14 @@
-Choosing a Flow Predictor from Sparse Calibration Measurements
+Comparing Vector Forecasts with One Fixed Measurement Direction
 
-From the extracted directory verify the files with sha256sum -c SHA256SUMS. The recorded core packages are in configs/requirements.txt. Python 3.12 with ordinary CPU PyTorch, numpy, pandas, scipy, scikit-learn and matplotlib suffices for the offline tables and figures.
+From the extracted folder, use sha256sum -c SHA256SUMS to check the snapshot. The package contains the anonymized paper sources, measurement rules, manifests of the publisher inputs, pilot locks, and the per-window or per-participant sufficient statistics behind the tables. The three flow datasets contribute 20 foil records, 12 fluid-structure records and 20 simulated convection trajectories. The accelerometer archive contains derived scores; original signals are fetched from UCI under CC BY 4.0.
 
-bash configs/icml/reproduce.sh flow-stats
-  Recompute the public flow comparisons, locked model choices on physical recordings, menu regret, area-weighted sparse checks, native policy comparisons, paired intervals and the primary ranking figure from supplied score records. This command runs offline.
+Offline: bash configs/icml/channel_analysis.sh stats
+Rebuilds the main cohort summaries and figure, and checks the geometry against finite enumeration and a Monte Carlo experiment. The included configs/requirements.txt records the base versions used. Python 3.12, NumPy, pandas, matplotlib, requests and h5py suffice for offline statistics. Rebuild the PDF with bash paper/icml2027/build.sh on a TeX Live installation.
 
-bash configs/icml/reproduce.sh quick
-  Also recompute the matched physical-observer and neural-controller summaries, action checks and prior digital experiments from the included records.
+From native raw recordings: bash configs/icml/channel_analysis.sh wearables
+Refits the HAPT ridge predictor on the official training subjects, enumerates each measurement lottery on both test panels, and compares direct matrix risk calculations to the enumerations. PAMAP2 window scores are produced under data/packet_value/pamap/scores. Its subject and placement sufficient statistics are included for offline replication. Source archives, versions, URLs, attribution and hashes are in configs/icml/{hapt,pamap}_source.json.
 
-bash configs/icml/reproduce.sh wake
-  Fetch the hashed cylinder velocity windows (150 MiB total), preprocessing and two checkpoints. Re-evaluate all interventions. The final audit also downloads one complete 375 MiB Arrow shard for comparison. Additional dependencies are requests, pyarrow, torch, tqdm and matplotlib. See configs/icml/cylinder_wake.md. Data and weights are obtained from the publisher subject to its terms.
+From original velocity releases and publisher models: bash configs/icml/channel_analysis.sh fsi (or foil or convection)
+Downloads the pinned weights and designated windows into a fresh project-local folder. Rebuilds the two-window correction bank, pilot, locks and future scores and compares outputs with the package where present. The default is two workers and two CPU threads per worker. The extra flow dependencies are recorded separately in configs/icml; the base needs compatible CPU PyTorch, torchvision, einops, PyYAML, tqdm and the recorded publisher dependencies. Source archives and pretrained weights are fetched under their upstream licenses. RealPDEBench data (CC BY-NC 4.0) and The Well data (CC BY 4.0) were used as described in their source releases.
 
-bash configs/icml/reproduce.sh convection
-  Download four short native test slices and the released FNO and U-Net weights. Recompute all hidden-velocity errors and check the original formatter and scaling in a separate rollout. Requires h5py, pyyaml, einops, safetensors and torch in the base Python. Installs isolated neuraloperator dependencies under cache/icml. Data and checkpoints are retrieved from the publisher; see configs/icml/buoyancy_assets.json.
-
-bash configs/icml/reproduce.sh hydro
-  Fetch the pinned HydroGym source and both public weight formats and install the CPU environment in cache/icml. Execute the canonical 100-action tests and the 32 perturbed starts for both policies. Replay all scored native steps and independently check the action map. The raw per-step records include actions, costs, dissipation and penalty. See configs/icml/kolmogorov.md.
-
-bash configs/icml/reproduce.sh simulate
-  Repeat all four numerical plant evaluations and the neural evaluations using the supplied fits. This writes locally to results/icml. Use a fresh extraction if preserving the original timing fields matters. A 100 ms deadline is enforced on the local clock, so a slower machine can legitimately produce different actions on timeout. All four blocks and the shadow solver are retained.
-
-bash configs/icml/reproduce.sh innovation
-  Execute the self-reading control on the full original neural cohorts and all three policies on fresh cases. Rebuild the signed endpoint diagnostic for both observers and the paired summary tables. Frozen specifications and ID ranges are in configs/icml/innovation.md.
-
-bash configs/icml/reproduce.sh pendulum
-  Run the five supplied GRU fits against Gymnasium 1.1.1 Pendulum-v1 using its own reset, step and reward function. The wrapper selects one noisy angle component per tick and does not reveal velocity. The optional environment dependency, if absent, is installed inside this extraction under cache/ with the wheel hashes in configs/icml/gym.lock. Source and version: https://github.com/Farama-Foundation/Gymnasium/tree/v1.1.1 . The quick mode uses an independent cost replay and does not require Gymnasium.
-
-bash configs/icml/reproduce.sh observers
-  Evaluate all ten budget-matched pendulum observers on the separate 256-episode cohort. Refit summaries use seed pairs and physical episodes as the resampling units. Audit the centered self-reading identity, ordinary weights against the earlier GRUs, and native rewards by execution.
-
-bash configs/icml/reproduce.sh train-observers
-  Regenerate the training and validation episodes, then independently train the ten matched fits. To evaluate these checkpoints in a new extraction, put the printed directory under runs/icml/pendulum_observers and run the observers command there.
-
-bash configs/icml/reproduce.sh train-pendulum
-  Regenerate independent training/validation trajectories via Gymnasium and train all five GRUs in an isolated local cache directory. The original five weights and learning curves are under runs/icml/pendulum.
-
-bash configs/icml/reproduce.sh drive
-  Rerun the separate 256-episode input-order test per plant and solver, paired under alternating and shuffled historical drives. Reproduce the eight adjusted primary endpoints and replay each executed word.
-
-bash configs/icml/reproduce.sh train
-  Generate neural training data, then fit ten models in a new local cache/fit-* directory. The packaged fits are preserved. The raw epoch losses and selected weights for the original runs are under runs/icml/learned. To score a refit, use it in place of the corresponding supplied fit in a fresh extracted copy.
-
-To compare an independently re-downloaded and scored set of forecasts, run python src/flow_verify.py /path/to/fresh/project from the distributed directory. The reference reproduction summary is results/icml/flow_reproduction.json.
-
-bash configs/icml/reproduce.sh prospective
-  In a fresh cache directory fetch the pinned measured NACA0025 and forced-cylinder windows, trained models and publisher code. Run calibration, lock decisions, then run held-out tests. Check one complete Arrow shard per scene, verify the publisher's scaling on an independent forward pass and compare the replay against the distributed choices and scores. Independently lock scouting decisions on the new physical blocks before fetching 400 future frames per setting, reproduce both durations, and check the correction size/alignment identity. A separate same-budget rule directly minimizes the measured cost of its frequency decisions on sparse calibration readings. Its new confirmation uses ten further disjoint blocks at 25 ms and the nine with 2 s of previously unseen labels. The pinned RealPDEBench dataset card specifies CC BY-NC 4.0, its model card CC BY 4.0, and the publisher code carries CC BY-NC 4.0. The reader fetches these inputs from their respective original repositories. The base environment needs pyarrow, torch, torchvision, einops, tqdm, matplotlib, pandas and requests. Exact additional base package versions are in configs/publisher-runtime.txt.
-
-bash configs/icml/reproduce.sh grid-area
-  Re-read the eight archived official test starts from The Well publisher, verify the velocity and coordinate hashes, enumerate every possible sparse audit and recompute physical-area scores. The input cases from The Well v2 shear flow (Rudy Morel) and PlanetSWE (Michael McCabe) are CC BY 4.0. Optional local NPZ archives can be given to src/grid_area.py fields --archive PATH. The phase sums supplied here suffice for offline verification.
-
-bash configs/icml/reproduce.sh long-flow
-  Execute both original policies for 96 post-prefix decisions on each of 12 matched starts at Re=32,40,48. The comparison includes probe feedback, donor actions and a development-fitted constant. Reintegrate every action and regenerate interval and equivalence tables.
-
-bash configs/icml/reproduce.sh flow-policies
-  Execute the eight new final checkpoints on 12 matched starts at Re=40, replay the actual actions and recompute the crossed seed/start-pair analysis, including the two published seed-30 policies from the long study. The native long-flow and new-seed computations require Linux CPU affinity and the isolated JAX environment.
-
-bash configs/icml/reproduce.sh train-flow-policies
-  Train the eight original PPO/GPPO recipes, 100 updates and 4,000 native transitions apiece. The original HydroGym trainer is MIT-licensed and is fetched from its pinned source. Run in a fresh extraction to preserve the packaged weights. This takes hours on a multi-core CPU. Use flow-policies to score the resulting final checkpoints.
-
-bash configs/icml/reproduce.sh transfer
-  Fetch the additional 0.6, 0.9 and 1.2 Hz records and fluid–structure interaction data from the pinned publisher bytes, then reproduce forecasts, sealed rank calls, and horizon-matched choices. A separate Burgers intervention branches all three commands from each common state. The final source audit independently re-reads publisher ranges. Use Python 3.12 with CPU PyTorch, numpy, pandas, scipy, scikit-learn, requests, pyarrow, matplotlib and tqdm. Review the protocol in configs/icml/new_menus.md. Calibration and test overviews and the foil re-selection sensitivity also run offline in flow-stats.
-Run python src/transfer_audit.py --compare /path/to/fresh/project from the reference directory to compare all new raw and derived results byte for byte on the recorded environment. The recorded comparison is results/icml/transfer_reproduction.json.
+Scope: two already issued forecasts, squared loss, one linear projection fixed through the window, conditionally unbiased linear decoding, white isotropic scalar readout noise for the noise result. The physical records begin with dense prefixes and emulate selective readout of an existing vector dataset. Participants, recordings and physical conditions determine the sampling units; multiple windows, placements and audit lattices from them are dependent.

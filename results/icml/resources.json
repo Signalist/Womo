@@ -178,5 +178,27 @@
     "tested_action_branches_per_start": 3,
     "test_integrators": 2,
     "notes": "One native range pass excludes small indices and shared model weights. The separate source-byte check reads velocity payloads again. Each test episode branches from its own post-prefix state in each integrator."
+  },
+  "fixed_axis": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "new_ridge_fits": 1,
+    "wearable_independent_test_subjects": [
+      9,
+      9
+    ],
+    "HAPT_test_windows": 5072,
+    "PAMAP2_placement_windows": 63022,
+    "flow_confirm_records": {
+      "foil": 20,
+      "fsi": 12,
+      "convection": 20
+    },
+    "confirm_windows_per_flow_record": 2,
+    "archive_bytes": {
+      "HAPT": 79596192,
+      "PAMAP2": 688226940
+    },
+    "notes": "Fixed linear readout emulated offline. Physical participants, recordings and conditions, rather than time windows or bootstrap draws, set the grouping."
   }
 }

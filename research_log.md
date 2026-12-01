@@ -72,3 +72,7 @@
 After the original experiments, froze a new calibration-only rank test and horizon-matched decisions before accessing 30 new cylinder frequency records (6f9c36b, decisions af6afdb), then transferred the warning to a previously unscored measured FSI geometry (13c3d5c, decisions 99d3462). Blind error predicts nearly all held-out pair orders. The bound abstains on the fine-tuned versus real-only DeepONet comparison and gets all issued orders right. Five-second recalibration does not improve the new operating choices. Sixty-four paired Burgers interventions reverse the short versus longer conclusion for sparse probe choices (decisions bdcfb0e). On the foil, re-selecting under independent condition resampling widens the percentage-gain risk ratio interval to 4.74–77.39. The best-model observation break-even interval spans zero. Moved policy checkpoint/train-seed comparisons into the appendices.
 
 Re-downloaded the new operating and FSI recordings, native weights and code into an empty project. All 23 physical and numerical result files matched by SHA-256. Re-read 312 independent velocity ranges and recomputed all 180 cylinder activity values using a framewise reduction (maximum error 1.25e-16). Removed a creation timestamp from an appendix figure so full offline rebuilding can reproduce its PDF bytes.
+
+## 固定单轴的标量预测评分
+
+冻结三方向构造后检验新流场时段，随后冻结秩二完整边界和 HAPT 跨参与者方案。看到 HAPT 的双斜轴胜出后，仅用 HAPT 训练组封存迁移规则，测试 PAMAP2。三个主流场均未胜过较强的完整向量抽样。PAMAP2 主比值为 1.0014，参与者区间跨一。两个测试集上的最高 5% 误差窗口在主结果已知后分析，属探索性检验。

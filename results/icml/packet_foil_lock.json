@@ -1,0 +1,34 @@
+{
+  "choices": {
+    "deeponet-finetune": {
+      "at_one": "B",
+      "at_zero": "B",
+      "free": "B",
+      "free_pilot_risk": 3.289355854485378e-05,
+      "paid": "F",
+      "scale": 1.0
+    },
+    "persistence": {
+      "at_one": "B",
+      "at_zero": "B",
+      "free": "B",
+      "free_pilot_risk": 4.811700303084392e-05,
+      "paid": "O",
+      "scale": 0.0
+    },
+    "unet-finetune": {
+      "at_one": "B",
+      "at_zero": "B",
+      "free": "B",
+      "free_pilot_risk": 6.725324005264966e-06,
+      "paid": "O",
+      "scale": 1.0
+    }
+  },
+  "files": {
+    "packet_foil_bank.csv": "a1592f8d3e2cdd567a11cd05f4f6be2b57002f771e2e3520ef606790f1639b81",
+    "packet_foil_bank_inputs.csv": "5ed6444e34911186ab01c3f2a66f9c93cffdb9be33ed6640f80d5640e3188785",
+    "packet_foil_pilot.csv": "4cec31f44a4d674adad487ac35d1d871326f591a0050b0d6a76818a555b216c3",
+    "packet_foil_pilot_inputs.csv": "fa26e5396d9721b0dd143491d22a802a7c84e503bfaa34e436112c176a4b58b2"
+  }
+}

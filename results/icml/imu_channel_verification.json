@@ -1,0 +1,10 @@
+{
+  "hapt": {
+    "group_design_cells": 27,
+    "max_abs_mse_error": 1.1107651257113993e-16
+  },
+  "pamap": {
+    "group_design_cells": 108,
+    "max_abs_mse_error": 8.881784197001252e-16
+  }
+}

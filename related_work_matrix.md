@@ -1,4 +1,13 @@
-# 直接前序与可证伪差别
+# 固定方向预测评分的直接前序
+
+| 研究 | 对应的贡献边界 |
+|---|---|
+| Wimmer、Wu、Zhang，ICALP 2014 | 给出非自适应随机迹估计的最优方差。两维各向同性特殊情形直接相关。当前目标允许独立时序权与物理轴，并在原残差的 Frobenius 球上考虑不等奇异值。[原文](https://arxiv.org/abs/1405.7112) |
+| Fitzsimons 等，UAI 2018 | 有限候选方向和最坏方差有明确前序，其查询是复二次型。[原文](https://arxiv.org/abs/1608.00117) |
+| ATOMO 与 Benzing 等 | 无偏原子抽样、按奇异值抽样及 Frobenius 风险最优的低秩近似均有前序。本研究关心指定方向及最坏方向方差。双斜轴是强基线。[ATOMO](https://papers.nips.cc/paper/2018/hash/33b3214d792caf311e1f00fd22b392c5-Abstract.html) · [ICML 2019](https://proceedings.mlr.press/v97/benzing19a.html) |
+| Active Testing 与目标导向实验设计 | 限标签预算选样及围绕目标函数设计观测有前序。当前的设计变量是标签的分量投影方向。[Active Testing](https://proceedings.mlr.press/v139/kossen21a.html) · [目标导向设计](https://arxiv.org/abs/1802.06517) |
+
+## 历史研究的前序
 
 本文考察相同测点、次数、能量下，**历史观测时序与未来命令时序的交互**。将初态对参数的解释投影掉属于经典回归与估计思想。在线部分更新、条件上下文和传感器设计都有直接前序。文献核查看到了足以排除通用算法首创性的重叠。本次增量的证据单位是两种非线性 PDE 中成对的历史与未来分支，以及估计器状态/参数互换对照。
 

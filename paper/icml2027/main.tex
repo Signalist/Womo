@@ -4,117 +4,37 @@
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb}
-\icmltitlerunning{Choosing a Flow Predictor from Sparse Calibration Measurements}
+\icmltitlerunning{Comparing Vector Forecasts with One Fixed Measurement Direction}
 \begin{document}
 \twocolumn[
-\icmltitle{Choosing a Flow Predictor from Sparse Calibration Measurements}
+\icmltitle{Comparing Vector Forecasts with One Fixed Measurement Direction}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
 \icmlaffiliation{anon}{Anonymous Institution}
-\icmlkeywords{physical forecasting, flow control, partial observability, evaluation}
+\icmlkeywords{forecast verification, experimental design, partial observation, minimax estimation}
 \vskip 0.3in
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-How should sparse measurements guide the choice of a flow predictor? On a measured hydrofoil we lock the model choices before testing at 14 new Reynolds numbers. Selecting the largest fractional improvement after a reading incurs 5.82 times the hidden velocity mean squared error of selecting the lowest updated error. Blind accuracy selects the same best model. The estimated improvement from updating that model instead of continuing its forecast is 0.35\%, with a resampling interval spanning zero. We test a calibration warning based on whether a model's correction can bridge its initial error gap. On previously unscored forced-cylinder and fluid--structure interaction records it issues 50 of 60 and 20 of 24 pairwise accuracy orders, all correct. Blind accuracy alone gets 59 and 24 correct. In a laboratory screen of three vibration frequencies, calibrating for five seconds yields the same ten choices as calibrating for 25 milliseconds. At five seconds their mean excess transverse activity is 8.94\%, compared with 0.89\% for a fixed frequency. These results quantify when sparse readings change a forecast, a model choice and a measured operating decision.
+How much of a future vector must be measured to compare two forecasts under squared loss? If the measurement direction can change at each lead, one scalar per lead recovers the score difference exactly. We study a channel whose direction must be chosen before verification and held through the forecast window. When the forecast difference has rank two, we give the sharp worst-case variance over unbiased linear estimators. Three possible directions suffice. Restricting the instrument to two possible directions doubles the optimal worst-direction variance, at equal sensitivity to white measurement noise. We characterize every residual covariance attainable at that minimum noise level. In an offline triaxial acceleration test, a pilot-guided design reduces verification RMSE by 33\% against a training-optimized native-axis lottery, while a two-direction oblique design is more accurate still. Transferred to nine participants wearing three accelerometers each, the pilot-guided design attains 1.001 times the RMSE of the better two-direction baseline. The worst-case guarantee and the empirical cost of requiring it can therefore be evaluated separately.
 \end{abstract}
-
-\section{Introduction}
-A team with a working flow forecast faces two distinct decisions. It can acquire an additional velocity reading for the current model, or it can choose which predictor to deploy under a common measurement budget. The first decision has an operational precedent. ECMWF began assimilating Aeolus winds in January 2020 after forecasts with the additional observations improved on forecasts without them \citep{ecmwfaeolus}. In sea-ice experiments, \citet{duran2024} compared two assimilation schedules by improvement against each analysis's own background and also evaluated absolute discrepancies. Their skill score concerns the analyzed state. Our forecast audit scores later, spatially hidden velocities. We ask what would happen if the improvement specific to each candidate were also used as a cross-model selection criterion. We treat this as a testable alternative selection rule.
-
-A laboratory with a sparse audit budget can compare both criteria directly. Use the first measurements to update every candidate. At later times use the same held-out measurement sites to score every issued forecast. Choose the model on calibration recordings, seal its identity, then evaluate it on different recordings. The question is how much this choice matters, whether a pilot can warn of a ranking reversal, and whether the chosen forecast leads to a better measured operating point.
-
-Let $B$ be the loss of the original forecast, $S$ that of restarting from the model's own intermediate predictions, and $O$ that of the same restart with the available readings inserted. The reading benefit is $S-O$. The net improvement from restarting with data is $(B-S)+(S-O)$. For models 1 and 2, the difference in reading benefit is $(S_1-S_2)-(O_1-O_2)$. The self-reference can thus determine the ordering. Forecast verification has long distinguished reference standards for skill scores \citep{murphy1992}. If all models share one positive pooled persistence loss $P$, skill $1-O/P$ ranks them exactly by updated accuracy. A model-specific $S$ instead quantifies what the data changed for that model. The unresolved empirical question is how often this matters for existing models and what decision it changes.
-
-If taking readings incurs cost $c$ in the same loss units, monitoring is worthwhile when $\min_m B_m-\min_m O_m>c$, assuming either model can be deployed and all candidates share the same cost. For an installed model, keep its identity fixed in this comparison. A self restart answers how much the supplied numbers changed an update that was going to run anyway. The blind continuation is the relevant alternative when the entire update is optional.
-
-\input{prospective.tex}
-
-\section{Relation to existing work and limitations}
-Observation-impact studies estimate how assimilated data change forecast error \citep{langland}. Relative to existing techniques, our contribution is the measured cost of a sparse-data selection rule frozen before the experimental test, and the accuracy and coverage of a calibration-only warning. The cylinder and convection releases establish forward-prediction benchmarks \citep{realpde,thewell}. \citet{rennwake} examine how different architectures retain energy across forecast horizons in experimental cylinder wakes. POBench-PDE compares operators trained from incomplete fields \citep{houpartial}. Here published weights share a sparse update budget and later measurements evaluate the choices they yield.
-
-Forecast verification distinguishes forecast quality from its value for a given decision \citep{murphy1993}. Decision-focused prediction explicitly defines loss through the optimization that uses a forecast \citep{elmachtoub}. On our measured menus all three outcomes are recorded, allowing an actual decision loss to be computed for each choice. The source benchmark evaluates forward prediction. Our question arises when using the change after a sparse update to compare models for deployment. Sparse evaluation itself has a long history in survey sampling and machine learning \citep{horvitz,kossen}. The deployment comparison includes a persistence forecast and the option to continue a blind forecast. With those alternatives available, a favorable reading gain must still translate into an advantage for the objective the user actually scores.
-
-The laboratory recordings cover short velocity histories following dense initialization, known measurement locations and a finite menu of tested settings. Unknown calibration, drift within a recording, actuator switching, force, drag and full-scale operation require different evidence. The number of distinct physical conditions limits inference. Start times, lattices and model pairs reuse the experiment that generated them. A separate numerical study of matched feedback follows the action-replay principle of \citet{mole}; supplementary results for individual checkpoints and refits appear in Appendix~\ref{sec:policyappendix}.
-
-\section{Conclusion}
-The fine-tuned foil model with the lowest final error can already be chosen on blind accuracy. Its additional benefit from readings is small and uncertain. Reporting the blind forecast, the self restart and the measured restart reveals both the large cost of a poor model choice and the much smaller value of activating the update. Across two further measured flows, the correction bound flags large separations while blind accuracy alone resolves nearly every pair. Longer calibration on the new cylinder menu leaves the 5 s choices unchanged, and fixed 0.6 Hz incurs much lower mean excess activity. The measured records support choices among scouted settings. Identifying a response to switching requires an intervention from a shared state.
-
+\input{channel_theory.tex}
+\input{channel_evaluation.tex}
 \section*{Impact Statement}
-The experiments use previously acquired laboratory velocity fields to score forecasts and to screen operating points already measured at each frequency. Feedback interventions are executed on numerical plants. Using the reported short forecasts for long operating decisions can favor a different setting.
-
+The measurements studied here are emulated on public experimental recordings and simulation outputs. The acceleration analysis compares forecast scores without using activity labels. It makes no health or participant-level performance assessment.
 \section*{AI Disclosure Statement}
-OpenAI Codex contributed substantively to literature search, hypotheses, experimental design, the mathematical argument, implementation, training and evaluation workflows, data processing, interpretation, figures and manuscript drafting. The agent selected and executed code that generated the synthetic trajectories from the stated numerical equations and processed the public recordings. Numerical programs computed the reference outcomes, statistics and figures. Verification included exact action-word checks, an alternative flat optimizer and a separate integration of each recorded action sequence. These are project-internal checks. The accompanying source, configurations and paired records expose the steps underlying the reported values.
-
+OpenAI Codex contributed to hypotheses, proofs, literature search, experiment specification, software, figures and writing. Computational checks of the acceleration results use a separate variance-formula implementation on the archived signals. Both implementations were produced within this project.
 \bibliography{refs}
 \bibliographystyle{icml2027}
 \clearpage
 \appendix
-\input{switching.tex}
-\input{flow_forecasts.tex}
-\input{flow_control.tex}
-\paragraph{How update computations change the apparent value of feedback.}
-In two one-dimensional controlled PDEs the same controller optimizes all $5^4$ feasible action words. Without new information, replanning selected the original commitment in all 13,824 paired checks. A learned observer can still change its state and the resulting actions when it receives its own predicted reading. On a partially observed pendulum, imposing a zero update at that reference and retraining under the same budget reduced the measured-versus-self benefit from 0.983 to 0.176 cost units. With actual readings the centered-minus-ordinary cost difference was $-0.018$ [$-0.068,0.039$]. The appendices give the model and planner interventions, five paired fits, two independent PDE solvers and native reward checks (Sections~\ref{sec:matchedplans} and~\ref{sec:pendtransfer}).
+\section{Data and implementation details}
+HAPT and PAMAP2 are distributed through the UCI Machine Learning Repository under CC BY 4.0. We take complete nonoverlapping blocks of 64 samples. With zero-based indexing, prefix frame 31 is the final observed reading and targets are frames 35 and 47. We standardize the last 16 accelerations relative to the last reading, append its three raw components, and use subject-weighted ridge regression with penalty 0.001 and an unpenalized intercept. Standardization uses training data only. The target is the future vector minus the last reading. For PAMAP2 we take even-indexed rows of the 100 Hz protocol logs. At each location we use all three $\pm16g$ channels in units of $g$, require finite values throughout the prefix and at both targets, and allow at most 2 ms deviation from 20 ms spacing through the last target.
 
+The native-axis competitor chooses one physical axis for both leads with sampling probability proportional to its estimated root second moment of the projected score contribution. Dividing its contribution by the sampling probability yields an unbiased estimate. All methods share forecasts, anchor and future leads within a named test. For the transfer interval we reselect the lower pooled denominator on each participant bootstrap draw. The counts of 5,072 and 63,022 describe recording windows. Nine participants supply the independent resampling units in each study. Code, subject-identifying benchmark indices, full HAPT window scores, placement-specific transfer counts, subject-level means and source checksums are specified in the reproduction materials.
+\section{What did the fresh readings change?}
+Before testing directional measurements, we separately froze a comparison of two restarts on other time windows in the same flow recordings. One uses the new sparse velocity readings. The other repeats the last prefix measurement and adds the average forecast correction from two earlier calibration windows. Both share the dense prefix and the learned dynamics. Relative to the measured restart's squared error, the stored-correction forecast incurs 9.78\% [7.92,11.58] more error on the foil, 0.086\% [0.026,0.150] on FSI, and 2.52\% [1.07,4.21] on convection. The six prespecified primary contrasts include swapping the two test corrections between their recipient windows. They use grouped percentile intervals with joint tail correction. Permuting those corrections also increases squared error for each primary model. The matched comparison asks whether a particular forecast correction benefits from seeing its recipient's current readings.
 
-\input{seed_cost_table.tex}
-\begin{figure*}[t]
-\centering\includegraphics[width=.84\textwidth]{policy_training_curves.pdf}
-\caption{Training cost of the eight native fits. Thin lines show each update's mean cost over 40 environment transitions. Thick lines give trailing ten-update means for the same seed. Each checkpoint is evaluated separately on the fixed starts in Table~\ref{tab:seeds}.}
-\label{fig:training}
-\end{figure*}
-
-\begin{figure*}[t]
-\centering\includegraphics[width=.96\textwidth]{flow_rankings.pdf}
-\caption{Does a better deployed model gain more from the readings? Horizontal position gives its reduction in measured error or native cost relative to the competitor (positive favors the fine-tuned DeepONet, U-Net or GPPO). Vertical position gives its extra benefit from actual readings relative to its matched reference (positive favors the same model). Points represent a Reynolds number, convection trajectory or pair of initial flows. Diamonds mark paired means. The cylinder and convection experiments resolve opposite mean benefit rankings. HydroGym resolves the cost advantage and leaves the benefit difference uncertain. Each panel uses its own units and scale.}
-\label{fig:flowrank}
-\end{figure*}
-\input{appendix.tex}
-\input{matched_plants.tex}
-\section{Detailed schedule and model comparisons}
-\paragraph{Historical phase determines the value of feedback for the fitted physics controller.}
-In FD Burgers the blind controller with a locked history attained mean cost 0.3434. Fresh readings lowered it to 0.3093. After a crossed history, the corresponding means were 0.3139 and 0.3100. The difference between feedback benefits was 0.0302 cost units. This mean benefit is concentrated in a subset of physical episodes. In FD Burgers the median paired interaction was zero, and the largest 26 of 512 interactions accounted for 76.7\% of the signed net interaction. Across cohorts 27--31\% of episodes had tied interactions (tolerance $10^{-10}$) and 18--21\% had negative interactions. Figure~\ref{fig:ecdf} shows the complete distributions. On the other three cohorts the same mean interaction was positive, with all four adjusted intervals above zero (Table~\ref{tab:interaction}). After a locked history the relative cost reductions ranged from 3.04\% to 9.94\%. After a crossed history they ranged from 0.47\% to 1.40\%. The latter reduction in FD Burgers was 1.24\% with an adjusted interval of $[-0.09,2.22]\%$, so this individual effect is unresolved. Figure~\ref{fig:feedback} reports all eight comparisons.
-
-\paragraph{Random scheduling largely recovers the historical information.}
-Before feedback, switching from locked to crossed lowered mean physical cost by 8.60\%, 2.58\%, 5.42\% and 2.68\% for FD Burgers, FD reaction--diffusion, Fourier Burgers and Fourier reaction--diffusion. Switching from crossed to random changed those costs by $-0.10\%$, $+0.09\%$, $+0.02\%$ and $+0.08\%$, with every pointwise paired 95\% interval containing zero. The largest absolute point estimate for crossed versus locked cost after feedback was 0.23\%. These results locate the large cost penalty in the schedule that systematically misses one phase at each site. They give no evidence for a general advantage of the engineered crossed order over matched random visits.
-
-\begin{table*}[t]
-\centering
-\caption{Historical modulation of feedback value $D$ in absolute cost units (in $10^{-3}$). Brackets are adjusted bootstrap intervals. The first column uses the full cohort. The model difference uses only the same 128 physical episodes and independently resamples neural seeds. This additional direct comparison was specified after the within-model analysis and adjusts its four contrasts as a separate family.}
-\label{tab:interaction}
-\small
-\begin{tabular}{llrrrr}
-\toprule
-Plant & Truth & Physics (512) & Physics (128) & Neural (128) & Physics minus neural (128)\\
-\midrule
-Burgers & FD & 30.2 [13.0,56.2] & 24.3 & 1.2 [$-5.5$,7.8] & 23.1 [2.3,65.5]\\
-Burgers & Fourier & 17.9 [11.3,26.2] & 21.1 & 0.2 [$-4.2$,5.3] & 20.9 [7.8,41.6]\\
-Reaction--diffusion & FD & 8.8 [6.6,11.4] & 9.2 & 2.0 [$-1.6$,6.1] & 7.2 [2.4,12.5]\\
-Reaction--diffusion & Fourier & 9.2 [6.6,11.9] & 6.4 & $-0.3$ [$-3.8$,4.0] & 6.7 [1.7,11.9]\\
-\bottomrule
-\end{tabular}
-\end{table*}
-
-
-
-\paragraph{Breaking the periodic drive weakens the interaction.}
-A new experiment pairs two command histories on 256 additional episodes per plant and solver. One alternates as before. For the other we randomly permute the interior 13 of 15 commands, preserving endpoints, signed totals, energy and duration. Within either command condition, the two sensor schedules see the same realized plant history. Across command conditions the fields at the decision origin can differ. All other inputs, priors and policies are shared. We froze a separate family of eight endpoints before running these episodes.
-
-Shuffling reduced $D$ by 0.0237 [0.0087, 0.0588] in FD Burgers and by 0.0156 [0.0054, 0.0274] in Fourier Burgers. The corresponding reductions for reaction--diffusion were 0.0094 [0.0062, 0.0132] and 0.0073 [0.0043, 0.0106]. All four adjusted intervals exclude zero. Shuffled $D$ point estimates ranged from $-0.00054$ to $+0.00065$. Three adjusted intervals lay within the prespecified $\pm0.003$ cost margin. Fourier Burgers remained unresolved, with interval $[-0.00429,0.00312]$. Among the 12,288 executions, two observed-policy boundary searches exceeded the deadline. Repeating those episode pairs in isolation gave the same actions and costs with no timeouts. The original executions enter all estimates.
-
-\paragraph{Small historical contrasts coexist with higher absolute neural costs.}
-For the learned controller all eight within-layout feedback reductions had adjusted intervals strictly above zero. They ranged from 9.65--10.52\% in Burgers and 4.12--6.50\% in reaction--diffusion. Yet for this same controller all four $D$ intervals include zero. On exactly the neural episodes, the direct physics-minus-neural contrast was positive in all four cohorts, including after adjusting for four comparisons. Comparing the two estimators on common episodes guards against inferring a difference from the significance of one result and the uncertainty of another. Neither the neural null intervals nor these direct contrasts establish that other learned observers cannot extract the historical response.
-
-On the same 128 FD Burgers cases with crossed history, the physical and neural blind costs were 0.2958 and 0.3296. With observation updates they were 0.2903 and 0.2961. The neural observer starts with more tracking error and recovers some of the difference. Appendix Table~\ref{tab:absolute} gives the matched costs for both layouts and all cohorts.
-
-
-\begin{figure*}[t]
-\centering\includegraphics[width=.9\textwidth]{interaction_ecdf.pdf}
-\caption{Complete empirical distributions of the physics controller's primary interaction in the original cohorts. At zero, approximately three in ten episodes tie. Positive values indicate a larger benefit of feedback after phase locking. The horizontal scale is linear near zero and logarithmic farther away. In cohort order FD Burgers, Fourier Burgers, FD reaction--diffusion and Fourier reaction--diffusion, the 26 largest observations account for 77\%, 58\%, 40\% and 43\% of the signed net interaction. All 512 episodes per curve enter the estimates.}
-\label{fig:ecdf}
-\end{figure*}
-\section{Transfer to a partially observed pendulum}\label{sec:pendtransfer}
-\input{pendulum.tex}
-\input{diagnostics_appendix.tex}
+Allowing a pilot to select among all available free alternatives, including continuing the original forecast, changes the deployment comparison. Against the pilot-selected paid approach the selected free-minus-paid error as a fraction of the measured restart's error is 0.73\% [$-1.37$,3.30] on the foil, $-12.05$\% [$-15.53$,$-8.54$] on FSI and 2.47\% [1.38,3.71] on convection. These are secondary pointwise intervals. Whether a new observation improves the useful forecast is a different empirical question from how precisely one can verify the resulting score difference. All restart choices and their pilot calibration are recorded in the supplement.
 \end{document}

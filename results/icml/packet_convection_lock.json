@@ -1,0 +1,34 @@
+{
+  "choices": {
+    "FNO": {
+      "at_one": "K",
+      "at_zero": "O",
+      "free": "K",
+      "free_pilot_risk": 0.02814862494410736,
+      "paid": "O",
+      "scale": 1.0
+    },
+    "UNetClassic": {
+      "at_one": "O",
+      "at_zero": "O",
+      "free": "C",
+      "free_pilot_risk": 0.0036047134028587427,
+      "paid": "O",
+      "scale": 1.0
+    },
+    "persistence": {
+      "at_one": "B",
+      "at_zero": "B",
+      "free": "B",
+      "free_pilot_risk": 0.017010657687022084,
+      "paid": "O",
+      "scale": 0.0
+    }
+  },
+  "files": {
+    "packet_convection_bank.csv": "a5f2af1e538dfbdfeb065b0b85c433eafc2616f31e853ce1a36c8519f3a46af1",
+    "packet_convection_bank_inputs.csv": "36abb23f22f8b36d174595fbc19834d759e349adaef1b1078020634b260c18c5",
+    "packet_convection_pilot.csv": "5d5e2c1662eb9301c62e96f379e49a944c187faf5488d9184c4e3ef2c6ca9f49",
+    "packet_convection_pilot_inputs.csv": "5143f14a9c86c148180f1d3eff39743d16e8b35332c94d9379a5a7d5d229245f"
+  }
+}
