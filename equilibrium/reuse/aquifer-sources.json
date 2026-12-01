@@ -1,0 +1,156 @@
+[
+  {
+    "site": "Herten",
+    "file": "section1.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Herten-analog.zip",
+    "member": "Herten-analog/data/section1.vti",
+    "bytes": 1497073,
+    "sha256": "40781ef7eb12ed602dea79e1227011e0bfc4d176bf481b1861faf4276eb89571",
+    "shape": [
+      140,
+      320
+    ],
+    "pitch_m": 0.05,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Herten",
+    "file": "section2.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Herten-analog.zip",
+    "member": "Herten-analog/data/section2.vti",
+    "bytes": 1495411,
+    "sha256": "63c1b1114ecfee28c2d74cd531d693b8c3d0b88b489866aa112d65c784f48d7b",
+    "shape": [
+      140,
+      320
+    ],
+    "pitch_m": 0.05,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Herten",
+    "file": "section3.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Herten-analog.zip",
+    "member": "Herten-analog/data/section3.vti",
+    "bytes": 1500721,
+    "sha256": "f176ed376fc9401f82bcbf760212d8bdea2074aaea011d6ac65b3fd14f2cea03",
+    "shape": [
+      140,
+      320
+    ],
+    "pitch_m": 0.05,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Herten",
+    "file": "section4.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Herten-analog.zip",
+    "member": "Herten-analog/data/section4.vti",
+    "bytes": 1493798,
+    "sha256": "0e7d0898a49f8b8bac702a439c111a8d68b958aa9e09495a97e582a404cdcab8",
+    "shape": [
+      140,
+      320
+    ],
+    "pitch_m": 0.05,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Herten",
+    "file": "section5.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Herten-analog.zip",
+    "member": "Herten-analog/data/section5.vti",
+    "bytes": 1493876,
+    "sha256": "99d2dac2f4ed19d09eb87494d17db64745656570eaf1c2648e94db681e69f534",
+    "shape": [
+      140,
+      320
+    ],
+    "pitch_m": 0.05,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Herten",
+    "file": "section6.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Herten-analog.zip",
+    "member": "Herten-analog/data/section6.vti",
+    "bytes": 1493829,
+    "sha256": "83fbc5f99782f0c20a500728f433f6ea5d6b42bab15cea00c4a3488e730fd408",
+    "shape": [
+      140,
+      320
+    ],
+    "pitch_m": 0.05,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Descalvado",
+    "file": "section-left.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Descalvado-analog.zip",
+    "member": "Descalvado-analog/data/section-left.vti",
+    "bytes": 120555,
+    "sha256": "9f5273ade7061f9afffd2e4a2066256a9ec54d906617cedc845afd9cc4d5da96",
+    "shape": [
+      58,
+      70
+    ],
+    "pitch_m": 0.1,
+    "flow_axis": "y"
+  },
+  {
+    "site": "Descalvado",
+    "file": "section-right.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Descalvado-analog.zip",
+    "member": "Descalvado-analog/data/section-right.vti",
+    "bytes": 119936,
+    "sha256": "dbfcd44d066a946ee2b5176557bca71bee7b97fbf487e163153589796c64303f",
+    "shape": [
+      58,
+      70
+    ],
+    "pitch_m": 0.1,
+    "flow_axis": "y"
+  },
+  {
+    "site": "Descalvado",
+    "file": "section1.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Descalvado-analog.zip",
+    "member": "Descalvado-analog/data/section1.vti",
+    "bytes": 480784,
+    "sha256": "6177e76ea2e734f6aeb4d1e2240578f8f3e4c49bb2179e7efe08b37f03d9c681",
+    "shape": [
+      58,
+      280
+    ],
+    "pitch_m": 0.1,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Descalvado",
+    "file": "section2.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Descalvado-analog.zip",
+    "member": "Descalvado-analog/data/section2.vti",
+    "bytes": 480855,
+    "sha256": "2a3a33109a5ec52256387f9fb87e2dcc58b652122c4c895a89a5040a964ed2c0",
+    "shape": [
+      58,
+      280
+    ],
+    "pitch_m": 0.1,
+    "flow_axis": "x"
+  },
+  {
+    "site": "Descalvado",
+    "file": "section3.vti",
+    "url": "https://store.pangaea.de/Publications/Bayer_et_al_2015/Descalvado-analog.zip",
+    "member": "Descalvado-analog/data/section3.vti",
+    "bytes": 480676,
+    "sha256": "c9eb2e20c1a2a13bb7e05f2226aeccca3897951c75d0afed2822bdd88638f141",
+    "shape": [
+      58,
+      280
+    ],
+    "pitch_m": 0.1,
+    "flow_axis": "x"
+  }
+]

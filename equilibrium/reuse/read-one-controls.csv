@@ -1,0 +1,176 @@
+panel,source,index,policy,group,column,lower,upper,decision,rounding_check
+development,S1,3,priced,21,29,0,8731424,pass,pass
+development,S1,3,disagreement,18,22,604595052,818958314,unresolved,unresolved
+development,S1,3,nearest,9,29,2183389019,2228218505,fail,fail
+development,S1,3,fixed,21,31,0,4372695,pass,pass
+development,S1,3,largest,21,29,0,8731424,pass,pass
+development,S1,4,priced,21,29,0,424839,pass,pass
+development,S1,4,disagreement,20,27,984375554,1029284605,fail,fail
+development,S1,4,nearest,21,29,0,424839,pass,pass
+development,S1,4,fixed,21,31,0,3465169,pass,pass
+development,S1,4,largest,0,0,1093794855,1137141793,fail,fail
+development,S2,1,priced,21,29,0,2484598,pass,pass
+development,S2,1,disagreement,1,4,873326172,921200379,fail,fail
+development,S2,1,nearest,21,29,0,2484598,pass,pass
+development,S2,1,fixed,21,31,0,1756856,pass,pass
+development,S2,1,largest,8,24,742780807,1045561573,fail,fail
+development,S2,11,priced,21,29,0,1237267,pass,pass
+development,S2,11,disagreement,13,6,817530717,1114324226,fail,fail
+development,S2,11,nearest,21,29,0,1237267,pass,pass
+development,S2,11,fixed,21,31,0,5039597,pass,pass
+development,S2,11,largest,3,9,672689669,990495819,fail,unresolved
+development,S3,6,priced,21,29,0,409934,pass,pass
+development,S3,6,disagreement,3,11,680549160,738820598,fail,unresolved
+development,S3,6,nearest,21,29,0,409934,pass,pass
+development,S3,6,fixed,21,31,0,2396167,pass,pass
+development,S3,6,largest,13,5,680601204,738800786,fail,unresolved
+development,S4,0,priced,21,29,0,673021,pass,pass
+development,S4,0,disagreement,16,16,908887038,1378984180,fail,fail
+development,S4,0,nearest,21,29,0,673021,pass,pass
+development,S4,0,fixed,21,31,0,1096360,pass,pass
+development,S4,0,largest,21,29,0,673021,pass,pass
+development,S4,10,priced,21,29,0,1207449,pass,pass
+development,S4,10,disagreement,20,27,1017537019,1060994134,fail,fail
+development,S4,10,nearest,21,29,0,1207449,pass,pass
+development,S4,10,fixed,21,31,0,1934498,pass,pass
+development,S4,10,largest,18,20,981242807,1110395156,fail,fail
+development,S5,6,priced,21,29,0,500288,pass,pass
+development,S5,6,disagreement,1,4,921390105,968292994,fail,fail
+development,S5,6,nearest,21,29,0,500288,pass,pass
+development,S5,6,fixed,21,31,0,7520537,pass,pass
+development,S5,6,largest,20,26,849032721,890841797,fail,fail
+development,S6,13,priced,21,29,0,820349,pass,pass
+development,S6,13,disagreement,1,4,833316575,868936694,fail,fail
+development,S6,13,nearest,21,29,0,820349,pass,pass
+development,S6,13,fixed,21,31,0,1611263,pass,pass
+development,S6,13,largest,0,0,825452578,984860388,fail,fail
+development,S7,8,priced,21,29,0,407640,pass,pass
+development,S7,8,disagreement,5,17,1100360162,1140126857,fail,fail
+development,S7,8,nearest,21,29,0,407640,pass,pass
+development,S7,8,fixed,21,31,0,2237414,pass,pass
+development,S7,8,largest,21,29,0,407640,pass,pass
+development,S7,13,priced,21,29,0,949508,pass,pass
+development,S7,13,disagreement,20,27,1033378613,1111857755,fail,fail
+development,S7,13,nearest,21,29,0,949508,pass,pass
+development,S7,13,fixed,21,31,0,1883482,pass,pass
+development,S7,13,largest,21,29,0,949508,pass,pass
+development,S9,0,priced,21,29,0,10707739,pass,pass
+development,S9,0,disagreement,16,16,971361814,1007614162,fail,fail
+development,S9,0,nearest,21,29,0,10707739,pass,pass
+development,S9,0,fixed,21,31,0,11132778,pass,pass
+development,S9,0,largest,20,26,510233320,624853163,pass,unresolved
+development,Tarbert,29,priced,15,11,0,23129858,pass,pass
+development,Tarbert,29,disagreement,21,30,2183330262,2231710372,fail,fail
+development,Tarbert,29,nearest,15,11,0,23129858,pass,pass
+development,Tarbert,29,fixed,21,31,1687218628,2231710372,fail,fail
+development,Tarbert,29,largest,21,29,2125062375,2231710372,fail,fail
+development,Upper Ness,38,priced,1,3,0,92184566,pass,pass
+development,Upper Ness,38,disagreement,4,12,980363578,1109859081,fail,fail
+development,Upper Ness,38,nearest,1,5,70800890,91699951,pass,pass
+development,Upper Ness,38,fixed,21,31,1061141041,1110462320,fail,fail
+development,Upper Ness,38,largest,9,27,1086404077,1110703044,fail,fail
+development,Upper Ness,39,priced,1,3,216611384,226021600,pass,pass
+development,Upper Ness,39,disagreement,10,30,1500675728,1563810897,fail,fail
+development,Upper Ness,39,nearest,21,29,1473381222,1563810897,fail,fail
+development,Upper Ness,39,fixed,21,31,1451327383,1563810897,fail,fail
+development,Upper Ness,39,largest,7,21,1687966782,1787966560,fail,fail
+development,Upper Ness,41,priced,1,3,0,276769518,pass,pass
+development,Upper Ness,41,disagreement,2,7,1013751558,1021027669,fail,fail
+development,Upper Ness,41,nearest,1,5,0,249793859,pass,pass
+development,Upper Ness,41,fixed,21,31,904674321,1021027672,fail,fail
+development,Upper Ness,41,largest,1,3,0,276769518,pass,pass
+development,Upper Ness,54,priced,15,11,0,128066144,pass,pass
+development,Upper Ness,54,disagreement,13,7,807191263,3048544590,fail,fail
+development,Upper Ness,54,nearest,15,13,0,129052368,pass,pass
+development,Upper Ness,54,fixed,21,31,2762825262,2911375269,fail,fail
+development,Upper Ness,54,largest,15,11,0,128066144,pass,pass
+development,Upper Ness,84,priced,21,29,0,261704,pass,pass
+development,Upper Ness,84,disagreement,15,12,1120756135,1184655301,fail,fail
+development,Upper Ness,84,nearest,21,29,0,261704,pass,pass
+development,Upper Ness,84,fixed,21,31,0,2307503,pass,pass
+development,Upper Ness,84,largest,15,11,1039403547,1184655301,fail,fail
+holdout,Tarbert,12,priced,21,29,0,4309446,pass,pass
+holdout,Tarbert,12,disagreement,13,5,1930690955,2541151454,fail,fail
+holdout,Tarbert,12,nearest,21,31,0,4299897,pass,pass
+holdout,Tarbert,12,fixed,21,31,0,4299897,pass,pass
+holdout,Tarbert,12,largest,21,29,0,4309446,pass,pass
+holdout,Tarbert,23,priced,21,29,0,3314716,pass,pass
+holdout,Tarbert,23,disagreement,19,23,1609553261,4287793163,fail,fail
+holdout,Tarbert,23,nearest,21,29,0,3314716,pass,pass
+holdout,Tarbert,23,fixed,21,31,0,11780725,pass,pass
+holdout,Tarbert,23,largest,20,26,3970670130,4123466986,fail,fail
+holdout,Tarbert,24,priced,15,11,0,1790500,pass,pass
+holdout,Tarbert,24,disagreement,1,4,827705879,1125468930,fail,fail
+holdout,Tarbert,24,nearest,15,13,0,284215,pass,pass
+holdout,Tarbert,24,fixed,21,31,947399169,961226892,fail,fail
+holdout,Tarbert,24,largest,16,14,559210314,576963652,pass,pass
+holdout,Tarbert,26,priced,21,29,0,1660977,pass,pass
+holdout,Tarbert,26,disagreement,21,29,0,1660977,pass,pass
+holdout,Tarbert,26,nearest,21,29,0,1660977,pass,pass
+holdout,Tarbert,26,fixed,21,31,0,1489048,pass,pass
+holdout,Tarbert,26,largest,9,27,2507426319,11850806046,fail,fail
+holdout,Tarbert,29,priced,21,29,0,2507115,pass,pass
+holdout,Tarbert,29,disagreement,7,21,3258667963,3457953957,fail,fail
+holdout,Tarbert,29,nearest,21,29,0,2507115,pass,pass
+holdout,Tarbert,29,fixed,21,31,0,18922160,pass,pass
+holdout,Tarbert,29,largest,8,24,927499421,9064888923,fail,fail
+holdout,Tarbert,30,priced,17,17,0,752448,pass,pass
+holdout,Tarbert,30,disagreement,20,27,903151583,911904979,fail,fail
+holdout,Tarbert,30,nearest,21,29,816178267,823561239,fail,fail
+holdout,Tarbert,30,fixed,21,31,904244503,2090786917,fail,fail
+holdout,Tarbert,30,largest,18,20,0,1930720,pass,pass
+holdout,Upper Ness,38,priced,12,2,38339847,159491461,pass,pass
+holdout,Upper Ness,38,disagreement,13,7,732724777,738808324,fail,fail
+holdout,Upper Ness,38,nearest,1,5,703113324,750945712,fail,fail
+holdout,Upper Ness,38,fixed,21,31,732015824,738799685,fail,fail
+holdout,Upper Ness,38,largest,12,2,38339847,159491461,pass,pass
+holdout,Upper Ness,39,priced,16,14,570961068,649924931,pass,unresolved
+holdout,Upper Ness,39,disagreement,14,9,1422975547,1446658835,fail,fail
+holdout,Upper Ness,39,nearest,21,29,1002873312,1034086161,fail,fail
+holdout,Upper Ness,39,fixed,21,31,1039665429,1446658835,fail,fail
+holdout,Upper Ness,39,largest,19,23,1380904568,1422380129,fail,fail
+late,Upper Ness,49,priced,21,29,47219255,253961937,pass,pass
+late,Upper Ness,49,disagreement,18,21,468406046,677066210,unresolved,unresolved
+late,Upper Ness,49,nearest,21,29,47219255,253961937,pass,pass
+late,Upper Ness,49,fixed,21,31,28775094,243870145,pass,pass
+late,Upper Ness,49,largest,17,17,479637596,626756836,pass,unresolved
+holdout,Upper Ness,50,priced,18,20,523251749,565969317,pass,pass
+holdout,Upper Ness,50,disagreement,16,16,1260358938,1720930305,fail,fail
+holdout,Upper Ness,50,nearest,9,29,1260358938,1273491130,fail,fail
+holdout,Upper Ness,50,fixed,21,31,1260358938,1273491130,fail,fail
+holdout,Upper Ness,50,largest,18,20,523251749,565969317,pass,pass
+holdout,Upper Ness,57,priced,17,17,0,576179,pass,pass
+holdout,Upper Ness,57,disagreement,2,8,808833267,816040553,fail,fail
+holdout,Upper Ness,57,nearest,15,13,807688266,816336282,fail,fail
+holdout,Upper Ness,57,fixed,21,31,807688266,816336282,fail,fail
+holdout,Upper Ness,57,largest,2,6,808833267,816040553,fail,fail
+holdout,Upper Ness,63,priced,17,17,0,45732790,pass,pass
+holdout,Upper Ness,63,disagreement,13,5,1825451567,1957698277,fail,fail
+holdout,Upper Ness,63,nearest,21,31,1825451567,1957698277,fail,fail
+holdout,Upper Ness,63,fixed,21,31,1825451567,1957698277,fail,fail
+holdout,Upper Ness,63,largest,17,17,0,45732790,pass,pass
+holdout,Upper Ness,71,priced,21,29,0,495202,pass,pass
+holdout,Upper Ness,71,disagreement,10,30,2521599351,25789399447,fail,fail
+holdout,Upper Ness,71,nearest,21,29,0,495202,pass,pass
+holdout,Upper Ness,71,fixed,21,31,0,5227469,pass,pass
+holdout,Upper Ness,71,largest,9,27,1180225808,1326555042,fail,fail
+holdout,Upper Ness,79,priced,7,21,0,8663057,pass,pass
+holdout,Upper Ness,79,disagreement,9,28,900414958,906544550,fail,fail
+holdout,Upper Ness,79,nearest,21,29,900414958,906544550,fail,fail
+holdout,Upper Ness,79,fixed,21,31,675085091,907644462,fail,unresolved
+holdout,Upper Ness,79,largest,9,27,719448297,724374023,fail,fail
+holdout,Upper Ness,80,priced,21,29,0,55577036,pass,pass
+holdout,Upper Ness,80,disagreement,20,27,1635373425,1767544056,fail,fail
+holdout,Upper Ness,80,nearest,21,29,0,55577036,pass,pass
+holdout,Upper Ness,80,fixed,21,31,0,57484879,pass,pass
+holdout,Upper Ness,80,largest,21,29,0,55577036,pass,pass
+holdout,Upper Ness,81,priced,21,29,0,166487137,pass,pass
+holdout,Upper Ness,81,disagreement,20,27,4283968133,4619131470,fail,fail
+holdout,Upper Ness,81,nearest,21,29,0,166487137,pass,pass
+holdout,Upper Ness,81,fixed,21,31,0,183266760,pass,pass
+holdout,Upper Ness,81,largest,21,29,0,166487137,pass,pass
+rocks,berea,3,priced,21,29,0,647237,pass,pass
+rocks,berea,3,disagreement,12,3,1232553885,1338559931,fail,fail
+rocks,berea,3,nearest,21,29,0,647237,pass,pass
+rocks,berea,3,fixed,21,31,0,548440,pass,pass
+rocks,berea,3,largest,15,11,1004686755,1372955238,fail,fail

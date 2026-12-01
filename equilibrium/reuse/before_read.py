@@ -91,7 +91,7 @@ class Location:
             self.points[value] = [bracket,None]
         bounds, ref = self.points[value]
         if refine and ref is None and bounds[0] <= LIMIT:
-            if self.budget['lp']+M+1 > LP_CAP or process_time()-self.budget['start'] > CPU_CAP:
+            if self.budget['lp']+M+1 > self.budget.get('lp_cap',LP_CAP) or process_time()-self.budget['start'] > self.budget.get('cpu_cap',CPU_CAP):
                 return bounds
             sub = condition(self.row,self.query,value)
             _, anchor = price(sub,self.cert,self.query)
@@ -115,7 +115,7 @@ class Location:
 
     def sharpen_failure(self, value):
         bounds, ref = self.points[value]
-        if ref is None or self.budget['lp']+M+2 > LP_CAP or process_time()-self.budget['start'] > CPU_CAP:
+        if ref is None or self.budget['lp']+M+2 > self.budget.get('lp_cap',LP_CAP) or process_time()-self.budget['start'] > self.budget.get('cpu_cap',CPU_CAP):
             return None
         sub = condition(self.row,self.query,value)
         joints,individual = sharpen(sub,ref)
@@ -151,7 +151,7 @@ class Location:
                 accepted.append([lo,hi,cap])
                 continue
             mid = (lo+hi)//2
-            if depth == 9 or mid in (lo,hi) or process_time()-self.budget['start'] > CPU_CAP:
+            if depth == 9 or mid in (lo,hi) or process_time()-self.budget['start'] > self.budget.get('cpu_cap',CPU_CAP):
                 return dict(status='unresolved',interval=[lo,hi],cap=cap)
             bounds = self.point(mid,True)
             if bounds[0] > LIMIT:

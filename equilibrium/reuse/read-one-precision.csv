@@ -1,0 +1,15 @@
+panel,source,index,policy,assembly,lower,upper,decision
+development,S2,11,largest,head,672653767,990564859,fail
+development,S2,11,largest,flux,672653767,990564859,fail
+development,S3,6,largest,head,680397177,738893332,fail
+development,S3,6,largest,flux,680397177,738893332,fail
+development,S9,0,largest,head,510059423,624857993,pass
+development,S9,0,largest,flux,510059423,624857993,pass
+holdout,Upper Ness,39,priced,head,570848373,649909670,pass
+holdout,Upper Ness,39,priced,flux,570848373,649909670,pass
+holdout,Upper Ness,49,coarse,head,660383939,673878490,fail
+holdout,Upper Ness,49,coarse,flux,660383939,673878490,fail
+holdout,Upper Ness,55,coarse,head,0,478691423,pass
+holdout,Upper Ness,55,coarse,flux,0,478691423,pass
+holdout,Upper Ness,79,fixed,head,675001468,907589664,fail
+holdout,Upper Ness,79,fixed,flux,675001468,907589664,fail

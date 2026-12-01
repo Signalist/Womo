@@ -5,7 +5,6 @@ import csv
 import gzip
 import hashlib
 import json
-from pathlib import Path
 import sys
 from time import perf_counter, process_time
 
@@ -14,13 +13,15 @@ import numpy as np
 from absolute import PATH, records
 from fixed_geometry import Independent, N, Plenum, materials, nominal_field
 from pressure_gap import HERE, read
-from read_one import (ACTIVE, LIMIT, MENU, condition, evaluate, fresh, label, observe, physical_label,
+from read_one import (LIMIT, MENU, condition, evaluate, fresh, label, observe, physical_label,
                       policies, price, state)
 from spe10 import reservoir
 
 DEV = HERE / 'read-one-development.json.gz'
 TEST = HERE / 'read-one-holdout.json.gz'
 LOCK = HERE / 'read-one-fixed.json'
+ROCKS = HERE / 'read-one-rocks.json.gz'
+ORACLE = HERE / 'read-one-hindsight.json.gz'
 
 
 def write(path, obj):
@@ -35,7 +36,6 @@ def local_result(row, cert, field, check_field, idx, stored=None, verify=False):
     assert value == observe(check_field, row, choice)
     if verify:
         assert stored is not None
-        from read_one import price
         sub = condition(row, choice, value)
         screened, _ = price(sub, cert, choice)
         assert (label(screened) == 'unresolved') == (stored['refined'] is not None)
@@ -101,25 +101,42 @@ def fixed_location():
                 capped_total=rank(idx)[1], development_sha256=hashlib.sha256(DEV.read_bytes()).hexdigest())
 
 
-def holdout(verify):
-    lock = json.loads(LOCK.read_text())
-    assert lock == fixed_location()
-    archive = read(TEST.name) if verify else []
-    start, wall = process_time(), perf_counter()
-    head, flux = Independent(N), Plenum()
+def windows():
     raw = reservoir()
-    outputs = []
-    lp = 0
     for i, layer in enumerate(raw[0, :, 32:64, 22:38]):
-        assert process_time() - start < 420 and lp < 20000
         assert (layer>0).all() and np.array_equal(layer, raw[1, i, 32:64, 22:38])
         digest = hashlib.sha256(layer.astype('<f8').tobytes()).hexdigest()
         material = np.repeat(layer, 2, axis=1) / np.sqrt(layer.min()*layer.max())
+        yield ('Tarbert' if i<35 else 'Upper Ness'), i+1, digest, material
+
+
+def rock_windows():
+    from development import section
+    from service import volume
+    for name, offset in [('berea',200), ('bei',400)]:
+        raw = volume(name)
+        for i in range(16):
+            matrix, info = section(raw[offset:], name, i)
+            yield name, i, info['hash'], matrix
+
+
+def holdout(verify, rocks=False):
+    lock = json.loads(LOCK.read_text())
+    assert lock == fixed_location()
+    path = ROCKS if rocks else TEST
+    archive = read(path.name) if verify else []
+    start, wall = process_time(), perf_counter()
+    head, flux = Independent(N), Plenum()
+    outputs = []
+    lp = 0
+    cpu_cap, lp_cap = (160, 6000) if rocks else (420, 20000)
+    for i,(name, index, digest, material) in enumerate(rock_windows() if rocks else windows()):
+        assert process_time() - start < cpu_cap and lp < lp_cap
         row, field, other = pair_fields(material, head, flux)
         cert = archive[i]['coarse'] if verify else fresh(row)
         lp += 34 * int(not verify)
         bounds, _ = price(row, cert)
-        result = dict(source='Tarbert' if i<35 else 'Upper Ness', index=i+1, material_hash=digest,
+        result = dict(source=name, index=index, material_hash=digest,
                       row=row, coarse=cert, bounds=bounds, physical=physical_label(row, bounds),
                       policy={}, reads={})
         if label(bounds) == 'fail':
@@ -134,11 +151,42 @@ def holdout(verify):
         outputs.append(result)
         if (i+1)%10 == 0:
             print('holdout',i+1,'elapsed CPU',round(process_time()-start,1),flush=True)
-    assert len(outputs) == 85 and lp <= 20000
+    assert len(outputs) == (32 if rocks else 85) and lp <= lp_cap
     if not verify:
-        write(TEST, outputs)
+        write(path, outputs)
     print('holdout LPs',lp,'CPU',round(process_time()-start,3),'wall',round(perf_counter()-wall,3))
 
+
+def hindsight(verify):
+    archive = read(ORACLE.name) if verify else []
+    start = process_time()
+    head, flux = Independent(N), Plenum()
+    outputs = []
+    calls = 0
+    for data, parent in zip(windows(), read(TEST.name), strict=True):
+        if label(parent['bounds']) != 'fail':
+            continue
+        name, i, digest, material = data
+        assert (name, i, digest) == (parent['source'],parent['index'],parent['material_hash'])
+        row, field, other = pair_fields(material, head, flux)
+        items = []
+        for idx in range(len(MENU)):
+            assert process_time()-start < 900 and calls < 45000
+            previous = parent['reads'].get(str(idx))
+            stored = archive[len(outputs)]['reads'][idx] if verify else previous
+            item = local_result(row, parent['coarse'], field, other, idx, stored, verify or previous is not None)
+            if previous is not None:
+                assert item == previous
+            calls += 34 * int(not verify and previous is None and item['refined'] is not None)
+            items.append(item)
+        result = dict(source=name, index=i, reads=items)
+        if verify:
+            assert result == archive[len(outputs)]
+        outputs.append(result)
+    assert len(outputs) == 15 and calls <= 45000
+    if not verify:
+        write(ORACLE, outputs)
+    print('hindsight LPs', calls, 'CPU', round(process_time()-start,3))
 
 def summary():
     writer = csv.writer(sys.stdout, lineterminator='\n')
@@ -149,24 +197,30 @@ def summary():
             v = r['reads'][idx]
             writer.writerow(['development',r['source'],r['index'],'fail',name,*MENU[idx],v['value'],
                              *v['bounds'],label(v['bounds']),v['physical']])
-    for r in read(TEST.name):
-        if not r['reads']:
-            writer.writerow(['holdout',r['source'],r['index'],label(r['bounds']),'none','','','',
-                             *r['bounds'],label(r['bounds']),r['physical']])
-        for name, idx in r['policy'].items():
-            v = r['reads'][str(idx)]
-            writer.writerow(['holdout',r['source'],r['index'],'fail',name,*MENU[idx],v['value'],
-                             *v['bounds'],label(v['bounds']),v['physical']])
+    for panel, path in [('holdout',TEST), ('rocks',ROCKS)]:
+        for r in read(path.name):
+            if not r['reads']:
+                writer.writerow([panel,r['source'],r['index'],label(r['bounds']),'none','','','',
+                                 *r['bounds'],label(r['bounds']),r['physical']])
+            for name, idx in r['policy'].items():
+                v = r['reads'][str(idx)]
+                writer.writerow([panel,r['source'],r['index'],'fail',name,*MENU[idx],v['value'],
+                                 *v['bounds'],label(v['bounds']),v['physical']])
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('mode', choices=('development','verify-development','lock','holdout','verify-holdout','summary'))
+    parser.add_argument('mode', choices=('development','verify-development','lock','holdout','verify-holdout',
+                                        'rocks','verify-rocks','hindsight','verify-hindsight','summary'))
     mode = parser.parse_args().mode
     if mode.endswith('development'):
         development(mode.startswith('verify'))
     elif mode.endswith('holdout'):
         holdout(mode.startswith('verify'))
+    elif mode.endswith('rocks'):
+        holdout(mode.startswith('verify'), rocks=True)
+    elif mode.endswith('hindsight'):
+        hindsight(mode.startswith('verify'))
     elif mode == 'lock':
         LOCK.write_text(json.dumps(fixed_location(), indent=2)+'\n')
     else:

@@ -168,3 +168,37 @@ holdout,Upper Ness,82,pass,none,,,,27550445,72407431,pass,pass
 holdout,Upper Ness,83,pass,none,,,,0,11583528,pass,pass
 holdout,Upper Ness,84,pass,none,,,,0,105750226,pass,pass
 holdout,Upper Ness,85,pass,none,,,,0,136201987,pass,pass
+rocks,berea,0,pass,none,,,,21602177,157009428,pass,pass
+rocks,berea,1,pass,none,,,,137519689,274112033,pass,pass
+rocks,berea,2,pass,none,,,,2045893,67955500,pass,pass
+rocks,berea,3,fail,priced,21,29,9167,0,647237,pass,pass
+rocks,berea,3,fail,largest,15,11,9585,1004686755,1372955238,fail,fail
+rocks,berea,3,fail,fixed,21,31,9349,0,548440,pass,pass
+rocks,berea,4,pass,none,,,,0,80635478,pass,pass
+rocks,berea,5,pass,none,,,,0,2830996,pass,pass
+rocks,berea,6,pass,none,,,,0,6192275,pass,pass
+rocks,berea,7,pass,none,,,,40126896,133504845,pass,pass
+rocks,berea,8,pass,none,,,,124473872,282827267,pass,pass
+rocks,berea,9,pass,none,,,,798134,58290480,pass,pass
+rocks,berea,10,pass,none,,,,17494557,144770676,pass,pass
+rocks,berea,11,pass,none,,,,234841680,403535901,pass,pass
+rocks,berea,12,pass,none,,,,0,50747665,pass,pass
+rocks,berea,13,pass,none,,,,275098728,376607404,pass,pass
+rocks,berea,14,pass,none,,,,0,11784867,pass,pass
+rocks,berea,15,pass,none,,,,0,156155825,pass,pass
+rocks,bei,0,pass,none,,,,225910887,323282948,pass,pass
+rocks,bei,1,pass,none,,,,294547320,331561395,pass,pass
+rocks,bei,2,pass,none,,,,286172429,443424895,pass,pass
+rocks,bei,3,pass,none,,,,237609312,328212530,pass,pass
+rocks,bei,4,pass,none,,,,17374869,142541349,pass,pass
+rocks,bei,5,pass,none,,,,6080454,35182916,pass,pass
+rocks,bei,6,pass,none,,,,10805505,72323015,pass,pass
+rocks,bei,7,pass,none,,,,382277758,423863830,pass,pass
+rocks,bei,8,pass,none,,,,16602363,128160168,pass,pass
+rocks,bei,9,pass,none,,,,0,4466282,pass,pass
+rocks,bei,10,pass,none,,,,247949907,277128594,pass,pass
+rocks,bei,11,pass,none,,,,205611403,331945761,pass,pass
+rocks,bei,12,pass,none,,,,1729558,115919945,pass,pass
+rocks,bei,13,pass,none,,,,0,2150165,pass,pass
+rocks,bei,14,pass,none,,,,68604016,301793973,pass,pass
+rocks,bei,15,pass,none,,,,1439183,58057307,pass,pass

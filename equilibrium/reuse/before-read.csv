@@ -1,0 +1,34 @@
+panel,source,index,priced,fixed,guaranteed_locations,excluded_locations,unresolved_locations
+development,S1,3,pass,pass,2,60,0
+development,S1,4,pass,pass,2,60,0
+development,S2,1,pass,pass,2,60,0
+development,S2,11,pass,pass,2,60,0
+development,S3,6,pass,pass,2,60,0
+development,S4,0,pass,pass,2,60,0
+development,S4,10,pass,pass,2,60,0
+development,S5,6,pass,pass,2,60,0
+development,S6,13,pass,pass,2,60,0
+development,S7,8,pass,pass,2,60,0
+development,S7,13,pass,pass,2,60,0
+development,S9,0,pass,pass,2,60,0
+development,Tarbert,29,pass,fail,2,60,0
+development,Upper Ness,38,pass,fail,2,60,0
+development,Upper Ness,39,pass,fail,2,60,0
+development,Upper Ness,41,pass,fail,2,60,0
+development,Upper Ness,54,pass,fail,2,60,0
+development,Upper Ness,84,pass,pass,2,60,0
+reservoir,Tarbert,12,pass,pass,2,60,0
+reservoir,Tarbert,23,pass,pass,2,60,0
+reservoir,Tarbert,24,pass,fail,1,61,0
+reservoir,Tarbert,26,pass,pass,2,60,0
+reservoir,Tarbert,29,pass,pass,2,60,0
+reservoir,Tarbert,30,pass,fail,1,61,0
+reservoir,Upper Ness,38,fail,fail,0,62,0
+reservoir,Upper Ness,39,unresolved,fail,0,61,1
+reservoir,Upper Ness,50,pass,fail,1,61,0
+reservoir,Upper Ness,57,pass,fail,2,60,0
+reservoir,Upper Ness,63,pass,fail,2,60,0
+reservoir,Upper Ness,71,pass,pass,2,60,0
+reservoir,Upper Ness,79,pass,fail,2,60,0
+reservoir,Upper Ness,80,pass,pass,2,60,0
+reservoir,Upper Ness,81,pass,pass,2,60,0
