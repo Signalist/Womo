@@ -1,0 +1,76 @@
+{
+  "sites": 7,
+  "scheduled": 5096,
+  "prefix_eligible": 4269,
+  "all_target_missing": 7,
+  "complete": 4196,
+  "partial": 66,
+  "results": {
+    "partial": {
+      "clusters": 11,
+      "rmse": {
+        "independent_bitmap": 0.07848778281599064,
+        "certified_bitmap": 0.0787952264064136,
+        "count": 0.08136720222332931,
+        "plugin": 0.11080222510673282
+      },
+      "mean_squared_conditional_bias": {
+        "independent_bitmap": 5.808326702794806e-33,
+        "certified_bitmap": 5.719655545949097e-33,
+        "count": 6.847383482018288e-34,
+        "plugin": 0.0010398092336493827
+      },
+      "bitmap_ratio": 1.0039170884867996,
+      "bitmap_interval": [
+        0.9693906154614087,
+        1.023871525878502
+      ],
+      "bitmap_clusters_improved": 6
+    },
+    "complete": {
+      "clusters": 13,
+      "rmse": {
+        "independent_bitmap": 0.06562127881925454,
+        "certified_bitmap": 0.0637081022049391,
+        "count": 0.06370692356419166,
+        "plugin": 0.10087089477641162
+      },
+      "mean_squared_conditional_bias": {
+        "independent_bitmap": 2.488384280577588e-33,
+        "certified_bitmap": 2.5022690369858565e-33,
+        "count": 4.9819605734221295e-34,
+        "plugin": 0.0013211466288086632
+      },
+      "bitmap_ratio": 0.970845179357369,
+      "bitmap_interval": [
+        0.9587484991259009,
+        0.9820914023299434
+      ],
+      "bitmap_clusters_improved": 12
+    },
+    "all": {
+      "clusters": 13,
+      "rmse": {
+        "independent_bitmap": 0.06588436909425005,
+        "certified_bitmap": 0.06402600067319968,
+        "count": 0.06409272930323967,
+        "plugin": 0.10108533301476555
+      },
+      "mean_squared_conditional_bias": {
+        "independent_bitmap": 2.5917079884450976e-33,
+        "certified_bitmap": 2.6046667561754563e-33,
+        "count": 5.017864632124107e-34,
+        "plugin": 0.0013154283456218723
+      },
+      "bitmap_ratio": 0.9717934853653694,
+      "bitmap_interval": [
+        0.9608150330044283,
+        0.9821454860185073
+      ],
+      "bitmap_clusters_improved": 12
+    }
+  },
+  "max_planned_cap_ratio": 1.0099999999999705,
+  "max_restricted_cap_ratio": 1.1518942839254036,
+  "max_white_noise_difference": 1.569483229835254e-17
+}

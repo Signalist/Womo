@@ -655,5 +655,24 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 44,
     "text_members_inspected_for_workspace_identifiers": 373
+  },
+  "native_availability_release": {
+    "release_members": 403,
+    "hashes_matched_before_and_after": 402,
+    "archive_sha256": "aa170ec63ee7bb0329b45299ef925423cfa0efe9f966a49cd03f7924396a783d",
+    "publisher_uci_501_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+    "rebuilt_fit_sha256": "36a3844a2a8affd59693f2a5d675db59f70d166e4a2c1e8d0b12420267808478",
+    "rebuilt_result_shas": {
+      "native_availability.json": "90b75e4cb47c7304cd90bf761a0a7e892661a7b436d56977c5854cb89e3b4aca",
+      "native_availability_batches.csv": "1070e19590810acb65686f95e0e8d557df7d81f12c88385ff1dfd15a053586cb",
+      "native_availability_replay.json": "0ccc0ba0ab4001692a83894e2e2bad4823931ec92c07ed420b93db6c61f20127",
+      "native_availability_robust.json": "a10aa318d806606ffbcc9f66f12627d59a98d0f43752d78bd75ee2961d239553",
+      "native_availability_sites.csv": "cd6faf9f44628b2f9c78b3df98952983c19f9c1f9f2988f6d67c2e1e7d30d509"
+    },
+    "paper_sha256": "7a519419955b80dcfebcd231ce7e0ba174f7e530c21a6a09f9fb2136444a51e5",
+    "clean_paper_sha256": "6b9b02abb9d635c520b1a76e64e63a476b4a8737bd512d32497619d008002824",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 46,
+    "text_members_inspected_for_workspace_identifiers": 384
   }
 }

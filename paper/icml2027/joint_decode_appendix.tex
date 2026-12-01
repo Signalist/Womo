@@ -401,6 +401,51 @@ Use the earlier frozen air-quality forecasts. Fit the partner conditional-mean m
 
 The clipped correction reduces 28-day RMSE from 0.009047 to 0.008900, a gain of 1.62\% [1.15, 2.42] under shared time-block resampling. All 13 blocks improve. Without both clips, the estimator retains design unbiasedness and reduces RMSE by 5.54\% [4.60, 7.20], with maximum increases of 42.5\% in worst variance and 4.64\% in the white-noise coefficient. Eight exact finite-mask controls and twelve independently parsed raw paired windows confirm the step and MSE calculations. The replay verifies paired scoring after both packets arrive.
 
+\subsection{Verifying the mean over available measurements}
+\label{app:native-availability}
+
+Let $m_i\in\{0,1\}$ be the realized availability of scheduled coordinate $i$, $N=\sum_i m_i>0$, and $g_i(Y_i)$ its vector of centered score contributions. The target is $N^{-1}\sum_i m_i g_i(Y_i)$. This target is defined by the realized available set, with no missingness distribution assumed. The reader sees availability flags only for the coordinates it queries unless a separate status message is sent.
+
+\paragraph{Without the denominator.}
+Give the reader one always available coordinate with scalar gap one. The $d$ other coordinates have gap zero and unknown availability. All data values and forecast inputs in this family can be held fixed. The target is now $f(m)=1/(1+\sum_i m_i)$. A randomized reader that queries at most $b$ optional flags has an expected output with multilinear degree at most $b$: conditioning on its random seed, each decision-tree leaf contributes a constant times a product of indicators of at most $b$ answers \citep{buhrmandewolf2002}. The same argument shows that a multilinear interaction on a set of flags vanishes if no path can jointly read that set, even if paths are otherwise long.
+
+The alternating sum over the full Boolean $d$-cube of $f$ is
+\[
+ \sum_{S\subseteq[d]}(-1)^{d-|S|}\frac{1}{1+|S|}
+     =\int_0^1(x-1)^d\,dx=\frac{(-1)^d}{d+1}.
+\]
+For $b<d$ the expectation of the proposed estimate has zero alternating sum, so its largest absolute design bias is at least $1/[2^d(d+1)]$. In a native group that can never read two different channels, two optional flags in those channels already give the sharp $1/12$ instance. The reference coordinate can be supplied to the reader. This special case applies to a single pairwise contrast in a larger forecast menu.
+
+For unrestricted uniform querying of $b=d-1$ flags, the bound is exact: subtract $(-1)^{\sum_i m_i}/[2^d(d+1)]$ from $f$ to remove only the top multilinear term. Every remaining monomial is estimable by weighting its observed product by the inverse probability of jointly reading it. More generally, with a fixed nonadaptive law the attainable expected functions on the status cube are exactly the span of monomials whose coordinates can be read jointly with positive probability. With unrestricted queries, symmetry lets the best uniform bias at budget $b$ be computed by a scalar polynomial approximation of degree $b$ to $k\mapsto1/(1+k)$ at $k=0,\ldots,d$. Forty-four small linear programs reproduce the sharp values and verify the two-flag case.
+
+\paragraph{One count or a full bitmap.}
+A broadcast of $N$ is sufficient for design-unbiasedness. With inclusion probabilities $p_i>0$ and anchor contributions $a_i$ fixed before reading, return
+\[
+ \frac{1}{N}\left[\sum_i a_i+
+          \sum_{i\in S}\frac{m_i g_i(Y_i)-a_i}{p_i}\right].
+\]
+A queried missing coordinate contributes zero to the numerator observation. This is a fixed-denominator difference estimator. Replacing $N$ by its sampled inverse-probability estimate produces a ratio estimator with possible bias, including under uniform masks. Using a bitmap rather than the count allows the verifier to center with the actual available anchor scores.
+
+If the bitmap is supplied only after choosing the mask law, the residual part of the bitmap estimator has error covariance $(n/N)^2P_m H P_m$, where $n$ is the number of scheduled coordinates, $H$ is the full-grid coefficient error covariance and $P_m=\mathrm{diag}(m)$. A planned cap on $H$ implies the corresponding cap after scaling by the count. This does not imply the same relative cap against an independent scheme evaluated only on the available subspace. Independent white readout noise on the available values has the same coefficient as under independent masks with the same inclusion marginals, since only the same selected existing coordinates and their inverse-probability weights contribute. The result requires a fixed availability pattern and an independent additive readout perturbation on that pattern.
+
+\paragraph{An exact cap valid for every possible bitmap.}
+For two fixed native groups, identical marginals fix the two diagonal covariance blocks $A,B$, and independent groups give $H_0=\mathrm{diag}(A,B)$. Any coupling changes only the cross block $C$. If its worst variance must be no larger than independence under every availability pattern, then $C=0$. For any $C_{ij}\ne0$, activate just its two coordinates, one in either group. The largest eigenvalue of the resulting two-dimensional covariance strictly exceeds $\max(A_{ii},B_{jj})$, the independent spectral cap on that pattern. Thus exact robustness to all bitmaps leaves no calibrated MSE improvement from correlation alone.
+
+At positive relative slack $\delta$, the stronger matrix inequality
+\[
+ H(\Pi)\preceq(1+\delta)H_0
+ \quad\Longleftrightarrow\quad
+ \big\|A^{\dagger/2}CB^{\dagger/2}\big\|_2\leq\delta
+\]
+is sufficient simultaneously for every bitmap. The support of $C$ is contained in the two local ranges since $H(\Pi)\succeq0$. Restrict to those ranges, whiten and take the Schur complement. Starting from a coupling chosen for the full grid, mix toward independence by keeping at most fraction $\delta/\|A^{\dagger/2}CB^{\dagger/2}\|_2$ of its departure. This leaves the marginals and white-noise coefficient unchanged. An operator example with $A=B=\mathrm{diag}(1,1/4)$ and only $C_{22}=1/8$ preserves the full-grid cap of one, and increases the two-small-coordinate cap by a factor of 1.5. The displayed condition gives a 1.01 bound under every mask after attenuation.
+
+\paragraph{Natural missing target values in archived pollutant data.}
+To separate target missingness from forecast issuance, we retain every 2016--2017 air-quality window with a complete prefix and at least one available coordinate in its three-hour audit. We ignore later slots for this replay. Of 5,096 scheduled windows, 4,269 have complete prefixes. Seven have no audit values, 4,196 have all 18 values, and 66 have some but not all values. We emulate a status count or bitmap from the archived flags after the six attempted reads. The native marginals and calibrated coupling are fixed before using any test flags. The count-only numerator uses an anchor weighted by availability rates from the original pilot, and the sampled-ratio comparison uses the same anchor and coordinate weights under the same law.
+
+On the 66 incomplete windows, the primary certified-to-independent bitmap RMSE ratio is 1.004 [0.969, 1.024] across 11 synchronized time blocks, giving no clear gain. On complete windows it is 0.971 [0.959, 0.982]. The incomplete-window count-only and sampled-ratio RMSEs are 0.08137 and 0.11080, with ratio 0.734 [0.707, 0.788] in a descriptive paired reanalysis. The count-only estimator exceeds the full-bitmap RMSE by 3.26\% [0.68, 6.32]. The count and bitmap conditional biases are zero to numerical precision. These ratios are comparisons with the stated metadata emulation and the specific plug-in denominator.
+
+Sampling based on the complete-grid pilot obeys the planned 1.01 variance ratio after the common count scaling and exactly preserves the noise coefficient on all observed patterns. On the available subspace the relative worst ratio reaches 1.152. In a post-replay test of the stronger condition, the mean retained fraction of the proposed departure is 0.0181. Its measured partial-window peak ratio is 1.000014 against a target of 1.01, and its RMSE ratio to independence is 1.0002. The stronger uniform guarantee yields almost the same RMSE as independence on these partial windows. Independent raw parsing and explicit mask enumeration reconstruct all four risks for the available 13 incomplete windows at the first two sites to at most $1.7\times10^{-15}$ in MSE. No experiment recovers losses for the unobserved coordinates or measures device status-message overhead.
+
 \subsection{Transfer to a hydraulic pressure rig}
 \label{app:hydraulic-guard}
 The UCI archive reports 2,205 repeated 60-second load cycles from one apparatus \citep{helwighydraulic}. Its six pressure transducers record at 100 Hz. We freeze the split at the level of distinct combinations of cooler, valve, pump and accumulator settings, with 72 for training, 36 for pilot calibration and 36 for testing. There are respectively 1,007, 599 and 599 cycles. Every cycle supplies ten prespecified nonoverlapping windows. In each six-second segment we issue at 0.80 seconds with two earlier prefix values per transducer, at 0.60 and 0.70 seconds. Two forecasts use either a training-phase template or its ridge correction from the common pressure prefix. We normalize channels from training prefixes. The audit leads are at 0.95, 1.10 and 1.25 seconds. Each of two fixed transducer groups contributes one channel over all three times, exactly six observed scalars. The three later leads are at 1.40, 1.55 and 1.70 seconds. Forecasts and pilot moments are frozen before parsing any held-out pressure values. Scores average within and then across distinct settings. Repeated load cycles and settings share one rig and may remain dependent.

@@ -1,0 +1,34 @@
+{
+  "posthoc_partial_windows": 66,
+  "relative_cap": 1.0000135654053623,
+  "mean_attenuation_factor": 0.018097158723469422,
+  "rmse_ratio_to_independence": 1.0002251187960038,
+  "operator_control": {
+    "grid_count": 15,
+    "original_cap_ratio": 1.5,
+    "attenuated_max_ratio": 1.01
+  },
+  "metadata_comparisons": {
+    "count_over_plugin": {
+      "ratio": 0.7343462836143448,
+      "descriptive_interval": [
+        0.70704151800365,
+        0.7879597049397851
+      ]
+    },
+    "certified_bitmap_over_plugin": {
+      "ratio": 0.7111339716374131,
+      "descriptive_interval": [
+        0.6803653642316475,
+        0.7674932613630785
+      ]
+    },
+    "count_over_certified_bitmap": {
+      "ratio": 1.0326412643787564,
+      "descriptive_interval": [
+        1.0067620084477749,
+        1.063183714011032
+      ]
+    }
+  }
+}

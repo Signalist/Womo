@@ -28,11 +28,13 @@ def main():
         "native_exchange_future_replay",
         "native_air", "native_air_replay",
         "native_neighbors", "native_neighbors_air", "native_neighbors_replay",
+        "native_availability", "native_availability_replay", "native_availability_robust",
         "native_colored_source", "native_colored_replay", "native_colored_check", "native_colored_balance",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("native_neighbors.md", "native_neighbors.json", "native_neighbors_fit.json",
+    for name in ("native_availability.md", "native_availability.json", "native_availability_fit.json",
+                 "native_neighbors.md", "native_neighbors.json", "native_neighbors_fit.json",
                  "native_air.md", "native_air.json", "native_air_fit.json",
                  "native_exchange.md", "native_exchange.json", "native_exchange_physical.json",
                  "native_slack.md", "native_slack.json", "native_menu.md", "native_menu_fit.json", "native_colored_noise.md", "native_colored_sources.json", "native_gaussian.md", "native_adaptive.md", "twin_native_noise.md", "twin_native_noise.json", "twin_native_noise_fit.json",
@@ -95,7 +97,9 @@ def main():
                  "native_exchange_physical_future_replay.json",
                  "native_air.json", "native_air_checks.json", "native_air_later.csv", "native_air_panels.csv",
                  "native_air_replay.json", "native_neighbors.json", "native_neighbors_batches.csv",
-                 "native_neighbors_replay.json"):
+                 "native_neighbors_replay.json", "native_availability.json", "native_availability_batches.csv",
+                 "native_availability_sites.csv", "native_availability_replay.json",
+                 "native_availability_robust.json"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",
