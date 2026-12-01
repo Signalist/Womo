@@ -78,3 +78,14 @@ continuum_spe10:
   scope: fixed 144 CT controls and all 85 SPE10 model 2 centered layer windows
   limit: 13000 Q1 factorizations, 12500 small LPs, one numerical thread, 18 CPU minutes, 18 MiB tracked outputs
   stop: keep numerical and data failures unresolved without substituting layers or limits
+fixed_geometry:
+  scope: fixed 229 records at half strength, 33 tapered members each, original nominal material
+  limit: one nominal solve per record in each full replay, 90 CPU seconds per run, one thread
+  accounting: independently assembled member pressures reused; alternate assembly and reproducibility runs charged separately
+absolute_pressure:
+  scope: one endpoint profile pricing program per noncommon record, rational all-strength verification
+  limit: 229 LPs, 240 CPU seconds, one thread, no flow solves
+  outcome: 163 LPs, 66 previously certified common records; first run 15.075 CPU seconds
+borderline_mass_verification:
+  scope: reprice an unchanged allocation and prefix duals only on the two records left undecided by the mass allowance
+  limit: two nominal solves per assembly, two assemblies, no obstructed solves and no LPs

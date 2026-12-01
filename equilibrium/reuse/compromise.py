@@ -58,15 +58,18 @@ class Program:
             self.hi += q/Q*hits.max(axis=1)
         self.calls = 0
 
-    def solve(self, tails, target, grid, anchor=None, *, affine=False):
+    def solve(self, tails, target, grid, anchor=None, *, affine=False, inverse_contrast=2):
         joint = target is not None
         n, kcount = self.inc.shape[1], len(tails)
         # Variables: regional weights, scenario surcharges, thresholds, hinge excesses, regret.
         knots = np.linspace(self.lo,self.hi,grid+1)
         if anchor is not None:
             knots = np.vstack((knots,anchor))
-        slopes = 2/(2-knots)**2
-        intercept = -(knots/(2-knots))**2
+        scale = inverse_contrast
+        if np.any(knots >= scale):
+            raise ValueError('A tangent touches a singular reciprocal response')
+        slopes = scale/(scale-knots)**2
+        intercept = -(knots/(scale-knots))**2
         if affine:
             slopes = np.ones((1,M))
             intercept = np.zeros((1,M))
@@ -110,8 +113,8 @@ class Program:
         lines = np.maximum(0.,dual[:hrows].reshape(-1,M))
         y = self.background+self.inc@sol.x[:n]
         eff = np.divide((lines*slopes).sum(axis=0),lines.sum(axis=0),
-                        out=2/(2-y)**2,where=lines.sum(axis=0)>1e-12)
-        t = [] if affine else np.rint(POINT*np.clip(2-np.sqrt(2/eff),0.,1.)).astype(int).tolist()
+                        out=scale/(scale-y)**2,where=lines.sum(axis=0)>1e-12)
+        t = [] if affine else np.rint(POINT*np.clip(scale-np.sqrt(scale/eff),0.,1.)).astype(int).tolist()
         z = np.maximum(0.,dual[hrows:hrows+kcount*M].reshape(kcount,M))
         if not joint:
             k = int(tails[0])

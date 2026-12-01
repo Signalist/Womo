@@ -32,14 +32,34 @@ Sorted prefix minima give the classical majorization infimum on a fixed-total se
 \]
 This upper bound increases with $\beta$ and is sharp given only $(u,d)$ for a fixed witness. Regional dual weights are required to audit $d$ once. The proof and the treatment of inexact LP duals appear in Appendix~\ref{app:continuum}. Keeping the full lower profile can sharpen individual tail bounds.
 
-\paragraph{How large is the conflict?}
-The proof assigns two nonzero background levels to disjoint sets $H,M$ of local indices. The two tails are $H$ and $H\cup M$. Reducing the first forces mass off $H$; each affected footprint then hits at least two indices of $M$. Moving it back can exchange two middle contributions for one high contribution. A derivative bound prices this trade for every contrast (Appendix~\ref{app:exchange}). On 32 bare Darcy sections a two-column blockage slides across 33 positions. Its regional footprints fail exchange, yet all 32 unshifted digital records admit exact reuse. We then used their public energy ranges to construct backgrounds confined to three positions. At $\eta=1/2$ the smallest possible maximum excess over the individually optimal worst-one and worst-three endpoints ranged from $0.254\%$ to $0.451\%$ of augmented nominal compliance. These added backgrounds are constructed tests of the information model (Figure~\ref{fig:conflict}).
+\paragraph{What if the tolerance is specified in pressure units?}
+Write $G(y)=\sup_{\beta,k} E_{\beta,k}(y)$ and $H(y)=\max_k B_k(1)$. The latter uses the lower prefix profile $v$ and is convex in the allocation.
+\begin{proposition}[Absolute pressure regret]\label{prop:absolute}
+Suppose all feasible hit shares are bounded by $U<1$. Put $\delta=\max_k[\min_z R_k(h_1(z))-R_k(h_1(v))]$. Then $H(y)-\delta\le G(y)\le H(y)$ for every feasible $y$. Minimizing $H$ is therefore within $\delta$ of optimal absolute regret. Across three-defect catalogues with $U$ approaching one there is no finite uniform approximation factor for using the sensitivity-normalized minimizer in this decision.
+\end{proposition}
+The upper uses the monotone profile gap. The lower evaluates actual regret in the strong endpoint limit. A feasible allocation can replace each endpoint minimum in $\delta$ to calculate a safe upper bound. The separation already occurs with one uncertain region and a single-hit background (Appendix~\ref{app:absolute}). A common optimum at the strong endpoint can fail at an intermediate strength.
 
-\paragraph{Can the same flow field supply the background?}
-A registered tapered obstruction straddles the two halves of a Darcy section. The upper half contributes two-column footprints, the lower half a known single-column contribution from the same nominal solution. On nine measured sandstone textures (16 sections each), the upper-only digital records all admit reuse. Including the lower half breaks it on 117 of 144 sections, with 10--15 failures per rock. The other 27 still share an exact optimum. At half strength (Figure~\ref{fig:compromise}), all 117 conflicts have strictly positive best compromise loss across the 33 tails. The median on those sections is enclosed in $[0.00922,0.00924]\%$ of nominal pressure; the largest upper bound on the whole panel is $0.06125\%$ (rounded outward). A minimum-norm witness has median loss $0.0513\%$ on the 117, and the aggregate ordered-sum LP witness has median $0.0136\%$. A simpler control optimizes additive regret on the linear hit shares and then uses the resulting allocation at half strength. Its median physical excess is $0.00954\%$ and its largest is below $0.06211\%$. On 116 of the 117 conflicting sections, its additional loss over the physical optimum is bounded above by the predeclared digital rounding scale. Using only its linear LP witnesses and the physical response law, the simpler control certifies a loss below $0.06522\%$ on every section, including for an as-yet unspecified spectral risk. These are gaps between risk bounds compatible with released data. The source images supply no pressure-limit specification for this fixture.
+\paragraph{When does the same Darcy field produce a conflict?}
+A tapered obstruction spans both halves of a Darcy section at 33 possible positions. Each cell in the upper half is hit at two positions, and each cell in the lower half at one. For 144 sections from nine sandstone textures, all upper-only records admit exact reuse. Adding the measured nominal energy of the lower half breaks exact reuse on 117 sections, with 10--15 failures per rock. At half strength their optimal compromise has median loss $0.00922$--$0.00924\%$ of nominal pressure. The linear minimax witness has median loss $0.00954\%$, compared with $0.0513\%$ for minimum norm (Figure~\ref{fig:compromise}). The linear certificates guarantee less than $0.06522\%$ on every section. A separate constructed background can raise the conflict to $0.254$--$0.451\%$ (Appendix~\ref{app:exchange}).
 
-\paragraph{Does the sandstone tolerance transfer to a reservoir model?}
-We froze the sandstone half-strength ceiling of $0.06522\%$ and applied the same taper to the central window of every SPE10 Model~2 layer, using published permeability directly \citep{spe10}. The two-scalar certificate cleared 34 of 35 Tarbert layers and 48 of 50 Upper Ness layers. Feasible competitors from the linear programs proved the chosen witness exceeded the ceiling on the other three. Even the nonlinear optimum exceeded it there. On layer 54 its minimum loss was $[0.13363,0.13367]\%$ of nominal pressure. Over all contrasts the same simple calculation guarantees less than $0.13275\%$ on the sandstone panel and $0.29559\%$ on the reservoir panel (Figure~\ref{fig:reservoir}). If the same tolerance must hold at every strength, 79 layers pass and six have strict counterexamples for the selected witness. These are finite-panel guarantees for compatible-system risk bounds. The 85 layers belong to one geological model.
+\paragraph{Can the pressure tolerance transfer?}
+Before opening the SPE10 permeability data, we froze the sandstone half-strength ceiling of $0.06522\%$. The same taper on the central window of every reservoir layer meets the ceiling on 82 of 85 layers. Even the nonlinear optimum exceeds it on the other three (Figure~\ref{fig:reservoir}). The 85 layers belong to one geological model \citep{spe10}. The data sources supply no engineering pressure limit for this fixture.
+
+\begin{table}[t]
+\caption{Number of records admitting the frozen tolerance at half strength or at every strength. In the last column a dual certificate excludes every allocation, already at $10\%$ retained permeability.}\label{tab:absolute}
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Source & Records & Half & All & Impossible\\
+\midrule
+Sandstone CT & 144 & 144 & 132 & 12\\
+SPE10 & 85 & 82 & 79 & 6\\
+\bottomrule
+\end{tabular}
+\end{table}
+We then tested absolute all-strength regret on the same records using one joint LP per noncommon record. The new intervals strictly improve on the linear witness on 156 of 163 such records, with seven overlapping comparisons. Exactly one additional sandstone section meets the tolerance. Feasible witnesses and dual bounds settle existence on every record (Table~\ref{tab:absolute}). A mass-perturbation bound and repricing of two borderline cases preserve the classifications on unrounded releases. The worst reservoir excess falls from $0.29558\%$ to $0.29114\%$.
+
+The optimum regional endpoint can still fall substantially below pressure on a specified mesh. At half strength, redistribution of the flow after blockage accounts for more of this gap than regional aggregation on 227 of 229 sections at the worst blockage (Appendix~\ref{app:geometry}).
 
 \begin{figure*}[t]
 \centering\includegraphics[width=.93\textwidth]{../reuse/compromise.pdf}

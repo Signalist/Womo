@@ -1,5 +1,7 @@
 # 证据账本
 
+**2026-12-01 · 绝对压降准则。** REPRODUCED：在三位置目录上，灵敏度归一化最优分配在实际压降单位下的近似比可无界。模拟区域记录的全强度 0.06522% 容差，211 份有见证，另 18 份有排除所有分配的下界；两类证书均可独立于 LP 重算。229 个固定几何的独立场比较使全场下界与区域汇总损失可以分开。NOT_RUN：针对这套锥形堵塞和边界条件的实际工程验收及完整设计加速。[解析证明](equilibrium/submission/exchange-appendix.tex) · [数值证据与限制](equilibrium/reuse/REPORT.md)
+
 | 标记 | 证据与来源 | 边界 |
 |---|---|---|
 | REPRODUCED | 只读核对 ../womo 的 HEAD、GitHub 的 git ls-remote HEAD 和指定历史提交，三者同为 cb6939892f8328d34bfe6383e74c6d098300357d。读取 REPORT 的 Task 11、task_11/{protocol,data}.json 和 research_v4 的报告与资源记录。 | 本轮无更新差异。相邻 womo-trans 当时不存在。未向原项目写回。 |
