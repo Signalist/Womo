@@ -1,0 +1,9 @@
+rule,prediction,status,calls
+blind,agreement,correct,9
+blind,agreement,wrong,1
+blind,reversal,correct,50
+bound,abstain,abstain,10
+bound,reversal,correct,50
+direct,agreement,correct,9
+direct,agreement,wrong,1
+direct,reversal,correct,50

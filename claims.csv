@@ -65,3 +65,8 @@ GPPO优势来自对当前流场的更大依赖,HYPOTHESIS,3b9d910; configs/icml/
 发布GPPO跨三档黏度的受体代价低于发布PPO且整段移交达到预定2%等效范围,VERIFIED,configs/icml/long_flow_control.md,long-233ff4a,results/icml/long_flow_actions.csv.gz,results/icml/native_control_table.tex
 发布GPPO的短时控制代价优势可跨训练种子复现,FAILED,configs/icml/policy_seeds.md,native-c5c2f8e,results/icml/policy_seed_actions.csv.gz,results/icml/policy_seed_contrasts.csv
 新增四对固定种子在同一短时初态上均由PPO得到更低代价,VERIFIED,configs/icml/policy_seeds.md,native-c5c2f8e,results/icml/policy_seed_actions.csv.gz,results/icml/seed_cost_table.tex
+重新抽取翼型的校准和测试雷诺数后报告选模误差比及观测盈亏平衡点,VERIFIED,configs/icml/new_menus.md,foil-reselection-74032,results/icml/foil_selection_cal.csv.gz,results/icml/foil_reselection.csv
+流固耦合几何上稀疏校准的区间排序与直接及盲预测规则比较,VERIFIED,configs/icml/new_menus.md,fsi-99d3462,results/icml/fsi_test.csv,results/icml/fsi_rank_counts.csv
+共享初态下稀疏探针动作选择的短期优势和较长时域代价,VERIFIED,configs/icml/new_menus.md,switch-bdcfb0e,results/icml/switch_horizon_test.csv,results/icml/switch_horizon_audit.json
+新频率记录上五秒与短时校准选择同一动作且固定低频平均超额较低,VERIFIED,configs/icml/new_menus.md,menu-af6afdb,results/icml/new_menu_test_outcomes.csv,results/icml/new_menu_means.csv
+受迫圆柱上区间警报能识别部分成对排序反转且与简单基线逐项比较,VERIFIED,configs/icml/new_menus.md,menu-af6afdb,results/icml/new_menu_test_scores.csv,results/icml/new_menu_rank_counts.csv

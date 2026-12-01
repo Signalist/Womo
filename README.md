@@ -1,14 +1,12 @@
-# 稀疏流场读数能否用来给预测器和控制器排序？
+# 如何用稀疏校准读数选择流场预测器
 
-**ICML 2027 评测稿。** 六个雷诺数上的稀疏校准，在打开翼型测试结果以前就分别选定了三种学习模型。在 14 个新雷诺数上，按绝对读数收益、相对读数收益选模的隐藏速度均方误差分别是按更新后误差选模的 64.55 倍和 5.82 倍，每个雷诺数的比较方向都一致。三种模型都能从读数获益。[英文稿](paper/icml2027/manuscript.pdf) · [预先锁定的比较](results/icml/foil_selection_contrasts.csv) · [选模与选频图](results/icml/selection_outcomes.pdf) · [显著性、创新性与中稿判断](paper/icml2027/assessment_zh.md) · [复现材料](paper/icml2027/submission_zh.md)
+**ICML 2027 评测稿。** 在翼型的 14 个留出雷诺数上，按相对读数收益选模，隐藏速度 MSE 是按更新后误差选模的 5.82 倍。只按盲预测误差也会选中微调 U-Net；增加读数对这个模型的平均改善为 0.35%，校准和测试雷诺数同时重采样的区间跨零。[论文](paper/icml2027/manuscript.pdf) · [中文自审](paper/icml2027/assessment_zh.md) · [复现包](paper/icml2027/supplement.zip)
 
-受迫圆柱新增了工况选择和时域检验。用独立雷诺数的稀疏校准误差选模型，30 次选择中 27 次挑中下一小段横向速度平方最低的频率；用读数收益选模型为 7 次。在另外十个完整时段封存选择后改按两秒计分，固定 0.5 Hz 选中最优 8 次，两种选模规则分别为 6 次和 5 次。第三组十个新时段比较了直接按稀疏工况代价与按场误差选模，两者逐次选择同一频率，25 毫秒均为 10/10。这些是对已分别采过样的工况作选择。[逐菜单结果](results/icml/forcing_menu_decisions.csv) · [两秒核验](results/icml/forcing_duration_contrast.json)
+- 新的受迫圆柱频率记录和双圆柱流固耦合记录提供了前瞻排序检验。由校准误差和预测更新幅度给出的界限分别作出 50/60 与 20/24 个判断，全部正确；全部直接按盲误差判断分别正确 59/60 和 24/24。[受迫圆柱](results/icml/new_menu_rank_counts.csv) · [流固耦合](results/icml/fsi_rank_counts.csv)
+- 在 30 条新频率记录上，五秒和 25 毫秒目标校准出的规则十次选择了同一动作。五秒平均超额活动为 8.94%，固定低频为 0.89%。同一初态真正切换命令的对照在数值 Burgers 中完成。实测与数字结果分别报告。[实测时域](results/icml/new_menu_means.csv) · [数字干预](results/icml/switch_horizon_audit.json)
+- 附录保留静止圆柱、热对流、HydroGym 五对种子及早期数字对照。伴随项目的 PlanetSWE 与剪切流用于核对面积权重。[原始相位数据](results/icml/grid_area_phases.csv)
 
-三档黏度的完整原生流体控制回合上，两份发布权重中 GPPO 比 PPO 的平均代价低 15.0%。将 GPPO 的整段动作移交给配对初态执行，平均代价变化为 +0.40% [−0.81%, 1.59%]，落在预定 ±2% 等效界内；始终执行从开发集求得的单一动作会增加 2.19% [0.81%, 4.18%]。在 Re=40 的同一组 12 步测试上，公开种子由 GPPO 胜出，另外四对从头训练的种子全部由 PPO 胜出。五个种子的平均差区间跨零。[逐种子结果](results/icml/policy_seed_contrasts.csv)[完整回合](results/icml/long_flow_contrasts.csv) · [耗散和动作罚项](results/icml/long_flow_component_means.csv)
-
-从现有归档独立核对了 The Well 修正版剪切流和 PlanetSWE 的八个公开初值。球面速度误差随面积权重的改变可达约 21%。从项目目录运行 `python src/grid_area.py stats` 可复算，`python src/forcing_duration.py stats` 可重建十个物理菜单的两种时域评价。[原始相位数据](results/icml/grid_area_phases.csv)
-
-在项目根目录运行 `bash configs/icml/reproduce.sh flow-stats` 可离线重建各项流体结果。将最后一个参数换成 `wake`、`convection` 或 `hydro` 可从固定的公开数据和权重运行相应实验。[完整说明](configs/icml/reviewer.txt)
+从项目根目录运行 `bash configs/icml/reproduce.sh flow-stats` 可离线重建统计。使用 `transfer` 重取新增的发布方记录并复验；`quick` 同时执行附录的离线复算。[评审者说明](configs/icml/reviewer.txt) · [评审稿信息](paper/icml2027/submission_zh.md)
 
 ## 前期研究
 

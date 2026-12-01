@@ -1,0 +1,28 @@
+{
+  "solver_ranks": [
+    {
+      "steps": 1,
+      "same_all_three": 64,
+      "episodes": 64
+    },
+    {
+      "steps": 12,
+      "same_all_three": 64,
+      "episodes": 64
+    }
+  ],
+  "paired": [
+    {
+      "steps": 1,
+      "probe_minus_fixed": -0.008751832725661145,
+      "lower": -0.013133576278807502,
+      "upper": -0.004642715103769431
+    },
+    {
+      "steps": 12,
+      "probe_minus_fixed": 0.044058370066555906,
+      "lower": 0.016093931842930342,
+      "upper": 0.07293184564109396
+    }
+  ]
+}

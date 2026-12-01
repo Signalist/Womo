@@ -61,3 +61,7 @@ NASA 证据来自原始实测电压、电流和时钟。跨相位与静置方案
 - **工况决策，VERIFIED。** 早期稀疏校准可改变后来 25 毫秒的受迫圆柱选频损失。新的等时段检验显示两秒的最优频率和短时可不同。在另一组十个新菜单中，直接按选频代价与按场误差校准的决定逐一相同。每个候选频率都有自己的已采历史。实物中途切换的反事实与真实硬件闭环为 NOT_RUN。[首轮时域复验](results/icml/forcing_duration_audit.json) · [直接代价复验](results/icml/forcing_decision_loss_audit.json)
 - **数字闭环，VERIFIED 与 FAILED。** 完整回合上，发布 GPPO 动作互换相对自身的代价变化落在预定 ±2% 界内，固定均值动作的区间跨越该界。三档黏度共用 12 个前缀指令，独立抽样单位为六对。发布 GPPO 的低代价可跨种子复现这一主张 FAILED。四对新训练全部在共同短时测试由 PPO 胜出，五对合并的绝对代价差与匹配反馈收益差区间均跨零。数字重放复现所有 23,040 个计分动作的原生代价和探针。[完整回合](results/icml/long_flow_contrasts.csv) · [跨种子对比](results/icml/policy_seed_contrasts.csv)
 - **模拟归档的作用。** 修正版剪切流和 PlanetSWE 共八个既有模拟初值验证了面积权重及稀疏抽样恒等式，属于已暴露的案例。真实传感器布局变化的实施成本、唯一辨识物理参数及跨实验室外推仍缺少验证。[面积评分](results/icml/grid_area_checks.csv)
+
+## 2026-12-01 校准排序与运行时域
+
+从固定发布版本重新读取圆柱 240 段和流固耦合场 72 段原生速度，逐段核对 SHA-256。按帧重新计算 180 个圆柱校准及未来活动均值，最大绝对差为 1.25×10⁻¹⁶。主要新对比和所有预先封存的选择在复现包内。原生实验分频率记录，仅数值 Burgers 支持同状态切换。[原生数据核验](results/icml/transfer_audit.json) · [数字求解器排序核验](results/icml/switch_horizon_audit.json)

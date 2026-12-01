@@ -23,8 +23,8 @@ def main():
         return rng.multinomial(n,np.ones(n)/n,size=60000)/n
     wc,wt = weights(len(cal.index.unique("re"))),weights(len(test.index.unique("re")))
     # First row always represents the original equal-weight panel.
-    wc = np.vstack([wc.mean(axis=0)*0+1/wc.shape[1],wc])
-    wt = np.vstack([wt.mean(axis=0)*0+1/wt.shape[1],wt])
+    wc = np.vstack([np.full(wc.shape[1],1/wc.shape[1]),wc])
+    wt = np.vstack([np.full(wt.shape[1],1/wt.shape[1]),wt])
     c = {k:wc@matrix(cal,k) for k in ("B","O","absolute","fractional")}
     t = {k:wt@matrix(test,k) for k in ("B","O")}
     picks = {k:(np.argmax if k in ("absolute","fractional") else np.argmin)(v,axis=1) for k,v in c.items()}

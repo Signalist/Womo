@@ -1,4 +1,4 @@
-Can Measurement Benefit Rank Flow Predictors and Controllers?
+Choosing a Flow Predictor from Sparse Calibration Measurements
 
 From the extracted directory verify the files with sha256sum -c SHA256SUMS. The recorded core packages are in configs/requirements.txt. Python 3.12 with ordinary CPU PyTorch, numpy, pandas, scipy, scikit-learn and matplotlib suffices for the offline tables and figures.
 
@@ -57,3 +57,7 @@ bash configs/icml/reproduce.sh flow-policies
 
 bash configs/icml/reproduce.sh train-flow-policies
   Train the eight original PPO/GPPO recipes, 100 updates and 4,000 native transitions apiece. The original HydroGym trainer is MIT-licensed and is fetched from its pinned source. Run in a fresh extraction to preserve the packaged weights. This takes hours on a multi-core CPU. Use flow-policies to score the resulting final checkpoints.
+
+bash configs/icml/reproduce.sh transfer
+  Fetch the additional 0.6, 0.9 and 1.2 Hz records and fluid–structure interaction data from the pinned publisher bytes, then reproduce forecasts, sealed rank calls, and horizon-matched choices. A separate Burgers intervention branches all three commands from each common state. The final source audit independently re-reads publisher ranges. Use Python 3.12 with CPU PyTorch, numpy, pandas, scipy, scikit-learn, requests, pyarrow, matplotlib and tqdm. Review the protocol in configs/icml/new_menus.md. Calibration and test overviews and the foil re-selection sensitivity also run offline in flow-stats.
+Run python src/transfer_audit.py --compare /path/to/fresh/project from the reference directory to compare all new raw and derived results byte for byte on the recorded environment. The recorded comparison is results/icml/transfer_reproduction.json.

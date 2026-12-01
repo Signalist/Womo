@@ -1,4 +1,4 @@
-\section{Closed-loop Navier--Stokes control}
+\section{Closed-loop Navier--Stokes control}\label{sec:flowdetails}\label{sec:policyappendix}
 Can better control performance be attributed to better use of the current flow? We use HydroGym's released seed-30 PPO and gradient-augmented PPO (GPPO) policies for forced two-dimensional Kolmogorov flow \citep{hydrogym}. Both choose four Fourier forcing amplitudes from speed measurements on an $8\times8$ grid, averaged over the saved flow snapshots of the preceding action interval. The native $64\times64$, $\mathrm{Re}=40$ solver takes 4,000 steps per decision. Native cost per decision is $5\bar\epsilon+2\|a\|^2$, where $\bar\epsilon$ is mean dissipation. Over the original deterministic 100-action reset, mean costs are 0.8518 for PPO, 0.6969 for GPPO and 0.8084 for no actuation. These three numbers describe one initial flow.
 
 \paragraph{A reference with identical actuation.}

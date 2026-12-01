@@ -1,0 +1,32 @@
+\section{Separating model choice from the value of observing}
+On the foil, the lowest sparse blind loss and the lowest sparse measured-update loss pick the same fine-tuned U-Net. At zero cost the pilot recommends activating its update. Charging 1\% of pilot blind MSE per update changes the recommendation to continuing blind. These costs illustrate a decision boundary in squared-velocity units. The experiment supplies no monetary valuation.
+
+We repeated selection in each of 60,000 independent resamples of the six calibration and fourteen test Reynolds groups, preserving all recordings within a group. The fractional-gain winner was the fine-tuned DeepONet in 55.0\% of pilot resamples and the simulation-only U-Net in 18.3\%. Its deployed MSE ratio relative to sparse error selection was 5.82 with a pointwise 95\% percentile interval of [4.74,77.39]. The corresponding absolute-gain ratio was 64.55 [50.29,89.57]. The estimated break-even cost as a percentage of blind test error was 0.35\% [$-2.29$,2.49]. The sample supports the model-ranking reversal much more clearly than a benefit from instrumenting the deployed U-Net. These are retrospective, empirical-group resampling intervals; six pilot conditions constrain their interpretation.
+
+\paragraph{A warning available during calibration.}
+Let $s_m$ be a predictor's root mean squared self-restart error on the sparse calibration lattice, and let $d_m$ be the root mean square change between its self and measured predictions on the same sites. With identical nonnegative pooling weights the triangle inequality places the measured RMSE in $[\max(0,s_m-d_m),s_m+d_m]$. If the upper endpoint for one candidate is strictly below the other's lower endpoint, issue that accuracy order. Otherwise abstain. Compare this order to the fractional-gain preference frozen on the same pilot. This is an exact statement about the calibration vectors and an empirical prediction when transported to a different flow. Directly ranking sparse measured error and ranking blind error are both available comparators.
+
+\paragraph{Transport to unseen recordings.}
+We froze all six unordered pairs of persistence and three DeepONets trained on simulated data, fine-tuned, or trained on real data. For the forced cylinder we chose three previously unscored frequencies common to all ten Reynolds numbers (0.6, 0.9 and 1.2 Hz). One pilot window per recording began at frame 250. Each Reynolds number used sparse labels from the other nine to issue its pair calls. Hidden evaluation began after scouting a later window at frame 2250. The 30 recordings are disjoint from our earlier menus. Five are in the publisher's held-out sets and 25 in its remaining set; they test transfer of the selection rule, with possible prior exposure for the real-data-trained networks.
+
+We then froze the same diagnostic for a different measured geometry in RealPDEBench, its double-cylinder fluid--structure interaction (FSI) release. The five calibration Reynolds numbers contain 24 recordings. All twelve official out-of-distribution records enter the test at four disjoint Reynolds numbers. Each contributes one 40-frame sequence, initialized with 20 full fields on the publisher's stride-two grid. We refresh ten frames sparsely and score the following ten. Each setting's lattice is drawn independently of its velocities. We average replicates within a Reynolds number and weight conditions equally; the calibrated gain preference averages per-recording fractions. A reversal here means the relatively larger gain on the pilot favors a different predictor from the lower measured-update error on the held-out condition.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Calibration predictions of pairwise accuracy order. Each Reynolds number contributes the same six pairs. Columns count correct predictions agreeing with or reversing the pilot gain order, wrong predictions, and abstentions.}
+\label{tab:rankcalls}
+\begin{tabular}{llrrrr}
+\toprule
+Flow & Rule & Agree & Reverse & Wrong & Abstain\\
+\midrule
+Forced & Bound & 0 & 50 & 0 & 10\\
+ & Blind error & 9 & 50 & 1 & 0\\
+ & Updated error & 9 & 50 & 1 & 0\\
+FSI & Bound & 4 & 16 & 0 & 4\\
+ & Blind error & 8 & 16 & 0 & 0\\
+ & Updated error & 8 & 16 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On both geometries the bound abstained on the comparison between the fine-tuned and real-data-only DeepONets. Every issued call had the observed order (Table~\ref{tab:rankcalls}). The simpler blind and updated-error rules resolved 59/60 and 24/24 pairs correctly. The bound identifies cases where calibration corrections are too small to overcome the gap in self error. These samples show little room for added predictive accuracy and do not estimate error rates on new geometries.

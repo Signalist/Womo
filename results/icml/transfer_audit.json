@@ -1,0 +1,8 @@
+{
+  "cylinder_cal_test_windows": 60,
+  "cylinder_velocity_ranges": 240,
+  "duration_costs_recomputed": 180,
+  "maximum_abs_cost_difference": 1.249000902703301e-16,
+  "fsi_recordings": 36,
+  "fsi_velocity_ranges": 72
+}

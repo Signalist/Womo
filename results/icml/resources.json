@@ -160,5 +160,23 @@
     "native_steps_per_action": 4000,
     "prefix_decisions_per_execution_pass": 1632,
     "notes": "The twelve command prefixes are shared across the three viscosities. Timing fields sum concurrent per-update wall times and are not billing estimates. Prefixes and reset spin-up are excluded from scored decisions. The published seed-30 pair is not counted as a new fit. Checkpoint hashes and complete native update curves are in policy_seed_training.csv."
+  },
+  "calibration_transfer": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "new_fits": 0,
+    "new_frequency_recordings": 30,
+    "cylinder_bytes_per_fresh_velocity_pass": 2034892800,
+    "fsi_recordings_by_split": {
+      "cal": 24,
+      "test": 12
+    },
+    "fsi_velocity_bytes_per_fresh_pass": 188743680,
+    "fsi_weights_and_metadata_bytes": 41257420,
+    "additional_burgers_calibration_states": 64,
+    "additional_burgers_test_states": 64,
+    "tested_action_branches_per_start": 3,
+    "test_integrators": 2,
+    "notes": "One native range pass excludes small indices and shared model weights. The separate source-byte check reads velocity payloads again. Each test episode branches from its own post-prefix state in each integrator."
   }
 }

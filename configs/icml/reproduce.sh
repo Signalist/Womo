@@ -88,6 +88,10 @@ case "${1:-quick}" in
     echo "$run_dir/runs/icml/learned"
     ;;
   flow-stats)
+    python src/foil_reselection.py
+    python src/fsi_transfer.py stats
+    python src/menu_transfer.py stats
+    python src/switch_horizon.py stats
     python src/wake_stats.py
     python src/buoyancy_stats.py
     python src/hydro_stats.py
@@ -105,6 +109,32 @@ case "${1:-quick}" in
     python src/policy_seed_eval.py stats
     python src/selection_tables.py seeds
     python src/selection_figure.py training
+    ;;
+  transfer)
+    python - <<'PYSETUP'
+import json
+from pathlib import Path
+import sys
+sys.path.insert(0,"src")
+from wake_fetch import install_asset
+root = Path("data/prospective_flow")
+for a in json.loads(Path("configs/icml/selection_assets.json").read_text()):
+    if a["local"].startswith(("controlled_cylinder/deeponet/", "upstream/")) or a["local"]=="controlled_cylinder/mean_std.pt":
+        install_asset(a,root)
+PYSETUP
+    python src/menu_transfer.py cal
+    python src/menu_transfer.py scout
+    python src/menu_transfer.py lock
+    python src/menu_transfer.py test
+    python src/menu_transfer.py stats
+    python src/fsi_transfer.py cal
+    python src/fsi_transfer.py lock
+    python src/fsi_transfer.py test
+    python src/fsi_transfer.py stats
+    python src/switch_horizon.py lock
+    python src/switch_horizon.py test
+    python src/switch_horizon.py stats
+    python src/transfer_audit.py
     ;;
   wake)
     python src/wake_fetch.py
@@ -180,5 +210,5 @@ case "${1:-quick}" in
     cache/icml/hydro-env/bin/python src/hydro_audit.py
     python src/hydro_stats.py
     ;;
-  *) echo 'Choose quick, simulate, innovation, pendulum, observers, train-observers, train-pendulum, drive, train, flow-stats, wake, convection, hydro, prospective, grid-area, long-flow, train-flow-policies or flow-policies.' >&2; exit 2 ;;
+  *) echo 'Choose quick, simulate, innovation, pendulum, observers, train-observers, train-pendulum, drive, train, flow-stats, transfer, wake, convection, hydro, prospective, grid-area, long-flow, train-flow-policies or flow-policies.' >&2; exit 2 ;;
 esac
