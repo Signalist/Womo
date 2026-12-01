@@ -185,3 +185,13 @@ bolstern_observed:
   direct_and_transfer: 384 conditional LPs plus 288 joint LPs, 96 nominal solves, 34.48 CPU s and 34.27 wall s
   all_reply: 10359 LPs and 96 repeated nominal solves, 178.22 CPU s and 178.46 wall s
   independent_check: 96 nominal solves, 0 LPs, 20.58 CPU s on first pass
+aquifer_disclosure:
+  budget: 70000 LP, 2000 single-thread CPU seconds, 66 previously localized reads
+  actual: 28712 LP, 543.13 CPU seconds and 557.38 wall seconds
+  independent_prices: 7.40 CPU seconds in first replay
+  rank_sensitivity: 5.52 CPU seconds, no LP
+hanoi_applicability:
+  basis: normal demand, 30 m published minimum head, 336 distinct pipe-sizing candidates
+  exhaustive: 336 EPANET and 336 independent cycle solves, 0.22 CPU seconds excluding assets
+  search: 15 repeats, 281 direct, 6 bridge, 6 plus 1 reference with energy in each repeat
+  gpu: 0

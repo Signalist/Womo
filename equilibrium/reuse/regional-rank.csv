@@ -1,0 +1,13 @@
+site,background,assembly,both_sensitive,only_top_two_sensitive,neither_sensitive
+Descalvado,shared,digital,1,0,0
+Descalvado,shared,head,1,0,0
+Descalvado,shared,flow,1,0,0
+Descalvado,maximum,digital,1,0,0
+Descalvado,maximum,head,1,0,0
+Descalvado,maximum,flow,1,0,0
+Bolstern,shared,digital,1,0,0
+Bolstern,shared,head,1,0,0
+Bolstern,shared,flow,1,0,0
+Bolstern,maximum,digital,1,0,0
+Bolstern,maximum,head,1,0,0
+Bolstern,maximum,flow,1,0,0

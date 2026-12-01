@@ -36,6 +36,20 @@ def main():
         middle = allowed(F(1,2),tol)
         ends = [allowed(t,tol) for t in (0,1)]
         assert middle[0]>(ends[0][1]+ends[1][1])/2
+    # Scale the four original branches by half and place the other half on
+    # a single-hit branch at position zero. Directly evaluate all six pressures.
+    def ordered(t,x):
+        pair = {0:m*t/2, 1:x/2, 2:m*(1-t)/2, 4:(r-x)/2}
+        values = [1/(1-(F(j==0,2)+sum(w for i,w in pair.items() if j in (i,i+1)))/2)
+                  for j in range(6)]
+        return sorted(values,reverse=True)[:2]
+    for t in grid:
+        for x in (0,r/2,r,optimum(t)):
+            first,second=ordered(t,x)
+            assert first==1/(1-(F(1,2)+m*t/2)/2)
+            assert second==1/(1-(1-1/pressure(t,x))/2)
+    assert ordered(F(0),0)[0]!=ordered(F(1),0)[0]
+    print('rank-dependent example: varying maximum independent of remote split, retained second pressure')
     print('528 feasible exact secants; 3-reply exclusion above 1/48 of nominal pressure')
 
 
