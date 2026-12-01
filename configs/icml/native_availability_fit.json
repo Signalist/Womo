@@ -1,0 +1,44 @@
+{
+  "signature": {
+    "configs/icml/native_availability.md": "9ec55415dc4c29bd5468ac023c740e151f0939419f281c4414cc70868bd5d7a9",
+    "configs/icml/native_air_fit.json": "86f8432978323b57005033d0de7a660c299de740b4f895a80b642d6b4d6127f6",
+    "src/native_availability.py": "ef983951d013e282de51e9d4a6dd47c1ee9a49c5bb5e587cac16485399487106",
+    "src/native_air.py": "59822f1b8b34d02449ff9eb1b2c3688b48c1554433373b7ecf75c2438014bdb5",
+    "src/native_menu.py": "3cc987d40b804994c6d8ac4798d87f261851d37ad4887187c7096ee4e1a12b26",
+    "src/native_exchange_weather.py": "906c2e9ea32599d77535ea3f6c2798f597a668af08419966c281a78cd975bb76",
+    "src/native_exchange.py": "55e559e5628b70f6537d8a010ed175934baa9d27e7aa131e82822bfef409f944"
+  },
+  "archive_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+  "rates": [
+    0.9952385243931747,
+    0.9960946887767363,
+    0.9960946887767363,
+    0.9918138668589281,
+    0.9951133541616599,
+    0.9959695185452215,
+    0.9952385243931747,
+    0.9978070175438596,
+    0.9978070175438596,
+    0.9960946887767363,
+    0.9960946887767363,
+    0.9960946887767363,
+    0.9959695185452215,
+    0.9959695185452215,
+    0.9959695185452215,
+    0.9978070175438596,
+    0.9970760233918128,
+    0.9978070175438596
+  ],
+  "pilot": [
+    {
+      "site": "Dongsi",
+      "prefix_eligible": 684,
+      "scheduled": 732
+    },
+    {
+      "site": "Huairou",
+      "prefix_eligible": 584,
+      "scheduled": 732
+    }
+  ]
+}
