@@ -1,0 +1,1353 @@
+site,face,tile,sha256,read,arm,group,mode,conditional_lps,joint_lps,lower,upper,status
+Descalvado,section3.vti,13/172,,59,matched,8,all,2,1,706679178,708438109,necessary
+Descalvado,section3.vti,13/172,,59,matched,21,all,2,1,0,894495,pair feasible
+Descalvado,section3.vti,13/172,,59,uniform,8,all,2,1,669163846,670687546,necessary
+Descalvado,section3.vti,13/172,,59,uniform,21,all,2,1,0,1466068,pair feasible
+Descalvado,section3.vti,13/172,,61,matched,21,all,3,1,2218335594,2220224399,necessary
+Descalvado,section3.vti,13/172,,61,matched,21,two,2,1,2218375809,2220594178,necessary
+Descalvado,section3.vti,13/172,,61,uniform,21,all,3,1,1087689628,1090240512,necessary
+Descalvado,section3.vti,13/172,,61,uniform,21,two,2,1,1087689628,1090240487,necessary
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,59,matched,8,all,2,1,55112243,55819817,pair feasible
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,59,matched,21,all,2,1,0,654225,pair feasible
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,59,uniform,8,all,2,1,76073760,76638477,pair feasible
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,59,uniform,21,all,2,1,0,557462,pair feasible
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,61,matched,21,all,3,1,362292861,363388140,pair feasible
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,61,matched,21,two,2,1,362292861,363454318,pair feasible
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,61,uniform,21,all,3,1,239707535,240739315,pair feasible
+Herten,section1.vti,0,3a267d4ce1f9ddc8b1f0597dfe5bfa8713209aeabfc27924a60fb9010af8532c,61,uniform,21,two,2,1,239707535,240772052,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,59,matched,8,all,2,1,32311450,32909015,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,59,matched,21,all,2,1,0,669425,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,59,uniform,8,all,2,1,48188177,48780167,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,59,uniform,21,all,2,1,0,571046,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,61,matched,21,all,3,1,323992476,324968334,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,61,matched,21,two,2,1,323992476,324948538,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,61,uniform,21,all,3,1,214376119,215216877,pair feasible
+Herten,section1.vti,2,b558f17845ca3088ba607d6d4af5c6bc6784268f2c9ebfc7557c11c8c304672f,61,uniform,21,two,2,1,214376119,215267213,pair feasible
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,59,matched,8,all,2,1,153978315,154680683,pair feasible
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,59,matched,21,all,2,1,0,507993,pair feasible
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,59,uniform,8,all,2,1,218129684,218863799,pair feasible
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,59,uniform,21,all,2,1,0,392444,pair feasible
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,61,matched,21,all,3,1,1804951583,1806751582,necessary
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,61,matched,21,two,2,1,1805020500,1806774517,necessary
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,61,uniform,21,all,3,1,1250851980,1251685992,necessary
+Herten,section1.vti,3,d497db78e6d1c010c9d00f1833eb42f79a3812129edd128bb39b4a9202c0d17c,61,uniform,21,two,2,1,1250851980,1251774504,necessary
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,59,matched,8,all,2,1,56516395,57327378,pair feasible
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,59,matched,21,all,2,1,0,746281,pair feasible
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,59,uniform,8,all,2,1,76131225,76930780,pair feasible
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,59,uniform,21,all,2,1,0,735506,pair feasible
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,61,matched,21,all,3,1,295552139,296466369,pair feasible
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,61,matched,21,two,2,1,295553006,296537871,pair feasible
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,61,uniform,21,all,3,1,195546153,196489637,pair feasible
+Herten,section1.vti,4,84bbfe7bea1ada198ba5ec26ea96faf8b5ee1fcfcf5baa6023f5f31832534059,61,uniform,21,two,2,1,195546153,196495451,pair feasible
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,59,matched,8,all,2,1,89939004,90780501,pair feasible
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,59,matched,21,all,2,1,0,790238,pair feasible
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,59,uniform,8,all,2,1,117418041,118264549,pair feasible
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,59,uniform,21,all,2,1,0,645030,pair feasible
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,61,matched,21,all,3,1,747486018,748733914,necessary
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,61,matched,21,two,2,1,747486018,748601002,necessary
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,61,uniform,21,all,3,1,505711493,506795360,pair feasible
+Herten,section1.vti,6,4e63833d1a1ef65c4ec58bc03737a44f8e0c006287199126b5a97051ff8c65c9,61,uniform,21,two,2,1,505711493,506830709,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,59,matched,8,all,2,1,56662024,57574322,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,59,matched,21,all,2,1,0,751728,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,59,uniform,8,all,2,1,76383696,77334909,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,59,uniform,21,all,2,1,0,744557,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,61,matched,21,all,3,1,518677946,520573973,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,61,matched,21,two,2,1,518637952,520458490,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,61,uniform,21,all,3,1,250933959,252110917,pair feasible
+Herten,section1.vti,7,078afc7aedf9ae09488926506b11ee91868ec4ace93614f7631aead9fca485b1,61,uniform,21,two,2,1,250933959,252177867,pair feasible
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,59,matched,8,all,2,1,97887142,98918430,pair feasible
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,59,matched,21,all,2,1,0,802607,pair feasible
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,59,uniform,8,all,2,1,129462459,130606019,pair feasible
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,59,uniform,21,all,2,1,0,904202,pair feasible
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,61,matched,21,all,3,1,1213078974,1213975512,necessary
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,61,matched,21,two,2,1,1213140077,1214030702,necessary
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,61,uniform,21,all,3,1,762216533,763259092,necessary
+Herten,section1.vti,9,77034befa3f829da830ca661ce706ca665e6aac92c7fe566d90d94dc1867c444,61,uniform,21,two,2,1,762216533,763271183,necessary
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,59,matched,8,all,2,1,0,362737,pair feasible
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,59,matched,21,all,2,1,0,441843,pair feasible
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,59,uniform,8,all,2,1,0,258026,pair feasible
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,59,uniform,21,all,2,1,0,125017,pair feasible
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,61,matched,21,all,3,1,1413069176,1413838499,necessary
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,61,matched,21,two,2,1,1413069176,1413756276,necessary
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,61,uniform,21,all,3,1,989736399,990335531,necessary
+Herten,section1.vti,10,f8b2279cfcd100463a262b93bc0efa633ea30655bef08ea80c8ffc8f842b50f0,61,uniform,21,two,2,1,989736399,990339035,necessary
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,59,matched,8,all,2,1,0,3338,pair feasible
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,59,matched,21,all,2,1,0,15786,pair feasible
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,59,uniform,8,all,2,1,0,3,pair feasible
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,59,uniform,21,all,2,1,0,15786,pair feasible
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,61,matched,21,all,3,1,0,273,pair feasible
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,61,matched,21,two,2,1,0,273,pair feasible
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,61,uniform,21,all,3,1,0,679,pair feasible
+Herten,section1.vti,12,9f421a8507df5aa4eaa68ed7a560af3d234dd659352abc4e7fa737b05d2f21b0,61,uniform,21,two,2,1,0,1200,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,59,matched,8,all,2,1,0,25331,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,59,matched,21,all,2,1,0,450,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,59,uniform,8,all,2,1,0,25294,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,59,uniform,21,all,2,1,0,3498,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,61,matched,21,all,3,1,0,107389,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,61,matched,21,two,2,1,0,107472,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,61,uniform,21,all,3,1,0,625,pair feasible
+Herten,section1.vti,13,1d2fd19421f0b539064b45a256c2b4bc97bca9c85ef11ad1525f717790adbdfb,61,uniform,21,two,2,1,0,92370,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,59,matched,8,all,2,1,0,2,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,59,matched,21,all,2,1,0,2,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,59,uniform,8,all,2,1,0,1,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,59,uniform,21,all,2,1,0,1,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,61,matched,21,all,3,1,0,941,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,61,matched,21,two,2,1,0,199,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,61,uniform,21,all,3,1,0,936,pair feasible
+Herten,section1.vti,14,900f72ab48613f8cbd50770eb14874cf02ee403d1e39aa1062d5c1459a296715,61,uniform,21,two,2,1,0,936,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,59,matched,8,all,2,1,0,351127,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,59,matched,21,all,2,1,0,253257,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,59,uniform,8,all,2,1,0,270799,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,59,uniform,21,all,2,1,0,174662,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,61,matched,21,all,3,1,0,194879,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,61,matched,21,two,2,1,0,184230,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,61,uniform,21,all,3,1,0,184230,pair feasible
+Herten,section1.vti,16,25f0deacaf381bd405e91fb875a62e06ed6ad94b1fad2b6b765a14269e034183,61,uniform,21,two,2,1,0,184230,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,59,matched,8,all,2,1,0,376,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,59,matched,21,all,2,1,0,481,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,59,uniform,8,all,2,1,0,8,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,59,uniform,21,all,2,1,0,15381,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,61,matched,21,all,3,1,0,868,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,61,matched,21,two,2,1,0,199969,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,61,uniform,21,all,3,1,0,15697,pair feasible
+Herten,section1.vti,17,6bbb37ac046b7a45d87d86537049483625254bb2edb728b96fe5ac9caf2ef59a,61,uniform,21,two,2,1,0,199969,pair feasible
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,59,matched,8,all,2,1,0,555329,pair feasible
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,59,matched,21,all,2,1,0,544115,pair feasible
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,59,uniform,8,all,2,1,0,398922,pair feasible
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,59,uniform,21,all,2,1,0,313662,pair feasible
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,61,matched,21,all,3,1,1334547401,1335238125,necessary
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,61,matched,21,two,2,1,1334547401,1335442488,necessary
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,61,uniform,21,all,3,1,934782957,935390290,necessary
+Herten,section1.vti,19,651e3efa335567648a6e3bbf4b7a5067ac60c4a808781567c948e0b70b570bbe,61,uniform,21,two,2,1,934782957,935540041,necessary
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,59,matched,8,all,2,1,0,716831,pair feasible
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,59,matched,21,all,2,1,0,660568,pair feasible
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,59,uniform,8,all,2,1,0,716831,pair feasible
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,59,uniform,21,all,2,1,0,660568,pair feasible
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,61,matched,21,all,3,1,0,804287,pair feasible
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,61,matched,21,two,2,1,0,693163,pair feasible
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,61,uniform,21,all,3,1,0,755850,pair feasible
+Herten,section1.vti,20,51328cd6d3c9ee8b36679ff97bf434045e544e6bebf1226b5d824801eff60b50,61,uniform,21,two,2,1,0,693163,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,59,matched,8,all,2,1,0,926717,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,59,matched,21,all,2,1,0,927930,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,59,uniform,8,all,2,1,0,867749,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,59,uniform,21,all,2,1,0,870806,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,61,matched,21,all,3,1,108742149,111354336,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,61,matched,21,two,2,1,108742149,111427395,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,61,uniform,21,all,3,1,121083002,123414445,pair feasible
+Herten,section1.vti,22,878437195067c0e1e672146de5f4ba6d0511298ec95438473d02e2d0bff558eb,61,uniform,21,two,2,1,121083002,123660985,pair feasible
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,59,matched,8,all,2,1,0,924750,pair feasible
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,59,matched,21,all,2,1,0,923750,pair feasible
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,59,uniform,8,all,2,1,0,1355200,pair feasible
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,59,uniform,21,all,2,1,0,842184,pair feasible
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,61,matched,21,all,3,1,3845955984,3850038961,necessary
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,61,matched,21,two,2,1,3846115232,3849784162,necessary
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,61,uniform,21,all,3,1,4360621939,4364087269,necessary
+Herten,section1.vti,23,ebb8794430e946b0ea06f2b6a82fd701aa3c6d0f73edcb2e83984a636475df71,61,uniform,21,two,2,1,4360621939,4364087269,necessary
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,59,matched,8,all,2,1,0,5780552,pair feasible
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,59,matched,21,all,2,1,0,5825083,pair feasible
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,59,uniform,8,all,2,1,0,5591874,pair feasible
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,59,uniform,21,all,2,1,0,5644520,pair feasible
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,61,matched,21,all,3,1,0,5281694,pair feasible
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,61,matched,21,two,2,1,0,5281694,pair feasible
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,61,uniform,21,all,3,1,0,4563494,pair feasible
+Herten,section1.vti,24,7a3707931437b5c8c7f8a89bdce71705735d6561ad81b8234bbc39f1d26459bd,61,uniform,21,two,2,1,0,7082073,pair feasible
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,59,matched,8,all,2,1,0,1988187,pair feasible
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,59,matched,21,all,2,1,0,1934886,pair feasible
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,59,uniform,8,all,2,1,0,822168,pair feasible
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,59,uniform,21,all,2,1,0,840567,pair feasible
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,61,matched,21,all,3,1,736435235,738304118,necessary
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,61,matched,21,two,2,1,736435235,738305852,necessary
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,61,uniform,21,all,3,1,524656702,526143887,pair feasible
+Herten,section1.vti,26,32144374f70f5a76997e01249109091168a8140d700bb22cd0d79b90b49b7e16,61,uniform,21,two,2,1,524656702,526141370,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,59,matched,8,all,2,1,0,28268,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,59,matched,21,all,2,1,0,28268,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,59,uniform,8,all,2,1,0,28268,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,59,uniform,21,all,2,1,0,28268,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,61,matched,21,all,3,1,0,56422,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,61,matched,21,two,2,1,0,28268,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,61,uniform,21,all,3,1,0,56422,pair feasible
+Herten,section1.vti,27,487e6b17dcbeddbdfc7a8bf560828e2d4c69c744d57b5b6abbfc6e43b4508872,61,uniform,21,two,2,1,0,28268,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,59,matched,8,all,2,1,0,290125,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,59,matched,21,all,2,1,0,36330,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,59,uniform,8,all,2,1,0,290125,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,59,uniform,21,all,2,1,0,50021,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,61,matched,21,all,3,1,0,707087,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,61,matched,21,two,2,1,0,192153,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,61,uniform,21,all,3,1,0,166787,pair feasible
+Herten,section1.vti,29,8f6c4ffc31e8a4e535ce29b97b1df14a2c9d857c21b498f0d05d074fb3816fa4,61,uniform,21,two,2,1,0,192153,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,59,matched,8,all,2,1,0,133590,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,59,matched,21,all,2,1,0,152987,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,59,uniform,8,all,2,1,0,133590,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,59,uniform,21,all,2,1,0,152987,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,61,matched,21,all,3,1,0,106958,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,61,matched,21,two,2,1,0,153160,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,61,uniform,21,all,3,1,0,106788,pair feasible
+Herten,section1.vti,30,c2887f0c6b4b0cde36bf2719b57dc47538a28667091b7992a57276c5e16a34e4,61,uniform,21,two,2,1,0,153160,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,59,matched,8,all,2,1,0,2049,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,59,matched,21,all,2,1,0,945,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,59,uniform,8,all,2,1,0,2049,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,59,uniform,21,all,2,1,0,27178,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,61,matched,21,all,3,1,0,72742,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,61,matched,21,two,2,1,0,72742,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,61,uniform,21,all,3,1,0,72742,pair feasible
+Herten,section1.vti,32,987d8709e3a96a44c530f032a13042289d70d10be848c468338c3043cf060fd7,61,uniform,21,two,2,1,0,72742,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,59,matched,8,all,2,1,0,224976,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,59,matched,21,all,2,1,0,236879,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,59,uniform,8,all,2,1,0,235004,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,59,uniform,21,all,2,1,0,229373,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,61,matched,21,all,3,1,0,358772,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,61,matched,21,two,2,1,0,342763,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,61,uniform,21,all,3,1,0,201756,pair feasible
+Herten,section1.vti,33,fd69e8d5285d804e3cff96587dc07cfa626dfde389d0ea7f77673d807e7caa8c,61,uniform,21,two,2,1,0,342763,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,59,matched,8,all,2,1,0,281531,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,59,matched,21,all,2,1,0,319278,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,59,uniform,8,all,2,1,0,281531,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,59,uniform,21,all,2,1,0,319278,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,61,matched,21,all,3,1,0,268811,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,61,matched,21,two,2,1,0,297256,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,61,uniform,21,all,3,1,0,319774,pair feasible
+Herten,section1.vti,34,45c275e3c32733e070d29001de0a2412732c5e852c1d1dfe9d9061940d487f85,61,uniform,21,two,2,1,0,297256,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,59,matched,8,all,2,1,0,201620,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,59,matched,21,all,2,1,0,193312,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,59,uniform,8,all,2,1,0,201620,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,59,uniform,21,all,2,1,0,193312,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,61,matched,21,all,3,1,0,201796,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,61,matched,21,two,2,1,0,193312,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,61,uniform,21,all,3,1,0,201796,pair feasible
+Herten,section1.vti,36,435810a2a201adf27730b1624ce3fea3f594f046f7a1bf233c01c9c8c0c28736,61,uniform,21,two,2,1,0,193312,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,59,matched,8,all,2,1,0,329489,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,59,matched,21,all,2,1,0,419624,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,59,uniform,8,all,2,1,0,329489,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,59,uniform,21,all,2,1,0,419624,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,61,matched,21,all,3,1,0,403366,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,61,matched,21,two,2,1,0,429797,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,61,uniform,21,all,3,1,0,393610,pair feasible
+Herten,section1.vti,37,ed3607fa168a379adaaca7044332f2972aed0cc7a67f968b23a26fd007067ccb,61,uniform,21,two,2,1,0,429797,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,59,matched,8,all,2,1,91979998,92390763,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,59,matched,21,all,2,1,0,284245,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,59,uniform,8,all,2,1,128078562,128516391,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,59,uniform,21,all,2,1,0,367588,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,61,matched,21,all,3,1,427212034,427963993,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,61,matched,21,two,2,1,427212034,427934991,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,61,uniform,21,all,3,1,256175243,256884009,pair feasible
+Herten,section1.vti,39,3dc2d11cc36f3849260d218fee24ed2e3fc25838264b681d8d2a6c72853eae89,61,uniform,21,two,2,1,256175243,256904151,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,59,matched,8,all,2,1,0,746279,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,59,matched,21,all,2,1,0,758744,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,59,uniform,8,all,2,1,0,746279,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,59,uniform,21,all,2,1,0,758694,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,61,matched,21,all,3,1,164178371,165694225,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,61,matched,21,two,2,1,164208377,165548875,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,61,uniform,21,all,3,1,22320336,23503731,pair feasible
+Herten,section2.vti,0,9684e11778e10b5aa714c3b7838e86bc8ddc1eec8006e120734849dab9de90b5,61,uniform,21,two,2,1,22320336,23463354,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,59,matched,8,all,2,1,0,976443,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,59,matched,21,all,2,1,0,930683,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,59,uniform,8,all,2,1,0,976443,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,59,uniform,21,all,2,1,0,930683,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,61,matched,21,all,3,1,0,876077,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,61,matched,21,two,2,1,0,758658,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,61,uniform,21,all,3,1,0,734350,pair feasible
+Herten,section2.vti,2,f163bdf63727f5f3d10f4e6d421fea303e7a1dae2787dcc3aa2765b23b3b6b80,61,uniform,21,two,2,1,0,758658,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,59,matched,8,all,2,1,0,645405,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,59,matched,21,all,2,1,0,632910,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,59,uniform,8,all,2,1,0,644830,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,59,uniform,21,all,2,1,0,632637,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,61,matched,21,all,3,1,0,658497,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,61,matched,21,two,2,1,0,595649,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,61,uniform,21,all,3,1,0,604181,pair feasible
+Herten,section2.vti,3,5b0c10c4cbf03acab916bf339d2bde4e06aeaba254de296063ec5d4bb935ab9a,61,uniform,21,two,2,1,0,544179,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,59,matched,8,all,2,1,83614298,84400798,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,59,matched,21,all,2,1,0,817423,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,59,uniform,8,all,2,1,112597421,113617098,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,59,uniform,21,all,2,1,0,1013738,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,61,matched,21,all,3,1,459742717,461021445,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,61,matched,21,two,2,1,459804672,460886655,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,61,uniform,21,all,3,1,267969175,269136870,pair feasible
+Herten,section2.vti,4,312e4f49e41e65875416db9092946a35c0719d6d3c39536b86ff651915ff112f,61,uniform,21,two,2,1,267969175,269134463,pair feasible
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,59,matched,8,all,2,1,126250845,127103387,pair feasible
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,59,matched,21,all,2,1,0,799413,pair feasible
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,59,uniform,8,all,2,1,170003072,170897052,pair feasible
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,59,uniform,21,all,2,1,0,773865,pair feasible
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,61,matched,21,all,3,1,1381607528,1382846006,necessary
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,61,matched,21,two,2,1,1381637546,1382724091,necessary
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,61,uniform,21,all,3,1,779628393,780627664,necessary
+Herten,section2.vti,6,85e5cb7857873d5ebf91bdf6bd904fe487d511473d435ad9e00e80b3ddd3fa4b,61,uniform,21,two,2,1,779628393,780710144,necessary
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,59,matched,8,all,2,1,62295801,63108931,pair feasible
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,59,matched,21,all,2,1,0,590450,pair feasible
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,59,uniform,8,all,2,1,86402628,87157038,pair feasible
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,59,uniform,21,all,2,1,0,508686,pair feasible
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,61,matched,21,all,3,1,451265017,452459860,pair feasible
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,61,matched,21,two,2,1,451289012,452386624,pair feasible
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,61,uniform,21,all,3,1,301537012,302621403,pair feasible
+Herten,section2.vti,7,a5413861227a72a9342a88b97000a0db316022a0f9bf81992c6f2c7809c70579,61,uniform,21,two,2,1,301537012,302638362,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,59,matched,8,all,2,1,66824563,67817909,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,59,matched,21,all,2,1,0,807140,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,59,uniform,8,all,2,1,90350810,91246981,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,59,uniform,21,all,2,1,0,711510,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,61,matched,21,all,3,1,384365853,385635762,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,61,matched,21,two,2,1,384371944,385646809,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,61,uniform,21,all,3,1,254267934,255342321,pair feasible
+Herten,section2.vti,9,da57f8409a8d48ab4b1ea43b22b6ad9892c4230fae8be0f0ff8dd76118fda54d,61,uniform,21,two,2,1,254267934,255382823,pair feasible
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,59,matched,8,all,2,1,104264942,104654792,pair feasible
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,59,matched,21,all,2,1,0,199315,pair feasible
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,59,uniform,8,all,2,1,102385959,102946515,pair feasible
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,59,uniform,21,all,2,1,0,388998,pair feasible
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,61,matched,21,all,3,1,1293759647,1294528512,necessary
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,61,matched,21,two,2,1,1293759647,1294523732,necessary
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,61,uniform,21,all,3,1,812992302,813620129,necessary
+Herten,section2.vti,10,df4b7798f989d7d811b93f579e77a983127cbe77c596488a4a1449d33002886a,61,uniform,21,two,2,1,812992302,813703795,necessary
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,59,matched,8,all,2,1,0,254436,pair feasible
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,59,matched,21,all,2,1,0,255969,pair feasible
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,59,uniform,8,all,2,1,0,258949,pair feasible
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,59,uniform,21,all,2,1,0,260483,pair feasible
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,61,matched,21,all,3,1,497122976,498340586,pair feasible
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,61,matched,21,two,2,1,497122976,498156184,pair feasible
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,61,uniform,21,all,3,1,354456040,355324375,pair feasible
+Herten,section2.vti,12,588d95096db2a3b696a3156b99c399d445eeaab199c52a3d15acbd6cba21f90e,61,uniform,21,two,2,1,354456040,355189278,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,59,matched,8,all,2,1,0,242814,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,59,matched,21,all,2,1,0,246884,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,59,uniform,8,all,2,1,0,242792,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,59,uniform,21,all,2,1,0,246867,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,61,matched,21,all,3,1,0,292169,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,61,matched,21,two,2,1,0,250495,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,61,uniform,21,all,3,1,0,292169,pair feasible
+Herten,section2.vti,13,9686fc1b6b976dba348e4bd2df3f03860cb041f265b573e07161c2113248af5d,61,uniform,21,two,2,1,0,250495,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,59,matched,8,all,2,1,0,104966,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,59,matched,21,all,2,1,0,90848,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,59,uniform,8,all,2,1,0,109415,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,59,uniform,21,all,2,1,0,86249,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,61,matched,21,all,3,1,0,66617,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,61,matched,21,two,2,1,0,76293,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,61,uniform,21,all,3,1,0,194974,pair feasible
+Herten,section2.vti,14,fab69e38fe3ce0480766097aad7e50bd1f54f1a25fd2d0d0de13ecb1eb5891fb,61,uniform,21,two,2,1,0,76293,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,59,matched,8,all,2,1,0,287,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,59,matched,21,all,2,1,0,150943,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,59,uniform,8,all,2,1,0,287,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,59,uniform,21,all,2,1,0,150943,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,61,matched,21,all,3,1,0,265806,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,61,matched,21,two,2,1,0,107261,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,61,uniform,21,all,3,1,0,265554,pair feasible
+Herten,section2.vti,16,acf3aa3787fd62d8a474407ff4a74406e0134c3fd23935fb6aa52133a34d85da,61,uniform,21,two,2,1,0,107261,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,59,matched,8,all,2,1,0,187486,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,59,matched,21,all,2,1,0,190678,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,59,uniform,8,all,2,1,0,187486,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,59,uniform,21,all,2,1,0,187486,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,61,matched,21,all,3,1,0,205142,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,61,matched,21,two,2,1,0,205142,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,61,uniform,21,all,3,1,0,205142,pair feasible
+Herten,section2.vti,17,120278bfa7679a1c4188351ed80d8f441d11585987a714c66563a464decefd73,61,uniform,21,two,2,1,0,205142,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,59,matched,8,all,2,1,0,229,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,59,matched,21,all,2,1,0,229,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,59,uniform,8,all,2,1,0,229,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,59,uniform,21,all,2,1,0,229,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,61,matched,21,all,3,1,0,85499,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,61,matched,21,two,2,1,0,85499,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,61,uniform,21,all,3,1,0,85390,pair feasible
+Herten,section2.vti,19,05d57f3b9bc34b098eb08dd6c36e64d4ac166243c3eeaeafd20c078f8fe468d2,61,uniform,21,two,2,1,0,85499,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,59,matched,8,all,2,1,0,577176,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,59,matched,21,all,2,1,0,566639,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,59,uniform,8,all,2,1,0,577176,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,59,uniform,21,all,2,1,0,566639,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,61,matched,21,all,3,1,0,579052,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,61,matched,21,two,2,1,0,594495,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,61,uniform,21,all,3,1,0,586774,pair feasible
+Herten,section2.vti,20,d81b0102c688e97d528e9d9c0757533cd3c30ce341cc30569c96009267d73c38,61,uniform,21,two,2,1,0,687154,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,59,matched,8,all,2,1,0,976795,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,59,matched,21,all,2,1,0,1071854,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,59,uniform,8,all,2,1,0,1032320,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,59,uniform,21,all,2,1,0,1153120,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,61,matched,21,all,3,1,6374307,8139517,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,61,matched,21,two,2,1,6374307,7959644,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,61,uniform,21,all,3,1,4369461,5426706,pair feasible
+Herten,section2.vti,22,bda9c328b52df75b9653ff10c81b0617025c8c5921301a848a52d048ca33d2b8,61,uniform,21,two,2,1,4369461,5956303,pair feasible
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,59,matched,8,all,2,1,0,1081672,pair feasible
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,59,matched,21,all,2,1,0,1081511,pair feasible
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,59,uniform,8,all,2,1,0,1260545,pair feasible
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,59,uniform,21,all,2,1,0,1210658,pair feasible
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,61,matched,21,all,3,1,839216387,841633917,necessary
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,61,matched,21,two,2,1,839216387,841618316,necessary
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,61,uniform,21,all,3,1,762365309,764691158,necessary
+Herten,section2.vti,23,5ce2bfd9a7d60d81dade3c42ba4b4eb3f5dcccb3e7a5b9ccb41515e4621a8a49,61,uniform,21,two,2,1,762365309,765163714,necessary
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,59,matched,8,all,2,1,0,1310244,pair feasible
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,59,matched,21,all,2,1,1447668652,1450154937,necessary
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,59,uniform,8,all,2,1,0,1299056,pair feasible
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,59,uniform,21,all,2,1,1619900831,1622433450,necessary
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,61,matched,21,all,3,1,6641970862,6646755078,necessary
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,61,matched,21,two,2,1,6641970862,6646679060,necessary
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,61,uniform,21,all,3,1,5216858112,5220491836,necessary
+Herten,section2.vti,24,d902b273d9ab26f13f3b3e4b1d7baffa5ec86f4c2ec9ca233aeaf9525f3f5fe9,61,uniform,21,two,2,1,5216858112,5222007633,necessary
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,59,matched,8,all,2,1,0,1074888,pair feasible
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,59,matched,21,all,2,1,0,1039623,pair feasible
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,59,uniform,8,all,2,1,0,1076422,pair feasible
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,59,uniform,21,all,2,1,0,1039623,pair feasible
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,61,matched,21,all,3,1,0,1270077,pair feasible
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,61,matched,21,two,2,1,0,1320303,pair feasible
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,61,uniform,21,all,3,1,0,1140872,pair feasible
+Herten,section2.vti,26,52693b67fb1b6fa16e34ea7c28f6ede65e1b11395d80340b1cd455fbbd385f0d,61,uniform,21,two,2,1,0,1320303,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,59,matched,8,all,2,1,0,108053,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,59,matched,21,all,2,1,0,108053,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,59,uniform,8,all,2,1,0,57281,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,59,uniform,21,all,2,1,0,2,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,61,matched,21,all,3,1,0,230,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,61,matched,21,two,2,1,0,230,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,61,uniform,21,all,3,1,0,96589,pair feasible
+Herten,section2.vti,27,226544f0d27dc4bd1951c433b17e383d3b46c8b08bc81bfefadb377084b35726,61,uniform,21,two,2,1,0,230,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,59,matched,8,all,2,1,0,814788,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,59,matched,21,all,2,1,0,720846,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,59,uniform,8,all,2,1,0,867909,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,59,uniform,21,all,2,1,0,761624,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,61,matched,21,all,3,1,0,666192,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,61,matched,21,two,2,1,0,831856,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,61,uniform,21,all,3,1,0,604266,pair feasible
+Herten,section2.vti,29,5a3b46f9df4e0dd0f040cb89ddcff1bb37d93b8a0e5ff2f550192e1faa312509,61,uniform,21,two,2,1,0,885410,pair feasible
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,59,matched,8,all,2,1,0,848370,pair feasible
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,59,matched,21,all,2,1,0,866781,pair feasible
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,59,uniform,8,all,2,1,0,838578,pair feasible
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,59,uniform,21,all,2,1,0,836827,pair feasible
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,61,matched,21,all,3,1,1419237974,1420207031,necessary
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,61,matched,21,two,2,1,1419237974,1420186197,necessary
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,61,uniform,21,all,3,1,993999804,994962087,necessary
+Herten,section2.vti,30,2d0bb26dc77d6b32cf49ece1716896c60e14268891873aa93bb8c54b2ff4f7d8,61,uniform,21,two,2,1,993999804,994952792,necessary
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,59,matched,8,all,2,1,0,372286,pair feasible
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,59,matched,21,all,2,1,0,429497,pair feasible
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,59,uniform,8,all,2,1,0,366614,pair feasible
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,59,uniform,21,all,2,1,0,429497,pair feasible
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,61,matched,21,all,3,1,0,444986,pair feasible
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,61,matched,21,two,2,1,0,443888,pair feasible
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,61,uniform,21,all,3,1,0,477850,pair feasible
+Herten,section2.vti,32,66c9217c28ec5175a8443b8d415786fe029ef068b19cc8929fc7c0d8b0a3033d,61,uniform,21,two,2,1,0,443888,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,59,matched,8,all,2,1,0,663698,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,59,matched,21,all,2,1,0,645322,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,59,uniform,8,all,2,1,0,666801,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,59,uniform,21,all,2,1,0,647648,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,61,matched,21,all,3,1,54574934,55591265,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,61,matched,21,two,2,1,54574934,55397141,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,61,uniform,21,all,3,1,0,674598,pair feasible
+Herten,section2.vti,33,4df1e6aaf6768da6c1e58d647aa3514bd90c46a1aa7bdbf649e2637c4ae9a19f,61,uniform,21,two,2,1,0,470201,pair feasible
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,59,matched,8,all,2,1,0,509553,pair feasible
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,59,matched,21,all,2,1,0,329676,pair feasible
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,59,uniform,8,all,2,1,0,540950,pair feasible
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,59,uniform,21,all,2,1,0,400655,pair feasible
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,61,matched,21,all,3,1,1110126345,1110682593,necessary
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,61,matched,21,two,2,1,1110126345,1110805543,necessary
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,61,uniform,21,all,3,1,740447783,740893662,necessary
+Herten,section2.vti,34,7d89e2f6b8abe626226884ecf1e568f22222927e2d761e692fd65085b365d1bf,61,uniform,21,two,2,1,740447783,741201111,necessary
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,59,matched,8,all,2,1,0,474503,pair feasible
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,59,matched,21,all,2,1,0,469971,pair feasible
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,59,uniform,8,all,2,1,0,402433,pair feasible
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,59,uniform,21,all,2,1,0,363105,pair feasible
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,61,matched,21,all,3,1,1271444928,1272176592,necessary
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,61,matched,21,two,2,1,1271444928,1272278101,necessary
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,61,uniform,21,all,3,1,823601753,824282374,necessary
+Herten,section2.vti,36,b4c4cf9eac43729aff9719bf6d52a1fb22e63b5743979fcc6123158952026fde,61,uniform,21,two,2,1,823601753,824468654,necessary
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,59,matched,8,all,2,1,0,472602,pair feasible
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,59,matched,21,all,2,1,0,394937,pair feasible
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,59,uniform,8,all,2,1,0,325678,pair feasible
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,59,uniform,21,all,2,1,0,256761,pair feasible
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,61,matched,21,all,3,1,291930963,292870480,pair feasible
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,61,matched,21,two,2,1,291930963,292869153,pair feasible
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,61,uniform,21,all,3,1,15113065,15935477,pair feasible
+Herten,section2.vti,37,947265aa88cb93022138dab4dbd154b6d5793565c6ba9c1e5ea77fa0172a6cb5,61,uniform,21,two,2,1,15113065,15992999,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,59,matched,8,all,2,1,0,493656,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,59,matched,21,all,2,1,0,447820,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,59,uniform,8,all,2,1,0,502471,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,59,uniform,21,all,2,1,0,500432,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,61,matched,21,all,3,1,0,542377,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,61,matched,21,two,2,1,0,738170,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,61,uniform,21,all,3,1,0,559183,pair feasible
+Herten,section2.vti,39,dd83b949f60159923d859d919028d0203089dd680f8317763e5751f50ee3ab3a,61,uniform,21,two,2,1,0,738170,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,59,matched,8,all,2,1,0,481757,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,59,matched,21,all,2,1,0,779738,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,59,uniform,8,all,2,1,0,434784,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,59,uniform,21,all,2,1,0,779738,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,61,matched,21,all,3,1,0,1526309,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,61,matched,21,two,2,1,0,1422573,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,61,uniform,21,all,3,1,0,1017004,pair feasible
+Herten,section3.vti,0,2c299f18c9427297080066c47c27e357e49459470053b557cd63857289e12230,61,uniform,21,two,2,1,0,1422573,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,59,matched,8,all,2,1,0,752558,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,59,matched,21,all,2,1,0,786771,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,59,uniform,8,all,2,1,0,752558,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,59,uniform,21,all,2,1,0,786771,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,61,matched,21,all,3,1,0,795748,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,61,matched,21,two,2,1,0,809713,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,61,uniform,21,all,3,1,0,705664,pair feasible
+Herten,section3.vti,2,de824c6e731ef411344fc46f827598723d638c22b7d078cfa4a1e1137fff28da,61,uniform,21,two,2,1,0,809713,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,59,matched,8,all,2,1,57617535,58591819,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,59,matched,21,all,2,1,0,889885,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,59,uniform,8,all,2,1,77684417,78531427,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,59,uniform,21,all,2,1,0,748393,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,61,matched,21,all,3,1,461663561,463344263,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,61,matched,21,two,2,1,461651927,463227868,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,61,uniform,21,all,3,1,276040741,277289587,pair feasible
+Herten,section3.vti,3,15033f107b14efd04886bf43469f81ed222885495a4344a752379b13074e3916,61,uniform,21,two,2,1,276040741,277296549,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,59,matched,8,all,2,1,47720937,48542698,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,59,matched,21,all,2,1,0,690935,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,59,uniform,8,all,2,1,61368875,62091734,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,59,uniform,21,all,2,1,0,659990,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,61,matched,21,all,3,1,649364846,650587875,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,61,matched,21,two,2,1,649364846,650522324,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,61,uniform,21,all,3,1,398764327,399707138,pair feasible
+Herten,section3.vti,4,b0fff0a3f095a4c5a1c28a3db884da7c60a76a90811208a78b7f9c791131a6bb,61,uniform,21,two,2,1,398764327,399707500,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,59,matched,8,all,2,1,5091812,5895671,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,59,matched,21,all,2,1,0,580425,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,59,uniform,8,all,2,1,6928914,7788952,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,59,uniform,21,all,2,1,0,611867,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,61,matched,21,all,3,1,307998385,309366953,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,61,matched,21,two,2,1,307998385,309285218,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,61,uniform,21,all,3,1,203740537,204908031,pair feasible
+Herten,section3.vti,6,1cc0e811b14c1e15b327b438671910c65d6f47b24a69aac6bbfbf2c466da5230,61,uniform,21,two,2,1,203740537,204929988,pair feasible
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,59,matched,8,all,2,1,41754235,42348801,pair feasible
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,59,matched,21,all,2,1,0,435689,pair feasible
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,59,uniform,8,all,2,1,64372295,65223098,pair feasible
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,59,uniform,21,all,2,1,0,540247,pair feasible
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,61,matched,21,all,3,1,842391050,843663300,necessary
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,61,matched,21,two,2,1,842391050,843499914,necessary
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,61,uniform,21,all,3,1,717437440,718452499,necessary
+Herten,section3.vti,7,8377c8cded5c2585b243fdc334f1d60dafa8f4c09a124669375d60f967a47451,61,uniform,21,two,2,1,717437440,718387794,necessary
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,59,matched,8,all,2,1,18882194,19946266,pair feasible
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,59,matched,21,all,2,1,0,1288438,pair feasible
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,59,uniform,8,all,2,1,25539662,26530977,pair feasible
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,59,uniform,21,all,2,1,0,1107899,pair feasible
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,61,matched,21,all,3,1,458822767,460287614,pair feasible
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,61,matched,21,two,2,1,458822767,460288612,pair feasible
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,61,uniform,21,all,3,1,259106865,260499633,pair feasible
+Herten,section3.vti,9,0aeb9be7e0b1fa21a62077d6ef07820614ced1aead3370fc647e9b0fb9b8cd72,61,uniform,21,two,2,1,259106865,260486295,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,59,matched,8,all,2,1,93785026,94605425,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,59,matched,21,all,2,1,0,521282,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,59,uniform,8,all,2,1,126323945,127103983,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,59,uniform,21,all,2,1,0,488413,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,61,matched,21,all,3,1,201380858,202373443,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,61,matched,21,two,2,1,201380858,202337910,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,61,uniform,21,all,3,1,133184511,134147801,pair feasible
+Herten,section3.vti,10,d97360b3ea9bd45a29b718e997884807ac480a75c6fabdf050a98070d9bf4b95,61,uniform,21,two,2,1,133184511,134161841,pair feasible
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,59,matched,8,all,2,1,0,201274,pair feasible
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,59,matched,21,all,2,1,0,177135,pair feasible
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,59,uniform,8,all,2,1,0,161017,pair feasible
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,59,uniform,21,all,2,1,0,185002,pair feasible
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,61,matched,21,all,3,1,728235615,728759481,necessary
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,61,matched,21,two,2,1,728235615,728755280,necessary
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,61,uniform,21,all,3,1,510185581,510684357,pair feasible
+Herten,section3.vti,12,ea087df57955905ddd077777ead96aca06e280ab43dff75f12d1a4be7133a070,61,uniform,21,two,2,1,510185581,510817336,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,59,matched,8,all,2,1,0,255755,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,59,matched,21,all,2,1,0,92294,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,59,uniform,8,all,2,1,0,255755,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,59,uniform,21,all,2,1,0,92294,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,61,matched,21,all,3,1,0,662,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,61,matched,21,two,2,1,0,248009,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,61,uniform,21,all,3,1,0,3238,pair feasible
+Herten,section3.vti,13,89977ce3a331ee5867c653fb331d421b54c978c9469fd18f3339ceee8dec7db5,61,uniform,21,two,2,1,0,248009,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,59,matched,8,all,2,1,0,140602,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,59,matched,21,all,2,1,0,140602,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,59,uniform,8,all,2,1,0,140602,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,59,uniform,21,all,2,1,0,140602,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,61,matched,21,all,3,1,0,124728,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,61,matched,21,two,2,1,0,139592,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,61,uniform,21,all,3,1,0,140602,pair feasible
+Herten,section3.vti,14,b2c6a0e15a0a9cbe85e4e6f41e5f1fb5f6019348f248374ee1c7f8630f5a791e,61,uniform,21,two,2,1,0,139592,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,59,matched,8,all,2,1,0,17997,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,59,matched,21,all,2,1,0,51168,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,59,uniform,8,all,2,1,0,17997,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,59,uniform,21,all,2,1,0,51168,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,61,matched,21,all,3,1,0,70733,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,61,matched,21,two,2,1,0,169919,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,61,uniform,21,all,3,1,0,71089,pair feasible
+Herten,section3.vti,16,7b739e9d6d60f4fddf7609facbc61c4d256e6922f90249dd99dac099a97028b7,61,uniform,21,two,2,1,0,169919,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,59,matched,8,all,2,1,0,187450,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,59,matched,21,all,2,1,0,187450,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,59,uniform,8,all,2,1,0,187450,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,59,uniform,21,all,2,1,0,187450,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,61,matched,21,all,3,1,0,108636,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,61,matched,21,two,2,1,0,187128,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,61,uniform,21,all,3,1,0,133804,pair feasible
+Herten,section3.vti,17,1b3f0549f93efc091769b8bfd6f721d9c838e91dfb7119d0c8fcbd10656b42c8,61,uniform,21,two,2,1,0,187128,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,59,matched,8,all,2,1,0,189631,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,59,matched,21,all,2,1,0,189738,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,59,uniform,8,all,2,1,0,189631,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,59,uniform,21,all,2,1,0,189738,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,61,matched,21,all,3,1,0,205383,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,61,matched,21,two,2,1,0,205839,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,61,uniform,21,all,3,1,0,205839,pair feasible
+Herten,section3.vti,19,eeae8149687e4c4bf95999591b6c85920b4873a75948aa9aad49ec5ac65157f5,61,uniform,21,two,2,1,0,205839,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,59,matched,8,all,2,1,0,1054992,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,59,matched,21,all,2,1,0,1085489,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,59,uniform,8,all,2,1,0,1058731,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,59,uniform,21,all,2,1,0,1085489,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,61,matched,21,all,3,1,0,1038262,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,61,matched,21,two,2,1,0,1210053,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,61,uniform,21,all,3,1,0,999559,pair feasible
+Herten,section3.vti,20,b1ba93c67afa25a2ede4f88e54bfcb585b8d2352234260630387b1d5666ea30b,61,uniform,21,two,2,1,0,1210053,pair feasible
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,59,matched,8,all,2,1,0,2503219,pair feasible
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,59,matched,21,all,2,1,0,2300994,pair feasible
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,59,uniform,8,all,2,1,0,1677517,pair feasible
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,59,uniform,21,all,2,1,0,1811574,pair feasible
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,61,matched,21,all,3,1,677981531,680693791,necessary
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,61,matched,21,two,2,1,677981531,680535160,necessary
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,61,uniform,21,all,3,1,482852703,485766005,pair feasible
+Herten,section3.vti,22,e513f1ca339891c8a3590d62c5319cc419f9d68278f3738b4df655bf4a44bb58,61,uniform,21,two,2,1,482852703,486088841,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,59,matched,8,all,2,1,0,1288777,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,59,matched,21,all,2,1,0,1293497,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,59,uniform,8,all,2,1,0,1243960,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,59,uniform,21,all,2,1,0,1259938,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,61,matched,21,all,3,1,0,1620703,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,61,matched,21,two,2,1,0,1915266,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,61,uniform,21,all,3,1,0,2278701,pair feasible
+Herten,section3.vti,23,824d37df542bc7e507050dfab742348770a9bd97c8cc2685ca1f31c754f68362,61,uniform,21,two,2,1,0,1850559,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,59,matched,8,all,2,1,0,3982715,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,59,matched,21,all,2,1,0,3989954,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,59,uniform,8,all,2,1,0,4453234,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,59,uniform,21,all,2,1,0,4460262,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,61,matched,21,all,3,1,0,5091236,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,61,matched,21,two,2,1,0,5091236,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,61,uniform,21,all,3,1,0,4242184,pair feasible
+Herten,section3.vti,24,b5b4ddca0decf1be8036dabfca116555710d6204a08e0201840342c2aab5ae16,61,uniform,21,two,2,1,0,4242184,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,59,matched,8,all,2,1,0,664330,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,59,matched,21,all,2,1,0,707890,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,59,uniform,8,all,2,1,0,664330,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,59,uniform,21,all,2,1,0,707890,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,61,matched,21,all,3,1,0,864198,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,61,matched,21,two,2,1,0,964067,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,61,uniform,21,all,3,1,0,738883,pair feasible
+Herten,section3.vti,26,44d19c008b3f529cd73635ca4a66c1bd5e9b6adfc16c55e4335dec0faf085542,61,uniform,21,two,2,1,0,964067,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,59,matched,8,all,2,1,0,6,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,59,matched,21,all,2,1,0,6,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,59,uniform,8,all,2,1,0,6,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,59,uniform,21,all,2,1,0,6,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,61,matched,21,all,3,1,0,177,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,61,matched,21,two,2,1,0,177,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,61,uniform,21,all,3,1,0,177,pair feasible
+Herten,section3.vti,27,24741266b2f2af46d7fbfde4e6b333d7dac470a7969d8768fe57acd5639ef934,61,uniform,21,two,2,1,0,177,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,59,matched,8,all,2,1,0,512174,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,59,matched,21,all,2,1,0,512174,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,59,uniform,8,all,2,1,0,488025,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,59,uniform,21,all,2,1,0,492328,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,61,matched,21,all,3,1,0,630546,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,61,matched,21,two,2,1,0,535833,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,61,uniform,21,all,3,1,0,406880,pair feasible
+Herten,section3.vti,29,d6bb6db06d07a7779034f961c27b75c3de0c6b399798256846a8a04c865b4d5a,61,uniform,21,two,2,1,0,535833,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,59,matched,8,all,2,1,0,341495,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,59,matched,21,all,2,1,0,320057,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,59,uniform,8,all,2,1,0,519957,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,59,uniform,21,all,2,1,0,490163,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,61,matched,21,all,3,1,47212706,47799669,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,61,matched,21,two,2,1,47216216,47793754,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,61,uniform,21,all,3,1,25283941,25844800,pair feasible
+Herten,section3.vti,30,3de4a17df5344d4d0bdb8ab7efd333c3ce7045810762885555945d6adccba5dd,61,uniform,21,two,2,1,25283941,25855418,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,59,matched,8,all,2,1,49695459,50065927,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,59,matched,21,all,2,1,0,220792,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,59,uniform,8,all,2,1,47005702,47375103,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,59,uniform,21,all,2,1,0,220792,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,61,matched,21,all,3,1,401100833,401994746,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,61,matched,21,two,2,1,401104274,401777206,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,61,uniform,21,all,3,1,456866871,457534142,pair feasible
+Herten,section3.vti,32,376c9343f2e809f6436152d2ebe4d6a6f25e1167850b2e9243a736c5281e5e46,61,uniform,21,two,2,1,456866871,457850708,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,59,matched,8,all,2,1,0,291738,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,59,matched,21,all,2,1,0,249106,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,59,uniform,8,all,2,1,0,291738,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,59,uniform,21,all,2,1,0,249106,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,61,matched,21,all,3,1,0,325632,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,61,matched,21,two,2,1,0,310076,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,61,uniform,21,all,3,1,0,310076,pair feasible
+Herten,section3.vti,33,5bcf69287c4d8a243073ac8a04899d02f86bd58f0e6ded92d0cc92b107f6913c,61,uniform,21,two,2,1,0,310076,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,59,matched,8,all,2,1,0,232835,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,59,matched,21,all,2,1,0,172448,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,59,uniform,8,all,2,1,0,232835,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,59,uniform,21,all,2,1,0,172448,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,61,matched,21,all,3,1,0,336832,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,61,matched,21,two,2,1,0,296161,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,61,uniform,21,all,3,1,0,356619,pair feasible
+Herten,section3.vti,34,6803de2ab8b5fef6157cf8dd59a7dcbd1ca21359c06d5be1200f3fd09a71af92,61,uniform,21,two,2,1,0,296161,pair feasible
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,59,matched,8,all,2,1,0,319560,pair feasible
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,59,matched,21,all,2,1,0,252892,pair feasible
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,59,uniform,8,all,2,1,0,614072,pair feasible
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,59,uniform,21,all,2,1,0,387113,pair feasible
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,61,matched,21,all,3,1,1264322990,1264883467,necessary
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,61,matched,21,two,2,1,1264322990,1264883467,necessary
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,61,uniform,21,all,3,1,866700481,867233128,necessary
+Herten,section3.vti,36,9d4523853b2f1a90d0ab556dea5d2c0f8782ff68ab0563ab24818a02b3237bdc,61,uniform,21,two,2,1,866700481,867249081,necessary
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,59,matched,8,all,2,1,0,152912,pair feasible
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,59,matched,21,all,2,1,0,152912,pair feasible
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,59,uniform,8,all,2,1,0,96714,pair feasible
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,59,uniform,21,all,2,1,0,96714,pair feasible
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,61,matched,21,all,3,1,221426268,221725409,pair feasible
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,61,matched,21,two,2,1,221426268,221738024,pair feasible
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,61,uniform,21,all,3,1,0,131416,pair feasible
+Herten,section3.vti,37,50b465711c634314bf859efec8a8abf46b840e19d633a26dbd3e38776db0d16c,61,uniform,21,two,2,1,0,146619,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,59,matched,8,all,2,1,0,402840,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,59,matched,21,all,2,1,0,407377,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,59,uniform,8,all,2,1,0,480852,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,59,uniform,21,all,2,1,0,487266,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,61,matched,21,all,3,1,0,395984,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,61,matched,21,two,2,1,0,436157,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,61,uniform,21,all,3,1,0,378464,pair feasible
+Herten,section3.vti,39,721f6a4a77b62045986084a87ffbbc003e5ca6f434b1b835b822652de4269666,61,uniform,21,two,2,1,0,436157,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,59,matched,8,all,2,1,42213854,43126357,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,59,matched,21,all,2,1,0,661371,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,59,uniform,8,all,2,1,56919976,57722263,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,59,uniform,21,all,2,1,0,587069,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,61,matched,21,all,3,1,394344674,395393654,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,61,matched,21,two,2,1,394344674,395383319,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,61,uniform,21,all,3,1,260888859,261996013,pair feasible
+Herten,section4.vti,0,81c6f5867e29ccf37e9d32e4c6299c62322eb65ba50f3815d7a37eee6de5b5b2,61,uniform,21,two,2,1,260888859,261988008,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,59,matched,8,all,2,1,18216942,19219242,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,59,matched,21,all,2,1,0,1017602,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,59,uniform,8,all,2,1,26675629,27781329,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,59,uniform,21,all,2,1,0,1128172,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,61,matched,21,all,3,1,348645331,350068400,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,61,matched,21,two,2,1,348645331,350020601,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,61,uniform,21,all,3,1,230613391,232065498,pair feasible
+Herten,section4.vti,2,6ae37fb05f8933808fd4a80c0360ec77e0d36d190e853017782768ff42405d5d,61,uniform,21,two,2,1,230613391,232117734,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,59,matched,8,all,2,1,0,944124,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,59,matched,21,all,2,1,0,960262,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,59,uniform,8,all,2,1,0,876165,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,59,uniform,21,all,2,1,0,864051,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,61,matched,21,all,3,1,151494685,153252362,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,61,matched,21,two,2,1,151782636,153238736,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,61,uniform,21,all,3,1,75719678,77259405,pair feasible
+Herten,section4.vti,3,9013409fd16f0959dcd70a9fc1782302d6af03ed1b7fbcb6ab0a932bc0064d4d,61,uniform,21,two,2,1,75719678,77269908,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,59,matched,8,all,2,1,63503257,64255381,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,59,matched,21,all,2,1,0,598362,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,59,uniform,8,all,2,1,85579321,86294887,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,59,uniform,21,all,2,1,0,474703,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,61,matched,21,all,3,1,409585677,410846129,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,61,matched,21,two,2,1,409631497,410772437,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,61,uniform,21,all,3,1,270995668,272097044,pair feasible
+Herten,section4.vti,4,997b7d32dcc537355417b52d22681d6da82d03fe7f9f03686dc617e0ea83255a,61,uniform,21,two,2,1,270995668,272117761,pair feasible
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,59,matched,8,all,2,1,64083869,64930485,pair feasible
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,59,matched,21,all,2,1,0,648005,pair feasible
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,59,uniform,8,all,2,1,97077393,97946212,pair feasible
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,59,uniform,21,all,2,1,0,605862,pair feasible
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,61,matched,21,all,3,1,878355140,879716617,necessary
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,61,matched,21,two,2,1,878434477,879609995,necessary
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,61,uniform,21,all,3,1,526088200,527368568,pair feasible
+Herten,section4.vti,6,a89a3ef85e973fb17d42c2cec433744a51022c3babc16a97d9a2623a227596d9,61,uniform,21,two,2,1,526088200,527426690,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,59,matched,8,all,2,1,0,633742,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,59,matched,21,all,2,1,0,668439,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,59,uniform,8,all,2,1,0,727736,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,59,uniform,21,all,2,1,0,766914,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,61,matched,21,all,3,1,0,632601,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,61,matched,21,two,2,1,0,742788,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,61,uniform,21,all,3,1,0,660511,pair feasible
+Herten,section4.vti,7,7bf517329a47c9b3de959180f91a933e349ff7e69aad96c3d5b99fd7cc639a59,61,uniform,21,two,2,1,0,742788,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,59,matched,8,all,2,1,0,508095,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,59,matched,21,all,2,1,0,429598,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,59,uniform,8,all,2,1,0,500165,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,59,uniform,21,all,2,1,0,448064,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,61,matched,21,all,3,1,43508034,44209917,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,61,matched,21,two,2,1,43508034,44296737,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,61,uniform,21,all,3,1,0,409810,pair feasible
+Herten,section4.vti,9,0ccc342137fc55e9d40c1e988d5edd8e2fbc29909f761ade601b91795b73935f,61,uniform,21,two,2,1,0,688658,pair feasible
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,59,matched,8,all,2,1,128639655,129072469,pair feasible
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,59,matched,21,all,2,1,0,304280,pair feasible
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,59,uniform,8,all,2,1,180820718,181390267,pair feasible
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,59,uniform,21,all,2,1,0,513280,pair feasible
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,61,matched,21,all,3,1,909643215,910360164,necessary
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,61,matched,21,two,2,1,909643215,910331023,necessary
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,61,uniform,21,all,3,1,386081408,386745812,pair feasible
+Herten,section4.vti,10,737f29e270f0f10739152eedf1cefbb685259b6015650e44ff90902ecc878ca8,61,uniform,21,two,2,1,386081408,386757885,pair feasible
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,59,matched,8,all,2,1,0,396341,pair feasible
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,59,matched,21,all,2,1,0,426983,pair feasible
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,59,uniform,8,all,2,1,0,440514,pair feasible
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,59,uniform,21,all,2,1,0,456634,pair feasible
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,61,matched,21,all,3,1,766969021,767506946,necessary
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,61,matched,21,two,2,1,766969021,767506946,necessary
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,61,uniform,21,all,3,1,475988057,476542460,pair feasible
+Herten,section4.vti,12,1550739f042e2e213ebf50f412515b4dc8549baa9b20c48b3dc5e27acebc93ba,61,uniform,21,two,2,1,475988057,476542460,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,59,matched,8,all,2,1,0,612152,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,59,matched,21,all,2,1,0,609295,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,59,uniform,8,all,2,1,0,313876,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,59,uniform,21,all,2,1,0,309849,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,61,matched,21,all,3,1,269416772,270318995,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,61,matched,21,two,2,1,269416772,270673134,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,61,uniform,21,all,3,1,188654196,189724363,pair feasible
+Herten,section4.vti,13,5c5921a23e461e9c0116c2ef17001d57b5e18f5c9b356264329a06545cdf0ca1,61,uniform,21,two,2,1,188654196,189879585,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,59,matched,8,all,2,1,0,98543,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,59,matched,21,all,2,1,0,98543,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,59,uniform,8,all,2,1,0,98543,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,59,uniform,21,all,2,1,0,98543,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,61,matched,21,all,3,1,0,209306,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,61,matched,21,two,2,1,0,428190,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,61,uniform,21,all,3,1,0,98543,pair feasible
+Herten,section4.vti,14,ce1c8cc03a4226e7306120e75232fa6f68d093bb3624e10e75ba9f396786226b,61,uniform,21,two,2,1,0,428190,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,59,matched,8,all,2,1,0,912,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,59,matched,21,all,2,1,0,932,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,59,uniform,8,all,2,1,0,912,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,59,uniform,21,all,2,1,0,932,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,61,matched,21,all,3,1,0,964,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,61,matched,21,two,2,1,0,768,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,61,uniform,21,all,3,1,0,801,pair feasible
+Herten,section4.vti,16,d65a911661a0bb175ac0d9cc08241c5723c6fcc657173be68897fb4aa51df9b8,61,uniform,21,two,2,1,0,801,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,59,matched,8,all,2,1,0,332127,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,59,matched,21,all,2,1,0,332398,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,59,uniform,8,all,2,1,0,463239,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,59,uniform,21,all,2,1,0,463544,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,61,matched,21,all,3,1,46578945,47485146,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,61,matched,21,two,2,1,46597891,47439511,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,61,uniform,21,all,3,1,33956556,34616907,pair feasible
+Herten,section4.vti,17,5840d6a4533e57b481efbffb7c43fa29d6b629c420af9b45b275ed4a0a981bf3,61,uniform,21,two,2,1,33956556,34786970,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,59,matched,8,all,2,1,0,24017,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,59,matched,21,all,2,1,0,12838,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,59,uniform,8,all,2,1,0,24017,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,59,uniform,21,all,2,1,0,12838,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,61,matched,21,all,3,1,0,25454,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,61,matched,21,two,2,1,0,25454,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,61,uniform,21,all,3,1,0,23542,pair feasible
+Herten,section4.vti,19,ad0cb6ef38fd2400942f3f2d2750653c452ea4071a58649dcd1491ad61db4fb0,61,uniform,21,two,2,1,0,25454,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,59,matched,8,all,2,1,0,1175323,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,59,matched,21,all,2,1,0,1252566,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,59,uniform,8,all,2,1,0,1175323,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,59,uniform,21,all,2,1,0,1258748,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,61,matched,21,all,3,1,0,1367545,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,61,matched,21,two,2,1,0,1319829,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,61,uniform,21,all,3,1,0,1316740,pair feasible
+Herten,section4.vti,20,c7dfb164eda073f95ef6d222f43ee4a07837a50ed90372e614f0870459a02186,61,uniform,21,two,2,1,0,1319829,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,59,matched,8,all,2,1,0,781756,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,59,matched,21,all,2,1,0,779430,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,59,uniform,8,all,2,1,0,781756,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,59,uniform,21,all,2,1,0,779430,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,61,matched,21,all,3,1,0,1533096,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,61,matched,21,two,2,1,0,1707249,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,61,uniform,21,all,3,1,0,779430,pair feasible
+Herten,section4.vti,22,5e3df3f3c3a56320bdebe479f43de7f2f6c79e303f3c58cb31e076206978049c,61,uniform,21,two,2,1,0,1470114,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,59,matched,8,all,2,1,0,1285719,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,59,matched,21,all,2,1,0,1283090,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,59,uniform,8,all,2,1,0,1284328,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,59,uniform,21,all,2,1,0,1283090,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,61,matched,21,all,3,1,0,1420533,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,61,matched,21,two,2,1,0,1428894,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,61,uniform,21,all,3,1,0,1285746,pair feasible
+Herten,section4.vti,23,1836280559208003a0f363533c24b78d6fc7a0d1e4567eeba62a840c095e34b7,61,uniform,21,two,2,1,0,1433856,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,59,matched,8,all,2,1,0,697998,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,59,matched,21,all,2,1,0,747458,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,59,uniform,8,all,2,1,0,759472,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,59,uniform,21,all,2,1,0,839221,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,61,matched,21,all,3,1,0,1825050,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,61,matched,21,two,2,1,0,1550552,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,61,uniform,21,all,3,1,0,808775,pair feasible
+Herten,section4.vti,24,b419451832324e2b7ec8d24568e612f14cef503d9e81e7f65033000382781720,61,uniform,21,two,2,1,0,1898813,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,59,matched,8,all,2,1,0,777798,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,59,matched,21,all,2,1,0,759713,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,59,uniform,8,all,2,1,0,777798,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,59,uniform,21,all,2,1,0,759713,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,61,matched,21,all,3,1,0,889257,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,61,matched,21,two,2,1,0,809957,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,61,uniform,21,all,3,1,0,760766,pair feasible
+Herten,section4.vti,26,d6886898c9da2c74741df292d938bc92be2c1d6ba76a083a6059aaf79a13a442,61,uniform,21,two,2,1,0,809957,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,59,matched,8,all,2,1,0,287537,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,59,matched,21,all,2,1,0,278628,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,59,uniform,8,all,2,1,0,287537,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,59,uniform,21,all,2,1,0,278628,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,61,matched,21,all,3,1,0,354375,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,61,matched,21,two,2,1,0,405180,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,61,uniform,21,all,3,1,0,349613,pair feasible
+Herten,section4.vti,27,549882f6717a7d5149284bcdd07bf567334dd50f40b9dbe6e5404d1f870ad490,61,uniform,21,two,2,1,0,405180,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,59,matched,8,all,2,1,0,440626,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,59,matched,21,all,2,1,0,334537,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,59,uniform,8,all,2,1,0,440626,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,59,uniform,21,all,2,1,0,334537,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,61,matched,21,all,3,1,0,571230,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,61,matched,21,two,2,1,0,571230,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,61,uniform,21,all,3,1,0,440626,pair feasible
+Herten,section4.vti,29,b07f57796b012cda5b0934ab155ed42dbe0311fac05ee82eb87b7fecabac13be,61,uniform,21,two,2,1,0,571230,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,59,matched,8,all,2,1,122407688,122877410,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,59,matched,21,all,2,1,0,471427,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,59,uniform,8,all,2,1,166316016,166897479,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,59,uniform,21,all,2,1,0,464558,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,61,matched,21,all,3,1,544692256,545424748,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,61,matched,21,two,2,1,544692048,545482708,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,61,uniform,21,all,3,1,196883307,197710315,pair feasible
+Herten,section4.vti,30,faa2ed57915ffb4d3de1d7155f9ad2886863e0ab6445a953e8d0c859dc890082,61,uniform,21,two,2,1,196883307,197722839,pair feasible
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,59,matched,8,all,2,1,153153807,153714921,pair feasible
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,59,matched,21,all,2,1,0,367754,pair feasible
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,59,uniform,8,all,2,1,207853521,208398346,pair feasible
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,59,uniform,21,all,2,1,0,382780,pair feasible
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,61,matched,21,all,3,1,805737856,806917989,necessary
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,61,matched,21,two,2,1,805742698,807018042,necessary
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,61,uniform,21,all,3,1,350047956,351109519,pair feasible
+Herten,section4.vti,32,c9e99ad9348233ef116e72cee4cee4c00654b48a6f87bfa6ede4ec8e9778ec68,61,uniform,21,two,2,1,350047956,351089299,pair feasible
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,59,matched,8,all,2,1,209528538,210184484,pair feasible
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,59,matched,21,all,2,1,0,355883,pair feasible
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,59,uniform,8,all,2,1,244435473,245100312,pair feasible
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,59,uniform,21,all,2,1,0,355883,pair feasible
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,61,matched,21,all,3,1,1267413257,1267968762,necessary
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,61,matched,21,two,2,1,1267413257,1268286320,necessary
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,61,uniform,21,all,3,1,1061652274,1062747786,necessary
+Herten,section4.vti,33,6394c19403f5b86968b1ef02a11423f6097d4f69c8ffb0cae358ace6ffcb6c94,61,uniform,21,two,2,1,1061652274,1062677374,necessary
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,59,matched,8,all,2,1,0,209409,pair feasible
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,59,matched,21,all,2,1,0,312406,pair feasible
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,59,uniform,8,all,2,1,0,209409,pair feasible
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,59,uniform,21,all,2,1,0,312406,pair feasible
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,61,matched,21,all,3,1,0,439918,pair feasible
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,61,matched,21,two,2,1,0,417317,pair feasible
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,61,uniform,21,all,3,1,0,300767,pair feasible
+Herten,section4.vti,34,f11b73479620bbecfc78e00b7ba380ffd18b7c596fcbf0a5796e525de06e80a4,61,uniform,21,two,2,1,0,603776,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,59,matched,8,all,2,1,0,444936,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,59,matched,21,all,2,1,0,274349,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,59,uniform,8,all,2,1,0,256127,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,59,uniform,21,all,2,1,0,240620,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,61,matched,21,all,3,1,0,465872,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,61,matched,21,two,2,1,0,425466,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,61,uniform,21,all,3,1,0,481240,pair feasible
+Herten,section4.vti,36,546ee1b487fb686a5ff1f2a7c8eaa88061b8dbdf50c556e531ebcbeae35c3880,61,uniform,21,two,2,1,0,425466,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,59,matched,8,all,2,1,0,282133,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,59,matched,21,all,2,1,0,207480,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,59,uniform,8,all,2,1,0,103159,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,59,uniform,21,all,2,1,0,188760,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,61,matched,21,all,3,1,606314604,606904729,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,61,matched,21,two,2,1,606314604,606918513,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,61,uniform,21,all,3,1,291840398,292341387,pair feasible
+Herten,section4.vti,37,55e28b9a8e163bfb5fd9ee6d98cb196dc709f278ffd20b2185b1c8a837f88492,61,uniform,21,two,2,1,291840398,292396793,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,59,matched,8,all,2,1,0,279230,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,59,matched,21,all,2,1,0,389931,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,59,uniform,8,all,2,1,0,244862,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,59,uniform,21,all,2,1,0,368021,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,61,matched,21,all,3,1,136543672,137561046,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,61,matched,21,two,2,1,136526290,137412162,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,61,uniform,21,all,3,1,0,321140,pair feasible
+Herten,section4.vti,39,10ab46fb0ebfc6c5dc7686a5bfe592a5de19b028ed1a38324a9054941fe64809,61,uniform,21,two,2,1,0,425560,pair feasible
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,59,matched,8,all,2,1,116182657,116955011,pair feasible
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,59,matched,21,all,2,1,0,372614,pair feasible
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,59,uniform,8,all,2,1,170412802,171331494,pair feasible
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,59,uniform,21,all,2,1,0,706821,pair feasible
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,61,matched,21,all,3,1,1360587455,1361563184,necessary
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,61,matched,21,two,2,1,1360636509,1361493973,necessary
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,61,uniform,21,all,3,1,1425478172,1426326985,necessary
+Herten,section5.vti,0,e643bae2ecfe9ba0d9df943585dbb1d141739bc61674520811b5998362b88066,61,uniform,21,two,2,1,1425478172,1426509839,necessary
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,59,matched,8,all,2,1,79937847,81940337,pair feasible
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,59,matched,21,all,2,1,0,1596173,pair feasible
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,59,uniform,8,all,2,1,107785542,109555984,pair feasible
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,59,uniform,21,all,2,1,0,1290325,pair feasible
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,61,matched,21,all,3,1,610333671,612502465,pair feasible
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,61,matched,21,two,2,1,610333671,612317809,pair feasible
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,61,uniform,21,all,3,1,403717034,405518220,pair feasible
+Herten,section5.vti,2,db7091b271d858ac075cbf0aec11b22ce94393ed38f175265a620ebeb5eb016e,61,uniform,21,two,2,1,403717034,405561144,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,59,matched,8,all,2,1,0,1107173,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,59,matched,21,all,2,1,0,991648,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,59,uniform,8,all,2,1,0,1107173,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,59,uniform,21,all,2,1,0,991648,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,61,matched,21,all,3,1,0,1208823,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,61,matched,21,two,2,1,0,1228884,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,61,uniform,21,all,3,1,0,1265441,pair feasible
+Herten,section5.vti,3,e7d2f457ecf720b038eb0e4b97e8fd906386dabef42022c333599a8226dd5883,61,uniform,21,two,2,1,0,1228884,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,59,matched,8,all,2,1,0,828389,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,59,matched,21,all,2,1,0,923114,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,59,uniform,8,all,2,1,0,882077,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,59,uniform,21,all,2,1,0,921389,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,61,matched,21,all,3,1,344543272,346017905,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,61,matched,21,two,2,1,344452314,345887194,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,61,uniform,21,all,3,1,227818317,229256739,pair feasible
+Herten,section5.vti,4,0dc48b1475648f00d3516e59a275cfc3479aca88c11632933ab29ec014fb6a38,61,uniform,21,two,2,1,227818317,229193213,pair feasible
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,59,matched,8,all,2,1,144520274,145919843,pair feasible
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,59,matched,21,all,2,1,0,1016587,pair feasible
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,59,uniform,8,all,2,1,194641876,196086424,pair feasible
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,59,uniform,21,all,2,1,0,1192801,pair feasible
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,61,matched,21,all,3,1,1620588613,1622355616,necessary
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,61,matched,21,two,2,1,1620666894,1622056183,necessary
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,61,uniform,21,all,3,1,912465141,913515361,necessary
+Herten,section5.vti,6,ee5de62e5b7f0d49157268861a79973aaeda1254eefbf4a037d80ced793cfbae,61,uniform,21,two,2,1,912465141,913779289,necessary
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,59,matched,8,all,2,1,0,1215089,pair feasible
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,59,matched,21,all,2,1,0,1162553,pair feasible
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,59,uniform,8,all,2,1,21967752,23333774,pair feasible
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,59,uniform,21,all,2,1,0,977770,pair feasible
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,61,matched,21,all,3,1,658763422,660374159,necessary
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,61,matched,21,two,2,1,658720903,660318768,necessary
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,61,uniform,21,all,3,1,341158040,342847270,pair feasible
+Herten,section5.vti,7,aa969dffe435c2acbfb6ddedaafba3607459abd758758d8162ea5abf31f6a81d,61,uniform,21,two,2,1,341158040,342978471,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,59,matched,8,all,2,1,0,719026,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,59,matched,21,all,2,1,0,651830,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,59,uniform,8,all,2,1,0,852099,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,59,uniform,21,all,2,1,0,853551,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,61,matched,21,all,3,1,209906519,211342985,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,61,matched,21,two,2,1,209906519,211343700,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,61,uniform,21,all,3,1,115138066,116386512,pair feasible
+Herten,section5.vti,9,1eca822e1a0de44139daea44ac0daa74ac2242825e014b754c766c9543a710a6,61,uniform,21,two,2,1,115138066,116671347,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,59,matched,8,all,2,1,0,452973,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,59,matched,21,all,2,1,0,422569,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,59,uniform,8,all,2,1,0,452973,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,59,uniform,21,all,2,1,0,422569,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,61,matched,21,all,3,1,0,637379,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,61,matched,21,two,2,1,0,462410,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,61,uniform,21,all,3,1,0,500458,pair feasible
+Herten,section5.vti,10,39a8a53c9ff657fb2c0a53e966626234910c75a33a477961e496cfd9ed23b4eb,61,uniform,21,two,2,1,0,462410,pair feasible
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,59,matched,8,all,2,1,136170601,136792202,pair feasible
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,59,matched,21,all,2,1,0,456285,pair feasible
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,59,uniform,8,all,2,1,166116923,166702952,pair feasible
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,59,uniform,21,all,2,1,0,505589,pair feasible
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,61,matched,21,all,3,1,1296632530,1297627703,necessary
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,61,matched,21,two,2,1,1296651445,1297669907,necessary
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,61,uniform,21,all,3,1,757619092,758646038,necessary
+Herten,section5.vti,12,e76c27a97743da9f2dd2b6509626dba57c6e479def15c9fc24c6ec3dd0b4a68b,61,uniform,21,two,2,1,757619092,758684812,necessary
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,59,matched,8,all,2,1,281799059,282723920,pair feasible
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,59,matched,21,all,2,1,0,537717,pair feasible
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,59,uniform,8,all,2,1,304939415,305547873,pair feasible
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,59,uniform,21,all,2,1,0,446814,pair feasible
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,61,matched,21,all,3,1,1056056443,1057048492,necessary
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,61,matched,21,two,2,1,1056056443,1057087537,necessary
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,61,uniform,21,all,3,1,544978611,545918159,pair feasible
+Herten,section5.vti,13,6b3e49c87edee1bfb94c54bcb4deb483164b5ee8e7f3ddaeda91ddec42e93748,61,uniform,21,two,2,1,544978611,546163731,pair feasible
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,59,matched,8,all,2,1,0,758491,pair feasible
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,59,matched,21,all,2,1,0,528063,pair feasible
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,59,uniform,8,all,2,1,0,799967,pair feasible
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,59,uniform,21,all,2,1,0,593761,pair feasible
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,61,matched,21,all,3,1,1538870895,1540166108,necessary
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,61,matched,21,two,2,1,1538870895,1539957143,necessary
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,61,uniform,21,all,3,1,1077672990,1078896186,necessary
+Herten,section5.vti,14,464cf6e9900e1ae6d9b53302772af934a522000dd98374f261f433ada0f46d04,61,uniform,21,two,2,1,1077672990,1078807735,necessary
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,59,matched,8,all,2,1,0,563817,pair feasible
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,59,matched,21,all,2,1,0,510497,pair feasible
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,59,uniform,8,all,2,1,0,338756,pair feasible
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,59,uniform,21,all,2,1,0,337943,pair feasible
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,61,matched,21,all,3,1,2291561443,2292442558,necessary
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,61,matched,21,two,2,1,2291561443,2292244765,necessary
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,61,uniform,21,all,3,1,1604231008,1605117775,necessary
+Herten,section5.vti,16,c8550b3902a162ca432e6ecbf382fc0757fe33d2f1c1258ddc3db39d623da695,61,uniform,21,two,2,1,1604231008,1605532723,necessary
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,59,matched,8,all,2,1,0,645611,pair feasible
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,59,matched,21,all,2,1,0,648859,pair feasible
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,59,uniform,8,all,2,1,0,805250,pair feasible
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,59,uniform,21,all,2,1,0,410094,pair feasible
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,61,matched,21,all,3,1,2015070697,2016743229,necessary
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,61,matched,21,two,2,1,2015070697,2016991188,necessary
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,61,uniform,21,all,3,1,1291868513,1293332739,necessary
+Herten,section5.vti,17,2116154a59348fe634fb5753d00e24aaecfb1113f92ff1369ec644ab33fa4e61,61,uniform,21,two,2,1,1291868513,1293290611,necessary
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,59,matched,8,all,2,1,0,1856783,pair feasible
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,59,matched,21,all,2,1,0,1856783,pair feasible
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,59,uniform,8,all,2,1,0,1856783,pair feasible
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,59,uniform,21,all,2,1,0,1856783,pair feasible
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,61,matched,21,all,3,1,0,4182451,pair feasible
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,61,matched,21,two,2,1,0,3278465,pair feasible
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,61,uniform,21,all,3,1,0,1856783,pair feasible
+Herten,section5.vti,19,e3d83ad07d99b9f6dcf2da54184b1576cb72b60070c4e1226adf8ecb8bef08c9,61,uniform,21,two,2,1,0,3278465,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,59,matched,8,all,2,1,0,874917,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,59,matched,21,all,2,1,0,740883,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,59,uniform,8,all,2,1,0,874917,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,59,uniform,21,all,2,1,0,740883,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,61,matched,21,all,3,1,0,1457775,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,61,matched,21,two,2,1,0,1588117,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,61,uniform,21,all,3,1,0,1271623,pair feasible
+Herten,section5.vti,20,d9e84050341ae58dfea02f09d3937e0421e715563a8b9b821820846f8424c593,61,uniform,21,two,2,1,0,1588117,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,59,matched,8,all,2,1,0,629446,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,59,matched,21,all,2,1,0,589805,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,59,uniform,8,all,2,1,0,614502,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,59,uniform,21,all,2,1,0,575379,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,61,matched,21,all,3,1,0,685428,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,61,matched,21,two,2,1,0,688524,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,61,uniform,21,all,3,1,0,781980,pair feasible
+Herten,section5.vti,22,49b63ed14440e7deaf653702b9e8cc6d9664bbafcd26f900811a61e538f60675,61,uniform,21,two,2,1,0,785076,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,59,matched,8,all,2,1,0,674,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,59,matched,21,all,2,1,0,67439,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,59,uniform,8,all,2,1,0,673,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,59,uniform,21,all,2,1,0,67439,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,61,matched,21,all,3,1,0,202733,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,61,matched,21,two,2,1,0,202733,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,61,uniform,21,all,3,1,0,1,pair feasible
+Herten,section5.vti,23,29155ad07c30a5dbca9504463a76462d643f6146db1d4a48b4c836578972da02,61,uniform,21,two,2,1,0,213250,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,59,matched,8,all,2,1,0,128825,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,59,matched,21,all,2,1,0,52190,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,59,uniform,8,all,2,1,0,149133,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,59,uniform,21,all,2,1,0,71791,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,61,matched,21,all,3,1,0,219444,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,61,matched,21,two,2,1,0,404531,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,61,uniform,21,all,3,1,0,178858,pair feasible
+Herten,section5.vti,24,41866d49b738be7e6f310088bdfe8f0c713c069493cb68696bb551cfb16c3b9b,61,uniform,21,two,2,1,0,301432,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,59,matched,8,all,2,1,0,216756,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,59,matched,21,all,2,1,0,216760,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,59,uniform,8,all,2,1,0,216756,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,59,uniform,21,all,2,1,0,216756,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,61,matched,21,all,3,1,0,284953,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,61,matched,21,two,2,1,0,307037,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,61,uniform,21,all,3,1,0,284953,pair feasible
+Herten,section5.vti,26,bfa7bceb5b44250241543e61f7f10fbdc64386f90f856bbab486610f4ff56818,61,uniform,21,two,2,1,0,307037,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,59,matched,8,all,2,1,0,371041,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,59,matched,21,all,2,1,0,333725,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,59,uniform,8,all,2,1,0,371041,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,59,uniform,21,all,2,1,0,306300,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,61,matched,21,all,3,1,0,907177,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,61,matched,21,two,2,1,0,1060189,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,61,uniform,21,all,3,1,0,371041,pair feasible
+Herten,section5.vti,27,0c89fca3d585d2deabb08ca7f56129600c96defaee3bcfa9210197c65f7124bf,61,uniform,21,two,2,1,0,1060189,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,59,matched,8,all,2,1,0,285090,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,59,matched,21,all,2,1,0,229978,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,59,uniform,8,all,2,1,0,285091,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,59,uniform,21,all,2,1,0,229978,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,61,matched,21,all,3,1,0,923293,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,61,matched,21,two,2,1,0,781941,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,61,uniform,21,all,3,1,0,413469,pair feasible
+Herten,section5.vti,29,de903977049820577cf9d63c8ce5ecb9944d33e724f3ec2194ab47f87585984c,61,uniform,21,two,2,1,0,704821,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,59,matched,8,all,2,1,0,274944,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,59,matched,21,all,2,1,0,280199,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,59,uniform,8,all,2,1,0,242510,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,59,uniform,21,all,2,1,0,249236,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,61,matched,21,all,3,1,0,301278,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,61,matched,21,two,2,1,0,301278,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,61,uniform,21,all,3,1,0,351241,pair feasible
+Herten,section5.vti,30,950e0987907ec36263d278dd8ffc0f13cde4995091f9d9298bd85cd12e726e61,61,uniform,21,two,2,1,0,495460,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,59,matched,8,all,2,1,0,376680,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,59,matched,21,all,2,1,0,386856,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,59,uniform,8,all,2,1,0,421197,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,59,uniform,21,all,2,1,0,428763,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,61,matched,21,all,3,1,649562495,650803774,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,61,matched,21,two,2,1,649586448,650707828,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,61,uniform,21,all,3,1,210182437,211053031,pair feasible
+Herten,section5.vti,32,f082ff378f49c4d92a206eb31bd46d5814dc015b32bdcbeead82f3ee6144726a,61,uniform,21,two,2,1,210182437,211055382,pair feasible
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,59,matched,8,all,2,1,189176056,189622634,pair feasible
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,59,matched,21,all,2,1,0,338068,pair feasible
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,59,uniform,8,all,2,1,189945683,190464095,pair feasible
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,59,uniform,21,all,2,1,0,361599,pair feasible
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,61,matched,21,all,3,1,1774250416,1775717765,necessary
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,61,matched,21,two,2,1,1774250416,1775783106,necessary
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,61,uniform,21,all,3,1,1245830016,1246705015,necessary
+Herten,section5.vti,33,bcb842e8a17cc456b79cbf1ca07fed31742b37426c6120144b324d11944614fa,61,uniform,21,two,2,1,1245830016,1246802525,necessary
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,59,matched,8,all,2,1,0,425774,pair feasible
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,59,matched,21,all,2,1,0,372194,pair feasible
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,59,uniform,8,all,2,1,0,436649,pair feasible
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,59,uniform,21,all,2,1,0,393317,pair feasible
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,61,matched,21,all,3,1,389545319,390265102,pair feasible
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,61,matched,21,two,2,1,389545319,390238906,pair feasible
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,61,uniform,21,all,3,1,228770890,229486662,pair feasible
+Herten,section5.vti,34,0696fe11a9ffeff66c10d27127fece465267328c5d29dd8788a567d94b04ee2b,61,uniform,21,two,2,1,228770890,229494705,pair feasible
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,59,matched,8,all,2,1,143161860,143805666,pair feasible
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,59,matched,21,all,2,1,0,440933,pair feasible
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,59,uniform,8,all,2,1,157126825,158167753,pair feasible
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,59,uniform,21,all,2,1,0,904064,pair feasible
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,61,matched,21,all,3,1,1552935573,1554022854,necessary
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,61,matched,21,two,2,1,1552969428,1554228520,necessary
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,61,uniform,21,all,3,1,1521613556,1522807293,necessary
+Herten,section5.vti,36,8ea9005a70de541ca9b708bb3880c9d626813fc9d9522bf30fff80865afc085d,61,uniform,21,two,2,1,1521613556,1522932753,necessary
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,59,matched,8,all,2,1,287975280,288586787,pair feasible
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,59,matched,21,all,2,1,0,565721,pair feasible
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,59,uniform,8,all,2,1,273155968,273638653,pair feasible
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,59,uniform,21,all,2,1,0,565583,pair feasible
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,61,matched,21,all,3,1,2133195750,2134729790,necessary
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,61,matched,21,two,2,1,2133246905,2134700440,necessary
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,61,uniform,21,all,3,1,1673458825,1674828579,necessary
+Herten,section5.vti,37,d7bee54a988419fec13bc7fb6295cb1e58c6644afafebe1ffe76d5e362256010,61,uniform,21,two,2,1,1673458825,1674836559,necessary
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,59,matched,8,all,2,1,7877335,8322236,pair feasible
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,59,matched,21,all,2,1,0,221375,pair feasible
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,59,uniform,8,all,2,1,8360289,8828655,pair feasible
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,59,uniform,21,all,2,1,0,274078,pair feasible
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,61,matched,21,all,3,1,462918709,464215278,pair feasible
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,61,matched,21,two,2,1,462918709,464215278,pair feasible
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,61,uniform,21,all,3,1,499755574,500767515,pair feasible
+Herten,section5.vti,39,88a1e70a60065adce3d91d32657befa123994a462861f4113bd9f2c1096a5a91,61,uniform,21,two,2,1,499755574,500926284,pair feasible
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,59,matched,8,all,2,1,95000729,95580600,pair feasible
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,59,matched,21,all,2,1,0,286012,pair feasible
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,59,uniform,8,all,2,1,154062634,154906429,pair feasible
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,59,uniform,21,all,2,1,0,557535,pair feasible
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,61,matched,21,all,3,1,865267092,866425136,necessary
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,61,matched,21,two,2,1,865300696,866341783,necessary
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,61,uniform,21,all,3,1,904997952,905889186,necessary
+Herten,section6.vti,0,011feb3bbebff617daafd052c35008b38a1a86a66b68a116a5d50fe151860ca5,61,uniform,21,two,2,1,904997952,905856942,necessary
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,59,matched,8,all,2,1,0,886124,pair feasible
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,59,matched,21,all,2,1,0,766851,pair feasible
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,59,uniform,8,all,2,1,0,886124,pair feasible
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,59,uniform,21,all,2,1,0,766851,pair feasible
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,61,matched,21,all,3,1,0,991132,pair feasible
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,61,matched,21,two,2,1,0,893108,pair feasible
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,61,uniform,21,all,3,1,0,888451,pair feasible
+Herten,section6.vti,2,e6358e62f61d3de0b0afa01dccd13400a91880c30f99dce1c038c933f0d9490d,61,uniform,21,two,2,1,0,893108,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,59,matched,8,all,2,1,109345402,111291433,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,59,matched,21,all,2,1,0,1466789,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,59,uniform,8,all,2,1,147296000,149546213,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,59,uniform,21,all,2,1,0,1776279,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,61,matched,21,all,3,1,612330233,614065683,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,61,matched,21,two,2,1,612327089,614059098,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,61,uniform,21,all,3,1,383458650,385538730,pair feasible
+Herten,section6.vti,3,3f19aa8a93a7fb3ef6def1373e17e8fa2fa2a90e9d5a099e4148b6950eea5a92,61,uniform,21,two,2,1,383458650,385568859,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,59,matched,8,all,2,1,0,1460152,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,59,matched,21,all,2,1,0,1184394,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,59,uniform,8,all,2,1,0,1441925,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,59,uniform,21,all,2,1,0,1150340,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,61,matched,21,all,3,1,8094450,10338817,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,61,matched,21,two,2,1,8094450,10407652,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,61,uniform,21,all,3,1,0,1289941,pair feasible
+Herten,section6.vti,4,786e5b5388403d89fb0ad33a754b23b045c7f1983a518709a1dc3a0db96271fa,61,uniform,21,two,2,1,0,1296084,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,59,matched,8,all,2,1,0,595312,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,59,matched,21,all,2,1,0,546358,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,59,uniform,8,all,2,1,0,579788,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,59,uniform,21,all,2,1,0,534996,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,61,matched,21,all,3,1,339637131,340718203,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,61,matched,21,two,2,1,339637131,340704476,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,61,uniform,21,all,3,1,224694795,225659412,pair feasible
+Herten,section6.vti,6,4ae890490b1bf35705dab4de471bfcd63c62926176a7b52ae738e5d4ac455146,61,uniform,21,two,2,1,224694795,225777107,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,59,matched,8,all,2,1,0,789831,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,59,matched,21,all,2,1,0,710369,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,59,uniform,8,all,2,1,0,830450,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,59,uniform,21,all,2,1,0,674531,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,61,matched,21,all,3,1,0,547452,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,61,matched,21,two,2,1,0,453236,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,61,uniform,21,all,3,1,0,471482,pair feasible
+Herten,section6.vti,7,58022f76419d723b2b2f53d4aed2b02bdc17554414c14e774dda39aaf5f7be48,61,uniform,21,two,2,1,0,453236,pair feasible
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,59,matched,8,all,2,1,141501932,142402035,pair feasible
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,59,matched,21,all,2,1,0,751964,pair feasible
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,59,uniform,8,all,2,1,190572869,191659802,pair feasible
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,59,uniform,21,all,2,1,0,833321,pair feasible
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,61,matched,21,all,3,1,1451558775,1452668610,necessary
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,61,matched,21,two,2,1,1451574943,1452520663,necessary
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,61,uniform,21,all,3,1,790128449,791084302,necessary
+Herten,section6.vti,9,1ae00694267199d249ae5212f2296ab81414d0149673a2f16f3de6d570a5ea83,61,uniform,21,two,2,1,790128449,791120580,necessary
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,59,matched,8,all,2,1,139357774,139717032,pair feasible
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,59,matched,21,all,2,1,0,168364,pair feasible
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,59,uniform,8,all,2,1,134677715,135027214,pair feasible
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,59,uniform,21,all,2,1,0,415122,pair feasible
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,61,matched,21,all,3,1,660432030,661247070,necessary
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,61,matched,21,two,2,1,660432030,661337221,necessary
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,61,uniform,21,all,3,1,385328472,386007260,pair feasible
+Herten,section6.vti,10,f034682c780695e146496002cf268737ea9329233f1afc5d421c7a33eb7f352b,61,uniform,21,two,2,1,385328472,386178303,pair feasible
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,59,matched,8,all,2,1,93674940,94396711,pair feasible
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,59,matched,21,all,2,1,0,669459,pair feasible
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,59,uniform,8,all,2,1,136300655,136920459,pair feasible
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,59,uniform,21,all,2,1,0,661266,pair feasible
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,61,matched,21,all,3,1,1147787861,1149173936,necessary
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,61,matched,21,two,2,1,1147799381,1149189603,necessary
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,61,uniform,21,all,3,1,636912413,638031890,pair feasible
+Herten,section6.vti,12,fac8cee1e184f3f30efff60f24010b617cf6a69d981aa8449f0815141c208c86,61,uniform,21,two,2,1,636912413,638044893,pair feasible
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,59,matched,8,all,2,1,222212093,222780942,pair feasible
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,59,matched,21,all,2,1,0,628755,pair feasible
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,59,uniform,8,all,2,1,210311692,210812060,pair feasible
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,59,uniform,21,all,2,1,0,577217,pair feasible
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,61,matched,21,all,3,1,1536504469,1537311169,necessary
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,61,matched,21,two,2,1,1536504469,1537265971,necessary
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,61,uniform,21,all,3,1,1091445501,1092520360,necessary
+Herten,section6.vti,13,a3f60003aa148480fd84543c74a4c039148fa0409124d87ebd0ec1cb86f2931f,61,uniform,21,two,2,1,1091445501,1092530230,necessary
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,59,matched,8,all,2,1,0,199858,pair feasible
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,59,matched,21,all,2,1,0,311652,pair feasible
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,59,uniform,8,all,2,1,0,503175,pair feasible
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,59,uniform,21,all,2,1,0,484251,pair feasible
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,61,matched,21,all,3,1,448896938,449810197,pair feasible
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,61,matched,21,two,2,1,448896938,449899462,pair feasible
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,61,uniform,21,all,3,1,180124444,181190126,pair feasible
+Herten,section6.vti,14,f8d7da5de9b3e9d1d96a099816851bde1fec838ac3db6d4a603c34e9e38b9d9f,61,uniform,21,two,2,1,180124444,181193260,pair feasible
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,59,matched,8,all,2,1,0,277806,pair feasible
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,59,matched,21,all,2,1,0,349917,pair feasible
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,59,uniform,8,all,2,1,0,480872,pair feasible
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,59,uniform,21,all,2,1,0,302943,pair feasible
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,61,matched,21,all,3,1,1423321334,1424398751,necessary
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,61,matched,21,two,2,1,1423321334,1424417165,necessary
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,61,uniform,21,all,3,1,996918211,997613409,necessary
+Herten,section6.vti,16,6dd43d0db83b42733d0ce01778bdcd2ebfd250805f4b9d9db47c0d1cfbbd9f2b,61,uniform,21,two,2,1,996918211,997848151,necessary
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,59,matched,8,all,2,1,0,347244,pair feasible
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,59,matched,21,all,2,1,0,338208,pair feasible
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,59,uniform,8,all,2,1,0,328588,pair feasible
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,59,uniform,21,all,2,1,0,350801,pair feasible
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,61,matched,21,all,3,1,809340979,810054016,necessary
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,61,matched,21,two,2,1,809340979,810334225,necessary
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,61,uniform,21,all,3,1,566960688,567848965,pair feasible
+Herten,section6.vti,17,3782f481258a72378fd7d5ab35324490db8b33813f21aed85c8317422a4eb0c1,61,uniform,21,two,2,1,566960688,567926890,pair feasible
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,59,matched,8,all,2,1,0,295657,pair feasible
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,59,matched,21,all,2,1,0,350420,pair feasible
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,59,uniform,8,all,2,1,0,245871,pair feasible
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,59,uniform,21,all,2,1,0,219329,pair feasible
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,61,matched,21,all,3,1,1577204386,1578143322,necessary
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,61,matched,21,two,2,1,1577204386,1578306599,necessary
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,61,uniform,21,all,3,1,1104563641,1105496098,necessary
+Herten,section6.vti,19,15edba123026ea3945eb624add31588ae40594efed6227c4b0fba1f033a02604,61,uniform,21,two,2,1,1104563641,1105708764,necessary
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,59,matched,8,all,2,1,0,437196,pair feasible
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,59,matched,21,all,2,1,0,300042,pair feasible
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,59,uniform,8,all,2,1,0,437196,pair feasible
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,59,uniform,21,all,2,1,0,464157,pair feasible
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,61,matched,21,all,3,1,0,329846,pair feasible
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,61,matched,21,two,2,1,0,423093,pair feasible
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,61,uniform,21,all,3,1,0,282169,pair feasible
+Herten,section6.vti,20,8ddaf3c7e171a54ec997c31f5b4758d361cdff5e133b7357854b684dac1b5bfe,61,uniform,21,two,2,1,0,423093,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,59,matched,8,all,2,1,0,566787,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,59,matched,21,all,2,1,0,552544,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,59,uniform,8,all,2,1,0,568991,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,59,uniform,21,all,2,1,0,564069,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,61,matched,21,all,3,1,0,620015,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,61,matched,21,two,2,1,0,656752,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,61,uniform,21,all,3,1,0,544713,pair feasible
+Herten,section6.vti,22,e24db3d407fda651fa4a7dc6da57a6e408b2cd448244969e5906c4ee6af55e6e,61,uniform,21,two,2,1,0,658060,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,59,matched,8,all,2,1,0,798723,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,59,matched,21,all,2,1,0,841689,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,59,uniform,8,all,2,1,0,933431,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,59,uniform,21,all,2,1,0,969930,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,61,matched,21,all,3,1,0,1535655,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,61,matched,21,two,2,1,0,1211451,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,61,uniform,21,all,3,1,0,1383210,pair feasible
+Herten,section6.vti,23,a8b256d5b113e94a1ffb7ddf28f7a555dad58c17dcd1aa7f223f092da91cc074,61,uniform,21,two,2,1,0,1383210,pair feasible
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,59,matched,8,all,2,1,0,622990,pair feasible
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,59,matched,21,all,2,1,0,1028028,pair feasible
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,59,uniform,8,all,2,1,0,675046,pair feasible
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,59,uniform,21,all,2,1,0,622990,pair feasible
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,61,matched,21,all,3,1,1782211182,1785537357,necessary
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,61,matched,21,two,2,1,1782179112,1785478495,necessary
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,61,uniform,21,all,3,1,1301812158,1304812347,necessary
+Herten,section6.vti,24,e331719762782ed8973b122f1bbbe0123ecb36c461fe9e8b4650f302f2ad70c7,61,uniform,21,two,2,1,1301812158,1304812415,necessary
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,59,matched,8,all,2,1,0,1421576,pair feasible
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,59,matched,21,all,2,1,0,1534220,pair feasible
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,59,uniform,8,all,2,1,0,1448512,pair feasible
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,59,uniform,21,all,2,1,0,1556287,pair feasible
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,61,matched,21,all,3,1,0,1923265,pair feasible
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,61,matched,21,two,2,1,0,1595405,pair feasible
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,61,uniform,21,all,3,1,0,1826365,pair feasible
+Herten,section6.vti,26,426b562fcc7d63a5090acc2a2b185dcb5fb1f2cf86bcbe8935cf03d0241ab4c0,61,uniform,21,two,2,1,0,1591807,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,59,matched,8,all,2,1,0,651837,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,59,matched,21,all,2,1,0,550132,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,59,uniform,8,all,2,1,0,651837,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,59,uniform,21,all,2,1,0,550132,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,61,matched,21,all,3,1,0,1402247,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,61,matched,21,two,2,1,0,1236522,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,61,uniform,21,all,3,1,0,1402247,pair feasible
+Herten,section6.vti,27,fca2c298cc4dae857648377bb37f46aae41e5eb1bd6ed1fbc73d13531db1f03e,61,uniform,21,two,2,1,0,1236522,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,59,matched,8,all,2,1,0,3098142,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,59,matched,21,all,2,1,0,3533628,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,59,uniform,8,all,2,1,0,3098142,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,59,uniform,21,all,2,1,0,3533628,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,61,matched,21,all,3,1,0,4421981,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,61,matched,21,two,2,1,0,3433545,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,61,uniform,21,all,3,1,0,3971606,pair feasible
+Herten,section6.vti,29,d6e77f99c681504951a4f7bbdb8f45f012bb6670e1557e102b6b0a38c21a0f2a,61,uniform,21,two,2,1,0,3433545,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,59,matched,8,all,2,1,0,376493,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,59,matched,21,all,2,1,0,374106,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,59,uniform,8,all,2,1,0,376493,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,59,uniform,21,all,2,1,0,374106,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,61,matched,21,all,3,1,0,394617,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,61,matched,21,two,2,1,0,418698,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,61,uniform,21,all,3,1,0,531713,pair feasible
+Herten,section6.vti,30,9df3fac141a70980b3632a3f33e76993043209791fdc472bdf402087653166de,61,uniform,21,two,2,1,0,585502,pair feasible
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,59,matched,8,all,2,1,144949750,145677224,pair feasible
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,59,matched,21,all,2,1,0,609334,pair feasible
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,59,uniform,8,all,2,1,176960961,177904641,pair feasible
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,59,uniform,21,all,2,1,0,666660,pair feasible
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,61,matched,21,all,3,1,1325251317,1326187343,necessary
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,61,matched,21,two,2,1,1325251317,1326162561,necessary
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,61,uniform,21,all,3,1,743413800,744128076,necessary
+Herten,section6.vti,32,162de69ac7e1df679a95c794228bdb4a9099cf093376b036f8c010cbea0b0c04,61,uniform,21,two,2,1,743413800,744137528,necessary
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,59,matched,8,all,2,1,0,456866,pair feasible
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,59,matched,21,all,2,1,0,421101,pair feasible
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,59,uniform,8,all,2,1,0,437599,pair feasible
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,59,uniform,21,all,2,1,0,416407,pair feasible
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,61,matched,21,all,3,1,179926834,180639478,pair feasible
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,61,matched,21,two,2,1,179926834,180639478,pair feasible
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,61,uniform,21,all,3,1,100647858,101388013,pair feasible
+Herten,section6.vti,33,3407521d08ec530302c2051d66a563a0f5d779b89cd547305aef5cbf5bd44a75,61,uniform,21,two,2,1,100647858,101388013,pair feasible
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,59,matched,8,all,2,1,4708914,5356017,pair feasible
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,59,matched,21,all,2,1,0,520333,pair feasible
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,59,uniform,8,all,2,1,37319661,38073115,pair feasible
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,59,uniform,21,all,2,1,0,573206,pair feasible
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,61,matched,21,all,3,1,667425537,668359890,necessary
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,61,matched,21,two,2,1,667471339,668384627,necessary
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,61,uniform,21,all,3,1,271414563,272497238,pair feasible
+Herten,section6.vti,34,55586ed27e334c44d10a538509c05c72d4ab94152e39ecb29a9b72a377ed09a4,61,uniform,21,two,2,1,271414563,272422284,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,59,matched,8,all,2,1,0,608552,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,59,matched,21,all,2,1,0,575064,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,59,uniform,8,all,2,1,5497118,6180754,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,59,uniform,21,all,2,1,0,595022,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,61,matched,21,all,3,1,324044084,324931325,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,61,matched,21,two,2,1,324044084,325108844,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,61,uniform,21,all,3,1,214365313,215298249,pair feasible
+Herten,section6.vti,36,5f40ff22f93b171d154cc1de92b7b2d6179eaf5fc631b2f0f90a4d2c229fd580,61,uniform,21,two,2,1,214365313,215419205,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,59,matched,8,all,2,1,14719195,15793479,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,59,matched,21,all,2,1,0,673774,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,59,uniform,8,all,2,1,19921202,20964909,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,59,uniform,21,all,2,1,0,681025,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,61,matched,21,all,3,1,246148004,247363509,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,61,matched,21,two,2,1,246148004,247354462,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,61,uniform,21,all,3,1,162767840,163904447,pair feasible
+Herten,section6.vti,37,00df85e9be9a4d9269dc27358c2cc976b281d2da5ce3aa001f2776721f9a8f29,61,uniform,21,two,2,1,162767840,164030761,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,59,matched,8,all,2,1,0,373668,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,59,matched,21,all,2,1,0,393886,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,59,uniform,8,all,2,1,0,390305,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,59,uniform,21,all,2,1,0,413034,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,61,matched,21,all,3,1,179463633,180647755,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,61,matched,21,two,2,1,179491825,180518496,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,61,uniform,21,all,3,1,199426680,200487941,pair feasible
+Herten,section6.vti,39,46ddcda486d81b17a52fd992c683bc438415ebc67775439de1a5141d6cdaf337,61,uniform,21,two,2,1,199426680,200490432,pair feasible
