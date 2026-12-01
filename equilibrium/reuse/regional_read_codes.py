@@ -83,7 +83,9 @@ def load_curves():
 
 
 class Oscillation:
-    def __init__(self, rows):
+    def __init__(self, rows, retention=F(1)):
+        self.retention = retention
+        assert 0<retention<=1 and retention.denominator<10**6
         curves = [c for r in rows for c in r['curves']]
         self.low = np.array([c['low'] for c in curves],dtype=np.int64)
         self.high = np.array([c['high'] for c in curves],dtype=np.int64)
@@ -93,17 +95,24 @@ class Oscillation:
         self.labels = [(r['site'],r['grid'],r['column'],c['k'],c['assembly'])
                        for r in rows for c in r['curves']]
 
+    def difference(self, hi, lo, *, outward):
+        alpha = self.retention
+        gap = (UNIT+hi)*alpha.denominator-(UNIT+lo)*alpha.numerator
+        if outward:
+            gap += alpha.denominator-1
+        return gap//alpha.denominator
+
     def upper(self, left, right):
         low = np.minimum(self.low[:,left],self.low[:,right])
         includes_min = (left<=self.turn_floor)&(self.turn_ceil<=right)
         lo = np.where(includes_min,self.minimum,low)
         hi = self.high[:,left:right+1].max(axis=1)
-        return int(max(hi-lo)), lo
+        return int(max(self.difference(hi,lo,outward=True))), lo
 
     def failing(self, left, right):
         hi = np.maximum(self.low[:,left],self.low[:,right])
         lo = self.high[:,left:right+1].min(axis=1)
-        gaps = hi-lo
+        gaps = self.difference(hi,lo,outward=False)
         pos = int(np.argmax(gaps))
         return int(gaps[pos]), self.labels[pos]
 
@@ -159,14 +168,14 @@ def record(rows):
     return result
 
 
-def compile_common(rows, cuts):
+def compile_common(rows, cuts, *, retention=F(1), filename="regional-code-tables.bin"):
     # Internal cut indices fit in one byte. The endpoints and dimensions are public.
     payload = bytearray(cuts[1:-1])
     groups = sorted(rows,key=lambda r:(r['site'],r['grid'],r['column']))
     packing = Struct('<'+str(2*(len(cuts)-1))+'I')
     worst = 0
     for r in groups:
-        estimator = Oscillation([r])
+        estimator = Oscillation([r],retention)
         codes = {1:[],2:[]}
         for a,b in zip(cuts,cuts[1:]):
             _, lows = estimator.upper(a,b)
@@ -174,7 +183,8 @@ def compile_common(rows, cuts):
                 mask = [label[3]==k for label in estimator.labels]
                 code = max(0,int(min(lows[mask]))//STEP)
                 # Confirm the rounded report against the whole upper chord.
-                cap = int(estimator.high[mask,a:b+1].max())-code*STEP
+                high = int(estimator.high[mask,a:b+1].max())
+                cap = int(estimator.difference(high,code*STEP,outward=True))
                 assert cap<=LIMIT
                 worst = max(worst,cap)
                 codes[k].append(code)
@@ -182,7 +192,7 @@ def compile_common(rows, cuts):
         packed = packing.pack(*words)
         assert list(packing.unpack(packed))==words
         payload.extend(packed)
-    (HERE/'regional-code-tables.bin').write_bytes(payload)
+    (HERE/filename).write_bytes(payload)
     print('Common payload:',len(cuts)-2,'cut bytes,',packing.size,'bytes per case;',
           len(payload),'total bytes; rounded cap',worst)
 

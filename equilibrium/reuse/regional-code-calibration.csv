@@ -1,0 +1,8 @@
+half_width_percent,exact_reply_lower,exact_reply_index,exact_reply_case,min_codes,max_codes,six_bits
+0,0,56,Descalvado/64/29/1/digital,33,37,sufficient
+0.0022,46183065,8,Descalvado/128/29/1/head,37,44,sufficient
+0.005,104964268,248,Descalvado/32/31/1/head,38,46,sufficient
+0.01,209956557,248,Descalvado/32/31/1/head,46,57,sufficient
+0.02,419909644,248,Descalvado/32/31/1/head,77,,insufficient
+0.03,629820754,248,Descalvado/32/31/1/head,253,,insufficient
+0.0325,682291973,248,Descalvado/32/31/1/head,,,impossible at exact reply
