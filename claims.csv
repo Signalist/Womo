@@ -133,3 +133,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 联合抽样同时保持最小最坏残差方差与最低白噪声系数的校准改善有精确充要条件,VERIFIED,src/native_minimax.py,native-noise-theory,paper/icml2027/joint_decode_appendix.tex,results/icml/native_noise_oracle.csv
 天气噪声中性协同抽样在已打开样本上降低评分误差而液压台未显示改善,EXPLORATORY,src/native_noise_study.py,native-noise-replay,results/icml/native_noise_sources.csv,results/icml/native_noise.json
 三个全新实体传感器板上的噪声中性联合抽样达到两个最优界且评分RMSE降低7.8%,VERIFIED,configs/icml/twin_native_noise.json,twin-native-noise,results/icml/twin_native_noise_runs.csv,results/icml/twin_native_noise.json
+单次访问每个原生组的无噪声顺序自适应无法降低零信号边际给定的最坏风险,VERIFIED,configs/icml/native_adaptive.md,native-adaptive-minimax,paper/icml2027/joint_decode_appendix.tex,results/icml/native_adaptive_minimax.csv
+相同最坏风险下顺序采集的平均MSE相对固定规则可有无界优势,VERIFIED,configs/icml/native_adaptive.md,native-adaptive-separation,paper/icml2027/joint_decode_appendix.tex,results/icml/native_adaptive_separation.csv
+此前已评估的两批天气记录中该顺序规则不及固定协同抽样,EXPLORATORY,configs/icml/native_adaptive.md,native-adaptive-weather,results/icml/native_adaptive_weather_sites.csv,results/icml/native_adaptive_weather.json

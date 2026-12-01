@@ -1,0 +1,8 @@
+second_group_choices,static_formula,adaptive_example,static_to_example_mse,static_finite_optimum,adaptive_finite_optimum,static_status,adaptive_status,max_primal_violation
+2,1/8,1/24,3,0.12499999984673071,0.007812500129415022,optimal,optimal,9.251648328968307e-11
+3,1/8,1/48,6,0.1250000002489941,0.004032258296753726,optimal,optimal,1.0160405985471284e-11
+4,1/8,1/72,9,0.12499999994790903,0.00271739160253838,optimal,optimal,3.435698781029117e-08
+8,1/8,1/168,21,,,,,
+16,1/8,1/360,45,,,,,
+32,1/8,1/744,93,,,,,
+64,1/8,1/1512,189,,,,,

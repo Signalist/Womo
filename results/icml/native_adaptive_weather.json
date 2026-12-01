@@ -1,0 +1,43 @@
+{
+  "exploratory": true,
+  "weather2022": {
+    "usable_sites": 24,
+    "windows": 13180,
+    "groups": 8,
+    "audit_rmse": {
+      "independent": 0.03076531052588737,
+      "coupled": 0.02968617696779292,
+      "sequential": 0.030593849694463496
+    },
+    "later_regret": {
+      "independent": 0.010833377572886736,
+      "coupled": 0.010702379506503469,
+      "sequential": 0.01086398450042155
+    },
+    "sequential_vs_coupled_rmse_interval": [
+      1.0182562570552087,
+      1.0406439796685463
+    ],
+    "maximum_conditional_variance_ratio": 1.0000000000005
+  },
+  "weather2025": {
+    "usable_sites": 14,
+    "windows": 8250,
+    "groups": 8,
+    "audit_rmse": {
+      "independent": 0.028254571927149762,
+      "coupled": 0.0272063171086197,
+      "sequential": 0.028160575030089723
+    },
+    "later_regret": {
+      "independent": 0.010061982103640099,
+      "coupled": 0.009889293069628866,
+      "sequential": 0.010003876906430807
+    },
+    "sequential_vs_coupled_rmse_interval": [
+      1.0189818710669327,
+      1.0491332035035437
+    ],
+    "maximum_conditional_variance_ratio": 1.0000000000005
+  }
+}

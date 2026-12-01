@@ -392,5 +392,15 @@
     "held_out_windows": 8895,
     "independent_raw_replay_windows": 60,
     "clean_source_and_replay_wall_seconds": 59.98
+  },
+  "native_adaptive_revision": {
+    "gpu_hours": 0,
+    "weather_archive_files_redownloaded": 48,
+    "weather_archive_total_bytes": 25996479,
+    "retrospective_weather_windows": 21430,
+    "randomized_order_cone_checks": 12,
+    "average_separation_cone_checks": 6,
+    "rational_separation_examples": 7,
+    "clean_source_and_replay_wall_seconds": 42.6
   }
 }
