@@ -55,34 +55,31 @@ def members(archive):
 
 
 def series(archive, name):
-    rows = []
-    count = 0
-    window = []
+    schedule = [[start+offset for offset in OFFSETS] for start in range(0, 60_000, 2000)]
+    wanted = set(tick for window in schedule for tick in window)
+    matched = {}
     with TextIOWrapper(archive.open(name), encoding="ascii") as stream:
         for line in stream:
-            if not line.strip():
+            if not (fields := line.split(maxsplit=1)):
                 continue
-            fields = line.replace(",", " ").split() if count == 0 else None
-            if count == 0 and (not fields or fields[0].lower() in ("time", "timestamp", "time(s)")):
+            if fields[0].lower() in ("time", "timestamp", "time(s)"):
                 continue
-            offset = count % 2000
-            count += 1
-            if offset not in OFFSETS:
+            time = float(fields[0])
+            tick = round(100*time)
+            if tick not in wanted:
                 continue
-            values = np.asarray([float(x) for x in line.replace(",", " ").split()])
-            if values.shape != (9,):
-                raise ValueError(f"Unexpected native time-series width in {name}")
-            window.append(values[[0,1,2,3,5,6,7]])
-            if offset == OFFSETS[-1]:
-                rows.append(np.array(window))
-                window = []
-    if count < 58_000 or not rows:
-        raise ValueError(f"The cycle count in {name} is incompatible with the source schema")
-    raw = np.stack(rows)
-    keep = np.isfinite(raw).all(axis=(1,2)) & (np.diff(raw[:, :, 0], axis=1) > 0).all(axis=1)
+            values = np.fromstring(fields[1], sep=" ")
+            if values.shape != (8,) or abs(time-tick/100) > 5e-5 or tick in matched:
+                raise ValueError(f"Unexpected native sample in {name}")
+            matched[tick] = values[[0,1,2,4,5,6]]
+    windows = [np.stack([matched[t] for t in row]) for row in schedule if all(t in matched for t in row)]
+    if not windows:
+        raise ValueError(f"No complete time-grid windows in {name}")
+    raw = np.stack(windows)
+    keep = np.isfinite(raw).all(axis=(1,2))
     if not keep.any():
         raise ValueError(f"No valid complete windows in {name}")
-    return raw[keep, :, 1:], float(np.median(np.diff(raw[keep, :6, 0], axis=1))/30)
+    return raw[keep], .01
 
 
 def example(values):
@@ -91,7 +88,9 @@ def example(values):
     audit = np.column_stack((values[:, 6:9, :3].reshape(-1,9), values[:, 6:9, 3:].reshape(-1,9)))
     later = values[:, 9:].reshape(-1, 18)
     y = np.column_stack((audit, later))
-    return Record({}, x, np.tile(prefix, (1,6)), y)
+    persistence = np.column_stack((np.tile(prefix[:, :3], (1,3)), np.tile(prefix[:, 3:], (1,3)),
+                                   np.tile(prefix, (1,3))))
+    return Record({}, x, persistence, y)
 
 
 def development(archive, manifest, board):
