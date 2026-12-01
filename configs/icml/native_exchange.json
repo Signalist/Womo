@@ -1,0 +1,173 @@
+{
+  "signature": {
+    "configs/icml/native_exchange.md": "ddab47a849d9ed6d8a2a40b13d7e4bb3d781c649cbac24b1d24ad144e71fb47a",
+    "configs/icml/joint_decode_weather_lock.json": "392e4658a1dcf300df1c3073554de769e45b11edaa3e8879b29d60de27065a18",
+    "configs/icml/native_menu_fit.json": "e7278eb53693de5b0aa99e69d84e48f97063f296f89f5af5e2d2f826ef5318c6",
+    "configs/icml/twin_native_noise_fit.json": "b3864571f6d4e9a4bda58ec008773960ae89d4dab87048013d43d20cc0dbef3c",
+    "src/native_exchange.py": "55e559e5628b70f6537d8a010ed175934baa9d27e7aa131e82822bfef409f944",
+    "src/native_exchange_weather.py": "906c2e9ea32599d77535ea3f6c2798f597a668af08419966c281a78cd975bb76",
+    "src/native_exchange_physical.py": "aeae2b8064ec4595ce5b7c9d569e4d190bfd14d74aa58ebd8b7c9bafbe414dba",
+    "src/native_slack.py": "6ccdeca26d324880713b836347bce2d170f08acae045bfe2085048ad7eed8a57",
+    "src/native_menu.py": "3cc987d40b804994c6d8ac4798d87f261851d37ad4887187c7096ee4e1a12b26",
+    "src/native_menu_weather.py": "a6e6726bcf45d0dc4015556d6a2f991d670e3eb87a83dbe61ebd8b2458ff8c1b",
+    "src/joint_decode.py": "a66c50642921c4563186e582773e112cdb7498dd1bd72b2d931136e8680e9232",
+    "src/ndbc_deployment.py": "e63868b08e8fc1fbb4c9168630d212ace5ed5ba038715fa250df93f16744bec6",
+    "src/native_exchange_check.py": "703d18c0a9064b7119427826932c8e20b6d808dd0ed53b864af6ae3b767c550b"
+  },
+  "members": [
+    [
+      "north_atlantic",
+      "44029",
+      2025
+    ],
+    [
+      "north_atlantic",
+      "44030",
+      2025
+    ],
+    [
+      "north_atlantic",
+      "44032",
+      2025
+    ],
+    [
+      "north_atlantic",
+      "44033",
+      2025
+    ],
+    [
+      "western_atlantic",
+      "41052",
+      2025
+    ],
+    [
+      "western_atlantic",
+      "41053",
+      2025
+    ],
+    [
+      "western_atlantic",
+      "41056",
+      2025
+    ],
+    [
+      "western_atlantic",
+      "41037",
+      2025
+    ],
+    [
+      "gulf",
+      "42026",
+      2025
+    ],
+    [
+      "gulf",
+      "42027",
+      2025
+    ],
+    [
+      "gulf",
+      "42028",
+      2025
+    ],
+    [
+      "gulf",
+      "42031",
+      2025
+    ],
+    [
+      "pacific_northwest",
+      "chao3",
+      2025
+    ],
+    [
+      "pacific_northwest",
+      "poro3",
+      2025
+    ],
+    [
+      "pacific_northwest",
+      "sbeo3",
+      2025
+    ],
+    [
+      "pacific_northwest",
+      "neaw1",
+      2025
+    ],
+    [
+      "california",
+      "46092",
+      2025
+    ],
+    [
+      "california",
+      "lndc1",
+      2025
+    ],
+    [
+      "california",
+      "pcoc1",
+      2025
+    ],
+    [
+      "california",
+      "pryc1",
+      2025
+    ],
+    [
+      "alaska",
+      "46077",
+      2025
+    ],
+    [
+      "alaska",
+      "46078",
+      2025
+    ],
+    [
+      "alaska",
+      "46085",
+      2025
+    ],
+    [
+      "alaska",
+      "jnea2",
+      2025
+    ],
+    [
+      "great_lakes",
+      "45025",
+      2025
+    ],
+    [
+      "great_lakes",
+      "45026",
+      2025
+    ],
+    [
+      "great_lakes",
+      "45027",
+      2025
+    ],
+    [
+      "great_lakes",
+      "wfpm4",
+      2025
+    ]
+  ],
+  "later_mapping": [
+    [
+      -0.0051730663946630605,
+      -0.011299341755379673
+    ],
+    [
+      2.12282859518091,
+      -0.6900881419583381
+    ],
+    [
+      -0.12083172482304654,
+      2.5279006657537524
+    ]
+  ]
+}
