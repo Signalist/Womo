@@ -29,7 +29,7 @@ def tail_costs(hit):
 
 def shares(row, x):
     a = allocation(x)
-    return [F(v, Q * a['denominator']) for v in loads(row['mass'], row['background'], a)]
+    return [F(v, Q * a['denominator']) for v in loads(row['mass'], row['background'], a, row.get('columns', COLS))]
 
 
 def rounding_allowance(row):
@@ -64,7 +64,8 @@ def lower_optimum(row, joint, individual_upper):
         for j, w in enumerate(weights(z, k)):
             combo[j] += (NESTED // k) * p * w
     assert sum(probs.values()) == WEIGHT
-    plane = tangent_minimum(row['mass'], row['background'], combo, joint['t'], inverse_contrast=1)
+    plane = tangent_minimum(row['mass'], row['background'], combo, joint['t'], inverse_contrast=1,
+                            columns=row.get('columns', COLS))
     return max(0, floor(plane - UNIT * sub))
 
 

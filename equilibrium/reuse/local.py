@@ -16,13 +16,13 @@ COLS = [tuple(map(int,cols)) for cols in COLUMNS]
 TAILS = tuple(range(1,M))
 
 
-def loads(mass,background,allocation):
+def loads(mass,background,allocation,columns=COLS):
     den,weights=allocation['denominator'],allocation['numerators']
-    if den<=0 or len(weights)!=sum(map(len,COLS)) or min(weights)<0:
+    if den<=0 or len(weights)!=sum(map(len,columns)) or min(weights)<0:
         raise ValueError('invalid allocation')
     result=[v*den for v in background]
     offset=0
-    for q,cols in zip(mass,COLS,strict=True):
+    for q,cols in zip(mass,columns,strict=True):
         local=weights[offset:offset+len(cols)]
         if sum(local)!=q*den:
             raise ValueError('wrong regional mass')
@@ -33,10 +33,10 @@ def loads(mass,background,allocation):
     return result
 
 
-def support(mass,background,weights):
+def support(mass,background,weights,columns=COLS):
     fixed=sum(a*b for a,b in zip(background,weights,strict=True))
     return fixed+sum(q*min(weights[i]+weights[i+1] for i in cols)
-                     for q,cols in zip(mass,COLS,strict=True))
+                     for q,cols in zip(mass,columns,strict=True))
 
 
 def violated_cut(mass,background,y,den):

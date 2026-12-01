@@ -38,7 +38,7 @@ def weights(z, k):
     return z
 
 
-def tangent_minimum(mass, b, mixture, points, *, inverse_contrast=2):
+def tangent_minimum(mass, b, mixture, points, *, inverse_contrast=2, columns=COLS):
     assert len(points) == len(mixture) == M and min(mixture) >= 0 and sum(mixture) > 0
     offset = total = 0
     prices = []
@@ -52,7 +52,7 @@ def tangent_minimum(mass, b, mixture, points, *, inverse_contrast=2):
         offset += w*intercept
         total += price*known
         prices.append(price)
-    for q, cols in zip(mass, COLS, strict=True):
+    for q, cols in zip(mass, columns, strict=True):
         total += q*min(prices[j]+prices[j+1] for j in cols)
     return (offset*Q+total)//(Q*sum(mixture))
 

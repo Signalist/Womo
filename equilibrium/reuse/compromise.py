@@ -44,15 +44,19 @@ def partition(v, total, cap=None):
 class Program:
     def __init__(self, row):
         self.mass, self.b = row['mass'], row['background']
+        self.columns = row.get('columns', COLS)
+        present = np.array([c in subset for full, subset in zip(COLS, self.columns, strict=True) for c in full])
+        assert all(tuple(c for c in full if c in subset) == tuple(subset) and subset
+                   for full, subset in zip(COLS, self.columns, strict=True))
         self.keep = np.array([q > 0 for q in self.mass])
-        self.use = np.repeat(self.keep, list(map(len, COLS)))
-        self.inc = csr_matrix(incidence[:, self.use])
-        self.groups = csr_matrix(sums[self.keep][:, self.use])
+        self.use = np.repeat(self.keep, list(map(len, self.columns)))
+        self.inc = csr_matrix(incidence[:, present][:, self.use])
+        self.groups = csr_matrix(sums[self.keep][:, present][:, self.use])
         self.active_mass = np.array(self.mass)[self.keep]/Q
         self.background = np.array(self.b)/Q
         self.lo = self.background.copy()
         self.hi = self.background.copy()
-        for q, cols in zip(self.mass, COLS):
+        for q, cols in zip(self.mass, self.columns):
             hits = np.asarray([[j in (c,c+1) for c in cols] for j in range(M)])
             self.lo += q/Q*hits.min(axis=1)
             self.hi += q/Q*hits.max(axis=1)
@@ -106,7 +110,7 @@ class Program:
         primal[self.use] = sol.x[:n]
         x = []
         offset = 0
-        for q, cols in zip(self.mass,COLS):
+        for q, cols in zip(self.mass,self.columns):
             x.extend(partition(primal[offset:offset+len(cols)],q*ALLOCATION))
             offset += len(cols)
         dual = -sol.ineqlin.marginals
