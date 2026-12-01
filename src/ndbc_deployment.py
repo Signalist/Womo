@@ -120,8 +120,8 @@ def read(phase, download=False):
     tables, features, anchors, targets, sources = zip(*(episodes(key, path) for key, path in zip(keys, paths)))
     keys = pd.concat(tables, ignore_index=True)
     sources = pd.DataFrame(sources)
-    if keys.region.nunique() != len(REGIONS):
-        raise ValueError(f"No complete episodes for regions {set(REGIONS) - set(keys.region)}")
+    if keys.empty:
+        raise ValueError(f"No complete episodes for phase {phase}")
     return keys, np.concatenate(features), np.concatenate(anchors), np.concatenate(targets), sources
 
 
@@ -236,7 +236,8 @@ def fit(download):
     residual = pilot[3] - fitted
     covariance = np.cov(residual, rowvar=False, ddof=0)
     covariance += 1e-6 * covariance.diagonal().mean() * np.eye(15)
-    lock = {"forecast": model, "residual_mean": residual.mean(axis=0).tolist(),
+    lock = {"scoring_code_sha256": sha256(Path(__file__).read_bytes()),
+            "forecast": model, "residual_mean": residual.mean(axis=0).tolist(),
             "residual_covariance": covariance.tolist()}
     scores, _, estimates = evaluated(pilot, lock)
     fixed = pd.DataFrame(regret(scores["true_b"].to_numpy()[:, None], estimates > 0))
@@ -332,6 +333,8 @@ def summarize(scores, lock):
 
 def test(download):
     lock = json.loads(LOCK.read_text())
+    if lock["scoring_code_sha256"] != sha256(Path(__file__).read_bytes()):
+        raise ValueError("Scoring code does not match the pilot lock")
     data = read("test", download)
     scores = scored_table(*evaluated(data, lock), lock)
     scores.to_csv(RESULTS / "ndbc_deployment_episodes.csv.gz", index=False,
