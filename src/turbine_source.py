@@ -38,6 +38,19 @@ def check(path, spec):
     return None
 
 
+def read_range(low, high):
+    for attempt in range(4):
+        try:
+            chunk, archive_size = byte_range(URL, low, high)
+            if archive_size != SIZE:
+                raise ValueError("Archive length changed")
+            return chunk
+        except (requests.RequestException, OSError):
+            if attempt == 3:
+                raise
+            time.sleep(2 * (attempt + 1))
+
+
 def download_record(spec):
     out = DATA / spec["name"]
     digest = check(out, spec)
@@ -46,8 +59,8 @@ def download_record(spec):
     if spec["method"] != 8:
         raise ValueError(f"Expected deflate compression for {spec['name']}")
     offset = spec["offset"]
-    first, size = byte_range(URL, offset, offset + 29)
-    if size != SIZE or first[:4] != b"PK\x03\x04":
+    first = read_range(offset, offset + 29)
+    if first[:4] != b"PK\x03\x04":
         raise ValueError("Archive local entry header changed")
     name, extra = struct.unpack_from("<HH", first, 26)
     start = offset + 30 + name + extra
@@ -58,22 +71,7 @@ def download_record(spec):
     with target.open("wb") as destination:
         for low in range(start, stop, 64 * 2**20):
             high = min(stop, low + 64 * 2**20) - 1
-            interval = f"{low}-{high}"
-            # Keep each transfer bounded and retry request failures before
-            # passing any bytes from that interval to the deflate decoder.
-            for retry in range(4):
-                try:
-                    chunk, archive_size = byte_range(URL, low, high)
-                    if archive_size != SIZE:
-                        raise ValueError("Archive length changed")
-                    break
-                except (requests.RequestException, OSError) as error:
-                    if retry == 3:
-                        raise RuntimeError(
-                            f"Could not download {spec['name']} {interval}"
-                        ) from error
-                    time.sleep((retry + 1) * 2)
-            destination.write(decompress.decompress(chunk))
+            destination.write(decompress.decompress(read_range(low, high)))
         destination.write(decompress.flush())
     digest = check(target, spec)
     if not decompress.eof or not digest:
