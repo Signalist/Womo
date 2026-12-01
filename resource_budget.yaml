@@ -202,3 +202,8 @@ regional_mesh_and_placement:
   physical_placement: nine exact rational settings, 17 reply fractions and all six tails
   aquifer_read_ceiling: 200 nominal FE solves, zero new blockage solves, 6200 read comparisons per assembly, 3.30 CPU seconds
   gpu: 0
+finite_precision_and_reanalysis:
+  read_precision: 3255 LPs and 54.50 CPU seconds, preliminary 3255 LP replay separately
+  read_compile: 1818 LPs and 31.19 CPU seconds; 101 LPs and 2.25 CPU seconds for repair
+  pressure_reanalysis: 17465 nominal or member FE solves including repeated timing, 10.99 CPU seconds
+  gpu: 0

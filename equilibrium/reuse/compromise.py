@@ -62,7 +62,7 @@ class Program:
             self.hi += q/Q*hits.max(axis=1)
         self.calls = 0
 
-    def solve(self, tails, target, grid, anchor=None, *, affine=False, inverse_contrast=2):
+    def solve(self, tails, target, grid, anchor=None, *, affine=False, inverse_contrast=2, read_bin=None):
         joint = target is not None
         n, kcount = self.inc.shape[1], len(tails)
         # Variables: regional weights, scenario surcharges, thresholds, hinge excesses, regret.
@@ -100,6 +100,13 @@ class Program:
         eq = hstack([self.groups,csr_matrix((self.groups.shape[0],len(cost)-n))])
         # Free thresholds ensure the dual tail weights sum to one, also for k=M.
         bounds = [(0,None)]*(n+M)+[(None,None)]*kcount+[(0,None)]*(kcount*M)+[(None,None)]*jcost
+        if read_bin is not None:
+            group, column, low, high = read_bin
+            assert 0 <= low <= high <= 1 and self.mass[group] > 0
+            index = sum(map(len,self.columns[:group]))+self.columns[group].index(column)
+            offset = int(np.count_nonzero(self.use[:index]))
+            mass = self.active_mass[int(np.count_nonzero(self.keep[:group]))]
+            bounds[offset] = float(low)*mass, float(high)*mass
         self.calls += 1
         sol = linprog(cost,A_ub=vstack(blocks,format='csr'),b_ub=np.concatenate(rhs),
                       A_eq=eq,b_eq=self.active_mass,bounds=bounds,method='highs',

@@ -80,3 +80,7 @@ $128\times128$ & 0.074051 & 0.064405\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+
+\paragraph{Finite-precision replies.}
+The exact-reply optimum is convex in the reply. This reduces the maximum information loss from reporting a bin to two edge computations (Appendix~\ref{app:read-precision}). At four bits the oscillation of at least one pressure objective exceeds tolerance on all twelve site--mesh--read combinations. At six bits both objectives can be guaranteed on all twelve. A table compiled at nine reply knots passed 1,532 of the 1,536 bin--objective tests. Reoptimizing just the four remaining intervals passed all four. The final worst shortfall is at most $0.060636\%$ of nominal pressure. A table for both objectives occupies 512 bytes per case, in addition to the nominal pressure already in the release. The computations assume exact bin indices and exact regional totals.
