@@ -274,3 +274,9 @@ regional_read_objectives:
   finite_exception: 2986 exact rational reply intervals
   hardware: serial local exact arithmetic, no PDE solve and no training
   gpu: 0
+
+noisy_objectives_and_pneumatic_control:
+  noisy_theory: 595 original-mask comparisons and 12 affine feasibility LP exclusions
+  measured_control: five pressure pairs parsed from a checksum-pinned publisher PDF
+  hardware: serial local CPU, no PDE solves and no training
+  gpu: 0
