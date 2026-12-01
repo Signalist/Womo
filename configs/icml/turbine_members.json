@@ -1,0 +1,146 @@
+[
+  {
+    "name": "DATA_test_1.nc",
+    "size": 392893772,
+    "compressed": 286013369,
+    "method": 8,
+    "crc": 357561519,
+    "offset": 43590
+  },
+  {
+    "name": "DATA_test_2.nc",
+    "size": 392893772,
+    "compressed": 287411431,
+    "method": 8,
+    "crc": 32421460,
+    "offset": 286057051
+  },
+  {
+    "name": "DATA_test_3.nc",
+    "size": 392893772,
+    "compressed": 286437925,
+    "method": 8,
+    "crc": 458901054,
+    "offset": 573468574
+  },
+  {
+    "name": "DATA_test_4.nc",
+    "size": 392893772,
+    "compressed": 286452102,
+    "method": 8,
+    "crc": 3522756943,
+    "offset": 859906591
+  },
+  {
+    "name": "DATA_test_5.nc",
+    "size": 392893772,
+    "compressed": 285980530,
+    "method": 8,
+    "crc": 3797997597,
+    "offset": 1146358785
+  },
+  {
+    "name": "DATA_test_6.nc",
+    "size": 392893772,
+    "compressed": 286578217,
+    "method": 8,
+    "crc": 4207631136,
+    "offset": 1432339407
+  },
+  {
+    "name": "DATA_test_7.nc",
+    "size": 392893772,
+    "compressed": 286018587,
+    "method": 8,
+    "crc": 4229442607,
+    "offset": 1718917716
+  },
+  {
+    "name": "DATA_test_8.nc",
+    "size": 392893772,
+    "compressed": 285933509,
+    "method": 8,
+    "crc": 1088435461,
+    "offset": 2004936395
+  },
+  {
+    "name": "DATA_test_9.nc",
+    "size": 392893772,
+    "compressed": 286166636,
+    "method": 8,
+    "crc": 1686432782,
+    "offset": 2290869996
+  },
+  {
+    "name": "DATA_test_10.nc",
+    "size": 392893772,
+    "compressed": 286427091,
+    "method": 8,
+    "crc": 681215818,
+    "offset": 2577036724
+  },
+  {
+    "name": "DATA_test_11.nc",
+    "size": 392893772,
+    "compressed": 285974156,
+    "method": 8,
+    "crc": 2225459068,
+    "offset": 2863463908
+  },
+  {
+    "name": "DATA_test_12.nc",
+    "size": 392893772,
+    "compressed": 286011728,
+    "method": 8,
+    "crc": 4228166454,
+    "offset": 3149438157
+  },
+  {
+    "name": "DATA_test_13.nc",
+    "size": 392893772,
+    "compressed": 286134075,
+    "method": 8,
+    "crc": 2262104671,
+    "offset": 3435449978
+  },
+  {
+    "name": "DATA_test_14.nc",
+    "size": 392893772,
+    "compressed": 286148407,
+    "method": 8,
+    "crc": 2277923014,
+    "offset": 3721584146
+  },
+  {
+    "name": "DATA_test_15.nc",
+    "size": 392893772,
+    "compressed": 285820278,
+    "method": 8,
+    "crc": 3491834003,
+    "offset": 4007732646
+  },
+  {
+    "name": "DATA_test_16.nc",
+    "size": 392893772,
+    "compressed": 285857200,
+    "method": 8,
+    "crc": 579850656,
+    "offset": 4293553017
+  },
+  {
+    "name": "DATA_test_17.nc",
+    "size": 392893772,
+    "compressed": 286197651,
+    "method": 8,
+    "crc": 3380250578,
+    "offset": 4579410310
+  },
+  {
+    "name": "DATA_test_18.nc",
+    "size": 392893772,
+    "compressed": 285944617,
+    "method": 8,
+    "crc": 2446416432,
+    "offset": 4865608054
+  }
+]
