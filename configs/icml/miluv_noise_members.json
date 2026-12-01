@@ -1,0 +1,31 @@
+{
+  "upstream": "https://ndownloader.figshare.com/files/52251866",
+  "record": "https://doi.org/10.25452/figshare.plus.28386041.v1",
+  "full_zip_size": 5057307017,
+  "index_tail_sha256": "e5ceb08017a935b82416d35b17c429989520c3ed4287deed6fcec73bdb2681c9",
+  "licensed_under": "CC BY 4.0",
+  "prefix_bytes": 67108864,
+  "members": [
+    {
+      "name": "imu_calib/ifo001/ifo001_imu_2024-02-12-13-22-50.bag",
+      "header_offset": 1174,
+      "compressed_size": 1711014755,
+      "uncompressed_size": 10967528526,
+      "crc32": "13179063"
+    },
+    {
+      "name": "imu_calib/ifo002/ifo002_imu_2024-02-12-13-22-51.bag",
+      "header_offset": 1717738280,
+      "compressed_size": 1666427063,
+      "uncompressed_size": 10954238449,
+      "crc32": "1a01a6b3"
+    },
+    {
+      "name": "imu_calib/ifo003/ifo003_imu_2024-02-12-13-22-52.bag",
+      "header_offset": 3389586042,
+      "compressed_size": 1662201989,
+      "uncompressed_size": 10916285204,
+      "crc32": "5234212d"
+    }
+  ]
+}
