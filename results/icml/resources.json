@@ -200,5 +200,22 @@
       "PAMAP2": 688226940
     },
     "notes": "Fixed linear readout emulated offline. Physical participants, recordings and conditions, rather than time windows or bootstrap draws, set the grouping."
+  },
+  "spectrum_and_acoustic": {
+    "cpu_only": true,
+    "gpu_hours": 0,
+    "source_mat_bytes": 565554,
+    "source_time_samples": 4135,
+    "primary_train_pilot_test_windows": [
+      51,
+      25,
+      51
+    ],
+    "source_cells": 20,
+    "finite_test_cells": 7,
+    "test_design_window_rows": 1785,
+    "conic_programs": 19,
+    "finite_covariances_checked": 140,
+    "noise_frontier_points_checked": 42
   }
 }

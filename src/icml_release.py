@@ -11,20 +11,23 @@ def main():
     paths = []
     for module in (
         "packet_data", "packet_forecasts", "packet_stats", "directional_audit", "three_direction",
-        "imu_audit", "sensor_transfer", "channel_verification", "channel_figure", "channel_tail",
+        "imu_audit", "sensor_transfer", "channel_verification", "channel_figure", "channel_tail", "acoustic_audit", "acoustic_replay",
+        "channel_spectrum", "spectrum_audit", "spectrum_figure", "configurable_acoustic",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
+    for name in ("acoustic_channels.md", "acoustic_source.json", "design-requirements.txt", "packet_value.md", "directional_audit.md", "three_direction.md", "rank_two_frontier.md",
                  "sensor_transfer.md", "hapt_source.json", "pamap_source.json", "channel_analysis.sh",
                  "replay_channels.sh", "foil_selection_windows.json", "fsi_windows.json", "selection_assets.json",
                  "fsi_assets.json", "buoyancy_assets.json", "foil-requirements.txt", "convection-requirements.txt"):
         paths.append(f"configs/icml/{name}")
-    for name in ("main.tex", "channel_theory.tex", "channel_evaluation.tex", "refs.bib", "build.sh"):
+    for name in ("main.tex", "channel_theory.tex", "channel_evaluation.tex", "spectrum_appendix.tex", "rank_two_appendix.tex", "acoustic_appendix.tex", "cohort_appendix.tex", "refs.bib", "build.sh"):
         paths.append(f"paper/icml2027/{name}")
     paths.extend(str(p.relative_to(ROOT)) for p in (ROOT/"paper/icml2027/style").glob("*") if p.is_file())
     paths.extend(("env.sh",))
-    for name in ("imu_pilot.json", "imu_raw.csv.gz", "imu_subjects.csv", "imu_summary.csv", "imu_test_sources.json",
+    for name in ("acoustic_fit.json", "acoustic_pilot.json", "acoustic_windows.csv.gz", "acoustic_summary.csv",
+                 "acoustic_configurable.csv", "acoustic_configurable_summary.csv", "acoustic_spectra.csv", "acoustic_coverage.csv",
+                 "acoustic_verification.json", "spectrum_checks.json", "spectrum_conic.csv", "spectrum_regimes.pdf", "imu_pilot.json", "imu_raw.csv.gz", "imu_subjects.csv", "imu_summary.csv", "imu_test_sources.json",
                  "imu_transfer_lock.json", "imu_transfer_coverage.csv", "imu_transfer_subjects.csv", "imu_transfer_summary.csv",
                  "imu_channel_verification.json", "channel_geometry_check.json", "packet_contrasts.csv", "packet_risks.csv", "packet_by_record.csv",
                  "directional_summary.csv", "directional_by_record.csv", "imu_tail_subjects.csv", "imu_tail_summary.csv", "three_direction_summary.csv", "channel_geometry.pdf"):

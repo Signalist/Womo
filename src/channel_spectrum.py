@@ -1,0 +1,113 @@
+"""Spectrum-dependent bounds and physical rank-one readout designs for vector score differences."""
+from itertools import product
+
+import numpy as np
+from scipy.optimize import brentq
+
+
+def spectrum_bounds(s):
+    """Return a lower bound for every unbiased design and the risk of the lifted design."""
+    s = np.asarray(s, dtype=float)
+    if s.ndim != 1 or not len(s) or np.any(s<0) or np.any(np.diff(s)>0):
+        raise ValueError("Expected singular values in descending order")
+    if len(s)<2 or s[1]==0:
+        return 0.,0.
+    t0 = s[0]*s[1]
+    third = s[2] if len(s)>2 else 0.
+    upper = max(t0,2*s[0]*third)
+    if third<=s[1]/2:
+        return t0,upper
+    # Divide through by t0 to keep the root tolerance relative to the problem scale.
+    def residual(x):
+        return np.linalg.norm(np.maximum(2*s[1:]/s[1]-x,0.))-x
+    root = brentq(residual,1.,2*np.sqrt(len(s)-1),xtol=1e-14)
+    return t0*root,upper
+
+
+def lifted(s):
+    """Diagonal masses for a signed-square-root atom in any rank, before the sign draw."""
+    s = np.asarray(s,dtype=float)
+    if len(s)==1 or s[1]==0:
+        return np.ones(1),s[None].copy()
+    major,minor = s[:2]
+    masses = np.tile(s,(2,1))
+    masses[0,:2] = [major+minor,0.]
+    masses[1,:2] = [.5*major,.5*major+minor]
+    probabilities = np.array([major,2*minor])/(major+2*minor)
+    return probabilities,masses
+
+
+def line_masses(s,loading):
+    """A two-point law on s+z*loading with mean s, Var(z)=1 and nonnegative masses."""
+    s = np.asarray(s,dtype=float)
+    positive = loading>0
+    negative = loading<0
+    left = np.min(s[positive]/loading[positive])
+    right = np.min(s[negative]/(-loading[negative]))
+    if left*right<1.-1e-12:
+        raise ValueError("No nonnegative two-point realization on this line")
+    # Use both endpoints proportionately; this keeps probabilities away from machine zero.
+    left = np.sqrt(left/right)
+    right = 1/left
+    x = np.array([s-left*loading,s+right*loading])
+    if x.min() < -1e-12*max(s):
+        raise ValueError("Infeasible diagonal atom")
+    return np.array([right,left])/(left+right),np.maximum(0.,x)
+
+
+def spiked(s,theta):
+    """Residual/noise frontier for (a,b,...,b), a>=4b and at least two tails."""
+    s = np.asarray(s,dtype=float)
+    m = len(s)-1
+    if m<2 or s[1]<=0 or s[0]<4*s[1] or not np.allclose(s[1:],s[1],rtol=1.e-14,atol=0):
+        raise ValueError("Expected a positive spike of at least four times its repeated tail")
+    if not np.arctan(1/np.sqrt(m))-1e-14<=theta<=np.pi/4+1e-14:
+        raise ValueError("Angle lies outside the efficient interval")
+    risk = 2*s[0]*s[1]/(1+np.sin(2*theta)/np.sqrt(m))
+    h = np.r_[np.cos(theta),np.full(m,-np.sin(theta)/np.sqrt(m))]
+    return line_masses(s,np.sqrt(risk)*h)
+
+
+def lower_attaining(s):
+    """Additional sufficient condition to attain the all-rank lower bound at zero readout noise."""
+    t,upper = spectrum_bounds(s)
+    if t==upper:
+        return lifted(s)
+    s = np.asarray(s,dtype=float)
+    w = np.maximum(2*s[0]*s[1:]/t-1,0.)
+    if 2*s[1]*s[2]+t*w[0]*w[1] > t*(1+1.e-13):
+        return None
+    return line_masses(s,np.sqrt(t/2)*np.r_[1.,-w])
+
+
+def sample_channel(u,vh,prob,masses,rng):
+    """Draw one physical axis and its time decoder before accessing the future record."""
+    x = masses[rng.choice(len(prob),p=prob)]
+    b = np.sqrt(x)*rng.choice([-1.,1.],size=len(x))
+    norm = np.linalg.norm(b)
+    if norm==0:
+        return vh[0].copy(), np.zeros(len(u))
+    return (b@vh)/norm, (u@b)*norm
+
+
+def finite_atoms(prob,masses):
+    """Enumerate the signed rank-one matrices in the singular frame for small-rank checks."""
+    r = masses.shape[1]
+    signs = np.array([(1.,*tail) for tail in product((-1.,1.),repeat=r-1)])
+    atoms = []
+    probabilities = []
+    for p,x in zip(prob,masses):
+        v = np.sqrt(x)*signs
+        atoms.extend(v[:,:,None]*v[:,None,:])
+        probabilities.extend(np.full(len(signs),p/len(signs)))
+    return np.array(probabilities),np.array(atoms)
+
+
+def exact_moments(prob,masses):
+    mean = prob@masses
+    second = masses.T@(prob[:,None]*masses)
+    largest = np.linalg.eigvalsh(second-np.outer(mean,mean))[-1]
+    cross = second[np.triu_indices(len(mean),1)]
+    if cross.size:
+        largest = max(largest,2*max(cross))
+    return float(largest),float(second.sum())

@@ -61,3 +61,7 @@ Murphy（1992）对比气候平均、持续值及两者线性组合作为预报�
 ## 固定预测系统中观测影响的实际使用
 
 ECMWF 用含与不含 Aeolus 风速观测的预报试验支持了 2020 年 1 月 9 日业务启用这一数据源。海冰同化研究用相对于各次背景场的分析误差改善比较同步与异步同化，同时报告绝对误差。两者分别给出了观测启用决策与自参照改善指标的实际用途。主稿将把这一指标迁用于跨模型部署作为可检验的假设，证据限于已封存的候选和工况。[ECMWF 业务说明](https://www.ecmwf.int/en/about/media-centre/news/2020/ecmwf-starts-assimilating-aeolus-wind-data) · [Durán Moro 等，式 6、图 10](https://tc.copernicus.org/articles/18/1597/2024/)
+
+## 高秩固定方向评估
+
+Barnes、Cameron、Howard 研究给定均值与秩限制的最小 Frobenius 失真。Liu 研究随机低秩因子的矩阵乘向量行为、稳定性及方向误差。对本稿所有白噪声最优构造，其矩阵乘向量误差具有相同的整个二阶矩阵，但标量验证的最坏方差可以不同。秩三优化的完全正矩阵与双非负矩阵等价性来自 Maxfield–Minc；本稿借助这项经典结论把波束设计化成可验证的凸程序。[矩阵失真](https://arxiv.org/abs/2505.09647) · [矩阵乘向量](https://arxiv.org/abs/2611.00787) · [矩阵分解](https://doi.org/10.1017/S0013091500014681)

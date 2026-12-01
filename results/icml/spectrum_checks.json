@@ -1,0 +1,7 @@
+{
+  "finite_covariances": 140,
+  "largest_absolute_covariance_error": 3.9968028886505635e-15,
+  "spiked_frontier_points": 42,
+  "native_numerical_comparisons": 8,
+  "rectangular_measurement_samples": 10000
+}

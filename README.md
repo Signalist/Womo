@@ -1,12 +1,10 @@
-# 固定方向的一维测量如何比较向量预测
+# 用一个固定测量方向比较向量预测
 
-两份向量预测已经发出，仪器在整个预报窗口只能保持一个投影方向。秩二时，在无偏线性估计器中，三种候选方向把最坏残差方向的方差降到最优双方向方案的一半。每个窗口只用其中一个方向。允许每个时刻转向时，单个标量即可精确恢复同一差值。[英文稿](paper/icml2027/manuscript.pdf) · [投稿判断](paper/icml2027/assessment_zh.md)
+当前论文给出任意秩的充要判据。预测差的第三奇异值不超过第二奇异值的一半时，固定方向无偏评分可同时达到精确的最坏残差方差界与最小白噪声放大。在其余谱上有严格下界，并给出两项风险不能同时最小的解析族。[稿件](paper/icml2027/manuscript.pdf) · [中文评估](paper/icml2027/assessment_zh.md)
 
-- HAPT 预定方法相对原始传感器轴抽样的 RMSE 比为 0.669，但双斜轴误差更低。独立 PAMAP2 上，预定迁移方法与较强双方向基线之比为 1.0014 [0.9993, 1.0378]。[HAPT](results/icml/imu_summary.csv) · [PAMAP2](results/icml/imu_transfer_summary.csv)
-- 两种实测流场和一种数值热对流上，允许把完整速度测量集中到较少时空点后，三方向方案在三个主比较中均未获胜。[同预算比较](results/icml/three_direction_summary.csv)
-- 运行 bash configs/icml/channel_analysis.sh stats 可重建主要统计与图。wearables 从 UCI 数据重算，foil、fsi、convection 逐个从发布方源数据重跑。[运行说明](configs/icml/reviewer.txt) · [匿名复现包](paper/icml2027/supplement.zip)
-
-先前的流场选模论文和对应复现包保存在本地提交 e340bed。
+- 实验室四波束数据上，51 个秩三留出窗口中有 44 个满足判据；在同一个固定原生波束上连续读数的平均评分误差为等预算隔时读取完整波束的 1.89 倍。[结果](results/icml/acoustic_summary.csv)
+- HAPT 的校准方法相对原生轴抽样的误差比为 0.669；在独立 PAMAP2 上与较强双方向基线的比为 1.0014。三个流场的主比较都未显示平均误差优势。[穿戴设备](results/icml/imu_transfer_summary.csv) · [流场](results/icml/three_direction_summary.csv)
+- 运行 bash configs/icml/channel_analysis.sh stats 可重建主要统计与图。acoustic 从声学原始数据复算；optimize 运行秩三凸规划。逐组重建见运行说明。[复算说明](configs/icml/reviewer.txt) · [复现包](paper/icml2027/supplement.zip)
 
 ## 早期流场选模与控制研究记录
 

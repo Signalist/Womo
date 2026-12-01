@@ -1,0 +1,6 @@
+{
+  "raw_cells": 20,
+  "scored_comparisons": 1785,
+  "max_absolute_mse_difference": 8.43769498715119e-14,
+  "reconstruction": "Publisher azimuth/polar geometry, normal equations for beam reconstruction, augmented least squares for ridge; closed-form conditional variances."
+}

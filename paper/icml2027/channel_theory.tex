@@ -17,37 +17,54 @@ L^2\lambda_{\max}\!\left(\mathrm{Cov}(\mathrm{vec}\,X)\right)
 \end{equation}
 A direction and its negative are the same physical axis when the decoder changes sign. The number of available axes counts possible settings conditional on the issued forecasts. Only one is sampled and used in a window.
 
-\paragraph{The sharp rank-two bound.}
-Suppose the thin singular value decomposition is $D=U\,\mathrm{diag}(s_1,s_2)V^\top$ with $s_1\ge s_2>0$. The minimum of~\eqref{eq:minimax} over all randomized unbiased linear designs is
+\section{When the first two singular values suffice}\label{sec:spectrum}
+Let $D=USV^\top$ have positive singular values $s_1\ge\cdots\ge s_r$; pad with zeros when needed. Conditional on the forecasts, denote by $\tau(D)$ the infimum of $\lambda_{\max}(\mathrm{Cov}(\mathrm{vec}\,X))$ among all unbiased designs with one fixed measurement direction. The minimum noise coefficient is $\|D\|_*^2=(\sum_i s_i)^2$ by the triangle inequality for the nuclear norm and Jensen's inequality. The following statements concern a worst residual over the unit Frobenius ball.
+
+\paragraph{Theorem 1 (arbitrary forecast rank).}
+For $r\ge2$ the following are equivalent:
+\begin{align}
+  \tau(D)=s_1s_2 \quad &\Longleftrightarrow\quad s_3\le s_2/2 . \label{eq:threshold}
+\end{align}
+On this entire class, a single design also minimizes measurement noise. In every rank the same construction has residual coefficient $u=\max(s_1s_2,2s_1s_3)$, at most twice the optimum. A tighter universal lower bound is the unique positive solution $\ell$ of
 \begin{equation}
-\boxed{L^2s_1s_2+\sigma^2(s_1+s_2)^2.} \label{eq:opt}
+   \big\|(2s_1 s_{2:r}-\ell\,\mathbf{1})_+\big\|_2=\ell .
+   \label{eq:spectralroot}
 \end{equation}
-Three possible axes attain both terms simultaneously. With at most two axes the optimal residual-variance coefficient increases to $2s_1s_2$, with the same optimal noise coefficient. At rank one a deterministic query along the right singular direction incurs only the noise term. At rank zero the contrast is known.
+Thus $\ell\le\tau(D)\le u$. At rank one the right singular direction recovers the score with zero residual variance; at rank zero no reading is needed.
 
-\paragraph{Construction.}
-Put $s=s_1+s_2$ and $c=\sqrt{s_1/(2s)}$. Choose $b=(1,0)$ with probability $s_1/(s_1+2s_2)$; choose each of $(c,\pm\sqrt{1-c^2})$ with probability $s_2/(s_1+2s_2)$. Set $q=Vb$ and $a=sUb$. The receiver needs only the chosen direction, temporal weights and the scalar readings. For $s_1=s_2$ the three undirected axes are separated by $60^\circ$. The design also handles two acceleration leads in three dimensions and any number of planar velocity leads.
-
-\paragraph{Proof.}
-Project each realized rank-one matrix to $A=U^\top X V$. Write $S=\mathrm{diag}(s_1,s_2)$ and $E=A-S$. Expanding the determinant and using $\mathbb E A=S$ gives $\mathbb E\det E=-s_1s_2$. On the four-dimensional Frobenius space of real $2\times2$ matrices the determinant is a quadratic form with eigenvalues $+1/2,+1/2,-1/2,-1/2$. Its negative eigenspace consists of symmetric trace-zero matrices. The trace of the covariance of $E$ on that subspace is at least $2s_1s_2$. Hence some unit residual has variance at least $s_1s_2$. With at most two axes we replace the decoder by its conditional mean given the axis, choosing a consistent sign. This reduces covariance, retains unbiasedness and leaves only two realized matrices. Their centered covariance has rank at most one, so the same trace bound now forces largest eigenvalue at least $2s_1s_2$.
-
-For the noise term, $\mathbb E\|a\|^2=\mathbb E\|X\|_*^2\geq\|\mathbb E X\|_*^2=s^2$. Here $\|\cdot\|_*$ is the nuclear norm. Under the proposed rule $A=sbb^\top$, $\mathbb E A=S$, and $E$ has entries $(u,v;v,-u)$ in row order. Direct substitution gives $\mathbb E u^2=\mathbb E v^2=s_1s_2/2$ and $\mathbb E uv=0$. In an orthonormal Frobenius basis the two nonzero covariance eigenvalues are both $s_1s_2$. Taking the two singular axes with probabilities $s_i/s$ instead gives one eigenvalue of $2s_1s_2$ and the same decoder norm. This proves both optima.
-
-\paragraph{A fixed menu supplied by the instrument.}
-For two preinstalled orthogonal planar axes, the price of the hardware restriction is computable from the forecasts alone. Let $d_x,d_y$ be the two columns of $D$ in that frame, both nonzero. Unbiasedness fixes the temporal weights on the two outcomes to $d_x/p$ and $d_y/(1-p)$. The covariance has rank one. Its only nonzero eigenvalue is
+\paragraph{Lower bound.}
+Compress $X$ to $A=U^\top X V$. Its centered entry covariance and each principal submatrix lie between $0$ and $tI$, where $t$ is the original worst-direction variance coefficient. Subtracting $tI/2$ shows that the off-diagonal part of any covariance row has Euclidean norm at most $t/2$. Write $C$ for the covariance of the diagonal of $A$. The rank-one minor identity gives, for $j>1$,
 \[
-\frac{1-p}{p}\|d_x\|^2+\frac{p}{1-p}\|d_y\|^2.
+s_1s_j+C_{1j}=\mathbb E[A_{11}A_{jj}]
+=\mathbb E[A_{1j}A_{j1}]\le t/2 .
 \]
-Both this quantity and the white-noise coefficient are minimized at $p=\|d_x\|/(\|d_x\|+\|d_y\|)$. The best worst-direction variance coefficient is $2\|d_x\|\|d_y\|$. With $\rho=\langle d_x,d_y\rangle/(\|d_x\|\|d_y\|)$, the identity $\det(D^\top D)=s_1^2s_2^2$ makes its ratio to the three-direction bound
-\[
-\frac{2}{\sqrt{1-\rho^2}}.
-\]
-This ratio applies for rank two. It is a forecast-only price in worst-case variance; it requires no pilot labels. Large values occur when the two temporal column profiles are nearly parallel. The realized residual distribution can still make the native axes economical. This two-atom calculation uses the same norm-proportional sampling principle as atomic sparsification \citep{atomo}.
+The last two entries have mean zero and are distinct covariance coordinates. Applying the row-norm bound to $C$ proves $\|(2s_1s_{2:r}-t\mathbf1)_+\|_2\le t$. Its left side decreases with $t$. At $t=s_1s_2$ its first term already equals $t$, and a further positive term occurs exactly when $s_3>s_2/2$. This proves both the lower bound and strictness outside the stated region.
 
-\section{What a pilot can improve}\label{sec:frontier}
-Among designs that minimize the white-noise term, the entire remaining choice is a two-dimensional covariance. Equality in the nuclear-norm bound requires $\|a\|=s$ almost surely and $\langle UV^\top,aq^\top\rangle=\|a\|$. Equality in Cauchy--Schwarz therefore forces $q=Vb$ and $a=sUb$ for a unit $b$ up to the common sign. Unbiasedness centers the coefficients $(u,v)$ above. As $\det(S+E)=0$, taking expectations gives
-\[
-M=\mathbb E (u,v)^\top(u,v),\qquad M\succeq0,\qquad \mathrm{tr}\,M=s_1s_2 .
-\]
-Every such covariance is attainable. For a unit $h=(h_1,h_2)$ let $H$ have rows $(h_1,h_2)$ and $(h_2,-h_1)$. The line $S+tH$ intersects the rank-one cone at the roots of $s_1s_2+(s_2-s_1)h_1t-t^2=0$. Both matrices are positive semidefinite with trace $s$. Randomizing between the two roots to give $\mathbb Et=0$ yields $\mathbb Et^2=s_1s_2$. This realizes $M=s_1s_2hh^\top$. Mixing along the eigenvectors of $M$ gives every covariance with the stated trace.
+\paragraph{A design attaining the upper bound.}
+Set $c=s_1+s_2$. Draw nonnegative diagonal masses $x$ independent of the target: with probability $s_1/(s_1+2s_2)$, take $(x_1,x_2)=(c,0)$; otherwise take $(s_1/2,s_2+s_1/2)$. Keep $x_j=s_j$ for all $j\ge3$. Let $v_i=\epsilon_i\sqrt{x_i}$ using independent random signs. Choose physical axis $q=Vv/\|v\|$ and decoder $a=Uv\|v\|$. A full window uses one axis even at high rank. Its singular-frame matrix is $vv^\top$ with mean $S$, and $\|a\|^2=(\sum_i s_i)^2$ on every draw.
 
-Write $J=U^\top R V$, $g=(J_{11}-J_{22},J_{12}+J_{21})^\top$. A given residual incurs variance $g^\top M g$, while its supremum over the unit Frobenius ball is $2\lambda_{\max}(M)$. If a pilot estimates $C=\mathbb E gg^\top$, minimizing $\mathrm{tr}(MC)$ subject to a worst-direction bound $\kappa s_1s_2$, $1\le\kappa\le2$, places fraction $\kappa/2$ of the variance along the smaller eigenvector of $C$ and the remainder along its orthogonal complement. This follows by diagonalizing $C$ and allocating as much trace as the cap permits to its less costly direction. At $\kappa=1$ the pilot has no effect. At $\kappa=2$ one can put all the variance in a rarely excited direction. The two-atom designs along $h=(1,0)$ and $(0,1)$ give the spectral and balanced oblique baselines. Each can beat the minimax design on a particular residual distribution.
+Sign symmetry separates the diagonal covariance $\mathrm{Cov}(x)$ from the symmetric off-diagonal directions, which have individual variances $2\mathbb E x_ix_j$. The first two masses sum to $c$ and $\mathrm{Var}(x_1)=s_1s_2/2$. The diagonal block and the $(1,2)$ direction therefore both have largest eigenvalue $s_1s_2$. The largest remaining variance is $2s_1s_3$ when $r\ge3$. Transforming back by $U,V$ preserves these nonzero eigenvalues. This proves~\eqref{eq:threshold} and the factor-two guarantee.
+
+\paragraph{Comparison with two classical unbiased sketches.}
+Two Frobenius-optimal rank-one samplers give useful reference points. The balanced sign rule holds every mass at $s_i$ and draws only the signs. Its worst residual coefficient is $2s_1s_2$. Sampling singular atom $i$ with probability $s_i/\sum s_j$ gives diagonal covariance $(\sum_i s_i)S-ss^\top$. Its Rayleigh quotient at $(1,-1,0,\ldots)/\sqrt2$ is $2s_1s_2+(s_1+s_2)\sum_{i>2}s_i/2$. The new rule therefore has no larger worst coefficient than either baseline in any rank, at the same noise penalty. Relative to balanced signs its coefficient ratio is exactly $\max(1/2,s_3/s_2)$.
+
+There is a corresponding pointwise cost. For $J=U^\top R V$, the new variance minus balanced-sign variance is
+\[
+ \tfrac{s_1s_2}{2}\big[(J_{11}-J_{22})^2-(J_{12}+J_{21})^2\big].
+\]
+Only the leading two singular directions change their variances. This explains how a uniform improvement in the largest covariance eigenvalue can coexist with worse average accuracy when a particular residual mode dominates.
+
+\paragraph{What happens at rank two?}
+The construction above has three possible undirected axes at rank two. All randomized unbiased rules limited to two possible axes incur at least $2s_1s_2$ residual variance, with equality attainable at the same noise sensitivity. The extra option halves worst-direction variance while each window still uses one scalar at each lead. Appendix~\ref{app:ranktwo} gives the support lower bound and the complete noise-optimal covariance family used by the pilot comparison.
+
+\section{When noise and residual protection conflict}\label{sec:spike}
+The ability to minimize both terms of~\eqref{eq:minimax} with one design can disappear as soon as there are three nonzero singular values. Consider $(a,b,\ldots,b)$ with $m\ge2$ copies of $b>0$ and $a\ge4b$. The minimum residual coefficient is $2ab/(1+1/\sqrt m)$. Among minimum-noise designs it rises to $2ab(m+1)/(m+3)$, strictly larger. More generally the full efficient boundary for residual coefficient $t$ and noise coefficient $n$ is
+\begin{align}
+t(\theta)&=\frac{2ab}{1+\sin(2\theta)/\sqrt m},\nonumber\\
+n(\theta)&=(a+mb)^2+
+t(\theta)(\cos\theta-\sqrt m\sin\theta)^2,\label{eq:spike}\\
+&\hspace{3mm}\arctan(1/\sqrt m)\le\theta\le\pi/4.\nonumber
+\end{align}
+The left endpoint minimizes noise, the right minimizes residual amplification. For singular values $(1,.2,.2)$ the residual coefficient falls from $.2400$ to $.2343$ while noise sensitivity increases from $1.9600$ to $1.9801$. The loss in simultaneous optimality has an exact magnitude even though its size in this example is small.
+
+To attain~\eqref{eq:spike}, let $h=(\cos\theta,-\sin\theta/\sqrt m,\ldots,-\sin\theta/\sqrt m)$ and take two nonnegative mass vectors on the line $s+zh$ with $\mathbb Ez=0$, $\mathbb Ez^2=t(\theta)$. Use the same signed square roots and decoder as in Theorem~1. Appendix~\ref{app:highrank} proves optimality against all unbiased linear rules, gives a further class attaining~\eqref{eq:spectralroot}, and independently reduces the unrestricted rank-three problem to a small convex moment program.

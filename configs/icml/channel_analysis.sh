@@ -5,6 +5,10 @@ source env.sh
 mkdir -p results/icml cache/tmp
 case "${1:-stats}" in
   stats)
+    python src/spectrum_audit.py check
+    python src/acoustic_audit.py stats
+    python src/configurable_acoustic.py stats
+    python src/spectrum_figure.py
     python src/channel_verification.py --geometry-only
     python src/directional_audit.py check
     python src/three_direction.py check
@@ -15,6 +19,24 @@ case "${1:-stats}" in
     python src/three_direction.py stats
     python src/channel_tail.py stats
     python src/channel_figure.py
+    ;;
+  acoustic)
+    python src/acoustic_audit.py fit
+    python src/acoustic_audit.py pilot
+    python src/acoustic_audit.py test
+    python src/acoustic_audit.py stats
+    python src/acoustic_replay.py
+    python src/configurable_acoustic.py raw
+    python src/configurable_acoustic.py stats
+    ;;
+  optimize)
+    if [[ ! -x cache/icml/design-env/bin/python ]]; then
+      python -m venv --system-site-packages cache/icml/design-env
+      cache/icml/design-env/bin/python -m pip install -r configs/icml/design-requirements.txt
+    fi
+    cache/icml/design-env/bin/python src/spectrum_audit.py optimize
+    cache/icml/design-env/bin/python src/spectrum_audit.py acoustic
+    python src/spectrum_figure.py
     ;;
   wearables)
     python src/imu_audit.py fit
@@ -30,5 +52,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, acoustic, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

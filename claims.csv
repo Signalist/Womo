@@ -75,3 +75,7 @@ GPPO优势来自对当前流场的更大依赖,HYPOTHESIS,3b9d910; configs/icml/
 HAPT守护设计降低相对原始传感器轴的评分RMSE,VERIFIED,configs/icml/rank_two_frontier.md,hapt-official-test,results/icml/imu_raw.csv.gz,results/icml/imu_summary.csv
 PAMAP2守护设计在平均误差上优于较强双方向基线,UNRESOLVED,configs/icml/sensor_transfer.md,pamap2-protocol,results/icml/imu_transfer_subjects.csv,results/icml/imu_transfer_summary.csv
 最难窗口的事后尾部分析,EXPLORATORY,src/channel_tail.py,tail-5pct,results/icml/imu_tail_subjects.csv,results/icml/imu_tail_summary.csv
+任意秩半阈值为最坏方差达界的充要条件,VERIFIED,configs/icml/acoustic_channels.md,spectrum-proof,paper/icml2027/channel_theory.tex,results/icml/spectrum_regimes.pdf
+至少三秩时白噪声与残差保护可严格冲突,VERIFIED,configs/icml/acoustic_channels.md,spike-frontier,paper/icml2027/spectrum_appendix.tex,results/icml/spectrum_conic.csv
+焦点声学阵列51个谱中44个满足阈值,VERIFIED,configs/icml/acoustic_channels.md,FREEFORM-cell11,results/icml/acoustic_windows.csv.gz,results/icml/acoustic_summary.csv
+固定原生波束在实测平均损失上优于等预算时间取样,FAILED,configs/icml/acoustic_channels.md,FREEFORM-cell11,results/icml/acoustic_windows.csv.gz,results/icml/acoustic_summary.csv
