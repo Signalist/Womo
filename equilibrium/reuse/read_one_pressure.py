@@ -12,11 +12,15 @@ from read_one import MENU, condition
 from read_one_study import DEV, LOCK
 
 
-def queries(row, truth):
+def regional_upper(row):
     columns = row.get('columns', COLS)
     upper = np.asarray([1+(row['background'][j]+sum(q for q, C in zip(row['mass'], columns, strict=True)
                                                      if j in C or j-1 in C))/Q for j in range(M)])
-    guard = 1e-8 + row['rounding_l1']
+    return upper, 1e-8 + row['rounding_l1']
+
+
+def queries(row, truth):
+    upper, guard = regional_upper(row)
     assert np.all(truth <= upper+guard)
     purchases = buy(upper, truth, guard, upper)
     # In descending upper-bound order every member still compatible with the
