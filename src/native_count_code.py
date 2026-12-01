@@ -1,9 +1,12 @@
 """Encode native availability counts without changing the fixed channel budget."""
 
+from operator import index
+
 import numpy as np
 
 
 def native_count_labels(channels, leads):
+    channels,leads=index(channels),index(leads)
     if channels < 3 or leads < 1:
         raise ValueError("At least three channels per group and one lead are required.")
     return 2*(channels-1)*leads + 1

@@ -137,7 +137,7 @@ def raw_replay():
         incl=p@incidence
         measurement=np.where(availability,record.future[:,:18],center)
         loss=(measurement[:,:,None]-forecasts)**2@BASIS
-        predicted=((center[:,:,None]-forecasts)**2@BASIS)*calibration["rates"][:,None]
+        predicted=((center[:,:,None]-forecasts)**2@BASIS)*np.asarray(calibration["rates"])[:,None]
         # Both schemes use the same observable numerator and differ only in metadata.
         anchor=predicted.sum(axis=1)[:,None,:]
         numerator=anchor+((loss*availability[:,:,None]-predicted)[:,MASKS]/incl[:,MASKS,None]).sum(axis=2)
