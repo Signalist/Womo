@@ -21,11 +21,11 @@ def main():
         "joint_decode", "joint_decode_data", "joint_decode_experiment", "joint_decode_replay",
         "spectral_guard", "spectral_guard_experiment", "spectral_guard_check",
         "hydraulic_guard", "hydraulic_guard_replay", "native_minimax", "native_noise_study",
-        "twin_native_noise", "twin_native_replay", "native_adaptive_check", "native_adaptive_weather",
+        "twin_native_noise", "twin_native_replay", "native_adaptive_check", "native_adaptive_weather", "native_gaussian_check",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("native_adaptive.md", "twin_native_noise.md", "twin_native_noise.json", "twin_native_noise_fit.json",
+    for name in ("native_gaussian.md", "native_adaptive.md", "twin_native_noise.md", "twin_native_noise.json", "twin_native_noise_fit.json",
                  "hydraulic_guard.md", "hydraulic_guard.json", "hydraulic_guard_fit.json",
                  "spectral_guard.md", "spectral_guard.json", "joint_decode.md", "joint_decode_weather_lock.json", "joint_decode_motion_lock.json",
                  "native_pair.md", "native_pair_lock.json", "directional_noise.md", "miluv_directional_noise.md", "miluv_noise_members.json",
@@ -74,7 +74,7 @@ def main():
                  "hydraulic_guard_replay.json", "native_noise.json", "native_noise_sources.csv", "native_noise_oracle.csv",
                  "twin_native_noise.json", "twin_native_noise_runs.csv", "twin_native_noise_replay.json",
                  "native_adaptive_minimax.csv", "native_adaptive_separation.csv",
-                 "native_adaptive_weather.json", "native_adaptive_weather_sites.csv"):
+                 "native_adaptive_weather.json", "native_adaptive_weather_sites.csv", "native_gaussian.json"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",

@@ -1,0 +1,108 @@
+{
+  "invariant_marginals": {
+    "groups": 3,
+    "coordinates_per_option": 2,
+    "risk_at_zero": 0.28965257967032976,
+    "noise_floor": 0.2896525796703297,
+    "first_group_worst_residual_risk": 2.1800000000000006,
+    "exact_minimax_total_risk": 2.4696525796703304,
+    "risk_at_worst_signs": [
+      2.46965257967033,
+      2.4696525796703304
+    ],
+    "risk_at_mixed_signal": 0.4225096094298535,
+    "nonlinear_unbiased_risk_at_worst_signs": [
+      2.4844573096786378,
+      2.4844573096786378
+    ],
+    "risk_increase_at_worst_signs": [
+      0.01480473000830751,
+      0.01480473000830751
+    ],
+    "marginal_and_score_orthogonality_tolerance": 2e-13
+  },
+  "zero_only_counterexample": {
+    "independent_risk_exact": "7/3",
+    "minimum_guaranteed_gain": "1/8192",
+    "adaptive_risk_upper_exact": "57341/24576",
+    "near_gain_lower": "49/393216",
+    "far_gain_lower": "23/768",
+    "change_in_conditional_probability_scale": "1/256",
+    "numerical_worst_risk": 2.332698366900775,
+    "quadrature_risk_difference": 0.0
+  },
+  "noise_optimality_diagnostics": [
+    {
+      "case": 0,
+      "second_marginals_noise_optimal": false,
+      "worst_signal_derivative": -0.0017891477728803678,
+      "numerical_improvement": 2.778934013569767e-05
+    },
+    {
+      "case": 1,
+      "second_marginals_noise_optimal": true,
+      "worst_signal_derivative": 0.0,
+      "numerical_improvement": -1.9027429098983362e-07
+    },
+    {
+      "case": 2,
+      "second_marginals_noise_optimal": false,
+      "worst_signal_derivative": -0.006172575357576341,
+      "numerical_improvement": 9.537252634039817e-05
+    },
+    {
+      "case": 3,
+      "second_marginals_noise_optimal": true,
+      "worst_signal_derivative": -1.0842021724855044e-19,
+      "numerical_improvement": -5.446076078996498e-08
+    },
+    {
+      "case": 4,
+      "second_marginals_noise_optimal": false,
+      "worst_signal_derivative": -0.00029562315709962103,
+      "numerical_improvement": 4.593601797608926e-06
+    },
+    {
+      "case": 5,
+      "second_marginals_noise_optimal": true,
+      "worst_signal_derivative": 1.0842021724855044e-19,
+      "numerical_improvement": -7.868348150807947e-08
+    },
+    {
+      "case": 6,
+      "second_marginals_noise_optimal": false,
+      "worst_signal_derivative": -0.017230229077005214,
+      "numerical_improvement": 0.00026681219085356034
+    },
+    {
+      "case": 7,
+      "second_marginals_noise_optimal": true,
+      "worst_signal_derivative": 4.336808689942018e-19,
+      "numerical_improvement": -1.4180074447978086e-08
+    },
+    {
+      "case": 8,
+      "second_marginals_noise_optimal": false,
+      "worst_signal_derivative": -0.0032736712664789116,
+      "numerical_improvement": 5.078289525251023e-05
+    },
+    {
+      "case": 9,
+      "second_marginals_noise_optimal": true,
+      "worst_signal_derivative": 1.3552527156068805e-19,
+      "numerical_improvement": -1.3272680732256958e-09
+    },
+    {
+      "case": 10,
+      "second_marginals_noise_optimal": false,
+      "worst_signal_derivative": -0.0019514320785796544,
+      "numerical_improvement": 3.0246869659134035e-05
+    },
+    {
+      "case": 11,
+      "second_marginals_noise_optimal": true,
+      "worst_signal_derivative": 6.505213034913027e-19,
+      "numerical_improvement": -1.5454972857043003e-07
+    }
+  ]
+}

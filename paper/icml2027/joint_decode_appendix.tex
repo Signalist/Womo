@@ -115,6 +115,85 @@ An independent timestamp parser, primal weighted least-squares implementation an
 
 As an exploratory comparison on the same records, we replaced the frozen marginals with the individually minimax marginals just derived. Both decoders under that law reach the unrestricted design minimax variance, reducing the mean worst variance from 0.001821 to 0.001572. The corresponding audit RMSEs are 0.03404 for inverse-probability weighting and 0.03340 for guarded decoding. Both exceed the RMSE under the frozen calibrated marginals. This comparison measures the empirical cost of asking for the globally smallest worst-direction coefficient.
 
+\subsection{A sharp sequential limit with Gaussian readout noise}
+\label{app:sequential-noise}
+
+Each selected native block $i=(g,k)$ is read once as $Y_i=r_i+\epsilon_i$. Noise is independent across groups, and each block has $\epsilon_i\sim\mathcal N(0,\Gamma_i)$ for known positive definite $\Gamma_i$. The within-block covariance can be arbitrary. A sequential policy can use observed noisy reads to choose the order and native option, with positive inclusion probabilities $p_i$ prescribed to be the same for every residual in the unit ball. Over all such policies and estimators unbiased for every residual, the exact minimax total MSE is
+\[
+            t + N,\qquad N=\sum_i\frac{d_i^\top\Gamma_i d_i}{p_i},
+            \qquad t=\max_g t_g .
+\]
+Independent inverse-probability sampling attains it. Every minimax unbiased estimator equals the inverse-probability score $\sum_{i\ {\rm read}}d_i^\top Y_i/p_i$ almost surely. Both conclusions hold for arbitrary nonlinear terminal estimators.
+
+\paragraph{Orthogonal noise and sampling terms.}
+Write $S_i=\mathbf{1}\{i\ {\rm read}\}\Gamma_i^{-1}(Y_i-r_i)$ for the likelihood score of the observed transcript, including the ordered choices. The policy factors depend on previous observations and auxiliary randomness and are fixed when evaluating a transcript. Thus the Gaussian factors supply the score. In observation order the innovations have zero conditional mean and covariance $\Gamma_i^{-1}$ on their selected coordinates. Consequently
+\[
+ \mathbb E_r S=0,\qquad
+ I=\mathbb E_r SS^\top=\mathrm{diag}_i(p_i\Gamma_i^{-1}).
+\]
+At interior points, differentiating expectations gives $\mathbb E_r[S\widehat{T}]=d$ by unbiasedness and $\mathbb E_r[S\mid J_g]=0$ by constancy of the choice probabilities. These identities require only finite estimator MSE. In fact the Gaussian likelihood ratio, with the policy fixed, is the exponential of a linear score term minus a bounded quadratic term in the signal perturbation. The finite sequence of conditionally Gaussian innovations has finite exponential moments, so the likelihood ratio is differentiable in $L^2(P_r)$ around each interior point and its derivative can be paired with the square-integrable estimator. The observed information of adaptive designs has also been studied for different criteria, such as local maximum-likelihood efficiency \citep{lane2020adaptive}.
+
+For a residual supported in group $g$, the choice $J_g$ has the same distribution as under zero by coupling both the auxiliary randomness and the noise of earlier groups. Conditional on $J_g=k$, the terminal mean is a function $f_k(r_{gk})$, since none of the other true coordinates can appear along a path selecting $k$. Unbiasedness at zero and on the individual native blocks gives $f_k(x)=f_k(0)+d_{gk}^\top x/p_{gk}$ as in Appendix~\ref{app:native-minimax-proof}. Subtracting the conditional mean leaves a variable whose inner products with $S$ form the same vector $d$. Its linear projection onto the score is $d^\top I^{-1}S$, of variance exactly $N$. Thus
+\[
+ \begin{split}
+ \mathbb E_r(\widehat T-d^\top r)^2
+  ={}&\mathbb E_r(f_{J_g}(r_{g,J_g})-d^\top r)^2+N\\
+    &+\mathbb E_r(\widehat T-f_{J_g}(r_{g,J_g})-d^\top I^{-1}S)^2.
+ \end{split}
+\]
+Take $r=\pm a v$ with $0<a<1$, where $v$ is a unit top eigenvector of a maximizing group. Averaging the signs gives the lower bound $a^2 t+N+\sum_k p_{gk}f_k(0)^2$. Letting $a$ increase to one proves the minimax lower bound. Independent sampling gives block-diagonal residual error covariance and the same additive $N$, so it attains the bound.
+
+For a minimax rule, sign averaging first forces $f_k(0)=0$ for all options in the maximizing group. With $r$ supported in that group, $f_{J_g}(r_{g,J_g})+d^\top I^{-1}S$ is exactly the inverse-probability score. Hence its squared difference from $\widehat T$ tends to zero in expectation along $r=a v$ as $a$ increases to one. The transcript likelihoods have common support and strictly positive Gaussian factors, and converge pointwise along this path. Fatou's lemma at the boundary forces equality almost surely, and the common support extends equality to every residual.
+
+The same score identity gives the risk of inverse-probability decoding for any invariant-marginal sequential policy. Its readout noise term is $d^\top I^{-1}S$. The part depending on the chosen true coordinates is a linear combination of the individual inclusion indicators, each orthogonal to the score on the interior and by continuity at the boundary. Thus total MSE is the sampling variance at the given residual plus $N$, even if the joint law varies with the noisy history.
+
+\paragraph{Two groups with fixed temporal order.}
+For first draw $i$, let $q_{ij}(y)$ be the conditional probability of choosing option $j$ in the second group after seeing first value $y$. The second marginal is $\sum_i p_i \mathbb E_{r_i} q_{ij}(Y_i)$. Keeping it invariant while varying just one first-group block forces the corresponding Gaussian expectation to be constant on an open ball. A bounded function with constant mean in such a Gaussian location family is constant almost everywhere. Indeed the centered function times the zero-mean Gaussian density has Laplace transform zero near the origin, which determines that signed measure. Thus the second law is determined by the first choice, and all realizable laws are fixed couplings. Together with decoder uniqueness this extends the exact coupling optimization in Appendix~\ref{app:noise-neutral} to every sequential unbiased rule with this order and these signal-invariant marginals.
+
+\paragraph{When fixed marginals at zero allow a gain.}
+Suppose two groups $A,B$ are read in this order and the local residual variance coefficients with their prescribed zero-residual marginals satisfy $t_A>t_B$. Assume each second-group contrast $d_{Bj}$ is nonzero. For any vector of second marginals $q$, set
+\[
+ N_B(q)=\sum_j d_{Bj}^\top\Gamma_{Bj}d_{Bj}/q_j .
+\]
+Its unique minimizer $q^N$ has probabilities proportional to the square roots of the numerators. The exact criterion is that a sequential design and unbiased decoder improve strictly over the fixed-law minimax MSE $t_A+N_A+N_B(q_0)$ if and only if the prescribed second marginal $q_0$ differs from $q^N$.
+
+For necessity, condition on the first choice. Its probabilities are constant in every signal regardless of the second policy. The orthogonal decomposition still holds on the first group's submodel, using the transcript information $I(r)$ with the actual second probabilities at $r$. Those probabilities are positive because every Gaussian transcript likelihood has common support. The score variance term is $N_A+N_B(q(r))\ge N_A+N_B(q^N)$ at each signed first-group extreme. The conditional mean supplies the same $t_A$ lower bound after averaging the signs. If $q_0=q^N$, the fixed law attains this lower bound.
+
+For sufficiency, for each possible first choice $i$ with observed block $Y_i$, use a bounded gate $h_i$ whose Gaussian mean is zero when $r_i=0$ and strictly positive when $r_i\ne0$ within the unit ball. For example, average $e^{-(\Gamma_i)_{\ell\ell}/2}-\cos(Y_{i,\ell})$ over the block's coordinates $\ell$. Its expectation is the average of $e^{-(\Gamma_i)_{\ell\ell}/2}(1-\cos(r_{i,\ell}))$. Set
+\[
+             q(Y_i)=q_0+\eta h_i(Y_i)(q^N-q_0)
+\]
+for sufficiently small positive $\eta$. This keeps the zero-residual marginals exactly and all conditional probabilities positive. Use the conditional probabilities in the second inverse-probability score. Its error has zero conditional mean after the first read, so its variance adds to the first error. At $\eta=0$, the only maximizers have second residual zero and unit first residual in the top eigenspace of $A$. At every such point the derivative of total risk in $\eta$ is
+\[
+ \left(\sum_i p_i\mathbb E_{r_i}h_i(Y_i)\right)
+       \nabla N_B(q_0)^\top(q^N-q_0)<0 .
+\]
+The first factor is positive at every maximizing point. The second is negative by strict convexity. The derivative is continuous uniformly on the compact unit ball for small $\eta$, where inverse probabilities stay bounded. It remains negative on a neighborhood of the entire maximum set, while the complement has a positive fixed-law risk gap. A sufficiently small positive step therefore lowers the worst risk strictly.
+
+\paragraph{A certified positive Gaussian example.}
+Consider two groups of two scalar options, with coefficients $(1,1)$ and $(1/2,1/2)$ and independent Gaussian noise variance $1/16$. At zero prescribe first probabilities $(1/2,1/2)$ and second probabilities $(1/4,3/4)$. The best fixed-law worst risk is $7/3$: the first and second residual coefficients are $2$ and $5/6$, and noise adds $1/4+1/12$. The fixed-law lower applies to every unbiased terminal estimator since its marginals are signal-invariant.
+
+Read the first group uniformly, then give the first option of the second group conditional probability
+\[
+ \begin{aligned}
+ Q(Y)&=\tfrac14+\eta h(Y),\qquad \eta=1/256,\\
+ h(Y)&=e^{-1/8}-\cos(2Y).
+ \end{aligned}
+\]
+Since the Gaussian mean of $\cos(2Y)$ at zero is $e^{-1/8}$, this satisfies the prescribed zero-residual marginals. Decode each term by its actual sampling probability, using $Q$ for the second draw. The conditional second error has zero mean, so the first and second risks add. For first residual $a$ and second residual $b$, the second risk conditional on the earlier noisy value is
+\[
+ \frac14\left[\frac{b_1^2+1/16}{Q}+\frac{b_2^2+1/16}{1-Q}-(b_1+b_2)^2\right].
+\]
+The expectation uses the first read law and its Gaussian error. The final worst MSE is at most $7/3-1/8192$ on the full unit ball.
+
+Here are bounds certifying strictness uniformly. Set $s=(a_1-a_2)^2/2$. At $\eta=0$, risk is at most $7/3-(2-5/6)(1-s)$. When $s\ge 15/16$, both $|a_i|\ge 1/2$ and $\|b\|^2\le1/16$. Then $\mathbb E[h(Y)\mid a_i]\ge e^{-1/8}(1-\cos 1)>3/8$. The derivative at zero is at most $-7/96$. Since $|h|\le2$, throughout $0\le\eta\le1/256$ one has $Q\ge15/64$ and $1-Q\ge23/32$. In the near region the second derivative is bounded by
+\[
+ 2(1/8)\left[(64/15)^3+(32/23)^3\right]<21.
+\]
+Taylor's inequality gives a decrease of at least $(7/96)\eta-(21/2)\eta^2>1/8192$. Outside this region the fixed-law gap is at least $7/96$. The absolute first derivative throughout the ball is bounded by $(9/16)(64/15)^2<11$, so the outside gap after changing the policy is at least $7/96-11\eta>1/8192$. The construction is uniformly unbiased and uses one read per group.
+
+A rational arithmetic script checks the constants. Twelve additional quadrature cases check the sign of the derivative and the predicted improvement when later marginals differ from the noise optimum. Independently integrating the Gaussian risk and maximizing the second-group quadratic gives a numerical worst risk of approximately $2.33270$. Separate quadrature on a genuinely adaptive three-group law with invariant marginals and correlated errors within each block reproduces the orthogonality and additive floor at both signed extremal signals. A nonlinear zero-mean correction increases the risk at those signals by the correction's own second moment.
+
 \subsection{Exact coupling at minimum white-noise sensitivity}
 \label{app:noise-neutral}
 For fixed coordinate inclusion probabilities $p_i$, design unbiasedness fixes the conditional mean weight on coordinate $i$ given its inclusion to $d_i/p_i$. Jensen's inequality gives minimum added white-noise sensitivity $\sum_i d_i^2/p_i$, attained only when that weight is constant across all outcomes including $i$. This holds under every coupling with the prescribed marginals. For independent white noise of variance $\sigma^2>0$ and a unit residual ball, the worst-case total linear MSE is the largest residual variance plus $\sigma^2$ times this sensitivity. Independent inverse-probability draws attain the sum of the separate lower bounds, and any total-minimax linear decoder must attain both. The joint-law optimization below therefore covers all total-minimax linear decoders with the prescribed marginals.

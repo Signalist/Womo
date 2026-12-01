@@ -402,5 +402,12 @@
     "average_separation_cone_checks": 6,
     "rational_separation_examples": 7,
     "clean_source_and_replay_wall_seconds": 42.6
+  },
+  "native_gaussian_revision": {
+    "gpu_hours": 0,
+    "new_source_bytes": 0,
+    "synthetic_gated_cases": 12,
+    "independent_quadrature_resolutions_for_counterexample": 2,
+    "clean_gaussian_check_wall_seconds": 0.54
   }
 }

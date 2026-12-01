@@ -23,6 +23,7 @@ case "${1:-stats}" in
     python src/native_noise_study.py stats
     python src/twin_native_noise.py stats
     python src/native_adaptive_weather.py stats
+    python src/native_gaussian_check.py
     python src/spectrum_audit.py check
     python src/bias_transfer.py stats
     python src/bias_figure.py
@@ -91,6 +92,9 @@ case "${1:-stats}" in
     ;;
   adaptive-weather)
     python src/native_adaptive_weather.py replay
+    ;;
+  native-gaussian)
+    python src/native_gaussian_check.py
     ;;
   native-pair)
     python src/native_pair.py fit
@@ -192,5 +196,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

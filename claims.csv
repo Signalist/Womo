@@ -136,3 +136,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 单次访问每个原生组的无噪声顺序自适应无法降低零信号边际给定的最坏风险,VERIFIED,configs/icml/native_adaptive.md,native-adaptive-minimax,paper/icml2027/joint_decode_appendix.tex,results/icml/native_adaptive_minimax.csv
 相同最坏风险下顺序采集的平均MSE相对固定规则可有无界优势,VERIFIED,configs/icml/native_adaptive.md,native-adaptive-separation,paper/icml2027/joint_decode_appendix.tex,results/icml/native_adaptive_separation.csv
 此前已评估的两批天气记录中该顺序规则不及固定协同抽样,EXPLORATORY,configs/icml/native_adaptive.md,native-adaptive-weather,results/icml/native_adaptive_weather_sites.csv,results/icml/native_adaptive_weather.json
+信号不变边际下独立高斯块的顺序总极小极大值为残差加噪声且无偏解码唯一,VERIFIED,configs/icml/native_gaussian.md,native-gaussian-invariant,paper/icml2027/joint_decode_appendix.tex,results/icml/native_gaussian.json
+第一组主导且只固定零残差边际时高斯顺序采集严格改善有充要条件,VERIFIED,configs/icml/native_gaussian.md,native-gaussian-criterion,paper/icml2027/joint_decode_appendix.tex,results/icml/native_gaussian.json
+只固定零残差边际的两组高斯反例全域最坏MSE至少改善1除8192,VERIFIED,configs/icml/native_gaussian.md,native-gaussian-counterexample,results/icml/native_gaussian.json,paper/icml2027/joint_decode_appendix.tex

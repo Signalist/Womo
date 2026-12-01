@@ -481,5 +481,16 @@
     "clean_paper_sha256": "ac2cf370aa680c7db21631b95699f84537da1e3df970551b24bb64031ed4d3a5",
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 35
+  },
+  "native_gaussian_release": {
+    "release_members": 328,
+    "hashes_matched_before_and_after": 327,
+    "archive_sha256": "91fd002149873c396997387943cd1536832da55b4c3a6df70b023254a9cc8b82",
+    "rebuilt_gaussian_sha256": "6a06f9ffbc60b79d49defc28e0e88c5f1c96fe1f8e0bf7940bc5ed64229eeca5",
+    "paper_sha256": "3d1fed0b5b9d97cc24645a2d36a26241b7c24add57c4b622f310c47d20cd9cce",
+    "clean_paper_sha256": "558b2d985d2f8bb860a7dcd87f8ef427ab0f0a350daae5022dd57884627c7b0d",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 38,
+    "text_members_inspected_for_workspace_identifiers": 310
   }
 }
