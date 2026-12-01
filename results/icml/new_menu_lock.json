@@ -1,0 +1,1212 @@
+{
+  "choices": [
+    {
+      "frequency": 1.2,
+      "policy": "persistence",
+      "re": 1781,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 1781,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 1781,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 1781,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 1781,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-real",
+      "re": 1781,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 1781,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 2625,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 2625,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 2625,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 2625,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 2625,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-real",
+      "re": 2625,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 2625,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 3562,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 3562,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 3562,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 3562,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 3562,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-real",
+      "re": 3562,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 3562,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 4406,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 4406,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 0.9,
+      "policy": "deeponet-numerical",
+      "re": 4406,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 0.9,
+      "policy": "deeponet-numerical",
+      "re": 4406,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 4406,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.9,
+      "policy": "deeponet-real",
+      "re": 4406,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 4406,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 5343,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 5343,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 5343,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-numerical",
+      "re": 5343,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 5343,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-real",
+      "re": 5343,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 5343,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 6281,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 6281,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 6281,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 6281,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 6281,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-real",
+      "re": 6281,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 6281,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 7125,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 7125,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 7125,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 7125,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 7125,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-real",
+      "re": 7125,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 7125,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 8062,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 8062,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 8062,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 8062,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 8062,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.9,
+      "policy": "deeponet-real",
+      "re": 8062,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 8062,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 9000,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 9000,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 9000,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "deeponet-numerical",
+      "re": 9000,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 9000,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 9000,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "persistence",
+      "re": 9000,
+      "rule": "direct_1000"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "persistence",
+      "re": 9843,
+      "rule": "persistence"
+    },
+    {
+      "frequency": 0.6,
+      "policy": "fixed-0.6",
+      "re": 9843,
+      "rule": "fixed_low"
+    },
+    {
+      "frequency": 0.9,
+      "policy": "deeponet-numerical",
+      "re": 9843,
+      "rule": "fractional_gain"
+    },
+    {
+      "frequency": 0.9,
+      "policy": "deeponet-numerical",
+      "re": 9843,
+      "rule": "absolute_gain"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "persistence",
+      "re": 9843,
+      "rule": "direct_5"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "deeponet-real",
+      "re": 9843,
+      "rule": "direct_400"
+    },
+    {
+      "frequency": 1.2,
+      "policy": "persistence",
+      "re": 9843,
+      "rule": "direct_1000"
+    }
+  ],
+  "inputs": {
+    "new_menu_cal_outcomes.csv": "b71ec92fbf18a8410c1857f75d5c39234958f767ac7e16192fe50c7ca681c07d",
+    "new_menu_cal_scores.csv": "acc028435f421c016b99b99148516cb7299ffb075303f360048a0b238bb608e5",
+    "new_menu_test_scouts.csv": "5fda4908d34292893c44eadefcc69ddba8d51caf166369b17dc2cab980d61860",
+    "new_menu_windows.json": "cdffa86215291ff354565835b787a096aba5f8ca5505eecae7cb436ea10dc2f5"
+  },
+  "pairs": [
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.032308719664231586,
+      "high_b": 0.06082908664834171,
+      "low_a": 0.028690476152148377,
+      "low_b": 0.053175032400233545,
+      "re": 1781
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.032308719664231586,
+      "high_b": 0.03403704563817629,
+      "low_a": 0.028690476152148377,
+      "low_b": 0.0296552322041892,
+      "re": 1781
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.032308719664231586,
+      "high_b": 0.021798605071373493,
+      "low_a": 0.028690476152148377,
+      "low_b": 0.021798605071373493,
+      "re": 1781
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.06082908664834171,
+      "high_b": 0.03403704563817629,
+      "low_a": 0.053175032400233545,
+      "low_b": 0.0296552322041892,
+      "re": 1781
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.06082908664834171,
+      "high_b": 0.021798605071373493,
+      "low_a": 0.053175032400233545,
+      "low_b": 0.021798605071373493,
+      "re": 1781
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03403704563817629,
+      "high_b": 0.021798605071373493,
+      "low_a": 0.0296552322041892,
+      "low_b": 0.021798605071373493,
+      "re": 1781
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.032105655761871126,
+      "high_b": 0.06058656545385849,
+      "low_a": 0.02850877552676655,
+      "low_b": 0.052949342823063836,
+      "re": 2625
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.032105655761871126,
+      "high_b": 0.03376178858041991,
+      "low_a": 0.02850877552676655,
+      "low_b": 0.02942821868683328,
+      "re": 2625
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.032105655761871126,
+      "high_b": 0.021732207783221286,
+      "low_a": 0.02850877552676655,
+      "low_b": 0.021732207783221286,
+      "re": 2625
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.06058656545385849,
+      "high_b": 0.03376178858041991,
+      "low_a": 0.052949342823063836,
+      "low_b": 0.02942821868683328,
+      "re": 2625
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.06058656545385849,
+      "high_b": 0.021732207783221286,
+      "low_a": 0.052949342823063836,
+      "low_b": 0.021732207783221286,
+      "re": 2625
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03376178858041991,
+      "high_b": 0.021732207783221286,
+      "low_a": 0.02942821868683328,
+      "low_b": 0.021732207783221286,
+      "re": 2625
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.031776157193276804,
+      "high_b": 0.06030330173168109,
+      "low_a": 0.028192379742299677,
+      "low_b": 0.05266622193189761,
+      "re": 3562
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.031776157193276804,
+      "high_b": 0.03342285686024237,
+      "low_a": 0.028192379742299677,
+      "low_b": 0.029155650735748932,
+      "re": 3562
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.031776157193276804,
+      "high_b": 0.021625945528875323,
+      "low_a": 0.028192379742299677,
+      "low_b": 0.021625945528875323,
+      "re": 3562
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.06030330173168109,
+      "high_b": 0.03342285686024237,
+      "low_a": 0.05266622193189761,
+      "low_b": 0.029155650735748932,
+      "re": 3562
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.06030330173168109,
+      "high_b": 0.021625945528875323,
+      "low_a": 0.05266622193189761,
+      "low_b": 0.021625945528875323,
+      "re": 3562
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03342285686024237,
+      "high_b": 0.021625945528875323,
+      "low_a": 0.029155650735748932,
+      "low_b": 0.021625945528875323,
+      "re": 3562
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.03147407906757589,
+      "high_b": 0.059818700731687775,
+      "low_a": 0.027912880887454142,
+      "low_b": 0.05218152539269467,
+      "re": 4406
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.03147407906757589,
+      "high_b": 0.03317440629966374,
+      "low_a": 0.027912880887454142,
+      "low_b": 0.0289777314227197,
+      "re": 4406
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.03147407906757589,
+      "high_b": 0.02149125303101461,
+      "low_a": 0.027912880887454142,
+      "low_b": 0.02149125303101461,
+      "re": 4406
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.059818700731687775,
+      "high_b": 0.03317440629966374,
+      "low_a": 0.05218152539269467,
+      "low_b": 0.0289777314227197,
+      "re": 4406
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.059818700731687775,
+      "high_b": 0.02149125303101461,
+      "low_a": 0.05218152539269467,
+      "low_b": 0.02149125303101461,
+      "re": 4406
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03317440629966374,
+      "high_b": 0.02149125303101461,
+      "low_a": 0.0289777314227197,
+      "low_b": 0.02149125303101461,
+      "re": 4406
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.031224571125374564,
+      "high_b": 0.05937347106635356,
+      "low_a": 0.027681185616508702,
+      "low_b": 0.05171543178856683,
+      "re": 5343
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.031224571125374564,
+      "high_b": 0.032824860504982616,
+      "low_a": 0.027681185616508702,
+      "low_b": 0.028627262537703646,
+      "re": 5343
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.031224571125374564,
+      "high_b": 0.021236206297864532,
+      "low_a": 0.027681185616508702,
+      "low_b": 0.021236206297864532,
+      "re": 5343
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05937347106635356,
+      "high_b": 0.032824860504982616,
+      "low_a": 0.05171543178856683,
+      "low_b": 0.028627262537703646,
+      "re": 5343
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05937347106635356,
+      "high_b": 0.021236206297864532,
+      "low_a": 0.05171543178856683,
+      "low_b": 0.021236206297864532,
+      "re": 5343
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.032824860504982616,
+      "high_b": 0.021236206297864532,
+      "low_a": 0.028627262537703646,
+      "low_b": 0.021236206297864532,
+      "re": 5343
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.03073223520970729,
+      "high_b": 0.05823189558451221,
+      "low_a": 0.027278163826764706,
+      "low_b": 0.05066480154133236,
+      "re": 6281
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.03073223520970729,
+      "high_b": 0.03240740692590857,
+      "low_a": 0.027278163826764706,
+      "low_b": 0.028250336190368933,
+      "re": 6281
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.03073223520970729,
+      "high_b": 0.020793711635624053,
+      "low_a": 0.027278163826764706,
+      "low_b": 0.020793711635624053,
+      "re": 6281
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05823189558451221,
+      "high_b": 0.03240740692590857,
+      "low_a": 0.05066480154133236,
+      "low_b": 0.028250336190368933,
+      "re": 6281
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05823189558451221,
+      "high_b": 0.020793711635624053,
+      "low_a": 0.05066480154133236,
+      "low_b": 0.020793711635624053,
+      "re": 6281
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03240740692590857,
+      "high_b": 0.020793711635624053,
+      "low_a": 0.028250336190368933,
+      "low_b": 0.020793711635624053,
+      "re": 6281
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.030218139207857122,
+      "high_b": 0.05700952976927464,
+      "low_a": 0.026834794264155613,
+      "low_b": 0.049716270268785716,
+      "re": 7125
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.030218139207857122,
+      "high_b": 0.03163462849940138,
+      "low_a": 0.026834794264155613,
+      "low_b": 0.027636404891212194,
+      "re": 7125
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.030218139207857122,
+      "high_b": 0.020140720054210755,
+      "low_a": 0.026834794264155613,
+      "low_b": 0.020140720054210755,
+      "re": 7125
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05700952976927464,
+      "high_b": 0.03163462849940138,
+      "low_a": 0.049716270268785716,
+      "low_b": 0.027636404891212194,
+      "re": 7125
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05700952976927464,
+      "high_b": 0.020140720054210755,
+      "low_a": 0.049716270268785716,
+      "low_b": 0.020140720054210755,
+      "re": 7125
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03163462849940138,
+      "high_b": 0.020140720054210755,
+      "low_a": 0.027636404891212194,
+      "low_b": 0.020140720054210755,
+      "re": 7125
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.03009262695585426,
+      "high_b": 0.056547738558447726,
+      "low_a": 0.026732345230025947,
+      "low_b": 0.049546896248118553,
+      "re": 8062
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.03009262695585426,
+      "high_b": 0.03184218315488945,
+      "low_a": 0.026732345230025947,
+      "low_b": 0.02777944672860799,
+      "re": 8062
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.03009262695585426,
+      "high_b": 0.020100221764388897,
+      "low_a": 0.026732345230025947,
+      "low_b": 0.020100221764388897,
+      "re": 8062
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.056547738558447726,
+      "high_b": 0.03184218315488945,
+      "low_a": 0.049546896248118553,
+      "low_b": 0.02777944672860799,
+      "re": 8062
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.056547738558447726,
+      "high_b": 0.020100221764388897,
+      "low_a": 0.049546896248118553,
+      "low_b": 0.020100221764388897,
+      "re": 8062
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03184218315488945,
+      "high_b": 0.020100221764388897,
+      "low_a": 0.02777944672860799,
+      "low_b": 0.020100221764388897,
+      "re": 8062
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.029900979409322216,
+      "high_b": 0.054977848565654915,
+      "low_a": 0.026537896076846527,
+      "low_b": 0.04855285691684597,
+      "re": 9000
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.029900979409322216,
+      "high_b": 0.03140283076623368,
+      "low_a": 0.026537896076846527,
+      "low_b": 0.027213956643813254,
+      "re": 9000
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.029900979409322216,
+      "high_b": 0.01893267736703147,
+      "low_a": 0.026537896076846527,
+      "low_b": 0.01893267736703147,
+      "re": 9000
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.054977848565654915,
+      "high_b": 0.03140283076623368,
+      "low_a": 0.04855285691684597,
+      "low_b": 0.027213956643813254,
+      "re": 9000
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.054977848565654915,
+      "high_b": 0.01893267736703147,
+      "low_a": 0.04855285691684597,
+      "low_b": 0.01893267736703147,
+      "re": 9000
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.03140283076623368,
+      "high_b": 0.01893267736703147,
+      "low_a": 0.027213956643813254,
+      "low_b": 0.01893267736703147,
+      "re": 9000
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-numerical",
+      "blind": "deeponet-finetune",
+      "bound": "deeponet-finetune",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-numerical",
+      "high_a": 0.029094042483629,
+      "high_b": 0.05409633713471275,
+      "low_a": 0.02587281911783789,
+      "low_b": 0.04785791126709496,
+      "re": 9843
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "deeponet-real",
+      "blind": "deeponet-finetune",
+      "bound": "abstain",
+      "direct": "deeponet-finetune",
+      "gain": "deeponet-finetune",
+      "high_a": 0.029094042483629,
+      "high_b": 0.030771027083711176,
+      "low_a": 0.02587281911783789,
+      "low_b": 0.026678114865610947,
+      "re": 9843
+    },
+    {
+      "a": "deeponet-finetune",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-finetune",
+      "high_a": 0.029094042483629,
+      "high_b": 0.019102262378407057,
+      "low_a": 0.02587281911783789,
+      "low_b": 0.019102262378407057,
+      "re": 9843
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "deeponet-real",
+      "blind": "deeponet-real",
+      "bound": "deeponet-real",
+      "direct": "deeponet-real",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05409633713471275,
+      "high_b": 0.030771027083711176,
+      "low_a": 0.04785791126709496,
+      "low_b": 0.026678114865610947,
+      "re": 9843
+    },
+    {
+      "a": "deeponet-numerical",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-numerical",
+      "high_a": 0.05409633713471275,
+      "high_b": 0.019102262378407057,
+      "low_a": 0.04785791126709496,
+      "low_b": 0.019102262378407057,
+      "re": 9843
+    },
+    {
+      "a": "deeponet-real",
+      "b": "persistence",
+      "blind": "persistence",
+      "bound": "persistence",
+      "direct": "persistence",
+      "gain": "deeponet-real",
+      "high_a": 0.030771027083711176,
+      "high_b": 0.019102262378407057,
+      "low_a": 0.026678114865610947,
+      "low_b": 0.019102262378407057,
+      "re": 9843
+    }
+  ]
+}
