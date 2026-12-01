@@ -1,0 +1,12 @@
+{
+  "archive_url": "https://archive.ics.uci.edu/static/public/361/twin%2Bgas%2Bsensor%2Barrays.zip",
+  "sha256": {
+    "configs/icml/twin_native_noise.md": "b0abd76d8aa0a57715aa1196f520e9f15957d678b7993682d20cafc2037ef852",
+    "src/twin_native_noise.py": "d746cfb52aafa4bb2471a584c0ca4228c61954093890abc84a8f3fb771d4a081",
+    "src/native_noise_study.py": "979c97f228357eedea81767dcba7cfdaa3bb9a3dc82d80fa0b301198d922571e",
+    "src/native_minimax.py": "64e8cc54a1dacd980bf560bae436649bac5eb02007f80f265e5c4695d4d45396",
+    "src/spectral_guard.py": "807d24cdd7ecb48d91c3d9018f163df67c616ef21b8ac547077eb805552fe281",
+    "src/joint_decode.py": "a66c50642921c4563186e582773e112cdb7498dd1bd72b2d931136e8680e9232",
+    "src/joint_decode_experiment.py": "fba359aa8e1ac765767fd9ab44fdf0a851595b8f09017e3ba009c1571daf58a1"
+  }
+}
