@@ -22,6 +22,9 @@ def check_cuts(row, loc, raw, proof, pools):
 
 def main():
     archive = read('regional-mesh.json.gz')
+    followup = read('regional-mesh-local.json.gz')
+    local = {r['grid']: r for r in followup['rows']}
+    assert sorted(local) == [64, 128] and len(followup['rows']) == 2
     records = {(r['site'], r['grid'], r['read']): r for r in archive['rows']}
     assert len(archive['rows']) == len(records) == 8
     table = []
@@ -47,11 +50,20 @@ def main():
                 upper = check_rule(row, loc, common['rule'], raw)
                 _, bent = responding(row, loc, common['rule'])
                 assert upper <= LIMIT < lower and group in bent
+                original_regions = " ".join(map(str, bent))
+                extra_lp = 0
+                if site == 'Descalvado' and rid == 61:
+                    extra = local[N*factor]
+                    assert extra['status'] == 'single region sufficient'
+                    upper = check_rule(row, loc, extra['rule'], raw)
+                    _, bent = responding(row, loc, extra['rule'])
+                    assert upper <= LIMIT and bent == [group]
+                    extra_lp = extra['lp']
                 item = dict(site=site, grid=N*factor, column=29 if rid == 59 else 31,
                             group=group, nonlinear_regions=" ".join(map(str, bent)),
-                            joint_lower=lower, joint_upper=upper,
+                            original_regions=original_regions, joint_lower=lower, joint_upper=upper,
                             nominal=pressure['head'], original_nominal=original_pressure['head'],
-                            release_l1_units=change, lp=r['lp'])
+                            release_l1_units=change, lp=r['lp'], followup_lp=extra_lp)
                 for k, arm in enumerate(r['singles'], 1):
                     if k == 1 and rid == 59:
                         assert arm['status'] == 'global affine'
@@ -77,7 +89,8 @@ def main():
         print(f'{grid} x {grid}: named necessity and common feasibility '
               f'[{100*lo/UNIT:.10f}%, {100*hi/UNIT:.10f}%), '
               f'{matched}/{len(subset)} witnessed by a single nonlinear region')
-    print('LPs', sum(r['lp'] for r in table), 'search CPU seconds', archive['cpu'])
+    print('LPs', sum(r['lp']+r['followup_lp'] for r in table),
+          'search CPU seconds', archive['cpu']+followup['cpu'])
 
 
 if __name__ == '__main__':

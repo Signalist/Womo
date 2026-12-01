@@ -195,3 +195,10 @@ hanoi_applicability:
   exhaustive: 336 EPANET and 336 independent cycle solves, 0.22 CPU seconds excluding assets
   search: 15 repeats, 281 direct, 6 bridge, 6 plus 1 reference with energy in each repeat
   gpu: 0
+regional_mesh_and_placement:
+  mesh_search: 4725 LPs, 73.09 CPU seconds, including 701 LPs in follow-up
+  mesh_wall_seconds: 72.97
+  mesh_nominal_assemblies: 12 initially plus 2 Bolstern loading controls and 4 in follow-up
+  physical_placement: nine exact rational settings, 17 reply fractions and all six tails
+  aquifer_read_ceiling: 200 nominal FE solves, zero new blockage solves, 6200 read comparisons per assembly, 3.30 CPU seconds
+  gpu: 0

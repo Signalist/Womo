@@ -1,5 +1,7 @@
 # 证据账本
 
+**REPRODUCED · 细网格充分性、解析选点与读点成本上限。** 两档细网格均验证全读数的第 21 区单独非线性规则。九个精确支路算例核对最优仿射超额、反向读点和实际压力界。100 个窗口的 6200 个补读成本在两套装配上逐项一致。原筛查下事后最优单读节省 149 次，全能量节省 2218 次。装置工程加速和录用率尚无新证据。[细网格](equilibrium/reuse/regional-mesh.csv) · [解析对照](equilibrium/reuse/regional-placement.csv) · [成本](equilibrium/reuse/regional-read-ceiling.csv)
+
 **REPRODUCED · 两目标分开验证。** 66/66 个已定位窗口与读点组合都有至少一个单目标迫使同一指定区域非线性调整。两处配对窗口的远端第 8 区均只在最高两项压力均值而非最大值目标下被强制。13 个个别最高两项均值结论仍未决。[逐例证书](equilibrium/reuse/regional-disclosure.csv)
 
 **REPRODUCED · 独立节点水头规格。** Hanoi 数值设计中固定入口筛查将直接验证从 281 减至 6 次；区域和能量下界未额外排除候选。四个设计满足精确需求加权平均水头而未满足节点最低水头。未验证实际传感器单读数交付。[成本与物理核验](equilibrium/reuse/REPORT.md)
