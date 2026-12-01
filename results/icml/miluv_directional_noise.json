@@ -1,0 +1,132 @@
+{
+  "devices": {
+    "ifo001-autopilot": {
+      "pilot_pairs": 600,
+      "test_pairs": 600,
+      "complete_30_second_blocks": 20,
+      "projected_pilot_noise_variance_ratio": 1.180491206322761,
+      "locked_comparator": "noise",
+      "pilot_modeled_mixed_risk_ratio": 0.999798773031607,
+      "test_mixed_risk_by_rule": {
+        "combined": 3.1788262616241348e-06,
+        "residual": 3.178712580106487e-06,
+        "noise": 3.180769429259164e-06,
+        "two_settings": 3.7552971878714715e-06
+      },
+      "test_primary_ratio": 0.9993890888106649,
+      "test_primary_ratio_descriptive_interval": [
+        0.9989394256521925,
+        0.9998341546369464
+      ],
+      "normalized_temporal_cross_covariance": 0.06721695233164846,
+      "max_noise_expectation_discrepancy": 4.235164736271502e-22
+    },
+    "ifo001-camera": {
+      "pilot_pairs": 600,
+      "test_pairs": 600,
+      "complete_30_second_blocks": 20,
+      "projected_pilot_noise_variance_ratio": 1.4384262960950753,
+      "locked_comparator": "noise",
+      "pilot_modeled_mixed_risk_ratio": 0.9988748636706459,
+      "test_mixed_risk_by_rule": {
+        "combined": 7.8147770060864e-06,
+        "residual": 7.83973750501307e-06,
+        "noise": 7.827158887642157e-06,
+        "two_settings": 9.326645236463008e-06
+      },
+      "test_primary_ratio": 0.9984180873630525,
+      "test_primary_ratio_descriptive_interval": [
+        0.9974866581353429,
+        0.999288547720088
+      ],
+      "normalized_temporal_cross_covariance": 0.09118680895030053,
+      "max_noise_expectation_discrepancy": 4.235164736271502e-21
+    },
+    "ifo002-autopilot": {
+      "pilot_pairs": 600,
+      "test_pairs": 600,
+      "complete_30_second_blocks": 20,
+      "projected_pilot_noise_variance_ratio": 1.0803285267839133,
+      "locked_comparator": "noise",
+      "pilot_modeled_mixed_risk_ratio": 0.9999547856213266,
+      "test_mixed_risk_by_rule": {
+        "combined": 2.6206060940870282e-06,
+        "residual": 2.620465296523589e-06,
+        "noise": 2.6210363160676775e-06,
+        "two_settings": 3.131256261800022e-06
+      },
+      "test_primary_ratio": 0.9998358580619383,
+      "test_primary_ratio_descriptive_interval": [
+        0.9995402989463349,
+        1.0001172728464698
+      ],
+      "normalized_temporal_cross_covariance": 0.06942467588481935,
+      "max_noise_expectation_discrepancy": 4.235164736271502e-22
+    },
+    "ifo002-camera": {
+      "pilot_pairs": 600,
+      "test_pairs": 600,
+      "complete_30_second_blocks": 20,
+      "projected_pilot_noise_variance_ratio": 1.535406157209074,
+      "locked_comparator": "noise",
+      "pilot_modeled_mixed_risk_ratio": 0.9980429849420888,
+      "test_mixed_risk_by_rule": {
+        "combined": 7.618671117869801e-06,
+        "residual": 7.625354861396869e-06,
+        "noise": 7.653247003148235e-06,
+        "two_settings": 9.200370798833568e-06
+      },
+      "test_primary_ratio": 0.9954821939937113,
+      "test_primary_ratio_descriptive_interval": [
+        0.9929878949052044,
+        0.9980788211170968
+      ],
+      "normalized_temporal_cross_covariance": 0.0660562137333836,
+      "max_noise_expectation_discrepancy": 8.470329472543003e-22
+    },
+    "ifo003-autopilot": {
+      "pilot_pairs": 600,
+      "test_pairs": 600,
+      "complete_30_second_blocks": 20,
+      "projected_pilot_noise_variance_ratio": 1.3495351993365172,
+      "locked_comparator": "noise",
+      "pilot_modeled_mixed_risk_ratio": 0.9993631333921092,
+      "test_mixed_risk_by_rule": {
+        "combined": 2.8991316335846876e-06,
+        "residual": 2.9015459470543833e-06,
+        "noise": 2.903533507762119e-06,
+        "two_settings": 3.3791339202413423e-06
+      },
+      "test_primary_ratio": 0.9984839595735114,
+      "test_primary_ratio_descriptive_interval": [
+        0.9974003455408287,
+        0.9995244235217776
+      ],
+      "normalized_temporal_cross_covariance": 0.08100309498641364,
+      "max_noise_expectation_discrepancy": 1.2705494208814505e-21
+    },
+    "ifo003-camera": {
+      "pilot_pairs": 600,
+      "test_pairs": 600,
+      "complete_30_second_blocks": 20,
+      "projected_pilot_noise_variance_ratio": 1.4037060728114612,
+      "locked_comparator": "noise",
+      "pilot_modeled_mixed_risk_ratio": 0.9991523289683738,
+      "test_mixed_risk_by_rule": {
+        "combined": 1.0263322647940876e-05,
+        "residual": 1.0307844181550526e-05,
+        "noise": 1.0265785211657286e-05,
+        "two_settings": 1.1943004863451739e-05
+      },
+      "test_primary_ratio": 0.9997601193025534,
+      "test_primary_ratio_descriptive_interval": [
+        0.9988530074938864,
+        1.0006601166530502
+      ],
+      "normalized_temporal_cross_covariance": 0.05829143829774741,
+      "max_noise_expectation_discrepancy": 1.6940658945086007e-21
+    }
+  },
+  "median_primary_test_ratio": 0.9989365241920882,
+  "number_below_locked_endpoint": 6
+}

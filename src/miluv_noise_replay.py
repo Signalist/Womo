@@ -156,7 +156,7 @@ def stats(frame):
     result = {
         "devices": devices,
         "median_primary_test_ratio": float(np.median([row["test_primary_ratio"] for row in devices.values()])),
-        "number_below_locked_endpoint": sum(row["test_primary_ratio"] < 1 for row in devices.values()),
+        "number_below_locked_endpoint": sum(bool(row["test_primary_ratio"] < 1) for row in devices.values()),
     }
     (OUT / "miluv_directional_noise.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))

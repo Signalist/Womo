@@ -1,0 +1,8 @@
+{
+  "total_risk_instances": 48,
+  "frontier_instances": 48,
+  "coupled_off_plane_cases": 36,
+  "max_unbiasedness_discrepancy": 3.191891195797325e-15,
+  "max_three_setting_price_reduction": 0.49452363833792234,
+  "exact_two_setting_residual_ratio_at_equal_noise": 2
+}

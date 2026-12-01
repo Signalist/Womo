@@ -225,5 +225,25 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "paper_sha256": "835a7d5adb75b7eb5ebbc3d0f20398519977a344f88c38422796806857d901fd",
     "clean_replay_pdf_sha256": "4e3106326edd9b5d1c8c325a767068f9aaf1f0cd082f885e01b824b8c7d7089e"
+  },
+  "directional_noise_release_check": {
+    "release_members": 265,
+    "manifest_hashes_matched_before_and_after": 264,
+    "release_sha256": "3bb665b91159a193ce8ecf46b63245dd10137bc99de64b68c9859b36df6c8bb7",
+    "clean_extraction_freshly_requested_prefixes": 3,
+    "separate_range_boundaries_matched_all_prefixes": true,
+    "independent_ros_deserializer_checks": 24,
+    "rebuilt_product_shas": {
+      "directional_noise_atoms.csv": "ac9b7f64c2a028124afa2abdfca493c4c589e624bc84d13bdefbe8f4d940676c",
+      "directional_noise_checks.json": "04b54a885be7ec15dbf5600000da22d99bce86bdbf24c5c1b0620211ee8415e6",
+      "directional_noise_conic.csv": "9d21e7d5c99243f4da60a3db9d9dc6b77b90c43938af471e348d668a3bcfca7b",
+      "miluv_directional_noise.json": "c61489b5e7a690c81298eb2e151db4071ca864c448e48ad4f8b30555809bdfb2",
+      "miluv_directional_noise_decoder.json": "ecd4cea7a3696b2dc711068549a29888351da5736874aa8a9cbc4e52a28e36a0",
+      "miluv_directional_noise_diagnostics.json": "d27ad62cfc21689de2fd9b1d9710efea2b615a180fc94b3beaae62b587f06b01",
+      "miluv_directional_noise_pairs.csv.gz": "60c472338d1dff2e9efbf038aff0730e56cb25d15018ac2d1a0a132772390adb"
+    },
+    "paper_text_and_45_dpi_pixels_matched": true,
+    "paper_sha256": "d84f06d04f30d6914b71ca37cb25dc3c2e777585bed0232f275c9cb79f89e27b",
+    "clean_replay_pdf_sha256": "6494eaa10f9dcfe46db7cb91596bee3e48b975511b9ac2698ec81b67050da28f"
   }
 }

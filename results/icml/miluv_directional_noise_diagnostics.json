@@ -1,0 +1,32 @@
+{
+  "ifo001-autopilot": {
+    "test_pairs": 600,
+    "normalized_temporal_cross_covariance": 0.06721695233164846,
+    "max_noise_expectation_discrepancy": 4.235164736271502e-22
+  },
+  "ifo001-camera": {
+    "test_pairs": 600,
+    "normalized_temporal_cross_covariance": 0.09118680895030053,
+    "max_noise_expectation_discrepancy": 4.235164736271502e-21
+  },
+  "ifo002-autopilot": {
+    "test_pairs": 600,
+    "normalized_temporal_cross_covariance": 0.06942467588481935,
+    "max_noise_expectation_discrepancy": 4.235164736271502e-22
+  },
+  "ifo002-camera": {
+    "test_pairs": 600,
+    "normalized_temporal_cross_covariance": 0.0660562137333836,
+    "max_noise_expectation_discrepancy": 8.470329472543003e-22
+  },
+  "ifo003-autopilot": {
+    "test_pairs": 600,
+    "normalized_temporal_cross_covariance": 0.08100309498641364,
+    "max_noise_expectation_discrepancy": 1.2705494208814505e-21
+  },
+  "ifo003-camera": {
+    "test_pairs": 600,
+    "normalized_temporal_cross_covariance": 0.05829143829774741,
+    "max_noise_expectation_discrepancy": 1.6940658945086007e-21
+  }
+}

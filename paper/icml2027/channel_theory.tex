@@ -59,6 +59,13 @@ The construction above has three possible undirected axes at rank two. All rando
 
 For rank three the exact worst residual variance solves a scalar equation (Theorem~2 in Appendix~\ref{app:highrank}). The same appendix gives a family starting at rank three for which no single design minimizes both residual amplification and white-noise amplification.
 
+\paragraph{Unequal noise across channels.}
+Suppose the noise stays uncorrelated across leads and a unit axis $q$ has variance $q^\top Cq$. For a rank-two contrast put $\rho=s_1s_2$ and let $\ell\le h$ be the eigenvalues of $C$ compressed to its right singular space. The exact unbiased minimax risk on a residual ball of radius $L$ is
+\[
+ \operatorname{tr}(DCD^\top)+\rho\sqrt{(L^2+2\ell)(L^2+2h)}.
+\]
+Draw the same three-setting rule after right preconditioning by $(L^2 I+2C_V)^{1/2}$ within that space. Then undo the preconditioner on the sensing factors. At matched noise sensitivity, using only two possible settings doubles the minimum residual variance. If $h>\ell$, minimizing residual variance exactly costs an additional $\rho(\sqrt h-\sqrt\ell)^2$ in noise compared with minimizing noise alone. These results allow arbitrary ambient channel correlations. In a replay of held-out stationary gyro noise from six calibrated sensors \citep{shalaby2026miluv}, the three-setting design lowers mixed risk by 14.1--17.2\% relative to two settings. Its median gain over the pilot-selected three-setting endpoint is 0.11\%. Appendix~\ref{app:directional-noise} gives the entire frontier and the two-setting optimum.
+
 \section{The price of an unbiased score}\label{sec:bias}
 When scores will be averaged over repeated measurements, unbiasedness prevents a persistent error for a fixed target. A verifier interested in the error of one comparison may accept bias. How much can this change the best possible guarantee?
 

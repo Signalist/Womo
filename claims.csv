@@ -112,3 +112,7 @@ Falkenberg事后按预测分差收益重新分配方向的实际选模效果,EXP
 联合高斯下审计分数单值充分的充要条件为未来投影属于当期投影的张成空间,VERIFIED,paper/icml2027/deployment_appendix.tex,audit-score-sufficiency,src/deployment_geometry.py,results/icml/deployment_geometry.json
 NOAA留出站点按后续分差分配读数比锁定当期评分规则降低后续选错代价,VERIFIED,configs/icml/ndbc_deployment.md,ndbc-delayed-primary,results/icml/ndbc_deployment_regions.csv,results/icml/ndbc_deployment.json
 NOAA后续分差分配规则低于固定读取最新三个值的后续选错代价,FAILED,configs/icml/ndbc_deployment.md,ndbc-delayed-latest,results/icml/ndbc_deployment_regions.csv,results/icml/ndbc_deployment.json
+秩二固定方向在任意通道噪声下的无偏联合最坏风险与精确权衡边界,VERIFIED,configs/icml/directional_noise.md,directional-noise-frontier,paper/icml2027/directional_noise_appendix.tex,results/icml/directional_noise_conic.csv
+等噪声预算下两候选设置需要恰好两倍的最坏残差方差,VERIFIED,configs/icml/directional_noise.md,directional-noise-axis-count,src/directional_noise.py,results/icml/directional_noise_atoms.csv
+MILUV六个惯性单元留出噪声下三设置相对最优两设置的混合风险,VERIFIED,configs/icml/miluv_directional_noise.md,miluv-axis-count,results/icml/miluv_directional_noise_pairs.csv.gz,results/icml/miluv_directional_noise.json
+MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度,VERIFIED,configs/icml/miluv_directional_noise.md,miluv-mixed-endpoint,results/icml/miluv_directional_noise_pairs.csv.gz,results/icml/miluv_directional_noise.json

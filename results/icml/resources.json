@@ -298,5 +298,20 @@
     "independently_recomputed_readout_choices": 43532,
     "constructed_geometric_endpoints": 7442,
     "random_subspaces": 16000
+  },
+  "directional_noise": {
+    "device": "local CPU",
+    "gpu_hours": 0,
+    "raw_coordinate_total_risk_programs": 48,
+    "raw_coordinate_frontier_programs": 48,
+    "programs_flagged_optimal_inaccurate": 25,
+    "largest_scaled_objective_difference": 2.680966080551954e-08,
+    "miluv_prefix_archives": 3,
+    "miluv_retained_compressed_prefix_bytes": 201326592,
+    "miluv_stated_prefix_fetch_passes": 3,
+    "stationary_sensor_channels": 6,
+    "pilot_two_lead_noise_pairs": 3600,
+    "held_out_two_lead_noise_pairs": 3600,
+    "independently_decoded_messages": 24
   }
 }

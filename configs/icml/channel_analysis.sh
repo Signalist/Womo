@@ -10,6 +10,8 @@ case "${1:-stats}" in
     python src/panel_complete.py
     python src/mixed_budget.py
     python src/gaussian_allocation.py
+    python src/directional_noise.py
+    python src/miluv_noise_replay.py stats
     python src/turbine_power.py stats
     python src/deployment_geometry.py
     python src/ndbc_deployment.py stats
@@ -38,6 +40,12 @@ case "${1:-stats}" in
     python src/panel_audit.py panels
     python src/panel_audit.py stats
     python src/panel_replay.py
+    ;;
+  miluv)
+    python src/miluv_noise_source.py fetch
+    python src/miluv_noise_source.py parse
+    python src/miluv_noise_replay.py pilot
+    python src/miluv_noise_replay.py test
     ;;
   ndbc)
     python src/ndbc_deployment.py fit --download
@@ -106,6 +114,7 @@ case "${1:-stats}" in
     cache/icml/design-env/bin/python src/spectrum_audit.py optimize
     cache/icml/design-env/bin/python src/spectrum_audit.py acoustic
     cache/icml/design-env/bin/python src/rank_three_check.py
+    cache/icml/design-env/bin/python src/directional_noise.py --conic
     cache/icml/design-env/bin/python src/bias_validation.py
     cache/icml/design-env/bin/python src/biased_three_check.py
     cache/icml/design-env/bin/python src/panel_minimax.py
@@ -126,5 +135,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

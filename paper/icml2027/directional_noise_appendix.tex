@@ -1,0 +1,53 @@
+\section{Exact readout with directional noise}
+\label{app:directional-noise}
+
+Let $D$ have rank two and $\rho=s_1s_2$. An axis $q$ held for the window has additive noise with conditional mean zero and temporal covariance $(q^\top Cq)I$, for a positive definite channel covariance $C$. Let $V$ be an orthonormal basis for the row space of $D$ and let $\ell\le h$ be the eigenvalues of $C_V=V^\top C V$. Correlations between that space and other sensor channels are allowed. For a rank-one matrix draw $X$ with $\mathbb E X=D$, write $t(X)$ for the largest eigenvalue of its entry covariance and $n(X)=\mathbb E\|XC^{1/2}\|_F^2$. The risk for residual radius $L$ is $L^2t(X)+n(X)$.
+
+\paragraph{Frontier and setting count.}
+Set $n_0=\operatorname{tr}(DCD^\top)$. The least possible noise term under a bound $t\ge\rho$ on residual variance is
+\begin{equation}
+\begin{aligned}
+n_3(t)&=n_0+\rho(\ell z+h/z),\\
+z&=\min\left\{\sqrt{h/\ell},\frac{t+\sqrt{t^2-\rho^2}}{\rho}\right\}.
+\end{aligned}
+\label{eq:directional-noise-frontier}
+\end{equation}
+It is attained by a design with at most three possible axes. For two possible axes the feasible range is $t\ge2\rho$, and the frontier is $n_2(t)=n_3(t/2)$. Consequently the optimized mixed risk is
+\begin{align}
+R_3(L)&=n_0+\rho\sqrt{(L^2+2\ell)(L^2+2h)}, \label{eq:directional-noise-three}\\
+R_2(L)&=n_0+2\rho\sqrt{(L^2+\ell)(L^2+h)}. \label{eq:directional-noise-two}
+\end{align}
+For every $L>0$, three settings are needed to attain $R_3(L)$. For $L=0$ both risks give the least noise term. Among designs with minimum residual coefficient $\rho$, the extra noise above that least value equals $\rho(\sqrt h-\sqrt\ell)^2$. Joint minimizers for residual and noise therefore exist exactly when $C_V$ is isotropic.
+
+\paragraph{Lower bound allowing all ambient directions.}
+Projecting $X$ to the two left singular directions preserves its mean there and can only decrease its largest covariance eigenvalue and noise. Work with these two rows, of means $m^\top,n^\top$. Stack the row entries and denote their covariance by $H$. Rank one implies, for all pairs of channel indices,
+\[
+ (H_{12})_{ij}-(H_{12})_{ji}=-(m_i n_j-m_j n_i).
+\]
+Both $0\preceq H\preceq tI$ and the noise term $\operatorname{tr}[(I_2\otimes C)H]$ are invariant under rotating the two covariance rows by $90$ degrees. This rotation also preserves the antisymmetric block condition above. Average the original and rotated covariances to obtain
+\[
+ H=\begin{pmatrix}G&K\\-K&G\end{pmatrix},
+ \qquad 2K=-(mn^\top-nm^\top).
+\]
+This step is a relaxation on moments. In complex coordinates, $0\preceq H\preceq tI$ is equivalent to $0\preceq G-iK\preceq tI$. Here $K$ is supported in the row space of $D$. Split that space and its orthogonal complement:
+\[
+ G-iK=\begin{pmatrix}G_{11}-iK_{11}&B\\ B^\top&G_{22}\end{pmatrix}.
+\]
+Its Schur complement $(G_{11}-BG_{22}^{\dagger}B^\top-iK_{11})\oplus0$ is positive semidefinite and dominated by the original matrix. These statements also hold with singular $G_{22}$ by its range condition. The difference is real and positive semidefinite. Dropping it therefore cannot increase $2\operatorname{tr}(CG)$ even when $C$ couples the two spaces. It retains the determinant constraint exactly. This justifies using a two-channel lower bound for the unrestricted model.
+
+In the eigenbasis of $C_V$, the imaginary off-diagonal has magnitude $\rho/2$. Write $g_1,g_2$ for the real diagonal. Setting the real off-diagonal to zero preserves both semidefinite bounds, because it only increases the $2$-by-$2$ determinants and leaves the diagonals unchanged. It also preserves the objective. We may arrange $g_1\ge g_2$ because $\ell\le h$. Scaling both diagonal entries down to $g_1g_2=\rho^2/4$ preserves feasibility and cannot increase the noise. On this boundary the complex block has largest eigenvalue $g_1+g_2$. With $z=2g_1/\rho\ge1$, minimizing the noise reduces to minimizing $\ell z+h/z$ subject to $(z+z^{-1})\rho/2\le t$. This gives~\eqref{eq:directional-noise-frontier}.
+
+\paragraph{One preconditioner attains the bound.}
+Work in the right noise eigenbasis in the row space of $D$ and precondition its columns by $\operatorname{diag}(1,z)$. Apply the rank-two three-setting design of Theorem~1 to the resulting contrast and invert the preconditioner on the readout factors. Normalize the resulting axis and absorb its norm into the temporal decoder. The transformed design has covariance equal to $\rho z$ times the projector onto the two-dimensional space of traceless symmetric matrices in its singular frame. This follows from the two diagonal masses and independent sign of the off-diagonal entry. To transform back, identify the left frame with the right frame through the polar isometry of the preconditioned contrast. The traceless symmetric space is invariant under common orthogonal conjugation, so its two orthonormal generators can be taken to be $\operatorname{diag}(1,-1)/\sqrt2$ and the symmetric swap divided by $\sqrt2$ in the noise eigenbasis. After undoing the preconditioner the two resulting generators remain orthogonal and each has squared norm $(1+z^{-2})/2$. Each has noise-weighted squared norm $(\ell+h z^{-2})/2$. This gives residual coefficient $\rho(z+z^{-1})/2$ and noise coefficient $n_0+\rho(\ell z+h/z)$. The mixed loss reduces to minimizing $(\ell+L^2/2)z+(h+L^2/2)/z$ for $z\ge1$. Equivalently, use the single right preconditioner $(L^2I+2C_V)^{1/2}$, since a common positive scale in that matrix cancels in the draw. All steps use the issued forecast difference and the noise covariance before observing any future values.
+
+\paragraph{Two axes.}
+For a fixed axis, averaging its random temporal decoder only decreases the risk. A design with at most two axes can therefore be taken to have two rank-one matrices, whose left and right spans must equal the corresponding two-dimensional spaces of their rank-two mean. Its centered law has the form $\xi M$ with $\mathbb E\xi=0$ and $\mathbb E\xi^2=1$. In matched singular frames, $\det M=-\rho$ by averaging the determinant of $D+\xi M$. Conversely any loading $M$ with this determinant gives a two-point rule. The quadratic $\det(D+\xi M)$ has real roots of product $-1$, and a mean-zero lottery on them has variance one. In the noise eigenbasis let $g_1,g_2$ be the squared column norms of $M$. Their product is at least $\rho^2$, with equality for orthogonal columns, and their sum is the residual coefficient. The objective reduces to the same two-variable optimization using twice the diagonal entries above. This proves the exact factor of two in the residual requirement at every noise budget between the minimum-noise and minimum-residual endpoints. The same calculation gives~\eqref{eq:directional-noise-two}. The difference between the squares of the two multiplicative risk terms, divided by $\rho^2$, is $3L^4+2L^2(\ell+h)>0$ when $L>0$.
+
+The supplement compares both optimized expressions with explicit physical lotteries. It also checks the three-setting expression and all points of the tradeoff using a separate raw-coordinate semidefinite program with every expected $2$-by-$2$ minor. It imposes no common singular frame on the covariance.
+
+\paragraph{Held-out stationary noise from six inertial units.}
+We replay gyroscope records from the MILUV stationary calibration experiment \citep{shalaby2026miluv}. The three static platforms each have a camera and an autopilot IMU. For each sensor we fit a full three-channel covariance to 600 pairs of short-time gyroscope differences, then use 600 disjoint later pairs spanning ten minutes for test. Each lead uses the difference of neighboring readings divided by $\sqrt2$, with lead targets half a second apart. We fix one two-lead contrast for all devices, with rows $e_x^\top$ and $(e_y+e_z)^\top/(2\sqrt2)$, and use squared residual radius $\operatorname{tr}(\widehat C)/3$ from the pilot. We compare the mixed design to the better of the noise-only and residual-only three-axis designs as judged on the pilot. We also compare the exact mixed-risk two-axis design. Each design is sealed before scoring the test pair values.
+
+We evaluate the worst residual term exactly and obtain the noise term by replaying the squared scalar decoder outputs on the held-out noise pairs. Sign symmetrization gives a zero mean while retaining both the observed cross-channel and cross-lead second moments. The projected pilot variance ratios lie between 1.08 and 1.54. The mixed design's ratio to the selected three-axis control has median 0.99894 and is below one on all six units. Four within-device 30-second block intervals lie below one. Against the exact two-axis design, the mixed design's replay risk is 14.1--17.2\% lower across units. This comparison includes the worst residual contribution defined by the prescribed radius. The normalized test cross-lead covariance ranges from 0.058 to 0.091. The devices share one stationary recording session. We use archival gyro differences as noise proxies and emulate the projection and prescribed contrast offline.
+
+We retrieve 64 MiB of the compressed ROS bag member for each platform from the published calibration archive \citep{shalabymiluvdata}. A second retrieval using different range boundaries reproduces the three prefix hashes. The included ROS decoder and a separately implemented ROS1 type system agree exactly on the timestamp and three angular velocities for 24 serialized messages, and a full empirical covariance contraction agrees with the direct replay of all decoder noise terms. The source specification gives the archive-index digest, exact time intervals, topics, and missing-value rules.
