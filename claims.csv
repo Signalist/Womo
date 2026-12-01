@@ -147,3 +147,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 无偏联合评分误差控制同窗口选模代价且统一常数可达,VERIFIED,configs/icml/native_menu.md,native-menu-sharp-regret,paper/icml2027/joint_decode_appendix.tex,results/icml/native_menu_replay.json
 同时保有最低白噪声系数时小方差额度下的最优校准MSE收益按平方根恢复,VERIFIED,configs/icml/native_slack.md,native-slack-onset,paper/icml2027/joint_decode_appendix.tex,results/icml/native_slack_oracle.csv
 25个独立留出站点在1%预设方差额度内取得2.08%联合评分RMSE改善且白噪声系数不变,VERIFIED,configs/icml/native_slack.json,native-slack-primary,results/icml/native_slack_sites.csv,results/icml/native_slack.json
+有限方差额度下固定边际协同的最优目标可由四变量线性规划给出上下界,VERIFIED,configs/icml/native_exchange.md,native-exchange-oracle,paper/icml2027/joint_decode_appendix.tex,results/icml/native_exchange_oracle.json
+23个新站点同一1%方差额度与最低白噪声系数下联合评分RMSE比闭式法降低3.76%,VERIFIED,configs/icml/native_exchange.json,native-exchange-weather,results/icml/native_exchange_weather_units.csv,results/icml/native_exchange_weather.json
+同预算三模型优化降低天气后续错选损失而实体板的当期到后续迁移区间跨零,VERIFIED,configs/icml/native_exchange.md,native-exchange-later,results/icml/native_exchange_weather.json,results/icml/native_exchange_physical.json

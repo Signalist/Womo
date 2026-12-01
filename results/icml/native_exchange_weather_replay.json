@@ -1,0 +1,16 @@
+[
+  {
+    "source": "44029-2025",
+    "windows": 108,
+    "max_mse_discrepancy": 1.0842021724855044e-18,
+    "max_regret_discrepancy": 2.7755575615628914e-17,
+    "max_worst_variance_ratio": 1.009999999999962
+  },
+  {
+    "source": "41052-2025",
+    "windows": 696,
+    "max_mse_discrepancy": 1.0842021724855044e-19,
+    "max_regret_discrepancy": 3.0357660829594124e-18,
+    "max_worst_variance_ratio": 1.0099999999999616
+  }
+]

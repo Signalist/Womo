@@ -24,11 +24,14 @@ def main():
         "twin_native_noise", "twin_native_replay", "native_adaptive_check", "native_adaptive_weather", "native_gaussian_check",
         "native_menu", "native_menu_weather", "native_menu_replay",
         "native_slack", "native_slack_weather", "native_slack_check",
+        "native_exchange", "native_exchange_weather", "native_exchange_physical", "native_exchange_check",
+        "native_exchange_future_replay",
         "native_colored_source", "native_colored_replay", "native_colored_check", "native_colored_balance",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("native_slack.md", "native_slack.json", "native_menu.md", "native_menu_fit.json", "native_colored_noise.md", "native_colored_sources.json", "native_gaussian.md", "native_adaptive.md", "twin_native_noise.md", "twin_native_noise.json", "twin_native_noise_fit.json",
+    for name in ("native_exchange.md", "native_exchange.json", "native_exchange_physical.json",
+                 "native_slack.md", "native_slack.json", "native_menu.md", "native_menu_fit.json", "native_colored_noise.md", "native_colored_sources.json", "native_gaussian.md", "native_adaptive.md", "twin_native_noise.md", "twin_native_noise.json", "twin_native_noise_fit.json",
                  "hydraulic_guard.md", "hydraulic_guard.json", "hydraulic_guard_fit.json",
                  "spectral_guard.md", "spectral_guard.json", "joint_decode.md", "joint_decode_weather_lock.json", "joint_decode_motion_lock.json",
                  "native_pair.md", "native_pair_lock.json", "directional_noise.md", "miluv_directional_noise.md", "miluv_noise_members.json",
@@ -81,7 +84,11 @@ def main():
                  "native_colored.json", "native_colored_diagnostics.json", "native_colored_runs.csv.gz",
                  "native_colored_check.json", "native_colored_balance.json",
                  "native_menu.json", "native_menu_sites.csv", "native_menu_replay.json",
-                 "native_slack.json", "native_slack_sites.csv", "native_slack_replay.json", "native_slack_oracle.csv"):
+                 "native_slack.json", "native_slack_sites.csv", "native_slack_replay.json", "native_slack_oracle.csv",
+                 "native_exchange_weather.json", "native_exchange_weather_units.csv", "native_exchange_weather_replay.json",
+                 "native_exchange_physical.json", "native_exchange_physical_units.csv", "native_exchange_physical_replay.json",
+                 "native_exchange_oracle.json", "native_exchange_weather_future_replay.json",
+                 "native_exchange_physical_future_replay.json"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",

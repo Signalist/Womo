@@ -1,0 +1,75 @@
+{
+  "tested_units": 320,
+  "usable_units": 320,
+  "groups": 40,
+  "windows": 8895,
+  "rmse": {
+    "independent": 0.012078700822057815,
+    "ray": 0.01148096730405508,
+    "certified": 0.010909794571903676
+  },
+  "same_window_regret": {
+    "independent": 0.00021250937249615967,
+    "ray": 0.0001891313268346422,
+    "certified": 0.00017731731739441806
+  },
+  "later_regret_using_audit": {
+    "independent": 0.0038297483044442276,
+    "ray": 0.0038302403107857213,
+    "certified": 0.0038312673947846856
+  },
+  "later_regret_direct": {
+    "independent": 0.00099784290770271,
+    "ray": 0.0009624120590019091,
+    "certified": 0.0009264391660923603
+  },
+  "comparisons": {
+    "independent": {
+      "rmse_ratio": 0.9032258297167596,
+      "rmse_ratio_interval": [
+        0.8880242767778701,
+        0.922030229061362
+      ],
+      "groups_improved": 25,
+      "regret_difference_interval": [
+        -6.266614485564263e-05,
+        -1.2622562633749571e-05
+      ],
+      "later_difference_interval": [
+        -3.471569931978855e-06,
+        6.526699278272452e-06
+      ],
+      "direct_later_difference_interval": [
+        -8.925834673729177e-05,
+        -5.52933407336349e-05
+      ]
+    },
+    "ray": {
+      "rmse_ratio": 0.950250469579365,
+      "rmse_ratio_interval": [
+        0.933169594824586,
+        0.9621557708691839
+      ],
+      "groups_improved": 27,
+      "regret_difference_interval": [
+        -1.9531620434043927e-05,
+        -4.866334453954794e-06
+      ],
+      "later_difference_interval": [
+        -2.037440264047464e-06,
+        4.331915425351744e-06
+      ],
+      "direct_later_difference_interval": [
+        -4.771733881908693e-05,
+        -2.5603686908489662e-05
+      ]
+    }
+  },
+  "maximum_variance_ratio": 1.009999999999963,
+  "maximum_white_noise_difference": 1.3877787807814457e-17,
+  "maximum_relative_pilot_gap": 9.994011622578543e-06,
+  "maximum_lp_iterations": 33,
+  "mean_lp_iterations": 14.544060185166197,
+  "normalized_pilot_certificate_gap": 4.638533450118665e-06,
+  "ray_fraction_of_certified_pilot_gain": 0.6019101073311399
+}

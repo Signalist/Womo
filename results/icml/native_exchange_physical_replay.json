@@ -1,0 +1,23 @@
+[
+  {
+    "source": "B3_GCO_F010_R1.txt",
+    "windows": 30,
+    "max_mse_discrepancy": 7.623296525288703e-20,
+    "max_regret_discrepancy": 2.3445871979999033e-18,
+    "max_worst_variance_ratio": 1.0099999999999476
+  },
+  {
+    "source": "B4_GCO_F010_R1.txt",
+    "windows": 30,
+    "max_mse_discrepancy": 6.776263578034403e-21,
+    "max_regret_discrepancy": 1.8973538018496328e-19,
+    "max_worst_variance_ratio": 1.009999999999959
+  },
+  {
+    "source": "B5_GCO_F010_R1.txt",
+    "windows": 30,
+    "max_mse_discrepancy": 1.1265538198482195e-19,
+    "max_regret_discrepancy": 2.981555974335137e-19,
+    "max_worst_variance_ratio": 1.0099999999999607
+  }
+]

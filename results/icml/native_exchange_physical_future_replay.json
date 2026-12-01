@@ -1,0 +1,17 @@
+[
+  {
+    "source": "B3_GCO_F010_R1.txt",
+    "windows": 30,
+    "maximum_later_regret_difference": 2.7972416050126014e-17
+  },
+  {
+    "source": "B4_GCO_F010_R1.txt",
+    "windows": 30,
+    "maximum_later_regret_difference": 2.8189256484623115e-18
+  },
+  {
+    "source": "B5_GCO_F010_R1.txt",
+    "windows": 30,
+    "maximum_later_regret_difference": 1.691355389077387e-17
+  }
+]

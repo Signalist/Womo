@@ -560,5 +560,42 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 41,
     "text_members_inspected_for_workspace_identifiers": 337
+  },
+  "native_exchange_release": {
+    "release_members": 373,
+    "hashes_matched_before_and_after": 372,
+    "archive_sha256": "0fd14b1e714ef8333dd6219cb3f94ae953413dee5c0c08db4e25bbde9f305d1d",
+    "raw_weather_files_redownloaded": 30,
+    "twin_sensor_archive_sha256": "e8801de3a98d3db2b48fccf0be4d681879a1441f5732ac6fbee1c48a05b49167",
+    "rebuilt_product_shas": {
+      "native_exchange_oracle.json": "3917e79bd3ecb4b88b5df29306e3e4e56de2f1705fc5ec5a6b6812386b51339e",
+      "native_exchange_physical.json": "7f646cb1c2499f2a84edce2cde56c4131ae3b5f3f2630fd8ea2a10297d16e689",
+      "native_exchange_physical_future_replay.json": "c91ee65e04620a4bc5f373aa42f7091749d7c127ff06a7acc69673c0e358245d",
+      "native_exchange_physical_replay.json": "e3cc7f91e7fba65b60cd003c6a846347323ff7da389e2d073a969714a67a8b7f",
+      "native_exchange_weather.json": "889729b80175d73e3ffc53121046134fc90038855ba946fee23bb5fcbfb5fddc",
+      "native_exchange_weather_future_replay.json": "f9a00d929989a3f3183f55f464c87314838066d42270abd8a876345e2063c47c",
+      "native_exchange_weather_replay.json": "4e7e45ab7acd0d4e34bdf2e12c3456b4967c9656ba44213eacd3a350e993acf5",
+      "native_exchange_physical_units.csv": "1e4edf264beebfe5097402111da4dbe3ebd99ab94780452d3ae7c0435f6ea324",
+      "native_exchange_weather_units.csv": "0eb39c7a564d28cc7c2e3b7264523b1d20dc7807c4f2e92481c5c6f10177317d"
+    },
+    "paper_sha256": "5c5bb75e657e920971475c0cf7917a3dcc4b467f8a4f8c871e391bd1eaeb8d37",
+    "clean_paper_sha256": "801ec08ccfbaaee2d238fce1458645d578822d9c076959b326f0b8b4905496e9",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 42,
+    "text_members_inspected_for_workspace_identifiers": 354,
+    "cluster_omission_diagnostics": {
+      "weather_rmse_gain_after_omitting_one_region": [
+        0.036750047624869775,
+        0.03938826707701426
+      ],
+      "physical_rmse_gain_after_omitting_one_board": [
+        0.03249360687059222,
+        0.08276706133928446
+      ],
+      "physical_rmse_gain_after_omitting_one_condition": [
+        0.04731950026889198,
+        0.05265087540405777
+      ]
+    }
   }
 }

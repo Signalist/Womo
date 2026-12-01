@@ -443,5 +443,18 @@
     "test_windows": 12570,
     "independently_reparsed_windows": 1102,
     "clean_source_and_replay_wall_seconds": 21
+  },
+  "native_exchange_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 1,
+    "new_pilot_audit_to_later_maps": 2,
+    "independent_cone_comparisons": 36,
+    "weather_archive_files_redownloaded": 30,
+    "weather_archive_total_bytes": 12240434,
+    "twin_sensor_raw_archive_bytes": 204012393,
+    "weather_test_windows": 8953,
+    "physical_test_windows": 8895,
+    "independently_reparsed_windows": 894,
+    "clean_source_and_replay_wall_seconds": 92
   }
 }
