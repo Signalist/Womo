@@ -101,7 +101,7 @@ def replay():
     for site in TEST[:2]:
         raw,t=read(bank[site])
         dense,f=independent_forecasts(raw,t,old)
-        mask=np.isfinite(dense)&(dense>=0)
+        mask=np.isfinite(dense)
         current,_=decode(dense,f,mask,old,lock)
         results=np.array([direct(y,forecast,ok,old,np.asarray(lock["rates"])) for y,forecast,ok in zip(dense,f,mask)])
         expected=current[[f"mse_{key}" for key in FORMAT]].to_numpy()
