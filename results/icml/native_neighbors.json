@@ -1,0 +1,34 @@
+{
+  "pairs": 3,
+  "time_clusters": 13,
+  "paired_windows": 1517,
+  "scheduled_pairs": 2184,
+  "rmse": {
+    "baseline": 0.009046965180299306,
+    "clipped": 0.008900065021074665,
+    "free": 0.00854589442260404
+  },
+  "ratio": {
+    "clipped": {
+      "estimate": 0.9837624931347663,
+      "interval": [
+        0.9757549867750861,
+        0.9885370631851925
+      ],
+      "clusters_improved": 13
+    },
+    "free": {
+      "estimate": 0.9446144925166289,
+      "interval": [
+        0.9279623481206146,
+        0.9540161312164858
+      ],
+      "clusters_improved": 13
+    }
+  },
+  "mean_step": 0.3732248452420889,
+  "maximum_noise_increase": 0.010000000000000004,
+  "maximum_unclipped_variance_ratio": 1.4253913693835576,
+  "maximum_unclipped_noise_increase": 0.04643790720339803,
+  "maximum_variance_ratio": 1.0100000000000025
+}

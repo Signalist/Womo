@@ -468,5 +468,15 @@
     "publisher_archive_bytes": 8192212,
     "clean_download_and_exact_refit_wall_seconds": 4,
     "clean_raw_scoring_and_replay_wall_seconds": 25
+  },
+  "native_neighbors_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "pilot_synchronized_pair_windows": 7691,
+    "test_paired_windows": 1517,
+    "independently_reparsed_paired_windows": 12,
+    "publisher_archive_bytes": 8192212,
+    "clean_download_and_refit_wall_seconds": 4,
+    "clean_raw_and_replay_wall_seconds": 24
   }
 }

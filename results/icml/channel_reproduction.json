@@ -628,5 +628,32 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 43,
     "text_members_inspected_for_workspace_identifiers": 364
+  },
+  "native_neighbors_release": {
+    "release_members": 392,
+    "hashes_matched_before_and_after": 391,
+    "archive_sha256": "962ee8dbe0758548f97f4565615f7e218c45d6b1526a71feef996bfe97a3b4c4",
+    "publisher_uci_501_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+    "rebuilt_fit_sha256": "8e3ba7ce8e7c82588bab3ebcf35fc88148cc0bdcc2f2b36097870708adc2f011",
+    "rebuilt_result_shas": {
+      "native_neighbors.json": "1600c6afde9c3b569d7bef5102f2dc36536eabe6598edcb5096687267072768e",
+      "native_neighbors_batches.csv": "b456c429237244910631eed1faba8a020896d89543db0c92321d4ff160acb860",
+      "native_neighbors_replay.json": "36c7803222609d0bcf63b62a7ecf42f8f84a3598f858b8be8bb65c487454104e"
+    },
+    "omission_sensitivity": {
+      "rmse_gain_omitting_one_pair": [
+        0.014834061540254129,
+        0.018016024170890432
+      ],
+      "rmse_gain_omitting_one_time_block": [
+        0.015085439332229278,
+        0.02190036001499307
+      ]
+    },
+    "paper_sha256": "2c358f9dad48bdd0ada95904e2c68093208e02cf21770a4884e3f5369a28232d",
+    "clean_paper_sha256": "7281c4e395443aee185d855a1ff571f4fbd88e936de7f58a6ee73f62604052d6",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 44,
+    "text_members_inspected_for_workspace_identifiers": 373
   }
 }

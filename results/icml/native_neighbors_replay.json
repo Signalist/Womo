@@ -1,0 +1,15 @@
+{
+  "synthetic": {
+    "synthetic_pairs": 8,
+    "evaluated_mask_pairs_per_case": 81,
+    "max_mse_discrepancy": 3.055333763768431e-13,
+    "max_guard_step_discrepancy": 1.9984014443252818e-14
+  },
+  "checked_pair": [
+    "Gucheng",
+    "Wanliu"
+  ],
+  "raw_windows": 12,
+  "max_mse_discrepancy": 1.8431436932253575e-18,
+  "max_guard_step_discrepancy": 2.2426505097428162e-14
+}

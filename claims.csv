@@ -153,3 +153,5 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 污染物独立留出中固定六读数与1%方差额度下认证抽样28天联合评分RMSE比独立抽样低2.81%,VERIFIED,configs/icml/native_air.json,native-air-audit,results/icml/native_air_panels.csv,results/icml/native_air.json
 28天联合评分确定低于同掩码有偏对照,INCONCLUSIVE,configs/icml/native_air.md,native-air-primary,results/icml/native_air_panels.csv,results/icml/native_air.json
 独立掩码使多窗联合评分风险等于平均偏差平方加逐窗方差和,VERIFIED,configs/icml/native_air.md,native-air-panel-decomposition,paper/icml2027/joint_decode_appendix.tex,results/icml/native_air_replay.json
+固定真实目标下独立采样的双向借用保留逐目标无偏且白噪声代价为修正系数平方,VERIFIED,configs/icml/native_neighbors.md,native-neighbor-orthogonality,paper/icml2027/joint_decode_appendix.tex,results/icml/native_neighbors_replay.json
+两项额外风险均控制在1%时互用读数在未用监测时段降低28天联合评分RMSE1.62%,VERIFIED,configs/icml/native_neighbors.json,native-neighbor-air,results/icml/native_neighbors_batches.csv,results/icml/native_neighbors.json
