@@ -356,3 +356,9 @@ four_channel_pressure_accuracy:
   observed_cpu_seconds: 0.56
   verification: five rational two-mask tolerances, four independent fixed-mask LPs, four exact adaptive anchor equalities
   gpu: 0
+
+four_channel_nominal_noise:
+  budget: 120 serial local CPU seconds, published figure replay only
+  observed_cpu_seconds: 4.32
+  verification: 1261 feasible source boxes, 36 independent normalized LP objectives, 156 exact two-pressure witness checks
+  gpu: 0
