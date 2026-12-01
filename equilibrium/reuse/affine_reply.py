@@ -27,7 +27,7 @@ def problem():
     return item['row'],MENU[idx]
 
 
-def references(row,loc,strengths,divisions):
+def references(row,loc,strengths,divisions,tail_sizes):
     q=row['mass'][loc[0]]
     samples=[]
     for j in range(divisions+1):
@@ -37,7 +37,7 @@ def references(row,loc,strengths,divisions):
         for beta in strengths:
             alternatives=[]
             values=[]
-            for k in range(1,M+1):
+            for k in tail_sizes:
                 ref,_=solver.solve(np.array([k]),None,24,inverse_contrast=float(1/beta))
                 alternatives.append(ref['x'])
                 values.append(float(tail_costs([beta*t for t in shares(sub,ref['x'])])[k-1]))
@@ -71,8 +71,10 @@ def exact_lower(row,loc,active):
     return floor(UNIT*offset)
 
 
-def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None):
+def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None,tail_sizes=range(1,M+1)):
     start=process_time()
+    tails=np.asarray(tail_sizes,dtype=int)
+    assert len(tails)>0 and list(tails)==sorted(set(tails)) and min(tails)>=1 and max(tails)<=M
     q=row['mass'][loc[0]]
     ends=[condition(row,loc,s) for s in (0,q)]
     solver=Program(ends[0])
@@ -96,7 +98,7 @@ def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None):
             pos+=len(cols)
         assert pos==n
         return nums
-    samples=references(row,loc,strengths,divisions) if targets is None else targets
+    samples=references(row,loc,strengths,divisions,tails) if targets is None else targets
     cuts=[]
     meta=[]
     bounds=[]
@@ -118,10 +120,10 @@ def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None):
             y=(1-t)*y0+t*y1
             order=np.argsort(-y,kind='stable')
             risk=np.cumsum((beta*y/(1-beta*y))[order])/np.arange(1,M+1)
-            excess=risk-sample['values']
+            excess=risk[tails-1]-sample['values']
             worst=max(worst,float(max(excess)))
             for j in np.where(excess>target+2e-8)[0]:
-                k=int(j)+1
+                k=int(tails[j])
                 ids=order[:k]
                 anchor=np.minimum(POINT-1,np.maximum(0,np.rint(POINT*y[ids]).astype(int)))
                 u=beta*anchor/POINT
@@ -157,7 +159,7 @@ def synthesize(row,loc,strengths,divisions,max_steps,*,targets=None):
     for e,x in zip(ends,endpoints,strict=True):
         shares(e,x)
     out=dict(lower=lower,tolerance=LIMIT,cuts=certificate,endpoints=endpoints,reply_mass=q,
-             sampled_target=float(target),reference_lps=(len(samples)*M if targets is None else 0),master_lps=iterations,
+             sampled_target=float(target),reference_lps=(len(samples)*len(tails) if targets is None else 0),master_lps=iterations,
              seconds=process_time()-start)
     return out
 
