@@ -180,3 +180,8 @@ herten_all_reply_feasibility:
 bolstern_prospective:
   source: Zenodo 6361423 original conductivity field
   limits: at most 100 tiles, 70000 LP, 2000 single-thread CPU seconds
+bolstern_observed:
+  geometry: 48 tiles on one mapped outcrop, 96 window/read pairs, 3 native/digital comparisons
+  direct_and_transfer: 384 conditional LPs plus 288 joint LPs, 96 nominal solves, 34.48 CPU s and 34.27 wall s
+  all_reply: 10359 LPs and 96 repeated nominal solves, 178.22 CPU s and 178.46 wall s
+  independent_check: 96 nominal solves, 0 LPs, 20.58 CPU s on first pass
