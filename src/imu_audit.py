@@ -91,8 +91,11 @@ def normalized(weights):
     return w/w.sum() if w.sum()>0 else np.full(len(w),1/len(w))
 
 
-def audit(d,r,moment):
+def audit(d,r,moment,shared_direction=None,midpoint=False):
     u,s,vh=np.linalg.svd(d,full_matrices=False)
+    if shared_direction is not None:
+        signs=np.sign(vh[np.arange(2),np.argmax(np.abs(vh),axis=1)])
+        u=u*signs;vh=vh*signs[:,None]
     total=s.sum()
     v=vh.T
     native=[]
@@ -141,8 +144,17 @@ def audit(d,r,moment):
             for j,w in enumerate((kappa/2,1-kappa/2)):
                 mixed.extend((w*p,b) for p,b in line_atoms(s,eig[:,j]))
             options[key]=measure(mixed)
-    # The common anchor is persistence, d is ridge minus persistence.
-    offset=-np.mean(d*d)
+        if shared_direction is not None:
+            h=np.asarray(shared_direction);orth=np.array([-h[1],h[0]])
+            for key,kappa in (("shared_guarded",1.5),("shared_pilot",2.)):
+                branches=[]
+                for axis,w in ((h,kappa/2),(orth,1-kappa/2)):
+                    branches.extend((w*p,b) for p,b in line_atoms(s,axis))
+                options[key]=measure(branches)
+    if s[1]==0 and shared_direction is not None:
+        for key in ("shared_guarded","shared_pilot"): options[key]=options["three"]
+    offset=0. if midpoint else -np.mean(d*d)
+    actual=r+.5*d if midpoint else r
     truth=offset+expected/3
     results=[]
     for key,values in options.items():
@@ -153,7 +165,7 @@ def audit(d,r,moment):
         wrong=(estimates>0)!=(truth>0)
         results.append(dict(design=key,mse=probs@((estimates-truth)**2),wrong=probs@wrong,
                             regret=(probs@wrong)*abs(truth),gap=truth,second_singular=s[1],
-                            worst_three=s.prod()/9,persistence=np.mean(r*r),ridge=np.mean((r-d)**2)))
+                            worst_three=s.prod()/9,persistence=np.mean(actual*actual),ridge=np.mean((actual-d)**2)))
     return results
 
 
