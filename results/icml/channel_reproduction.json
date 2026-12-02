@@ -846,5 +846,25 @@
     "page_count": 56,
     "main_body_ends_on_page": 5,
     "text_members_inspected_for_workspace_identifiers": 453
+  },
+  "native_margin_release": {
+    "archive_sha256": "def144e458bc2b65cab495fe3099f146c918f9d4a4fdf59057b7cff5ad8c284c",
+    "release_members": 480,
+    "checksums_before_and_after_raw_replay": 479,
+    "publisher_weather_inputs_matched": 38,
+    "publisher_gas_sha256": "e8801de3a98d3db2b48fccf0be4d681879a1441f5732ac6fbee1c48a05b49167",
+    "rebuilt_outputs_sha256": {
+      "native_margin_controls.json": "cd4e440a260b298f8ba08299ef2c73d06be036c741dd9dd5c955675869afe936",
+      "native_margin_physical.json": "69265e39c6b0ae4dd6fd9ff4e14669009980e1d856874643a704b8625e9aa553",
+      "native_margin_physical_files.csv": "b9f76f65c62cc3b761851cd564038a281f05cc49ddedf97dfc0405f079f9db2c",
+      "native_margin_weather.json": "3c8daf754480de30050a5e5300a5890432c48c6bb2e460385b8ef99dc2ad2191",
+      "native_margin_weather_files.csv": "29056baedd2dd84480049ad8315aa0aa862c7b04a09f4d861f338104efa128d7"
+    },
+    "paper_sha256": "d5a83b892c0bfb99f51a1e8b0f106d47aeb272f1f6a4efdea971259a99fb7891",
+    "clean_paper_sha256": "8bc350fbc11496a16cb77d8066f5c866243c0425cad6572c296337d8fc4a37c8",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 57,
+    "main_body_ends_on_page": 5,
+    "text_members_inspected_for_workspace_identifiers": 467
   }
 }

@@ -185,3 +185,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 天气留出的一字节纠正低于三个同预算重建对照并达到预定后续决策等效区间,VERIFIED,configs/icml/native_report.json,native-report-weather,results/icml/native_report_sites.csv,results/icml/native_report.json
 气敏板双分量一字节报告在所有同预算对照中居优且达到等效,FAILED,configs/icml/native_report_physical.json,native-report-physical,results/icml/native_report_physical_runs.csv,results/icml/native_report_physical.json
 若可改动整个格式两源全部掩码均可从16字节原始整数包位级重建审计,VERIFIED,configs/icml/native_report.md,native-report-raw-grid,results/icml/native_report_grid_sources.csv,results/icml/native_report_grid.json
+任意后续模型附加成本下的校准超额代价上确界等于模型分数重建误差的极差,VERIFIED,configs/icml/native_margin.md,native-margin-controls,results/icml/native_margin_controls.json,paper/icml2027/joint_decode_appendix.tex
+固定20字节审计的一字节差分分配相对同候选平方半径对照在两源达到预定改善门槛,FAILED,25bcf39,native-margin-primary,results/icml/native_margin_weather.json,results/icml/native_margin_physical.json
+天气和已评分气敏板相对固定四加四的校准超额代价分别降低29.5%和22.4%,VERIFIED,configs/icml/native_margin.json,native-margin-fixed4,results/icml/native_margin_weather.json,results/icml/native_margin_physical.json
+气敏板落在量化范围外的4.65%记录贡献93.5%校准超额代价,VERIFIED,098e487,native-margin-box-diagnostic,results/icml/native_margin_physical.json,paper/icml2027/joint_decode_appendix.tex

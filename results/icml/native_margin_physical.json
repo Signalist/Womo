@@ -1,0 +1,78 @@
+{
+  "domain": "physical",
+  "scheduled": 320,
+  "eligible": 320,
+  "clusters": 40,
+  "windows": 8895,
+  "packet_bytes": 21,
+  "serialized_possible_frames": 240165,
+  "pooled": {
+    "raw_query_regret": 0.0005862459985316023,
+    "mean_singular_ratio": 0.02920780988432199,
+    "same_adaptive_shape": 0.9752893066458231,
+    "margin_max_offset": 0.0021841884566194164,
+    "margin_bound": 0.0003658447654110204,
+    "margin_coverage": 0.9534906212456422,
+    "margin_outside_error": 0.0020419635511279214,
+    "margin_exact": 0.34134363652218663,
+    "margin_regret": 0.0005919683405705823,
+    "margin_default": 0.0005965384881617048,
+    "margin_mse": 0.0005078112819980725,
+    "margin_dropped": 0.5290524261284533,
+    "squared_max_offset": 0.0021836616187180307,
+    "squared_bound": 0.0003661078718780326,
+    "squared_coverage": 0.9534833727782482,
+    "squared_outside_error": 0.002042053174653999,
+    "squared_exact": 0.3346208842404913,
+    "squared_regret": 0.0005918345635681266,
+    "squared_default": 0.0005963910973609029,
+    "squared_mse": 0.0005078120864325691,
+    "squared_dropped": 0.5392245865232406,
+    "fixed4_max_offset": 0.002814181363482414,
+    "fixed4_bound": 0.0016505379480563295,
+    "fixed4_coverage": 0.9675845158649283,
+    "fixed4_outside_error": 0.00202789005593454,
+    "fixed4_exact": 0.5663679620331412,
+    "fixed4_regret": 0.0006058347649841218,
+    "fixed4_default": 0.0006096926283296932,
+    "fixed4_mse": 0.0005083923669621852,
+    "fixed4_dropped": 0.0,
+    "single8_max_offset": 0.002185534937887566,
+    "single8_bound": 0.0005198278121963641,
+    "single8_coverage": 0.9534778636602436,
+    "single8_outside_error": 0.0020586664235067364,
+    "single8_exact": 0.0,
+    "single8_regret": 0.0005900388062785075,
+    "single8_default": 0.0005946240351443518,
+    "single8_mse": 0.0005081025510292298,
+    "single8_dropped": 1.0
+  },
+  "margin_to_equal_byte_worst_fee": {
+    "squared": {
+      "ratio": 1.0002412635258455,
+      "interval": [
+        1.0001641120960376,
+        1.000336860436122
+      ],
+      "groups_improved": 3
+    },
+    "fixed4": {
+      "ratio": 0.7761363517511848,
+      "interval": [
+        0.7381732706484704,
+        0.8071076415438264
+      ],
+      "groups_improved": 40
+    },
+    "single8": {
+      "ratio": 0.9993839122656847,
+      "interval": [
+        0.9968016345480074,
+        1.0018543192378286
+      ],
+      "groups_improved": 13
+    }
+  },
+  "primary_criterion_met": false,
+  "exclusions": {}
+}

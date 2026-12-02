@@ -1,0 +1,39 @@
+{
+  "worst_fee_supremum_examples": 128,
+  "corner_bound_checks": 364,
+  "sharp_spread_over_euclidean_endpoints": [
+    1.2247448713915892,
+    1.414213562373095
+  ],
+  "quantizer_shapes": [
+    [
+      0,
+      8
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      8,
+      0
+    ]
+  ],
+  "packet_bytes": 21
+}
