@@ -1,0 +1,14 @@
+{
+  "valid_code_pairs": 225,
+  "rejected_reserved_bytes": 31,
+  "exact_margin_cell_corner_checks": 256,
+  "equal_nominal_winner_different_later_query": true,
+  "score_field_offset": 4,
+  "packet_sizes": [
+    16,
+    20,
+    21,
+    28,
+    52
+  ]
+}

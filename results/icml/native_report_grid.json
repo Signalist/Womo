@@ -1,0 +1,20 @@
+{
+  "uint16_packet_bytes": 16,
+  "float64_escape_packet_bytes": 52,
+  "weather": {
+    "windows": 15683,
+    "possible_frames": 423441,
+    "exact_uint16_frames": 423441,
+    "regenerated_audit_frames": 423441,
+    "compact_probability": 1.0,
+    "mean_bytes_with_escape": 16.0
+  },
+  "physical": {
+    "windows": 8895,
+    "possible_frames": 240165,
+    "exact_uint16_frames": 240165,
+    "regenerated_audit_frames": 240165,
+    "compact_probability": 1.0,
+    "mean_bytes_with_escape": 16.0
+  }
+}

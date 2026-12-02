@@ -328,9 +328,26 @@ def controls():
     cost=np.array([0.,-1.5,0.])
     np.testing.assert_array_equal(vectors.argmin(axis=1),[0,0])
     np.testing.assert_array_equal((vectors+cost).argmin(axis=1),[1,0])
+    from itertools import product
+
+    rng=np.random.default_rng(90824)
+    relative=rng.normal(size=(64,1,4,2))
+    adjusted=relative @ BASIS.T
+    width=rng.uniform(.01,1.,size=(64,1,2))
+    winners=adjusted.argmin(axis=3)
+    certified=certificate(adjusted,winners,width,np.zeros((64,1,2),dtype=np.int8))
+    corner_winners=[]
+    for sign in product((-1,1),repeat=2):
+        err=width*np.array(sign)/2
+        corner_winners.append((adjusted+(err @ BASIS.T)[:,:,None]).argmin(axis=3))
+    exhaustive=np.all(np.asarray(corner_winners)==winners,axis=0)
+    np.testing.assert_array_equal(certified,exhaustive)
+    endpoint=certificate(adjusted,winners,width,np.full((64,1,2),7,dtype=np.int8))
+    assert not endpoint.any()
     payload={"valid_code_pairs":len(codes),"rejected_reserved_bytes":bad_rejected,
+             "exact_margin_cell_corner_checks":int(winners.size),
              "equal_nominal_winner_different_later_query":True,"score_field_offset":4,
-             "packet_sizes":[20,21,28,52]}
+             "packet_sizes":[16,20,21,28,52]}
     text=json.dumps(payload,indent=2,allow_nan=False)+"\n"
     (OUT/"native_report_controls.json").write_text(text)
     print(text,end="")

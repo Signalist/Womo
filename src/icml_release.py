@@ -30,12 +30,12 @@ def main():
         "native_neighbors", "native_neighbors_air", "native_neighbors_replay",
         "native_availability", "native_availability_replay", "native_availability_robust",
         "native_count_code", "native_count_code_check", "native_count_variance",
-        "native_wire", "native_wire_check", "native_product", "native_sciospec", "native_sciospec_source", "native_sciospec_check", "native_budget", "native_triplet", "native_triplet_electrode", "native_consensus", "native_delayed",
+        "native_wire", "native_wire_check", "native_product", "native_sciospec", "native_sciospec_source", "native_sciospec_check", "native_budget", "native_triplet", "native_triplet_electrode", "native_consensus", "native_delayed", "native_report", "native_report_physical", "native_report_grid",
         "native_colored_source", "native_colored_replay", "native_colored_check", "native_colored_balance",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("native_sciospec.md", "native_sciospec.json", "native_sciospec_steady.json", "native_triplet.md", "native_triplet.json", "native_triplet_electrode.json", "native_consensus.md", "native_consensus.json", "native_delayed.md", "native_delayed.json", "native_budget.md", "native_product.md", "native_wire.md", "native_count_code.md", "native_availability.md", "native_availability.json", "native_availability_fit.json",
+    for name in ("native_sciospec.md", "native_sciospec.json", "native_sciospec_steady.json", "native_triplet.md", "native_triplet.json", "native_triplet_electrode.json", "native_consensus.md", "native_consensus.json", "native_delayed.md", "native_delayed.json", "native_report.md", "native_report.json", "native_report_physical.json", "native_budget.md", "native_product.md", "native_wire.md", "native_count_code.md", "native_availability.md", "native_availability.json", "native_availability_fit.json",
                  "native_neighbors.md", "native_neighbors.json", "native_neighbors_fit.json",
                  "native_air.md", "native_air.json", "native_air_fit.json",
                  "native_exchange.md", "native_exchange.json", "native_exchange_physical.json",
@@ -109,7 +109,9 @@ def main():
                  "native_triplet_checks.json", "native_triplet_electrode.json", "native_triplet_electrode_files.csv",
                  "native_consensus_controls.json", "native_consensus_weather.json", "native_consensus_weather_files.csv",
                  "native_consensus_electrode.json", "native_consensus_electrode_files.csv", "native_delayed.json",
-                 "native_delayed_controls.json", "native_delayed_sites.csv", "native_delayed_replay.json"):
+                 "native_delayed_controls.json", "native_delayed_sites.csv", "native_delayed_replay.json",
+                 "native_report.json", "native_report_physical.json", "native_report_controls.json",
+                 "native_report_grid.json", "native_report_grid_sources.csv", "native_report_sites.csv", "native_report_physical_runs.csv"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",

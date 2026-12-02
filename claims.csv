@@ -181,3 +181,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 固定掩码的早期审计分差可恢复任意输入的直接后续线性预测当且仅当后者系数在前者列空间,VERIFIED,configs/icml/native_delayed.md,native-delayed-span,results/icml/native_delayed_controls.json,paper/icml2027/joint_decode_appendix.tex
 维持早期评分协方差时未来导向比独立六读数降低后续选错代价1.96%,VERIFIED,configs/icml/native_delayed.json,native-delayed-weather,results/icml/native_delayed_sites.csv,results/icml/native_delayed.json
 未来导向抽样相对当前准则达到预定1%后续选错代价改善门槛,FAILED,configs/icml/native_delayed.md,native-delayed-primary,results/icml/native_delayed_sites.csv,results/icml/native_delayed.json
+原审计后的最小额外线性维度等于直接后续预测在审计正交补上的秩,VERIFIED,configs/icml/native_report.md,native-report-rank,results/icml/native_report_controls.json,paper/icml2027/joint_decode_appendix.tex
+天气留出的一字节纠正低于三个同预算重建对照并达到预定后续决策等效区间,VERIFIED,configs/icml/native_report.json,native-report-weather,results/icml/native_report_sites.csv,results/icml/native_report.json
+气敏板双分量一字节报告在所有同预算对照中居优且达到等效,FAILED,configs/icml/native_report_physical.json,native-report-physical,results/icml/native_report_physical_runs.csv,results/icml/native_report_physical.json
+若可改动整个格式两源全部掩码均可从16字节原始整数包位级重建审计,VERIFIED,configs/icml/native_report.md,native-report-raw-grid,results/icml/native_report_grid_sources.csv,results/icml/native_report_grid.json
