@@ -1,5 +1,7 @@
 # 证据账本
 
+**REPRODUCED · 同一完整剖面下守恒选址。** 34 个数值剖面的 1,632 个冻结留出工况和布局组合的局部与全局判定逐项一致。流量覆盖候选在六个剖面改变选择，新增 2,071 项独立定水头核验的通过判定。在相同一次完整校准和在线解码下，六个数值面板的首轮总费分别有三处持平、三处下降，后续 SPE10 的六个校准索引存在反向。匹配固定总流量和同步流量、干预压力的独立装置实验仍待落实。[分族结果](equilibrium/reuse/conservation-pilot-families.csv) · [逐项压力](equilibrium/reuse/conservation-placement-differences.csv)
+
 **REPRODUCED · 固定档案联合覆盖。** 17 个剖面上预锁定的 544 套随机顺序在八个检查点均覆盖完整档案。接受准确的采集覆盖模型比全部未来任务可迁移更窄。独立新工况的样本结论由定理支撑。 [试验](equilibrium/reuse/commission-sample.csv) · [多模块核验](equilibrium/reuse/commission-module-bound.csv)
 
 **REPRODUCED · 有限含噪测量的调试代价。** 付费方案首组比固定空间顺序少 192 读数，留出工况均提前判定 1,900 次。在三个独立锁定的数据家族比较任务中，强对照下均未过门槛。Herten 原始两处未取证，沿同一读数回放修正选址后均取得证书。16,928 条留出压力由固定流量、固定水头和秩二更新核对。装置采集和跨任务分布规律均为 **NOT_RUN**。[逐项证据](equilibrium/reuse/REPORT.md#付费含噪校准与停止判据)

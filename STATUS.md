@@ -1,5 +1,9 @@
 # ICML 理论候选 · 逆向设计加速局部 NO_GO
 
+## 2026-12-02 · 同一完整剖面的守恒选址检验
+
+最大流量覆盖候选在 34 个剖面中的六个改变了部署布局。冻结留出新增 2,071 项守恒判定。两侧使用同一个校准剖面与同一在线解码时，原 SPE10 和后续 Herten 首轮总费下降 6.37% 和 11.00%，后续 SPE10 下降 1.16%，三个面板持平。独立装置的重复测量仍待验证。[分族表](equilibrium/reuse/conservation-pilot-families.csv) · [论文](equilibrium/submission/manuscript.pdf)
+
 ## 2026-12-02 · 全局流量守恒需要更高阶数据
 
 固定一组单口表后，全局剩余流量使全部 $B-1$ 阶边缘相同的两个物理总体有不同的精确压力认证计数。八表差 $175/64$ 项。利用实际面板检验两种解码的分歧，再按同一装置和独立压力重复的条件落实外部留出。[研究计划](equilibrium/review/plan.md) · [论文](equilibrium/submission/manuscript.pdf)

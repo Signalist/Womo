@@ -494,3 +494,8 @@ conservation_information_order:
   compute: one CPU process, one BLAS thread, no GPU
   cap: 60 CPU seconds for six fixed layouts
   verification: exact class counts, 80 dual-assembly pressure evaluations at budget eight
+conservation_placement_replay:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 150 CPU seconds per matched replay, lock or grade
+  scope: 34 numerical sections or crops, with 24 calibration and 32 held-out outlet settings each
+  verification: original frozen grades, independent fixed-head labels, and common worst reports in the placement control

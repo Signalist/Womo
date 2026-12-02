@@ -159,6 +159,35 @@ Use counts over the same $n$ states in every term. Maximization is another call 
 \paragraph{Externally locked operating task.}
 We extracted one central $16\times24$ square-cell window from every published 2D conductivity section of the Herten and Descalvado analogs \citep{aquiferdata}. These inputs have been used elsewhere in this project; the procedure, installations and catalogue of changed outlet settings were fixed before grading this transfer. There are 8,096 independently assembled changed pressures, with 7,990 passes and 106 failures. All 10,560 rule--section--setting results have an admissible common report attaining their guaranteed count. Dense, direct-only and ablated commissioning choose identical layouts within every section. Including commissioning and ten 32-setting cycles, each costs 68,550 at Herten and 56,010 at Descalvado. With no commissioning or reports the costs are 66,240 and 55,200. Segmented commissioning costs 67,024 and 54,330. The aquifer study has two sites, with prescribed numerical interventions and pressures. The full numerical operator serves 352 settings in about 0.54 seconds excluding map decoding, geometry construction and independent checking.
 
+\subsection{When conservation changes the numerical installation}\label{app:conservation-holdout}
+Use the original and paid-transfer panels, each with six SPE10, six Herten and five Descalvado sections or crops, 24 calibration settings and 32 held-out outlet settings. For each state keep the cap, nominal flow and admissible report interval unchanged. Compare the local energy trials to the same trials with the projection onto all flows consistent with unit total flow and the available reports. All 1,632 held-out setting--layout cases replayed from the earlier dense and targeted installations give identical verdict vectors. The 37,536 target decisions include repeated layouts from distinct commissioning rules. Every certified label agrees with the independent fixed-head pressure.
+
+For a sufficient all-layout check, let $S_{\max}$ be the maximum true flow covered by at most eight meters. A depth-by-budget recurrence chooses the largest sum across disjoint single and pair blocks. If $tS_{\max}<1$, where $t=401/399$, the complete product of measured intervals in the worst-report union is feasible. The local extrema for a fully observed target are therefore unchanged. An unread target has at least one unaffected unread branch to absorb the residual, so it attains its local lower energy in the closure. If also $1-S_{\max}/t>\sqrt{h}$ for the pass-energy threshold $h$, an unread target can concentrate enough residual in one affected branch to prevent certification of a pass. Both decoders then agree at this state for every legal layout. This qualifies all calibration states of 25 of 34 sections, where the dense local layout is also a global optimum under conservation. On the other nine sections, allowing every undecided target at an unqualified state to become certified gives a conservative upper utility bound. A failure of the sufficient test by itself implies no disagreement.
+
+On those nine sections we compared the original dense layout with the maximum-flow-coverage layout at each budget and calibration setting where the sufficient condition can fail. Candidates maximize covered mass by the same recurrence and are evaluated by the conservation projection on all calibration settings. No test outcomes enter their selection. Six sections strictly improve on the dense layout under the common global criterion. All six proposals would cost more than the dense optimum with local scoring alone. On the published holdout all six changes reduce online cost and the other three sections stay tied. The selected layouts certify 2,071 additional passes relative to their own local decoding, with no extra report required by the decoder and no added rejection classifications. Their residual upper bounds in these cases are between 0.77\% and 5.79\% of total flow. There is a common admissible worst report attaining the full-projection guarantee for all 576 setting--layout evaluations. These are numerically controlled holdouts. Restricting the layout search to maximum-mass proposals establishes a strict reversal in six cases and does not identify the globally optimal layouts.
+
+\paragraph{One calibration profile.}
+For each section and each of its 24 calibration settings, we compare two placements using the same single exact nominal profile and charging 25 reports. The local rule selects its optimal layout. The conservation-aware rule also considers mass-coverage proposals at budgets where the sufficiency condition can fail, using the full projection to select among them. Both buy the chosen reports online and use the same projection for the pressure labels. All evaluated pilot layouts had common-report witnesses attaining their guarantees on each holdout setting. Table~\ref{tab:conservation-pilot} reports the mean under a uniform single-profile choice. The paid Herten result is identical across all 24 profile indices. In the paid SPE10 panel, the paired saving ranges from $-264$ to $225.5$ cost units and the first scheduled profile raises cost by $209.5$. The exact calibration input is shared by both rules. The panels reuse an SPE10 archive and two aquifer sites, and the pilot options reuse the same test pressures.
+
+\begin{table}[t]
+\centering\small
+\caption{Mean first-cycle cost including one exact calibration profile per section, under a uniform choice of its index among 24 settings. The last column is the relative savings from conservation-aware placement. Both choices use conservation online.}
+\label{tab:conservation-pilot}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrr}
+\toprule
+Panel & Family & Local & Conservation & Savings \\
+\midrule
+Original & SPE10 & 5600.94 & 5244.25 & 6.37\% \\
+Original & Herten & 7009.35 & 7009.35 & 0 \\
+Original & Descalvado & 5805.44 & 5805.44 & 0 \\
+Paid transfer & SPE10 & 5178.79 & 5118.83 & 1.16\% \\
+Paid transfer & Herten & 5670.00 & 5046.00 & 11.00\% \\
+Paid transfer & Descalvado & 5235.69 & 5235.69 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \subsection{Paid calibration with bounded reading error}\label{app:paid-split}
 Buy twelve disjoint adjacent pair sums and one nominal pressure per setting. Given a sum interval $[s^-,s^+]$ and an interval $[a^-,a^+]$ for the left member, the right member lies in $[\max(0,s^- - a^+),s^+-a^-]$. Before purchasing the left read, use $[0,s^+]$ for it. For a new pair crossing a commissioning pair boundary, add the two individual intervals. An original paired sum keeps its own interval. Substitute the endpoints into the pass and reject tests to get lower and upper binary indicators for every local choice. The intervals may include combinations inconsistent with the total flow. Enclosing the compatible set preserves the upper regret guarantee.
 

@@ -1,0 +1,7 @@
+cohort,family,sections,dense_local,dense_conservation,pilot_setup,dense_setup,first_pilot_local,first_pilot_conservation,uniform_pilot_local,uniform_pilot_conservation,pilot_cost_saving_min,pilot_cost_saving_max,pilot_cost_win,pilot_cost_loss
+original,SPE10,6,5140.5,4763.5,150,3600,5706.0,5329.0,87215/16,20377/4,214.5,377.0,24,0
+original,Herten,6,6495.0,6495.0,150,3600,7599.0,7599.0,329249/48,329249/48,0.0,0.0,0,0
+original,Descalvado,5,5301.0,5301.0,125,3000,6137.0,6137.0,90887/16,90887/16,0.0,0.0,0,0
+paid,SPE10,6,4755.5,4553.0,150,3600,5307.0,5516.5,120691/24,29813/6,-264.0,225.5,18,6
+paid,Herten,6,5520.0,4896.0,150,3600,5520.0,4896.0,5520,4896,624.0,624.0,24,0
+paid,Descalvado,5,5042.0,5042.0,125,3000,5079.5,5079.5,81771/16,81771/16,0.0,0.0,0,0
