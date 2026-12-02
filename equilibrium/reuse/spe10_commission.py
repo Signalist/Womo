@@ -48,9 +48,13 @@ def network(raw, plate, banks):
     k, y, x = plate
     kx, ky = raw[:2, k, y : y + 16, x : x + M]
     assert np.all(np.isfinite([kx, ky])) and min(kx.min(), ky.min()) > 0
-    cells = np.arange(16 * M).reshape(16, M)
     gx = 1 / (1 / kx[:, :-1] + 1 / kx[:, 1:])
     gy = 4 / (1 / ky[:-1] + 1 / ky[1:])
+    return assemble_plate(gx, gy, banks)
+
+
+def assemble_plate(gx, gy, banks):
+    cells = np.arange(16 * M).reshape(16, M)
     interior = np.r_[gx.ravel(), gy.ravel()]
     r = np.median(1 / interior)
     outlets = cells[-1, [3 * g + j for g in banks for j in range(3)]]
