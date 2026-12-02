@@ -9,7 +9,7 @@ import numpy as np
 from scipy.optimize import brentq, linprog, minimize
 from scipy.sparse import csr_matrix
 
-from joint_decode import fit_fixed_decoder
+from joint_decode import MASKS, fit_fixed_decoder
 from native_exchange import optimize
 from native_menu import error_matrix
 from native_product import energies, mean_geometry, product
@@ -80,7 +80,59 @@ def two_trace(d, moment, pieces):
     return q, decoder, max(0., norm*(value-1)), gap
 
 
-def catalog(data, scale, moment):
+def trace_budget(d, r, moment, probabilities, target, original, unpenalized, noise, cap):
+    """Least white-noise cost at a fixed product law, without a residual guard."""
+    margin = 1e-11 * np.maximum(1., original)
+    feasible = unpenalized <= target - margin
+    matched = original <= target + margin
+    active = feasible & ~matched
+    buffers = {key: np.full(len(d), np.nan) for key in ("relative_noise_price", "primal_dual_gap",
+                                                         "cap_ratio", "test")}
+    buffers["relative_noise_price"][matched] = 0.
+    if not np.any(active):
+        return feasible | matched, active, buffers
+
+    p, coefficients = probabilities[active], d[active]
+    eig, basis = np.linalg.eigh(np.stack([moment[np.ix_(ids, ids)] for ids in MASKS]))
+    gamma = np.trace(moment)/len(moment)
+    low, high = np.zeros(len(p)), np.ones(len(p))
+
+    def state(x):
+        blocks = np.zeros((len(x), len(MASKS), 6, 6))
+        information = np.zeros((len(x), 18, 18))
+        for j, ids in enumerate(MASKS):
+            eigenvalue = (1-x[:, None])*eig[j] + x[:, None]*gamma
+            blocks[:, j] = (basis[j]/eigenvalue[:, None, :]) @ basis[j].T
+            information[:, ids[:, None], ids] += p[:, j, None, None]*blocks[:, j]
+        potential = np.linalg.solve(information, coefficients)
+        w = blocks @ potential[:, MASKS]
+        errors = error_matrix(w, coefficients, p)
+        covariance = errors @ errors.transpose(0, 2, 1)
+        risk = np.einsum("ij,nji->n", moment, covariance)
+        white = np.einsum("ns,nsio,nsio->n", p, w, w)
+        return risk, white, errors
+
+    for _ in range(36):
+        midpoint = (low+high)/2
+        risk, _, _ = state(midpoint)
+        okay = risk <= target[active]
+        low = np.where(okay, midpoint, low)
+        high = np.where(okay, high, midpoint)
+    risk, white, errors = state(low)
+    lam = gamma * low/(1-low)
+    dual = white + (risk-target[active])/lam
+    buffer_ratio = (white-dual)/noise[active]
+    np.testing.assert_array_less(np.abs(risk-target[active]), 1e-8)
+    np.testing.assert_array_less(buffer_ratio, 2e-7)
+    np.testing.assert_array_less(-1e-9, white/noise[active] - 1)
+    buffers["relative_noise_price"][active] = white/noise[active] - 1
+    buffers["primal_dual_gap"][active] = buffer_ratio
+    buffers["cap_ratio"][active] = np.linalg.norm(errors, ord=2, axis=(1, 2))**2/cap[active]
+    buffers["test"][active] = np.linalg.norm(errors.transpose(0, 2, 1) @ r[active, :, None], axis=(1, 2))**2
+    return feasible | matched, active, buffers
+
+
+def catalog(data, scale, moment, diagnose=False):
     forecasted, anchor = forecast(data, scale, "steady")
     d = -2*(forecasted @ BASIS)/18
     r = data[:, 4:].reshape(-1, 18)/scale - anchor
@@ -133,10 +185,14 @@ def catalog(data, scale, moment):
             cap2[j, g] = np.linalg.eigvalsh(covariance)[-1]
             noise2[j, g] = np.einsum("s,siu,siu->", q, decoder, decoder)
     np.testing.assert_allclose(model[:, :, 0].sum(axis=1), pilot, rtol=1e-9, atol=2e-12)
-    return {"model": model.reshape(-1, 3), "test": test.reshape(-1, 3), "coupled": coupled_mse,
-            "coupled_model": pilot - reduction, "cap": cap, "noise": noise, "two_cap": cap2,
-            "two_noise": noise2, "joint": joint_mse, "joint_pilot": joint_pilot,
-            "joint_cap": joint_cap, "joint_noise": joint_noise, "gap": max(gaps)}
+    result = {"model": model.reshape(-1, 3), "test": test.reshape(-1, 3), "coupled": coupled_mse,
+              "coupled_model": pilot - reduction, "cap": cap, "noise": noise, "two_cap": cap2,
+              "two_noise": noise2, "joint": joint_mse, "joint_pilot": joint_pilot,
+              "joint_cap": joint_cap, "joint_noise": joint_noise, "gap": max(gaps)}
+    if diagnose:
+        result["trace_budget"] = trace_budget(
+            d, r, moment, p, pilot-reduction, pilot, joint_pilot, noise, cap)
+    return result
 
 
 def events(cat):
@@ -259,6 +315,37 @@ def file_row(cat, meta, cost):
     return row
 
 
+def noise_rows(catalogs, rows):
+    records = []
+    for cat, row in zip(catalogs, rows):
+        feasible, active, trace = cat["trace_budget"]
+        for i, flag in enumerate(feasible):
+            records.append({
+                "source": row["source"], "window": i, "pilot_target_attainable": flag.item(),
+                "strict_noise_charge": active[i].item(), "coupled_test_mse": float(cat["coupled"][i]),
+                **{key: float(x[i]) for key, x in trace.items()},
+            })
+    return records
+
+
+def noise_summary(records):
+    active = [row for row in records if row["strict_noise_charge"]]
+    ratios = np.asarray([row["relative_noise_price"] for row in active])
+    residual = np.asarray([row["cap_ratio"] for row in active])
+    return {
+        "total_windows": len(records),
+        "pilot_target_unattainable": sum(not row["pilot_target_attainable"] for row in records),
+        "pilot_target_already_attained_at_minimum_noise": sum(
+            row["pilot_target_attainable"] and not row["strict_noise_charge"] for row in records),
+        "strict_noise_charge_windows": len(active),
+        "relative_noise_price_quantiles_0_50_95": np.quantile(ratios, [0., .5, .95]).tolist(),
+        "worst_risk_cap_violations_at_minimum_noise": int((residual > 1.01+1e-9).sum()),
+        "maximum_primal_dual_gap_relative_to_base_noise": max(row["primal_dual_gap"] for row in active),
+        "test_mse_ratio_to_coupling_in_strict_subset": (
+            sum(row["test"] for row in active)/sum(row["coupled_test_mse"] for row in active)),
+    }
+
+
 def main():
     release = json.loads((OUT/"native_sciospec_controls.json").read_text())["steady"]
     pilot_inputs = [read_member(member) for member in json.loads(LOCK.read_text())["members"]
@@ -271,7 +358,7 @@ def main():
     price, mix, pilot_count, pilot_check = pilot_price(pilot)
 
     inputs = [read_member(member) for member in json.loads(STEADY_LOCK.read_text())["members"]]
-    test = [catalog(data, scale, moment) for data, _ in inputs]
+    test = [catalog(data, scale, moment, diagnose=True) for data, _ in inputs]
     locked = [locked_policy(cat, price, mix) for cat in test]
     rows = [file_row(cat, metadata, value) for cat, (_, metadata), value in zip(test, inputs, locked)]
     with (OUT/"native_sciospec_controls.csv").open() as source:
@@ -332,6 +419,12 @@ def main():
         writer = csv.DictWriter(stream, rows[0].keys(), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+    noise_records = noise_rows(test, rows)
+    result["fixed_product_noise_price"] = noise_summary(noise_records)
+    with (OUT/"native_budget_noise.csv").open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, noise_records[0].keys(), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(noise_records)
     text = json.dumps(result, indent=2, allow_nan=False)
     (OUT/"native_budget.json").write_text(text+"\n")
     print(text, flush=True)
