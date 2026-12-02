@@ -1241,3 +1241,28 @@ On the uniform input the true peak is $w/n$. If $\tau-w/n>z_1\sqrt{v_1}$, a unio
  2M\Phi\!\left(z_1-\frac{\tau-w/n}{\sqrt{v_1}}\right).
 \]
 For total counts $B_1$ and $B_2$, the expected count is bounded by $B_1$ plus this probability bound times $B_2-B_1$. We choose $B_1$ from a prespecified continuation-probability grid using the analytic cost bound and calculate each actual rounded variance. At the middle noise level, $\alpha=0.05$, $B_1=5{,}484$ and $B_2=169{,}132$. The uniform continuation probability is at most 0.004794 and the expected count is at most 6,268.38. A single-batch spectral test using the same exact normal tails and the same total error target takes 149,036 reads. Both guarantees cover all promised inputs, and the expected-count saving is certified at the uniform reference. These are Gaussian-model bounds on reads.
+
+\subsection{Pressure decisions in a pipe at a common flow setting}\label{app:yang-fixed-flow}
+
+Table 4 of \citet{yang2019blockage} reports pressure drops with a water-flow setpoint of 2.7 US gal/min in an 80-inch, 3/4-inch pipe. We transcribe the rows for an 8-inch insert in two series. The first holds the bore at 0.50 inches and varies its position. The second uses bores of 0.50, 0.34 and 0.24 inches at 15 and 50 inches. The empty-pipe reference $B=2{,}600$ Pa and the standard insert setting come from Table 4.5 of \citet{yang2018thesis}. For identical nominal conditions, we take the hull of the reported values. Overlapping reports in the two publications give one set of observations.
+
+Let $x,y$ be the drops at the two positions. Fit a single offset $y=x+b$, a ratio $y=kx$, or an excess-drop ratio $y=B+k(x-B)$ with $k\ge 0$. Give each reported pressure a sensitivity interval of half-width $e$. On a pair of pressure intervals $[x_-,x_+]$ and $[y_-,y_+]$, the affine equation $y=kx+b$ is compatible exactly when $y_--kx_+\le b\le y_+-kx_-$. Intersect these constraints across bores. For the excess-drop ratio, $b=(1-k)B$ and $B$ lies in its own common interval. Splitting slopes at one reduces the compatibility test to two linear problems. Exact rational arithmetic gives minimum integer half-widths of 1,498 Pa for the offset, 119 Pa for the raw ratio, and 39 Pa for the excess-drop ratio.
+
+In the retrospective leave-one-bore replay, calibrate using $x,y$ at one bore. Given the source drop $h$ at another bore, predict the target drop from the corresponding fitted relation. The target measurement remains withheld. For the excess-drop ratio, the prediction is $B+(y-B)(h-B)/(x-B)$. Each coordinate varies monotonically with the others fixed because the drops exceed $B$. The corner extrema give the exact interval. A pressure interval passes when its upper endpoint is at or below the cap and rejects when its lower endpoint is above the cap. A cap is unresolved if either the prediction or measured interval leaves the label undecided.
+
+We sum the lengths of verdict regions over 12 ordered transfers and caps in $[0,60]$ kPa. All transfers use the same few records, and lengths do not weight caps by a deployment distribution. The following comparison uses $e=100$ Pa and lengths in kPa.
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & False pass & False reject & Correct & Pending \\
+\midrule
+Direct & 15.700 & 15.700 & 681.320 & 7.280 \\
+Offset & 21.170 & 21.560 & 662.210 & 15.060 \\
+Raw ratio & 0.397 & 0.370 & 679.567 & 39.666 \\
+Excess ratio & 0 & 0 & 662.480 & 57.520 \\
+\bottomrule
+\end{tabular}
+\end{center}
+At $e=0$, the excess-drop ratio has a combined false-decision length of 0.893 kPa. The interval widths are sensitivity parameters. The archive does not provide individual flow and pressure traces, local dissipation, or costs of acquiring readings. The result checks cross-position pressure transfer in this rig.

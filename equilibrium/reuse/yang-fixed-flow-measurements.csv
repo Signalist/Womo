@@ -1,0 +1,15 @@
+series,diameter_in,length_in,location_in,flow_setting_us_gpm,pressure_drop_pa
+thesis_empty,,0,,2.7,2600
+thesis_standard,0.50,8,22,2.7,5250
+position,0.50,8,15,2.7,5300
+position,0.50,8,22,2.7,5240
+position,0.50,8,35,2.7,4970
+position,0.50,8,37,2.7,4720
+position,0.50,8,50,2.7,5710
+position,0.50,8,58,2.7,4860
+diameter,0.50,8,15,2.7,5340
+diameter,0.34,8,15,2.7,17490
+diameter,0.24,8,15,2.7,51200
+diameter,0.50,8,50,2.7,4890
+diameter,0.34,8,50,2.7,19340
+diameter,0.24,8,50,2.7,57600

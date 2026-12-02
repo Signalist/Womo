@@ -1,0 +1,7 @@
+condition,minimum_integer_radius_pa,raw_interval_gap_pa
+position_invariant_0.50,290,580
+position_invariant_0.34,925,1850
+position_invariant_0.24,3200,6400
+common_additive,1498,
+common_raw_ratio,119,
+common_baseline_ratio,39,
