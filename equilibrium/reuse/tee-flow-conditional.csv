@@ -1,0 +1,5 @@
+filter,shared_flow_pairs,separating_figure,widest_figure_gap,straight_a,branch_a,straight_b,branch_b
+same-straight-opening,7,4,0.015022526537423947,30,30,30,45
+same-branch-opening,3,3,0.006556984393270571,45,60,60,60
+same-opening-ratio,0,0,0,,,,
+coefficients-below-2.2,27,23,0.040099874553722714,45,75,75,45
