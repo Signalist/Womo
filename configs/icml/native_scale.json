@@ -12,16 +12,26 @@
   "window_frames": 24,
   "prefix_frames": 18,
   "floor_frames": 4,
-  "histories": [4, 18],
+  "histories": [
+    4,
+    18
+  ],
   "ridge": 0.001,
   "covariance_diagonal_fraction": 0.01,
   "priority_ridge": 0.01,
   "degrees_of_freedom": 4,
-  "regret_fraction": 0.10,
-  "alpha": 0.10,
+  "regret_fraction": 0.1,
+  "alpha": 0.1,
   "bootstrap_repetitions": 50000,
   "bootstrap_seed": 176831,
   "minimum_fixed_saving": 0.05,
   "minimum_all_in_saving": 0.15,
-  "minimum_matched_regret_reduction": 0.15
+  "minimum_matched_regret_reduction": 0.15,
+  "archive_sha256": "b2bfdf3d00108f6be07c6d592a2e0e075b21c8f70d9cfac66d4d337264844ff2",
+  "file_pattern": "SynchronizedDataSubject(\\d+)_etiquetado\\.csv",
+  "acceleration_columns": [
+    "a_x_chest",
+    "a_y_chest",
+    "a_z_chest"
+  ]
 }

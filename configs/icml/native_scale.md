@@ -50,3 +50,9 @@ delivery population fixed and does not change primary accounting.
 The experiment is a sensor verification replay. Report the estimated
 risk, paired effects, complete window counts, eligibility, and requester
 costs even if the gate fails.
+
+The published article describes g and the archive README describes m/s².
+Use the three chest columns exactly as stored, without a unit conversion.
+The release removes transitions and omits timestamps, so windows refer to
+consecutive archived rows. The filename and column names were checked on
+the header of forecast subject 15 before calibration or test scoring.

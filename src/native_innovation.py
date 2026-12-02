@@ -25,8 +25,6 @@ CACHE = Path("cache/icml/native_innovation")
 RESULT = Path("results/icml/native_innovation.json")
 PRIMARY = "student"
 CONTROLS = ("gaussian", "learned", "gaussian_scaled")
-CALIBRATED = (PRIMARY, *CONTROLS, "fixed_count")
-METHODS = (*CALIBRATED, "full", "no_read")
 
 
 def source(cfg):
@@ -130,7 +128,9 @@ def compare_regrets(candidate, rival, boot, relative=True):
     return out
 
 
-def summarize(cfg, groups, data, cuts, reference):
+def summarize(cfg, groups, data, cuts, reference, primary=PRIMARY, controls=CONTROLS):
+    calibrated = (primary, *controls, "fixed_count")
+    methods = (*calibrated, "full", "no_read")
     test = [p for p in groups["test"] if "outcomes" in data[p]]
     counts = {name:sum(data[p]["windows"] for p in group) for name,group in groups.items()}
     full = cfg["window_frames"]-cfg["prefix_frames"]
@@ -143,7 +143,7 @@ def summarize(cfg, groups, data, cuts, reference):
     rng = np.random.default_rng(cfg["bootstrap_seed"])
     boot = rng.integers(len(test),size=(cfg["bootstrap_repetitions"],len(test)))
     out, test_reads = {}, {}
-    for name in METHODS:
+    for name in methods:
         rows = [data[p]["outcomes"][name] for p in test]
         per_person = np.array([a["frames"]/data[p]["windows"] for p,a in zip(test,rows)])
         test_reads[name] = per_person
@@ -156,19 +156,22 @@ def summarize(cfg, groups, data, cuts, reference):
             retained_improvement=1.-regret/benefit if benefit else None,
             all_in_saving=saved/all_full if name!="no_read" else 1.,
             calibration_co_service_saving=saved/(test_full+calibration) if name!="no_read" else 1.,
-            extra_pilot_saving=(saved-(pilot if name in CALIBRATED else 0))/test_full)
-    main = out[PRIMARY]
+            extra_pilot_saving=(saved-(pilot if name in calibrated else 0))/test_full)
+    main = out[primary]
     losses = {name: np.array([data[p]["same_count"][name] for p in test])
-              for name in (PRIMARY,*CONTROLS,"oracle")}
+              for name in (primary,*controls,"oracle")}
     matched = {}
-    for name in (*CONTROLS,"oracle"):
+    for name in (*controls,"oracle"):
         rival = losses[name]
         matched[name] = dict(
             mean_regret=float(rival.mean()), over_budget_units=int(sum(r>data[p]["budget"] for r,p in zip(rival,test))),
-            **compare_regrets(losses[PRIMARY],rival,boot,relative=name!="oracle"))
-    scaled = {name: compare_regrets(losses["gaussian_scaled"],losses[name],boot)
-              for name in ("gaussian","learned")}
-    candidate_reads,fixed_reads=test_reads[PRIMARY],test_reads["fixed_count"]
+            **compare_regrets(losses[primary],rival,boot,relative=name!="oracle"))
+    scaled = {}
+    if primary != "gaussian_scaled":
+        scaled["equal_cost_scaled_gaussian"] = {
+            name: compare_regrets(losses["gaussian_scaled"],losses[name],boot) for name in ("gaussian","learned")
+        }
+    candidate_reads,fixed_reads=test_reads[primary],test_reads["fixed_count"]
     fixed_den = fixed_reads[boot].mean(axis=1)
     fixed_ratios = np.divide(candidate_reads[boot].mean(axis=1),fixed_den,
                              out=np.ones_like(fixed_den),where=fixed_den>0.)
@@ -186,8 +189,66 @@ def summarize(cfg, groups, data, cuts, reference):
         source_sha256=cfg["archive_sha256"], split=groups, windows=counts, eligible_test_people=len(test),
         reference=reference, cutoff_rank=int(np.ceil((1+sum("scores" in data[p] for p in groups["calibration"]))*(1.-cfg["alpha"]))),
         cutoffs={k:v if np.isfinite(v) else str(v) for k,v in cuts.items()},
-        outcomes=out, fixed_comparison=fixed, equal_cost=matched, equal_cost_scaled_gaussian=scaled, gates=gates,
+        outcomes=out, fixed_comparison=fixed, equal_cost=matched, **scaled, gates=gates,
         primary_passed=all(gates.values()), people=data)
+
+
+def run_cases(cfg, subject_ids, read_participant, primary=PRIMARY, controls=CONTROLS):
+    calibrated = (primary, *controls, "fixed_count")
+    order = np.random.default_rng(cfg["split_seed"]).permutation(subject_ids).tolist()
+    a = cfg["forecast_people"]
+    b = a+cfg["priority_people"]
+    c = b+cfg["calibration_people"]
+    groups = dict(forecast=order[:a],priority=order[a:b],calibration=order[b:c],test=order[c:])
+    people = {}
+    fit_cases=[]
+    for p in groups["forecast"]:
+        x,people[p]=read_participant(p)
+        if len(x):
+            fit_cases.append(x)
+    model=fit(fit_cases,cfg)
+    full = cfg["window_frames"]-cfg["prefix_frames"]
+    floor=cfg["floor_frames"]
+    moment=model["moment"]
+    observed=np.arange(3*floor)
+    chol=np.linalg.cholesky(moment[np.ix_(observed,observed)])
+    base_decoder=system(moment,[np.arange(3*k) for k in range(full+1)])
+    floor_decoder=system(moment,[np.empty(0,dtype=int),observed,np.arange(3*full)])
+    training_reference=[traces(x,cfg,model,base_decoder)[-1] for x in fit_cases]
+    reference=min(("fixed","prefix"),key=lambda m: np.mean([y[m].mean() for y in training_reference]))
+    train_x,train_y=[],[]
+    for p in groups["priority"]:
+        x,people[p]=read_participant(p)
+        if len(x):
+            regret,known,_,_=traces(x,cfg,model,base_decoder)
+            train_x.append(features(x,known,cfg["prefix_frames"])[:,floor:floor+1])
+            train_y.append(regret[:,floor:floor+1])
+    learner=train_gain(train_x,train_y,cfg)
+    cal={m:[] for m in calibrated}
+    for p in groups["calibration"]:
+        x,people[p]=read_participant(p)
+        if len(x):
+            regret,known,oracle,baselines=traces(x,cfg,model,base_decoder)
+            budget=float(cfg["regret_fraction"]*(baselines[reference]-oracle).mean()+ERR_TOL)
+            ranking=priorities(x,known,model,floor_decoder,chol,learner,cfg)
+            values={m:-first_unsafe_priority(vec,regret[:,floor],budget) for m,vec in ranking.items()}
+            values.update(scores(regret,{},{},budget))
+            for m,v in values.items():
+                cal[m].append(v)
+            people[p].update(budget=budget,scores={m:v if np.isfinite(v) else str(v) for m,v in values.items()})
+    cuts={m:split_rank(vals,cfg["alpha"]) for m,vals in cal.items()}
+    print("Frozen terminal cutoffs",cuts,flush=True)
+    for p in groups["test"]:
+        x,people[p]=read_participant(p)
+        if len(x):
+            regret,known,oracle,baselines=traces(x,cfg,model,base_decoder)
+            baseline=baselines[reference]-oracle
+            budget=float(cfg["regret_fraction"]*baseline.mean()+ERR_TOL)
+            ranking=priorities(x,known,model,floor_decoder,chol,learner,cfg)
+            performance,same,_=summarize_window_choices(regret,baseline,ranking,budget,cuts,floor,primary=primary)
+            people[p].update(budget=budget,oracle_mse=float(oracle.mean()),reference_improvement=float(baseline.mean()),
+                             outcomes=performance,same_count=same)
+    return summarize(cfg,groups,people,cuts,reference,primary,controls)
 
 
 def run(cfg):
@@ -200,60 +261,8 @@ def run(cfg):
                 folders.setdefault(folder,[]).append(member)
         members = dict(enumerate((folders[key] for key in sorted(folders)),1))
         assert len(members)==cfg["available_people"] and all(len(records)==10 for records in members.values())
-        order = np.random.default_rng(cfg["split_seed"]).permutation(np.arange(1,len(members)+1)).tolist()
-        a = cfg["forecast_people"]
-        b = a+cfg["priority_people"]
-        c = b+cfg["calibration_people"]
-        groups = dict(forecast=order[:a],priority=order[a:b],calibration=order[b:c],test=order[c:])
-        people = {}
-        fit_cases=[]
-        for p in groups["forecast"]:
-            x,people[p]=participant(zip_file,members[p],cfg)
-            if len(x):
-                fit_cases.append(x)
-        model=fit(fit_cases,cfg)
-        full = cfg["window_frames"]-cfg["prefix_frames"]
-        floor=cfg["floor_frames"]
-        moment=model["moment"]
-        observed=np.arange(3*floor)
-        chol=np.linalg.cholesky(moment[np.ix_(observed,observed)])
-        base_decoder=system(moment,[np.arange(3*k) for k in range(full+1)])
-        floor_decoder=system(moment,[np.empty(0,dtype=int),observed,np.arange(3*full)])
-        training_reference=[traces(x,cfg,model,base_decoder)[-1] for x in fit_cases]
-        reference=min(("fixed","prefix"),key=lambda m: np.mean([y[m].mean() for y in training_reference]))
-        train_x,train_y=[],[]
-        for p in groups["priority"]:
-            x,people[p]=participant(zip_file,members[p],cfg)
-            if len(x):
-                regret,known,_,_=traces(x,cfg,model,base_decoder)
-                train_x.append(features(x,known,cfg["prefix_frames"])[:,floor:floor+1])
-                train_y.append(regret[:,floor:floor+1])
-        learner=train_gain(train_x,train_y,cfg)
-        cal={m:[] for m in CALIBRATED}
-        for p in groups["calibration"]:
-            x,people[p]=participant(zip_file,members[p],cfg)
-            if len(x):
-                regret,known,oracle,baselines=traces(x,cfg,model,base_decoder)
-                budget=float(cfg["regret_fraction"]*(baselines[reference]-oracle).mean()+ERR_TOL)
-                ranking=priorities(x,known,model,floor_decoder,chol,learner,cfg)
-                values={m:-first_unsafe_priority(vec,regret[:,floor],budget) for m,vec in ranking.items()}
-                values.update(scores(regret,{},{},budget))
-                for m,v in values.items():
-                    cal[m].append(v)
-                people[p].update(budget=budget,scores={m:v if np.isfinite(v) else str(v) for m,v in values.items()})
-        cuts={m:split_rank(vals,cfg["alpha"]) for m,vals in cal.items()}
-        print("Frozen Koya cutoffs",cuts,flush=True)
-        for p in groups["test"]:
-            x,people[p]=participant(zip_file,members[p],cfg)
-            if len(x):
-                regret,known,oracle,baselines=traces(x,cfg,model,base_decoder)
-                baseline=baselines[reference]-oracle
-                budget=float(cfg["regret_fraction"]*baseline.mean()+ERR_TOL)
-                ranking=priorities(x,known,model,floor_decoder,chol,learner,cfg)
-                performance,same,_=summarize_window_choices(regret,baseline,ranking,budget,cuts,floor,primary=PRIMARY)
-                people[p].update(budget=budget,oracle_mse=float(oracle.mean()),reference_improvement=float(baseline.mean()),
-                                 outcomes=performance,same_count=same)
-    result=summarize(cfg,groups,people,cuts,reference)
+        result = run_cases(cfg, np.arange(1,len(members)+1),
+                           lambda p: participant(zip_file,members[p],cfg))
     RESULT.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     report(result)
 
@@ -261,7 +270,8 @@ def run(cfg):
 def report(result):
     for key in ("eligible_test_people","windows","cutoff_rank","cutoffs","outcomes",
                 "fixed_comparison","equal_cost","equal_cost_scaled_gaussian","gates","primary_passed"):
-        print(key,result[key])
+        if key in result:
+            print(key,result[key])
 
 
 if __name__=="__main__":
