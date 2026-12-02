@@ -19,7 +19,9 @@ METHODS = ("zero", "concentrated", "dispersed", "direct4", "direct8", "full")
 SCENARIOS = ((0.0, False), (1 / 6400, False), (1 / 6400, True))
 
 
-def read_source(path):
+def read_source(path, layer=10):
+    if not 0 <= layer < 20:
+        raise ValueError("SAIGUP layer must be between 0 and 19")
     assert hashlib.sha256(path.read_bytes()).hexdigest() == DIGEST
     with tarfile.open(path) as archive:
 
@@ -32,10 +34,12 @@ def read_source(path):
         xy = coord[:, :, 0, :2]
         assert (np.diff(xy, axis=0) == (0, 75)).all()
         assert (np.diff(xy, axis=1) == (75, 0)).all()
-        props = {k: array("028." + k, (20, 120, 40))[10] for k in ("PERMX", "PERMY", "MULTX", "MULTY", "NTG")}
-        props["active"] = array("SAIGUP.ACTNUM", (20, 120, 40))[10].astype(bool)
+        props = {
+            k: array("028." + k, (20, 120, 40))[layer] for k in ("PERMX", "PERMY", "MULTX", "MULTY", "NTG")
+        }
+        props["active"] = array("SAIGUP.ACTNUM", (20, 120, 40))[layer].astype(bool)
         # layer, top/bottom, row, south/north, column, west/east
-        corners = array("SAIGUP_A1.ZCORN", (20, 2, 120, 2, 40, 2))[10]
+        corners = array("SAIGUP_A1.ZCORN", (20, 2, 120, 2, 40, 2))[layer]
         return props, corners
 
 
