@@ -1,0 +1,320 @@
+{
+  "archive": {
+    "doi": "10.5281/zenodo.8133612",
+    "file": "data_csv.zip",
+    "publisher_md5": "c699b1cdafe8f15b79106e94ec88b305",
+    "size": 708158446,
+    "url": "https://zenodo.org/api/records/8133612/files/data_csv.zip/content",
+    "byte_ranges": [
+      "bytes 708158424-708158445/708158446",
+      "bytes 708142379-708158423/708158446"
+    ],
+    "directory_sha256": "7536a4e6f146888574892ea610add4cf46ca31334cc41e39da4a16eb95b05ded"
+  },
+  "members": [
+    {
+      "role": "pilot",
+      "diameter_mm": 10,
+      "radius_mm": 5,
+      "path": "data_csv/adj_data_csv/d_10_adj_16_csv/r_5_mm.csv",
+      "bytes": 8077845,
+      "zip_bytes": 3024482,
+      "crc32": "025f305a",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        26,
+        14
+      ],
+      "local_header": 203064,
+      "method": 8
+    },
+    {
+      "role": "pilot",
+      "diameter_mm": 10,
+      "radius_mm": 15,
+      "path": "data_csv/adj_data_csv/d_10_adj_16_csv/r_15_mm.csv",
+      "bytes": 8087295,
+      "zip_bytes": 3025144,
+      "crc32": "ab6bbaa4",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        26,
+        48
+      ],
+      "local_header": 6255949,
+      "method": 8
+    },
+    {
+      "role": "pilot",
+      "diameter_mm": 20,
+      "radius_mm": 5,
+      "path": "data_csv/adj_data_csv/d_20_adj_16_csv/r_5_mm.csv",
+      "bytes": 8083746,
+      "zip_bytes": 3025949,
+      "crc32": "a0edda3a",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        48,
+        24
+      ],
+      "local_header": 124738273,
+      "method": 8
+    },
+    {
+      "role": "pilot",
+      "diameter_mm": 20,
+      "radius_mm": 15,
+      "path": "data_csv/adj_data_csv/d_20_adj_16_csv/r_15_mm.csv",
+      "bytes": 8092318,
+      "zip_bytes": 3026648,
+      "crc32": "b2cd37a6",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        49,
+        0
+      ],
+      "local_header": 130994609,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 5,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_5_mm.csv",
+      "bytes": 8073983,
+      "zip_bytes": 3028168,
+      "crc32": "394aee4a",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        57,
+        30
+      ],
+      "local_header": 213035625,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 10,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_10_mm.csv",
+      "bytes": 8073481,
+      "zip_bytes": 3029947,
+      "crc32": "25a9eb2e",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        57,
+        42
+      ],
+      "local_header": 216063919,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 15,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_15_mm.csv",
+      "bytes": 8083495,
+      "zip_bytes": 3030387,
+      "crc32": "e231e578",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        57,
+        54
+      ],
+      "local_header": 219093993,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 20,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_20_mm.csv",
+      "bytes": 8072202,
+      "zip_bytes": 3031501,
+      "crc32": "eda4e037",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        58,
+        4
+      ],
+      "local_header": 222124507,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 25,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_25_mm.csv",
+      "bytes": 12124890,
+      "zip_bytes": 4548889,
+      "crc32": "358f09fa",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        58,
+        16
+      ],
+      "local_header": 225156135,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 30,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_30_mm.csv",
+      "bytes": 12107078,
+      "zip_bytes": 4548307,
+      "crc32": "8bd1ffcc",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        58,
+        28
+      ],
+      "local_header": 229705151,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 5,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_5_mm.csv",
+      "bytes": 8069187,
+      "zip_bytes": 3028556,
+      "crc32": "9cfec84f",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        0,
+        36
+      ],
+      "local_header": 293658839,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 10,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_10_mm.csv",
+      "bytes": 8069555,
+      "zip_bytes": 3029545,
+      "crc32": "0c58352e",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        0,
+        46
+      ],
+      "local_header": 296687521,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 15,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_15_mm.csv",
+      "bytes": 8079037,
+      "zip_bytes": 3030876,
+      "crc32": "1bb3f14c",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        0,
+        54
+      ],
+      "local_header": 299717193,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 20,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_20_mm.csv",
+      "bytes": 8068703,
+      "zip_bytes": 3031157,
+      "crc32": "0f1cd1d6",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        1,
+        4
+      ],
+      "local_header": 302748196,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 25,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_25_mm.csv",
+      "bytes": 8078176,
+      "zip_bytes": 3032832,
+      "crc32": "07ba7af2",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        1,
+        12
+      ],
+      "local_header": 305779480,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 30,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_30_mm.csv",
+      "bytes": 12100154,
+      "zip_bytes": 4547822,
+      "crc32": "dd787861",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        1,
+        22
+      ],
+      "local_header": 308812439,
+      "method": 8
+    }
+  ]
+}
