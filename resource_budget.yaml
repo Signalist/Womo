@@ -407,3 +407,12 @@ unequal_screen:
   compatibility_cpu_seconds: 5.04
   compatibility_verification: 95 nominal solves, 974 LPs, exact distinction for 190 coarse window-schedule records
   gpu: 0
+
+mild_screen:
+  budget: 240 serial CPU seconds and 12800 nominal or altered Darcy solves
+  observed_cpu_seconds: 38.82
+  verification: 12730 solves, 760 fixed-cap cases and exact packed-length accounting
+  collision_budget: 120 serial CPU seconds and at most 95 nominal solves
+  collision_cpu_seconds: 0.24
+  collision_verification: 14 nominal solves and 28 exact held-endpoint witnesses
+  gpu: 0

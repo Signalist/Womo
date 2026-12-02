@@ -787,6 +787,33 @@ All agreements and quantitative losses are paired across 760 cases, with all def
 We separately audit the compatible groups of energies conditional on each regional release. A prospective $3/5$ winner is displaced for $A$ if $2h_j>3H_s$ for some $2/5$ mask $j$. Maximize $2h_j-3t$ with strong hits bounded by $t$. A nonpositive maximum can be certified exactly by a weighted strong-hit sum: any probability vector on strong masks gives an upper bound on the objective after subtracting three times that weighted hit. We check the maximum of the resulting linear form over the regional product in exact arithmetic. For a strict violating allocation, follow the segment from the realized nominal allocation rounded within its coarse totals. Both weighted envelopes are piecewise affine along the segment. A point with two unique winners of independent slopes certifies that a continuous scalar cannot reproduce all cap decisions on the compatible energy set. This closes with a rank-two witness for 168 window--assignment pairs and a certificate of strong-group sufficiency for the other 22. These alternative allocations obey the observed regional totals. They are possible completions of the information record, while the measured numerical pressure panel uses the original geometries and nominal fields.
 
 
+\paragraph{A tagged summary at mild contrast.}\label{app:mild-screen}
+The previous test motivates the fixed strengths $1/2$ and $21/40$. Before any altered solve at this contrast, we fix the same two complementary alternating assignments and four caps. The two independent solvers produce 12,540 changed-material pressures and agree in each pair within $7.2\times10^{-12}$ of nominal pressure. All definitive screens agree with both solves. At the 190 realized window--assignment combinations, both endpoints come from the strong group in 168, both come from the weak group in eight, and 14 are split. In each of the 14 split records the rounded nominal allocation witnesses strict winners with independent directions in the regional product.
+
+The lossless tagged format uses a two-bit tag for these three cases. When both endpoints come from one group, the payload is its maximum hit $H_g$. The receiver uses $\beta_g H_g$ and $\beta_g H_g/(1-\beta_g)$ for $A$ and $B$. A split sends both values. For quantized messages, the shared-group payload uses a uniform grid on $[0,1]$, and each split payload uses its original physical range. The receiver propagates the quantization half-cells and numerical guards. The bit count includes the two-bit header per window and assignment.
+
+\begin{center}\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Summary & Pass & Fail & Pending & Mean bits\\
+\midrule
+Exact $(A,B)$ & 434 & 38 & 288 & --\\
+Only $A$ & 433 & 38 & 289 & --\\
+Only $B$ & 434 & 35 & 291 & --\\
+Only $H$ & 430 & 38 & 292 & --\\
+Tagged, 8 bits per value & 415 & 37 & 308 & 10.59\\
+Tagged, 12 bits per value & 432 & 38 & 290 & 14.88\\
+Tagged, 16 bits per value & 434 & 38 & 288 & 19.18\\
+\bottomrule
+\end{tabular}
+\end{center}
+At all three precisions the fixed pair and tagged packet return identical verdicts in each of the 760 cases. A fixed pair uses 16, 24, or 32 bits, respectively. Choosing which weighted scalar to send as a function of the announced cap in hindsight also achieves the exact pair on this four-cap panel. The compact packet serves a reusable screen when the caps arrive later. These bit counts include the payload and its tag and describe the format before transport.
+
+Across the full physically possible cap range $[1,40/19]$, the specified $A$-only decoder loses $0.05189$ in total definite-pass cap interval length and the $B$-only decoder loses $0.02727$ in total definite-reject cap interval length. Each loss occurs on 22 of 190 records. Interval lengths are summed across records without a cap distribution.
+
+To certify ambiguity for any decoder of one weighted value, take the rounded realized allocation at a strict rank-two winner pair. Keep one winning score fixed and move the other along a direction preserving the regional totals. We search directions on one or two tangent basis vectors, use half the maximum step before losing a winner or nonnegativity, and verify every altered score and both endpoints in exact rational arithmetic. This gives 14 exact same-$A$ pairs and 14 same-$B$ pairs. The longest witnessed cap interval where a shared value conceals two different trial outcomes is $6.92\times10^{-4}$ for $A$ and $3.50\times10^{-4}$ for $B$. Each prelocked cap lies outside all 28 witnessed intervals. These alternate allocations are within the compatible information set. The unperturbed pressure panel uses the actual finite-element fields.
+
+
 \paragraph{Pressure intervals from one nominal-factor right-hand side.}\label{app:pressure-moments}
 For nominal stiffness $K$ and blocked stiffness $K-B$, half-strength blockages satisfy $0\preceq B\preceq\gamma K$ with $\gamma=1/2$. Let $u_0=K^{-1}F$ and $C_0=F^Tu_0$. For one candidate form $r=Bu_0$ and solve $z=K^{-1}r$ using the nominal factor. Three normalized values are $m_1=u_0^Tr/C_0$, $m_2=r^Tz/C_0$ and $m_3=z^TBz/C_0$. The last needs one local matrix product after the same solve. For $T=K^{-1/2}BK^{-1/2}$, these are moments of the spectral distribution of $T$ induced by $K^{-1/2}F/\sqrt{C_0}$. The pressure ratio is the integral of $f(t)=(1-t)^{-1}$ on $[0,\gamma]$ against that distribution. This construction uses the material and the nominal operator, beyond the regional record.
 

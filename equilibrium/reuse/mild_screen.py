@@ -1,15 +1,18 @@
 """Compare exact and tagged pressure summaries at a locked mild contrast."""
 import argparse
 from collections import Counter
+import csv
 from fractions import Fraction as F
+from itertools import combinations
 from time import process_time
 
 import numpy as np
 
+from fixed_geometry import nominal_field
 from pair_transfer import Independent, N, Plenum
 from pleasant_pressure_selection import mask_endpoints, table
 from pressure_gap import read
-from pressure_summary import HERE, HITS, M, Q, asset_records
+from pressure_summary import HERE, HITS, M, Q, SLICES, asset_records
 from read_one import state
 from read_one_study import write
 from unequal_screen import (CAPS, GUARD, PLANS, blocked_pressures, endpoints,
@@ -18,6 +21,7 @@ from unequal_screen import (CAPS, GUARD, PLANS, blocked_pressures, endpoints,
 OUT = HERE / "mild-screen.csv"
 RECORDS = HERE / "mild-screen-records.csv"
 TRUTH = HERE / "mild-screen-truth.json.gz"
+COLLISIONS = HERE / "mild-screen-collisions.csv"
 STRENGTHS = (F(1, 2), F(21, 40))
 MAX_CAP = float(1/(1-STRENGTHS[1]))
 MAX_VALUES = (float(STRENGTHS[1]), float(STRENGTHS[1]/(1-STRENGTHS[1])))
@@ -132,11 +136,121 @@ def panel(start):
     return rows, records, traces
 
 
+def tangent_basis(masses):
+    directions = []
+    for sl, mass in zip(SLICES, masses, strict=True):
+        if mass:
+            for i in range(sl.start, sl.stop-1):
+                direction = np.zeros(HITS.shape[1], dtype=np.int64)
+                direction[i], direction[sl.stop-1] = 1, -1
+                directions.append(direction)
+    return np.array(directions)
+
+
+def sparse_kernel(held, other):
+    """Yield sparse coefficient vectors orthogonal to the held winner slope."""
+    for i, (a, b) in enumerate(zip(held, other, strict=True)):
+        if not a and b:
+            yield ((i, 1 if b > 0 else -1),)
+    nonzero = np.flatnonzero(held)
+    for i, j in combinations(nonzero, 2):
+        u, v = int(held[j]), -int(held[i])
+        response = u*other[i]+v*other[j]
+        if response:
+            sign = 1 if response > 0 else -1
+            yield (i, sign*u), (j, sign*v)
+
+
+def exact_collision(allocation, background, weights, held, winners, masses):
+    basis = tangent_basis(masses)
+    loads = HITS@basis.T
+    initial_hits = HITS@allocation+background
+    scores = [w*initial_hits for w in weights]
+    slope = weights[held][winners[held]]*loads[winners[held]]
+    target = 1-held
+    sign = 1 if target == 1 else -1
+    effect = sign*weights[target][winners[target]]*loads[winners[target]]
+    best_move = F(0)
+    for coordinates in sparse_kernel(slope, effect):
+        direction = sum(scale*basis[i] for i, scale in coordinates)
+        variation = sum(scale*loads[:, i] for i, scale in coordinates)
+        steps = [F(int(q), -int(d)) for q, d in zip(allocation, direction, strict=True) if d < 0]
+        for w, values, k in zip(weights, scores, winners, strict=True):
+            derivatives = w*variation
+            steps.extend(F(int(values[k]-values[j]), int(delta-derivatives[k]))
+                         for j, delta in enumerate(derivatives) if delta > derivatives[k])
+        step = min(steps)/2
+        gain = step*int(sum(scale*effect[i] for i, scale in coordinates))
+        if gain > best_move:
+            best_move, best = gain, (direction, variation, step)
+    assert best_move > 0
+    direction, variation, step = best
+    alternative = [int(p)+step*int(v) for p, v in zip(allocation, direction, strict=True)]
+    assert min(alternative) >= 0
+    assert all(sum(alternative[sl]) == mass for sl, mass in zip(SLICES, masses, strict=True))
+    # Reassemble the alternative hits directly from the original incidence.
+    changed_hits = [int(b)+sum(alternative[j] for j in np.flatnonzero(mask))
+                    for b, mask in zip(background, HITS, strict=True)]
+    assert changed_hits == [int(a)+step*int(d) for a, d in zip(initial_hits, variation, strict=True)]
+    changed_scores = [[int(value)*hit for value, hit in zip(w, changed_hits, strict=True)] for w in weights]
+    for k, vals in zip(winners, changed_scores, strict=True):
+        assert all(vals[k] > score for j, score in enumerate(vals) if j != k)
+    original = [F(int(max(values)), scale*Q) for values, scale in zip(scores, (40, 19), strict=True)]
+    changed = [F(max(values), scale*Q) for values, scale in zip(changed_scores, (40, 19), strict=True)]
+    assert original[held] == changed[held]
+    if held == 0:
+        low, high = 1+original[1], 1+changed[1]
+    else:
+        low, high = 1/(1-changed[0]), 1/(1-original[0])
+    assert low < high
+    return dict(held="A" if held == 0 else "B", value=str(original[held]),
+                cap_left=str(low), cap_right=str(high), cap_length=str(high-low),
+                normalized_step=str(step/Q),
+                direction=" ".join(f"{j}:{d}" for j, d in enumerate(direction) if d))
+
+
+def collisions(start):
+    with RECORDS.open() as f:
+        relevant = {(row["sha256"], int(row["schedule"])): row for row in csv.DictReader(f)
+                    if row["rank_two"] == "1"}
+    engine = Independent(N)
+    result = []
+    for source, digest, material, _ in asset_records():
+        choices = [(schedule, relevant[digest, schedule]) for schedule in (0, 1)
+                   if (digest, schedule) in relevant]
+        if not choices:
+            continue
+        _, field = nominal_field(engine, material)
+        record = state(field)
+        allocated = integer_allocation(field, record)
+        background = np.asarray(record["background"])
+        for schedule, old in choices:
+            strong = (np.arange(M)+schedule)%2 == 0
+            weights = np.where(strong, 21, 20), np.where(strong, 21, 19)
+            winners = int(old["a_mask"]), int(old["b_mask"])
+            for held in (0, 1):
+                result.append(dict(source=source, sha256=digest, schedule=schedule,
+                                   **exact_collision(allocated, background, weights, held, winners, record["mass"])))
+        assert process_time()-start < 120
+    assert len(result) == 2*len(relevant)
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true")
+    parser.add_argument("--collisions", action="store_true", help="check exact one-endpoint collisions")
     args = parser.parse_args()
     start = process_time()
+    if args.collisions:
+        result = collisions(start)
+        rendered = table(result)
+        if args.verify:
+            assert rendered == COLLISIONS.read_text()
+        else:
+            COLLISIONS.write_text(rendered)
+        print(len(result), "exact same-endpoint collisions,", f"{process_time()-start:.2f} CPU seconds.")
+        return
     rows, records, traces = panel(start)
     for path, data in ((OUT, rows), (RECORDS, records)):
         contents = table(data)
