@@ -41,3 +41,10 @@ For another archive, call audit_ranking in src/sparse_purchase.py with the
 ranked proposal indices, population size, binary-label purchase callback,
 and an independent NumPy Generator. The callback receives exactly B distinct
 indices across its calls. The returned bound uses only their labels.
+
+The optional future hidden-field replay uses pinned weights for the two PDEs.
+Run bash configs/icml/channel_analysis.sh forecast-followthrough from the
+extracted directory with PyTorch installed. The verified environment used
+PyTorch 2.8.0a0+5228986c39.nv25.06 on CPU. Different builds may change the
+last decimal places. To check the packaged row-level results without PyTorch,
+run python -B src/forecast_followthrough_check.py.

@@ -1,6 +1,7 @@
 """Build the reproducible supplement for the current sensor-purchase manuscript."""
 import ast
 import hashlib
+import json
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -11,7 +12,7 @@ OUT = ROOT / PAPER / "supplement.zip"
 ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_certificate",
                "native_realized_check", "native_swap_audit", "native_swap_check", "native_swap_figure",
                "ranked_reserve", "ranked_reserve_check", "sparse_reserve", "sparse_reserve_check",
-               "sparse_reserve_figure")
+               "sparse_reserve_figure", "forecast_followthrough", "forecast_followthrough_check")
 
 
 def local_sources():
@@ -36,7 +37,7 @@ def local_sources():
 def main():
     paths = local_sources()
     paths.update(PAPER / name for name in ("main.tex", "audit_purchases.tex", "audit_proofs.tex",
-                                           "refs.bib", "build.sh"))
+                                           "audit_followthrough.tex", "refs.bib", "build.sh"))
     paths.update(p.relative_to(ROOT) for p in (ROOT/PAPER/"style").iterdir() if p.is_file())
     paths.add(Path("env.sh"))
     configs = ("channel_analysis.sh", "native_chrono.json", "native_menu_fit.json", "joint_decode_weather_lock.json",
@@ -45,11 +46,16 @@ def main():
                "native_realized_certificate_sources.json", "native_swap_audit.md",
                "native_swap_fields.json", "native_swap_weather.json", "ranked_reserve.md",
                "ranked_fields.json", "ranked_weather.json", "sparse_reserve.md",
-               "sparse_fields.json", "sparse_weather.json")
+               "sparse_fields.json", "sparse_weather.json", "forecast_followthrough.md",
+               "forecast_followthrough_assets.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
     paths.add(Path("results/icml/sparse_reserve_figure.pdf"))
+    manifest = ROOT / "configs/icml/forecast_followthrough_assets.json"
+    paths.update(Path(name) for name in json.loads(manifest.read_text()))
+    paths.update(Path(f"results/icml/forecast_followthrough_{name}.csv")
+                 for name in ("burgers", "reaction"))
     members = {p.as_posix(): (ROOT/p).read_bytes() for p in paths}
     members["README.txt"] = (ROOT/"configs/icml/purchase_reviewer.txt").read_bytes()
     packages = {"numpy", "pandas", "matplotlib", "scipy", "requests"}

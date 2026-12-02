@@ -1,0 +1,30 @@
+\subsection{Does a correction improve the next forecast?}\label{sec:followthrough}
+We tested this on fresh trajectories from two simulated systems, forced Burgers and a reaction--diffusion pair. At time 19, three procedures issue four-step predictions: an extended Kalman filter (EKF) with a frozen actuator gain, a joint EKF that updates the gain, and the mean forecast of five independently trained recurrent latent-parameter models. The common history contains four noisy $u$ values per time step. At time 23 the four scheduled sensors score the original forecasts. A completion buys four additional noisy $u$ locations that were never in the common layout. The eight readings determine the current winner. The chosen procedure then supplies the time-27 forecast, issued from the common history through time 23. The additional sites influence only which forecast is selected. We score $u$ on 20 sites outside both panels and score all $v$ in reaction--diffusion.
+
+Each system has 256 calibration trajectories and 512 separate test trajectories. Half of each set includes an omitted physical term. All models were fitted earlier, and calibration chose the joint EKF for both comparisons with a fixed policy. Each buying policy spends 128 completions. The confidence bounds for corrected choices concern the fixed test archives. The later-MSE intervals resample paired trajectories within eight fixed physics and gain strata, holding the two policies' realized decisions fixed. The prespecified gate requires at least 5\% reduction and a positive lower endpoint against both direct purchase and the calibration-selected fixed policy in each system.
+
+\begin{table}[t]
+\centering\small
+\caption{Later hidden-field MSE and paired percent improvement. Positive improvement favors the adaptive purchases. Brackets give the 1.25th and 98.75th percentiles.}
+\label{tab:later-pde}
+\begin{tabular}{@{}lrr@{}}
+\toprule & Burgers & Reaction--diffusion\\\midrule
+Four-read choice & .02632 & .01197\\
+Random completion & .02466 & .01168\\
+Direct completion & .02554 & .01152\\
+Adaptive completion & .02546 & .01142\\
+Fixed joint EKF & .02636 & .01080\\
+\midrule
+Adaptive vs direct (\%) & $+0.31$ & $+0.85$\\
+ & $[-2.20,3.02]$ & $[-0.24,2.07]$\\
+Adaptive vs fixed (\%) & $+3.41$ & $-5.76$\\
+ & $[-1.34,7.79]$ & $[-10.86,-1.20]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Neither system passed the forecast gate (Table~\ref{tab:later-pde}). Adaptive purchases corrected 61 and 56 choices. The hypergeometric bound on the oracle reached the budget in both cases, so the guaranteed percentages, 47.66\% and 43.75\% jointly at 95\% confidence, also equal the census ratios. Among the audited changes, 19 in Burgers and 21 in reaction--diffusion increased later MSE. The fixed EKF was better on average in reaction--diffusion. One Burgers trajectory contributed about 76\% of the gross improvement of random purchases, where gross improvement sums only positive gains.
+
+With 128 purchases the reserve remains at its cap of 32 for every possible pilot outcome. This test therefore exercises the randomized purchasing rule at the cap. Conditional on the two archives, the first 64 proposal ranks are always bought, the next 64 are bought with probability $7/13$, and each outside window with probability $1/13$. These probabilities give an exact expectation over purchase draws. Relative to direct allocation, mean future MSE increases by 0.63\% on Burgers and decreases by 0.36\% on reaction--diffusion. This calculation conditions on all counterfactual future losses within each fixed archive.
+
+A hindsight allocation using the same 128 purchases, allowed to acquire just the windows where switching to their eight-read winner helps most, could improve over the four-read choice by 20.51\% and 14.94\%. The adaptive audit captured 15.94\% and 30.58\% of those improvements, respectively. This indicates room to choose more useful completions. In reaction--diffusion, the same hindsight allocation would improve on the fixed EKF by at most 5.74\%. The gap to this oracle measures achievable improvement within this specific menu of actions on these archives. An upper confidence bound on current decision errors supplies no guarantee about the sign or size of downstream gains without assumptions relating the two losses \citep{murphy1993forecast}.

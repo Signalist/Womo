@@ -1245,5 +1245,13 @@
     "paper_sha256": "91a57d4f6e65b143b331d5d7f85e8bec904f829147201e0f299ea8ec53d65d0f",
     "paper_extracted_text_and_68_dpi_pixels_matched": true,
     "page_count": 9
+  },
+  "forecast_followthrough_release": {
+    "archive_sha256": "c438aa403b283e45d3dcf5a95cc6f621224144d3ae2df0976ebf5a41becb788a",
+    "members": 116,
+    "verified_payloads": 115,
+    "clean_rerun": "forecast-followthrough",
+    "pages": 10,
+    "matching_extracted_text_and_62_dpi_pixels": true
   }
 }

@@ -71,6 +71,8 @@ We also prespecified an archive with all $d=\lfloor\sqrt B\rfloor$ errors in the
 
 
 
+\input{audit_followthrough.tex}
+
 \section{Related work and scope}
 \citet{garnett2012search} formulate finding positives and estimating their prevalence as two Bayesian utilities. Active testing allocates labels to evaluate or select models \citep{kossen,hara2024active}. Screening studies sample unexamined items to bound missed positives \citep{callaghan2020screening} and quantify certification costs at a target recall \citep{lewis2021certifying}. For fewer than $B$ positives the unrestricted oracle denominator here is precisely the recall denominator. The additional objective is to stay close to the yield of a proposed set while certifying the corrections actually purchased. The trade-off between the welfare of decisions and precision of inference also appears in stochastic bandit experimental design \citep{simchilevi2023}. Our theorem concerns a one-sided bound on realized finite-archive yield, valid archive by archive and adaptive to an unknown error count. Its proof uses finite-population concentration and standard testing arguments.
 

@@ -2,6 +2,8 @@
 
 算法在读数过程中根据已经发现的错误数调整抽查量。在固定购买比例下，令 D 为同预算逐窗预知真值时能纠正的错误数。付费置信下界相对原推荐真实纠错比例的最坏期望差距，在每个增长的错误数尺度都达到 D 的负三分之一次方量级。2022 浮标、新剪切工况及 PlanetSWE 第三片段的联合 95% 下界为 54.52%、74.01%、72.35%，分别保留原推荐纠错数的 92.02%、94.93%、96.02%。 [锁定方案](configs/icml/sparse_reserve.md) · [独立复算](results/icml/sparse_reserve_check.json) · [论文](paper/icml2027/manuscript.pdf)
 
+新前瞻实验在 Burgers 和反应扩散各 512 条独立轨迹上复用冻结的物理与学习模型。自适应核验名义上比同预算直接购买降低未来隐藏场 MSE 0.31% 和 0.85%，两组均未过预锁定的 5% 门槛。反应扩散上，校准集选出的固定联合 EKF 更准确。 [前瞻实验协议](configs/icml/forecast_followthrough.md) · [独立复算](results/icml/forecast_followthrough_check.json)
+
 当前主稿研究同一批付费传感器读数能纠正多少选模错误，并能证明这一收益相对何种对照成立。正文给出保留原推荐收益的紧界、逐窗对照和付费置信下界，附录保留方案冻结顺序与失败检验。[论文](paper/icml2027/manuscript.pdf) · [复现包](paper/icml2027/supplement.zip)
 
 先补读排名最靠前的一段，再从全部剩余窗口随机抽查。论文证明，在四分之一预算和足够多的可纠错误下，付费下界相对原推荐实际收益的最坏期望差距为预算的负三分之一次方量级。三个另行冻结的档案均通过主检验，付费下界为 61.25%、69.32%、59.07%，保留原推荐纠错数的 94.80%、98.92%、98.39%。浮标满足定理的错误密度条件，两个流场的错误更稀少。 [实验协议](configs/icml/ranked_reserve.md) · [对照与代价](results/icml/ranked_reserve.json) · [证明](paper/icml2027/audit_proofs.tex)

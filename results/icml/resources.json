@@ -883,5 +883,16 @@
     "posthoc_draws_per_archive_rule": 20000,
     "scheduled_station_years": 48,
     "available_station_archives": 47
+  },
+  "forecast_followthrough": {
+    "systems": [
+      "burgers",
+      "reaction"
+    ],
+    "calibration_trajectories_per_system": 256,
+    "confirmation_trajectories_per_system": 512,
+    "new_training_runs": 0,
+    "gpu_hours": 0,
+    "reused_neural_checkpoints": 10
   }
 }

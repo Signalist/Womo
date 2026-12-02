@@ -172,8 +172,8 @@ def replay(system, config, index):
     with (RESULTS / f"forecast_followthrough_{system}.csv").open("w", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
         membership = {name: set(bought.tolist()) for name, bought in selections.items()}
-        writer.writerow(["trajectory", "omitted_term", "regime", "margin", "current_error", "preview",
-                         "completed", "future_completed_mse"] + list(forecasts) + [f"bought_{name}" for name in membership])
+        writer.writerow(["trajectory", "omitted_term", "regime", "margin", "current_error", "preview_model",
+                         "completed_model", "future_completed_mse"] + list(forecasts) + [f"bought_{name}" for name in membership])
         for i in ids:
             writer.writerow([int(data["ids"][i]), int(omitted[i]), REGIMES[regime[i]], score[i],
                              int(wrong[i]), CANDIDATES[winner[i]], CANDIDATES[complete[i]],

@@ -1,0 +1,74 @@
+{
+  "burgers": {
+    "current_count": 172,
+    "oracle_current": 128,
+    "changed_without_counting_as_current_error": 0,
+    "beneficial_switches": 103,
+    "harmful_switches": 69,
+    "hindsight_gain_vs_preview": 0.20513179592996833,
+    "hindsight_gain_vs_fixed": 0.20624562413188485,
+    "fixed_archive_expected_mse": {
+      "adaptive": 0.025699812120648858,
+      "uniform": 0.025407254153669186
+    },
+    "policies": {
+      "adaptive": {
+        "corrected": 61,
+        "future_better": 42,
+        "future_worse": 19,
+        "net_gain_share": 0.15941411746689266,
+        "positive_gain_largest_case_share": 0.15475937296092745
+      },
+      "direct": {
+        "corrected": 64,
+        "future_better": 44,
+        "future_worse": 20,
+        "net_gain_share": 0.14459679089003266,
+        "positive_gain_largest_case_share": 0.15591009879637727
+      },
+      "uniform": {
+        "corrected": 47,
+        "future_better": 20,
+        "future_worse": 27,
+        "net_gain_share": 0.30652439778028323,
+        "positive_gain_largest_case_share": 0.7578327275700564
+      }
+    }
+  },
+  "reaction": {
+    "current_count": 180,
+    "oracle_current": 128,
+    "changed_without_counting_as_current_error": 0,
+    "beneficial_switches": 104,
+    "harmful_switches": 76,
+    "hindsight_gain_vs_preview": 0.1494397522215768,
+    "hindsight_gain_vs_fixed": 0.05736708583989192,
+    "fixed_archive_expected_mse": {
+      "adaptive": 0.011478175448191968,
+      "uniform": 0.011699246796465093
+    },
+    "policies": {
+      "adaptive": {
+        "corrected": 56,
+        "future_better": 35,
+        "future_worse": 21,
+        "net_gain_share": 0.3058323348839439,
+        "positive_gain_largest_case_share": 0.3860547532817182
+      },
+      "direct": {
+        "corrected": 63,
+        "future_better": 35,
+        "future_worse": 28,
+        "net_gain_share": 0.2513762878998598,
+        "positive_gain_largest_case_share": 0.40777017385057374
+      },
+      "uniform": {
+        "corrected": 46,
+        "future_better": 28,
+        "future_worse": 18,
+        "net_gain_share": 0.16035686124618612,
+        "positive_gain_largest_case_share": 0.19730046097244647
+      }
+    }
+  }
+}
