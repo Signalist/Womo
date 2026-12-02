@@ -1,0 +1,36 @@
+{
+  "scheduled": 18,
+  "sampled": 6,
+  "labels": 3,
+  "count_classes_examined": 18564,
+  "classes_strictly_below_optimum": 8217,
+  "selected_classes": [
+    [
+      1,
+      6,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      5,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      2,
+      3,
+      4,
+      16,
+      17,
+      18
+    ]
+  ],
+  "exact_worst_relative_variance": "127753/11375",
+  "worst_relative_variance": 11.231032967032966,
+  "contiguous_worst_relative_variance": 46062.40247252747
+}

@@ -158,3 +158,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 隐藏可用总数时两互斥状态的最小最坏设计偏差可达1除12,VERIFIED,configs/icml/native_availability.md,native-availability-degree,paper/icml2027/joint_decode_appendix.tex,results/icml/native_availability_replay.json
 固定逆概率权重时对所有可用模式保持原独立谱界强制跨组误差协方差为零,VERIFIED,configs/icml/native_availability.md,native-availability-zero-cross,paper/icml2027/joint_decode_appendix.tex,results/icml/native_availability_robust.json
 原全网格认证耦合在自然目标缺失子集优于独立采样,INCONCLUSIVE,configs/icml/native_availability.json,native-availability-primary,results/icml/native_availability_batches.csv,results/icml/native_availability.json
+任意坐标查询下所有正可用总数的最小确定标签数为坐标总数除预算向上取整,VERIFIED,configs/icml/native_count_code.md,native-count-unrestricted,paper/icml2027/joint_decode_appendix.tex,results/icml/native_count_code.json
+双组原生读数的最小计数标签数为未读坐标数加一且四位余数对18选六实例无方差代价,VERIFIED,configs/icml/native_count_code.md,native-count-residue,paper/icml2027/joint_decode_appendix.tex,results/icml/native_count_code.json
+18选六任意均匀抽样中的三标签线性估计器的最小最坏相对方差精确为127753除11375,VERIFIED,src/native_count_variance.py,native-count-variance,results/icml/native_count_variance.json,paper/icml2027/joint_decode_appendix.tex

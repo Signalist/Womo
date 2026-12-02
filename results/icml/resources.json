@@ -489,5 +489,16 @@
     "publisher_archive_bytes": 8192212,
     "clean_download_and_exact_refit_wall_seconds": 4,
     "clean_raw_scoring_and_replay_wall_seconds": 27
+  },
+  "native_count_code_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "prefix_eligible_windows": 4269,
+    "mask_counts_decoded": 38421,
+    "native_count_fiber_pairs": 1328,
+    "unrestricted_test_configurations": 79,
+    "exact_variance_count_classes": 18564,
+    "publisher_archive_bytes": 8192212,
+    "clean_source_and_exact_replay_wall_seconds": 8
   }
 }

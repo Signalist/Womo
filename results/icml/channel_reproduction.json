@@ -674,5 +674,20 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 46,
     "text_members_inspected_for_workspace_identifiers": 384
+  },
+  "native_count_code_release": {
+    "release_members": 409,
+    "hashes_matched_before_and_after": 408,
+    "archive_sha256": "f38184673234d6ea66734a30154a8f1cf8127ee032b63cd9db12cc37f240e7cd",
+    "publisher_uci_501_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+    "rebuilt_result_shas": {
+      "native_count_code.json": "8e24a776f1a6439c6a50138b5b90a9052f4eb41bdb9e5228d2dd7673447e717d",
+      "native_count_variance.json": "e6732c652ac34df21aff3faec01ca57e9dd0a2658553420ffc277296c56839be"
+    },
+    "paper_sha256": "5de5f206041220bebedf9e7d5eed21ee66d8b6ec2a71de4a245b9c037d7c4571",
+    "clean_paper_sha256": "f396ee9b00c3598ada4c218205d278dc821b007f7038c25f36203bdc7d99d5c6",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 47,
+    "text_members_inspected_for_workspace_identifiers": 390
   }
 }

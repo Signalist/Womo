@@ -1,0 +1,91 @@
+{
+  "unrestricted": {
+    "architectures": 79,
+    "scheduled": 18,
+    "queries": 6,
+    "positive_count_labels": 3,
+    "maximum_synthetic_variance_ratio": 5789.717582417582,
+    "worst_counts": [
+      6
+    ]
+  },
+  "native": {
+    "architectures": 9,
+    "exact_count_fiber_pairs": 1328,
+    "native_labels": 13,
+    "native_bits": 4,
+    "exact_count_bits": 5,
+    "compatible_global_and_sampled_counts": 91
+  },
+  "raw_replay": {
+    "observed_counts": [
+      0,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "sites": [
+      {
+        "site": "Guanyuan",
+        "prefix_eligible": 644,
+        "incomplete_positive_count": 3,
+        "zero_counts": 1,
+        "local_masks": 5796,
+        "maximum_score_discrepancy": 0.0
+      },
+      {
+        "site": "Gucheng",
+        "prefix_eligible": 651,
+        "incomplete_positive_count": 10,
+        "zero_counts": 1,
+        "local_masks": 5859,
+        "maximum_score_discrepancy": 0.0
+      },
+      {
+        "site": "Nongzhanguan",
+        "prefix_eligible": 645,
+        "incomplete_positive_count": 13,
+        "zero_counts": 1,
+        "local_masks": 5805,
+        "maximum_score_discrepancy": 0.0
+      },
+      {
+        "site": "Shunyi",
+        "prefix_eligible": 477,
+        "incomplete_positive_count": 17,
+        "zero_counts": 1,
+        "local_masks": 4293,
+        "maximum_score_discrepancy": 0.0
+      },
+      {
+        "site": "Tiantan",
+        "prefix_eligible": 658,
+        "incomplete_positive_count": 8,
+        "zero_counts": 1,
+        "local_masks": 5922,
+        "maximum_score_discrepancy": 0.0
+      },
+      {
+        "site": "Wanliu",
+        "prefix_eligible": 547,
+        "incomplete_positive_count": 5,
+        "zero_counts": 1,
+        "local_masks": 4923,
+        "maximum_score_discrepancy": 0.0
+      },
+      {
+        "site": "Wanshouxigong",
+        "prefix_eligible": 647,
+        "incomplete_positive_count": 10,
+        "zero_counts": 1,
+        "local_masks": 5823,
+        "maximum_score_discrepancy": 0.0
+      }
+    ],
+    "decoded_masks": 38421
+  }
+}
