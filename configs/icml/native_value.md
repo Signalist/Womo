@@ -61,3 +61,9 @@ diagnostic only, hold each participant's realized number of extra frames
 fixed and allocate them by the complete-data loss difference of reading
 k+1 rather than k. This reveals the attainable margin in the same class
 without influencing any decision or accompanying guarantee.
+
+Before opening any calibration or test outcomes, the archive listing confirmed
+all 39 members of Wrist_25Hz. The publisher README and two training IDs
+confirmed x, y, z, and timestamp columns and a median 40 ms clock step.
+Parse ISO 8601 timestamps at their published precision. The frozen source
+is identified by DOI 10.5287/bodleian:ORQ2abnbR and the recorded SHA-256.

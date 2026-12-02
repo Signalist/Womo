@@ -6,15 +6,28 @@
   "calibration_people": 9,
   "window_frames": 24,
   "prefix_frames": 18,
-  "histories": [4, 18],
+  "histories": [
+    4,
+    18
+  ],
   "ridge": 0.001,
   "covariance_diagonal_fraction": 0.01,
   "max_gap_seconds": 0.2,
-  "regret_fraction": 0.10,
-  "alpha": 0.10,
+  "regret_fraction": 0.1,
+  "alpha": 0.1,
   "bootstrap_repetitions": 50000,
   "bootstrap_seed": 29319,
   "minimum_test_people": 20,
   "minimum_fleet_saving": 0.15,
-  "minimum_matched_saving": 0.05
+  "minimum_matched_saving": 0.05,
+  "archive_url": "https://ora.ox.ac.uk/objects/uuid:19d3cb34-e2b3-4177-91b6-1bad0e0163e7/files/dcj82k7829",
+  "archive_sha256": "8e201c3211ee9130055ff91c87f62e41e41e3a335de91f153c4cb8b473b975d3",
+  "member_pattern": "OxWalk_Dec2022/Wrist_25Hz/P(\\d+)_wrist25\\.csv",
+  "acceleration_columns": [
+    "x",
+    "y",
+    "z"
+  ],
+  "timestamp_column": "timestamp",
+  "timestamp_format": "ISO8601"
 }
