@@ -161,3 +161,8 @@ From original velocity releases and publisher models: bash configs/icml/channel_
 Downloads the pinned weights and designated windows into a fresh project-local folder. Rebuilds the two-window correction bank, pilot, locks and future scores and compares outputs with the package where present. The default is two workers and two CPU threads per worker. The extra flow dependencies are recorded separately in configs/icml; the base needs compatible CPU PyTorch, torchvision, einops, PyYAML, tqdm and the recorded publisher dependencies. Source archives and pretrained weights are fetched under their upstream licenses. RealPDEBench data (CC BY-NC 4.0) and The Well data (CC BY 4.0) were used as described in their source releases.
 
 Scope: shared native observations of multiple issued forecasts with squared loss, fixed inclusion marginals, and a residual norm bound. The coupling dimension concerns paired groups under the stated eigenspace and rank conditions. For two forecasts with a configurable axis, the half threshold is valid at arbitrary rank, and the scalar solution is exact at rank three. The panel result assumes independent draws and noiseless projections. Most physical evaluations emulate selective readout of recorded vectors. Participants, recordings and physical conditions determine the sampling units.
+
+Independent chest accelerometer replication
+Run bash configs/icml/channel_analysis.sh native-scale with curl and unrar installed. It verifies the 376 MB publisher archive and rebuilds results/icml/native_scale.json. A verified cached copy can be placed at cache/icml/native_scale/dataset.rar.
+
+To check the interval allocation certificate against all vertices of 105 small boxes, run python src/native_gain_bounds.py from the archive root.

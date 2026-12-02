@@ -544,3 +544,10 @@ On the independent test the Student score reads 4.670 frames, exceeds budget for
 A separate development fit after the locked outcomes used priority-fit participants to estimate the slope of the positive factor 1 + gamma (Q/d - 1) by Gaussian conditional variance likelihood. It estimates 0.406 instead of the fixed scale rule's 0.857. At the locked Student's test counts it gives marginally lower mean regret, 6.70e-5 versus 6.83e-5. Its own calibrated operating point saves 17.19% all-in but exceeds budget for 35 out of 276 participants. The one-parameter fit is exploratory on an exposed test set and did not replace the locked rule.
 
 A clean review extract redownloaded the 105,639,701-byte Figshare archive and reproduced results in 27 seconds. All 568 payload digests matched before and after. The 75-page anonymous manuscript matches extracted text and every 45 dpi page image. The main text ends on page seven.
+
+
+## 独立胸部加速度复现
+
+胸部加速度独立复现中，40 人的 87,461 个测试窗平均读 4.015 帧。训练、校准对象也需要服务时省 19.62%，但 15 人超预算，固定五帧为 0 人。相同每人读数下，相比原高斯和直接学习的超额损失仅低 1.90% [−0.21%, 3.84%] 和 0.16% [−1.65%, 1.71%]。如果预测拟合与校准是额外先导，净成本高 10.46%，即使总在第四帧停止也至少高 10.21%。本次冻结的主检验失败。 协议 a732ab0，数据字段与评分代码 187a818。
+
+对未知补读收益的矩信息极限，补充独立收益区间下固定批量的紧乘法保证。线性规模程序与穷举区间顶点的 105 个小例一致，最大差值约 2.11×10⁻¹⁵。可穿戴任务没有经验证的条件收益区间。

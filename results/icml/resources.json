@@ -810,5 +810,17 @@
     "test_people": 276,
     "test_windows": 36851,
     "clean_source_and_analysis_wall_seconds": 27
+  },
+  "native_scale_revision": {
+    "archive_bytes": 375935534,
+    "gpu_hours": 0,
+    "forecast_fits": 2,
+    "priority_fits": 1,
+    "windows": {
+      "forecast": 17773,
+      "priority": 21899,
+      "calibration": 20307,
+      "test": 87461
+    }
   }
 }

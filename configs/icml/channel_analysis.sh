@@ -64,6 +64,7 @@ case "${1:-stats}" in
     python src/native_terminal.py stats
     python src/native_batch.py stats
     python src/native_innovation.py stats
+    python src/native_scale.py stats
     python src/native_air.py stats
     python src/native_neighbors_air.py stats
     python src/native_availability.py stats
@@ -273,6 +274,9 @@ case "${1:-stats}" in
   native-batch)
     python src/native_batch.py run
     ;;
+  native-scale)
+    python src/native_scale.py run
+    ;;
   native-innovation)
     python src/native_innovation.py run
     ;;
@@ -383,5 +387,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-sciospec, native-triplet, native-consensus, native-delayed, native-report, native-margin, native-risk, native-scout, native-bounded, native-eit, native-stop, native-chrono, native-recal, native-sparsecal, native-wisdm, native-regret, native-value, native-gain, native-terminal, native-batch, native-innovation, native-budget, native-product, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-sciospec, native-triplet, native-consensus, native-delayed, native-report, native-margin, native-risk, native-scout, native-bounded, native-eit, native-stop, native-chrono, native-recal, native-sparsecal, native-wisdm, native-regret, native-value, native-gain, native-terminal, native-batch, native-innovation, native-scale, native-budget, native-product, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

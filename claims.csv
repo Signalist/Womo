@@ -238,3 +238,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 即使匹配条件分差均值和协方差高斯尾部仍可能导致任意差的终末补读排序,VERIFIED,d7fd4f6,native-innovation,results/icml/native_innovation.json,paper/icml2027/joint_decode_appendix.tex
 独立 Koya 创新量排序满足风险全成本和固定读数优势门槛,VERIFIED,70f17e7,native-innovation,results/icml/native_innovation.json,paper/icml2027/joint_decode_appendix.tex
 独立 Koya 创新量排序达到两个同读数强对照的 15% 预设超额损失门槛,FAILED,70f17e7,native-innovation,results/icml/native_innovation.json,paper/icml2027/joint_decode_appendix.tex
+独立胸部数据的方差修正通过全客户成本和对固定五帧的读数门槛,VERIFIED,a732ab0,native-scale,results/icml/native_scale.json,paper/icml2027/joint_decode_appendix.tex
+独立胸部数据同时满足预设被试风险和等读数的实质改善,FAILED,a732ab0,native-scale,results/icml/native_scale.json,paper/icml2027/joint_decode_appendix.tex
+独立区间内的补读收益给出固定批量随机分配的紧乘法保证,VERIFIED,187a818,native-gain-bounds,results/icml/native_gain_bounds.json,paper/icml2027/joint_decode_appendix.tex

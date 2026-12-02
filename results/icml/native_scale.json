@@ -1,0 +1,3230 @@
+{
+  "source_sha256": "b2bfdf3d00108f6be07c6d592a2e0e075b21c8f70d9cfac66d4d337264844ff2",
+  "split": {
+    "forecast": [
+      15,
+      64,
+      47,
+      56,
+      26,
+      50,
+      61,
+      51
+    ],
+    "priority": [
+      24,
+      65,
+      10,
+      21,
+      46,
+      13,
+      43,
+      23,
+      19,
+      11
+    ],
+    "calibration": [
+      49,
+      67,
+      35,
+      34,
+      14,
+      52,
+      45,
+      38,
+      57
+    ],
+    "test": [
+      44,
+      17,
+      48,
+      22,
+      31,
+      1,
+      36,
+      41,
+      2,
+      16,
+      53,
+      28,
+      20,
+      30,
+      37,
+      40,
+      29,
+      54,
+      63,
+      58,
+      4,
+      7,
+      60,
+      62,
+      8,
+      33,
+      12,
+      39,
+      3,
+      18,
+      55,
+      59,
+      9,
+      32,
+      42,
+      5,
+      66,
+      6,
+      25,
+      27
+    ]
+  },
+  "windows": {
+    "forecast": 17773,
+    "priority": 21899,
+    "calibration": 20307,
+    "test": 87461
+  },
+  "eligible_test_people": 40,
+  "reference": "fixed",
+  "cutoff_rank": 9,
+  "cutoffs": {
+    "gaussian_scaled": -0.003621708252329112,
+    "gaussian": -0.001099125734414519,
+    "learned": -0.7955646291342877,
+    "student": -0.0035446704486053714,
+    "fixed_count": 5.0
+  },
+  "outcomes": {
+    "gaussian_scaled": {
+      "mean_reads": 4.015181319471683,
+      "requests": 351172,
+      "mean_regret": 0.0002332576839047489,
+      "mean_mse": 0.010123564971708928,
+      "over_budget_units": 15,
+      "completions": 664,
+      "retained_improvement": 0.9041885286401714,
+      "all_in_saving": 0.19623123530475672,
+      "calibration_co_service_saving": 0.26846868581891964,
+      "extra_pilot_saving": -0.3549772660576333
+    },
+    "gaussian": {
+      "mean_reads": 4.029896659432651,
+      "requests": 352458,
+      "mean_regret": 0.00021772401296739152,
+      "mean_mse": 0.01010803130077157,
+      "over_budget_units": 11,
+      "completions": 1307,
+      "retained_improvement": 0.9105690424273845,
+      "all_in_saving": 0.19477753662506783,
+      "calibration_co_service_saving": 0.2664798455942395,
+      "extra_pilot_saving": -0.35742788214175464
+    },
+    "learned": {
+      "mean_reads": 4.024500509451422,
+      "requests": 351984,
+      "mean_regret": 0.00021899993795830393,
+      "mean_mse": 0.010109307225762483,
+      "over_budget_units": 11,
+      "completions": 1070,
+      "retained_improvement": 0.9100449514363498,
+      "all_in_saving": 0.19531334780249593,
+      "calibration_co_service_saving": 0.2672129017890283,
+      "extra_pilot_saving": -0.35652462240312827
+    },
+    "student": {
+      "mean_reads": 4.015203984929525,
+      "requests": 351174,
+      "mean_regret": 0.0002332576839047489,
+      "mean_mse": 0.010123564971708928,
+      "over_budget_units": 15,
+      "completions": 665,
+      "retained_improvement": 0.9041885286401714,
+      "all_in_saving": 0.19622897449810092,
+      "calibration_co_service_saving": 0.26846559275480664,
+      "extra_pilot_saving": -0.35498107728015915
+    },
+    "fixed_count": {
+      "mean_reads": 5.0,
+      "requests": 437305,
+      "mean_regret": 6.828844574960253e-05,
+      "mean_mse": 0.00995859573355378,
+      "over_budget_units": 0,
+      "completions": 0,
+      "retained_improvement": 0.9719502639543612,
+      "all_in_saving": 0.09886620546210888,
+      "calibration_co_service_saving": 0.13526124019498675,
+      "extra_pilot_saving": -0.5191132809671358
+    },
+    "full": {
+      "mean_reads": 6.0,
+      "requests": 524766,
+      "mean_regret": 0.0,
+      "mean_mse": 0.009890307287804179,
+      "over_budget_units": 0,
+      "completions": 87461,
+      "retained_improvement": 1.0,
+      "all_in_saving": 0.0,
+      "calibration_co_service_saving": 0.0,
+      "extra_pilot_saving": 0.0
+    },
+    "no_read": {
+      "mean_reads": 0.0,
+      "requests": 0,
+      "mean_regret": 0.002434548604610493,
+      "mean_mse": 0.012324855892414673,
+      "over_budget_units": 40,
+      "completions": 0,
+      "retained_improvement": 0.0,
+      "all_in_saving": 1.0,
+      "calibration_co_service_saving": 1.0,
+      "extra_pilot_saving": 1.0
+    }
+  },
+  "fixed_comparison": {
+    "saving": 0.19696373610566342,
+    "interval": [
+      0.1960804772281729,
+      0.1978068149170985
+    ]
+  },
+  "equal_cost": {
+    "gaussian": {
+      "mean_regret": 0.00023776740145858562,
+      "over_budget_units": 15,
+      "candidate_minus_rival_interval": [
+        -9.745388952779502e-06,
+        4.5305109566673897e-07
+      ],
+      "reduction": 0.018966929554563916,
+      "reduction_interval": [
+        -0.0020709185283403595,
+        0.03839163578772162
+      ]
+    },
+    "learned": {
+      "mean_regret": 0.00023362675932760697,
+      "over_budget_units": 13,
+      "candidate_minus_rival_interval": [
+        -4.337293079441134e-06,
+        3.566236374358566e-06
+      ],
+      "reduction": 0.0015797651943650903,
+      "reduction_interval": [
+        -0.01654273983172459,
+        0.01713175090223317
+      ]
+    },
+    "student": {
+      "mean_regret": 0.00023328043794687748,
+      "over_budget_units": 15,
+      "candidate_minus_rival_interval": [
+        -6.826212638562112e-08,
+        9.147955830346444e-21
+      ],
+      "reduction": 9.753943506296547e-05,
+      "reduction_interval": [
+        -2.220446049250313e-16,
+        0.0003177992196476354
+      ]
+    },
+    "oracle": {
+      "mean_regret": 0.00015019543738029116,
+      "over_budget_units": 3,
+      "candidate_minus_rival_interval": [
+        5.486032448504943e-05,
+        0.0001160443469831499
+      ]
+    }
+  },
+  "gates": {
+    "eligible": true,
+    "safety": false,
+    "all_in_saving": true,
+    "fixed_saving": true,
+    "matched_regret": false
+  },
+  "primary_passed": false,
+  "people": {
+    "15": {
+      "input_rows": 101686,
+      "invalid_rows": 0,
+      "retained_rows": 50832,
+      "stride_rows": 50843,
+      "windows": 2118
+    },
+    "64": {
+      "input_rows": 107878,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53939,
+      "windows": 2247
+    },
+    "47": {
+      "input_rows": 107822,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53911,
+      "windows": 2246
+    },
+    "56": {
+      "input_rows": 107847,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53924,
+      "windows": 2246
+    },
+    "26": {
+      "input_rows": 104457,
+      "invalid_rows": 0,
+      "retained_rows": 52224,
+      "stride_rows": 52229,
+      "windows": 2176
+    },
+    "50": {
+      "input_rows": 107845,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53923,
+      "windows": 2246
+    },
+    "61": {
+      "input_rows": 107885,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53943,
+      "windows": 2247
+    },
+    "51": {
+      "input_rows": 107887,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53944,
+      "windows": 2247
+    },
+    "24": {
+      "input_rows": 106610,
+      "invalid_rows": 0,
+      "retained_rows": 53304,
+      "stride_rows": 53305,
+      "windows": 2221
+    },
+    "65": {
+      "input_rows": 107667,
+      "invalid_rows": 0,
+      "retained_rows": 53832,
+      "stride_rows": 53834,
+      "windows": 2243
+    },
+    "10": {
+      "input_rows": 107653,
+      "invalid_rows": 0,
+      "retained_rows": 53808,
+      "stride_rows": 53827,
+      "windows": 2242
+    },
+    "21": {
+      "input_rows": 96084,
+      "invalid_rows": 0,
+      "retained_rows": 48024,
+      "stride_rows": 48042,
+      "windows": 2001
+    },
+    "46": {
+      "input_rows": 107885,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53943,
+      "windows": 2247
+    },
+    "13": {
+      "input_rows": 104687,
+      "invalid_rows": 0,
+      "retained_rows": 52344,
+      "stride_rows": 52344,
+      "windows": 2181
+    },
+    "43": {
+      "input_rows": 106384,
+      "invalid_rows": 0,
+      "retained_rows": 53184,
+      "stride_rows": 53192,
+      "windows": 2216
+    },
+    "23": {
+      "input_rows": 107077,
+      "invalid_rows": 0,
+      "retained_rows": 53520,
+      "stride_rows": 53539,
+      "windows": 2230
+    },
+    "19": {
+      "input_rows": 102913,
+      "invalid_rows": 0,
+      "retained_rows": 51456,
+      "stride_rows": 51457,
+      "windows": 2144
+    },
+    "11": {
+      "input_rows": 104391,
+      "invalid_rows": 0,
+      "retained_rows": 52176,
+      "stride_rows": 52196,
+      "windows": 2174
+    },
+    "49": {
+      "input_rows": 107911,
+      "invalid_rows": 0,
+      "retained_rows": 53952,
+      "stride_rows": 53956,
+      "windows": 2248,
+      "budget": 0.00027637990905528986,
+      "scores": {
+        "student": "-inf",
+        "gaussian_scaled": "-inf",
+        "gaussian": "-inf",
+        "learned": "-inf",
+        "fixed_count": 4
+      }
+    },
+    "67": {
+      "input_rows": 107885,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53943,
+      "windows": 2247,
+      "budget": 0.00028809924166224116,
+      "scores": {
+        "student": "-inf",
+        "gaussian_scaled": "-inf",
+        "gaussian": "-inf",
+        "learned": "-inf",
+        "fixed_count": 4
+      }
+    },
+    "35": {
+      "input_rows": 107512,
+      "invalid_rows": 0,
+      "retained_rows": 53736,
+      "stride_rows": 53756,
+      "windows": 2239,
+      "budget": 0.00020263406870359624,
+      "scores": {
+        "student": -0.0035446704486053714,
+        "gaussian_scaled": -0.003621708252329112,
+        "gaussian": -0.0024980063785946627,
+        "learned": -0.8633669693763717,
+        "fixed_count": 5
+      }
+    },
+    "34": {
+      "input_rows": 107763,
+      "invalid_rows": 0,
+      "retained_rows": 53880,
+      "stride_rows": 53882,
+      "windows": 2245,
+      "budget": 0.0003109816200545357,
+      "scores": {
+        "student": -0.0041832497482863235,
+        "gaussian_scaled": -0.004284348675767263,
+        "gaussian": -0.001099125734414519,
+        "learned": -0.7955646291342877,
+        "fixed_count": 5
+      }
+    },
+    "14": {
+      "input_rows": 112714,
+      "invalid_rows": 0,
+      "retained_rows": 56352,
+      "stride_rows": 56357,
+      "windows": 2348,
+      "budget": 0.00024797826294799567,
+      "scores": {
+        "student": "-inf",
+        "gaussian_scaled": "-inf",
+        "gaussian": "-inf",
+        "learned": "-inf",
+        "fixed_count": 4
+      }
+    },
+    "52": {
+      "input_rows": 107899,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53950,
+      "windows": 2247,
+      "budget": 0.0002391244382552945,
+      "scores": {
+        "student": "-inf",
+        "gaussian_scaled": "-inf",
+        "gaussian": "-inf",
+        "learned": "-inf",
+        "fixed_count": 4
+      }
+    },
+    "45": {
+      "input_rows": 107608,
+      "invalid_rows": 0,
+      "retained_rows": 53784,
+      "stride_rows": 53804,
+      "windows": 2241,
+      "budget": 0.00020880723230875818,
+      "scores": {
+        "student": "-inf",
+        "gaussian_scaled": "-inf",
+        "gaussian": "-inf",
+        "learned": "-inf",
+        "fixed_count": 4
+      }
+    },
+    "38": {
+      "input_rows": 107840,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53920,
+      "windows": 2246,
+      "budget": 0.0002664645629810251,
+      "scores": {
+        "student": -0.0045817721587404475,
+        "gaussian_scaled": -0.004645174300280626,
+        "gaussian": -0.0020732293879318665,
+        "learned": -0.8494774081311388,
+        "fixed_count": 5
+      }
+    },
+    "57": {
+      "input_rows": 107849,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53925,
+      "windows": 2246,
+      "budget": 5.265708571579162e-05,
+      "scores": {
+        "student": "-inf",
+        "gaussian_scaled": "-inf",
+        "gaussian": "-inf",
+        "learned": "-inf",
+        "fixed_count": 4
+      }
+    },
+    "44": {
+      "input_rows": 107892,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53946,
+      "windows": 2247,
+      "budget": 0.0003264962213891833,
+      "oracle_mse": 0.012934100964811537,
+      "reference_improvement": 0.003264962203891833,
+      "outcomes": {
+        "student": {
+          "frames": 9050,
+          "over_budget": false,
+          "mean_regret": 0.0003080565595422591,
+          "wrong_windows": 372,
+          "completed_windows": 31
+        },
+        "gaussian_scaled": {
+          "frames": 9050,
+          "over_budget": false,
+          "mean_regret": 0.0003080565595422591,
+          "wrong_windows": 372,
+          "completed_windows": 31
+        },
+        "gaussian": {
+          "frames": 9072,
+          "over_budget": false,
+          "mean_regret": 0.00028540622212212786,
+          "wrong_windows": 366,
+          "completed_windows": 42
+        },
+        "learned": {
+          "frames": 9064,
+          "over_budget": false,
+          "mean_regret": 0.00026578231509445356,
+          "wrong_windows": 366,
+          "completed_windows": 38
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 9.054289224762911e-05,
+          "wrong_windows": 176,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.003264962203891833,
+          "wrong_windows": 1346,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0003080565595422591,
+        "student": 0.0003080565595422591,
+        "gaussian": 0.00030994557385414845,
+        "learned": 0.00028595320794758323,
+        "oracle": 0.0001424708145975485
+      }
+    },
+    "17": {
+      "input_rows": 105131,
+      "invalid_rows": 0,
+      "retained_rows": 52560,
+      "stride_rows": 52566,
+      "windows": 2190,
+      "budget": 0.0004311899580130582,
+      "oracle_mse": 0.009321874770754787,
+      "reference_improvement": 0.004311899570130582,
+      "outcomes": {
+        "student": {
+          "frames": 8798,
+          "over_budget": false,
+          "mean_regret": 0.0002339526740704851,
+          "wrong_windows": 359,
+          "completed_windows": 19
+        },
+        "gaussian_scaled": {
+          "frames": 8798,
+          "over_budget": false,
+          "mean_regret": 0.0002339526740704851,
+          "wrong_windows": 359,
+          "completed_windows": 19
+        },
+        "gaussian": {
+          "frames": 8828,
+          "over_budget": false,
+          "mean_regret": 0.00024306032500872877,
+          "wrong_windows": 353,
+          "completed_windows": 34
+        },
+        "learned": {
+          "frames": 8820,
+          "over_budget": false,
+          "mean_regret": 0.00023674078260426336,
+          "wrong_windows": 355,
+          "completed_windows": 30
+        },
+        "fixed_count": {
+          "frames": 10950,
+          "over_budget": false,
+          "mean_regret": 6.910292409486769e-05,
+          "wrong_windows": 152,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13140,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2190
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.004311899570130582,
+          "wrong_windows": 1379,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002339526740704851,
+        "student": 0.00023395267407048517,
+        "gaussian": 0.0002608663224276349,
+        "learned": 0.00025058062293262934,
+        "oracle": 0.00013185866841702455
+      }
+    },
+    "48": {
+      "input_rows": 107892,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53946,
+      "windows": 2247,
+      "budget": 0.0002642544295491421,
+      "oracle_mse": 0.012318768106104577,
+      "reference_improvement": 0.0026425442854914206,
+      "outcomes": {
+        "student": {
+          "frames": 9050,
+          "over_budget": false,
+          "mean_regret": 0.00025966715680797925,
+          "wrong_windows": 319,
+          "completed_windows": 31
+        },
+        "gaussian_scaled": {
+          "frames": 9050,
+          "over_budget": false,
+          "mean_regret": 0.00025966715680797925,
+          "wrong_windows": 319,
+          "completed_windows": 31
+        },
+        "gaussian": {
+          "frames": 9064,
+          "over_budget": false,
+          "mean_regret": 0.00022150130042727163,
+          "wrong_windows": 306,
+          "completed_windows": 38
+        },
+        "learned": {
+          "frames": 9068,
+          "over_budget": false,
+          "mean_regret": 0.00022137054785148749,
+          "wrong_windows": 309,
+          "completed_windows": 40
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 0.00011092751423898228,
+          "wrong_windows": 169,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0026425442854914206,
+          "wrong_windows": 1244,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00025966715680797925,
+        "student": 0.00025966715680797925,
+        "gaussian": 0.00023745110217389937,
+        "learned": 0.00023568986628304522,
+        "oracle": 0.0001167554824926376
+      }
+    },
+    "22": {
+      "input_rows": 100828,
+      "invalid_rows": 0,
+      "retained_rows": 50400,
+      "stride_rows": 50414,
+      "windows": 2100,
+      "budget": 0.00020309090110029362,
+      "oracle_mse": 0.013496697141131489,
+      "reference_improvement": 0.002030909001002936,
+      "outcomes": {
+        "student": {
+          "frames": 8492,
+          "over_budget": false,
+          "mean_regret": 0.00012309045954727192,
+          "wrong_windows": 272,
+          "completed_windows": 46
+        },
+        "gaussian_scaled": {
+          "frames": 8492,
+          "over_budget": false,
+          "mean_regret": 0.00012309045954727192,
+          "wrong_windows": 272,
+          "completed_windows": 46
+        },
+        "gaussian": {
+          "frames": 8458,
+          "over_budget": false,
+          "mean_regret": 0.00014667634281848946,
+          "wrong_windows": 268,
+          "completed_windows": 29
+        },
+        "learned": {
+          "frames": 8480,
+          "over_budget": false,
+          "mean_regret": 0.00010166095283162767,
+          "wrong_windows": 269,
+          "completed_windows": 40
+        },
+        "fixed_count": {
+          "frames": 10500,
+          "over_budget": false,
+          "mean_regret": 6.99047116921912e-05,
+          "wrong_windows": 140,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12600,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2100
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.002030909001002936,
+          "wrong_windows": 1242,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00012309045954727192,
+        "student": 0.00012309045954727192,
+        "gaussian": 0.00011750989117041076,
+        "learned": 0.0001016609528316277,
+        "oracle": 4.34354769707378e-05
+      }
+    },
+    "31": {
+      "input_rows": 107825,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53913,
+      "windows": 2246,
+      "budget": 0.00011709393880459916,
+      "oracle_mse": 0.010452400401971616,
+      "reference_improvement": 0.0011709393780459916,
+      "outcomes": {
+        "student": {
+          "frames": 8990,
+          "over_budget": false,
+          "mean_regret": 0.00010671630232578439,
+          "wrong_windows": 403,
+          "completed_windows": 3
+        },
+        "gaussian_scaled": {
+          "frames": 8990,
+          "over_budget": false,
+          "mean_regret": 0.00010671630232578439,
+          "wrong_windows": 403,
+          "completed_windows": 3
+        },
+        "gaussian": {
+          "frames": 9006,
+          "over_budget": false,
+          "mean_regret": 0.00010346663632593163,
+          "wrong_windows": 399,
+          "completed_windows": 11
+        },
+        "learned": {
+          "frames": 9002,
+          "over_budget": false,
+          "mean_regret": 9.939713625206277e-05,
+          "wrong_windows": 400,
+          "completed_windows": 9
+        },
+        "fixed_count": {
+          "frames": 11230,
+          "over_budget": false,
+          "mean_regret": 3.776945006186319e-05,
+          "wrong_windows": 209,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13476,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2246
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0011709393780459916,
+          "wrong_windows": 1206,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00010671630232578439,
+        "student": 0.00010671630232578439,
+        "gaussian": 0.00010830586770372783,
+        "learned": 0.00010769689176787318,
+        "oracle": 0.00010046321108293247
+      }
+    },
+    "1": {
+      "input_rows": 107596,
+      "invalid_rows": 0,
+      "retained_rows": 53784,
+      "stride_rows": 53798,
+      "windows": 2241,
+      "budget": 0.00032514585435353463,
+      "oracle_mse": 0.008045648468488239,
+      "reference_improvement": 0.003251458533535346,
+      "outcomes": {
+        "student": {
+          "frames": 8970,
+          "over_budget": false,
+          "mean_regret": 0.000288470686746309,
+          "wrong_windows": 415,
+          "completed_windows": 3
+        },
+        "gaussian_scaled": {
+          "frames": 8970,
+          "over_budget": false,
+          "mean_regret": 0.000288470686746309,
+          "wrong_windows": 415,
+          "completed_windows": 3
+        },
+        "gaussian": {
+          "frames": 9050,
+          "over_budget": false,
+          "mean_regret": 0.0002492212349701415,
+          "wrong_windows": 399,
+          "completed_windows": 43
+        },
+        "learned": {
+          "frames": 8990,
+          "over_budget": false,
+          "mean_regret": 0.0002863707148517474,
+          "wrong_windows": 413,
+          "completed_windows": 13
+        },
+        "fixed_count": {
+          "frames": 11205,
+          "over_budget": false,
+          "mean_regret": 8.012720177568478e-05,
+          "wrong_windows": 196,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13446,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2241
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.003251458533535346,
+          "wrong_windows": 1535,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.000288470686746309,
+        "student": 0.00028847068674630905,
+        "gaussian": 0.00030658430973886053,
+        "learned": 0.00029582269604005963,
+        "oracle": 0.00027544141729328946
+      }
+    },
+    "36": {
+      "input_rows": 107852,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53926,
+      "windows": 2246,
+      "budget": 0.00024077319974810652,
+      "oracle_mse": 0.01069166648308391,
+      "reference_improvement": 0.002407731987481065,
+      "outcomes": {
+        "student": {
+          "frames": 9048,
+          "over_budget": true,
+          "mean_regret": 0.00024144888544018497,
+          "wrong_windows": 419,
+          "completed_windows": 32
+        },
+        "gaussian_scaled": {
+          "frames": 9048,
+          "over_budget": true,
+          "mean_regret": 0.00024144888544018497,
+          "wrong_windows": 419,
+          "completed_windows": 32
+        },
+        "gaussian": {
+          "frames": 9130,
+          "over_budget": false,
+          "mean_regret": 0.00020086778615968255,
+          "wrong_windows": 398,
+          "completed_windows": 73
+        },
+        "learned": {
+          "frames": 9114,
+          "over_budget": false,
+          "mean_regret": 0.00021744232714119834,
+          "wrong_windows": 406,
+          "completed_windows": 65
+        },
+        "fixed_count": {
+          "frames": 11230,
+          "over_budget": false,
+          "mean_regret": 8.390330181198094e-05,
+          "wrong_windows": 207,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13476,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2246
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.002407731987481065,
+          "wrong_windows": 1316,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00024144888544018497,
+        "student": 0.00024144888544018491,
+        "gaussian": 0.0002523119136200912,
+        "learned": 0.0002464801906561761,
+        "oracle": 0.00013237942075324498
+      }
+    },
+    "41": {
+      "input_rows": 107892,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53946,
+      "windows": 2247,
+      "budget": 0.0002762345816244513,
+      "oracle_mse": 0.008311714715892395,
+      "reference_improvement": 0.002762345806244513,
+      "outcomes": {
+        "student": {
+          "frames": 9000,
+          "over_budget": false,
+          "mean_regret": 0.00013691750736527554,
+          "wrong_windows": 303,
+          "completed_windows": 6
+        },
+        "gaussian_scaled": {
+          "frames": 9000,
+          "over_budget": false,
+          "mean_regret": 0.00013691750736527554,
+          "wrong_windows": 303,
+          "completed_windows": 6
+        },
+        "gaussian": {
+          "frames": 9014,
+          "over_budget": false,
+          "mean_regret": 0.00013762748281885695,
+          "wrong_windows": 300,
+          "completed_windows": 13
+        },
+        "learned": {
+          "frames": 9000,
+          "over_budget": false,
+          "mean_regret": 0.0001505627696180172,
+          "wrong_windows": 303,
+          "completed_windows": 6
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 3.4332068906869254e-05,
+          "wrong_windows": 139,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.002762345806244513,
+          "wrong_windows": 1333,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00013691750736527554,
+        "student": 0.00013691750736527554,
+        "gaussian": 0.00014259054114646298,
+        "learned": 0.0001505627696180172,
+        "oracle": 0.00011073838641108768
+      }
+    },
+    "2": {
+      "input_rows": 107419,
+      "invalid_rows": 0,
+      "retained_rows": 53688,
+      "stride_rows": 53710,
+      "windows": 2237,
+      "budget": 0.0003221447188902608,
+      "oracle_mse": 0.007911702027401508,
+      "reference_improvement": 0.003221447178902608,
+      "outcomes": {
+        "student": {
+          "frames": 8960,
+          "over_budget": false,
+          "mean_regret": 0.00029907699175607164,
+          "wrong_windows": 356,
+          "completed_windows": 6
+        },
+        "gaussian_scaled": {
+          "frames": 8960,
+          "over_budget": false,
+          "mean_regret": 0.00029907699175607164,
+          "wrong_windows": 356,
+          "completed_windows": 6
+        },
+        "gaussian": {
+          "frames": 9096,
+          "over_budget": false,
+          "mean_regret": 0.00022992260594762015,
+          "wrong_windows": 324,
+          "completed_windows": 74
+        },
+        "learned": {
+          "frames": 9006,
+          "over_budget": false,
+          "mean_regret": 0.00027782448893470227,
+          "wrong_windows": 348,
+          "completed_windows": 29
+        },
+        "fixed_count": {
+          "frames": 11185,
+          "over_budget": false,
+          "mean_regret": 7.049678271789475e-05,
+          "wrong_windows": 143,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13422,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2237
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.003221447178902608,
+          "wrong_windows": 1585,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00029907699175607164,
+        "student": 0.0002990769917560716,
+        "gaussian": 0.00030742513370373564,
+        "learned": 0.0003054408264287065,
+        "oracle": 0.0002758883951312394
+      }
+    },
+    "16": {
+      "input_rows": 101914,
+      "invalid_rows": 0,
+      "retained_rows": 50952,
+      "stride_rows": 50957,
+      "windows": 2123,
+      "budget": 0.00042901013396751635,
+      "oracle_mse": 0.010858812603047592,
+      "reference_improvement": 0.004290101329675163,
+      "outcomes": {
+        "student": {
+          "frames": 8518,
+          "over_budget": false,
+          "mean_regret": 0.00031379446937513554,
+          "wrong_windows": 404,
+          "completed_windows": 13
+        },
+        "gaussian_scaled": {
+          "frames": 8518,
+          "over_budget": false,
+          "mean_regret": 0.00031379446937513554,
+          "wrong_windows": 404,
+          "completed_windows": 13
+        },
+        "gaussian": {
+          "frames": 8550,
+          "over_budget": false,
+          "mean_regret": 0.0003259179380382134,
+          "wrong_windows": 396,
+          "completed_windows": 29
+        },
+        "learned": {
+          "frames": 8524,
+          "over_budget": false,
+          "mean_regret": 0.0003112418357258028,
+          "wrong_windows": 402,
+          "completed_windows": 16
+        },
+        "fixed_count": {
+          "frames": 10615,
+          "over_budget": false,
+          "mean_regret": 8.453341458931389e-05,
+          "wrong_windows": 200,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12738,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2123
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.004290101329675163,
+          "wrong_windows": 1353,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00031379446937513554,
+        "student": 0.0003137944693751356,
+        "gaussian": 0.0003496293133965998,
+        "learned": 0.0003201419715081348,
+        "oracle": 0.0002072479006463107
+      }
+    },
+    "53": {
+      "input_rows": 107812,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53906,
+      "windows": 2246,
+      "budget": 0.00026040890960922193,
+      "oracle_mse": 0.012780354679595577,
+      "reference_improvement": 0.0026040890860922193,
+      "outcomes": {
+        "student": {
+          "frames": 9042,
+          "over_budget": false,
+          "mean_regret": 0.0002602524517795869,
+          "wrong_windows": 411,
+          "completed_windows": 29
+        },
+        "gaussian_scaled": {
+          "frames": 9042,
+          "over_budget": false,
+          "mean_regret": 0.0002602524517795869,
+          "wrong_windows": 411,
+          "completed_windows": 29
+        },
+        "gaussian": {
+          "frames": 9066,
+          "over_budget": true,
+          "mean_regret": 0.0002729970937620949,
+          "wrong_windows": 400,
+          "completed_windows": 41
+        },
+        "learned": {
+          "frames": 9066,
+          "over_budget": false,
+          "mean_regret": 0.00022520915794310042,
+          "wrong_windows": 403,
+          "completed_windows": 41
+        },
+        "fixed_count": {
+          "frames": 11230,
+          "over_budget": false,
+          "mean_regret": 4.861524277267731e-05,
+          "wrong_windows": 198,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13476,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2246
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0026040890860922193,
+          "wrong_windows": 1291,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002602524517795869,
+        "student": 0.0002602524517795869,
+        "gaussian": 0.0002848511649923177,
+        "learned": 0.00024821331728616767,
+        "oracle": 0.00016154373385287449
+      }
+    },
+    "28": {
+      "input_rows": 100808,
+      "invalid_rows": 0,
+      "retained_rows": 50400,
+      "stride_rows": 50404,
+      "windows": 2100,
+      "budget": 0.0001956600433902344,
+      "oracle_mse": 0.008964992908655493,
+      "reference_improvement": 0.001956600423902344,
+      "outcomes": {
+        "student": {
+          "frames": 8420,
+          "over_budget": true,
+          "mean_regret": 0.00021917617633322858,
+          "wrong_windows": 374,
+          "completed_windows": 10
+        },
+        "gaussian_scaled": {
+          "frames": 8420,
+          "over_budget": true,
+          "mean_regret": 0.00021917617633322858,
+          "wrong_windows": 374,
+          "completed_windows": 10
+        },
+        "gaussian": {
+          "frames": 8446,
+          "over_budget": true,
+          "mean_regret": 0.0002043852067379981,
+          "wrong_windows": 367,
+          "completed_windows": 23
+        },
+        "learned": {
+          "frames": 8444,
+          "over_budget": true,
+          "mean_regret": 0.00019953491808667986,
+          "wrong_windows": 367,
+          "completed_windows": 22
+        },
+        "fixed_count": {
+          "frames": 10500,
+          "over_budget": false,
+          "mean_regret": 6.292482944296332e-05,
+          "wrong_windows": 170,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12600,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2100
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.001956600423902344,
+          "wrong_windows": 1269,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00021917617633322858,
+        "student": 0.0002191761763332286,
+        "gaussian": 0.00021895352299428793,
+        "learned": 0.00021443954982095227,
+        "oracle": 0.00016575172167606193
+      }
+    },
+    "20": {
+      "input_rows": 107409,
+      "invalid_rows": 0,
+      "retained_rows": 53688,
+      "stride_rows": 53705,
+      "windows": 2237,
+      "budget": 0.00019325778759081598,
+      "oracle_mse": 0.010202132791936536,
+      "reference_improvement": 0.0019325778659081596,
+      "outcomes": {
+        "student": {
+          "frames": 8988,
+          "over_budget": true,
+          "mean_regret": 0.0002166304409732696,
+          "wrong_windows": 349,
+          "completed_windows": 20
+        },
+        "gaussian_scaled": {
+          "frames": 8988,
+          "over_budget": true,
+          "mean_regret": 0.0002166304409732696,
+          "wrong_windows": 349,
+          "completed_windows": 20
+        },
+        "gaussian": {
+          "frames": 9012,
+          "over_budget": false,
+          "mean_regret": 0.00018851888200715342,
+          "wrong_windows": 337,
+          "completed_windows": 32
+        },
+        "learned": {
+          "frames": 8996,
+          "over_budget": true,
+          "mean_regret": 0.00020356166536183157,
+          "wrong_windows": 346,
+          "completed_windows": 24
+        },
+        "fixed_count": {
+          "frames": 11185,
+          "over_budget": false,
+          "mean_regret": 5.6183363387497956e-05,
+          "wrong_windows": 121,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13422,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2237
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0019325778659081596,
+          "wrong_windows": 1433,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002166304409732696,
+        "student": 0.00021663044097326958,
+        "gaussian": 0.0002095707661391053,
+        "learned": 0.0002060082728349433,
+        "oracle": 0.00013984607653600938
+      }
+    },
+    "30": {
+      "input_rows": 107751,
+      "invalid_rows": 0,
+      "retained_rows": 53856,
+      "stride_rows": 53876,
+      "windows": 2244,
+      "budget": 0.00012374182914508678,
+      "oracle_mse": 0.0058705039584199,
+      "reference_improvement": 0.001237418281450868,
+      "outcomes": {
+        "student": {
+          "frames": 8978,
+          "over_budget": false,
+          "mean_regret": 0.00010464863649065923,
+          "wrong_windows": 355,
+          "completed_windows": 1
+        },
+        "gaussian_scaled": {
+          "frames": 8978,
+          "over_budget": false,
+          "mean_regret": 0.00010464863649065923,
+          "wrong_windows": 355,
+          "completed_windows": 1
+        },
+        "gaussian": {
+          "frames": 9012,
+          "over_budget": false,
+          "mean_regret": 8.48249572888658e-05,
+          "wrong_windows": 346,
+          "completed_windows": 18
+        },
+        "learned": {
+          "frames": 8980,
+          "over_budget": false,
+          "mean_regret": 0.00010464863649065923,
+          "wrong_windows": 355,
+          "completed_windows": 2
+        },
+        "fixed_count": {
+          "frames": 11220,
+          "over_budget": false,
+          "mean_regret": 2.324109956333149e-05,
+          "wrong_windows": 169,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13464,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2244
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.001237418281450868,
+          "wrong_windows": 1322,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00010464863649065923,
+        "student": 0.00010464863649065923,
+        "gaussian": 0.00010464863649065923,
+        "learned": 0.00010464863649065923,
+        "oracle": 9.734884644574428e-05
+      }
+    },
+    "37": {
+      "input_rows": 107581,
+      "invalid_rows": 0,
+      "retained_rows": 53784,
+      "stride_rows": 53791,
+      "windows": 2241,
+      "budget": 0.000159761058244138,
+      "oracle_mse": 0.006612694822569592,
+      "reference_improvement": 0.0015976105724413798,
+      "outcomes": {
+        "student": {
+          "frames": 8972,
+          "over_budget": false,
+          "mean_regret": 0.00012008597681718012,
+          "wrong_windows": 296,
+          "completed_windows": 4
+        },
+        "gaussian_scaled": {
+          "frames": 8972,
+          "over_budget": false,
+          "mean_regret": 0.00012008597681718012,
+          "wrong_windows": 296,
+          "completed_windows": 4
+        },
+        "gaussian": {
+          "frames": 9008,
+          "over_budget": false,
+          "mean_regret": 8.724725568566169e-05,
+          "wrong_windows": 283,
+          "completed_windows": 22
+        },
+        "learned": {
+          "frames": 8988,
+          "over_budget": false,
+          "mean_regret": 0.00011392652527293971,
+          "wrong_windows": 292,
+          "completed_windows": 12
+        },
+        "fixed_count": {
+          "frames": 11205,
+          "over_budget": false,
+          "mean_regret": 1.7740787584674754e-05,
+          "wrong_windows": 99,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13446,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2241
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0015976105724413798,
+          "wrong_windows": 1484,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00012008597681718012,
+        "student": 0.00012008597681718012,
+        "gaussian": 0.00011900874052753401,
+        "learned": 0.00012143621563735732,
+        "oracle": 0.00010151204345318697
+      }
+    },
+    "40": {
+      "input_rows": 107875,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53938,
+      "windows": 2247,
+      "budget": 0.000326023081046814,
+      "oracle_mse": 0.011679713536878241,
+      "reference_improvement": 0.00326023080046814,
+      "outcomes": {
+        "student": {
+          "frames": 8992,
+          "over_budget": false,
+          "mean_regret": 0.00022702261879311872,
+          "wrong_windows": 357,
+          "completed_windows": 2
+        },
+        "gaussian_scaled": {
+          "frames": 8992,
+          "over_budget": false,
+          "mean_regret": 0.00022702261879311872,
+          "wrong_windows": 357,
+          "completed_windows": 2
+        },
+        "gaussian": {
+          "frames": 9046,
+          "over_budget": false,
+          "mean_regret": 0.00020850909607350533,
+          "wrong_windows": 348,
+          "completed_windows": 29
+        },
+        "learned": {
+          "frames": 9000,
+          "over_budget": false,
+          "mean_regret": 0.00022020427883680095,
+          "wrong_windows": 356,
+          "completed_windows": 6
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 4.023193503351804e-05,
+          "wrong_windows": 139,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.00326023080046814,
+          "wrong_windows": 1486,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00022702261879311872,
+        "student": 0.00022702261879311872,
+        "gaussian": 0.00022969323081866791,
+        "learned": 0.00022969323081866791,
+        "oracle": 0.0002081973266223103
+      }
+    },
+    "29": {
+      "input_rows": 88740,
+      "invalid_rows": 0,
+      "retained_rows": 44352,
+      "stride_rows": 44370,
+      "windows": 1848,
+      "budget": 0.00022767196151079572,
+      "oracle_mse": 0.006069935072105503,
+      "reference_improvement": 0.002276719605107957,
+      "outcomes": {
+        "student": {
+          "frames": 7392,
+          "over_budget": false,
+          "mean_regret": 0.0002201142890252596,
+          "wrong_windows": 288,
+          "completed_windows": 0
+        },
+        "gaussian_scaled": {
+          "frames": 7392,
+          "over_budget": false,
+          "mean_regret": 0.0002201142890252596,
+          "wrong_windows": 288,
+          "completed_windows": 0
+        },
+        "gaussian": {
+          "frames": 7434,
+          "over_budget": false,
+          "mean_regret": 0.00019769848088298963,
+          "wrong_windows": 278,
+          "completed_windows": 21
+        },
+        "learned": {
+          "frames": 7398,
+          "over_budget": false,
+          "mean_regret": 0.00021890050705788448,
+          "wrong_windows": 287,
+          "completed_windows": 3
+        },
+        "fixed_count": {
+          "frames": 9240,
+          "over_budget": false,
+          "mean_regret": 5.314054202844311e-05,
+          "wrong_windows": 110,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 11088,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1848
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.002276719605107957,
+          "wrong_windows": 1310,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002201142890252596,
+        "student": 0.0002201142890252596,
+        "gaussian": 0.0002201142890252596,
+        "learned": 0.0002201142890252596,
+        "oracle": 0.0002201142890252596
+      }
+    },
+    "54": {
+      "input_rows": 107834,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53917,
+      "windows": 2246,
+      "budget": 0.00020182559491526333,
+      "oracle_mse": 0.004607862095211991,
+      "reference_improvement": 0.0020182559391526333,
+      "outcomes": {
+        "student": {
+          "frames": 8986,
+          "over_budget": false,
+          "mean_regret": 0.0001125767941786507,
+          "wrong_windows": 352,
+          "completed_windows": 1
+        },
+        "gaussian_scaled": {
+          "frames": 8986,
+          "over_budget": false,
+          "mean_regret": 0.0001125767941786507,
+          "wrong_windows": 352,
+          "completed_windows": 1
+        },
+        "gaussian": {
+          "frames": 9030,
+          "over_budget": false,
+          "mean_regret": 9.988993252823767e-05,
+          "wrong_windows": 342,
+          "completed_windows": 23
+        },
+        "learned": {
+          "frames": 8992,
+          "over_budget": false,
+          "mean_regret": 0.0001106144079799819,
+          "wrong_windows": 351,
+          "completed_windows": 4
+        },
+        "fixed_count": {
+          "frames": 11230,
+          "over_budget": false,
+          "mean_regret": 2.358252189738325e-05,
+          "wrong_windows": 168,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13476,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2246
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0020182559391526333,
+          "wrong_windows": 1344,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0001125767941786507,
+        "student": 0.0001125767941786507,
+        "gaussian": 0.0001125767941786507,
+        "learned": 0.0001125767941786507,
+        "oracle": 0.0001125767941786507
+      }
+    },
+    "63": {
+      "input_rows": 107864,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53932,
+      "windows": 2247,
+      "budget": 0.00012470112381270573,
+      "oracle_mse": 0.0069143996597214865,
+      "reference_improvement": 0.0012470112281270573,
+      "outcomes": {
+        "student": {
+          "frames": 9054,
+          "over_budget": false,
+          "mean_regret": 0.00012273958793737033,
+          "wrong_windows": 382,
+          "completed_windows": 33
+        },
+        "gaussian_scaled": {
+          "frames": 9054,
+          "over_budget": false,
+          "mean_regret": 0.00012273958793737033,
+          "wrong_windows": 382,
+          "completed_windows": 33
+        },
+        "gaussian": {
+          "frames": 9070,
+          "over_budget": false,
+          "mean_regret": 0.0001035739033928738,
+          "wrong_windows": 376,
+          "completed_windows": 41
+        },
+        "learned": {
+          "frames": 9076,
+          "over_budget": false,
+          "mean_regret": 0.0001093905857176279,
+          "wrong_windows": 380,
+          "completed_windows": 44
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 4.6915798747191856e-05,
+          "wrong_windows": 207,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0012470112281270573,
+          "wrong_windows": 1280,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00012273958793737033,
+        "student": 0.00012273958793737036,
+        "gaussian": 0.00010789508428706819,
+        "learned": 0.00011743499319036379,
+        "oracle": 5.914448024149193e-05
+      }
+    },
+    "58": {
+      "input_rows": 107833,
+      "invalid_rows": 0,
+      "retained_rows": 53904,
+      "stride_rows": 53917,
+      "windows": 2246,
+      "budget": 0.00022980841637477192,
+      "oracle_mse": 0.009914724587177017,
+      "reference_improvement": 0.002298084153747719,
+      "outcomes": {
+        "student": {
+          "frames": 8996,
+          "over_budget": false,
+          "mean_regret": 0.00017221984295257594,
+          "wrong_windows": 388,
+          "completed_windows": 6
+        },
+        "gaussian_scaled": {
+          "frames": 8996,
+          "over_budget": false,
+          "mean_regret": 0.00017221984295257594,
+          "wrong_windows": 388,
+          "completed_windows": 6
+        },
+        "gaussian": {
+          "frames": 9022,
+          "over_budget": false,
+          "mean_regret": 0.0001595361058006204,
+          "wrong_windows": 382,
+          "completed_windows": 19
+        },
+        "learned": {
+          "frames": 9006,
+          "over_budget": false,
+          "mean_regret": 0.00016255251660310009,
+          "wrong_windows": 383,
+          "completed_windows": 11
+        },
+        "fixed_count": {
+          "frames": 11230,
+          "over_budget": false,
+          "mean_regret": 4.111877319116254e-05,
+          "wrong_windows": 177,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13476,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2246
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.002298084153747719,
+          "wrong_windows": 1422,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00017221984295257594,
+        "student": 0.00017221984295257594,
+        "gaussian": 0.00017412903998945223,
+        "learned": 0.0001701914137186294,
+        "oracle": 0.00015410597295634275
+      }
+    },
+    "4": {
+      "input_rows": 103521,
+      "invalid_rows": 0,
+      "retained_rows": 51744,
+      "stride_rows": 51761,
+      "windows": 2156,
+      "budget": 0.00015401301035100344,
+      "oracle_mse": 0.006364072619071048,
+      "reference_improvement": 0.0015401300935100344,
+      "outcomes": {
+        "student": {
+          "frames": 8624,
+          "over_budget": false,
+          "mean_regret": 0.00013698389933095064,
+          "wrong_windows": 367,
+          "completed_windows": 0
+        },
+        "gaussian_scaled": {
+          "frames": 8624,
+          "over_budget": false,
+          "mean_regret": 0.00013698389933095064,
+          "wrong_windows": 367,
+          "completed_windows": 0
+        },
+        "gaussian": {
+          "frames": 8664,
+          "over_budget": false,
+          "mean_regret": 0.00012050289390530578,
+          "wrong_windows": 359,
+          "completed_windows": 20
+        },
+        "learned": {
+          "frames": 8630,
+          "over_budget": false,
+          "mean_regret": 0.00013698389933095064,
+          "wrong_windows": 367,
+          "completed_windows": 3
+        },
+        "fixed_count": {
+          "frames": 10780,
+          "over_budget": false,
+          "mean_regret": 2.984390337155627e-05,
+          "wrong_windows": 185,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12936,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2156
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0015401300935100344,
+          "wrong_windows": 1144,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00013698389933095064,
+        "student": 0.00013698389933095064,
+        "gaussian": 0.00013698389933095064,
+        "learned": 0.00013698389933095064,
+        "oracle": 0.00013698389933095064
+      }
+    },
+    "7": {
+      "input_rows": 105900,
+      "invalid_rows": 0,
+      "retained_rows": 52944,
+      "stride_rows": 52950,
+      "windows": 2206,
+      "budget": 0.00018480636109596374,
+      "oracle_mse": 0.011535974330991431,
+      "reference_improvement": 0.0018480636009596374,
+      "outcomes": {
+        "student": {
+          "frames": 8902,
+          "over_budget": true,
+          "mean_regret": 0.000279193827549431,
+          "wrong_windows": 412,
+          "completed_windows": 39
+        },
+        "gaussian_scaled": {
+          "frames": 8900,
+          "over_budget": true,
+          "mean_regret": 0.000279193827549431,
+          "wrong_windows": 412,
+          "completed_windows": 38
+        },
+        "gaussian": {
+          "frames": 8908,
+          "over_budget": true,
+          "mean_regret": 0.00024230530504581327,
+          "wrong_windows": 405,
+          "completed_windows": 42
+        },
+        "learned": {
+          "frames": 8928,
+          "over_budget": true,
+          "mean_regret": 0.00024184131028463657,
+          "wrong_windows": 404,
+          "completed_windows": 52
+        },
+        "fixed_count": {
+          "frames": 11030,
+          "over_budget": false,
+          "mean_regret": 0.00010015147860015449,
+          "wrong_windows": 221,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13236,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2206
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0018480636009596374,
+          "wrong_windows": 1165,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.000279193827549431,
+        "student": 0.0002801039892345726,
+        "gaussian": 0.0002519698221657818,
+        "learned": 0.00027082109730908497,
+        "oracle": 0.00012348074712210258
+      }
+    },
+    "60": {
+      "input_rows": 107881,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53941,
+      "windows": 2247,
+      "budget": 0.00021427645360508308,
+      "oracle_mse": 0.008429457483552736,
+      "reference_improvement": 0.0021427645260508306,
+      "outcomes": {
+        "student": {
+          "frames": 9014,
+          "over_budget": true,
+          "mean_regret": 0.0002725464564329671,
+          "wrong_windows": 404,
+          "completed_windows": 13
+        },
+        "gaussian_scaled": {
+          "frames": 9014,
+          "over_budget": true,
+          "mean_regret": 0.0002725464564329671,
+          "wrong_windows": 404,
+          "completed_windows": 13
+        },
+        "gaussian": {
+          "frames": 9078,
+          "over_budget": true,
+          "mean_regret": 0.0002396916410108172,
+          "wrong_windows": 390,
+          "completed_windows": 45
+        },
+        "learned": {
+          "frames": 9062,
+          "over_budget": true,
+          "mean_regret": 0.0002215016623132407,
+          "wrong_windows": 392,
+          "completed_windows": 37
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 6.106498667933892e-05,
+          "wrong_windows": 153,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0021427645260508306,
+          "wrong_windows": 1517,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002725464564329671,
+        "student": 0.000272546456432967,
+        "gaussian": 0.0002934932580162897,
+        "learned": 0.0002774007076120061,
+        "oracle": 0.00023514111530575536
+      }
+    },
+    "62": {
+      "input_rows": 107871,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53936,
+      "windows": 2247,
+      "budget": 0.0003007114708344047,
+      "oracle_mse": 0.011424213945473742,
+      "reference_improvement": 0.003007114698344047,
+      "outcomes": {
+        "student": {
+          "frames": 9024,
+          "over_budget": true,
+          "mean_regret": 0.0003278478236515239,
+          "wrong_windows": 396,
+          "completed_windows": 18
+        },
+        "gaussian_scaled": {
+          "frames": 9024,
+          "over_budget": true,
+          "mean_regret": 0.0003278478236515239,
+          "wrong_windows": 396,
+          "completed_windows": 18
+        },
+        "gaussian": {
+          "frames": 9030,
+          "over_budget": true,
+          "mean_regret": 0.00036165128759051135,
+          "wrong_windows": 392,
+          "completed_windows": 21
+        },
+        "learned": {
+          "frames": 9046,
+          "over_budget": false,
+          "mean_regret": 0.0002890188100490007,
+          "wrong_windows": 390,
+          "completed_windows": 29
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 0.0001124001724469376,
+          "wrong_windows": 164,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.003007114698344047,
+          "wrong_windows": 1428,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0003278478236515239,
+        "student": 0.00032784782365152386,
+        "gaussian": 0.0003646676303567508,
+        "learned": 0.00034234651556454103,
+        "oracle": 0.0002008496333749723
+      }
+    },
+    "8": {
+      "input_rows": 102631,
+      "invalid_rows": 0,
+      "retained_rows": 51312,
+      "stride_rows": 51316,
+      "windows": 2138,
+      "budget": 0.000291632384855661,
+      "oracle_mse": 0.013306544064450901,
+      "reference_improvement": 0.00291632383855661,
+      "outcomes": {
+        "student": {
+          "frames": 8584,
+          "over_budget": true,
+          "mean_regret": 0.0005570116175590738,
+          "wrong_windows": 379,
+          "completed_windows": 16
+        },
+        "gaussian_scaled": {
+          "frames": 8584,
+          "over_budget": true,
+          "mean_regret": 0.0005570116175590738,
+          "wrong_windows": 379,
+          "completed_windows": 16
+        },
+        "gaussian": {
+          "frames": 8616,
+          "over_budget": true,
+          "mean_regret": 0.0005389735303084313,
+          "wrong_windows": 368,
+          "completed_windows": 32
+        },
+        "learned": {
+          "frames": 8604,
+          "over_budget": true,
+          "mean_regret": 0.0005556543519004463,
+          "wrong_windows": 375,
+          "completed_windows": 26
+        },
+        "fixed_count": {
+          "frames": 10690,
+          "over_budget": false,
+          "mean_regret": 0.0002501176454286017,
+          "wrong_windows": 172,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12828,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2138
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.00291632383855661,
+          "wrong_windows": 1322,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0005570116175590738,
+        "student": 0.0005570116175590738,
+        "gaussian": 0.0005651357779943967,
+        "learned": 0.0005719600420164195,
+        "oracle": 0.0002068652670557274
+      }
+    },
+    "33": {
+      "input_rows": 107906,
+      "invalid_rows": 0,
+      "retained_rows": 53952,
+      "stride_rows": 53953,
+      "windows": 2248,
+      "budget": 0.0005157419303717687,
+      "oracle_mse": 0.016193591783866083,
+      "reference_improvement": 0.005157419293717686,
+      "outcomes": {
+        "student": {
+          "frames": 9092,
+          "over_budget": true,
+          "mean_regret": 0.000733401834607538,
+          "wrong_windows": 448,
+          "completed_windows": 50
+        },
+        "gaussian_scaled": {
+          "frames": 9092,
+          "over_budget": true,
+          "mean_regret": 0.000733401834607538,
+          "wrong_windows": 448,
+          "completed_windows": 50
+        },
+        "gaussian": {
+          "frames": 9138,
+          "over_budget": true,
+          "mean_regret": 0.0007111436674050305,
+          "wrong_windows": 433,
+          "completed_windows": 73
+        },
+        "learned": {
+          "frames": 9142,
+          "over_budget": true,
+          "mean_regret": 0.0006983560031464664,
+          "wrong_windows": 436,
+          "completed_windows": 75
+        },
+        "fixed_count": {
+          "frames": 11240,
+          "over_budget": false,
+          "mean_regret": 0.0002532485303073971,
+          "wrong_windows": 253,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13488,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2248
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.005157419293717686,
+          "wrong_windows": 1246,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.000733401834607538,
+        "student": 0.000733401834607538,
+        "gaussian": 0.0007641469898140176,
+        "learned": 0.0007661557548920898,
+        "oracle": 0.000249505863732384
+      }
+    },
+    "12": {
+      "input_rows": 105433,
+      "invalid_rows": 0,
+      "retained_rows": 52704,
+      "stride_rows": 52717,
+      "windows": 2196,
+      "budget": 0.00020095030709028862,
+      "oracle_mse": 0.008269563025143463,
+      "reference_improvement": 0.002009503060902886,
+      "outcomes": {
+        "student": {
+          "frames": 8794,
+          "over_budget": false,
+          "mean_regret": 0.00016300752261381795,
+          "wrong_windows": 336,
+          "completed_windows": 5
+        },
+        "gaussian_scaled": {
+          "frames": 8794,
+          "over_budget": false,
+          "mean_regret": 0.00016300752261381795,
+          "wrong_windows": 336,
+          "completed_windows": 5
+        },
+        "gaussian": {
+          "frames": 8824,
+          "over_budget": false,
+          "mean_regret": 0.00015238414773398882,
+          "wrong_windows": 329,
+          "completed_windows": 20
+        },
+        "learned": {
+          "frames": 8812,
+          "over_budget": false,
+          "mean_regret": 0.00015377502767536104,
+          "wrong_windows": 333,
+          "completed_windows": 14
+        },
+        "fixed_count": {
+          "frames": 10980,
+          "over_budget": false,
+          "mean_regret": 4.302177497002171e-05,
+          "wrong_windows": 159,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13176,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2196
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.002009503060902886,
+          "wrong_windows": 1247,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00016300752261381795,
+        "student": 0.00016300752261381795,
+        "gaussian": 0.0001636583025242183,
+        "learned": 0.0001648245248274039,
+        "oracle": 0.00014604737595713538
+      }
+    },
+    "39": {
+      "input_rows": 107744,
+      "invalid_rows": 0,
+      "retained_rows": 53856,
+      "stride_rows": 53872,
+      "windows": 2244,
+      "budget": 0.00014140827825194084,
+      "oracle_mse": 0.008407252166977028,
+      "reference_improvement": 0.0014140827725194084,
+      "outcomes": {
+        "student": {
+          "frames": 8978,
+          "over_budget": false,
+          "mean_regret": 0.0001084771456845801,
+          "wrong_windows": 336,
+          "completed_windows": 1
+        },
+        "gaussian_scaled": {
+          "frames": 8978,
+          "over_budget": false,
+          "mean_regret": 0.0001084771456845801,
+          "wrong_windows": 336,
+          "completed_windows": 1
+        },
+        "gaussian": {
+          "frames": 9008,
+          "over_budget": false,
+          "mean_regret": 9.241542226485851e-05,
+          "wrong_windows": 328,
+          "completed_windows": 16
+        },
+        "learned": {
+          "frames": 8978,
+          "over_budget": false,
+          "mean_regret": 0.0001084771456845801,
+          "wrong_windows": 336,
+          "completed_windows": 1
+        },
+        "fixed_count": {
+          "frames": 11220,
+          "over_budget": false,
+          "mean_regret": 1.7969062551532757e-05,
+          "wrong_windows": 133,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13464,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2244
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0014140827725194084,
+          "wrong_windows": 1296,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0001084771456845801,
+        "student": 0.0001084771456845801,
+        "gaussian": 0.0001084771456845801,
+        "learned": 0.0001084771456845801,
+        "oracle": 0.0001048898759039011
+      }
+    },
+    "3": {
+      "input_rows": 95825,
+      "invalid_rows": 0,
+      "retained_rows": 47904,
+      "stride_rows": 47913,
+      "windows": 1996,
+      "budget": 0.00020768772150883046,
+      "oracle_mse": 0.007989051449960998,
+      "reference_improvement": 0.0020768772050883044,
+      "outcomes": {
+        "student": {
+          "frames": 8038,
+          "over_budget": false,
+          "mean_regret": 0.00017196487983900928,
+          "wrong_windows": 256,
+          "completed_windows": 27
+        },
+        "gaussian_scaled": {
+          "frames": 8038,
+          "over_budget": false,
+          "mean_regret": 0.00017196487983900928,
+          "wrong_windows": 256,
+          "completed_windows": 27
+        },
+        "gaussian": {
+          "frames": 8080,
+          "over_budget": false,
+          "mean_regret": 0.00014339547714831263,
+          "wrong_windows": 244,
+          "completed_windows": 48
+        },
+        "learned": {
+          "frames": 8084,
+          "over_budget": false,
+          "mean_regret": 0.00015857059253208947,
+          "wrong_windows": 251,
+          "completed_windows": 50
+        },
+        "fixed_count": {
+          "frames": 9980,
+          "over_budget": false,
+          "mean_regret": 4.0017789663873455e-05,
+          "wrong_windows": 110,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 11976,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1996
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0020768772050883044,
+          "wrong_windows": 1222,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00017196487983900928,
+        "student": 0.00017196487983900928,
+        "gaussian": 0.00016111479622847293,
+        "learned": 0.00017389455901579927,
+        "oracle": 9.420254337387692e-05
+      }
+    },
+    "18": {
+      "input_rows": 105944,
+      "invalid_rows": 0,
+      "retained_rows": 52968,
+      "stride_rows": 52972,
+      "windows": 2207,
+      "budget": 0.00018383518640742588,
+      "oracle_mse": 0.006706346181779415,
+      "reference_improvement": 0.0018383518540742588,
+      "outcomes": {
+        "student": {
+          "frames": 8830,
+          "over_budget": true,
+          "mean_regret": 0.00020527132257182115,
+          "wrong_windows": 367,
+          "completed_windows": 1
+        },
+        "gaussian_scaled": {
+          "frames": 8830,
+          "over_budget": true,
+          "mean_regret": 0.00020527132257182115,
+          "wrong_windows": 367,
+          "completed_windows": 1
+        },
+        "gaussian": {
+          "frames": 8886,
+          "over_budget": false,
+          "mean_regret": 0.0001704088427378412,
+          "wrong_windows": 352,
+          "completed_windows": 29
+        },
+        "learned": {
+          "frames": 8860,
+          "over_budget": true,
+          "mean_regret": 0.00018488287698906637,
+          "wrong_windows": 360,
+          "completed_windows": 16
+        },
+        "fixed_count": {
+          "frames": 11035,
+          "over_budget": false,
+          "mean_regret": 4.609035344200509e-05,
+          "wrong_windows": 176,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13242,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2207
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0018383518540742588,
+          "wrong_windows": 1464,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00020527132257182115,
+        "student": 0.00020527132257182115,
+        "gaussian": 0.00020330260036478042,
+        "learned": 0.00020420981938570556,
+        "oracle": 0.00019737152089105802
+      }
+    },
+    "55": {
+      "input_rows": 107307,
+      "invalid_rows": 0,
+      "retained_rows": 53640,
+      "stride_rows": 53654,
+      "windows": 2235,
+      "budget": 0.00024001467327450308,
+      "oracle_mse": 0.00986760202423202,
+      "reference_improvement": 0.0024001467227450306,
+      "outcomes": {
+        "student": {
+          "frames": 9014,
+          "over_budget": false,
+          "mean_regret": 0.00020790438684404177,
+          "wrong_windows": 348,
+          "completed_windows": 37
+        },
+        "gaussian_scaled": {
+          "frames": 9014,
+          "over_budget": false,
+          "mean_regret": 0.00020790438684404177,
+          "wrong_windows": 348,
+          "completed_windows": 37
+        },
+        "gaussian": {
+          "frames": 9026,
+          "over_budget": false,
+          "mean_regret": 0.00018126282298039064,
+          "wrong_windows": 339,
+          "completed_windows": 43
+        },
+        "learned": {
+          "frames": 9034,
+          "over_budget": false,
+          "mean_regret": 0.00017140249334377813,
+          "wrong_windows": 338,
+          "completed_windows": 47
+        },
+        "fixed_count": {
+          "frames": 11175,
+          "over_budget": false,
+          "mean_regret": 6.67148405365227e-05,
+          "wrong_windows": 159,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13410,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2235
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0024001467227450306,
+          "wrong_windows": 1437,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00020790438684404177,
+        "student": 0.00020790438684404174,
+        "gaussian": 0.00018126282298039064,
+        "learned": 0.00019036468989588553,
+        "oracle": 7.937272758087291e-05
+      }
+    },
+    "59": {
+      "input_rows": 107871,
+      "invalid_rows": 0,
+      "retained_rows": 53928,
+      "stride_rows": 53936,
+      "windows": 2247,
+      "budget": 9.990372610016859e-05,
+      "oracle_mse": 0.004560304484602169,
+      "reference_improvement": 0.000999037251001686,
+      "outcomes": {
+        "student": {
+          "frames": 8988,
+          "over_budget": false,
+          "mean_regret": 6.273248134671589e-05,
+          "wrong_windows": 324,
+          "completed_windows": 0
+        },
+        "gaussian_scaled": {
+          "frames": 8988,
+          "over_budget": false,
+          "mean_regret": 6.273248134671589e-05,
+          "wrong_windows": 324,
+          "completed_windows": 0
+        },
+        "gaussian": {
+          "frames": 9014,
+          "over_budget": false,
+          "mean_regret": 5.5246117364929975e-05,
+          "wrong_windows": 317,
+          "completed_windows": 13
+        },
+        "learned": {
+          "frames": 8994,
+          "over_budget": false,
+          "mean_regret": 5.558971964512685e-05,
+          "wrong_windows": 322,
+          "completed_windows": 3
+        },
+        "fixed_count": {
+          "frames": 11235,
+          "over_budget": false,
+          "mean_regret": 1.2563432284591301e-05,
+          "wrong_windows": 129,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13482,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2247
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.000999037251001686,
+          "wrong_windows": 1381,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 6.273248134671589e-05,
+        "student": 6.273248134671589e-05,
+        "gaussian": 6.273248134671589e-05,
+        "learned": 6.273248134671589e-05,
+        "oracle": 6.273248134671589e-05
+      }
+    },
+    "9": {
+      "input_rows": 99348,
+      "invalid_rows": 0,
+      "retained_rows": 49656,
+      "stride_rows": 49674,
+      "windows": 2069,
+      "budget": 0.0005375568249873,
+      "oracle_mse": 0.016494430749180194,
+      "reference_improvement": 0.005375568239872999,
+      "outcomes": {
+        "student": {
+          "frames": 8344,
+          "over_budget": false,
+          "mean_regret": 0.0003275880580118754,
+          "wrong_windows": 379,
+          "completed_windows": 34
+        },
+        "gaussian_scaled": {
+          "frames": 8344,
+          "over_budget": false,
+          "mean_regret": 0.0003275880580118754,
+          "wrong_windows": 379,
+          "completed_windows": 34
+        },
+        "gaussian": {
+          "frames": 8362,
+          "over_budget": false,
+          "mean_regret": 0.0003674867431995257,
+          "wrong_windows": 373,
+          "completed_windows": 43
+        },
+        "learned": {
+          "frames": 8362,
+          "over_budget": false,
+          "mean_regret": 0.000343489241017157,
+          "wrong_windows": 375,
+          "completed_windows": 43
+        },
+        "fixed_count": {
+          "frames": 10345,
+          "over_budget": false,
+          "mean_regret": 0.00013193078873781084,
+          "wrong_windows": 198,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12414,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2069
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.005375568239872999,
+          "wrong_windows": 1266,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0003275880580118754,
+        "student": 0.0003275880580118754,
+        "gaussian": 0.0003728633384473095,
+        "learned": 0.00036353922804868217,
+        "oracle": 0.00012967464153124705
+      }
+    },
+    "32": {
+      "input_rows": 99547,
+      "invalid_rows": 0,
+      "retained_rows": 49752,
+      "stride_rows": 49774,
+      "windows": 2073,
+      "budget": 0.00024760374633669746,
+      "oracle_mse": 0.011057994649230487,
+      "reference_improvement": 0.0024760374533669745,
+      "outcomes": {
+        "student": {
+          "frames": 8316,
+          "over_budget": true,
+          "mean_regret": 0.0002689934739581733,
+          "wrong_windows": 361,
+          "completed_windows": 12
+        },
+        "gaussian_scaled": {
+          "frames": 8316,
+          "over_budget": true,
+          "mean_regret": 0.0002689934739581733,
+          "wrong_windows": 361,
+          "completed_windows": 12
+        },
+        "gaussian": {
+          "frames": 8370,
+          "over_budget": false,
+          "mean_regret": 0.00020779220811055303,
+          "wrong_windows": 346,
+          "completed_windows": 39
+        },
+        "learned": {
+          "frames": 8356,
+          "over_budget": false,
+          "mean_regret": 0.00022394923842527692,
+          "wrong_windows": 355,
+          "completed_windows": 32
+        },
+        "fixed_count": {
+          "frames": 10365,
+          "over_budget": false,
+          "mean_regret": 4.2084816322071265e-05,
+          "wrong_windows": 154,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12438,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2073
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0024760374533669745,
+          "wrong_windows": 1276,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002689934739581733,
+        "student": 0.00026899347395817336,
+        "gaussian": 0.00026781187541857245,
+        "learned": 0.00024215991473750458,
+        "oracle": 0.00020876484390801629
+      }
+    },
+    "42": {
+      "input_rows": 107789,
+      "invalid_rows": 0,
+      "retained_rows": 53880,
+      "stride_rows": 53895,
+      "windows": 2245,
+      "budget": 0.00015429099518386724,
+      "oracle_mse": 0.014992237606931197,
+      "reference_improvement": 0.0015429099418386722,
+      "outcomes": {
+        "student": {
+          "frames": 9074,
+          "over_budget": true,
+          "mean_regret": 0.0002146757357460803,
+          "wrong_windows": 337,
+          "completed_windows": 47
+        },
+        "gaussian_scaled": {
+          "frames": 9074,
+          "over_budget": true,
+          "mean_regret": 0.0002146757357460803,
+          "wrong_windows": 337,
+          "completed_windows": 47
+        },
+        "gaussian": {
+          "frames": 9022,
+          "over_budget": true,
+          "mean_regret": 0.0002631838331971591,
+          "wrong_windows": 338,
+          "completed_windows": 21
+        },
+        "learned": {
+          "frames": 9056,
+          "over_budget": true,
+          "mean_regret": 0.00022763748068768176,
+          "wrong_windows": 335,
+          "completed_windows": 38
+        },
+        "fixed_count": {
+          "frames": 11225,
+          "over_budget": false,
+          "mean_regret": 6.484239451219684e-05,
+          "wrong_windows": 140,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13470,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2245
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0015429099418386722,
+          "wrong_windows": 1469,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002146757357460803,
+        "student": 0.00021467573574608027,
+        "gaussian": 0.0002507842775539876,
+        "learned": 0.00020612116228358628,
+        "oracle": 6.504113541676817e-05
+      }
+    },
+    "5": {
+      "input_rows": 102529,
+      "invalid_rows": 0,
+      "retained_rows": 51264,
+      "stride_rows": 51265,
+      "windows": 2136,
+      "budget": 0.00015413626890593748,
+      "oracle_mse": 0.007339907159721965,
+      "reference_improvement": 0.0015413626790593746,
+      "outcomes": {
+        "student": {
+          "frames": 8560,
+          "over_budget": false,
+          "mean_regret": 0.00011669680785432685,
+          "wrong_windows": 323,
+          "completed_windows": 8
+        },
+        "gaussian_scaled": {
+          "frames": 8560,
+          "over_budget": false,
+          "mean_regret": 0.00011669680785432685,
+          "wrong_windows": 323,
+          "completed_windows": 8
+        },
+        "gaussian": {
+          "frames": 8570,
+          "over_budget": false,
+          "mean_regret": 0.00011366138190257725,
+          "wrong_windows": 321,
+          "completed_windows": 13
+        },
+        "learned": {
+          "frames": 8570,
+          "over_budget": false,
+          "mean_regret": 0.00011844196681004259,
+          "wrong_windows": 323,
+          "completed_windows": 13
+        },
+        "fixed_count": {
+          "frames": 10680,
+          "over_budget": false,
+          "mean_regret": 2.658227662586787e-05,
+          "wrong_windows": 158,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12816,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2136
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0015413626790593746,
+          "wrong_windows": 1207,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00011669680785432685,
+        "student": 0.00011669680785432683,
+        "gaussian": 0.00011398499326482733,
+        "learned": 0.00011850412467927555,
+        "oracle": 9.553514732147915e-05
+      }
+    },
+    "66": {
+      "input_rows": 105150,
+      "invalid_rows": 0,
+      "retained_rows": 52560,
+      "stride_rows": 52575,
+      "windows": 2190,
+      "budget": 0.00020927061352480166,
+      "oracle_mse": 0.007651507179203153,
+      "reference_improvement": 0.0020927061252480166,
+      "outcomes": {
+        "student": {
+          "frames": 8768,
+          "over_budget": true,
+          "mean_regret": 0.0002582221680307218,
+          "wrong_windows": 350,
+          "completed_windows": 4
+        },
+        "gaussian_scaled": {
+          "frames": 8768,
+          "over_budget": true,
+          "mean_regret": 0.0002582221680307218,
+          "wrong_windows": 350,
+          "completed_windows": 4
+        },
+        "gaussian": {
+          "frames": 8814,
+          "over_budget": true,
+          "mean_regret": 0.0002310034576510354,
+          "wrong_windows": 338,
+          "completed_windows": 27
+        },
+        "learned": {
+          "frames": 8796,
+          "over_budget": true,
+          "mean_regret": 0.0002532353424808417,
+          "wrong_windows": 347,
+          "completed_windows": 18
+        },
+        "fixed_count": {
+          "frames": 10950,
+          "over_budget": false,
+          "mean_regret": 5.487903447721866e-05,
+          "wrong_windows": 164,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 13140,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2190
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0020927061252480166,
+          "wrong_windows": 1327,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0002582221680307218,
+        "student": 0.0002582221680307218,
+        "gaussian": 0.00025668252381381783,
+        "learned": 0.0002582221680307218,
+        "oracle": 0.00021985738583366025
+      }
+    },
+    "6": {
+      "input_rows": 102768,
+      "invalid_rows": 0,
+      "retained_rows": 51384,
+      "stride_rows": 51384,
+      "windows": 2141,
+      "budget": 0.00035270758925117916,
+      "oracle_mse": 0.016825303753872752,
+      "reference_improvement": 0.0035270758825117917,
+      "outcomes": {
+        "student": {
+          "frames": 8640,
+          "over_budget": true,
+          "mean_regret": 0.0004483222906025254,
+          "wrong_windows": 385,
+          "completed_windows": 38
+        },
+        "gaussian_scaled": {
+          "frames": 8640,
+          "over_budget": true,
+          "mean_regret": 0.0004483222906025254,
+          "wrong_windows": 385,
+          "completed_windows": 38
+        },
+        "gaussian": {
+          "frames": 8674,
+          "over_budget": true,
+          "mean_regret": 0.0004200057290792509,
+          "wrong_windows": 374,
+          "completed_windows": 55
+        },
+        "learned": {
+          "frames": 8676,
+          "over_budget": true,
+          "mean_regret": 0.00042377314491482624,
+          "wrong_windows": 376,
+          "completed_windows": 56
+        },
+        "fixed_count": {
+          "frames": 10705,
+          "over_budget": false,
+          "mean_regret": 0.00013375812126719213,
+          "wrong_windows": 184,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12846,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2141
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0035270758825117917,
+          "wrong_windows": 1229,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.0004483222906025254,
+        "student": 0.00044832229060252536,
+        "gaussian": 0.00044380023604978497,
+        "learned": 0.00045410704534185314,
+        "oracle": 0.00019533668661350921
+      }
+    },
+    "25": {
+      "input_rows": 101429,
+      "invalid_rows": 0,
+      "retained_rows": 50712,
+      "stride_rows": 50715,
+      "windows": 2113,
+      "budget": 0.00018122103860443434,
+      "oracle_mse": 0.011296227883777201,
+      "reference_improvement": 0.0018122103760443433,
+      "outcomes": {
+        "student": {
+          "frames": 8458,
+          "over_budget": true,
+          "mean_regret": 0.00018152901636237398,
+          "wrong_windows": 328,
+          "completed_windows": 3
+        },
+        "gaussian_scaled": {
+          "frames": 8458,
+          "over_budget": true,
+          "mean_regret": 0.00018152901636237398,
+          "wrong_windows": 328,
+          "completed_windows": 3
+        },
+        "gaussian": {
+          "frames": 8502,
+          "over_budget": false,
+          "mean_regret": 0.00015470167496958362,
+          "wrong_windows": 318,
+          "completed_windows": 25
+        },
+        "learned": {
+          "frames": 8518,
+          "over_budget": false,
+          "mean_regret": 0.0001627008167987214,
+          "wrong_windows": 319,
+          "completed_windows": 33
+        },
+        "fixed_count": {
+          "frames": 10565,
+          "over_budget": false,
+          "mean_regret": 3.552077276089219e-05,
+          "wrong_windows": 130,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12678,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2113
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0018122103760443433,
+          "wrong_windows": 1240,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00018152901636237398,
+        "student": 0.00018152901636237398,
+        "gaussian": 0.00017515503924333756,
+        "learned": 0.00018037037032439228,
+        "oracle": 0.00015954974676791347
+      }
+    },
+    "27": {
+      "input_rows": 100876,
+      "invalid_rows": 0,
+      "retained_rows": 50424,
+      "stride_rows": 50438,
+      "windows": 2101,
+      "budget": 0.00018813213482071937,
+      "oracle_mse": 0.00894000917519017,
+      "reference_improvement": 0.0018813213382071936,
+      "outcomes": {
+        "student": {
+          "frames": 8436,
+          "over_budget": true,
+          "mean_regret": 0.00020127809933475344,
+          "wrong_windows": 376,
+          "completed_windows": 16
+        },
+        "gaussian_scaled": {
+          "frames": 8436,
+          "over_budget": true,
+          "mean_regret": 0.00020127809933475344,
+          "wrong_windows": 376,
+          "completed_windows": 16
+        },
+        "gaussian": {
+          "frames": 8458,
+          "over_budget": true,
+          "mean_regret": 0.00019089554629268067,
+          "wrong_windows": 370,
+          "completed_windows": 27
+        },
+        "learned": {
+          "frames": 8462,
+          "over_budget": true,
+          "mean_regret": 0.0001937793240468971,
+          "wrong_windows": 370,
+          "completed_windows": 29
+        },
+        "fixed_count": {
+          "frames": 10505,
+          "over_budget": false,
+          "mean_regret": 6.340049921219763e-05,
+          "wrong_windows": 183,
+          "completed_windows": 0
+        },
+        "full": {
+          "frames": 12606,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 2101
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0018813213382071936,
+          "wrong_windows": 1250,
+          "completed_windows": 0
+        }
+      },
+      "same_count": {
+        "gaussian_scaled": 0.00020127809933475344,
+        "student": 0.00020127809933475344,
+        "gaussian": 0.00019860700936586795,
+        "learned": 0.00020708841376157656,
+        "oracle": 0.00013979439805961521
+      }
+    }
+  },
+  "analytic_only_extra_pilots_saving": -0.10459137977689104
+}
