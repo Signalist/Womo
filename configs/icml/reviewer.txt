@@ -123,6 +123,8 @@ Independent KU-HAR terminal completion comparison: bash configs/icml/channel_ana
 This downloads the 188 MiB Mendeley Data raw trial archive, checks the publisher SHA-256 and rebuilds native_terminal.json.
 Independent PADS batch comparison: bash configs/icml/channel_analysis.sh native-batch
 Downloads the public PhysioNet manifest and left-wrist records only. An existing pads-left.zip or the full official pads.zip can be placed in cache/icml/native_batch. The analysis verifies every used member against the pinned publisher list and rebuilds native_batch.json.
+Independent Koya prefix-innovation comparison: bash configs/icml/channel_analysis.sh native-innovation
+Fetches the 101 MiB Figshare archive, checks its pinned SHA-256, parses only three accelerometer channels, and rebuilds native_innovation.json. Results identify participants only by internal split ordinals.
 Replays the 103 previously scored 2025 NOAA archives and the gas archive on a new frozen whole-unit split. It recomputes graph-reachable error maxima, the corrected half-window conformal rank, paid calibration read totals, and the exact post-replay assignment average. The gas source diagnostic only uses donor boards on calibration conditions. Offline stats rebuilds the main random-split summaries.
 
 Independent variable-budget and noise comparison: bash configs/icml/channel_analysis.sh native-budget

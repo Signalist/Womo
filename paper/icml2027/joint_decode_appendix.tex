@@ -817,6 +817,46 @@ The equal-total diagnostic reassigns the same 4,925 optional completions across 
 
 Two post-replay substitutions hold the same 4,925 completions fixed. Substituting true unit budgets while keeping learned regrets and the same ordering yields 29 budget violations and mean regret $1.73\times10^{-4}$. Substituting true window regrets in both the ordering and its remainder, while keeping predicted budgets, yields zero violations and mean regret $1.70\times10^{-6}$. To match the total exactly, take the largest pre-completion ratios across units while retaining each unit's prefix order on ties. The diagnosis separates the effect of the estimated denominator from the window-loss prediction in this archive. Both substitutions use complete targets.
 
+
+\subsection{Using prefix innovations to estimate remaining regret}\label{app:native-innovation}
+Write the target residual about the fixed forecast anchor as a Gaussian scale mixture with conditional covariance $A\Sigma$, where
+$A\sim\operatorname{InvGamma}(\nu/2,(\nu-2)/2)$ with the shape and scale convention. This gives unconditional covariance $\Sigma$. For the $d$ observed scalars $O$, let $Q=r_O^\top\Sigma_{OO}^{-1}r_O$. Multiplying the inverse-gamma density by the observed normal likelihood adds $d/2$ to the shape and $Q/2$ to the scale. The conditional mean of unread coordinates is the same linear prediction for every $A$. Thus the mean score gaps match the Gaussian decoder. A rival whose current expected score exceeds the winner by $m\ge0$ has an updated advantage distributed as $sT-m$, where $T$ has $\kappa=\nu+d$ degrees of freedom and
+\[
+s^2=v\frac{\nu-2+Q}{\nu+d}.
+\]
+Here $v$ is the Schur-complement gap variance in the Gaussian decoder. This is the conditional multivariate $t$ identity expressed in covariance units \citep{ding2016conditional}. At our four-frame floor, $d=12$ and the fixed choice $\nu=4$ gives $\kappa=16$.
+
+Let $f_\kappa,F_\kappa$ be the standardized $t$ density and CDF. The expected positive rival advantage is
+\[
+s\frac{\kappa+(m/s)^2}{\kappa-1}f_\kappa(m/s)
+-mF_\kappa(-m/s),
+\]
+with zero value when $s=0$. Integrating $z f_\kappa(z)$ over $z>m/s$ gives the first term. We use the larger of the two rival expectations. The maximum is between half and all of the expected complete-read regret under this model, by bounding the maximum of the two positive gains by their sum. The only window-specific scale update is $Q$. As a matched comparison, a Gaussian can use the correct conditional variance $s^2\kappa/(\kappa-2)$ while leaving tail shape Gaussian.
+
+Even with that variance, Gaussian priorities can incur an arbitrarily small fraction of the optimal one-purchase value under a $t$ model. With two forecasts, take the first window with $s=1$, variance $\sigma^2=\kappa/(\kappa-2)$ and margin $m\to\infty$. Its true value is at least $m\Pr(T>2m)$, of order $m^{1-\kappa}$. The moment-matched Gaussian priority is at most $\sigma\phi(m/\sigma)$. Give the second window margin zero and scale $\exp(-m^2/(4\sigma^2))$. The Gaussian priority selects the second for sufficiently large $m$, whose true value decays exponentially relative to the first. Two squared-error forecasts give any desired affine gap in a remaining scalar by choosing their difference and midpoint. This gives a boundary in the model's unbounded support. For the archive, the exact terminal rank from Appendix~\ref{app:native-terminal} is valid under exchangeability with any fixed fitted score.
+
+\paragraph{Locked handheld smartphone comparison.}
+Use the Koya University acceleration archive, with ten 30 Hz walking trials for each of 390 participants \citep{koya2025data,abdulrahman2026gait}. We segment each trial at invalid rows and keep nonoverlapping 24-frame windows with the usual 18-frame context. Only triaxial acceleration enters forecasting and verification. The disjoint participant counts are 30 for forecast fitting, 35 for fitting the direct regret comparator, 49 for calibration and 276 for testing. There are 36,851 test windows. Forecasts and the four-frame decoder are fixed across all acquisition rules. Every completion buys both remaining frames. The scale-only Gaussian shares the conditional variance of the $t$ model. The conventional Gaussian shares its gap means and uses the original Gaussian variance. The direct learned comparator uses the four-feature quadratic ridge from KU-HAR.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & Frames & Gain & Over & Saved \\
+\midrule
+Student & 4.670 & 97.02\% & 17/276 & 15.79\% \\
+Gaussian scale-only & 4.658 & 96.89\% & 19/276 & 15.93\% \\
+Direct learned & 4.638 & 96.06\% & 21/276 & 16.08\% \\
+Conventional Gaussian & 4.627 & 95.90\% & 28/276 & 16.19\% \\
+Fixed count & 5.000 & 95.57\% & 30/276 & 11.84\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Gain is the share of full-read MSE improvement retained. Saved charges both fitting groups and the calibration clients. The Student rule saves 6.59\% [6.27, 6.92] against the calibrated fixed count. It passes the observed safety and all-in cost gates. Charging the fitting and calibration reads as additional pilots instead gives 18.52\% more requests than full test service.
+
+At the Student rule's realized number of completions for each test participant, its mean regret is $6.84\times10^{-5}$. It reduces regret by 9.44\% [0.88, 18.60] against conventional Gaussian and 9.75\% [0.56, 19.21] against direct learned regret. Both paired contrasts favor the proposed ranking, and both point estimates are below the locked 15\% effect target. The scale-only Gaussian reduces regret by 9.60\% [1.14, 18.74] and 9.91\% [0.80, 19.38] against those controls at exactly the same counts. Student versus scale-only reduction is $-0.18$\% [$-1.07$,$0.96$]. These are paired participant-bootstrap intervals conditional on the realized calibration. This comparison finds an empirical benefit from the conditional variance adjustment.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

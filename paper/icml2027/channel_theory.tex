@@ -131,6 +131,10 @@ On 49 KU-HAR participants \citep{sikder2021kuhar,kuhar2021raw}, a gate trained t
 A cutoff for remaining predicted regret relative to a predicted participant budget can be calibrated exactly by its value at the last unsafe completion count. On 340 held-out PADS participants \citep{pads2024data,varghese2024pads}, the relative batch rule saves 21.66\% after charging all fitting and calibration clients, with 18 participants over budget. The global Gaussian priority uses 0.51\% fewer test frames and observes 31 violations. At equal total reads the pooled learned priority also has lower mean regret than the batch rule. The all-cost and observed-risk gates pass, and the matched advantage gate fails (Appendix~\ref{app:native-batch}).
 
 
+\paragraph{How observed prefix errors inform completion.}
+A one-scalar Mahalanobis innovation alters the remaining gap variance in a common-scale Student model while preserving the Gaussian decoder's conditional mean. Gaussian ranking can have an arbitrarily poor worst-case value ratio even with the correct conditional variance when tail shape differs (Appendix~\ref{app:native-innovation}). On 276 held-out handheld smartphone participants \citep{koya2025data,abdulrahman2026gait}, the innovation rule saves 15.79\% including both fitting and calibration cohorts, with 17 participants over budget. At equal optional counts it reduces regret by 9.44\% versus the original Gaussian priority and 9.75\% versus direct learned regret. These gains miss the locked 15\% effect target. A Gaussian with the same conditional variance produces nearly the same empirical gain.
+
+
 \section{Evidence on recorded measurements}
 \label{sec:native-evidence}
 All design choices use the issued forecasts, their prefixes, or a separate pilot. The evaluator uses the archived targets to enumerate losses under the allowed masks. Numerical values in Table~\ref{tab:native-evidence} describe matched readout budgets. Intervals resample the registered regions, conditions, or archived radius files.

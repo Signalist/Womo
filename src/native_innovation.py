@@ -119,6 +119,17 @@ def priorities(data, known, model, decoder, chol, learner, cfg):
     return primary
 
 
+def compare_regrets(candidate, rival, boot, relative=True):
+    diff = candidate-rival
+    out = {"candidate_minus_rival_interval": quantiles(diff[boot].mean(axis=1))}
+    if relative:
+        denominator = rival[boot].mean(axis=1)
+        out["reduction"] = float(1.-candidate.mean()/rival.mean()) if rival.mean() else None
+        out["reduction_interval"] = (quantiles(1.-candidate[boot].mean(axis=1)/denominator)
+                                     if np.all(denominator>0.) else None)
+    return out
+
+
 def summarize(cfg, groups, data, cuts, reference):
     test = [p for p in groups["test"] if "outcomes" in data[p]]
     counts = {name:sum(data[p]["windows"] for p in group) for name,group in groups.items()}
@@ -147,18 +158,16 @@ def summarize(cfg, groups, data, cuts, reference):
             calibration_co_service_saving=saved/(test_full+calibration) if name!="no_read" else 1.,
             extra_pilot_saving=(saved-(pilot if name in CALIBRATED else 0))/test_full)
     main = out[PRIMARY]
-    chosen = np.array([data[p]["same_count"][PRIMARY] for p in test])
-    chosen_draw = chosen[boot].mean(axis=1)
+    losses = {name: np.array([data[p]["same_count"][name] for p in test])
+              for name in (PRIMARY,*CONTROLS,"oracle")}
     matched = {}
     for name in (*CONTROLS,"oracle"):
-        rival = np.array([data[p]["same_count"][name] for p in test])
-        rival_draw = rival[boot].mean(axis=1)
-        delta = chosen-rival
+        rival = losses[name]
         matched[name] = dict(
-            mean_regret=float(rival.mean()), reduction=float(1.-chosen.mean()/rival.mean()) if rival.mean() else None,
-            reduction_interval=quantiles(1.-chosen_draw/rival_draw) if np.all(rival_draw>0.) else None,
-            learned_minus_rival_interval=quantiles(delta[boot].mean(axis=1)),
-            over_budget_units=int(sum(r>data[p]["budget"] for r,p in zip(rival,test))))
+            mean_regret=float(rival.mean()), over_budget_units=int(sum(r>data[p]["budget"] for r,p in zip(rival,test))),
+            **compare_regrets(losses[PRIMARY],rival,boot,relative=name!="oracle"))
+    scaled = {name: compare_regrets(losses["gaussian_scaled"],losses[name],boot)
+              for name in ("gaussian","learned")}
     candidate_reads,fixed_reads=test_reads[PRIMARY],test_reads["fixed_count"]
     fixed_den = fixed_reads[boot].mean(axis=1)
     fixed_ratios = np.divide(candidate_reads[boot].mean(axis=1),fixed_den,
@@ -177,7 +186,7 @@ def summarize(cfg, groups, data, cuts, reference):
         source_sha256=cfg["archive_sha256"], split=groups, windows=counts, eligible_test_people=len(test),
         reference=reference, cutoff_rank=int(np.ceil((1+sum("scores" in data[p] for p in groups["calibration"]))*(1.-cfg["alpha"]))),
         cutoffs={k:v if np.isfinite(v) else str(v) for k,v in cuts.items()},
-        outcomes=out, fixed_comparison=fixed, equal_cost=matched, gates=gates,
+        outcomes=out, fixed_comparison=fixed, equal_cost=matched, equal_cost_scaled_gaussian=scaled, gates=gates,
         primary_passed=all(gates.values()), people=data)
 
 
@@ -251,7 +260,7 @@ def run(cfg):
 
 def report(result):
     for key in ("eligible_test_people","windows","cutoff_rank","cutoffs","outcomes",
-                "fixed_comparison","equal_cost","gates","primary_passed"):
+                "fixed_comparison","equal_cost","equal_cost_scaled_gaussian","gates","primary_passed"):
         print(key,result[key])
 
 

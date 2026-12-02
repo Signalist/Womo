@@ -1119,5 +1119,20 @@
     "page_count": 74,
     "main_body_ends_on_page": 7,
     "text_members_inspected_for_workspace_identifiers": 546
+  },
+  "native_innovation_release": {
+    "archive_sha256": "df125da47ca58324db01a1119686521c6085e6afbe9c3d312a93af6c00d14ceb",
+    "release_members": 569,
+    "checksums_before_and_after_raw_replay": 568,
+    "publisher_koya_sha256": "0337826fabf0d4a7ca0be81e65049186b951a96139826923a3ad218526848c5d",
+    "rebuilt_outputs_sha256": {
+      "native_innovation.json": "9757fc8d885f0baae5a0c56065bae75aeb4156ac9050370e2b035bc7a0d93dbe"
+    },
+    "paper_sha256": "d34041feee4c5e8a706193980fa3335210b7e07f71016a26a816e7edc37dd951",
+    "clean_paper_sha256": "ae3d8ee135587bfc4e83b2e86f3732d4255e5cdbf0a86567a532546956f14a54",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 75,
+    "main_body_ends_on_page": 7,
+    "text_members_inspected_for_workspace_identifiers": 550
   }
 }
