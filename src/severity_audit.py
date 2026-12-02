@@ -2,7 +2,7 @@
 import argparse
 from fractions import Fraction
 import json
-from math import log, sqrt
+from math import expm1, log, log1p, sqrt
 from pathlib import Path
 
 import numpy as np
@@ -35,7 +35,32 @@ def upper_oracle(n, budget, core, sample, alpha=ALPHA):
                 total_only_upper=min(budget,float(core.sum())+estimated_tail+radius))
 
 
-def audit(scores,loss,scale,seed,save_rows=False):
+def kl_upper(mean, sample_count, alpha):
+    """Invert the one-sided bounded-population Chernoff inequality."""
+    target = log(1/float(alpha))/sample_count
+    if mean<=0:
+        return -expm1(-target)
+    lower,upper = min(1.,mean),1.
+    for _ in range(60):
+        mid = (lower+upper)/2
+        if not lower<mid<upper:
+            break
+        divergence = mean*log(mean/mid)+(1-mean)*(log1p(-mean)-log1p(-mid))
+        if divergence>target:
+            upper = mid
+        else:
+            lower = mid
+    return upper
+
+
+def refined_upper_oracle(n,b,core,sample):
+    tail_size = n-len(core)
+    integral = upper_oracle(n,b,core,sample,ALPHA/2)["upper"]
+    total = min(b,float(core.sum())+tail_size*kl_upper(float(sample.mean()),len(sample),ALPHA/2))
+    return dict(integral_split_upper=integral,kl_mass_upper=total,refined_upper=min(integral,total))
+
+
+def audit(scores,loss,scale,seed,save_rows=False,refine=False):
     b = len(scores)//4
     n = b*4
     loss = np.maximum(loss[:n],0)
@@ -71,6 +96,9 @@ def audit(scores,loss,scale,seed,save_rows=False):
                             uncapped_fraction=float(loss[paid].sum()/raw_oracle) if raw_oracle else 1.,
                             count_fraction=(h+x)/count_oracle if count_oracle else 1.,
                             count_certificate=(h+x)/count_upper if count_upper else 1.)
+        if refine:
+            new = refined_upper_oracle(n,b,severity[core],severity[sample])
+            result[name].update(new,refined_certificate=corrected/new["refined_upper"])
     direct = float(severity[proposal].sum())
     result["direct"] = dict(corrected=direct,certificate=direct/b,
                             fraction=direct/oracle if oracle else 1.,
@@ -78,7 +106,7 @@ def audit(scores,loss,scale,seed,save_rows=False):
                             count_fraction=int(positives[proposal].sum())/count_oracle if count_oracle else 1.)
     stats = dict(windows=n,budget=b,oracle=oracle,uncapped_oracle=raw_oracle,count_oracle=count_oracle,
                  clipped_count=int((loss>scale).sum()),positive_count=int(positives.sum()),
-                 policies=result,passes=result["severity"]["certificate"]>=.5 and
+                 policies=result,passes=result["severity"]["refined_certificate" if refine else "certificate"]>=.5 and
                  result["severity"]["corrected"]>=.9*direct)
     if save_rows:
         ledger = np.column_stack((scores[:n],loss,severity,
@@ -91,6 +119,8 @@ def audit(scores,loss,scale,seed,save_rows=False):
 def cohort(stage):
     if stage=="cal":
         year,tag = 2022,"sparse"
+    elif stage=="confirm":
+        year,tag = 2016,"severity_confirm"
     else:
         year,tag = 2017,"severity"
     weather = json.loads((CONFIG/f"{tag}_weather.json").read_text())
@@ -132,11 +162,29 @@ def evaluate():
     (RESULTS/"severity_audit.json").write_text(json.dumps(outcome,indent=2,allow_nan=False)+"\n")
 
 
+def confirm():
+    thresholds = json.loads(LOCK.read_text())
+    outcomes = {}
+    for index,(domain,score,loss,groups) in enumerate(cohort("confirm")):
+        result,ledger = audit(score,loss,thresholds[domain],907310+index,save_rows=True,refine=True)
+        outcomes[domain] = dict(**result,eligible_groups=groups)
+        np.savetxt(RESULTS/f"severity_confirm_{domain}_windows.csv",ledger,fmt=["%.17g"]*3+["%d"]*2,
+                   delimiter=",",header="priority,uncapped,severity,paid_severity,paid_count",comments="")
+    old = {}
+    for index,domain in enumerate(DOMAINS):
+        ledger = np.loadtxt(RESULTS/f"severity_{domain}_windows.csv",delimiter=",",skiprows=1)
+        old[domain] = audit(ledger[:,0],ledger[:,1],thresholds[domain],907210+index,refine=True)
+    outcomes["posthoc_first_round"] = old
+    (RESULTS/"severity_confirmation.json").write_text(json.dumps(outcomes,indent=2,allow_nan=False)+"\n")
+
+
 if __name__=="__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("action",choices=("fit","test"))
+    p.add_argument("action",choices=("fit","test","confirm"))
     args = p.parse_args()
     if args.action=="fit":
         calibrate()
-    else:
+    elif args.action=="test":
         evaluate()
+    else:
+        confirm()
