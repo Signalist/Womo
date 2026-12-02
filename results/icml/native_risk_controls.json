@@ -1,0 +1,9 @@
+{
+  "endpoint_comparisons": 384,
+  "lifts_checked": 384,
+  "unbounded_ceiling_checks": 192,
+  "max_endpoint_error": 3.469446951953614e-16,
+  "max_unbounded_error": 3.3306690738754696e-16,
+  "one_wrong_mask_squared_loss_checks": 324,
+  "reflected_optimum_checks": 32
+}

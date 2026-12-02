@@ -94,6 +94,11 @@ def score_batch(features, issued, anchor, target, moment, pilot, cap):
     residual = target-anchor
     scores = np.mean((target[:, :, None]-issued)**2, axis=1)
     estimated = offset[:, None]+np.einsum("nsi,nsio->nso", residual[:, MASKS], weights)
+    direct_contributions = ((target[:, MASKS, None]-issued[:, MASKS])**2
+                            -(anchor[:, MASKS, None]-issued[:, MASKS])**2)
+    direct = offset[:, None] + ((direct_contributions/inclusion[..., None]).sum(axis=2)/18.) @ BASIS
+    direct_difference = np.max(np.abs(direct-estimated))
+    np.testing.assert_allclose(direct,estimated,atol=5e-12,rtol=1e-10)
     realized, _ = regret(estimated, scores)
     oracle = np.stack([solve_capped(loss, ref, cap)[0] for loss, ref in zip(realized, reference)])
     value = np.einsum("kns,ns->kn", np.concatenate([laws, oracle[None]]), realized)
@@ -127,7 +132,7 @@ def score_batch(features, issued, anchor, target, moment, pilot, cap):
         possible_multiplier=max_feasible_ratio.sum(),
     )
     checks = dict(pair=pair, covariance=covariance, white_noise=noise, score=exact,
-                  lp_gap=lp_gaps.max(), uncapped_limit=peak_ratio[1].max(),
+                  direct_score=direct_difference, lp_gap=lp_gaps.max(), uncapped_limit=peak_ratio[1].max(),
                   capped_limit=peak_ratio[3].max(), capped_observed=observed_ratio[3].max())
     return totals, checks
 

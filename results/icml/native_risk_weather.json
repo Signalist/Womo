@@ -1,0 +1,70 @@
+{
+  "cap": 1.25,
+  "scheduled": 28,
+  "eligible": 25,
+  "regions": 7,
+  "windows": 11217,
+  "pooled": {
+    "product": 0.0020511120864871277,
+    "uncapped": 0.002009622761189935,
+    "rescaled": 0.0020468364368968106,
+    "capped": 0.0020425462482648636,
+    "oracle": 0.001989481704078241,
+    "worse_uncapped": 0.2882255300773079,
+    "pilot_uncapped": 0.0018220902236558297,
+    "worse_rescaled": 0.2882255300773079,
+    "pilot_rescaled": 0.0018790497906389348,
+    "worse_capped": 0.3109014258073995,
+    "pilot_capped": 0.0018705069480963153,
+    "pilot_product": 0.0018856130201078951,
+    "sharp_window_fraction": 1.0,
+    "reversal_range_fraction": 0.40828824939746017,
+    "uncapped_multiplier": 5.179627530488244,
+    "capped_multiplier": 1.249969882943389,
+    "possible_multiplier": 7.2152704570963095
+  },
+  "capped_to": {
+    "product": {
+      "ratio": 0.9958238078363945,
+      "interval": [
+        0.9947119316795054,
+        0.996916350987665
+      ],
+      "regions_improved": 7
+    },
+    "rescaled": {
+      "ratio": 0.9979039904925421,
+      "interval": [
+        0.9973447244459033,
+        0.9984157369984252
+      ],
+      "regions_improved": 7
+    },
+    "uncapped": {
+      "ratio": 1.0163829190785212,
+      "interval": [
+        1.0124083092445555,
+        1.0197112417450138
+      ],
+      "regions_improved": 0
+    }
+  },
+  "fraction_uncapped_gain_retained": 0.20645884600209694,
+  "primary_criterion_met": false,
+  "numerical_checks": {
+    "max_pair": 2.3223610534639505e-16,
+    "max_covariance": 2.3744027577432547e-17,
+    "max_white_noise": 1.3782920117721975e-17,
+    "max_score": 3.0531133177191805e-16,
+    "max_direct_score": 3.5110803153770576e-15,
+    "max_lp_gap": 5.204281450232884e-12,
+    "max_uncapped_limit": 69.34022362973657,
+    "max_capped_limit": 1.2499999999975002,
+    "max_capped_observed": 1.2499999999975002
+  },
+  "exclusions": {
+    "42013-2025": "no complete window",
+    "46108-2024": "no complete window",
+    "46071-2025": "no complete window"
+  }
+}

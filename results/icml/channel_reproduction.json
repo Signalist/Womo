@@ -866,5 +866,22 @@
     "page_count": 57,
     "main_body_ends_on_page": 5,
     "text_members_inspected_for_workspace_identifiers": 467
+  },
+  "native_risk_release": {
+    "archive_sha256": "4eecca3b3eff221d8b1b7b1059e9867e9f13746e1e73d7a17b8f835bff2eac50",
+    "release_members": 486,
+    "checksums_before_and_after_raw_replay": 485,
+    "publisher_weather_inputs_matched": 36,
+    "rebuilt_outputs_sha256": {
+      "native_risk_controls.json": "66c2ad94f9212f2bf7ad6971018ce875315577562bc20de94d078afb076c1c97",
+      "native_risk_weather.json": "48a759fcc00c2eb94205415c9415f3af1c4a9bf5264b3e0e3e06b7f79f16edc7",
+      "native_risk_weather_files.csv": "c48b001df4f2756f551f9ed1593607d7193d9c4c953b016d50fa5ebc1b4cd927"
+    },
+    "paper_sha256": "ef2175cbdc897defeec68495de76bdca71ad45aba8407721b1bafd287ffcbc4d",
+    "clean_paper_sha256": "183d2864c3540b6f1c1702e95a5bb32a736bddad9ac9e3d1f6c285cba4b3e1f5",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 58,
+    "main_body_ends_on_page": 5,
+    "text_members_inspected_for_workspace_identifiers": 473
   }
 }
