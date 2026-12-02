@@ -18,8 +18,8 @@ ROOT = Path("data/native_sciospec")
 LOCAL_HEADER = Struct("<4s5H3I2H")
 
 
-def csv_path(member):
-    return ROOT / f"d{member['diameter_mm']:02d}_r{member['radius_mm']:02d}.csv"
+def csv_path(member, root=ROOT):
+    return root / f"d{member['diameter_mm']:02d}_r{member['radius_mm']:02d}.csv"
 
 
 def validate(payload, member):
@@ -27,17 +27,17 @@ def validate(payload, member):
         raise ValueError(f"Incorrect length or CRC for {member['path']}.")
 
 
-def valid_cache(member):
-    path = csv_path(member)
+def valid_cache(member, root=ROOT):
+    path = csv_path(member, root)
     if path.exists():
         validate(path.read_bytes(), member)
         return True
     return False
 
 
-def save(payload, member):
+def save(payload, member, root=ROOT):
     validate(payload, member)
-    path = csv_path(member)
+    path = csv_path(member, root)
     temporary = path.with_suffix(".part")
     temporary.write_bytes(payload)
     temporary.replace(path)
@@ -63,8 +63,8 @@ def read_range(archive, start, length):
             sleep(2**attempt)
 
 
-def fetch_member(archive, member):
-    if valid_cache(member):
+def fetch_member(archive, member, root=ROOT):
+    if valid_cache(member, root):
         return
     offset = member["local_header"]
     header = read_range(archive, offset, LOCAL_HEADER.size)
@@ -76,12 +76,12 @@ def fetch_member(archive, member):
     data = read_range(archive, start, file_start + member["zip_bytes"])
     if data[:name_size].decode("ascii") != member["path"]:
         raise ValueError("Local member name differs from the lock.")
-    save(decompress(data[file_start:], wbits=-15), member)
+    save(decompress(data[file_start:], wbits=-15), member, root)
     print(member["path"], flush=True)
 
 
-def fetch_full(archive, members):
-    path = ROOT / archive["file"]
+def fetch_full(archive, members, root=ROOT):
+    path = root / archive["file"]
     if not path.exists():
         temporary = path.with_suffix(".part")
         request = Request(archive["url"], headers={"User-Agent": "ScioSpec audit reproduction"})
@@ -96,8 +96,8 @@ def fetch_full(archive, members):
         raise ValueError("Full download fails the pinned publisher checksum or length.")
     with ZipFile(path) as cupboard:
         for member in members:
-            if not valid_cache(member):
-                save(cupboard.read(member["path"]), member)
+            if not valid_cache(member, root):
+                save(cupboard.read(member["path"]), member, root)
 
 
 def main():

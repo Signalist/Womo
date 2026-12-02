@@ -12,7 +12,7 @@ from joint_decode import MASKS
 from native_exchange import optimize
 from native_product import energies, mean_geometry, product
 from native_menu import error_matrix
-from native_sciospec_source import LOCK, STEADY_LOCK, csv_path, validate
+from native_sciospec_source import LOCK, ROOT, STEADY_LOCK, csv_path, validate
 
 OUT = Path("results/icml")
 BASIS = helmert(3).T
@@ -20,8 +20,8 @@ ELECTRODES = ("el_5", "el_9", "el_13")
 SLACK = .01
 
 
-def read_member(member):
-    path = csv_path(member)
+def read_member(member, root=ROOT, ground=2, allow_empty=False):
+    path = csv_path(member, root)
     payload = path.read_bytes()
     validate(payload, member)
     groups = defaultdict(dict)
@@ -34,8 +34,8 @@ def read_member(member):
         for row in rows:
             if int(row["inj_el_vcc"]) != 1:
                 continue
-            if int(row["inj_el_gnd"]) != 2:
-                raise ValueError(f"Non-adjacent drive at positive electrode one in {path.name}.")
+            if int(row["inj_el_gnd"]) != ground:
+                raise ValueError(f"Unexpected ground electrode for drive one in {path.name}.")
             group = (float(row["phi"]), row["datetime"])
             index = int(row["n_sample"])
             key = (*group, index)
@@ -47,9 +47,9 @@ def read_member(member):
                 groups[group][index] = potentials
     windows = [np.stack([values[index] for index in sorted(values)[:10]])
                for _, values in sorted(groups.items()) if len(values) >= 10]
-    if not windows:
+    if not windows and not allow_empty:
         raise ValueError(f"No complete ten-sweep example in {path.name}.")
-    return np.stack(windows), {
+    return np.asarray(windows).reshape(-1, 10, 3), {
         "sha256": sha256(payload).hexdigest(), "bytes": len(payload),
         "groups": len({key[:2] for key in samples}), "complete_windows": len(windows),
         "source": member["path"], "diameter_mm": member["diameter_mm"],
