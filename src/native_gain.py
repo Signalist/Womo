@@ -136,7 +136,7 @@ def fixed_volume(regret, priorities, acquired, learned_choice):
     for k in (*PRIORITIES, "oracle"):
         order = np.argsort(-choices[k], kind="stable")[:extra] if extra else []
         gained = y[order].sum() / len(y) if extra else 0.
-        out[k] = max(0., float(regret[:, floor].mean()) - gained)
+        out[k] = float(max(0., regret[:, floor].mean() - gained))
     assert out["oracle"] <= out["learned"] + ERR_TOL
     return out
 
@@ -191,8 +191,8 @@ def summarize(cfg, groups, people, cuts, reference, scales, models):
     for name in (*PRIORITIES, "learned", "oracle"):
         delta = np.array([people[p]["same_count"][name] for p in test])
         difference = np.array([people[p]["same_count"]["learned"] for p in test]) - delta
-        matched[name] = dict(regret=float(delta.mean()), violations=sum(
-            people[p]["same_count"][name] > people[p]["budget"] for p in test),
+        matched[name] = dict(regret=float(delta.mean()), violations=int(sum(
+            people[p]["same_count"][name] > people[p]["budget"] for p in test)),
             learned_minus_regret=float(difference.mean()), paired_interval=quantiles(difference[boot].mean(axis=1)))
     return dict(
         publisher_sha256=cfg["archive_sha256"], groups=groups, window_counts=totals, calibration_rank=cutoff_rank,
