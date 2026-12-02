@@ -61,7 +61,7 @@ def replay_rank(issued, anchor, target, transform):
 def replay_window(issued, anchor, target, transform):
     confidence,winner = replay_rank(issued,anchor,target,transform)
     full = ((target[..., None] - issued)**2).mean(axis=1)
-    loss = full[np.arange(len(values)), winner] - full.min(axis=1)
+    loss = full[np.arange(len(winner)), winner] - full.min(axis=1)
     return confidence, loss
 
 
