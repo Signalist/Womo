@@ -1,0 +1,386 @@
+[
+  {
+    "key": [
+      "2.1-meter ionomer foam buoy",
+      "46086",
+      2016
+    ],
+    "sha256": "27fd87c6d0aa643ec96d941c96bc7a93c908bad8289a50143dee0062c72a51c6"
+  },
+  {
+    "key": [
+      "3-meter discus buoy",
+      "41009",
+      2016
+    ],
+    "sha256": "99cc21046a399816074798d9b33188d95cf6b25cb55134965fb144192af0e0c3"
+  },
+  {
+    "key": [
+      "3-meter discus buoy",
+      "42036",
+      2016
+    ],
+    "sha256": "c9900116f82f6436750c5dfd1652ec84cd34bcdf571a2e703c520f5fa993ddae"
+  },
+  {
+    "key": [
+      "3-meter discus buoy",
+      "42057",
+      2016
+    ],
+    "sha256": "cd79367bf30860356f4209c859b2a9e2c23590e7857a83fa481b399e846eb8e0"
+  },
+  {
+    "key": [
+      "3-meter discus buoy w/ seal cage",
+      "46076",
+      2016
+    ],
+    "sha256": "19bfd0abfea6d4bfa54af3df5564cfe471ede236819a8c67af025a1f5c50ce1f"
+  },
+  {
+    "key": [
+      "3-meter discus buoy w/ seal cage",
+      "46087",
+      2016
+    ],
+    "sha256": "0b696820d8dbbb5b600d5a8e25c6e19a6767013f5fd1a02a5aae56de769da2f3"
+  },
+  {
+    "key": [
+      "3-meter discus buoy w/ seal cage",
+      "46088",
+      2016
+    ],
+    "sha256": "db3a2c13cca57a0024f526266245ed6c96d7d5c41f4fa58890f106a37ce0d895"
+  },
+  {
+    "key": [
+      "3-meter foam buoy",
+      "41047",
+      2016
+    ],
+    "sha256": "04a7441703a4f84fb6a272587a45cd877e917c098c20279af3734a9d78291378"
+  },
+  {
+    "key": [
+      "3-meter foam buoy",
+      "42035",
+      2016
+    ],
+    "sha256": "6dbed756fc886097e4b78a77f749bc81183b64552a5ab02e77cd3b927aa320af"
+  },
+  {
+    "key": [
+      "3-meter foam buoy",
+      "42040",
+      2016
+    ],
+    "sha256": "8c4f9e9a2b9512420b461246917c36a5b30502005f1f7f0dac38754491fc58e0"
+  },
+  {
+    "key": [
+      "3-meter foam buoy",
+      "42056",
+      2016
+    ],
+    "sha256": "da4c9b3c39ce3e2088928478c212c251e598f1bc4ed7820c131e2f587aad7d06"
+  },
+  {
+    "key": [
+      "3-meter foam buoy",
+      "42059",
+      2016
+    ],
+    "sha256": "01a353143e99ee33b626e5c320140947a4c825900b583b2e8e6217193eeeac70"
+  },
+  {
+    "key": [
+      "3-meter foam buoy",
+      "44027",
+      2016
+    ],
+    "sha256": "8b3ad3f9916b6751d3b23c230400cefb5d4d41f40324996d240dc776cb86da7a"
+  },
+  {
+    "key": [
+      "3-meter foam buoy w/ seal cage",
+      "46001",
+      2016
+    ],
+    "sha256": "f7de7eac40d043fd4b5e0df35559874523746442bb3d7184e3c0300f25be94da"
+  },
+  {
+    "key": [
+      "3-meter foam buoy w/ seal cage",
+      "46053",
+      2016
+    ],
+    "sha256": "50de78498ddb98f519e9c8acd5ec8ba30f568f8350443d7aa8c9d5cf2acf6a62"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "amaa2",
+      2016
+    ],
+    "sha256": "b20723a7b028b7bf45730dc2923fc18cf46bcd6be968109c4f4ebeb3b9b966a5"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "auga2",
+      2016
+    ],
+    "sha256": "753c570cdb560f912075e170ce35dc40004d1490491ede56ecf969daa39042a1"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "blia2",
+      2016
+    ],
+    "sha256": "9f6ee7d369c2bdae18740e2344dab2b9c6a00814070d2cdb4af70fd6168092ec"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "burl1",
+      2016
+    ],
+    "sha256": "c15ae1359da0ecabeebb5413d7cd59ad71b5923207c68597d574d993c68393c7"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "buzm3",
+      2016
+    ],
+    "sha256": "a93bf3a8e7892ee068dfdc9a093c8b4a11c671a149aa0178f6eccb68f53df625"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "clkn7",
+      2016
+    ],
+    "sha256": "d8e5530a351913559bd4f6838da2e5dbef865000cde92103025c320b53ba301c"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "dbln6",
+      2016
+    ],
+    "sha256": "b3326b4f6c95cbf17361487077a184d95171efab1bbb66cb7a24c3df3a642f84"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "desw1",
+      2016
+    ],
+    "sha256": "a1c6b5e3ff0d9c5ee14983b50f42eabd9cfbbd53a118f1c73a5f3992e010e00b"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "disw3",
+      2016
+    ],
+    "sha256": "ad229b88c2bf1270296f7c719f25c3466690aca8cc99c8886284083623faabf2"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "ffia2",
+      2016
+    ],
+    "sha256": "1adf42e5f7ae68e0736e9c9adbfd6017b126c010264bda6bce6fb05447209543"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "fila2",
+      2016
+    ],
+    "sha256": "8a205167330bd3ecb3448a5727b8481e958adcfc0a865feaed6e74489080a23b"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "iosn3",
+      2016
+    ],
+    "sha256": "76e125d6f74095647ab7e7145df7abeae8d859b784137f55a4f71b8dd8c52e22"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "lonf1",
+      2016
+    ],
+    "sha256": "4a5b00931d46ee8d7e6a851cb8110e4d99518edfac95b0532b3a926638c1b4d5"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "mdrm1",
+      2016
+    ],
+    "sha256": "9d60cf47249a729ee0c2fdc13762810c05745f452988dbd21cf5e90972238046"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "mism1",
+      2016
+    ],
+    "sha256": "5f4ea597da70373fb09e88a0291f02c4ab73758c5c261ab051e42d963837fb51"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "mrka2",
+      2016
+    ],
+    "sha256": "009d50f24a5a3b53c05d09f49352ba7ba40ebc1080beb0f0946126d859b97937"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "nwpo3",
+      2016
+    ],
+    "sha256": "08f3867cb982079ab5e669cdec52bf21bb510b4891b22f9909cf0cc93a50ef60"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "pila2",
+      2016
+    ],
+    "sha256": "16f762ff9f5c99467b2c45ce9f90afd6251d19ba7ed9a84c7eb2b959dfdee927"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "pilm4",
+      2016
+    ],
+    "sha256": "c4e0f1d727871e02dee121763b8fb29eb6d2bc8462eca29ab9e16d41a66641d0"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "pota2",
+      2016
+    ],
+    "sha256": "fd97f38465cd8fb2719ad64015ec85b475ad186e243238605c84eb0559511b90"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "ptat2",
+      2016
+    ],
+    "sha256": "b35cf86103a3c1f8c678c8c52ee9493e219c1cd45dcb656a25d70d74a43e1223"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "roam4",
+      2016
+    ],
+    "sha256": "c0a16528c26bc642765887fb00af182e915772d28fbb4c78ed64e6ec86722e47"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "sanf1",
+      2016
+    ],
+    "sha256": "44df1272d14f2abfa424b9fccf3ec222ed2d242cdca3d9e5948dff8ba3bccfde"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "sauf1",
+      2016
+    ],
+    "sha256": "d601b93147121f9320d7c53429fa9b96c383614ac97f288c72e5882b62eac06a"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "sbio1",
+      2016
+    ],
+    "sha256": "403f468641a986755974c719894f1bb02445a4e892fb0b4d14af90fc40727791"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "sgnw3",
+      2016
+    ],
+    "sha256": "e9e27bf0edfb42dc85ba499a5bb099d5871660569b94bd84296f2a0545969cef"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "sisw1",
+      2016
+    ],
+    "sha256": "9a1f35837d61d8d73e47e8c7d638684ee8a571dd312b2717ae7a521dee9c9da6"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "smkf1",
+      2016
+    ],
+    "unavailable": 404
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "spgf1",
+      2016
+    ],
+    "sha256": "c7e17d3626461341fdd375e9508b3518e7355c40e1ca2d6c86eab0af99a35785"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "srst2",
+      2016
+    ],
+    "sha256": "15db571466d0dd05dec107e10d3a65e515d1263195b0520035a3d42246797781"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "stdm4",
+      2016
+    ],
+    "sha256": "1cb01717364c3b7ff7b32168c7a9b72ef5478ec50cff1033dd0e04c942ca31fe"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "tplm2",
+      2016
+    ],
+    "sha256": "36dba23bb79f3221bcd9771644b782f9db333372ba5dc0032e29646d4ac44736"
+  },
+  {
+    "key": [
+      "C-MAN Station",
+      "wpow1",
+      2016
+    ],
+    "sha256": "86e70b6081193f958bb679ba45ab1840032112067fd41906ac02ceed21f72768"
+  }
+]
