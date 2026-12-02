@@ -1,0 +1,43 @@
+{
+  "parent_locks": {
+    "native_exchange_physical.json": "9f299c4836cecd5343adfe8fde17d04385b3df98f48110e00389ce00bcd94776",
+    "twin_native_noise_fit.json": "b3864571f6d4e9a4bda58ec008773960ae89d4dab87048013d43d20cc0dbef3c"
+  },
+  "early_indices": [
+    0,
+    1,
+    2,
+    9,
+    10,
+    11,
+    3,
+    4,
+    5,
+    12,
+    13,
+    14,
+    6,
+    7,
+    8,
+    15,
+    16,
+    17
+  ],
+  "later_indices": [
+    18,
+    19,
+    20,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32
+  ],
+  "calibration_board": 2,
+  "test_boards": [
+    3,
+    4,
+    5
+  ]
+}
