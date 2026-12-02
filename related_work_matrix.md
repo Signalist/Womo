@@ -16,6 +16,8 @@
 
 电极槽公开档案直接给出每次注流的多通道读数。这里将同协方差优化和固定模型比较转化为可复验的未读注流预测，候选统一使用三次前缀而两个域共用对象先导。KIT4 的电压差带符号但缺复数相位，Aalto 的档案包含两个空槽记录与六种对象条件。[KIT4 作者仪器说明](https://fips.fi/blog/the-d-bar-method-for-electrical-impedance-tomography-experimental-data/) · [Aalto 档案](https://doi.org/10.5281/zenodo.4475417)
 
+提前退出网络已有序列级风险校准、任意置信度阈值及风险单调性的分析。本研究明确给出在物理读数图上一个状态能够首次退出的充要条件，并从可到达的错误状态中求出保护所有更高阈值所需的最小截止。使用这一逐单位包络时，秩校准不要求实际错误随阈值单调。实测将同一读数顺序下的各种误差带作为对照，并单独报告跨站点年份和跨板失败边界。[CALM](https://proceedings.neurips.cc/paper_files/paper/2022/hash/6fac9e316a4ae75ea244ddcef1982c71-Abstract-Conference.html) · [Fast yet Safe](https://doi.org/10.52202/079017-4124) · [冻结方案](configs/icml/native_chrono.md)
+
 分割共形推断提供可交换单位上的标准秩论证，Learn then Test 也能为任意预测器做有限样本风险校准。本文以整站点或整个工况为单位，校准所有读数子集上选错时的最高置信度。它是确保同一单位所有可到达部分状态正确提前决策的最小非负阈值，并且逐单位不超过同时分差带的对应误差。使用同一条读数路径时，这一关系给出读数支配。[分割共形推断](https://doi.org/10.1080/01621459.2017.1307116) · [Learn then Test](https://doi.org/10.1214/24-AOAS1998) · [停止方案](configs/icml/native_stop.md)
 
 主动模型比较已有固定标签预算下提高检验功效的设计，两两独立事件的尾概率也有精确界。本文将两两约束用于具有原生通道的无偏向量核验，给出完整评分协方差的保持与必要条件，并比较同协方差下的实测当期选模代价。两个来源的效果不同。[主动比较](https://proceedings.neurips.cc/paper/2012/hash/92fb0c6d1758261f10d052e6e2c1123c-Abstract.html) · [两两独立概率界](https://arxiv.org/abs/2006.00516)

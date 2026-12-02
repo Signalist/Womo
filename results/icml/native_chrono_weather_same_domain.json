@@ -1,0 +1,231 @@
+{
+  "domain": "weather",
+  "alpha": 0.1,
+  "calibration_units": 18,
+  "test_units": 17,
+  "test_windows": 8067,
+  "cutoffs": {
+    "record": 6.353076350945554,
+    "direct": 6.353076350945554,
+    "winner_bands": 11.506632641241398,
+    "bands": 13.381975186845649,
+    "fixed": 6.0
+  },
+  "calibration_rank": 18,
+  "pooled": {
+    "record_reads": 16.783247125541767,
+    "record_early": 0.29336102114110063,
+    "record_regret": 5.732881433615781e-07,
+    "direct_reads": 16.783247125541767,
+    "direct_early": 0.29336102114110063,
+    "direct_regret": 5.732881433615781e-07,
+    "winner_bands_reads": 17.595648655298714,
+    "winner_bands_early": 0.11684881573970556,
+    "winner_bands_regret": 0.0,
+    "bands_reads": 17.71598663868401,
+    "bands_early": 0.08525044952279054,
+    "bands_regret": 0.0,
+    "fixed_reads": 18.0,
+    "fixed_early": 0.0,
+    "fixed_regret": 0.0,
+    "full_reads": 18.0,
+    "full_early": 0.0,
+    "full_regret": 0.0
+  },
+  "wrong_early_stop_units": {
+    "record": 1,
+    "direct": 1,
+    "winner_bands": 0,
+    "bands": 0,
+    "fixed": 0,
+    "full": 0
+  },
+  "wrong_early_stop_windows": {
+    "record": 2,
+    "direct": 2,
+    "winner_bands": 0,
+    "bands": 0,
+    "fixed": 0,
+    "full": 0
+  },
+  "read_ratios": {
+    "direct": {
+      "ratio": 1.0,
+      "interval": [
+        1.0,
+        1.0
+      ]
+    },
+    "winner_bands": {
+      "ratio": 0.9538294071635545,
+      "interval": [
+        0.946478844296429,
+        0.960952141981564
+      ]
+    },
+    "bands": {
+      "ratio": 0.9473504054747057,
+      "interval": [
+        0.9389602347571843,
+        0.9555904571610241
+      ]
+    },
+    "fixed": {
+      "ratio": 0.9324026180856537,
+      "interval": [
+        0.9193336086773826,
+        0.9449716136435348
+      ]
+    },
+    "full": {
+      "ratio": 0.9324026180856537,
+      "interval": [
+        0.9193336086773826,
+        0.9449716136435348
+      ]
+    }
+  },
+  "primary_criterion_met": false,
+  "calibration_unit_scores": {
+    "44009-2022": {
+      "record": 4.292691588284016,
+      "direct": 4.292691588284016,
+      "winner_bands": 9.944456998640195,
+      "bands": 9.944456998640195,
+      "fixed": 6.0
+    },
+    "41002-2023": {
+      "record": 3.3296827132603357,
+      "direct": 3.3296827132603357,
+      "winner_bands": 10.285269816274297,
+      "bands": 10.285269816274297,
+      "fixed": 6.0
+    },
+    "41025-2022": {
+      "record": 2.6544808988530884,
+      "direct": 2.6544808988530884,
+      "winner_bands": 10.925847890947074,
+      "bands": 10.925847890947074,
+      "fixed": 6.0
+    },
+    "41044-2022": {
+      "record": 1.9972447634275816,
+      "direct": 1.9972447634275816,
+      "winner_bands": 4.5876514875949255,
+      "bands": 4.5876514875949255,
+      "fixed": 6.0
+    },
+    "41052-2024": {
+      "record": 2.80209747157811,
+      "direct": 2.80209747157811,
+      "winner_bands": 6.501648333877849,
+      "bands": 6.501648333877849,
+      "fixed": 6.0
+    },
+    "42020-2022": {
+      "record": 4.645865385683946,
+      "direct": 4.645865385683946,
+      "winner_bands": 11.506632641241398,
+      "bands": 11.506632641241398,
+      "fixed": 6.0
+    },
+    "42022-2022": {
+      "record": 2.2075581896169707,
+      "direct": 2.2075581896169707,
+      "winner_bands": 5.244164524955633,
+      "bands": 5.329656885621514,
+      "fixed": 6.0
+    },
+    "42023-2022": {
+      "record": 6.353076350945554,
+      "direct": 6.353076350945554,
+      "winner_bands": 6.8899495840437535,
+      "bands": 6.8899495840437535,
+      "fixed": 6.0
+    },
+    "42085-2022": {
+      "record": 2.6861817840466236,
+      "direct": 2.6861817840466236,
+      "winner_bands": 6.618332990507649,
+      "bands": 6.618332990507649,
+      "fixed": 6.0
+    },
+    "46002-2023": {
+      "record": 2.633422703657776,
+      "direct": 2.633422703657776,
+      "winner_bands": 8.133027198140175,
+      "bands": 13.381975186845649,
+      "fixed": 6.0
+    },
+    "46005-2023": {
+      "record": 2.902759906137716,
+      "direct": 2.902759906137716,
+      "winner_bands": 9.398762859199792,
+      "bands": 9.527315767507583,
+      "fixed": 6.0
+    },
+    "46027-2023": {
+      "record": 3.6809949108211963,
+      "direct": 3.6809949108211963,
+      "winner_bands": 9.563810148002473,
+      "bands": 9.563810148002473,
+      "fixed": 6.0
+    },
+    "46035-2023": {
+      "record": 5.195225472143682,
+      "direct": 5.195225472143682,
+      "winner_bands": 10.779753582071999,
+      "bands": 11.256911388119521,
+      "fixed": 6.0
+    },
+    "46073-2024": {
+      "record": 2.0455953620533154,
+      "direct": 2.0455953620533154,
+      "winner_bands": 7.110825040950044,
+      "bands": 7.110825040950044,
+      "fixed": 6.0
+    },
+    "46075-2023": {
+      "record": 2.301504338116247,
+      "direct": 2.301504338116247,
+      "winner_bands": 5.014309136736084,
+      "bands": 5.475308270501298,
+      "fixed": 6.0
+    },
+    "46078-2024": {
+      "record": 4.523612542040372,
+      "direct": 4.523612542040372,
+      "winner_bands": 7.658039393243936,
+      "bands": 7.658039393243936,
+      "fixed": 6.0
+    },
+    "45006-2024": {
+      "record": 2.556972288469091,
+      "direct": 2.556972288469091,
+      "winner_bands": 7.47134166444858,
+      "bands": 7.840267782832022,
+      "fixed": 6.0
+    },
+    "45008-2022": {
+      "record": 2.989367935064939,
+      "direct": 2.989367935064939,
+      "winner_bands": 8.03205506468703,
+      "bands": 8.03205506468703,
+      "fixed": 6.0
+    }
+  },
+  "posthoc_same_domain": true,
+  "test_units_with_any_reachable_error_above_cutoff": 1,
+  "test_windows_with_narrower_error_envelope": 661,
+  "excluded": {
+    "44022-2022": "no complete window",
+    "44042-2023": "no complete window",
+    "41065-2024": "no complete window",
+    "42084-2023": "no complete window",
+    "46108-2023": "no complete window",
+    "46121-2024": "no complete window",
+    "44025-2022": "no complete window",
+    "44056-2023": "no complete window",
+    "46012-2023": "no complete window"
+  }
+}

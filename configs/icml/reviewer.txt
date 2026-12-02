@@ -104,6 +104,9 @@ Refetches the two pinned publisher archives. It fits models only on documented e
 Model-choice stopping with unit-level rank calibration: bash configs/icml/channel_analysis.sh native-stop
 Refetches 44 registered NOAA archives and the frozen gas-array archive. It enumerates every native readout subset and compares the two rank thresholds using the identical adaptive path. Reader counts, complete calibration units and locked tests are rebuilt from the raw files. Offline stats recomputes thresholds and paired comparisons from the archived per-source rows.
 
+Chronological model choice and transfer: bash configs/icml/channel_analysis.sh native-chrono
+Reuses the preceding NOAA calibration records, fetches 48 locked 2025 NDBC archives and the pinned gas archive, and replays one time at a time. The run compares the reachable-record cutoff, the earlier direct rule, both kinds of gap band and full fallback under the same chronology. The additional diagnostic uses the pre-existing randomized weather cohort and gas boards shared with the calibration cohort. Offline stats rebuilds the two main comparisons from per-source rows.
+
 Independent variable-budget and noise comparison: bash configs/icml/channel_analysis.sh native-budget
 Refetches the ten pilot and steady-context ScioSpec members. The same forecasts and coupled law are replayed. A convex certificate checks the optimal two-trace decoder and law within each group. A separate linear program checks the calibration allocation and the held-out retrospective cost envelope. The fixed-product noise price uses a primal-dual bound and drops the worst residual constraint. It neither modifies the existing holdout nor measures live acquisition.
 

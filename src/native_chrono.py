@@ -47,7 +47,9 @@ def source_row(row,data):
     if data is None:
         return row,None
     margin,regret,scores = data
-    return {**row,**{f"rank_{method}":float(values.max()) for method,values in scores.items()}},(margin,regret)
+    evidence = {f"rank_{method}":float(values.max()) for method,values in scores.items()}
+    evidence["narrowed_error_envelope_windows"] = int(np.count_nonzero(scores["record"]<scores["direct"]))
+    return {**row,**evidence},(margin,regret)
 
 
 def weather_job(task):
@@ -127,7 +129,7 @@ def stop(data,cuts):
     return rows
 
 
-def summarize(rows,domain,config):
+def summarize(rows,domain,config,*,diagnostic=False):
     cutoffs,calibration = thresholds(rows,config["alpha"])
     grouped = {}
     for row in rows:
@@ -156,6 +158,8 @@ def summarize(rows,domain,config):
                               for group in units) for method in METHODS}
     wrong_windows = {method:sum(int(r[f"{method}_wrong_windows"]) for group in units
                                 for r in group) for method in METHODS}
+    possible_wrong_units = sum(any(float(r["rank_record"])>cutoffs["record"] for r in group) for group in units)
+    narrower = sum(int(r["narrowed_error_envelope_windows"]) for group in units for r in group)
     band = compare["winner_bands"]
     gate = (min(len(units),len(calibration))>=12 and band["ratio"] is not None and band["interval"] is not None
             and band["ratio"]<=.95 and band["interval"][-1]<1.
@@ -168,9 +172,12 @@ def summarize(rows,domain,config):
         calibration_rank=math.ceil((len(calibration)+1)*(1.-config["alpha"])),
         pooled=val,wrong_early_stop_units=wrong_units,wrong_early_stop_windows=wrong_windows,
         read_ratios=compare,primary_criterion_met=gate,calibration_unit_scores=calibration,
+        posthoc_same_domain=diagnostic,test_units_with_any_reachable_error_above_cutoff=possible_wrong_units,
+        test_windows_with_narrower_error_envelope=narrower,
         excluded={r["source"]:r["exclusion"] for r in rows if not int(r["windows"])},
     )
-    write(OUT/f"native_chrono_{domain}.json",result)
+    suffix = "_same_domain" if diagnostic else ""
+    write(OUT/f"native_chrono_{domain}{suffix}.json",result)
 
 
 def bottlenecks(confidence):
@@ -225,9 +232,14 @@ def controls():
           masked_chronological_prefix_checks=96,nonrecord_wrong_confidence_ignored=.6))
 
 
+def replay(records,config):
+    cuts,_ = thresholds([row for row,_ in records],config["alpha"])
+    return [{**row,**stop(data,cuts)} if data is not None else row for row,data in records]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode",choices=("controls","weather","physical","stats"))
+    parser.add_argument("mode",choices=("controls","weather","physical","diagnostic","stats"))
     mode = parser.parse_args().mode
     cfg = json.loads(CONFIG.read_text())
     if mode=="controls":
@@ -240,9 +252,15 @@ def main():
         return
     for name,expected in cfg["parent_locks"].items():
         assert sha256((Path("configs/icml")/name).read_bytes()).hexdigest()==expected,name
+    if mode=="diagnostic":
+        prior = json.loads(Path("configs/icml/native_stop.json").read_text())
+        matched = {**cfg,"weather":prior["weather"],"physical_boards":{"calibration":[3,4],"test":[3,4]}}
+        for domain,driver in (("weather",weather),("physical",physical)):
+            records = driver(matched)
+            summarize(replay(records,matched),domain,matched,diagnostic=True)
+        return
     records = (weather if mode=="weather" else physical)(cfg)
-    cuts,_ = thresholds([row for row,_ in records],cfg["alpha"])
-    rows = [{**row,**stop(data,cuts)} if data is not None else row for row,data in records]
+    rows = replay(records,cfg)
     with (OUT/f"native_chrono_{mode}_files.csv").open("w",newline="") as stream:
         fields = list(dict.fromkeys(k for r in rows for k in r))
         writer = csv.DictWriter(stream,fieldnames=fields,lineterminator="\n")

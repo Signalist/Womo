@@ -208,3 +208,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 相同采集路径错误置信度法所需读数逐样本不超过校准的同时分差带,VERIFIED,configs/icml/native_stop.md,native-stop-dominance,results/icml/native_stop_controls.json,paper/icml2027/joint_decode_appendix.tex
 新天气留出提前停止达到两项相对读数节省和单位错误率的预设门槛,VERIFIED,configs/icml/native_stop.json,native-stop-weather,results/icml/native_stop_weather_files.csv,results/icml/native_stop_weather.json
 气敏板工况重放提前停止达到相同预设门槛,VERIFIED,configs/icml/native_stop.json,native-stop-physical,results/icml/native_stop_physical_files.csv,results/icml/native_stop_physical.json
+允许的读取图上首次错误退出的最小上尾阈值由可到达错误状态的最高置信度给出,VERIFIED,ebbbea6,native-chrono-graph,results/icml/native_chrono_controls.json,paper/icml2027/joint_decode_appendix.tex
+新2025年站点上的严格逐时模型选择同时达到省读数和错误单位门槛,FAILED,configs/icml/native_chrono.json,native-chrono-weather,results/icml/native_chrono_weather_files.csv,results/icml/native_chrono_weather.json
+独立气敏板和保留工况上的逐时选择同时达到省读数和错误门槛,FAILED,configs/icml/native_chrono.json,native-chrono-physical,results/icml/native_chrono_physical_files.csv,results/icml/native_chrono_physical.json
+用相同轨迹和校准在原天气随机留出比日历与站点迁移有更少的早停错误单位,VERIFIED,configs/icml/native_chrono.md,native-chrono-posthoc,results/icml/native_chrono_weather_same_domain.json,results/icml/native_chrono_weather.json

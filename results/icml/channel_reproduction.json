@@ -959,5 +959,27 @@
     "page_count": 64,
     "main_body_ends_on_page": 6,
     "text_members_inspected_for_workspace_identifiers": 500
+  },
+  "native_chrono_release": {
+    "archive_sha256": "e73c88d2e650e99f1f63f50dfd2f5107a183a882b3de50d1f95dded3b90913a2",
+    "release_members": 523,
+    "checksums_before_and_after_raw_replay": 522,
+    "publisher_weather_inputs_matched": 92,
+    "publisher_gas_sha256": "e8801de3a98d3db2b48fccf0be4d681879a1441f5732ac6fbee1c48a05b49167",
+    "rebuilt_outputs_sha256": {
+      "native_chrono_controls.json": "cd860bb5c497753e6a25c5e92b489022d1e7f21aa3aa6b70bd970b47a0657ddf",
+      "native_chrono_physical.json": "dd9c75d42a8c176b18b80bb920ee5d1bbd251ad36a8ba32019f693de4742ae5c",
+      "native_chrono_physical_files.csv": "4ca01239db7d34cbc3a1dfea1d37df4322077fb7cabaa5222b951fbb5cce1432",
+      "native_chrono_physical_same_domain.json": "c31ff05be74f7a04a38c221bca04af6bdc88903d6be7b3dcce5988ac2d21a6bf",
+      "native_chrono_weather.json": "b67e6b9d7d8c3931012d55460e98504dfea206caec82003567a0ffc593755dd2",
+      "native_chrono_weather_files.csv": "59685fd616d36fe225fb77be268f1117607493ea32af6c6dbf2fcb71e3690d00",
+      "native_chrono_weather_same_domain.json": "44741e6c811ba7abdbdb1099ccec4a2bb0a75a85bf31157d58841111daf04539"
+    },
+    "paper_sha256": "d80c1ba7c2f94d6e1bd403dc80b4b3cd1b45d25792c393cb97de549c4a6238dd",
+    "clean_paper_sha256": "3a9d172f5dc93f8c9344dccac177e50d695d9845eec1325c1c40be4a6314bdc9",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 64,
+    "main_body_ends_on_page": 6,
+    "text_members_inspected_for_workspace_identifiers": 510
   }
 }

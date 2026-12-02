@@ -1,0 +1,6 @@
+{
+  "graph_bottleneck_checks": 480,
+  "explicit_threshold_path_checks": 12288,
+  "masked_chronological_prefix_checks": 96,
+  "nonrecord_wrong_confidence_ignored": 0.6
+}
