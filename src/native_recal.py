@@ -111,13 +111,17 @@ def calibrate(rows,domain,cfg):
     cutoffs = {f"target{k}":split_rank([rank_scores[u] for u in order[:k]],cfg["alpha"]) if len(order)>=k
                else np.inf for k in cfg["calibration_sizes"]}
     cutoffs["source"] = cfg["source_cutoffs"][domain]
+    n = max(cfg["calibration_sizes"])
+    low_rank = math.floor((n+1)*(1.-cfg["alpha"]))
+    cutoffs["target18_rank_lower"] = (float(np.sort([rank_scores[u] for u in order[:n]])[low_rank-1])
+                                       if len(order)>=n else np.inf)
     return order,cutoffs,rank_scores
 
 
 def decisions(data,cuts):
     margin,regret,_,box = data
     out = {**box}
-    for method in METHODS:
+    for method in (*METHODS,"target18_rank_lower"):
         if method=="full":
             last = np.full(len(margin),STAGES[-1])
         else:
@@ -179,13 +183,30 @@ def summarize(rows,domain,cfg):
            extra_pilot_saving=(reference-test_reads-cost)/reference,
            break_even_target_windows=(math.ceil(cost/(18.-observed_per_window))
                                      if cost and observed_per_window<18. else None))
+    n_large = max(cfg["calibration_sizes"])
+    intended_rank = (n_large+1)*(1.-cfg["alpha"])
+    weight_upper = intended_rank-math.floor(intended_rank)
+    lower_windows = sum(int(row["target18_rank_lower_wrong"]) for unit in test for row in per_unit[unit])
+    lower_units = sum(any(int(row["target18_rank_lower_wrong"]) for row in per_unit[unit]) for unit in test)
+    lower_reads = sum(int(row["target18_rank_lower_reads"]) for unit in test for row in per_unit[unit])
+    lower_means = [sum(int(row["target18_rank_lower_reads"]) for row in per_unit[unit])
+                   /sum(int(row["windows"]) for row in per_unit[unit]) for unit in test]
+    upper = outcomes["target18"]
+    expected_reads = weight_upper*upper["test_reads"]+(1.-weight_upper)*lower_reads
+    matched = dict(upper_rank_probability=weight_upper,lower_rank_wrong_units=lower_units,
+                   expected_wrong_units=weight_upper*upper["wrong_units"]+(1.-weight_upper)*lower_units,
+                   expected_wrong_windows=weight_upper*upper["wrong_windows"]+(1.-weight_upper)*lower_windows,
+                   expected_mean_reads=float(weight_upper*upper["test_unit_mean_reads"]
+                                             +(1.-weight_upper)*np.mean(lower_means)),
+                   expected_fleet_saving=(reference-expected_reads)/upper["fleet_reference_reads"],
+                   expected_extra_pilot_saving=(reference-expected_reads-upper["calibration_reads"])/reference)
     primary = outcomes["target9"]
     pass_gate = (len(test)>=12 and primary["test_unit_read_saving"]>=.10
                  and primary["test_unit_read_saving_interval"][0]>0.
                  and primary["wrong_units"]/len(test)<=cfg["alpha"] and primary["fleet_saving"]>=.05)
     result = dict(domain=domain,eligible_units=len(order),test_units=len(test),test_windows=test_windows,
                   prior_domain_cutoff=cuts["source"],cutoffs={k:v if np.isfinite(v) else None for k,v in cuts.items()},
-                  methods=outcomes,primary_criterion_met=pass_gate,eligible_priority_order=order,unit_record_scores=ranks,
+                  methods=outcomes,posthoc_rank_matched_target18=matched,primary_criterion_met=pass_gate,eligible_priority_order=order,unit_record_scores=ranks,
                   exclusions={r["source"]:r["exclusion"] for r in rows if not int(r["windows"])})
     write(OUT/f"native_recal_{domain}.json",result)
 

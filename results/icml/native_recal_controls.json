@@ -1,0 +1,6 @@
+{
+  "vertex_comparisons": 96,
+  "max_absolute_error": 8.881784197001252e-16,
+  "synthetic_boxes": 24,
+  "maximum_vertices_per_comparison": 512
+}

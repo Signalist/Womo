@@ -212,3 +212,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 新2025年站点上的严格逐时模型选择同时达到省读数和错误单位门槛,FAILED,configs/icml/native_chrono.json,native-chrono-weather,results/icml/native_chrono_weather_files.csv,results/icml/native_chrono_weather.json
 独立气敏板和保留工况上的逐时选择同时达到省读数和错误门槛,FAILED,configs/icml/native_chrono.json,native-chrono-physical,results/icml/native_chrono_physical_files.csv,results/icml/native_chrono_physical.json
 用相同轨迹和校准在原天气随机留出比日历与站点迁移有更少的早停错误单位,VERIFIED,configs/icml/native_chrono.md,native-chrono-posthoc,results/icml/native_chrono_weather_same_domain.json,results/icml/native_chrono_weather.json
+固定时间路径和声明盒中最小最坏后悔证书能够给出有保证的最早确定性停止,VERIFIED,a53159e,native-recal-box,results/icml/native_recal_controls.json,paper/icml2027/joint_decode_appendix.tex
+九单位目标域重校准在2025年天气同时满足测试读数成本和错误门槛,FAILED,configs/icml/native_recal.json,native-recal-weather,results/icml/native_recal_weather_files.csv,results/icml/native_recal_weather.json
+九单位目标域重校准在气敏板同时满足测试读数成本和错误门槛,FAILED,configs/icml/native_recal.json,native-recal-physical,results/icml/native_recal_physical_files.csv,results/icml/native_recal_physical.json
+气敏板十八工况对照零观察错误且校准同时服务口径省6.17%,VERIFIED,configs/icml/native_recal.md,native-recal-physical-large,results/icml/native_recal_physical_files.csv,results/icml/native_recal_physical.json

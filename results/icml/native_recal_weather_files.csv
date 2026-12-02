@@ -1,0 +1,56 @@
+unit,region,source,board,split,sha256,windows,exclusion,record_rank,box_exact_reads,box_exact_earlies,box_exact_wrong,box_exact_regret,box_tolerance_reads,box_tolerance_earlies,box_tolerance_wrong,box_tolerance_regret,target9_reads,target9_earlies,target9_wrong,target9_regret,target18_reads,target18_earlies,target18_wrong,target18_regret,source_reads,source_earlies,source_wrong,source_regret,full_reads,full_earlies,full_wrong,full_regret,target18_rank_lower_reads,target18_rank_lower_earlies,target18_rank_lower_wrong,target18_rank_lower_regret
+sisa2-2025,Weather Station,sisa2-2025,0,enrolled,c5d63dae0907e97e6ae1f8b985191eff268036110ad38c9b343c97e96806d0b1,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+gelo1-2025,GLOS Weather Station,gelo1-2025,0,enrolled,c6fc4e2290917985791ac14800a6332c00b159d5979a29fd375496ce91e32cb8,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+gtlm4-2025,GLOS Weather Station,gtlm4-2025,0,enrolled,d6c5f69732bccf2fe09d8aa28482951eee64702b7ab1e055e6b9743b2b22aa20,670,,3.9404211624882466,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ygnn6-2025,GLOS Weather Station,ygnn6-2025,0,enrolled,d47d067e76af6a3c096af169187f0d64349ddffcbe128c91c776bab611766c5e,371,,6.796721293883939,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+cygm4-2025,GLOS Weather Station,cygm4-2025,0,enrolled,0a6d1dd2f61a98c5b81064defc34149328daa5932cc30b12be927bc48fe9b97c,696,,15.327378312594362,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+coxa2-2025,Fixed Structure Weather Station,coxa2-2025,0,enrolled,86a3b3a98e2c044879285fcfc97141680b3571ada87db10e0ee2ed94bec04e7c,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pclm4-2025,GLOS Weather Station,pclm4-2025,0,enrolled,386cd861061c611c3e3afce7fece8ad4a4e17fd09ea01d24c00f1bc38cd45051,112,,4.186671196502951,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barn6-2025,GLOS Weather Station,barn6-2025,0,enrolled,d0c685cb77d61bbda52a8accde1818248747e4e64fb8ad091dabface3c74773e,207,,6.665626147503551,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+lcna2-2025,Weather Station,lcna2-2025,0,enrolled,9a435e899d698044715f41a24d92641a0fdea36d0987b30b6dce07abc011b0bc,64,,4.094169387822202,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+mdxa2-2025,Fixed Structure Weather Station,mdxa2-2025,0,enrolled,78e7bfe225716a184983356f10487e4616f27af32c0ad7fa5a09f52cef1e25c3,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sipf1-2025,Weather Station,sipf1-2025,0,enrolled,4d04bfa6c27fe20ab41a28349b76ead869d6ba8d83dc55af47d34cd922b1785d,463,,3.7019411886852804,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+slvm5-2025,GLOS Weather Station,slvm5-2025,0,enrolled,b37b3cd9f221ede67669b09fe56ed695a4037466d93702db3ce32c99719d6653,622,,4.20530567652707,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+fptm4-2025,GLOS Weather Station,fptm4-2025,0,enrolled,2bd87bc70a9fd7e4f018bdbf344d2e5a019a737539667b4a38050f4fa3dc94c2,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sblm4-2025,GLOS Weather Station,sblm4-2025,0,enrolled,7c2b3e41b6b8c9f51bfcc5e20fdcab4dcab0278e638ce22b0b00e49c06b1cc6e,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+mrna2-2025,Fixed Structure Weather Station,mrna2-2025,0,enrolled,088debb702b7cc5f6661c19e9592b03bf593fdb044e135202c6b4d85191742e2,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+jmla2-2025,Fixed Structure Weather Station,jmla2-2025,0,enrolled,d103aed3bec1381c9fe28d8a7be0caa656e4bd760c020c73d39f1f974e3503cc,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+rprn6-2025,GLOS Weather Station,rprn6-2025,0,enrolled,0a734cb888da4230cfc2670c9a18daef54d7160469ff2e2f870d08be9206f7db,230,,6.215464546746501,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sptm4-2025,GLOS Weather Station,sptm4-2025,0,enrolled,4a32375783e8507cce9de042f5f66aa95d6ed4c724d5ba5b5e137afb0505a2a3,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+tawm4-2025,GLOS Weather Station,tawm4-2025,0,enrolled,aba943e8706efecacd3dcab4ab996be45600a63bd501beecebd7c431a6fc9cae,250,,4.045492826949115,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whri2-2025,GLOS Weather Station,whri2-2025,0,enrolled,6181e4e481512acca021cbd6c6eee10eab8832cafd5899b970f12aca921340f6,53,,1.423188098704682,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pwaw3-2025,GLOS Weather Station,pwaw3-2025,0,enrolled,60846693e4c48f84947e69e2f49f32dae7a60e4099c182982218258b42582e8b,190,,5.053676467463453,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+bigm4-2025,GLOS Weather Station,bigm4-2025,0,enrolled,224aa135357d2d4caec4b960aa06567c48e769ebd8eb703cce7b8c08e1504a12,709,,5.911707234416302,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+prta2-2025,Weather Station,prta2-2025,0,enrolled,19e0f0c8af771f64d05e88b157971faadf09714677668bb9666be9e0a6d4f964,594,,4.4932249883210895,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+cblo1-2025,GLOS Weather Station,cblo1-2025,0,enrolled,13c2ae6d6001f17e3d4575073e25851dae17e4613333f53e8758a3bc25b03688,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+nabm4-2025,GLOS Weather Station,nabm4-2025,0,enrolled,681d7ef3ccc772608406fc07d6ba86575ef0bc93dd67f80b0105e341cb9422b8,709,,5.315265848084552,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+eroa2-2025,Weather Station,eroa2-2025,0,enrolled,e91855ea5b5517955289da28a2a06c17d400846c62da85685220af1b56ba85ee,240,,3.504723083879095,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+olcn6-2025,GLOS Weather Station,olcn6-2025,0,enrolled,83f96656bb81c5122db18d63207e1b30ade5758596240cf44921d0decfa70100,467,,5.642806470382517,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+abya2-2025,Weather Station,abya2-2025,0,enrolled,b5cf3ec2e5e01de5da7ed8ea08e6bfd9c232af2fc6a2a17b62eb95fb3cfc2182,549,,3.4584938730429533,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+grmm4-2025,GLOS Weather Station,grmm4-2025,0,enrolled,756dece2a2cb2da545221a69cdc185fd5defe6f7ddb7db4c2801d638365be516,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+icya2-2025,Fixed Structure Weather Station,icya2-2025,0,enrolled,3e2be9ebd3c28f14f908ec66629ef52d86d6947674656d1f147693bb2080eedc,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+hmsa2-2025,Fixed Structure Weather Station,hmsa2-2025,0,enrolled,e343ecf49b571604afa46150a694e885b4dc96cb7ce6fc2850fc31adb65e54ea,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+cdea2-2025,Weather Station,cdea2-2025,0,enrolled,f328cdef5f413f50e79020e117fd875dbf3c9626d6a6bff022f6279232da3238,645,,8.324005120460402,11610,0,0,0.0,11610,0,0,0.0,11352,79,0,0.0,11352,79,0,0.0,10326,275,1,0.0002825610572455839,11610,0,0,0.0,10416,265,1,0.0002825610572455839
+gslm4-2025,Weather Station,gslm4-2025,0,enrolled,72f1e34daf78bd1098ca64c482b4078d8875698c7a32efa45c753bbea1c76bb9,385,,5.643302337417422,6930,0,0,0.0,6930,0,0,0.0,6732,63,0,0.0,6732,63,0,0.0,6075,184,0,0.0,6930,0,0,0.0,6141,174,0,0.0
+pngw3-2025,GLOS Weather Station,pngw3-2025,0,enrolled,506becebf2a4b42830556f2325b9159011a642d6d17f0a7922d4bf1f236fda95,692,,5.779820029554597,12456,0,0,0.0,12456,0,0,0.0,11955,131,0,0.0,11955,131,0,0.0,10656,341,0,0.0,12456,0,0,0.0,10818,323,0,0.0
+ptla2-2025,Fixed Structure Weather Station,ptla2-2025,0,enrolled,f46e9c8e9bb35ff7556bfdba25b8e24a7a044695e0e6e6e56f5dca586b042d63,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+npdw3-2025,Weather Station,npdw3-2025,0,enrolled,b4fa1866644a23169cf2766f35b11b95ffe39e39a9d3fb2dfb42547f06fa37eb,17,,1.6419724357808876,306,0,0,0.0,306,0,0,0.0,297,2,0,0.0,297,2,0,0.0,273,6,0,0.0,306,0,0,0.0,273,6,0,0.0
+sjom4-2025,GLOS Weather Station,sjom4-2025,0,enrolled,64e69a4913f61a2fc8916ce6992049e69c3914f30a90e13077d6ff725f647292,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sdia2-2025,Weather Station,sdia2-2025,0,enrolled,716e19c0ed4c442c63a8a6a85210d1974e8da55a38346f44bad3ce4f893c2106,689,,4.3868845351451675,12402,0,0,0.0,12402,0,0,0.0,12210,61,0,0.0,12210,61,0,0.0,11493,208,0,0.0,12402,0,0,0.0,11616,181,0,0.0
+otnm4-2025,GLOS Weather Station,otnm4-2025,0,enrolled,d48fa7efed9ce2e6555294b0c02bfa000b2996ec53006d8f2da7bf69f6ad325e,342,,6.43478076420442,6156,0,0,0.0,6156,0,0,0.0,5964,49,0,0.0,5964,49,0,0.0,5406,136,1,0.005995113034496402,6156,0,0,0.0,5484,126,0,0.0
+tkea2-2025,Fixed Structure Weather Station,tkea2-2025,0,enrolled,7acbbc43469cc75efd994a108f5fe1327f1cb02c90bfe424dffc9962beaa8d6c,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+prim4-2025,GLOS Weather Station,prim4-2025,0,enrolled,99f676ee29fb2a5f6e2b764e500d0ddec2e0fa3f46617ec9c4ce6461aed9d9f9,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+bsbm4-2025,GLOS Weather Station,bsbm4-2025,0,enrolled,cba09beb0db9a09acbf19907cc0a85045584c1ec6adb6dafd4ae872db07dcf1d,716,,6.315107019986623,12888,0,0,0.0,12888,0,0,0.0,12483,112,0,0.0,12483,112,0,0.0,11385,311,0,0.0,12888,0,0,0.0,11481,293,0,0.0
+cnii2-2025,GLOS Weather Station,cnii2-2025,0,enrolled,8ad58957bd0776562d037d45849341d9cf95666ea05c672c9ba88dd463fc9d50,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+wats1-2025,Weather Station,wats1-2025,0,enrolled,447b46eb2a505703a9d815482a89c9f178628123bcd776ce73fb6b46dac3044e,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+cspa2-2025,Weather Station,cspa2-2025,0,enrolled,5041cc73bc2ac724d7163775daddad047c25afb85e145865963d00dc40ba6462,583,,6.106375126533707,10494,0,0,0.0,10494,0,0,0.0,10356,43,0,0.0,10356,43,0,0.0,9744,171,0,0.0,10494,0,0,0.0,9798,163,0,0.0
+pbpa2-2025,Weather Station,pbpa2-2025,0,enrolled,350d32d352e6f61452bc31a08b152b54b419c87c4de92c819201144087e65e05,612,,3.992238528876183,11016,0,0,0.0,11016,0,0,0.0,10923,27,0,0.0,10923,27,0,0.0,10479,131,0,0.0,11016,0,0,0.0,10524,122,0,0.0
+bhri3-2025,GLOS Weather Station,bhri3-2025,0,enrolled,938dfbf7e99d6e072c43b799cfdf339ffa9f356274f35740b59ef14a47ee4c69,643,,11.358105313264955,11574,0,0,0.0,11574,0,0,0.0,11169,111,0,0.0,11169,111,0,0.0,10122,272,2,2.896139735988866,11574,0,0,0.0,10215,258,2,2.896139735988866
+sxhw3-2025,GLOS Weather Station,sxhw3-2025,0,enrolled,8992440243fd764d29d7b2e8f18dd782aa1e84f7a56c97f476fbf469adbb4063,58,,2.432324247572899,1044,0,0,0.0,1044,0,0,0.0,975,18,0,0.0,975,18,0,0.0,837,31,0,0.0,1044,0,0,0.0,855,29,0,0.0
+mrya2-2025,Fixed Structure Weather Station,mrya2-2025,0,enrolled,dcadd2de33f146c47491ad818e332f0d468e2dee924d35157624860edfaae1bd,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+cbrw3-2025,GLOS Weather Station,cbrw3-2025,0,enrolled,df17a1b5a75d863275cff23f1fe616b487711103862b92e65e5f5c6bba943658,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+gtrm4-2025,GLOS Weather Station,gtrm4-2025,0,enrolled,e35593d7a5674bb46cbbc1ba1e8db32836514111c36b3c7f49c0d9868560a736,52,,5.15439238047322,936,0,0,0.0,936,0,0,0.0,930,2,0,0.0,930,2,0,0.0,897,9,0,0.0,936,0,0,0.0,900,8,0,0.0
+clsm4-2025,GLOS Weather Station,clsm4-2025,0,enrolled,9f3b5f1cc70aeaa16e4ad90e44c84aaa993955a83a89926e90bcd0fea6f3f382,692,,5.590648876221742,12456,0,0,0.0,12456,0,0,0.0,11988,141,0,0.0,11988,141,0,0.0,10662,365,0,0.0,12456,0,0,0.0,10800,351,0,0.0
+meem4-2025,GLOS Weather Station,meem4-2025,0,enrolled,c69cef8e336863d3f805f5dcb29562db1f7045c0e745856aa50b8bd7dead4359,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+hhlo1-2025,GLOS Weather Station,hhlo1-2025,0,enrolled,d7b01a0492c67ce9ed0c5c77c47e9a879c943cf88c123ae40b796d1d34b2589d,319,,3.3543479119841373,5742,0,0,0.0,5742,0,0,0.0,5502,64,0,0.0,5502,64,0,0.0,4902,161,0,0.0,5742,0,0,0.0,4989,152,0,0.0
+nkla2-2025,Fixed Structure Weather Station,nkla2-2025,0,enrolled,50f6a88eab112c6d4a037f94b17caba77a511247cff76689d167ecb3abbaabfa,0,no complete window,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
