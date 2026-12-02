@@ -1,0 +1,407 @@
+{
+  "noaa_directory_sha256": "5fe395037be34b8bee942a559a452d67344a42aa6011acd7ada34c16d88910fa",
+  "weather": [
+    [
+      "north_atlantic",
+      "44011",
+      2025
+    ],
+    [
+      "north_atlantic",
+      "44014",
+      2025
+    ],
+    [
+      "north_atlantic",
+      "44020",
+      2024
+    ],
+    [
+      "north_atlantic",
+      "44025",
+      2024
+    ],
+    [
+      "western_atlantic",
+      "41004",
+      2025
+    ],
+    [
+      "western_atlantic",
+      "41013",
+      2024
+    ],
+    [
+      "western_atlantic",
+      "41043",
+      2024
+    ],
+    [
+      "western_atlantic",
+      "41082",
+      2024
+    ],
+    [
+      "gulf_caribbean",
+      "42012",
+      2024
+    ],
+    [
+      "gulf_caribbean",
+      "42019",
+      2025
+    ],
+    [
+      "gulf_caribbean",
+      "42060",
+      2024
+    ],
+    [
+      "gulf_caribbean",
+      "42085",
+      2024
+    ],
+    [
+      "northeast_pacific",
+      "46006",
+      2024
+    ],
+    [
+      "northeast_pacific",
+      "46022",
+      2024
+    ],
+    [
+      "northeast_pacific",
+      "46089",
+      2024
+    ],
+    [
+      "northeast_pacific",
+      "46100",
+      2024
+    ],
+    [
+      "california",
+      "46011",
+      2025
+    ],
+    [
+      "california",
+      "46014",
+      2024
+    ],
+    [
+      "california",
+      "46054",
+      2024
+    ],
+    [
+      "california",
+      "46069",
+      2025
+    ],
+    [
+      "alaska",
+      "46060",
+      2024
+    ],
+    [
+      "alaska",
+      "46066",
+      2025
+    ],
+    [
+      "alaska",
+      "46071",
+      2024
+    ],
+    [
+      "alaska",
+      "46083",
+      2024
+    ],
+    [
+      "central_pacific",
+      "51000",
+      2025
+    ],
+    [
+      "central_pacific",
+      "51002",
+      2025
+    ],
+    [
+      "central_pacific",
+      "51003",
+      2024
+    ],
+    [
+      "central_pacific",
+      "51101",
+      2024
+    ],
+    [
+      "great_lakes",
+      "45003",
+      2024
+    ],
+    [
+      "great_lakes",
+      "45008",
+      2024
+    ],
+    [
+      "great_lakes",
+      "45028",
+      2024
+    ],
+    [
+      "great_lakes",
+      "45029",
+      2024
+    ]
+  ],
+  "electrode_archive": {
+    "doi": "10.5281/zenodo.8133612",
+    "file": "data_csv.zip",
+    "publisher_md5": "c699b1cdafe8f15b79106e94ec88b305",
+    "size": 708158446,
+    "url": "https://zenodo.org/api/records/8133612/files/data_csv.zip/content",
+    "byte_ranges": [
+      "bytes 708158424-708158445/708158446",
+      "bytes 708142379-708158423/708158446"
+    ],
+    "directory_sha256": "7536a4e6f146888574892ea610add4cf46ca31334cc41e39da4a16eb95b05ded"
+  },
+  "electrode": [
+    {
+      "diameter_mm": 10,
+      "radius_mm": 5,
+      "role": "pilot",
+      "path": "data_csv/opp_data_csv/d_10_opp_16_csv/r_5_mm.csv",
+      "bytes": 8028266,
+      "zip_bytes": 3021036,
+      "crc32": "ac5ccb50",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        7,
+        50
+      ],
+      "local_header": 359177210,
+      "method": 8
+    },
+    {
+      "diameter_mm": 10,
+      "radius_mm": 15,
+      "role": "pilot",
+      "path": "data_csv/opp_data_csv/d_10_opp_16_csv/r_15_mm.csv",
+      "bytes": 8037082,
+      "zip_bytes": 3021977,
+      "crc32": "b32f907c",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        8,
+        22
+      ],
+      "local_header": 365218867,
+      "method": 8
+    },
+    {
+      "diameter_mm": 20,
+      "radius_mm": 5,
+      "role": "pilot",
+      "path": "data_csv/opp_data_csv/d_20_opp_16_csv/r_5_mm.csv",
+      "bytes": 8026977,
+      "zip_bytes": 3020480,
+      "crc32": "08ba6a7a",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        15,
+        28
+      ],
+      "local_header": 478932145,
+      "method": 8
+    },
+    {
+      "diameter_mm": 20,
+      "radius_mm": 15,
+      "role": "pilot",
+      "path": "data_csv/opp_data_csv/d_20_opp_16_csv/r_15_mm.csv",
+      "bytes": 8036902,
+      "zip_bytes": 3023265,
+      "crc32": "517c68ac",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        15,
+        52
+      ],
+      "local_header": 484974912,
+      "method": 8
+    },
+    {
+      "diameter_mm": 30,
+      "radius_mm": 10,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_30_opp_16_csv/r_10_mm.csv",
+      "bytes": 8026661,
+      "zip_bytes": 3024143,
+      "crc32": "f1463a70",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        19,
+        58
+      ],
+      "local_header": 569962361,
+      "method": 8
+    },
+    {
+      "diameter_mm": 30,
+      "radius_mm": 20,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_30_opp_16_csv/r_20_mm.csv",
+      "bytes": 8024456,
+      "zip_bytes": 3024692,
+      "crc32": "d1098b60",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        20,
+        20
+      ],
+      "local_header": 576011794,
+      "method": 8
+    },
+    {
+      "diameter_mm": 30,
+      "radius_mm": 30,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_30_opp_16_csv/r_30_mm.csv",
+      "bytes": 12035111,
+      "zip_bytes": 4537418,
+      "crc32": "9f6845c9",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        20,
+        44
+      ],
+      "local_header": 583574729,
+      "method": 8
+    },
+    {
+      "diameter_mm": 30,
+      "radius_mm": 40,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_30_opp_16_csv/r_40_mm.csv",
+      "bytes": 24065727,
+      "zip_bytes": 9080610,
+      "crc32": "9c86075a",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        21,
+        10
+      ],
+      "local_header": 592649995,
+      "method": 8
+    },
+    {
+      "diameter_mm": 40,
+      "radius_mm": 10,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_40_opp_16_csv/r_10_mm.csv",
+      "bytes": 8011976,
+      "zip_bytes": 3022459,
+      "crc32": "a38cb207",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        22,
+        56
+      ],
+      "local_header": 650458167,
+      "method": 8
+    },
+    {
+      "diameter_mm": 40,
+      "radius_mm": 20,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_40_opp_16_csv/r_20_mm.csv",
+      "bytes": 8008401,
+      "zip_bytes": 3022641,
+      "crc32": "b14896d4",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        23,
+        16
+      ],
+      "local_header": 656503146,
+      "method": 8
+    },
+    {
+      "diameter_mm": 40,
+      "radius_mm": 30,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_40_opp_16_csv/r_30_mm.csv",
+      "bytes": 12008314,
+      "zip_bytes": 4539039,
+      "crc32": "1d20c881",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        23,
+        34
+      ],
+      "local_header": 662549591,
+      "method": 8
+    },
+    {
+      "diameter_mm": 40,
+      "radius_mm": 40,
+      "role": "test",
+      "path": "data_csv/opp_data_csv/d_40_opp_16_csv/r_40_mm.csv",
+      "bytes": 24004723,
+      "zip_bytes": 9089630,
+      "crc32": "9065246c",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        23,
+        56
+      ],
+      "local_header": 671632671,
+      "method": 8
+    }
+  ]
+}
