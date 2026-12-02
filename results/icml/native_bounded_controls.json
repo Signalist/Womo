@@ -1,0 +1,10 @@
+{
+  "synthetic_programs": 32,
+  "interior_moment_checks": 2048,
+  "max_alternate_solver_difference": 0.0,
+  "max_mean_error": 2.2898349882893854e-16,
+  "max_variance_error": 3.3306690738754696e-16,
+  "max_changed_pair": 0.02447213842361564,
+  "toy_best_static_regret": 0.25,
+  "toy_adaptive_regret": 0.21875
+}

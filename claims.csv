@@ -197,3 +197,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 四组同1.25倍上限的平方损失构造相对所有固定协方差静态规则降低25%选错代价,VERIFIED,configs/icml/native_scout.md,native-scout-toy,results/icml/native_scout_controls.json,paper/icml2027/joint_decode_appendix.tex
 固定上限下单读数自适应在新天气留出达到全部预设的非零和最小收益门槛,FAILED,configs/icml/native_scout.json,native-scout-weather,results/icml/native_scout_weather_files.csv,results/icml/native_scout_weather.json
 固定上限下单读数自适应在气敏板事先锁定复验达到全部主门槛,FAILED,configs/icml/native_scout.json,native-scout-physical,results/icml/native_scout_physical_files.csv,results/icml/native_scout_physical.json
+固定逆概率评分及逐目标相同均值和协方差时无界三组逐次抽样无法按实际观测值适应,VERIFIED,51f7817,native-bounded-sequential,results/icml/native_bounded_controls.json,paper/icml2027/joint_decode_appendix.tex
+有界标量三组的允许读数依赖为两次贡献差的仿射响应并可严格改善平方损失选模,VERIFIED,configs/icml/native_bounded.md,native-bounded-scalar,results/icml/native_bounded_controls.json,paper/icml2027/joint_decode_appendix.tex
+有界三组自适应在新天气留出达到两个预定实际改善门槛,FAILED,configs/icml/native_bounded.json,native-bounded-weather,results/icml/native_bounded_weather_files.csv,results/icml/native_bounded_weather.json
+同1.25风险上限的逐窗真值自适应法比同样获得真值的静态法仅降低0.013%选错代价,VERIFIED,configs/icml/native_bounded.md,native-bounded-posthoc-oracle,results/icml/native_bounded_weather_files.csv,results/icml/native_bounded_weather.json

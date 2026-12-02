@@ -470,6 +470,48 @@ The locked weather experiment uses 12,441 complete windows from 26 of 31 station
 
 The second replay uses the first three gas channels at each of six distinct target times. The three fixed test boards contribute 8,895 windows from 320 previously scored runs in 40 conditions. The adaptation lowers regret by 1.28\% [$-0.06$, 3.59] relative to independence, by 0.85\% [$-0.58$, 3.23] relative to the conditional static law, and by 0.87\% [$-0.57$, 3.25] relative to the joint static law. No primary comparison excludes a zero change. The full-outcome conditional oracle improves on independence by 4.63\%. The largest differences in within-window score covariance across laws are below $2\times10^{-17}$ in both archives. Independent evaluation of the squared-score estimator and input-isolation checks confirm that each branch uses only its own first scalar to select later reads. These are replays of archived measurements under fixed layouts.
 
+\subsection{All causal three-group laws and the bounded scalar exception}\label{app:native-bounded}
+Consider three groups visited in order, with each option chosen before observing its residual block. Unlike the previous result, the final choice can now use both earlier readings. Write $p_i,r_j,s_k$ for positive reference marginals and $a_i(x_i),b_j(y_j),c_k(z_k)$ for the fixed inverse-probability score contributions. The common score offset is suppressed. Each map is linear and nonzero. Blocks have independently variable domains containing zero and open neighborhoods of zero.
+
+Set every third-group residual to zero. The two-group specialization of Appendix~\ref{app:native-scout} requires the second choice to use $r$ after every first value. For each last option $k$, let $Q_{ijk}(x,y)$ be its conditional probability after the first choices $i,j$ and values $x,y$. With early residuals fixed, vary $z_k$. Matching the first moment gives
+\[
+ \sum_{i,j}p_i r_j Q_{ijk}(x_i,y_j)=s_k .
+\]
+A mixed finite difference that varies only $x_i$ and $y_j$ isolates one term. It implies
+\[
+ Q_{ijk}(x,y)=C_{ijk}+U_{ijk}(x)+V_{ijk}(y)
+\]
+with $U_{ijk}(0)=V_{ijk}(0)=0$. The first-moment equation requires $\sum_j r_jU_{ijk}(x)=0$ and $\sum_i p_iV_{ijk}(y)=0$ for all arguments.
+
+For the second moment, the coefficient of the last block $c_k(z_k)$ is the symmetric outer product with the weighted sum of $a_i(x_i)+b_j(y_j)$ under the selected last option. For a nonzero vector $c$, the map $d\mapsto dc^\top+cd^\top$ is injective. Taking all early blocks zero except one first-group block gives $\sum_j r_j C_{ijk}=s_k$, using the zero sum of $U$. Taking one second-group block gives $\sum_i p_iC_{ijk}=s_k$. Set all early blocks to zero except $x_i,y_j$. Subtracting the contribution from $C$ and using the zero sums of $U,V$ leaves
+\[
+ b_j(y)U_{ijk}(x)+a_i(x)V_{ijk}(y)=0
+ \quad\text{for all }x,y .
+\]
+These identities, together with conditional probability normalization, also suffice for the full mean and covariance: the first two choices match product, the third marginal matches by the mean equation, and the remaining mixed second moment is exactly the expression above.
+
+A nonzero $U$ at some $x$ forces the range of $b_j$ to lie along $a_i(x)$. Choosing a $y$ where $b_j(y)$ is nonzero then forces $V(y)$ to be nonzero and the range of $a_i$ to lie along the same line. In that case write $a_i(x)=\alpha_i(x)e$ and $b_j(y)=\beta_j(y)e$ for a shared unit vector. Then $U(x)=\lambda\alpha_i(x)$ and $V(y)=-\lambda\beta_j(y)$ for some scalar $\lambda$. If they do not have the same one-dimensional range, $U$ and $V$ are zero. If either scalar contribution on a shared line ranges unboundedly, a nonzero $\lambda$ would violate conditional probability bounds while the other residual is held at zero. Thus on unrestricted domains no causal three-group policy genuinely adapts to a value while preserving both score moments. Distinct contrast directions can force the same result even on bounded domains.
+
+\paragraph{The exact bounded scalar policy.}
+With two forecasts the score contrast is scalar. Let $m=(i,j,k)$ and let $v_m=p_i r_j C_{ijk}$ and $w_m=p_i r_j\lambda_{ijk}$. The complete mask probability for a fixed target has the form
+\[
+ q_m=v_m+w_m(a_i-b_j),\qquad Av=Ap,\quad Aw=0,
+\]
+where in this display $p$ denotes the product law on complete masks and $A$ the single- and pair-marginal constraint matrix. For $v$, the constraints are those of the reference law. For $w$, they follow from the row and column zero sums and normalization across $k$. Conversely, these conditions imply the moment identities even when the realized mask pair probabilities differ. If $[\ell_m,h_m]$ is the interval of attainable $a_i-b_j$, requiring $0\leq v_m+t w_m\leq(1+\eta)p_m$ at both endpoints is necessary and sufficient, by affinity. Bounded-data design is one linear program in $v,w$, with no coefficient fitted after the two preceding choices. The measured values supply just the argument $a_i-b_j$ of the selected branch.
+
+For a strict example take uniform binary options of signs $s_i,s_j,s_k$, and equiprobable orientations $z=\pm1$. The inverse-probability contributions are $a_i=s_i+z$, $b_j=s_j-z$, and $c_k=2+zs_k$. On six coordinates with target values equal to half those contributions, these are the actual contributions of two forecasts $-1.5$ and $+1.5$ under their squared-loss difference. The true gap is 2. Only the tail sign $s_k=-z$ together with $s_i=s_j=-1$ leads to a wrong decision. Any static matched law gives the two opposite-parity masks a combined mass of $1/4$ and has mean regret $1/4$. On the box $|a_i|,|b_j|\leq2$, set
+\[
+ q_m=p_m\{1+s_i s_j s_k(a_i-b_j)/16\}.
+\]
+This satisfies the same mean and variance, with multiplier at most 1.25. The bad mask in either orientation has probability $7/8$ of its product probability, giving mean regret $7/32$. One of the pair probabilities changes in this construction. Synthetic optimization checks compare 32 programs with a second solver and evaluate 2,048 targets across bounded boxes.
+
+\paragraph{Frozen weather comparison and an oracle diagnostic.}
+Use the original eligibility intervals for wind speed, pressure and temperature, with raw bounds $[0,100]$, $[850,1100]$ and $[-80,65]$. The target contains three two-hour groups. Each group retains one variable at both times, giving six scalars. We compare persistence and full ridge under the same original anchor, mask marginal rule and inverse-probability score. The static and affine programs use the same 128 nearest calibration draws, clipped in the same way to form hypothetical targets in the admissible box. Actual eligible outcomes enter the scoring unchanged. Twenty-nine of the 32 locked station-years give 13,738 complete windows in eight regions. Sites may recur in other years.
+
+The regret ratio of affine to static is 0.999978 [0.999921, 1.000033]. Relative to independence the gain is 0.323\% [0.059, 0.699]. These miss the prespecified 0.20\% and 0.50\% targets. The realized sampling pairs differ from the product law in 5.8\% of pooled windows, with maximum absolute displacement $3.34\times10^{-4}$. The score variance agrees to within $1.83\times10^{-17}$. The fitted law satisfies the exact 1.25 cap at every checked endpoint.
+
+The prespecified affine oracle gives regret 0.00196389. A post-replay static oracle with the identical cap gives 0.00196414. Both designs can optimize separately on each full target. The difference between these two optima is 0.013\% of static-oracle regret. This small gap measures the extra room available from affine policies in the chosen boxes on this replay, independently of how accurately the pilot estimates which policy to choose.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

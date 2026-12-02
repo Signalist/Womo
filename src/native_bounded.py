@@ -21,7 +21,7 @@ from ndbc_deployment import COLUMNS, ROOT, fetch
 LOCK = Path("configs/icml/native_bounded.json")
 OUT = Path("results/icml")
 TABLE = OUT/"native_bounded_weather_files.csv"
-METHODS = ("independent", "static", "adaptive", "oracle")
+METHODS = ("independent", "static", "adaptive", "oracle", "static_oracle")
 SIZE = len(MASKS)
 EQUALITY = block_diag(A, A)
 IDENTITY = np.eye(SIZE)
@@ -126,9 +126,11 @@ def score(features, issued, anchor, target, moment, pilot, bounds, cap):
         loss = regret(full,measured)
         v_star,w_star,_ = fit_program(loss,loss*d,p,d_low,d_high,cap)
         oracle = v_star+w_star*d
-        laws = np.stack([p,static,adaptive,oracle])
+        static_oracle = np.stack([solve_capped(c,ref,cap)[0] for c,ref in zip(loss,p,strict=True)])
+        laws = np.stack([p,static,adaptive,oracle,static_oracle])
         values = np.einsum("kns,ns->kn",laws,loss)
         np.testing.assert_array_less(values[3]-values[2],1e-9)
+        np.testing.assert_array_less(values[3]-values[4],1e-9)
         np.testing.assert_array_less(values[1:]-cap*values[0],2e-12)
 
         change = laws-p
@@ -219,11 +221,13 @@ def summarize(rows,config):
         ratios[name] = dict(ratio=average["adaptive"]/average[name],
                             interval=np.quantile(draws[:,2]/draws[:,col],[.025,.975]).tolist(),
                             regions_improved=int(np.count_nonzero(pooled[:,2]<pooled[:,col])))
+    oracle_extra = 1.-average["oracle"]/average["static_oracle"]
     limits = dict(independent=.995,static=.998)
     pass_gate = len(groups)>=6 and all(ratios[name]["ratio"]<=point and ratios[name]["interval"][1]<1.
                                      for name,point in limits.items())
     write(OUT/"native_bounded_weather.json",dict(scheduled=len(rows),eligible=len(valid),regions=len(groups),
           windows=sum(int(r["windows"]) for r in valid),cap=config["cap"],pooled=average,adaptive_to=ratios,
+          posthoc_oracle_relative_gain_over_static=oracle_extra,
           primary_criterion_met=pass_gate,checks={key:max(float(r[key]) for r in valid)
                                                for key in valid[0] if key.startswith("max_")},
           exclusions={r["source"]:r["exclusion"] for r in rows if not int(r["windows"])}))

@@ -6,7 +6,7 @@ We compare readout laws by the accuracy of the audit scores they produce and the
 \begin{itemize}
 \item \textbf{Score guarantees.} Independent inverse-probability sampling attains the exact worst residual risk at fixed marginals, even among sequential unbiased rules in the noiseless model. A third forecast can force independence when white-noise sensitivity must also be minimized. Calibrated gains return at a sharp square-root rate when the worst residual allowance increases.
 \item \textbf{Decision risk at the same score covariance.} Three-way selection probabilities can change choice regret while retaining score covariance for every fixed target. We characterize the exact worst regret increase and impose a probability cap that enforces a chosen allowance.
-\item \textbf{Sequential choices.} For the fixed scorer, a first reading cannot affect the remaining joint law with three groups at exact score moments. Four groups permit a strict advantage over every static law in a squared-loss example. The measured advantage over strong static designs is much smaller in the archived data.
+\item \textbf{Sequential choices.} At exact score moments, unrestricted targets rule out value-dependent sampling with three groups. Bounded targets with a common score direction permit an affine response to two readings. Four groups permit changes after one reading. Both exceptions yield strict squared-loss constructions and much smaller gains in the archived data.
 \end{itemize}
 
 We also analyze incomplete target coordinates. Maintaining the full-count audit variance on every target requires at least 13 status labels when six of 18 scheduled values are read in two native groups.
@@ -77,6 +77,9 @@ With the same inverse-probability decoder, any matched law $q$ satisfies $R_q(r)
 \paragraph{When a first reading can change later choices.}
 Suppose the first group is drawn from its fixed marginal and its reading determines a joint law for the remaining groups. Under the fixed inverse-probability decoder, preserving the mean and full score covariance for every target forces each conditional pair of later choices to be independent of the first reading's value. For three groups this fixes the entire tail law after the first choice is identified. Four groups allow value-dependent changes in the triple interactions while retaining all score moments. A squared-score construction gives a strict improvement over every static matched law at the same regret cap. The result assumes free variation of target blocks and nonzero option contrasts (Appendix~\ref{app:native-scout}).
 
+\paragraph{Two earlier readings and a bounded score contrast.}
+Even if the last decision uses both earlier values, on unrestricted domains a causal three-group law must be value independent to preserve both moments under the fixed scorer. There is an exception when both preceding option maps share a one-dimensional range with bounded contributions. An affine response to the difference of the two contributions can then preserve exact mean and variance while changing pair probabilities. A squared-loss example improves on every static law at the same 1.25 regret cap. The resulting bounded design is a linear program (Appendix~\ref{app:native-bounded}).
+
 \section{Unavailable audit targets}
 Some scheduled values may fail to arrive. If $m_i$ indicates actual availability, a natural target is the mean of the available score contributions, $\sum_i m_i g_i/N$, where $N=\sum_i m_i>0$. This estimand uses the realized available set without a model for missing values.
 
@@ -131,6 +134,9 @@ In 11,217 additional weather windows, optimizing directly under a 25\% worst-tar
 
 \paragraph{Adapting after one first reading.}
 At six scalars with the same four blocks and 1.25 cap, adaptation lowers current-window regret by 0.075\% [0.001, 0.154] relative to the joint static design in 12,441 new weather windows. The gas arrays give 0.87\% [$-0.57$, 3.25] over 8,895 previously scored windows. Both tests miss their primary targets while meeting the exact score-moment requirements (Appendix~\ref{app:native-scout}).
+
+\paragraph{Bounded three-group adaptation.}
+Using the archive eligibility ranges, the affine rule changes the estimated pair probabilities in 5.8\% of 13,738 new weather windows while preserving score variance. It lowers regret by 0.002\% [$-0.003$, 0.008] from the same-cap static law, below the prespecified threshold. The two outcome-informed optima also differ by just 0.013\% (Appendix~\ref{app:native-bounded}).
 
 \paragraph{Choosing a forecast for later hours.}
 Conditional rotation uses early information to select among issued forecasts \citep{zhu2022rotation}. In a fresh 15,517-window weather replay, six values from hours one through six inform the choice for hours seven through nine. Each law preserves the early audit's covariance. Optimizing the law for the later direct selector reduces later regret by 1.96\% [1.29, 2.72] against independence and 0.77\% [0.25, 1.33] against the law trained for current-window regret. The second reduction misses the prespecified 1\% point target. Overall future MSE falls by 0.125\% against independence. The two audit contrasts omit 9.71\% of the direct linear prediction energy under the calibrated covariance. We characterize which later predictions the audit can recover and how much unreported variation can reverse a choice (Appendix~\ref{app:native-delayed}).

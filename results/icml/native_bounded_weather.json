@@ -1,0 +1,49 @@
+{
+  "scheduled": 32,
+  "eligible": 29,
+  "regions": 8,
+  "windows": 13738,
+  "cap": 1.25,
+  "pooled": {
+    "independent": 0.0020136620179633533,
+    "static": 0.0020071939167716087,
+    "adaptive": 0.0020071487679093145,
+    "oracle": 0.001963886511993886,
+    "static_oracle": 0.001964143493086187,
+    "nonstatic_slope": 0.05772723879284748,
+    "changed_pairs": 0.057625956292667924
+  },
+  "adaptive_to": {
+    "independent": {
+      "ratio": 0.9967654700759434,
+      "interval": [
+        0.9930141181123904,
+        0.9994066810147091
+      ],
+      "regions_improved": 7
+    },
+    "static": {
+      "ratio": 0.9999775064771187,
+      "interval": [
+        0.999920928447453,
+        1.0000326609586805
+      ],
+      "regions_improved": 4
+    }
+  },
+  "posthoc_oracle_relative_gain_over_static": 0.00013083621090104192,
+  "primary_criterion_met": false,
+  "checks": {
+    "max_mean": 4.163336342344337e-16,
+    "max_variance": 1.8214596497756474e-17,
+    "max_single": 1.3187964175570555e-16,
+    "max_pair_change": 0.0003337195070165465,
+    "max_endpoint_ratio": 1.2499999999975002,
+    "max_lp_recovery": 2.0076884599262712e-10
+  },
+  "exclusions": {
+    "44042-2024": "no complete window",
+    "44056-2024": "no complete window",
+    "42084-2024": "no complete window"
+  }
+}
