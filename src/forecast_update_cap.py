@@ -1,4 +1,5 @@
 """Compare calibrated forecast-space clipping with identical bought panels."""
+import argparse
 import csv
 from hashlib import sha256
 import json
@@ -14,14 +15,14 @@ from world import N, REGIMES, SIGMA, SYSTEMS
 CAPS = ("forecast_cap","innovation_cap","state_cap")
 
 
-def prepare(system, config, start, count, seed):
+def prepare(system, config, start, count, seed, *, layout=1, horizon=FUTURE):
     data = cohort(system,start,count)
-    observer = joint_filter(system,config,data)
-    hidden = ~data["mask"][:,1].any(1)
+    observer = joint_filter(system,config,data,layout)
+    hidden = ~data["mask"][:,layout].any(1)
     rng = np.random.default_rng(seed)
     sites = np.stack([rng.choice(np.flatnonzero(row),4,replace=False) for row in hidden])
     np.put_along_axis(hidden,sites,False,axis=1)
-    plan = data["a"][:,CHOICE:FUTURE]
+    plan = data["a"][:,CHOICE:horizon]
     score,_ = panel_values(observer,plan,sites,hidden)
     ids = np.argsort(-score,kind="stable")[:count//4]
     baseline = observer.forecast(plan)[-1]
@@ -50,7 +51,7 @@ def prepare(system, config, start, count, seed):
              CAPS[2]:np.sqrt(later_losses(state_diff,hidden[ids],np.zeros_like(state_diff)[:,None])[:,0])}
 
     def losses():
-        truth = data["x"][:,FUTURE]
+        truth = data["x"][:,horizon]
         base = later_losses(truth,hidden,baseline[:,None])[:,0]
         full = later_losses(truth[ids],hidden[ids],post[:,None])[:,0]
         return base, full
@@ -85,9 +86,12 @@ def calibrate(system, config, index):
     return parameters
 
 
-def evaluate(system, config, index):
-    parameters = calibrate(system,config,index)
-    ids,priority,norms,generate_losses = prepare(system,config,3740000,2048,884021+index)
+def evaluate(system, config, index, parameters, *, transfer):
+    start = 3750000 if transfer else 3740000
+    layout, horizon = (0,35) if transfer else (1,FUTURE)
+    ids,priority,norms,generate_losses = prepare(
+        system,config,start,2048,884021+100*transfer+index,layout=layout,horizon=horizon
+    )
     purchase_weights = {"full":np.ones(len(ids)),"constant":np.full(len(ids),parameters["constant"])}
     for name,norm in norms.items():
         cap = parameters[name]
@@ -105,7 +109,7 @@ def evaluate(system, config, index):
     names = tuple(losses)
     matrix = np.column_stack(list(losses.values()))
     groups = [half[r::4] for half in np.arange(n).reshape(2,n//2) for r in range(4)]
-    rng = np.random.default_rng(884311+index)
+    rng = np.random.default_rng(884311+100*transfer+index)
     sums = np.zeros((20000,len(names)))
     for group in groups:
         draws = rng.choice(group,(len(sums),len(group)),replace=True)
@@ -121,8 +125,9 @@ def evaluate(system, config, index):
     if system=="burgers":
         full = contrasts["full"]
         constant = contrasts["constant"]
-        passes = full["reduction"]>=.05 and constant["reduction"]>=.02 and min(
-            full["interval"][0],constant["interval"][0])>0
+        passes = full["reduction"]>=.05 and full["interval"][0]>0
+        if not transfer:
+            passes = passes and constant["reduction"]>=.02 and constant["interval"][0]>0
     else:
         passes = contrasts["full"]["interval"][0]>-.02
     scale_cols = {k:np.zeros(n) for k in CAPS}
@@ -135,13 +140,14 @@ def evaluate(system, config, index):
     for k in weight_cols:
         weight_cols[k][ids] = purchase_weights[k]
     paid = np.isin(np.arange(n),ids)
-    with (RESULTS/f"forecast_update_cap_{system}.csv").open("w",newline="") as stream:
+    name = "forecast_cap_transfer" if transfer else "forecast_update_cap"
+    with (RESULTS/f"{name}_{system}.csv").open("w",newline="") as stream:
         writer = csv.writer(stream,lineterminator="\n")
         writer.writerow(["episode","omitted","regime","priority","paid","squared","linear"]
                         +[f"norm_{k}" for k in scale_cols]+[f"weight_{k}" for k in weight_cols]
                         +list(losses))
         for i in range(n):
-            writer.writerow([3740000+i,int(i>=n//2),REGIMES[i%4],priority[i],int(paid[i]),lsq[i],llin[i]]
+            writer.writerow([start+i,int(i>=n//2),REGIMES[i%4],priority[i],int(paid[i]),lsq[i],llin[i]]
                             +[v[i] for v in scale_cols.values()]+[v[i] for v in weight_cols.values()]
                             +[v[i] for v in losses.values()])
     return dict(parameters=parameters,mse={k:float(v.mean()) for k,v in losses.items()},
@@ -152,15 +158,26 @@ def evaluate(system, config, index):
                         for group in groups])
 
 
-def main():
+def main(transfer=False):
     assets = json.loads((CONFIG/"forecast_followthrough_assets.json").read_text())
     for name,digest in assets.items():
         if name.endswith(("_fit.npz","selected.json")):
             assert sha256(Path(name).read_bytes()).hexdigest()==digest
     config = json.loads(Path("configs/selected.json").read_text())
-    result = {s:evaluate(s,config[s],i) for i,s in enumerate(SYSTEMS)}
-    (RESULTS/"forecast_update_cap.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+    frozen = None
+    if transfer:
+        expected, path = (CONFIG/"forecast_cap_transfer.sha256").read_text().split()
+        assert sha256(Path(path).read_bytes()).hexdigest()==expected
+        frozen = json.loads(Path(path).read_text())
+    result = {}
+    for i,s in enumerate(SYSTEMS):
+        parameters = frozen[s]["parameters"] if transfer else calibrate(s,config[s],i)
+        result[s] = evaluate(s,config[s],i,parameters,transfer=transfer)
+    name = "forecast_cap_transfer" if transfer else "forecast_update_cap"
+    (RESULTS/f"{name}.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--transfer",action="store_true")
+    main(parser.parse_args().transfer)

@@ -16,9 +16,9 @@ SIZE = 1024
 FIRST = 3720000
 
 
-def joint_filter(system, config, data):
+def joint_filter(system, config, data, layout_index=1):
     observer = Filter(Physics(system), len(data["x"]), "joint", **config["joint"])
-    layout = data["mask"][:, 1]
+    layout = data["mask"][:, layout_index]
     for time in range(CHOICE+1):
         mask = layout[:, time]
         prev = data["a"][:, time-1] if time else None
