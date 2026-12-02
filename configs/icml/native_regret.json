@@ -1,0 +1,22 @@
+{
+  "publisher_members": {
+    "data.zip": "b0c93d199ec754d912d3070ba89c5f8d",
+    "users.csv": "c7568c7045c761b56be3813658d9954a"
+  },
+  "publisher_url": "https://zenodo.org/records/5785955/files/",
+  "split_seed": 148021,
+  "training_people": 12,
+  "calibration_people": 9,
+  "window_frames": 24,
+  "prefix_frames": 18,
+  "histories": [4, 18],
+  "ridge": 0.001,
+  "covariance_diagonal_fraction": 0.01,
+  "regret_fraction": 0.10,
+  "alpha": 0.10,
+  "bootstrap_repetitions": 50000,
+  "bootstrap_seed": 701294,
+  "minimum_test_people": 20,
+  "minimum_fleet_saving": 0.15,
+  "minimum_matched_saving": 0.05
+}
