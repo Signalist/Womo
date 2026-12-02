@@ -234,7 +234,9 @@ def evidence(cfg, order, records, model, cutoffs):
         total = sum(row["frames"] for row in rows)
         spends_calibration = method not in ("fixed", "full")
         charge = pilot_reads if spends_calibration else 0
+        served_calibration_reads = 0 if method == "fixed" else pilot_reads
         paid_saving = full_reads - total
+        fleet_baseline = full_reads + pilot_reads
         test_window_mean = total / window_count
         outcomes[method] = dict(
             test_frames=total, mean_test_frames=float(reads.mean()), test_frame_saving=float(1 - reads.mean() / frames),
@@ -243,7 +245,8 @@ def evidence(cfg, order, records, model, cutoffs):
             test_wrong_windows=sum(row["wrong"] for row in rows),
             test_early_windows=sum(row["early"] for row in rows), test_mean_mse=float(mse.mean()),
             test_mean_regret=float(regret.mean()), pilot_frames=charge,
-            served_fleet_saving=paid_saving / (full_reads + pilot_reads),
+            served_calibration_frames=served_calibration_reads,
+            served_fleet_saving=1 - (total + served_calibration_reads) / fleet_baseline,
             extra_pilot_saving=(paid_saving - charge) / full_reads,
             break_even_test_windows=(math.ceil(charge / (frames - test_window_mean))
                                      if spends_calibration and test_window_mean < frames else None))

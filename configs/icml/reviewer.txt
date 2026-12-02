@@ -111,6 +111,8 @@ Target-local recalibration and deterministic box certification: bash configs/icm
 Fetches 55 locked partner weather archives and the original gas archive. It rebuilds nested target calibration thresholds, serves the same eligible test units under both, and includes the labeled units in scalar-read accounting. The weather reader also computes the exact box-wide worst regret and verifies it at synthetic box vertices. Offline stats recomputes the cost and error summaries.
 
 Buffered target-local calibration with partial window verification: bash configs/icml/channel_analysis.sh native-sparsecal
+Independent WISDM whole-frame check: bash configs/icml/channel_analysis.sh native-wisdm
+This downloads the 296 MiB UCI archive, verifies its SHA-256 and rebuilds native_wisdm.json and native_wisdm_fit.json.
 Replays the 103 previously scored 2025 NOAA archives and the gas archive on a new frozen whole-unit split. It recomputes graph-reachable error maxima, the corrected half-window conformal rank, paid calibration read totals, and the exact post-replay assignment average. The gas source diagnostic only uses donor boards on calibration conditions. Offline stats rebuilds the main random-split summaries.
 
 Independent variable-budget and noise comparison: bash configs/icml/channel_analysis.sh native-budget

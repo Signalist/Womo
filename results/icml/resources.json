@@ -703,5 +703,18 @@
     "masks_per_scored_window": 512,
     "exact_randomization_calibration_units": 9,
     "clean_source_and_analysis_wall_seconds": 79
+  },
+  "native_wisdm_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 2,
+    "publisher_archive_bytes": 310292805,
+    "training_people": 12,
+    "training_windows": 42870,
+    "calibration_people": 9,
+    "calibration_windows": 35932,
+    "test_people": 30,
+    "test_windows": 120850,
+    "masks_per_window": 64,
+    "clean_source_and_analysis_wall_seconds": 117
   }
 }

@@ -1,0 +1,2047 @@
+{
+  "domain": "WISDM raw phone accelerometer",
+  "archive_sha256": "6e0147f181d8f5275918db65eeb9dc842a0185d37cb6b2f30cbf74ee6e205469",
+  "training_people": [
+    1600,
+    1625,
+    1650,
+    1637,
+    1628,
+    1634,
+    1606,
+    1605,
+    1610,
+    1601,
+    1619,
+    1640
+  ],
+  "calibration_people": [
+    1649,
+    1631,
+    1647,
+    1612,
+    1621,
+    1620,
+    1607,
+    1614,
+    1629
+  ],
+  "test_people": [
+    1618,
+    1624,
+    1611,
+    1648,
+    1602,
+    1638,
+    1603,
+    1632,
+    1641,
+    1622,
+    1646,
+    1633,
+    1626,
+    1623,
+    1639,
+    1613,
+    1635,
+    1642,
+    1645,
+    1608,
+    1617,
+    1627,
+    1636,
+    1609,
+    1630,
+    1616,
+    1615,
+    1643,
+    1644,
+    1604
+  ],
+  "eligible_test_people": 30,
+  "calibration_windows": 35932,
+  "test_windows": 120850,
+  "cutoff_rank": 9,
+  "cutoffs": {
+    "buffered": 18.101227324509868,
+    "buffered_band": 21.220913870267772,
+    "chronological": 9.705757342614163,
+    "chronological_band": 14.404703673857094
+  },
+  "fixed_model": "ridge18",
+  "training_mse": {
+    "persistence": 0.11111460376221376,
+    "ridge4": 0.07859035933495799,
+    "ridge18": 0.05609475652384508
+  },
+  "outcomes": {
+    "buffered": {
+      "test_frames": 712186,
+      "mean_test_frames": 5.8955367469473945,
+      "test_frame_saving": 0.01741054217543425,
+      "test_frame_saving_ci": [
+        0.014590828671162733,
+        0.020426522849689016
+      ],
+      "test_wrong_people": 0,
+      "test_wrong_windows": 0,
+      "test_early_windows": 8164,
+      "test_mean_mse": 0.060510295189222775,
+      "test_mean_regret": 0.0,
+      "pilot_frames": 215592,
+      "served_calibration_frames": 215592,
+      "served_fleet_saving": 0.013728191586619198,
+      "extra_pilot_saving": -0.2795173079575231,
+      "break_even_test_windows": 2017524
+    },
+    "buffered_band": {
+      "test_frames": 715050,
+      "mean_test_frames": 5.919894031389521,
+      "test_frame_saving": 0.01335099476841306,
+      "test_frame_saving_ci": [
+        0.01102522517780744,
+        0.015841694396973055
+      ],
+      "test_wrong_people": 0,
+      "test_wrong_windows": 0,
+      "test_early_windows": 6712,
+      "test_mean_mse": 0.060510295189222775,
+      "test_mean_regret": 0.0,
+      "pilot_frames": 215592,
+      "served_calibration_frames": 215592,
+      "served_fleet_saving": 0.01068362439565762,
+      "extra_pilot_saving": -0.2834671079851055,
+      "break_even_test_windows": 2592467
+    },
+    "chronological": {
+      "test_frames": 715124,
+      "mean_test_frames": 5.91368402968642,
+      "test_frame_saving": 0.014385995052263234,
+      "test_frame_saving_ci": [
+        0.012031766338715989,
+        0.01699666960304799
+      ],
+      "test_wrong_people": 8,
+      "test_wrong_windows": 14,
+      "test_early_windows": 6537,
+      "test_mean_mse": 0.06051770777997812,
+      "test_mean_regret": 7.41259075534489e-06,
+      "pilot_frames": 215592,
+      "served_calibration_frames": 215592,
+      "served_fleet_saving": 0.010604958902595163,
+      "extra_pilot_saving": -0.28356916287408634,
+      "break_even_test_windows": 2611698
+    },
+    "chronological_band": {
+      "test_frames": 720022,
+      "mean_test_frames": 5.956620354580063,
+      "test_frame_saving": 0.007229940903322851,
+      "test_frame_saving_ci": [
+        0.005779132771576009,
+        0.00885843930692674
+      ],
+      "test_wrong_people": 1,
+      "test_wrong_windows": 1,
+      "test_early_windows": 3812,
+      "test_mean_mse": 0.06051171958940136,
+      "test_mean_regret": 1.42440017857915e-06,
+      "pilot_frames": 215592,
+      "served_calibration_frames": 215592,
+      "served_fleet_saving": 0.0053981536996168256,
+      "extra_pilot_saving": -0.2903240932285202,
+      "break_even_test_windows": 5130818
+    },
+    "fixed": {
+      "test_frames": 0,
+      "mean_test_frames": 0.0,
+      "test_frame_saving": 1.0,
+      "test_frame_saving_ci": [
+        1.0,
+        1.0
+      ],
+      "test_wrong_people": 30,
+      "test_wrong_windows": 89129,
+      "test_early_windows": 120850,
+      "test_mean_mse": 0.07048332826685828,
+      "test_mean_regret": 0.009973033077635533,
+      "pilot_frames": 0,
+      "served_calibration_frames": 0,
+      "served_fleet_saving": 1.0,
+      "extra_pilot_saving": 1.0,
+      "break_even_test_windows": null
+    },
+    "full": {
+      "test_frames": 725100,
+      "mean_test_frames": 6.0,
+      "test_frame_saving": 0.0,
+      "test_frame_saving_ci": [
+        0.0,
+        0.0
+      ],
+      "test_wrong_people": 0,
+      "test_wrong_windows": 0,
+      "test_early_windows": 0,
+      "test_mean_mse": 0.060510295189222775,
+      "test_mean_regret": 0.0,
+      "pilot_frames": 0,
+      "served_calibration_frames": 215592,
+      "served_fleet_saving": 0.0,
+      "extra_pilot_saving": 0.0,
+      "break_even_test_windows": null
+    }
+  },
+  "buffered_saving_over_band": 0.004114479805377491,
+  "buffered_saving_over_band_ci": [
+    0.0035750544142193726,
+    0.004698203572489193
+  ],
+  "buffered_mse_saving_over_fixed": 0.14149492259895013,
+  "buffered_mse_saving_over_fixed_ci": [
+    0.11415648673683003,
+    0.16725141999728324
+  ],
+  "fixed_comparison_met": true,
+  "primary_criteria": {
+    "usable_people": true,
+    "fleet_saving": false,
+    "positive_test_saving": true,
+    "error_rate": true,
+    "matched_band_saving": false
+  },
+  "primary_criterion_met": false,
+  "participants": {
+    "1600": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1600_accel_phone.txt",
+      "attempted_frames": 64311,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63960,
+      "windows": 2665
+    },
+    "1625": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1625_accel_phone.txt",
+      "attempted_frames": 114850,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 114672,
+      "windows": 4778
+    },
+    "1650": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1650_accel_phone.txt",
+      "attempted_frames": 160779,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 160704,
+      "windows": 6696
+    },
+    "1637": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1637_accel_phone.txt",
+      "attempted_frames": 64801,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 64800,
+      "windows": 2700
+    },
+    "1628": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1628_accel_phone.txt",
+      "attempted_frames": 108362,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 108144,
+      "windows": 4506
+    },
+    "1634": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1634_accel_phone.txt",
+      "attempted_frames": 64309,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664
+    },
+    "1606": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1606_accel_phone.txt",
+      "attempted_frames": 64315,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664
+    },
+    "1605": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1605_accel_phone.txt",
+      "attempted_frames": 81281,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 80904,
+      "windows": 3371
+    },
+    "1610": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1610_accel_phone.txt",
+      "attempted_frames": 80870,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 80616,
+      "windows": 3359
+    },
+    "1601": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1601_accel_phone.txt",
+      "attempted_frames": 81457,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 81216,
+      "windows": 3384
+    },
+    "1619": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1619_accel_phone.txt",
+      "attempted_frames": 81459,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 81192,
+      "windows": 3383
+    },
+    "1640": {
+      "split": "train",
+      "source": "wisdm-dataset/raw/phone/accel/data_1640_accel_phone.txt",
+      "attempted_frames": 64845,
+      "malformed_frames": 0,
+      "discontinuities": 18,
+      "retained_frames": 64800,
+      "windows": 2700
+    },
+    "1649": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1649_accel_phone.txt",
+      "attempted_frames": 81975,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 81816,
+      "windows": 3409,
+      "scores": {
+        "buffered": 18.101227324509868,
+        "buffered_band": 20.554420135289654,
+        "chronological": 9.705757342614163,
+        "chronological_band": 14.404703673857094
+      }
+    },
+    "1631": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1631_accel_phone.txt",
+      "attempted_frames": 64315,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "scores": {
+        "buffered": 12.672152239720276,
+        "buffered_band": 15.832303305855197,
+        "chronological": 5.904347882280069,
+        "chronological_band": 12.309136318999839
+      }
+    },
+    "1647": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1647_accel_phone.txt",
+      "attempted_frames": 81887,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 81624,
+      "windows": 3401,
+      "scores": {
+        "buffered": 10.397519460608159,
+        "buffered_band": 13.140876658205967,
+        "chronological": 6.05945255398865,
+        "chronological_band": 12.055341938709
+      }
+    },
+    "1612": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1612_accel_phone.txt",
+      "attempted_frames": 64312,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "scores": {
+        "buffered": 9.105634484099621,
+        "buffered_band": 12.741196688829582,
+        "chronological": 4.1691043979853735,
+        "chronological_band": 9.49400346472903
+      }
+    },
+    "1621": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1621_accel_phone.txt",
+      "attempted_frames": 81688,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 81384,
+      "windows": 3391,
+      "scores": {
+        "buffered": 13.94560930302809,
+        "buffered_band": 16.16185837749388,
+        "chronological": 7.592993380231549,
+        "chronological_band": 11.105500166377924
+      }
+    },
+    "1620": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1620_accel_phone.txt",
+      "attempted_frames": 111026,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 110808,
+      "windows": 4617,
+      "scores": {
+        "buffered": 9.065398782908773,
+        "buffered_band": 12.109340575983298,
+        "chronological": 5.154092450080949,
+        "chronological_band": 9.954830027284913
+      }
+    },
+    "1607": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1607_accel_phone.txt",
+      "attempted_frames": 76702,
+      "malformed_frames": 0,
+      "discontinuities": 16,
+      "retained_frames": 76512,
+      "windows": 3188,
+      "scores": {
+        "buffered": 13.513223092341194,
+        "buffered_band": 21.220913870267772,
+        "chronological": 7.1097766234965025,
+        "chronological_band": 14.12485653285212
+      }
+    },
+    "1614": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1614_accel_phone.txt",
+      "attempted_frames": 163768,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 163728,
+      "windows": 6822,
+      "scores": {
+        "buffered": 9.48637632945609,
+        "buffered_band": 12.798983219827667,
+        "chronological": 8.415658192925635,
+        "chronological_band": 9.482899173728624
+      }
+    },
+    "1629": {
+      "split": "calibration",
+      "source": "wisdm-dataset/raw/phone/accel/data_1629_accel_phone.txt",
+      "attempted_frames": 139346,
+      "malformed_frames": 0,
+      "discontinuities": 35,
+      "retained_frames": 138624,
+      "windows": 5776,
+      "scores": {
+        "buffered": 6.509229128617915,
+        "buffered_band": 13.691174701420312,
+        "chronological": 4.121691269122807,
+        "chronological_band": 8.841760777184092
+      }
+    },
+    "1618": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1618_accel_phone.txt",
+      "attempted_frames": 60771,
+      "malformed_frames": 0,
+      "discontinuities": 16,
+      "retained_frames": 60456,
+      "windows": 2519,
+      "outcomes": {
+        "buffered": {
+          "frames": 14783,
+          "wrong": 0,
+          "early": 194,
+          "mse": 173.80190733866343,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 14863,
+          "wrong": 0,
+          "early": 159,
+          "mse": 173.80190733866343,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 14815,
+          "wrong": 0,
+          "early": 175,
+          "mse": 173.80190733866343,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 14949,
+          "wrong": 0,
+          "early": 113,
+          "mse": 173.80190733866343,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1868,
+          "early": 2519,
+          "mse": 179.82163017981566,
+          "regret": 6.019722841152195
+        },
+        "full": {
+          "frames": 15114,
+          "wrong": 0,
+          "early": 0,
+          "mse": 173.80190733866343,
+          "regret": 0.0
+        }
+      }
+    },
+    "1624": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1624_accel_phone.txt",
+      "attempted_frames": 64302,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "outcomes": {
+        "buffered": {
+          "frames": 15846,
+          "wrong": 0,
+          "early": 98,
+          "mse": 49.50010750547099,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15886,
+          "wrong": 0,
+          "early": 77,
+          "mse": 49.50010750547099,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15790,
+          "wrong": 0,
+          "early": 125,
+          "mse": 49.50010750547099,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15878,
+          "wrong": 0,
+          "early": 74,
+          "mse": 49.50010750547099,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2101,
+          "early": 2664,
+          "mse": 53.31891395682694,
+          "regret": 3.8188064513559743
+        },
+        "full": {
+          "frames": 15984,
+          "wrong": 0,
+          "early": 0,
+          "mse": 49.50010750547099,
+          "regret": 0.0
+        }
+      }
+    },
+    "1611": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1611_accel_phone.txt",
+      "attempted_frames": 64314,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63960,
+      "windows": 2665,
+      "outcomes": {
+        "buffered": {
+          "frames": 15680,
+          "wrong": 0,
+          "early": 199,
+          "mse": 179.90602313181049,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15761,
+          "wrong": 0,
+          "early": 172,
+          "mse": 179.90602313181049,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15665,
+          "wrong": 0,
+          "early": 207,
+          "mse": 179.90602313181049,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15828,
+          "wrong": 0,
+          "early": 140,
+          "mse": 179.90602313181049,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1809,
+          "early": 2665,
+          "mse": 185.63023080471916,
+          "regret": 5.72420767290874
+        },
+        "full": {
+          "frames": 15990,
+          "wrong": 0,
+          "early": 0,
+          "mse": 179.90602313181049,
+          "regret": 0.0
+        }
+      }
+    },
+    "1648": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1648_accel_phone.txt",
+      "attempted_frames": 160791,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 160704,
+      "windows": 6696,
+      "outcomes": {
+        "buffered": {
+          "frames": 39307,
+          "wrong": 0,
+          "early": 493,
+          "mse": 571.8144546670375,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 39458,
+          "wrong": 0,
+          "early": 429,
+          "mse": 571.8144546670375,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 39599,
+          "wrong": 1,
+          "early": 337,
+          "mse": 571.8220835695234,
+          "regret": 0.00762890248590975
+        },
+        "chronological_band": {
+          "frames": 39879,
+          "wrong": 0,
+          "early": 214,
+          "mse": 571.8144546670375,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 5630,
+          "early": 6696,
+          "mse": 785.7942652168335,
+          "regret": 213.97981054979587
+        },
+        "full": {
+          "frames": 40176,
+          "wrong": 0,
+          "early": 0,
+          "mse": 571.8144546670375,
+          "regret": 0.0
+        }
+      }
+    },
+    "1602": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1602_accel_phone.txt",
+      "attempted_frames": 84890,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 84576,
+      "windows": 3524,
+      "outcomes": {
+        "buffered": {
+          "frames": 20917,
+          "wrong": 0,
+          "early": 168,
+          "mse": 149.19563822046894,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 20981,
+          "wrong": 0,
+          "early": 128,
+          "mse": 149.19563822046894,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 20937,
+          "wrong": 0,
+          "early": 151,
+          "mse": 149.19563822046894,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 21060,
+          "wrong": 0,
+          "early": 64,
+          "mse": 149.19563822046894,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2795,
+          "early": 3524,
+          "mse": 162.8264433406379,
+          "regret": 13.630805120169066
+        },
+        "full": {
+          "frames": 21144,
+          "wrong": 0,
+          "early": 0,
+          "mse": 149.19563822046894,
+          "regret": 0.0
+        }
+      }
+    },
+    "1638": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1638_accel_phone.txt",
+      "attempted_frames": 64830,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 64800,
+      "windows": 2700,
+      "outcomes": {
+        "buffered": {
+          "frames": 15676,
+          "wrong": 0,
+          "early": 367,
+          "mse": 331.3231801925411,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15803,
+          "wrong": 0,
+          "early": 298,
+          "mse": 331.3231801925411,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15712,
+          "wrong": 1,
+          "early": 320,
+          "mse": 331.3679618764804,
+          "regret": 0.044781683939346006
+        },
+        "chronological_band": {
+          "frames": 15941,
+          "wrong": 0,
+          "early": 203,
+          "mse": 331.3231801925411,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1660,
+          "early": 2700,
+          "mse": 423.1260010866365,
+          "regret": 91.80282089409545
+        },
+        "full": {
+          "frames": 16200,
+          "wrong": 0,
+          "early": 0,
+          "mse": 331.3231801925411,
+          "regret": 0.0
+        }
+      }
+    },
+    "1603": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1603_accel_phone.txt",
+      "attempted_frames": 81841,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 81672,
+      "windows": 3403,
+      "outcomes": {
+        "buffered": {
+          "frames": 20098,
+          "wrong": 0,
+          "early": 226,
+          "mse": 243.6257489130067,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 20178,
+          "wrong": 0,
+          "early": 190,
+          "mse": 243.6257489130067,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 20116,
+          "wrong": 0,
+          "early": 215,
+          "mse": 243.6257489130067,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 20289,
+          "wrong": 0,
+          "early": 111,
+          "mse": 243.6257489130067,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2447,
+          "early": 3403,
+          "mse": 264.93136659666527,
+          "regret": 21.305617683658614
+        },
+        "full": {
+          "frames": 20418,
+          "wrong": 0,
+          "early": 0,
+          "mse": 243.6257489130067,
+          "regret": 0.0
+        }
+      }
+    },
+    "1632": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1632_accel_phone.txt",
+      "attempted_frames": 64306,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "outcomes": {
+        "buffered": {
+          "frames": 15718,
+          "wrong": 0,
+          "early": 205,
+          "mse": 154.79506264971786,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15785,
+          "wrong": 0,
+          "early": 164,
+          "mse": 154.79506264971786,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15714,
+          "wrong": 0,
+          "early": 197,
+          "mse": 154.79506264971786,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15870,
+          "wrong": 0,
+          "early": 102,
+          "mse": 154.79506264971786,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1933,
+          "early": 2664,
+          "mse": 162.7722823799773,
+          "regret": 7.9772197302593915
+        },
+        "full": {
+          "frames": 15984,
+          "wrong": 0,
+          "early": 0,
+          "mse": 154.79506264971786,
+          "regret": 0.0
+        }
+      }
+    },
+    "1641": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1641_accel_phone.txt",
+      "attempted_frames": 160798,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 160704,
+      "windows": 6696,
+      "outcomes": {
+        "buffered": {
+          "frames": 39272,
+          "wrong": 0,
+          "early": 548,
+          "mse": 659.661384468204,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 39443,
+          "wrong": 0,
+          "early": 451,
+          "mse": 659.661384468204,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 39509,
+          "wrong": 4,
+          "early": 402,
+          "mse": 660.3357517672866,
+          "regret": 0.6743672990825738
+        },
+        "chronological_band": {
+          "frames": 39813,
+          "wrong": 1,
+          "early": 237,
+          "mse": 659.947517976077,
+          "regret": 0.28613350787297964
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 5325,
+          "early": 6696,
+          "mse": 799.581325139061,
+          "regret": 139.9199406708572
+        },
+        "full": {
+          "frames": 40176,
+          "wrong": 0,
+          "early": 0,
+          "mse": 659.661384468204,
+          "regret": 0.0
+        }
+      }
+    },
+    "1622": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1622_accel_phone.txt",
+      "attempted_frames": 64308,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "outcomes": {
+        "buffered": {
+          "frames": 15894,
+          "wrong": 0,
+          "early": 80,
+          "mse": 50.69948459575682,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15928,
+          "wrong": 0,
+          "early": 52,
+          "mse": 50.69948459575682,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15916,
+          "wrong": 0,
+          "early": 62,
+          "mse": 50.69948459575682,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15960,
+          "wrong": 0,
+          "early": 21,
+          "mse": 50.69948459575682,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1881,
+          "early": 2664,
+          "mse": 55.363689567054465,
+          "regret": 4.664204971297676
+        },
+        "full": {
+          "frames": 15984,
+          "wrong": 0,
+          "early": 0,
+          "mse": 50.69948459575682,
+          "regret": 0.0
+        }
+      }
+    },
+    "1646": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1646_accel_phone.txt",
+      "attempted_frames": 160792,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 160704,
+      "windows": 6696,
+      "outcomes": {
+        "buffered": {
+          "frames": 39625,
+          "wrong": 0,
+          "early": 333,
+          "mse": 324.2832194116605,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 39733,
+          "wrong": 0,
+          "early": 281,
+          "mse": 324.2832194116605,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 39798,
+          "wrong": 0,
+          "early": 252,
+          "mse": 324.2832194116605,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 39973,
+          "wrong": 0,
+          "early": 145,
+          "mse": 324.2832194116605,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 4545,
+          "early": 6696,
+          "mse": 375.56377240926815,
+          "regret": 51.280552997607614
+        },
+        "full": {
+          "frames": 40176,
+          "wrong": 0,
+          "early": 0,
+          "mse": 324.2832194116605,
+          "regret": 0.0
+        }
+      }
+    },
+    "1633": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1633_accel_phone.txt",
+      "attempted_frames": 85955,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 85608,
+      "windows": 3567,
+      "outcomes": {
+        "buffered": {
+          "frames": 21050,
+          "wrong": 0,
+          "early": 299,
+          "mse": 137.15799902946213,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 21150,
+          "wrong": 0,
+          "early": 224,
+          "mse": 137.15799902946213,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 21229,
+          "wrong": 0,
+          "early": 159,
+          "mse": 137.15799902946213,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 21344,
+          "wrong": 0,
+          "early": 57,
+          "mse": 137.15799902946213,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2487,
+          "early": 3567,
+          "mse": 190.62253312218925,
+          "regret": 53.464534092727206
+        },
+        "full": {
+          "frames": 21402,
+          "wrong": 0,
+          "early": 0,
+          "mse": 137.15799902946213,
+          "regret": 0.0
+        }
+      }
+    },
+    "1626": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1626_accel_phone.txt",
+      "attempted_frames": 75034,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 74688,
+      "windows": 3112,
+      "outcomes": {
+        "buffered": {
+          "frames": 18189,
+          "wrong": 0,
+          "early": 288,
+          "mse": 177.03237294124213,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 18299,
+          "wrong": 0,
+          "early": 236,
+          "mse": 177.03237294124213,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 18345,
+          "wrong": 0,
+          "early": 252,
+          "mse": 177.03237294124213,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 18486,
+          "wrong": 0,
+          "early": 166,
+          "mse": 177.03237294124213,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2280,
+          "early": 3112,
+          "mse": 208.9154875516986,
+          "regret": 31.88311461045625
+        },
+        "full": {
+          "frames": 18672,
+          "wrong": 0,
+          "early": 0,
+          "mse": 177.03237294124213,
+          "regret": 0.0
+        }
+      }
+    },
+    "1623": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1623_accel_phone.txt",
+      "attempted_frames": 91143,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 90816,
+      "windows": 3784,
+      "outcomes": {
+        "buffered": {
+          "frames": 22530,
+          "wrong": 0,
+          "early": 135,
+          "mse": 110.98810562919475,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 22584,
+          "wrong": 0,
+          "early": 100,
+          "mse": 110.98810562919475,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 22493,
+          "wrong": 0,
+          "early": 139,
+          "mse": 110.98810562919475,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 22617,
+          "wrong": 0,
+          "early": 75,
+          "mse": 110.98810562919475,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2956,
+          "early": 3784,
+          "mse": 118.4015504630584,
+          "regret": 7.413444833863641
+        },
+        "full": {
+          "frames": 22704,
+          "wrong": 0,
+          "early": 0,
+          "mse": 110.98810562919475,
+          "regret": 0.0
+        }
+      }
+    },
+    "1639": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1639_accel_phone.txt",
+      "attempted_frames": 64840,
+      "malformed_frames": 0,
+      "discontinuities": 18,
+      "retained_frames": 64776,
+      "windows": 2699,
+      "outcomes": {
+        "buffered": {
+          "frames": 15502,
+          "wrong": 0,
+          "early": 342,
+          "mse": 372.1694541455635,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15638,
+          "wrong": 0,
+          "early": 293,
+          "mse": 372.1694541455635,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15585,
+          "wrong": 3,
+          "early": 314,
+          "mse": 372.20026199042314,
+          "regret": 0.030807844859698785
+        },
+        "chronological_band": {
+          "frames": 15834,
+          "wrong": 0,
+          "early": 231,
+          "mse": 372.1694541455635,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1659,
+          "early": 2699,
+          "mse": 426.1174036534632,
+          "regret": 53.94794950789979
+        },
+        "full": {
+          "frames": 16194,
+          "wrong": 0,
+          "early": 0,
+          "mse": 372.1694541455635,
+          "regret": 0.0
+        }
+      }
+    },
+    "1613": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1613_accel_phone.txt",
+      "attempted_frames": 81698,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 81432,
+      "windows": 3393,
+      "outcomes": {
+        "buffered": {
+          "frames": 20188,
+          "wrong": 0,
+          "early": 149,
+          "mse": 134.26941803690792,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 20252,
+          "wrong": 0,
+          "early": 95,
+          "mse": 134.26941803690792,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 20193,
+          "wrong": 0,
+          "early": 144,
+          "mse": 134.26941803690792,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 20302,
+          "wrong": 0,
+          "early": 54,
+          "mse": 134.26941803690792,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2494,
+          "early": 3393,
+          "mse": 159.80752313222266,
+          "regret": 25.538105095314876
+        },
+        "full": {
+          "frames": 20358,
+          "wrong": 0,
+          "early": 0,
+          "mse": 134.26941803690792,
+          "regret": 0.0
+        }
+      }
+    },
+    "1635": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1635_accel_phone.txt",
+      "attempted_frames": 128852,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 128568,
+      "windows": 5357,
+      "outcomes": {
+        "buffered": {
+          "frames": 31373,
+          "wrong": 0,
+          "early": 524,
+          "mse": 476.20616520991194,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 31540,
+          "wrong": 0,
+          "early": 447,
+          "mse": 476.20616520991194,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 31640,
+          "wrong": 0,
+          "early": 381,
+          "mse": 476.20616520991194,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 31912,
+          "wrong": 0,
+          "early": 202,
+          "mse": 476.20616520991194,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 3866,
+          "early": 5357,
+          "mse": 577.0240789798331,
+          "regret": 100.81791376992147
+        },
+        "full": {
+          "frames": 32142,
+          "wrong": 0,
+          "early": 0,
+          "mse": 476.20616520991194,
+          "regret": 0.0
+        }
+      }
+    },
+    "1642": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1642_accel_phone.txt",
+      "attempted_frames": 142929,
+      "malformed_frames": 0,
+      "discontinuities": 15,
+      "retained_frames": 142848,
+      "windows": 5952,
+      "outcomes": {
+        "buffered": {
+          "frames": 35163,
+          "wrong": 0,
+          "early": 329,
+          "mse": 278.20050262613904,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 35284,
+          "wrong": 0,
+          "early": 276,
+          "mse": 278.20050262613904,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 35360,
+          "wrong": 1,
+          "early": 220,
+          "mse": 278.33424867651837,
+          "regret": 0.13374605037931997
+        },
+        "chronological_band": {
+          "frames": 35514,
+          "wrong": 0,
+          "early": 138,
+          "mse": 278.20050262613904,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 4478,
+          "early": 5952,
+          "mse": 349.9158619330561,
+          "regret": 71.71535930691707
+        },
+        "full": {
+          "frames": 35712,
+          "wrong": 0,
+          "early": 0,
+          "mse": 278.20050262613904,
+          "regret": 0.0
+        }
+      }
+    },
+    "1645": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1645_accel_phone.txt",
+      "attempted_frames": 160783,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 160704,
+      "windows": 6696,
+      "outcomes": {
+        "buffered": {
+          "frames": 39043,
+          "wrong": 0,
+          "early": 613,
+          "mse": 774.4955534412851,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 39247,
+          "wrong": 0,
+          "early": 537,
+          "mse": 774.4955534412851,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 39371,
+          "wrong": 1,
+          "early": 465,
+          "mse": 774.6152502072017,
+          "regret": 0.11969676591665346
+        },
+        "chronological_band": {
+          "frames": 39730,
+          "wrong": 0,
+          "early": 307,
+          "mse": 774.4955534412851,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 5064,
+          "early": 6696,
+          "mse": 922.354664032082,
+          "regret": 147.85911059079731
+        },
+        "full": {
+          "frames": 40176,
+          "wrong": 0,
+          "early": 0,
+          "mse": 774.4955534412851,
+          "regret": 0.0
+        }
+      }
+    },
+    "1608": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1608_accel_phone.txt",
+      "attempted_frames": 96523,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 96216,
+      "windows": 4009,
+      "outcomes": {
+        "buffered": {
+          "frames": 23493,
+          "wrong": 0,
+          "early": 359,
+          "mse": 215.50006110861662,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 23614,
+          "wrong": 0,
+          "early": 302,
+          "mse": 215.50006110861662,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 23710,
+          "wrong": 0,
+          "early": 253,
+          "mse": 215.50006110861662,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 23904,
+          "wrong": 0,
+          "early": 142,
+          "mse": 215.50006110861662,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 2946,
+          "early": 4009,
+          "mse": 252.48980678915012,
+          "regret": 36.989745680533474
+        },
+        "full": {
+          "frames": 24054,
+          "wrong": 0,
+          "early": 0,
+          "mse": 215.50006110861662,
+          "regret": 0.0
+        }
+      }
+    },
+    "1617": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1617_accel_phone.txt",
+      "attempted_frames": 64305,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "outcomes": {
+        "buffered": {
+          "frames": 15649,
+          "wrong": 0,
+          "early": 216,
+          "mse": 217.9389493810861,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15728,
+          "wrong": 0,
+          "early": 176,
+          "mse": 217.9389493810861,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15684,
+          "wrong": 1,
+          "early": 181,
+          "mse": 217.9508722250639,
+          "regret": 0.011922843977820619
+        },
+        "chronological_band": {
+          "frames": 15846,
+          "wrong": 0,
+          "early": 97,
+          "mse": 217.9389493810861,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1628,
+          "early": 2664,
+          "mse": 233.39446603334343,
+          "regret": 15.455516652257383
+        },
+        "full": {
+          "frames": 15984,
+          "wrong": 0,
+          "early": 0,
+          "mse": 217.9389493810861,
+          "regret": 0.0
+        }
+      }
+    },
+    "1627": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1627_accel_phone.txt",
+      "attempted_frames": 155101,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 154872,
+      "windows": 6453,
+      "outcomes": {
+        "buffered": {
+          "frames": 38236,
+          "wrong": 0,
+          "early": 318,
+          "mse": 166.95831770677037,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 38345,
+          "wrong": 0,
+          "early": 260,
+          "mse": 166.95831770677037,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 38445,
+          "wrong": 0,
+          "early": 200,
+          "mse": 166.95831770677037,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 38585,
+          "wrong": 0,
+          "early": 123,
+          "mse": 166.95831770677037,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 4544,
+          "early": 6453,
+          "mse": 220.80804375957652,
+          "regret": 53.849726052806176
+        },
+        "full": {
+          "frames": 38718,
+          "wrong": 0,
+          "early": 0,
+          "mse": 166.95831770677037,
+          "regret": 0.0
+        }
+      }
+    },
+    "1636": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1636_accel_phone.txt",
+      "attempted_frames": 64308,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "outcomes": {
+        "buffered": {
+          "frames": 15753,
+          "wrong": 0,
+          "early": 127,
+          "mse": 75.22187428248264,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15811,
+          "wrong": 0,
+          "early": 111,
+          "mse": 75.22187428248264,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15662,
+          "wrong": 0,
+          "early": 149,
+          "mse": 75.22187428248264,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15786,
+          "wrong": 0,
+          "early": 119,
+          "mse": 75.22187428248264,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1778,
+          "early": 2664,
+          "mse": 78.85883231205672,
+          "regret": 3.6369580295740875
+        },
+        "full": {
+          "frames": 15984,
+          "wrong": 0,
+          "early": 0,
+          "mse": 75.22187428248264,
+          "regret": 0.0
+        }
+      }
+    },
+    "1609": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1609_accel_phone.txt",
+      "attempted_frames": 61330,
+      "malformed_frames": 0,
+      "discontinuities": 16,
+      "retained_frames": 61032,
+      "windows": 2543,
+      "outcomes": {
+        "buffered": {
+          "frames": 15157,
+          "wrong": 0,
+          "early": 96,
+          "mse": 71.51334006769795,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15187,
+          "wrong": 0,
+          "early": 69,
+          "mse": 71.51334006769795,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15177,
+          "wrong": 0,
+          "early": 77,
+          "mse": 71.51334006769795,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15231,
+          "wrong": 0,
+          "early": 27,
+          "mse": 71.51334006769795,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1691,
+          "early": 2543,
+          "mse": 78.61907157983772,
+          "regret": 7.105731512139744
+        },
+        "full": {
+          "frames": 15258,
+          "wrong": 0,
+          "early": 0,
+          "mse": 71.51334006769795,
+          "regret": 0.0
+        }
+      }
+    },
+    "1630": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1630_accel_phone.txt",
+      "attempted_frames": 64298,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "outcomes": {
+        "buffered": {
+          "frames": 15875,
+          "wrong": 0,
+          "early": 90,
+          "mse": 89.18009225198203,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15911,
+          "wrong": 0,
+          "early": 61,
+          "mse": 89.18009225198203,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15817,
+          "wrong": 0,
+          "early": 114,
+          "mse": 89.18009225198203,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15922,
+          "wrong": 0,
+          "early": 50,
+          "mse": 89.18009225198203,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1928,
+          "early": 2664,
+          "mse": 98.38719881139669,
+          "regret": 9.207106559414624
+        },
+        "full": {
+          "frames": 15984,
+          "wrong": 0,
+          "early": 0,
+          "mse": 89.18009225198203,
+          "regret": 0.0
+        }
+      }
+    },
+    "1616": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1616_accel_phone.txt",
+      "attempted_frames": 97465,
+      "malformed_frames": 0,
+      "discontinuities": 15,
+      "retained_frames": 97248,
+      "windows": 4052,
+      "outcomes": {
+        "buffered": {
+          "frames": 23891,
+          "wrong": 0,
+          "early": 336,
+          "mse": 248.59035613652202,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 24001,
+          "wrong": 0,
+          "early": 264,
+          "mse": 248.59035613652202,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 24049,
+          "wrong": 0,
+          "early": 219,
+          "mse": 248.59035613652202,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 24204,
+          "wrong": 0,
+          "early": 103,
+          "mse": 248.59035613652202,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 3116,
+          "early": 4052,
+          "mse": 303.6661840569024,
+          "regret": 55.07582792038026
+        },
+        "full": {
+          "frames": 24312,
+          "wrong": 0,
+          "early": 0,
+          "mse": 248.59035613652202,
+          "regret": 0.0
+        }
+      }
+    },
+    "1615": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1615_accel_phone.txt",
+      "attempted_frames": 64319,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63984,
+      "windows": 2666,
+      "outcomes": {
+        "buffered": {
+          "frames": 15742,
+          "wrong": 0,
+          "early": 172,
+          "mse": 244.9142985752562,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15814,
+          "wrong": 0,
+          "early": 135,
+          "mse": 244.9142985752562,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15735,
+          "wrong": 2,
+          "early": 179,
+          "mse": 245.04147720189292,
+          "regret": 0.1271786266367858
+        },
+        "chronological_band": {
+          "frames": 15877,
+          "wrong": 0,
+          "early": 92,
+          "mse": 244.9142985752562,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1946,
+          "early": 2666,
+          "mse": 262.34259319588136,
+          "regret": 17.428294620625195
+        },
+        "full": {
+          "frames": 15996,
+          "wrong": 0,
+          "early": 0,
+          "mse": 244.9142985752562,
+          "regret": 0.0
+        }
+      }
+    },
+    "1643": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1643_accel_phone.txt",
+      "attempted_frames": 151834,
+      "malformed_frames": 0,
+      "discontinuities": 16,
+      "retained_frames": 151776,
+      "windows": 6324,
+      "outcomes": {
+        "buffered": {
+          "frames": 37133,
+          "wrong": 0,
+          "early": 441,
+          "mse": 525.7139816143366,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 37277,
+          "wrong": 0,
+          "early": 384,
+          "mse": 525.7139816143366,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 37398,
+          "wrong": 0,
+          "early": 330,
+          "mse": 525.7139816143366,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 37615,
+          "wrong": 0,
+          "early": 204,
+          "mse": 525.7139816143366,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 5278,
+          "early": 6324,
+          "mse": 607.5261216565254,
+          "regret": 81.8121400421886
+        },
+        "full": {
+          "frames": 37944,
+          "wrong": 0,
+          "early": 0,
+          "mse": 525.7139816143366,
+          "regret": 0.0
+        }
+      }
+    },
+    "1644": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1644_accel_phone.txt",
+      "attempted_frames": 160771,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 160704,
+      "windows": 6696,
+      "outcomes": {
+        "buffered": {
+          "frames": 39603,
+          "wrong": 0,
+          "early": 274,
+          "mse": 268.39097105562894,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 39699,
+          "wrong": 0,
+          "early": 226,
+          "mse": 268.39097105562894,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 39862,
+          "wrong": 0,
+          "early": 186,
+          "mse": 268.39097105562894,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 39982,
+          "wrong": 0,
+          "early": 118,
+          "mse": 268.39097105562894,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 5185,
+          "early": 6696,
+          "mse": 333.4118998898022,
+          "regret": 65.0209288341735
+        },
+        "full": {
+          "frames": 40176,
+          "wrong": 0,
+          "early": 0,
+          "mse": 268.39097105562894,
+          "regret": 0.0
+        }
+      }
+    },
+    "1604": {
+      "split": "test",
+      "source": "wisdm-dataset/raw/phone/accel/data_1604_accel_phone.txt",
+      "attempted_frames": 64314,
+      "malformed_frames": 0,
+      "discontinuities": 17,
+      "retained_frames": 63936,
+      "windows": 2664,
+      "outcomes": {
+        "buffered": {
+          "frames": 15800,
+          "wrong": 0,
+          "early": 145,
+          "mse": 87.83771444824347,
+          "regret": 0.0
+        },
+        "buffered_band": {
+          "frames": 15850,
+          "wrong": 0,
+          "early": 115,
+          "mse": 87.83771444824347,
+          "regret": 0.0
+        },
+        "chronological": {
+          "frames": 15798,
+          "wrong": 0,
+          "early": 132,
+          "mse": 87.83771444824347,
+          "regret": 0.0
+        },
+        "chronological_band": {
+          "frames": 15891,
+          "wrong": 0,
+          "early": 83,
+          "mse": 87.83771444824347,
+          "regret": 0.0
+        },
+        "fixed": {
+          "frames": 0,
+          "wrong": 1811,
+          "early": 2664,
+          "mse": 94.25815400494946,
+          "regret": 6.420439556706011
+        },
+        "full": {
+          "frames": 15984,
+          "wrong": 0,
+          "early": 0,
+          "mse": 87.83771444824347,
+          "regret": 0.0
+        }
+      }
+    }
+  }
+}

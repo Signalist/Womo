@@ -607,6 +607,29 @@ For a post-replay sensitivity check, fix a test unit $i$ and consider all unifor
 \]
 Differences of this cumulative distribution give the exact weights for the observable cutoffs, including ties. Apply the same calculation to the one-sided band scores. Test membership after a 19-unit reserve is uniform and gives these same calibration weights conditional on the test unit. Averaging the realized reads and errors under those assignments gives 12.55 and 9.95 reads for the full-nine rule, compared with 14.33 and 11.97 for the bands. The resulting ratios of expected fleet savings are 25.71\% and 31.17\%. The expected observed wrong-unit probabilities are 1.05\% and 3.94\%. These are exact averages within the two fixed cohorts. They improve on describing a single assignment and are not a new data split or wider population claim.
 
+
+\subsection{Independent whole-frame verification on WISDM}\label{app:native-wisdm}
+We fixed the WISDM protocol before opening any participant recording. Twelve participants train the forecasts, nine calibrate the stopping thresholds, and 30 are held out for testing. All 51 have eligible data. We use the published phone-position triaxial accelerometer only \citep{wisdmdata}. We start a new segment on a malformed line, activity change, nonincreasing timestamp, or gap exceeding 250 ms. Every eligible nonoverlapping 24-frame window supplies 18 prefix frames and six targets. Activity codes are used only to delimit segments. All three axes of a recorded frame are returned together. The experiment counts requests to a buffer of six already captured target frames. It excludes the work of acquiring and storing the original stream.
+
+The menu is last-frame persistence and ridge regressions with four and 18 past frames. Each ridge fit uses subject-balanced training moments for feature scaling and loss, penalty 0.001, and an unpenalized intercept. The fixed forecast is selected by complete training MSE and is the 18-frame ridge. The decoder is centered at that forecast plus its training residual mean, with a subject-balanced training residual covariance, regularized on the diagonal. Both buffered methods take the same next frame minimizing the sum of the two variances of gaps to the current winner. Both fit a threshold on the nine calibration participants, using all 35,932 of their eligible windows. The calibration maximum is 18.10 for the reachable error-confidence rule and 21.22 for the one-sided winning-gap band. The chronological cutoffs are 9.71 and 14.40. Calibration and testing share no participants. The split rank bounds the marginal error probability for a randomly drawn remaining complete unit under exchangeability. A fixed calibration draw can have a different realized error fraction.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+Rule & Frames & Wrong people & Fleet saved \\
+\midrule
+Buffered decision & 5.896 & 0/30 & 1.37\% \\
+Buffered band & 5.920 & 0/30 & 1.07\% \\
+Chronological decision & 5.914 & 8/30 & 1.06\% \\
+Chronological band & 5.957 & 1/30 & 0.54\% \\
+Full verification & 6.000 & 0/30 & 0.00\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Frames are means of participant-level test averages. Fleet savings weight all requests equally and charge full verification for the nine calibration clients. The buffered decision saves 1.74\% [1.46, 2.04] of test reads in the participant mean. Its read savings versus the buffered band are 0.41\% [0.36, 0.47]. It fails the 15\% fleet and 2\% matched-band effect-size gates despite positive intervals. As a separate pilot, the calibration requests increase total cost by 27.95\% on this split. The measured rate would require about 2.02 million test windows to recover those requests. The buffered methods attain the same complete-target squared error as full verification on this cohort. Against the fixed no-read forecast, the buffered rule reduces subject-balanced MSE by 14.15\% [11.42, 16.73]. The chronological direct rule's 14 wrong windows cause only $7.41\times10^{-6}$ mean regret (acceleration squared after dividing each axis by 9.81), though eight participants are affected. Intervals are paired percentile intervals from 50,000 participant resamples, conditional on the realized training and calibration split. The archive does not measure physical sampling or communications cost.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

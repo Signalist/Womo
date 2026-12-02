@@ -101,6 +101,10 @@ On a newly randomized 2025 weather cohort, nine full target calibration sites re
 \paragraph{Buffered retrieval with paid calibration.}
 Nine fully verified local units save 27.0\% of weather and 28.2\% of gas requests when the calibrated units are also served. There is one observed error unit among 55 weather stations and none among 21 gas conditions. Uniform half-window verification needs 19 units at the same error allowance and costs more to calibrate in both replays. Adding calibration as a separate expense erases the gas saving on this split. Existing donor calibration is competitive where available (Appendix~\ref{app:native-sparsecal}).
 
+\paragraph{Independent whole-frame test.}
+On 120,850 WISDM windows from 30 held-out participants \citep{wisdmdata}, a request returns all three phone-accelerometer axes of one buffered frame. The primary rule uses 5.90 of six frames on average. Counting nine fully verified calibration clients, it saves 1.37\% of requests, below the locked 15\% threshold. Its savings against the matched one-sided band are 0.41\% [0.36, 0.47], below the locked 2\% threshold. No test participant has a wrong buffered exit. Chronological direct stopping saves 1.44\% of test reads, with wrong exits on eight participants. All six reads support a forecast choice with 14.15\% lower MSE than the fixed training-selected forecast. With the whole-participant error criterion, read savings are small even though knowing the best forecast matters (Appendix~\ref{app:native-wisdm}).
+
+
 \section{Evidence on recorded measurements}
 \label{sec:native-evidence}
 All design choices use the issued forecasts, their prefixes, or a separate pilot. The evaluator uses the archived targets to enumerate losses under the allowed masks. Numerical values in Table~\ref{tab:native-evidence} describe matched readout budgets. Intervals resample the registered regions, conditions, or archived radius files.

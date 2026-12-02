@@ -220,3 +220,5 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 含本地完整校准读数的缓冲天气主检验达到预定读数和错误门槛,VERIFIED,configs/icml/native_sparsecal.json,native-sparsecal-weather,results/icml/native_sparsecal_weather_files.csv,results/icml/native_sparsecal_weather.json
 含本地完整校准读数的缓冲气敏板主检验达到预定读数和错误门槛,VERIFIED,configs/icml/native_sparsecal.json,native-sparsecal-physical,results/icml/native_sparsecal_physical_files.csv,results/icml/native_sparsecal_physical.json
 正确的半量十九单位比全量九单位降低两个档案的校准读数,FAILED,configs/icml/native_sparsecal.json,native-sparsecal-half,results/icml/native_sparsecal_weather.json,results/icml/native_sparsecal_physical.json
+独立 WISDM 整帧缓冲核验达到预定全流程与匹配带读数门槛,FAILED,bd96f7f,native-wisdm,results/icml/native_wisdm.json,paper/icml2027/joint_decode_appendix.tex
+独立 WISDM 整帧缓冲选模相对训练固定预测达到预定 MSE 降幅,VERIFIED,bd96f7f,native-wisdm,results/icml/native_wisdm.json,paper/icml2027/joint_decode_appendix.tex
