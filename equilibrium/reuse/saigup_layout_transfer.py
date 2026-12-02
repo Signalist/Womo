@@ -38,11 +38,12 @@ def flow(network):
 class LocalScore:
     """Count two-port decisions using only reports that touch the two ports."""
 
-    def __init__(self, shares, pressure_ratio, tolerance):
+    def __init__(self, shares, pressure_ratio, tolerance, centered=False):
         m = len(shares)
         self.m = m
         self.shares = shares
-        self.factor = (1 + tolerance) / (1 - tolerance)
+        self.lower_divisor = (1 + tolerance) if centered else (1 + tolerance) / (1 - tolerance)
+        self.upper_factor = 1 / (1 - tolerance) if centered else self.lower_divisor
         guard = 2e-9 * pressure_ratio
         excess = 2 / m**2
         self.pass_energy = excess - guard
@@ -56,7 +57,7 @@ class LocalScore:
             return (0.0, 1.0), 0
         width = 1 if kind == SINGLE else 2
         v = self.shares[i : i + width].sum()
-        lo, hi = v / self.factor, min(1.0, v * self.factor)
+        lo, hi = v / self.lower_divisor, min(1.0, v * self.upper_factor)
         if kind == SINGLE:
             return (lo**2, hi**2), 0
         return (0.0, hi**2), self.decided(lo**2 / 2, hi**2)

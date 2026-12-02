@@ -1,5 +1,41 @@
 # 同一份区域观测何时能支持全部风险目标
 
+## 在新地层开算前选择测点与预算
+
+**问题。** 固定均匀布点曾得出很窄的精度门槛。这一轮允许直接测量方案选择位置和数量。用 SAIGUP 第 10 层的四条名义流量剖面选点，目标只提供可用入口数。将供体累计流量插值到目标的入口秩。对每种拟安装的单口表或双口合计表，按读数允许误差计算能提前判定哪些相邻堵塞。新增一个区块只改变其内部和与上一个区块相接的判决，用位置、剩余预算和上一区块类型做路径动态规划。该算法精确最大化给定参考流量上的局部判决数。新地层的高低流量分布能否预测是另一个问题。已有目标导向实验设计优化下游量的不确定度；本文计量的是实际压力阈值、直接或合计流量权限以及未决后需要的补算。[相关前序](https://arxiv.org/abs/1802.06517) · [地质数据](https://www.sintef.no/projectweb/mrst/downloadable-resources/download-saigup-data-set/)
+
+**两个留出层，四次报告。** 第 5、15 层的布局在任何目标压力求解前保存。236 个双入口干预中，在最不利、每台相对误差 0.25% 的报告下，均匀四个单口提前判定 2 次，读取供体预测流量最大的四个单口 11 次，固定中央连续四口 19 次，优化的四个单口 22 次，优化的四个合计表也为 22 次。混合四表为 26 次，八个优化单口为 45 次。两种独立压力装配与低秩全算子对照一致。价格和工程目标在看过这两层后确定。[冻结协议](saigup-layout-transfer-protocol.md) · [布局](saigup-layout-lock.json) · [逐条判决](saigup-layout-decisions.csv)
+
+**另 17 层，自选安装数量。** 设一次报告价为 1，一次未决后的压力求解价为 1.5。主误差仍为 0.25%。每条切片可从 0 至 8 个报告中选择。中央连续单口对照也可自选长度。先提交全部 68 份布局，再读取目标名义场和压差。2,006 个位置覆盖该地质实现其余全部层；独立压差为 1,489 次通过、517 次拒绝，所有提前判决正确。每个实际安装方案都有一份整条切片共用的报告达到所报最坏情形。局部判决数与使用全体守恒约束的判决数在所有安装方案上相同。[前瞻协议](saigup-priced-layout-protocol.md) · [锁定的仪表清单](saigup-priced-lock.json) · [逐条记录](saigup-priced-decisions.csv)
+
+| 布置 | 标量报告数 | 仍需补算 | 总费用 |
+|---|---:|---:|---:|
+| 不测 | 0 | 2,006 | 3,009 |
+| 自选直接仪表 | 544 | 1,624 | 2,980 |
+| 中央连续单口，自选长度 | 391 | 1,696 | 2,935 |
+| 自选混合仪表 | 527 | 1,604 | 2,933 |
+| 混合方案的组成支路全部直读 | 612 | 1,583 | 2,986.5 |
+
+相对最强直接对照的费用降低仅 **0.068%**，未达到事先冻结的 5% 工程门槛。混合布局在 10 层较便宜，在 7 层较贵。它比中央布局少做 92 次补算，但多取 136 个标量。527 个报告中含 85 个双口合计。若保持布局和补算价，每个组读相对单口的溢价达到单口价格的 2/85（2.35%）就抹去剩余优势。若必须用组成分量合成组读，允许直接利用这 612 个原始分量后也比中央对照贵。上述为冻结价格的确定性工作量估计，实际仪器的安装、检测、并行读取费用仍未知。[每条切片的核算](saigup-priced-comparison.csv)
+
+**诊断旧层与新层的流量错位。** 若三个以上入口尚未测量且总量扣去所有读数上界之和，仍足以使一个未测口达到通过界，局部判决与完整守恒相容集判决一致。对最多八个任意允许布置，以不相交区块最大覆盖流量复核该条件。事后用目标流量选位置但只用所选读数判压；中心报告给最优最坏成本下界，对所有报告逐目标保证给上界。全部 68 条切片的直接布局满足充分条件（最优费用在 2,785–2,785.5 之间）。混合布局在 65 条上满足条件，其中 64 条上下界完全一致，余下一条差 0.5。该 65 条的最优费用合计为 2,507–2,507.5，旧层选点的实际费用为 2,817。知道目标流量可少约 11%，但取得这些流量本身有成本。其余三条保留未认证下界。该分析使用相同下游证书，不包含通过选址本身编码目标的通信策略。[证明与诊断协议](saigup-layout-optimality.md) · [逐条界](saigup-layout-oracle.csv) · [供体与留出剖面](saigup-layout-profiles.pdf)
+
+**实际数字回放时间。** 17 层数据逐层从归档解码合计 5.848 秒，68 次目标几何组装 0.070 秒。混合方案、中央对照和完整算子的在线名义求解、判定及实际补算服务分别耗时 2.18、2.26、0.13 秒（中心报告，一次单线程观测）。供体四条几何组装和名义求解合计约 0.0095 秒，候选布置选择合计约 0.116 秒；供体归档解码、为取得目标入口数所作的准备和实体仪器成本未计入这两项。完整算子允许每个入口一个名义分解右端。独立全部打标用于验证。四条位置带、各层和全部干预来自同一地质实现，未对位置作独立样本推断。[布置时间](saigup-priced-setup.csv) · [服务时间](saigup-priced-service.csv)
+
+复算时两次安装只需历史层流量。每次验收从已锁定的仪表清单读取，不会依据留出流量改变清单。
+
+```bash
+source equilibrium/env.sh
+archive=../womo-trans/external/saigup/SAIGUP.tar.gz
+mkdir -p .tmp/layout-replay
+python equilibrium/reuse/saigup_layout_transfer.py lock "$archive" --output .tmp/layout-replay
+python equilibrium/reuse/saigup_layout_transfer.py grade "$archive" --lock-file .tmp/layout-replay/saigup-layout-lock.json --output .tmp/layout-replay
+python equilibrium/reuse/saigup_layout_transfer.py price-lock "$archive" --output .tmp/layout-replay
+python equilibrium/reuse/saigup_layout_transfer.py price-grade "$archive" --lock-file .tmp/layout-replay/saigup-priced-lock.json --output .tmp/layout-replay
+python equilibrium/reuse/saigup_layout_oracle.py "$archive" --output .tmp/layout-replay/saigup-layout-oracle.csv
+python equilibrium/reuse/saigup_layout_figure.py "$archive" --output .tmp/layout-replay/saigup-layout-profiles.pdf
+```
+
 ## 压力验收给出的仪器精度门槛
 
 在四条 SAIGUP 切片的 118 个相邻双入口节流判决上，保持主压力帽、数值保护带和同一个能量证书。逐口及分组报告的误差现在可以在标定半宽内取任意值。对名义读数 v，把所有可能报告的相容集取并：绝对误差的相容半宽变为两倍，相对误差 t 的上下倍数为 (1−t)/(1+t) 和其倒数。然后在原来的流量单纯形上求受影响两口平方和的最小、最大值。每条切片复用一份报告，逐目标保证的个数自动给出整批下界。另给出同一份可行仪器报告达到该下界。原绝对误差 1/6400 下，分散四组最少判定 5 个，八个组成单口最少 10 个；这个结论现已覆盖所有允许的报告。[预登记设置](saigup-meter-error-protocol.md) · [逐切片保证及相应报告](saigup-meter-robust.csv)
