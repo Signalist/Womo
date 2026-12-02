@@ -168,3 +168,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 固定通道和相同最优边际下耦合在稳态电压留出降低评分MSE 9.73%,VERIFIED,configs/icml/native_sciospec_steady.json,native-sciospec-steady,results/icml/native_sciospec_controls.csv,results/icml/native_sciospec_controls.json
 规定独立整帧补读策略达到相同离线评分精度时预计61.34字节而耦合使用52字节,VERIFIED,configs/icml/native_sciospec.md,native-sciospec-equal-precision,results/icml/native_sciospec_controls.json,paper/icml2027/channel_theory.tex
 含首扫回放的三模型在完整电压评分中均可能胜出,FAILED,configs/icml/native_sciospec.json,native-sciospec-initial-winner,results/icml/native_sciospec_check.json,paper/icml2027/joint_decode_appendix.tex
+预期成本约束下独立组内按尺寸无偏线性解码的校准最优分配由局部凸包和共同价格给出,VERIFIED,configs/icml/native_budget.md,native-budget-convex,src/native_budget.py,paper/icml2027/joint_decode_appendix.tex
+更强的独立逐组补读事后达到相同离线精度时预期成本为52.99字节,VERIFIED,configs/icml/native_budget.md,native-budget-price,results/icml/native_budget_files.csv,results/icml/native_budget.json
+固定六读数下独立联合解码可保持原噪声和最坏残差界且达到其最优校准风险,FAILED,configs/icml/native_budget.md,native-budget-unrestricted-joint,results/icml/native_budget_files.csv,results/icml/native_budget.json
+固定独立边际抽样律的最优联合线性解码在251个窗口无法达到耦合校准风险,VERIFIED,configs/icml/native_budget.md,native-budget-noise-price,results/icml/native_budget_noise.csv,results/icml/native_budget.json

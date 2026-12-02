@@ -103,6 +103,7 @@ def fetch_full(archive, members):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full-archive", action="store_true")
+    parser.add_argument("--steady-subset", action="store_true", help="Fetch the pilot and steady-context test only.")
     args = parser.parse_args()
     lock = json.loads(LOCK.read_text())
     ROOT.mkdir(parents=True, exist_ok=True)
@@ -110,7 +111,8 @@ def main():
     steady = json.loads(STEADY_LOCK.read_text())
     if archive != steady["archive"]:
         raise ValueError("The two source locks identify different archives.")
-    members = lock["members"] + steady["members"]
+    initial = [member for member in lock["members"] if not args.steady_subset or member["role"] == "pilot"]
+    members = initial + steady["members"]
     if args.full_archive:
         fetch_full(archive, members)
     else:

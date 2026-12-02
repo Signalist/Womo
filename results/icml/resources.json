@@ -529,5 +529,17 @@
     "steady_held_out_windows": 900,
     "anchor_control_windows_reusing_initial_holdout": 810,
     "clean_raw_fetch_replay_and_independent_check_wall_seconds": 161
+  },
+  "native_budget_revision": {
+    "gpu_hours": 0,
+    "new_hardware_acquisitions": 0,
+    "publisher_members": 10,
+    "publisher_compressed_member_bytes": 57615454,
+    "uncompressed_selected_csv_bytes": 153391749,
+    "pilot_windows": 240,
+    "heldout_windows_reused": 900,
+    "two_trace_group_optimizations": 2280,
+    "noise_budget_matches": 649,
+    "clean_source_and_analysis_wall_seconds": 58
   }
 }

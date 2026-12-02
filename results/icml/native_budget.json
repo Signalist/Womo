@@ -1,0 +1,54 @@
+{
+  "windows": 900,
+  "radius_files": 6,
+  "coupled_scalars": 6,
+  "coupled_mse": 0.14531306873749264,
+  "one_trace_product_mse": 0.16098086422134114,
+  "two_traces_in_each_group_mse": 0.002971901801800531,
+  "best_independent_matched_scalars": 6.123758848973199,
+  "matched_scalars_paired_radius_interval": [
+    6.068541658659178,
+    6.216880652359052
+  ],
+  "best_independent_matched_audit_bytes": 52.99007079178559,
+  "matched_audit_bytes_paired_radius_interval": [
+    52.54833326927342,
+    53.735045218872415
+  ],
+  "best_independent_matched_bytes_with_shared_context": 124.9900707917856,
+  "coupled_audit_bytes": 52,
+  "coupled_bytes_with_shared_context": 124,
+  "whole_frame_independent_matched_scalars": 7.1679248133969065,
+  "whole_frame_independent_matched_audit_bytes": 61.34339850717525,
+  "pilot_locked_price_per_scalar": 0.1292447380252704,
+  "pilot_locked_tie_upgrade_probability": 0.7132137896756185,
+  "pilot_locked_calibration_scalars": 6.071415172370945,
+  "pilot_locked_test_scalars": 6.027777777777778,
+  "pilot_locked_test_mse_relative_to_coupling": 1.0834440007016466,
+  "locked_relative_mse_paired_radius_interval": [
+    1.051825016797599,
+    1.1178599056403522
+  ],
+  "joint_decoder_six_scalar_mse": 0.14210301173382447,
+  "joint_decoder_mse_relative_to_coupling": 0.9779093715963901,
+  "joint_decoder_mean_white_noise_ratio_to_fixed_product": 1.0260840695983733,
+  "joint_decoder_mean_worst_risk_ratio_to_fixed_product": 1.063914250039348,
+  "joint_decoder_max_worst_risk_ratio_to_fixed_product": 1.6153383225384548,
+  "two_trace_maximum_tangent_gap_normalized": 2.945705079859806e-07,
+  "pilot_allocation_lp_discrepancy": 5.1514348342607263e-14,
+  "heldout_cost_lp_discrepancy": 8.881784197001252e-16,
+  "fixed_product_noise_price": {
+    "total_windows": 900,
+    "pilot_target_unattainable": 251,
+    "pilot_target_already_attained_at_minimum_noise": 0,
+    "strict_noise_charge_windows": 649,
+    "relative_noise_price_quantiles_0_50_95": [
+      5.218281922347856e-06,
+      0.0010897567166716637,
+      0.011863024625390234
+    ],
+    "worst_risk_cap_violations_at_minimum_noise": 154,
+    "maximum_primal_dual_gap_relative_to_base_noise": 1.7389768806027127e-12,
+    "test_mse_ratio_to_coupling_in_strict_subset": 0.9861948641016379
+  }
+}

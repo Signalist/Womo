@@ -30,12 +30,12 @@ def main():
         "native_neighbors", "native_neighbors_air", "native_neighbors_replay",
         "native_availability", "native_availability_replay", "native_availability_robust",
         "native_count_code", "native_count_code_check", "native_count_variance",
-        "native_wire", "native_wire_check", "native_product", "native_sciospec", "native_sciospec_source", "native_sciospec_check",
+        "native_wire", "native_wire_check", "native_product", "native_sciospec", "native_sciospec_source", "native_sciospec_check", "native_budget",
         "native_colored_source", "native_colored_replay", "native_colored_check", "native_colored_balance",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("native_sciospec.md", "native_sciospec.json", "native_sciospec_steady.json", "native_product.md", "native_wire.md", "native_count_code.md", "native_availability.md", "native_availability.json", "native_availability_fit.json",
+    for name in ("native_sciospec.md", "native_sciospec.json", "native_sciospec_steady.json", "native_budget.md", "native_product.md", "native_wire.md", "native_count_code.md", "native_availability.md", "native_availability.json", "native_availability_fit.json",
                  "native_neighbors.md", "native_neighbors.json", "native_neighbors_fit.json",
                  "native_air.md", "native_air.json", "native_air_fit.json",
                  "native_exchange.md", "native_exchange.json", "native_exchange_physical.json",
@@ -104,7 +104,8 @@ def main():
                  "native_availability_robust.json", "native_count_code.json", "native_count_variance.json",
                  "native_wire.json", "native_product.json", "native_product_sites.csv",
                  "native_sciospec.json", "native_sciospec_files.csv", "native_sciospec_controls.json",
-                 "native_sciospec_controls.csv", "native_sciospec_check.json"):
+                 "native_sciospec_controls.csv", "native_sciospec_check.json", "native_budget.json",
+                 "native_budget_files.csv", "native_budget_noise.csv"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",
