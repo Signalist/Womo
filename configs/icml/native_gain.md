@@ -59,3 +59,11 @@ separate ranking quality from calibrated read volume. Report paired
 participant-bootstrap intervals from 50,000 draws with seed 67919.
 Eligibility, safety, cost, conditional equal-budget gain and exclusions
 must be reported even when a primary gate fails.
+
+The publisher ZIP stores capture24/Pnnn.csv.gz. The archive member headers
+and two of the frozen forecast-training streams confirm the columns
+time,x,y,z and that the clock is printed as an ISO 8601 datetime with
+fractional seconds. Use the public archive entry rpr76f381b. The priority
+comparison uses the minimum point estimate of mean requests among the
+three locked priority baselines, regardless of their realized risk. The
+paired intervals and risk counts of all baselines remain visible.

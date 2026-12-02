@@ -9,15 +9,26 @@
   "max_gap_seconds": 0.05,
   "window_frames": 24,
   "prefix_frames": 18,
-  "histories": [4, 18],
+  "histories": [
+    4,
+    18
+  ],
   "ridge": 0.001,
   "covariance_diagonal_fraction": 0.01,
   "priority_ridge": 0.01,
-  "regret_fraction": 0.10,
-  "alpha": 0.10,
+  "regret_fraction": 0.1,
+  "alpha": 0.1,
   "bootstrap_repetitions": 50000,
   "bootstrap_seed": 67919,
   "minimum_test_people": 40,
   "minimum_fleet_saving": 0.15,
-  "minimum_matched_saving": 0.05
+  "minimum_matched_saving": 0.05,
+  "archive_url": "https://ora.ox.ac.uk/objects/uuid:99d7c092-d865-4a19-b096-cc16440cd001/files/rpr76f381b",
+  "member_pattern": "capture24/P(\\d{3})\\.csv\\.gz",
+  "timestamp_column": "time",
+  "axis_columns": [
+    "x",
+    "y",
+    "z"
+  ]
 }

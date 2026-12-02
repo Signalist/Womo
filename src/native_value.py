@@ -105,17 +105,17 @@ def scores(regret, priorities, scales, budget):
     unsafe = np.flatnonzero(regret.mean(axis=0) > budget)
     fixed = int(unsafe[-1]) + 1 if len(unsafe) else 0
     out = {"fixed_count": fixed}
-    for name in PRIORITIES:
+    for name in priorities:
         upper = switch_indices(priorities[name], scales[name])
         lower = np.column_stack((np.zeros(len(regret)), upper[:, :-1]))
         out[name] = last_exceedance(lower, upper, regret[:, :-1] / len(regret), budget)
     return out
 
 
-def evaluate(regret, priorities, scales, baseline, budget, cuts):
+def evaluate(regret, priorities, scales, baseline, budget, cuts, primary="next_value"):
     last = regret.shape[1] - 1
     states = {name: (switch_indices(priorities[name], scales[name]) <= cuts[name]).sum(axis=1)
-              for name in PRIORITIES}
+              for name in priorities}
     states.update(fixed_count=np.full(len(regret), min(last, cuts["fixed_count"]), dtype=int),
                   full=np.full(len(regret), last, dtype=int), no_read=np.zeros(len(regret), dtype=int))
     result = {}
@@ -125,8 +125,8 @@ def evaluate(regret, priorities, scales, baseline, budget, cuts):
                             over_budget=bool(loss.mean() > budget),
                             wrong_windows=int((loss > ERR_TOL).sum()),
                             fewer_than_full=int((reads < last).sum()))
-    selected = states["next_value"]
-    floor = min(last, int(cuts["next_value"])) if np.isfinite(cuts["next_value"]) else last
+    selected = states[primary]
+    floor = min(last, int(cuts[primary])) if np.isfinite(cuts[primary]) else last
     extra = int((selected > floor).sum())
     gain = regret[:, floor] - regret[:, min(floor + 1, last)]
     actual = float(gain[selected > floor].sum() / len(gain))
