@@ -14,15 +14,22 @@
   "time_gap_ms": 200,
   "retained_spacing_ms": 40,
   "gravity": 9.81,
-  "histories": [4, 18],
+  "histories": [
+    4,
+    18
+  ],
   "ridge": 0.001,
   "covariance_diagonal_fraction": 0.01,
   "priority_ridge": 0.01,
-  "regret_fraction": 0.10,
-  "alpha": 0.10,
+  "regret_fraction": 0.1,
+  "alpha": 0.1,
   "uniform_seed": 47513,
   "bootstrap_repetitions": 50000,
   "bootstrap_seed": 141701,
   "minimum_matched_saving": 0.05,
-  "minimum_all_in_saving": 0.15
+  "minimum_all_in_saving": 0.15,
+  "available_people": 89,
+  "member_pattern": "1\\.Raw_time_domian_data/[^/]+/(\\d+)_[^/]+\\.csv",
+  "clock_to_milliseconds": 1000.0,
+  "time_comparison_tolerance_ms": 1e-09
 }

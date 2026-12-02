@@ -64,3 +64,19 @@ to the all-in primary denominator. Compare equal per-person optional
 counts across priorities and with the hindsight largest observed losses.
 Report calibration scores, test costs, violations and any practical
 failures independently of the other gate outcomes.
+
+Archive membership and two forecast-training records were checked before
+opening calibration or test readings. The public ZIP contains all 1,945
+trial CSVs but 89 distinct participant prefixes, consistent with the
+published DAGHAR reader's user-code convention and a separate grouped
+KU-HAR analysis. Therefore the fixed 10/11/19 partition leaves 49 held-out
+people, with no replacements. The acceleration clock is stored as decimal
+seconds. Two forecast-only standing records span 60.43 and 61.99 seconds
+with a median step of 0.010 seconds, despite the release text referring
+to milliseconds. Read columns 1–4 without a header and convert the clock
+to milliseconds before applying the locked rules. Compare clock limits
+with 1e-9 ms roundoff allowance. The SHA-256 matches the publisher value.
+
+The secondary hindsight bound sorts observed four-frame regrets within
+each unit and completes the smallest leading set required to meet its
+budget. Charge these hypothetical requests under the locked fleet cost.
