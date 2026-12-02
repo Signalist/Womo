@@ -1,0 +1,20 @@
+{
+  "authority": {
+    "windows": "adca5fbb51dd45a95718202fd986d41f0c78e2a372acb242c20fdb33c51b1959",
+    "assets": "5b1a47f41f21cac6453e2e46d54e78688868b22f9770986f4243866f12674533",
+    "protocol": "654ca42a6d8562de9ae0e3b692e7209c46db5f87864131c585f068ee102d176e",
+    "calibration": "ee50cb981b89b877bd8dfa99e5045e62ddb1ba3c4ffa094ebca7814ac8a2be79"
+  },
+  "models": {
+    "deeponet-finetune": {
+      "constant": 1.0,
+      "forecast_cap": 0.0012797730062439202,
+      "input_cap": 0.010952320741779618
+    },
+    "unet-finetune": {
+      "constant": 1.0,
+      "forecast_cap": 0.0002620605277067881,
+      "input_cap": 0.002313157651691917
+    }
+  }
+}
