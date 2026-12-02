@@ -1,0 +1,14 @@
+method,layout,ambiguous_calibration
+single,1,49
+single,2,53
+single,3,49
+single,4,49
+two-direct,1|2,48
+two-direct,1|3,48
+two-direct,1|4,48
+two-direct,2|3,49
+two-direct,2|4,49
+two-direct,3|4,49
+two-pair,1-2|3-4,49
+two-pair,1-3|2-4,49
+two-pair,1-4|2-3,49
