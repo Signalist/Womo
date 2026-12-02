@@ -1,0 +1,5 @@
+position_m,upstream_reads,terminal_reads,correct_decisions,wrong_decisions,unresolved,fit,next_mask
+14.68339223,4,0,11,0,5,1,COC
+14.68339223,4,1,13,0,3,1,OCC
+14.68339223,4,2,15,0,1,1,CCO
+14.68339223,4,3,16,0,0,1,

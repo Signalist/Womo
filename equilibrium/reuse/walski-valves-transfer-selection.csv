@@ -1,0 +1,13 @@
+method,position_m,correct,wrong,unresolved,selected
+monotone,4.60324959,2,1,13,0
+monotone,7.87056453,5,0,11,0
+monotone,12.58474575,9,0,7,0
+monotone,14.68339223,10,0,6,1
+loss_band,4.60324959,12,1,3,0
+loss_band,7.87056453,12,0,4,0
+loss_band,12.58474575,13,1,2,0
+loss_band,14.68339223,13,0,3,1
+local_head,4.60324959,12,3,1,0
+local_head,7.87056453,14,2,0,0
+local_head,12.58474575,15,1,0,0
+local_head,14.68339223,15,0,1,1
