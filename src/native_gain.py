@@ -83,6 +83,11 @@ def median_positive(pooled):
     return np.array([np.median(p[p > 0]) if np.any(p > 0) else 1. for p in pooled.T])
 
 
+def log_features(x, scale):
+    with np.errstate(divide="ignore"):
+        return np.logaddexp(0., np.log(x) - np.log(scale))
+
+
 def quadratic(x):
     i, j = np.triu_indices(x.shape[1])
     return np.column_stack((np.ones(len(x)), x, x[:, i] * x[:, j]))
@@ -95,7 +100,7 @@ def train_gain(features_by_subject, gains_by_subject, cfg):
         output = [p[:, step] for p in gains_by_subject]
         input_data = [p[:, step] for p in features_by_subject]
         log_scale = median_positive(np.concatenate(input_data))
-        logs = [np.log1p(x/log_scale) for x in input_data]
+        logs = [log_features(x, log_scale) for x in input_data]
         mean = np.mean([x.mean(axis=0) for x in logs], axis=0)
         scale = np.sqrt(np.mean([((x-mean)**2).mean(axis=0) for x in logs], axis=0))
         scale[scale < ERR_TOL] = 1.
@@ -114,7 +119,7 @@ def train_gain(features_by_subject, gains_by_subject, cfg):
 def prediction(x, models):
     out = []
     for step, model in enumerate(models):
-        logs = np.log1p(x[:, step]/model["log_scale"])
+        logs = log_features(x[:, step], model["log_scale"])
         design = quadratic((logs-model["mean"])/model["scale"])
         signed_gain = design @ model["coefficient"]
         out.append(.5 + np.arctan(signed_gain/model["target_scale"]) / np.pi)
@@ -195,7 +200,7 @@ def summarize(cfg, groups, people, cuts, reference, scales, models):
         cutoffs={k: v if np.isfinite(v) else None for k, v in cuts.items()},
         scales={k: v.tolist() for k, v in scales.items()},
         gain_models=[{k: v.tolist() if isinstance(v, np.ndarray) else v for k, v in row.items()} for row in models],
-        outcomes=outcomes, paired=paired, best_fixed_priority=best,
+        outcomes=outcomes, paired=paired, lowest_read_priority_baseline=best,
         criteria=criteria, primary_passed=all(criteria.values()), same_count=matched, people=people)
 
 
@@ -269,7 +274,7 @@ def run(cfg):
 
 def stats(result):
     for key in ("window_counts", "eligible_test_people", "calibration_rank", "cutoffs", "outcomes",
-                "best_fixed_priority", "paired", "criteria", "primary_passed", "same_count"):
+                "lowest_read_priority_baseline", "paired", "criteria", "primary_passed", "same_count"):
         print(key, result[key])
 
 
