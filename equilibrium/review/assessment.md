@@ -24,6 +24,7 @@
 | 任意单双口表预算下的线性最坏损失 | 运行 pair_budget.py |
 | 对全部相容正阻力网络直接判定压力仍受下界约束 | 运行 pair_exact.py 并核对逐对压力 |
 | 低阶边缘、付费读数和冻结选址质量 | 运行 commission_information.py、paid_split.py，比较锁定的独立留出 |
+| 局部标量预算与工况预算 | 理论构造中严格分离自适应与预先固定日程，运行 commission_scalar_budget.py |
 | 独立工况样本界与有限档案抽测 | 样本定理见附录 A，运行 commission_module_bound.py 和 commission_sample.py |
 | 三族成本前沿 | 用保存的强对照留出运行 commission_cost_frontier.py |
 | 真实装置的适用边界 | 运行 tee_flow_audit.py 和 wds_pressure_records.py |
