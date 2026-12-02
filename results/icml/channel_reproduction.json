@@ -1056,5 +1056,20 @@
     "page_count": 69,
     "main_body_ends_on_page": 7,
     "text_members_inspected_for_workspace_identifiers": 530
+  },
+  "native_value_release": {
+    "archive_sha256": "14ff14095ec0222f5469d9d782493a8214cb0fb94d42c00faf82046ef8bff9f4",
+    "release_members": 553,
+    "checksums_before_and_after_raw_replay": 552,
+    "publisher_oxwalk_sha256": "8e201c3211ee9130055ff91c87f62e41e41e3a335de91f153c4cb8b473b975d3",
+    "rebuilt_outputs_sha256": {
+      "native_value.json": "67669ea84b4db21ea7d26833476a24422b722c198dc1bbcaff67ed2d4110886a"
+    },
+    "paper_sha256": "09cd5b7dc6c732333c4f55d95dd83884c4d984f8cec55be676b166361db321fa",
+    "clean_paper_sha256": "ebde1a394aa1f6a2051a700e4244519cedbf02a820a49306cb8805da96f11131",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 70,
+    "main_body_ends_on_page": 7,
+    "text_members_inspected_for_workspace_identifiers": 534
   }
 }

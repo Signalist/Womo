@@ -110,6 +110,12 @@ For a fixed readout policy, a window's regret is constant between successive rec
 On 31 new PAAL wrist-accelerometer participants \citep{paaldata}, the chronological rule recovers 96.91\% of the oracle's MSE improvement over a training-selected no-read forecast, with no observed unit exceeding its budget. Relative to the separable envelope it saves 1.09\% [0.99, 1.19] of test reads. It uses 5.11 of six frames on average, exceeding the risk-matched fixed count of five. Charging calibration clients, the savings of these two rules over full reads are 11.66\% and 13.02\%. For buffered retrieval the risk-matched count of three also beats the adaptive rule on reads and realized loss. This supports allocating a regret budget at the level of the participant and gives limited evidence for confidence-adaptive reading.
 
 
+\paragraph{One optional chronological frame.}
+Read a common prefix and permit one more frame per window. The value of the additional frame depends on how much the estimated score gaps can change, which follows from the reduction in their conditional variances. For three forecasts and a fixed number of optional requests, ranking windows by the largest marginal Gaussian expected gain retains at least half the optimal expected gain under the fitted model. An exact split-calibrated risk threshold covers the resulting policies and includes all fixed integer counts as special cases (Appendix~\ref{app:native-value}).
+
+On 21 held-out OxWalk participants \citep{oxwalkdata,small2024steps}, the rule uses 4.04 frames and saves 19.11\% [18.93, 19.28] against the matched fixed count of five. Three participants exceed the regret budget, above the locked 10\% observed-error gate. Using all remaining variance to prioritize the optional frame gives nearly the same cost and the same number of affected participants. A hindsight allocation with the same number of optional frames for each participant satisfies every test budget. The realized allocation is the limiting step at this read count.
+
+
 \section{Evidence on recorded measurements}
 \label{sec:native-evidence}
 All design choices use the issued forecasts, their prefixes, or a separate pilot. The evaluator uses the archived targets to enumerate losses under the allowed masks. Numerical values in Table~\ref{tab:native-evidence} describe matched readout budgets. Intervals resample the registered regions, conditions, or archived radius files.

@@ -664,6 +664,44 @@ Buffered fixed & 3.000 & 0/31 & 39.06\% \\
 \end{center}
 Frames average participants equally. Fleet savings count all requests for test participants and calibration clients. Test-only savings of chronological exact are 14.81\% [13.62, 15.95]. If calibration is additional pilot work, chronological exact spends 13.08\% more than full test-only reads. Chronological direct calibration for exact winner agreement saves 1.27\% including calibration clients. Both regret-based rules use fewer reads than this stricter exact-winner rule. The fixed count retains 98.21\% of oracle improvement and the exact rule uses 2.23\% [0.86, 3.65] more reads than this fixed count. The primary exact rule misses both the 15\% paid savings gate and the 5\% gain over both matched baselines. With the same assessment, fixed buffered retains 98.04\%, and buffered exact retains 97.23\%. The buffered result is secondary. These comparisons replay recorded accelerations and do not measure device costs.
 
+
+\subsection{Deciding whether to read one more chronological frame}\label{app:native-value}
+For target prefix $k$, let $w$ be the model with the smallest predicted squared score. For every rival $j$ let $m_j\ge0$ denote its current predicted excess over $w$, and $V_{j,k}$ the conditional variance of its score gap. Squared-score gaps are affine in the target. Under the fitted Gaussian residual model, after observing the next entire frame the conditional expected gain of using $j$ instead of $w$ has Gaussian distribution with mean $-m_j$ and variance $s_j^2=V_{j,k}-V_{j,k+1}$. This identity is the conditional law of total variance, since the remaining variance is fixed by the read prefix. The Gaussian expectation of its positive part is
+\[
+A_j=s_j\phi(m_j/s_j)-m_j\Phi(-m_j/s_j),
+\]
+with $A_j=0$ when $s_j=0$. Here $\phi$ and $\Phi$ are the standard normal density and distribution functions.
+
+The full one-frame value $G$ is the expected maximum of zero and both rival gains. This is the one-step knowledge-gradient objective \citep{frazier2009correlatedkg}. We use the closed-form priority $A=\max_j A_j$. The maximum is at least each summand and at most the sum of the positive parts, giving $A\le G\le2A$. The factor is tight when two zero-mean updates have equal variance and opposite signs. Given a fixed number of requests and all common prefixes, maximizing the sum of $A$ over windows retains at least half the optimum sum of $G$. Indeed the chosen set maximizes the lower bound, and that bound for the $G$-optimal set is at least half its total value. This comparison concerns the fitted Gaussian decision model.
+
+An index $t\in[0,6]$ chooses an integer floor $k=\lfloor t\rfloor$ and buys step $k+1$ when
+\[
+t\ge k+\frac14+\frac{s}{2(s+A)},
+\]
+where $s>0$ is the median positive training priority at this stage. Each switch is strictly inside its stage, so all integer $t$ reproduce the fixed counts and window-level reads are nondecreasing in $t$. Realized regret can still rise after buying a frame. Computing each calibration subject's final unsafe interval and taking the split rank gives the same upper-tail error control as Appendix~\ref{app:native-regret}. This calibration relies on exchangeable units and permits misspecification of the priority model. The fixed-count comparator calibrates the integer policies alone.
+
+\paragraph{Locked experiment.}
+Use the Oxford Research Archive's OxWalk 25 Hz wrist streams in units of $g$ \citep{oxwalkdata,small2024steps}. Keep each participant's published row order and separate at invalid or nonincreasing timestamps and gaps over 200 ms. The windows, forecasting menu, covariance and 90\% retention target are as for PAAL. The subject split fixes nine training, nine calibration and 21 test participants. The calibration and test sets contain 31,125 and 77,195 eligible windows. Step annotations are excluded from all fits and decisions. All rules select a model using the same chronological prefix decoder. The risk-priority comparator uses the full remaining variance $V_{j,k}$ in $A_j$. The confidence comparator prioritizes low standardized winning gaps.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & Frames & Gain & Over & Saved \\
+\midrule
+Next value & 4.044 & 92.95\% & 3/21 & 23.24\% \\
+Full risk & 4.042 & 93.05\% & 3/21 & 23.26\% \\
+Confidence & 4.504 & 93.08\% & 2/21 & 17.69\% \\
+Fixed count & 5.000 & 98.04\% & 0/21 & 11.88\% \\
+Full reads & 6.000 & 100.00\% & 0/21 & 0.00\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Gain is the fraction of subject-balanced MSE improvement recovered from the no-read baseline to full verification. Saved counts frame requests for the test and calibration clients. The value rule uses fewer reads than the fixed count and the confidence rule by 19.11\% [18.93, 19.28] and 10.20\% [8.16, 12.12], with pointwise paired subject intervals. Against full risk its savings are $-0.053$\% [$-0.068$,$-0.039$]. It misses the observed budget gate and the required advantage over full risk. If calibration is a separate pilot, it spends 7.71\% more than reading all test targets. The three observed violations share a single calibration cutoff, so the observed count and the marginal guarantee describe different quantities.
+
+Across the test set the value rule buys 3,365 fifth frames after the common first four. Holding each participant's number of extra frames fixed, an oracle can assign those reads to the largest complete-data loss improvements of five over four frames. Its realized gain is $2.36\times10^{-4}$ averaged by participant, versus $8.11\times10^{-5}$ for the prospective rule. It satisfies all 21 realized budgets. This hindsight calculation uses targets that were unavailable to the deployed policy. It bounds the improvement possible under the same per-participant frame counts in this archive.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

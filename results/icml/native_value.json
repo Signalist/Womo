@@ -1,0 +1,1732 @@
+{
+  "publisher_sha256": "8e201c3211ee9130055ff91c87f62e41e41e3a335de91f153c4cb8b473b975d3",
+  "people_splits": {
+    "train": [
+      25,
+      15,
+      2,
+      18,
+      4,
+      20,
+      29,
+      27,
+      38
+    ],
+    "calibration": [
+      6,
+      33,
+      5,
+      7,
+      17,
+      8,
+      11,
+      32,
+      37
+    ],
+    "test": [
+      36,
+      12,
+      31,
+      35,
+      21,
+      24,
+      16,
+      13,
+      26,
+      3,
+      34,
+      14,
+      30,
+      19,
+      23,
+      10,
+      9,
+      39,
+      1,
+      28,
+      22
+    ]
+  },
+  "n_test_people": 21,
+  "calibration_windows": 31125,
+  "test_windows": 77195,
+  "no_read_reference": "fixed",
+  "training_reference_losses": {
+    "fixed": 0.016454652598243018,
+    "prefix": 0.016454652598243018
+  },
+  "training_scales": {
+    "next_value": [
+      0.0002250647789658163,
+      0.00023626961593407625,
+      0.00021874199526561634,
+      0.00019459477577944212,
+      0.00012499059132896865,
+      3.9045251771552516e-05
+    ],
+    "current_risk": [
+      0.0006973318372597212,
+      0.0005299814656713533,
+      0.00039850305534591684,
+      0.0002856902968822956,
+      0.00015439431416562518,
+      3.9045251771552516e-05
+    ],
+    "confidence": [
+      0.921370777030247,
+      0.9199202609257764,
+      0.8958095599065176,
+      0.8530521340629285,
+      0.7613471627708199,
+      0.5870234173129887
+    ]
+  },
+  "cutoffs": {
+    "next_value": 4.364876306132912,
+    "current_risk": 4.361101473191017,
+    "confidence": 4.51977435765832,
+    "fixed_count": 5.0
+  },
+  "outcomes": {
+    "next_value": {
+      "mean_frames": 4.044361370388565,
+      "request_count": 312145,
+      "test_frame_saving_ci": [
+        0.3244534496442034,
+        0.32737432927307486
+      ],
+      "fleet_saving": 0.23237475381585426,
+      "extra_pilot_saving": -0.07713150679016344,
+      "over_budget_subjects": 3,
+      "wrong_windows": 10939,
+      "fewer_than_full_windows": 77195,
+      "mean_mse": 0.024251065589814734,
+      "mean_regret": 0.00019932018073057505,
+      "recovered_oracle_gain": 0.9294753650545375
+    },
+    "current_risk": {
+      "mean_frames": 4.042230389843904,
+      "request_count": 311978,
+      "test_frame_saving_ci": [
+        0.32482230441721377,
+        0.32769952175827893
+      ],
+      "fleet_saving": 0.23263170851797144,
+      "extra_pilot_saving": -0.07677094803204007,
+      "over_budget_subjects": 3,
+      "wrong_windows": 11000,
+      "fewer_than_full_windows": 77195,
+      "mean_mse": 0.024248198574097064,
+      "mean_regret": 0.00019645316501290454,
+      "recovered_oracle_gain": 0.9304897893648633
+    },
+    "confidence": {
+      "mean_frames": 4.503596582077062,
+      "request_count": 348184,
+      "test_frame_saving_ci": [
+        0.23455382121330387,
+        0.26448384013028114
+      ],
+      "fleet_saving": 0.17692331363860167,
+      "extra_pilot_saving": -0.154940950406978,
+      "over_budget_subjects": 2,
+      "wrong_windows": 6976,
+      "fewer_than_full_windows": 77195,
+      "mean_mse": 0.02424722379769578,
+      "mean_regret": 0.00019547838861161979,
+      "recovered_oracle_gain": 0.9308346904662073
+    },
+    "fixed_count": {
+      "mean_frames": 5.0,
+      "request_count": 385975,
+      "test_frame_saving_ci": [
+        0.16666666666666663,
+        0.16666666666666663
+      ],
+      "fleet_saving": 0.11877615706548499,
+      "extra_pilot_saving": -0.23653302243236823,
+      "over_budget_subjects": 0,
+      "wrong_windows": 5760,
+      "fewer_than_full_windows": 77195,
+      "mean_mse": 0.02410703361007433,
+      "mean_regret": 5.528820099017375e-05,
+      "recovered_oracle_gain": 0.9804376045750532
+    },
+    "full": {
+      "mean_frames": 6.0,
+      "request_count": 463170,
+      "test_frame_saving_ci": [
+        0.0,
+        0.0
+      ],
+      "fleet_saving": 0.0,
+      "extra_pilot_saving": 0.0,
+      "over_budget_subjects": 0,
+      "wrong_windows": 0,
+      "fewer_than_full_windows": 0,
+      "mean_mse": 0.02405174540908416,
+      "mean_regret": 0.0,
+      "recovered_oracle_gain": 1.0
+    },
+    "no_read": {
+      "mean_frames": 0.0,
+      "request_count": 0,
+      "test_frame_saving_ci": [
+        1.0,
+        1.0
+      ],
+      "fleet_saving": 1.0,
+      "extra_pilot_saving": 1.0,
+      "over_budget_subjects": 21,
+      "wrong_windows": 46475,
+      "fewer_than_full_windows": 77195,
+      "mean_mse": 0.02687799443376485,
+      "mean_regret": 0.002826249024680691,
+      "recovered_oracle_gain": 0.0
+    }
+  },
+  "paired": {
+    "fixed_count": {
+      "saving": 0.1911277259222871,
+      "interval": [
+        0.1893441395730441,
+        0.19284919512768983
+      ]
+    },
+    "current_risk": {
+      "saving": -0.0005271793883927511,
+      "interval": [
+        -0.0006840869879157108,
+        -0.0003868701085367909
+      ]
+    },
+    "confidence": {
+      "saving": 0.10197077009875022,
+      "interval": [
+        0.08163608335351055,
+        0.1212115595346153
+      ]
+    }
+  },
+  "criteria": {
+    "enough_test_people": true,
+    "observed_safety": false,
+    "fleet_saving": true,
+    "test_saving_ci": true,
+    "matched_saving": {
+      "fixed_count": true,
+      "current_risk": false,
+      "confidence": true
+    }
+  },
+  "primary_passed": false,
+  "hindsight_same_number": {
+    "realized_gain": 8.110147347390954e-05,
+    "oracle_gain": 0.00023612907286943243,
+    "oracle_regret": 4.429258133505219e-05,
+    "extra_requests": 3365,
+    "oracle_over_budget_subjects": 0
+  },
+  "people": {
+    "25": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P25_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "15": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P15_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "2": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P02_wrist25.csv",
+      "input_frames": 90001,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "18": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P18_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "4": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P04_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "20": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P20_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "29": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P29_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "27": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P27_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "38": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P38_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750
+    },
+    "6": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P06_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.0017829251318763322,
+      "budget": 0.00017829251418763323,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.3544785463752937,
+        "current_risk": 3.3301193406960494,
+        "confidence": 3.516904274108825
+      }
+    },
+    "33": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P33_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.005189788000926776,
+      "budget": 0.0005189788010926776,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.294093372931014,
+        "current_risk": 4.294372468317751,
+        "confidence": 4.479125858159445
+      }
+    },
+    "5": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P05_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.00383972131279363,
+      "budget": 0.00038397213227936303,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.3776830831954974,
+        "current_risk": 3.3657037943402672,
+        "confidence": 3.5239419664242453
+      }
+    },
+    "7": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P07_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.003977868379201192,
+      "budget": 0.0003977868389201192,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.622037203880677,
+        "current_risk": 3.52832588342282,
+        "confidence": 3.5778298966291953
+      }
+    },
+    "17": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P17_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.00380732412081171,
+      "budget": 0.000380732413081171,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.4742492086020533,
+        "current_risk": 3.4430013721371164,
+        "confidence": 3.554739416963839
+      }
+    },
+    "8": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P08_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.00236622963536029,
+      "budget": 0.000236622964536029,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.3411619452441412,
+        "current_risk": 3.340503724624981,
+        "confidence": 3.4942748020065055
+      }
+    },
+    "11": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P11_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.004152343153208469,
+      "budget": 0.0004152343163208469,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.364876306132912,
+        "current_risk": 4.361101473191017,
+        "confidence": 4.51977435765832
+      }
+    },
+    "32": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P32_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_improvement": 0.004742178877543825,
+      "budget": 0.00047421788875438246,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.329038587454605,
+        "current_risk": 4.329509342094624,
+        "confidence": 4.4993157232658145
+      }
+    },
+    "37": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P37_wrist25.csv",
+      "input_frames": 27000,
+      "invalid_frames": 0,
+      "retained_frames": 27000,
+      "windows": 1125,
+      "oracle_improvement": 0.002664610632110339,
+      "budget": 0.0002664610642110339,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.739194748080481,
+        "current_risk": 3.68267299598945,
+        "confidence": 3.609427779348671
+      }
+    },
+    "36": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P36_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.013517276486411838,
+      "oracle_improvement": 0.002149147169283402,
+      "budget": 0.00021491471792834023,
+      "outcomes": {
+        "next_value": {
+          "frames": 15106,
+          "mean_regret": 0.00010942169244538262,
+          "over_budget": false,
+          "wrong_windows": 520,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15100,
+          "mean_regret": 0.00010850265001451479,
+          "over_budget": false,
+          "wrong_windows": 520,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17744,
+          "mean_regret": 0.00011040043980683357,
+          "over_budget": false,
+          "wrong_windows": 316,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 3.218254501337113e-05,
+          "over_budget": false,
+          "wrong_windows": 281,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.002149147169283402,
+          "over_budget": true,
+          "wrong_windows": 2892,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 106,
+          "realized_gain": 2.510770241925777e-05,
+          "oracle_gain": 0.00010664234667300238,
+          "oracle_regret": 2.7887048191638017e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "12": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P12_wrist25.csv",
+      "input_frames": 84213,
+      "invalid_frames": 0,
+      "retained_frames": 84192,
+      "windows": 3508,
+      "oracle_mse": 0.07069023797249042,
+      "oracle_improvement": 0.004056479443377002,
+      "budget": 0.0004056479453377002,
+      "outcomes": {
+        "next_value": {
+          "frames": 14254,
+          "mean_regret": 0.0008772415859093131,
+          "over_budget": true,
+          "wrong_windows": 377,
+          "fewer_than_full": 3508
+        },
+        "current_risk": {
+          "frames": 14250,
+          "mean_regret": 0.0008669371518543836,
+          "over_budget": true,
+          "wrong_windows": 373,
+          "fewer_than_full": 3508
+        },
+        "confidence": {
+          "frames": 14687,
+          "mean_regret": 0.000957165754620901,
+          "over_budget": true,
+          "wrong_windows": 327,
+          "fewer_than_full": 3508
+        },
+        "fixed_count": {
+          "frames": 17540,
+          "mean_regret": 0.0001301190266873201,
+          "over_budget": false,
+          "wrong_windows": 210,
+          "fewer_than_full": 3508
+        },
+        "full": {
+          "frames": 21048,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.004056479443377002,
+          "over_budget": true,
+          "wrong_windows": 1137,
+          "fewer_than_full": 3508
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 222,
+          "realized_gain": 0.00031070020368991565,
+          "oracle_gain": 0.001091578431298147,
+          "oracle_regret": 9.636335830108143e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "31": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P31_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.024655016880538498,
+      "oracle_improvement": 0.004177210240683096,
+      "budget": 0.0004177210250683096,
+      "outcomes": {
+        "next_value": {
+          "frames": 15170,
+          "mean_regret": 0.00016825983694869056,
+          "over_budget": false,
+          "wrong_windows": 536,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15164,
+          "mean_regret": 0.00013544380637696543,
+          "over_budget": false,
+          "wrong_windows": 537,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16899,
+          "mean_regret": 0.00015255899155290726,
+          "over_budget": false,
+          "wrong_windows": 330,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 4.5298762419955395e-05,
+          "over_budget": false,
+          "wrong_windows": 281,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.004177210240683096,
+          "over_budget": true,
+          "wrong_windows": 2585,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 170,
+          "realized_gain": 6.980339076890426e-05,
+          "oracle_gain": 0.00019931276791849904,
+          "oracle_regret": 3.875045979909579e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "35": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P35_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.025046546280377408,
+      "oracle_improvement": 0.003831713879624851,
+      "budget": 0.0003831713889624851,
+      "outcomes": {
+        "next_value": {
+          "frames": 15203,
+          "mean_regret": 0.00012641120274545532,
+          "over_budget": false,
+          "wrong_windows": 460,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15185,
+          "mean_regret": 0.00012363527335473466,
+          "over_budget": false,
+          "wrong_windows": 460,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16410,
+          "mean_regret": 0.00010843454679981331,
+          "over_budget": false,
+          "wrong_windows": 304,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 3.976682639915283e-05,
+          "over_budget": false,
+          "wrong_windows": 236,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.003831713879624851,
+          "over_budget": true,
+          "wrong_windows": 2360,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 203,
+          "realized_gain": 9.13545997918603e-05,
+          "oracle_gain": 0.00018789946818353548,
+          "oracle_regret": 2.9866334353780097e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "21": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P21_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.032415716541526564,
+      "oracle_improvement": 0.004551322142213771,
+      "budget": 0.00045513221522137714,
+      "outcomes": {
+        "next_value": {
+          "frames": 15163,
+          "mean_regret": 0.00023505731632097616,
+          "over_budget": false,
+          "wrong_windows": 549,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15157,
+          "mean_regret": 0.00022220412176103652,
+          "over_budget": false,
+          "wrong_windows": 553,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16574,
+          "mean_regret": 0.00026326894897102,
+          "over_budget": false,
+          "wrong_windows": 349,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 8.779026117501114e-05,
+          "over_budget": false,
+          "wrong_windows": 307,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.004551322142213771,
+          "over_budget": true,
+          "wrong_windows": 2013,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 163,
+          "realized_gain": 0.00010346748441287048,
+          "oracle_gain": 0.00026555073246164475,
+          "oracle_regret": 7.297406827220187e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "24": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P24_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.037807218041936534,
+      "oracle_improvement": 0.004090194761492667,
+      "budget": 0.0004090194771492667,
+      "outcomes": {
+        "next_value": {
+          "frames": 15308,
+          "mean_regret": 0.0002695642165032024,
+          "over_budget": false,
+          "wrong_windows": 391,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15297,
+          "mean_regret": 0.00027152524430862444,
+          "over_budget": false,
+          "wrong_windows": 397,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 15588,
+          "mean_regret": 0.0002925096775498588,
+          "over_budget": false,
+          "wrong_windows": 348,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 9.591833504733462e-05,
+          "over_budget": false,
+          "wrong_windows": 229,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.004090194761492667,
+          "over_budget": true,
+          "wrong_windows": 1219,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 308,
+          "realized_gain": 0.00019860080446646244,
+          "oracle_gain": 0.0003970127872404766,
+          "oracle_regret": 7.115223372918813e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "16": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P16_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.020355783546851264,
+      "oracle_improvement": 0.002040858062296228,
+      "budget": 0.0002040858072296228,
+      "outcomes": {
+        "next_value": {
+          "frames": 15142,
+          "mean_regret": 0.00011842407914174705,
+          "over_budget": false,
+          "wrong_windows": 473,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15134,
+          "mean_regret": 0.00011999863876683395,
+          "over_budget": false,
+          "wrong_windows": 477,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16956,
+          "mean_regret": 0.00011758449606790953,
+          "over_budget": false,
+          "wrong_windows": 258,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 2.3847570363479473e-05,
+          "over_budget": false,
+          "wrong_windows": 194,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.002040858062296228,
+          "over_budget": true,
+          "wrong_windows": 2227,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 142,
+          "realized_gain": 6.161375864574693e-05,
+          "oracle_gain": 0.00016455911994382264,
+          "oracle_regret": 1.5478717843671363e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "13": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P13_wrist25.csv",
+      "input_frames": 58500,
+      "invalid_frames": 0,
+      "retained_frames": 58488,
+      "windows": 2437,
+      "oracle_mse": 0.030941920604828185,
+      "oracle_improvement": 0.0029527998979773868,
+      "budget": 0.0002952799907977387,
+      "outcomes": {
+        "next_value": {
+          "frames": 9958,
+          "mean_regret": 0.00037055116019611386,
+          "over_budget": true,
+          "wrong_windows": 318,
+          "fewer_than_full": 2437
+        },
+        "current_risk": {
+          "frames": 9957,
+          "mean_regret": 0.00036818315242646176,
+          "over_budget": true,
+          "wrong_windows": 322,
+          "fewer_than_full": 2437
+        },
+        "confidence": {
+          "frames": 10136,
+          "mean_regret": 0.00033234451414075,
+          "over_budget": true,
+          "wrong_windows": 276,
+          "fewer_than_full": 2437
+        },
+        "fixed_count": {
+          "frames": 12185,
+          "mean_regret": 0.00014789555440317373,
+          "over_budget": false,
+          "wrong_windows": 183,
+          "fewer_than_full": 2437
+        },
+        "full": {
+          "frames": 14622,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0029527998979773868,
+          "over_budget": true,
+          "wrong_windows": 994,
+          "fewer_than_full": 2437
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 210,
+          "realized_gain": 0.00017147923300294985,
+          "oracle_gain": 0.0004417442438222324,
+          "oracle_regret": 0.00010028614937683127,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "26": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P26_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.023161821165234065,
+      "oracle_improvement": 0.0031107842422035863,
+      "budget": 0.00031107842522035866,
+      "outcomes": {
+        "next_value": {
+          "frames": 15169,
+          "mean_regret": 0.00017729439092932774,
+          "over_budget": false,
+          "wrong_windows": 519,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15159,
+          "mean_regret": 0.0001819105939303828,
+          "over_budget": false,
+          "wrong_windows": 526,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16829,
+          "mean_regret": 0.00015899553292784822,
+          "over_budget": false,
+          "wrong_windows": 339,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 6.616205781486122e-05,
+          "over_budget": false,
+          "wrong_windows": 262,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0031107842422035863,
+          "over_budget": true,
+          "wrong_windows": 2398,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 169,
+          "realized_gain": 3.717507653301513e-05,
+          "oracle_gain": 0.00015656771661244422,
+          "oracle_regret": 5.790175084989863e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "3": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P03_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.03748629094776534,
+      "oracle_improvement": 0.0028278742935212427,
+      "budget": 0.00028278743035212427,
+      "outcomes": {
+        "next_value": {
+          "frames": 15259,
+          "mean_regret": 0.0002811819885593268,
+          "over_budget": false,
+          "wrong_windows": 423,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15254,
+          "mean_regret": 0.000279650826984658,
+          "over_budget": false,
+          "wrong_windows": 425,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16343,
+          "mean_regret": 0.0002780749285883704,
+          "over_budget": false,
+          "wrong_windows": 318,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 8.522697735560525e-05,
+          "over_budget": false,
+          "wrong_windows": 228,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0028278742935212427,
+          "over_budget": true,
+          "wrong_windows": 1786,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 259,
+          "realized_gain": 0.00018215516761898844,
+          "oracle_gain": 0.00040485532448825395,
+          "oracle_regret": 5.8481831690061314e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "34": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P34_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.0035945869184286104,
+      "oracle_improvement": 0.0005432091964626861,
+      "budget": 5.4320920646268614e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 15054,
+          "mean_regret": 5.589431238317977e-05,
+          "over_budget": true,
+          "wrong_windows": 776,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15054,
+          "mean_regret": 5.5276745650844086e-05,
+          "over_budget": true,
+          "wrong_windows": 776,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17894,
+          "mean_regret": 4.306453454186198e-05,
+          "over_budget": false,
+          "wrong_windows": 450,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 1.212504987351601e-05,
+          "over_budget": false,
+          "wrong_windows": 425,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0005432091964626861,
+          "over_budget": true,
+          "wrong_windows": 2326,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 54,
+          "realized_gain": 4.475096684256042e-06,
+          "oracle_gain": 4.5162254576111465e-05,
+          "oracle_regret": 1.5207154491324361e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "14": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P14_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.02190580872267266,
+      "oracle_improvement": 0.003686274943727681,
+      "budget": 0.0003686274953727681,
+      "outcomes": {
+        "next_value": {
+          "frames": 15210,
+          "mean_regret": 0.0001745251780760329,
+          "over_budget": false,
+          "wrong_windows": 518,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15190,
+          "mean_regret": 0.0001781494035288656,
+          "over_budget": false,
+          "wrong_windows": 527,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16495,
+          "mean_regret": 0.00015751243082211627,
+          "over_budget": false,
+          "wrong_windows": 371,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 7.250575482605462e-05,
+          "over_budget": false,
+          "wrong_windows": 292,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.003686274943727681,
+          "over_budget": true,
+          "wrong_windows": 2256,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 210,
+          "realized_gain": 7.058436115068313e-05,
+          "oracle_gain": 0.00019522428663949458,
+          "oracle_regret": 4.988525258722146e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "30": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P30_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.02896824916481292,
+      "oracle_improvement": 0.001970506067006433,
+      "budget": 0.0001970506077006433,
+      "outcomes": {
+        "next_value": {
+          "frames": 15244,
+          "mean_regret": 0.00016413165909422088,
+          "over_budget": false,
+          "wrong_windows": 358,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15237,
+          "mean_regret": 0.00016387406351762461,
+          "over_budget": false,
+          "wrong_windows": 360,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 15761,
+          "mean_regret": 0.00013444808350922656,
+          "over_budget": false,
+          "wrong_windows": 268,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 5.154020055927688e-05,
+          "over_budget": false,
+          "wrong_windows": 194,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.001970506067006433,
+          "over_budget": true,
+          "wrong_windows": 1177,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 244,
+          "realized_gain": 7.672013989249624e-05,
+          "oracle_gain": 0.00019687879677708053,
+          "oracle_regret": 4.3973002209636575e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "19": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P19_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.030533908579285934,
+      "oracle_improvement": 0.004057387585748174,
+      "budget": 0.00040573875957481743,
+      "outcomes": {
+        "next_value": {
+          "frames": 15192,
+          "mean_regret": 0.00019798687320422435,
+          "over_budget": false,
+          "wrong_windows": 538,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15172,
+          "mean_regret": 0.00020346161579184243,
+          "over_budget": false,
+          "wrong_windows": 549,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17031,
+          "mean_regret": 0.0002005640881756698,
+          "over_budget": false,
+          "wrong_windows": 332,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 4.85789684555615e-05,
+          "over_budget": false,
+          "wrong_windows": 284,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.004057387585748174,
+          "over_budget": true,
+          "wrong_windows": 2564,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 192,
+          "realized_gain": 7.650374908480645e-05,
+          "oracle_gain": 0.00023631593339861113,
+          "oracle_regret": 3.8174688890419675e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "23": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P23_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.004741163369560684,
+      "oracle_improvement": 0.0006858149930216632,
+      "budget": 6.858150030216633e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 15050,
+          "mean_regret": 5.11854078721223e-05,
+          "over_budget": false,
+          "wrong_windows": 615,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15044,
+          "mean_regret": 5.209110858545682e-05,
+          "over_budget": false,
+          "wrong_windows": 617,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 18194,
+          "mean_regret": 3.969512718912802e-05,
+          "over_budget": false,
+          "wrong_windows": 314,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 2.2293327143283747e-05,
+          "over_budget": false,
+          "wrong_windows": 295,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0006858149930216632,
+          "over_budget": true,
+          "wrong_windows": 2887,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 50,
+          "realized_gain": 1.6620776502335376e-05,
+          "oracle_gain": 4.1610737166052386e-05,
+          "oracle_regret": 2.61954472084053e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "10": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P10_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.007651552381110868,
+      "oracle_improvement": 0.0015655169006751374,
+      "budget": 0.00015655169106751376,
+      "outcomes": {
+        "next_value": {
+          "frames": 15070,
+          "mean_regret": 4.9177470610790524e-05,
+          "over_budget": false,
+          "wrong_windows": 584,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15067,
+          "mean_regret": 5.0653838964823324e-05,
+          "over_budget": false,
+          "wrong_windows": 587,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17869,
+          "mean_regret": 4.3510108526306006e-05,
+          "over_budget": false,
+          "wrong_windows": 318,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 1.613994994569324e-05,
+          "over_budget": false,
+          "wrong_windows": 298,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0015655169006751374,
+          "over_budget": true,
+          "wrong_windows": 2815,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 70,
+          "realized_gain": 2.7098810340521176e-05,
+          "oracle_gain": 5.831149899209536e-05,
+          "oracle_regret": 1.7964781959216358e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "9": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P09_wrist25.csv",
+      "input_frames": 90001,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.0063376320135785195,
+      "oracle_improvement": 0.0009468273207895942,
+      "budget": 9.468273307895942e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 15076,
+          "mean_regret": 6.223686544648107e-05,
+          "over_budget": false,
+          "wrong_windows": 631,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15068,
+          "mean_regret": 6.340402788883986e-05,
+          "over_budget": false,
+          "wrong_windows": 638,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17965,
+          "mean_regret": 5.284100729704587e-05,
+          "over_budget": false,
+          "wrong_windows": 346,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 8.822181156001634e-06,
+          "over_budget": false,
+          "wrong_windows": 334,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0009468273207895942,
+          "over_budget": true,
+          "wrong_windows": 2755,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 76,
+          "realized_gain": 1.4844725405221047e-05,
+          "oracle_gain": 6.580103604292124e-05,
+          "oracle_regret": 1.1280554808780867e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "39": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P39_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.015365750308627243,
+      "oracle_improvement": 0.002302718144271471,
+      "budget": 0.00023027181542714713,
+      "outcomes": {
+        "next_value": {
+          "frames": 15114,
+          "mean_regret": 0.00014128722357906873,
+          "over_budget": false,
+          "wrong_windows": 707,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15110,
+          "mean_regret": 0.0001423766469423428,
+          "over_budget": false,
+          "wrong_windows": 708,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17441,
+          "mean_regret": 0.0001286465740381743,
+          "over_budget": false,
+          "wrong_windows": 432,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 3.534576029053934e-05,
+          "over_budget": false,
+          "wrong_windows": 391,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.002302718144271471,
+          "over_budget": true,
+          "wrong_windows": 2432,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 114,
+          "realized_gain": 3.183188972634899e-05,
+          "oracle_gain": 0.00013839026593438314,
+          "oracle_regret": 3.472884737103457e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "1": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P01_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.01516037111920196,
+      "oracle_improvement": 0.002186935441450643,
+      "budget": 0.00021869354514506432,
+      "outcomes": {
+        "next_value": {
+          "frames": 15113,
+          "mean_regret": 0.0002017667640023962,
+          "over_budget": false,
+          "wrong_windows": 525,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15104,
+          "mean_regret": 0.00019544268584917359,
+          "over_budget": false,
+          "wrong_windows": 528,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17431,
+          "mean_regret": 0.00020555650595205198,
+          "over_budget": false,
+          "wrong_windows": 275,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 3.695478126138481e-05,
+          "over_budget": false,
+          "wrong_windows": 239,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.002186935441450643,
+          "over_budget": true,
+          "wrong_windows": 2714,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 113,
+          "realized_gain": 4.1352332985259415e-05,
+          "oracle_gain": 0.0002100095661308838,
+          "oracle_regret": 3.3109530856771814e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "28": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P28_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.0359935153631298,
+      "oracle_improvement": 0.004449863694339418,
+      "budget": 0.0004449863704339418,
+      "outcomes": {
+        "next_value": {
+          "frames": 15163,
+          "mean_regret": 0.00025698143213644423,
+          "over_budget": false,
+          "wrong_windows": 605,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15154,
+          "mean_regret": 0.00024701309666961294,
+          "over_budget": false,
+          "wrong_windows": 603,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 16800,
+          "mean_regret": 0.0002463727946428028,
+          "over_budget": false,
+          "wrong_windows": 393,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 6.544725519057421e-05,
+          "over_budget": false,
+          "wrong_windows": 320,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.004449863694339418,
+          "over_budget": true,
+          "wrong_windows": 2396,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 163,
+          "realized_gain": 5.743874154302777e-05,
+          "oracle_gain": 0.00025398599730739636,
+          "oracle_regret": 6.043417637207563e-05,
+          "oracle_over_budget": false
+        }
+      }
+    },
+    "22": {
+      "member": "OxWalk_Dec2022/Wrist_25Hz/P22_wrist25.csv",
+      "input_frames": 90000,
+      "invalid_frames": 0,
+      "retained_frames": 90000,
+      "windows": 3750,
+      "oracle_mse": 0.018756287182398114,
+      "oracle_improvement": 0.003167791098128384,
+      "budget": 0.0003167791108128384,
+      "outcomes": {
+        "next_value": {
+          "frames": 15127,
+          "mean_regret": 9.714313923757942e-05,
+          "over_budget": false,
+          "wrong_windows": 516,
+          "fewer_than_full": 3750
+        },
+        "current_risk": {
+          "frames": 15121,
+          "mean_regret": 9.578177210297384e-05,
+          "over_budget": false,
+          "wrong_windows": 517,
+          "fewer_than_full": 3750
+        },
+        "confidence": {
+          "frames": 17137,
+          "mean_regret": 8.14970751234195e-05,
+          "over_budget": false,
+          "wrong_windows": 312,
+          "fewer_than_full": 3750
+        },
+        "fixed_count": {
+          "frames": 18750,
+          "mean_regret": 3.709107541249796e-05,
+          "over_budget": false,
+          "wrong_windows": 277,
+          "fewer_than_full": 3750
+        },
+        "full": {
+          "frames": 22500,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.003167791098128384,
+          "over_budget": true,
+          "wrong_windows": 2542,
+          "fewer_than_full": 3750
+        },
+        "same_budget_diagnostic": {
+          "floor": 4,
+          "extra": 127,
+          "realized_gain": 3.420289828717334e-05,
+          "oracle_gain": 0.0001012972186509913,
+          "oracle_regret": 3.0048818873761436e-05,
+          "oracle_over_budget": false
+        }
+      }
+    }
+  }
+}

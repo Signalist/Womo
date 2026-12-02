@@ -115,6 +115,8 @@ Independent WISDM whole-frame check: bash configs/icml/channel_analysis.sh nativ
 This downloads the 296 MiB UCI archive, verifies its SHA-256 and rebuilds native_wisdm.json and native_wisdm_fit.json.
 Independent PAAL participant-regret check: bash configs/icml/channel_analysis.sh native-regret
 This downloads the pinned publisher data and registry (about 7 MiB) and rebuilds native_regret.json.
+Independent OxWalk optional-frame comparison: bash configs/icml/channel_analysis.sh native-value
+This uses curl to download the 290 MiB Oxford Research Archive file, verifies its SHA-256 and rebuilds native_value.json.
 Replays the 103 previously scored 2025 NOAA archives and the gas archive on a new frozen whole-unit split. It recomputes graph-reachable error maxima, the corrected half-window conformal rank, paid calibration read totals, and the exact post-replay assignment average. The gas source diagnostic only uses donor boards on calibration conditions. Offline stats rebuilds the main random-split summaries.
 
 Independent variable-budget and noise comparison: bash configs/icml/channel_analysis.sh native-budget

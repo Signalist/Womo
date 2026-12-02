@@ -5,8 +5,7 @@ from hashlib import file_digest
 import json
 from pathlib import Path
 import re
-import shutil
-from urllib.request import urlopen
+import subprocess
 from zipfile import ZipFile
 
 import numpy as np
@@ -31,8 +30,8 @@ def source(cfg):
     final = CACHE / cfg["archive_name"]
     if not final.exists():
         pending = final.with_suffix(".zip.part")
-        with urlopen(cfg["archive_url"], timeout=90) as reply, pending.open("wb") as out:
-            shutil.copyfileobj(reply, out)
+        subprocess.run(["curl", "--fail", "--location", "--retry", "2", "--max-time", "220",
+                        "--silent", "--show-error", "--output", str(pending), cfg["archive_url"]], check=True)
         with pending.open("rb") as inp:
             assert file_digest(inp, "sha256").hexdigest() == cfg["archive_sha256"]
         pending.replace(final)
@@ -43,23 +42,14 @@ def source(cfg):
 
 def participant(archive, member, cfg):
     cols = cfg["acceleration_columns"]
-    clock = cfg.get("timestamp_column")
+    clock = cfg["timestamp_column"]
     with archive.open(member) as stream:
-        frame = pd.read_csv(stream, usecols=cols + ([clock] if clock else []))
+        frame = pd.read_csv(stream, usecols=[clock, *cols])
     data = frame[cols].apply(pd.to_numeric, errors="coerce").to_numpy(dtype=float)
-    valid = np.isfinite(data).all(axis=1)
-    if clock:
-        if cfg["timestamp_format"] == "seconds":
-            times = pd.to_numeric(frame[clock], errors="coerce").to_numpy(dtype=float)
-            valid &= np.isfinite(times)
-            steps = np.diff(times)
-        else:
-            stamps = pd.to_datetime(frame[clock], format=cfg["timestamp_format"], errors="coerce")
-            valid &= stamps.notna().to_numpy()
-            steps = np.diff(stamps.to_numpy(dtype="datetime64[ns]")) / np.timedelta64(1, "s")
-        continuous = (steps > 0.) & (steps <= cfg["max_gap_seconds"])
-    else:
-        continuous = np.ones(max(0, len(data) - 1), dtype=bool)
+    stamps = pd.to_datetime(frame[clock], format=cfg["timestamp_format"], errors="coerce")
+    valid = np.isfinite(data).all(axis=1) & stamps.notna().to_numpy()
+    steps = np.diff(stamps.to_numpy(dtype="datetime64[ns]")) / np.timedelta64(1, "s")
+    continuous = (steps > 0.) & (steps <= cfg["max_gap_seconds"])
     edges = np.flatnonzero(~(continuous & valid[:-1] & valid[1:])) + 1
     boundaries = np.concatenate(([0], edges, [len(data)]))
     size = cfg["window_frames"]
@@ -141,7 +131,9 @@ def evaluate(regret, priorities, scales, baseline, budget, cuts):
     gain = regret[:, floor] - regret[:, min(floor + 1, last)]
     actual = float(gain[selected > floor].sum() / len(gain))
     oracle = float(np.sort(gain)[-extra:].sum() / len(gain)) if extra else 0.
-    result["same_budget_diagnostic"] = dict(floor=floor, extra=extra, realized_gain=actual, oracle_gain=oracle)
+    oracle_regret = max(0., float(regret[:, floor].mean()) - oracle)
+    result["same_budget_diagnostic"] = dict(floor=floor, extra=extra, realized_gain=actual, oracle_gain=oracle,
+                                           oracle_regret=oracle_regret, oracle_over_budget=oracle_regret > budget)
     return result
 
 
@@ -199,8 +191,10 @@ def summarize(cfg, groups, people, cuts, scales, reference, reference_losses):
         training_reference_losses=reference_losses, training_scales={m: s.tolist() for m, s in scales.items()},
         cutoffs={m: v if np.isfinite(v) else None for m, v in cuts.items()},
         outcomes=outcomes, paired=paired, criteria=criteria, primary_passed=passed,
-        hindsight_same_number={k: float(np.mean([row[k] for row in hindsight]))
-                               for k in ("realized_gain", "oracle_gain")}, people=people)
+        hindsight_same_number=dict(
+            **{k: float(np.mean([row[k] for row in hindsight])) for k in ("realized_gain", "oracle_gain", "oracle_regret")},
+            extra_requests=sum(row["extra"] for row in hindsight),
+            oracle_over_budget_subjects=sum(row["oracle_over_budget"] for row in hindsight)), people=people)
 
 
 def run(cfg):
