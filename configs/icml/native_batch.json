@@ -29,8 +29,8 @@
   "manifest_sha256": "879a3f291682ab7e88aa3759492c8c6a8bf2be6d14a82477836fed20a7a866e9",
   "mirror_objects": "https://physionet-open.s3.amazonaws.com/parkinsons-disease-smartwatch/1.0.0/",
   "acceleration_columns": [
-    0,
     1,
-    2
+    2,
+    3
   ]
 }

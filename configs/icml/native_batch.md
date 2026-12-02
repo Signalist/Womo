@@ -66,7 +66,8 @@ decision or prospective streaming claim.
 The versioned PhysioNet manifest contains hashes for 5,159 selected
 left-wrist records. Only these files are used. Retrieval may use the
 public PhysioNet AWS mirror and verify every returned record against the
-publisher manifest. Two forecast-training members confirm the six
-headerless numeric signal columns in the documented order. The three
-acceleration columns are the first three. Package only result summaries,
+publisher manifest. The two forecast-training files have a leading relative clock before the
+six documented signal columns. Its median interval is 0.010 seconds.
+Use headerless columns two through four for acceleration. This format
+correction was frozen before reading any calibration or test signals. Package only result summaries,
 code, and provenance, following the source licence for the recordings.
