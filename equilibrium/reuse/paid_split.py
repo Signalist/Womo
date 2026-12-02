@@ -143,11 +143,11 @@ class Record:
         return guaranteed, possible
 
 
-def decision(low, high):
+def decision(low, high, *, midpoint=False):
     n = len(low)
     base, top = low.sum(axis=0), high.sum(axis=0)
     terms = path_table(base)
-    layout = choose(terms, n, KINDS)
+    layout = choose(path_table(base + top), 2 * n, KINDS) if midpoint else choose(terms, n, KINDS)
     fixed = layout_actions(layout)
     top[TARGETS, fixed] = base[TARGETS, fixed]
     rival_terms = path_table(top)
