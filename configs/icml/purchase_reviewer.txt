@@ -48,3 +48,14 @@ extracted directory with PyTorch installed. The verified environment used
 PyTorch 2.8.0a0+5228986c39.nv25.06 on CPU. Different builds may change the
 last decimal places. To check the packaged row-level results without PyTorch,
 run python -B src/forecast_followthrough_check.py.
+
+Run bash configs/icml/channel_analysis.sh forecast-value for the locked
+downstream-value analysis on the new simulator cohorts. The replay uses the
+same pinned model assets and PyTorch environment. The table lookup, purchases
+and resulting losses can be checked without PyTorch with
+python -B src/forecast_value_check.py.
+
+Run bash configs/icml/channel_analysis.sh forecast-assimilation to replay the
+same-panel filtering controls. To check the packaged forecast losses, ranks
+and purchase counts without PyTorch, run
+python -B src/forecast_assimilation_check.py.

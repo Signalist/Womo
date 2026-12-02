@@ -1253,5 +1253,17 @@
     "clean_rerun": "forecast-followthrough",
     "pages": 10,
     "matching_extracted_text_and_62_dpi_pixels": true
+  },
+  "forecast_value_assimilation_release": {
+    "archive_sha256": "4a0728d3af55892a6954f4e1fd91c0d9aaaf65dd09cea955526ea55c9ad10203",
+    "members": 133,
+    "verified_payloads_each": 132,
+    "independent_directory_replays": [
+      "forecast-value",
+      "forecast-assimilation",
+      "forecast_update_parts"
+    ],
+    "pages": 11,
+    "tex_rebuild_matched_text_and_60_dpi_pixels": true
   }
 }

@@ -1,0 +1,30 @@
+{
+  "burgers": {
+    "num_scored_episodes": 1024,
+    "panels_per_policy": 256,
+    "verified_assimilation_policies": 5,
+    "all_panels_positive_gains": 721,
+    "purchased_panels_that_help": 154,
+    "purchased_panels_that_hurt": 102,
+    "reduction_after_posthoc_removing_ten_worst": 0.0090549987553908,
+    "relative_reduction_by_omission": {
+      "false": -0.14259241359435576,
+      "true": -0.2322056030418362
+    },
+    "same_mask_assimilation_relative_reduction": -0.031860844306276004
+  },
+  "reaction": {
+    "num_scored_episodes": 1024,
+    "panels_per_policy": 256,
+    "verified_assimilation_policies": 5,
+    "all_panels_positive_gains": 838,
+    "purchased_panels_that_help": 221,
+    "purchased_panels_that_hurt": 35,
+    "reduction_after_posthoc_removing_ten_worst": 0.36014432768531957,
+    "relative_reduction_by_omission": {
+      "false": 0.4062259024842679,
+      "true": 0.31299077834497774
+    },
+    "same_mask_assimilation_relative_reduction": 0.11132377163338258
+  }
+}

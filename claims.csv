@@ -257,3 +257,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 新规则三个档案都保留九成且认证超过一半,VERIFIED,e7b9536,sparse-reserve,results/icml/sparse_reserve.json,paper/icml2027/audit_purchases.tex
 在两类PDE新轨迹上同时超过同预算直接购买与冻结基线的5%未来误差门槛,FAILED,bfd0425,forecast-followthrough,results/icml/forecast_followthrough.json,paper/icml2027/audit_followthrough.tex
 目前纠错认证保持有效但部分当前改选使后续误差增加,VERIFIED,bfd0425,forecast-followthrough-check,results/icml/forecast_followthrough_check.json,paper/icml2027/audit_followthrough.tex
+按预计未来收益买面板相对无购买和固定联合EKF两系统均降低5%未来误差,FAILED,a2a139c,forecast-value,results/icml/forecast_value.json,paper/icml2027/audit_proofs.tex
+固定同一批面板后反应扩散同化误差更低而Burgers选模误差更低,VERIFIED,d0cf7c0,forecast-assimilation,results/icml/forecast_assimilation_check.json,paper/icml2027/audit_proofs.tex
+未来协方差分配同时优于当前协方差与模型选择基线,FAILED,d0cf7c0,forecast-assimilation,results/icml/forecast_assimilation.json,paper/icml2027/audit_proofs.tex
+同化对照的相反效果主要来自物理场更新,VERIFIED,src/forecast_update_parts.py,forecast-assimilation,results/icml/forecast_update_parts.json,paper/icml2027/audit_proofs.tex

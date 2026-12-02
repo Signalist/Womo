@@ -1,0 +1,46 @@
+{
+  "burgers": {
+    "both": {
+      "relative_reduction": -0.18827296451852257,
+      "helped": 154,
+      "hurt": 102
+    },
+    "field_only": {
+      "relative_reduction": -0.18846189795483229,
+      "helped": 153,
+      "hurt": 103
+    },
+    "gain_only": {
+      "relative_reduction": -0.00035067167249198955,
+      "helped": 117,
+      "hurt": 139
+    },
+    "none": {
+      "relative_reduction": 0.0,
+      "helped": 0,
+      "hurt": 0
+    }
+  },
+  "reaction": {
+    "both": {
+      "relative_reduction": 0.3509058963508708,
+      "helped": 221,
+      "hurt": 35
+    },
+    "field_only": {
+      "relative_reduction": 0.35090941606250553,
+      "helped": 221,
+      "hurt": 35
+    },
+    "gain_only": {
+      "relative_reduction": -9.294133170003295e-06,
+      "helped": 124,
+      "hurt": 132
+    },
+    "none": {
+      "relative_reduction": 0.0,
+      "helped": 0,
+      "hurt": 0
+    }
+  }
+}

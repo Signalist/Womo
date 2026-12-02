@@ -128,3 +128,66 @@ Actual yield, primary & 64.04 & 95.81 & 89.47\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\subsection{Buying a panel to improve the next prediction}\label{app:future-value}
+The temporal comparison in Section~\ref{sec:followthrough} uses current-window residuals both to allocate purchases and to choose the next forecaster. We tested an alternative that estimates the downstream value of a panel directly. The forecasters, partial histories, times and prediction targets are shared with that experiment. For each system we use 2,048 new calibration trajectories and 2,048 new test trajectories. Calibration uses hidden future labels. At test time only time-23 panel measurements inform the choice, and the purchase cannot change any forecast already issued for time 27.
+
+For each rival to the default joint EKF, divide its current error by the joint EKF's and code the ratio as below $1/2$, from $1/2$ to $2$, or at least $2$. Add $10^{-12}$ to both errors before forming the ratio. The two codes give one of nine cells. Use both the four-reading cell $x$ and the eight-reading cell $z$. For candidate $m$, let $g_m(x,z)$ denote its mean future MSE improvement over the default on calibration cases in $(x,z)$. Shrink this mean towards the mean in row $x$ with weight equivalent to 12 cases. The joint EKF has gain zero in every cell. Let $p(z\mid x)$ be the empirical conditional frequency. Choose the model that maximizes mean predicted gain under $p$ before the purchase, or use the observed cell after purchase. The estimated value of purchasing one panel is
+\[
+\begin{aligned}
+ v(x)={}&\sum_z p(z\mid x)\max_m g_m(x,z)\\
+        &-\max_m\sum_z p(z\mid x)g_m(x,z).
+\end{aligned}
+\]
+Here $g$ denotes the shrunk table. The estimate is nonnegative because the four-reading winner is an available choice in every completion cell. A row with no calibration cases uses the default. For a fixed set of equal-cost candidates this is the expected value of sample information within the fitted table \citep{strong2015sample}. The equal-budget allocation buys the 512 highest values. All rival forecasts and the table are fixed before each trial. We use the same data to compare purchasing small current margins with the same table, uniform purchases with the table, and the earlier allocation and winner based on current error.
+
+\begin{table}[t]
+\centering\small
+\caption{Time-27 hidden MSE on fresh trajectories. Every purchasing policy buys 512 extra panels per system. The table and the choice of fixed model use only calibration labels.}
+\label{tab:future-value}
+\begin{tabular}{@{}lrr@{}}
+\toprule & Burgers & Reaction--diffusion\\\midrule
+Fixed joint EKF & .02404 & .01094\\
+Table without purchases & .02406 & .01094\\
+Value-ranked purchases & .02321 & .01094\\
+Table, uniform & .02356 & .01094\\
+Table, small margins & .02298 & .01095\\
+Winner from current errors & .02306 & .01178\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Compared with the table without purchases, buying by estimated value reduces Burgers MSE by 3.54\%, with a paired percentile interval $[0.09,8.58]$ at the preregistered levels. Relative to the fixed joint EKF the change is 3.46\% $[-0.06,8.54]$. On reaction--diffusion it is 0.003\% against both references $[-0.41,0.37]$. The candidate misses the preset joint 5\% gate. Compared with the rule that ranks and chooses using current errors, it reduces future reaction--diffusion MSE by 7.13\% $[5.06,9.28]$. That rule nevertheless scores better on its time-23 panel. The fixed joint EKF obtains essentially the same future MSE as the calibrated purchasing rule on this system. These contrasts isolate the value of the target used for selection from the incremental gain of buying another panel.
+
+\paragraph{Limits imposed by the cell summaries.}
+The value rule selects 107 omitted-term trajectories in Burgers and 30 in reaction--diffusion. Test trajectories were ordered by omission status and the locked stable tie rule therefore favored standard dynamics at the budget boundary. Uniformly breaking ties would select about 263 and 278 omitted-term trajectories in expectation. On the same fixed archives the exact mean MSE with uniform ties is .02328 and .01095, which reduces the table-without-purchases MSE by 3.26\% and $-0.06$\%, respectively. These are post-analysis expectations over purchase identities.
+
+A second hindsight diagnostic keeps the calibrated before- and after-purchase choices. It ranks the nine four-reading cells by their true mean gain from a purchase, then draws uniformly within cells. With up to 512 purchases its maximum expected improvements are 3.87\% and 0.22\% on these fixed archives. If the diagnostic instead buys individual windows using their later gains, the corresponding maxima are 12.80\% and 1.81\%. The first contrast quantifies the information discarded by using only the nine current-error summaries. The second limits how much selective purchasing can help given these specific before- and after-purchase forecasters. Both diagnostics use future outcomes unavailable at deployment.
+
+\subsection{Choosing a model versus assimilating the same extra readings}\label{app:forecast-assimilation}
+In a further locked experiment on 1,024 new trajectories per system, we use the same forecast targets and candidate panels. Instead of keeping candidate predictions fixed, one can feed the paid time-23 panel into the joint EKF and update both the estimated physical state and actuator gain. We compare this with model choice by the already fitted table in Appendix~\ref{app:future-value}. We keep its allocation as a control and use it to compare these two uses of identical panels.
+
+For the assimilation strategy we rank panels by the weighted reduction in predicted forecast uncertainty, a classical targeting criterion \citep{bishop2001adaptive}. At time 23, let $P$ be the augmented EKF covariance after the four scheduled readings, $H$ select the proposed sites and $Q=HPH^\top+\sigma^2 I$. The predicted covariance reduction at time 27 is $MPH^\top Q^{-1}HPM^\top$, where $M$ is the four-step Jacobian. Weight its diagonal by the same hidden-field weights used in scoring. As a matched control set $M=I$ and rank by the projected current-state reduction. Each allocation spends exactly 256 panels, with ties broken by a common random order. Additional controls assign panels uniformly, at the smallest current margins, or to windows prioritized by the fitted value table.
+
+\begin{table}[t]
+\centering\small
+\caption{Later hidden-field MSE for the same-panel comparison. The fixed joint EKF uses only scheduled readings. Every other row buys 256 panels.}
+\label{tab:assimilation}
+\begin{tabular}{@{}lrr@{}}
+\toprule & Burgers & Reaction--diffusion\\\midrule
+Fixed joint EKF & .02177 & .01158\\
+Model choice, value table & .02180 & .01167\\
+Assimilation, same purchases & .02250 & .01037\\
+Assimilation, uniform & .02226 & .00992\\
+Assimilation, small margins & .02252 & .00998\\
+Assimilation, current cov. & .02546 & .00756\\
+Assimilation, future cov. & .02587 & .00751\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Future covariance targeting reduces reaction--diffusion MSE by 35.60\% $[29.79,41.09]$ relative to model choice and increases Burgers MSE by 18.65\% $[2.92,37.43]$. Relative to current covariance targeting the reductions are $-1.61\%$ and $+0.57\%$. Both rankings buy 248 of the same 256 panels in each system. Neither system passes the joint gate. Holding the table's purchases fixed, assimilation changes MSE by $+3.19\%$ in Burgers and $-11.13\%$ in reaction--diffusion.
+
+In Burgers, 154 of 256 purchases under future covariance targeting lower MSE. Removing the ten worst outcomes after scoring flips the effect against the no-purchase EKF from $-18.83\%$ to $+0.91\%$. MSE increases with both standard and omitted dynamics (14.26\% and 23.22\%). The filter and propagation here are approximate.
+
+In a post hoc decomposition with these same panels, retaining only the field update changes no-purchase MSE by $+18.85\%$ in Burgers and $-35.09\%$ in reaction--diffusion. Retaining only the gain update changes it by less than 0.04\% in both.

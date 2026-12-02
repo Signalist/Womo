@@ -1,0 +1,24 @@
+{
+  "burgers": {
+    "saved_forecasts_checked": 12288,
+    "positive_value_cases": 1983,
+    "total_future_improvement": 1.7468136554189528,
+    "per_purchase_future_improvement": 0.0034117454207401423,
+    "observed_omitted_term_purchases": 107,
+    "exact_expected_omitted_term_purchases_with_uniform_ties": 262.958815958816,
+    "exact_expected_mse_with_uniform_ties": 0.023278437485983045,
+    "oracle_relative_improvement_from_preview": 0.12802494016970184,
+    "cellwise_hindsight_relative_improvement": 0.038741900925271786
+  },
+  "reaction": {
+    "saved_forecasts_checked": 12288,
+    "positive_value_cases": 1890,
+    "total_future_improvement": 0.0006429369533865687,
+    "per_purchase_future_improvement": 1.255736237083142e-06,
+    "observed_omitted_term_purchases": 30,
+    "exact_expected_omitted_term_purchases_with_uniform_ties": 278.2869198312236,
+    "exact_expected_mse_with_uniform_ties": 0.010948864374618244,
+    "oracle_relative_improvement_from_preview": 0.01806288539148679,
+    "cellwise_hindsight_relative_improvement": 0.0022313580961311973
+  }
+}

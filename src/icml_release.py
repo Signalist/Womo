@@ -12,7 +12,9 @@ OUT = ROOT / PAPER / "supplement.zip"
 ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_certificate",
                "native_realized_check", "native_swap_audit", "native_swap_check", "native_swap_figure",
                "ranked_reserve", "ranked_reserve_check", "sparse_reserve", "sparse_reserve_check",
-               "sparse_reserve_figure", "forecast_followthrough", "forecast_followthrough_check")
+               "sparse_reserve_figure", "forecast_followthrough", "forecast_followthrough_check",
+               "forecast_value", "forecast_value_check", "forecast_assimilation",
+               "forecast_assimilation_check", "forecast_update_parts")
 
 
 def local_sources():
@@ -47,14 +49,16 @@ def main():
                "native_swap_fields.json", "native_swap_weather.json", "ranked_reserve.md",
                "ranked_fields.json", "ranked_weather.json", "sparse_reserve.md",
                "sparse_fields.json", "sparse_weather.json", "forecast_followthrough.md",
-               "forecast_followthrough_assets.json")
+               "forecast_followthrough_assets.json", "forecast_value.md", "forecast_assimilation.md",
+               "forecast_assimilation_table.sha256")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
     paths.add(Path("results/icml/sparse_reserve_figure.pdf"))
     manifest = ROOT / "configs/icml/forecast_followthrough_assets.json"
     paths.update(Path(name) for name in json.loads(manifest.read_text()))
-    paths.update(Path(f"results/icml/forecast_followthrough_{name}.csv")
+    paths.update(Path(f"results/icml/{experiment}_{name}.csv")
+                 for experiment in ("forecast_followthrough", "forecast_value", "forecast_assimilation")
                  for name in ("burgers", "reaction"))
     members = {p.as_posix(): (ROOT/p).read_bytes() for p in paths}
     members["README.txt"] = (ROOT/"configs/icml/purchase_reviewer.txt").read_bytes()

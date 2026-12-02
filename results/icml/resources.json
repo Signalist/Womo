@@ -894,5 +894,19 @@
     "new_training_runs": 0,
     "gpu_hours": 0,
     "reused_neural_checkpoints": 10
+  },
+  "forecast_value_and_assimilation": {
+    "systems": [
+      "burgers",
+      "reaction"
+    ],
+    "new_calibration_trajectories_per_system": 2048,
+    "new_confirmation_trajectories_per_system": 3072,
+    "new_training_runs": 0,
+    "paid_panels_per_policy": [
+      512,
+      256
+    ],
+    "gpu_hours": 0
   }
 }

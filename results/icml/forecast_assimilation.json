@@ -1,0 +1,138 @@
+{
+  "burgers": {
+    "mse": {
+      "joint": 0.021773144051202717,
+      "table_choice": 0.02180491945064602,
+      "table_no_buy": 0.022182984778310176,
+      "future_cov": 0.025872438428611488,
+      "current_cov": 0.025463060104826615,
+      "table": 0.02249964259437394,
+      "margin": 0.022524413330168483,
+      "uniform": 0.022263237328429053
+    },
+    "contrasts": {
+      "table_choice": {
+        "reduction": -0.18654134390049126,
+        "interval": [
+          -0.37431833036227774,
+          -0.029218545461960562
+        ],
+        "passes": false
+      },
+      "current_cov": {
+        "reduction": -0.016077341925893496,
+        "interval": [
+          -0.06401663968544387,
+          0.01172568500752338
+        ],
+        "passes": false
+      },
+      "table": {
+        "reduction": -0.14990441826311152,
+        "interval": [
+          -0.3169344328665452,
+          -0.017489347166944322
+        ],
+        "passes": false
+      },
+      "uniform": {
+        "reduction": -0.16211483743083765,
+        "interval": [
+          -0.33271481599890773,
+          -0.02685618478344116
+        ],
+        "passes": false
+      },
+      "joint": {
+        "reduction": -0.1882729645185226,
+        "interval": [
+          -0.36542321239937464,
+          -0.03770733410646529
+        ],
+        "passes": false
+      },
+      "margin": {
+        "reduction": -0.14863983578026274,
+        "interval": [
+          -0.313689692061942,
+          -0.01917158070767265
+        ],
+        "passes": false
+      }
+    },
+    "gate": false,
+    "overlap_future_and_current": 248,
+    "same_purchases_assimilation_vs_choice": -0.031860844306276004,
+    "hindsight_maximum_reduction": 0.22888217170044942,
+    "census_spearman_future": 0.15644068289106644,
+    "census_spearman_current": 0.1555951939238967
+  },
+  "reaction": {
+    "mse": {
+      "joint": 0.011576883538493569,
+      "table_choice": 0.011669263289664316,
+      "table_no_buy": 0.011576883538493569,
+      "future_cov": 0.007514486843468841,
+      "current_cov": 0.007557361190858793,
+      "table": 0.010370196888075911,
+      "margin": 0.009976600481091143,
+      "uniform": 0.009920164896690174
+    },
+    "contrasts": {
+      "table_choice": {
+        "reduction": 0.3560444513986961,
+        "interval": [
+          0.2978834772884942,
+          0.4108666783945428
+        ],
+        "passes": true
+      },
+      "current_cov": {
+        "reduction": 0.005673190192604705,
+        "interval": [
+          -0.0004917892326973427,
+          0.013215053695874435
+        ],
+        "passes": false
+      },
+      "table": {
+        "reduction": 0.2753766466951738,
+        "interval": [
+          0.2042582702697452,
+          0.3413544684007645
+        ],
+        "passes": true
+      },
+      "uniform": {
+        "reduction": 0.2425038372118168,
+        "interval": [
+          0.17055791037422044,
+          0.31250214176566404
+        ],
+        "passes": true
+      },
+      "joint": {
+        "reduction": 0.3509058963508709,
+        "interval": [
+          0.2919933535563864,
+          0.4069072136313428
+        ],
+        "passes": true
+      },
+      "margin": {
+        "reduction": 0.2467888377698192,
+        "interval": [
+          0.1804548107621248,
+          0.3108052179931625
+        ],
+        "passes": true
+      }
+    },
+    "gate": false,
+    "overlap_future_and_current": 248,
+    "same_purchases_assimilation_vs_choice": 0.11132377163338258,
+    "hindsight_maximum_reduction": 0.4547643695670229,
+    "census_spearman_future": 0.4321107216937271,
+    "census_spearman_current": 0.42552119841213076
+  }
+}
