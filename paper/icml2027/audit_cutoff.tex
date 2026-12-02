@@ -1,0 +1,38 @@
+\section{When the budget limits the oracle}\label{sec:cutoff-audit}
+The unrestricted weighted oracle differs from total utility when more than $B$ windows have positive utility. Its exact value is
+\[
+ D=\min_{t\in[0,1]}\left\{Bt+\sum_i(y_i-t)_+\right\}.
+\]
+Every threshold gives an upper bound. A threshold between the $B$th and $(B+1)$st utilities is exact \citep{rockafellar2000optimization}. We fix one threshold on earlier archives. For a competing forecast, the visible MAE improvement plus or minus the hidden forecast disagreement bounds its full improvement. Maximizing the lower endpoints over rivals yields a sharp lower endpoint $\ell_i$ for $y_i$. Setting the hidden target to the provisional forecast simultaneously attains each rival's lower endpoint. Setting it to a maximizing rival attains the upper endpoint $c_i$ from Section~\ref{sec:severity}. Continuity attains every intermediate utility.
+
+After a fixed core, each unread excess $(y_i-t)_+$ lies between $a_i=(\ell_i-t)_+$ and $a_i+w_i=(c_i-t)_+$. Add the known tail floor $\sum_i a_i$ and audit the residuals by sampling with probabilities proportional to $w_i$. Their normalized marks have mean equal to the residual total divided by $W_t=\sum_i w_i$. One conditional KL bound thus certifies the top-$B$ oracle. A window with $c_i\le t$ cannot contribute uncertain excess. For any importance distribution $p$, the normalized range cost before rescaling is $\max_i w_i/p_i\ge W_t$, with equality at the proposed probabilities. At zero cutoff this recovers the total-utility method. Weighted audit inference and side information are established for population totals \citep{stark2009auditing,shekhar2023financial}. Here the cutoff changes which windows can influence the same-budget oracle bound and hence which ones need a direct audit.
+
+\paragraph{A limit that applies to any adaptive audit.}
+Consider a fixed archive with oracle $D_0$. Among its zero-utility windows, let $M$ unread candidates admit utility $u>0$ under their public intervals. Suppose changing any $j$ of those windows to $u$ makes the oracle exceed $C_*/\tau$, where $C_*$ is the maximum yield the auditor can collect on the original archive. Then even an adaptive auditor with $s$ reads has
+\[
+ \Pr_0(L\ge\tau)\le \min\left(1,\frac{\alpha}{q}\right),\qquad
+ q=\frac{\binom{M-\min(s,M)}{j}}{\binom{M}{j}}.
+\]
+Here the auditor must have false-report probability at most $\alpha$ on every admissible completion. Take $C_*=D_0$ and $s=B$ for arbitrary purchases, or fix a core and take $C_*$ to be its yield plus the largest possible yield from the remaining reads. Draw the $j$ changes uniformly among the $M$ candidates. For any realized acquisition path on the original archive, the probability of avoiding all changes is at least $q$. On this event the auditor sees the same values in order and makes the same report on the alternative. A claim $L\ge\tau$ is then false by construction. Averaging the alternative error probabilities proves the bound, even when the auditor randomizes the report and makes each choice from previously revealed values. The alternative completions use independently permissible hidden targets. Additional physical restrictions connecting the unread targets could rule out those alternatives.
+
+\paragraph{Independent station holdout and new flow conditions.}
+The 2025 NOAA test starts from 129 previously unused station identifiers. Of these, 32 supply 9,365 eligible windows under the fixed eligibility rule. The flow tests use four shear trajectories at $\mathrm{Re}=10^4$, $\mathrm{Sc}=0.5$ and new segment-two times on four previously used PlanetSWE identifiers. Budgets are one thirty-second of weather windows and one sixty-fourth of field patches. Free provisional choice uses the same MAE loss as full scoring, so the visible improvement over it is zero and all $\ell_i=0$ in this test. The proposal ranks windows by the excess error of leave-one-visible-unit-out forecast choices on their respective omitted times or probes. This prevents the paid numerator from crediting a switch that is already available from visible MAE.
+
+\begin{table}[t]
+\caption{Budget-binding audit test. All rows are percentages. The final row bounds the probability of issuing a 50\% yield certificate at the original read budget, over all valid adaptive auditors on each fixed archive.}
+\label{tab:cutoff}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule & Weather & Shear & PlanetSWE\\\midrule
+Oracle / total utility & 50.32 & 93.55 & 79.63\\
+Actual / oracle & 21.50 & 40.69 & 21.86\\
+Total-utility certificate & 7.71 & 1.00 & 0.96\\
+Cutoff certificate & 12.68 & 0.93 & 0.84\\
+Half-yield power bound & --- & 2.40 & 2.94\\\bottomrule
+\end{tabular}
+\end{table}
+
+The oracle captures about half of total utility on weather and four fifths on PlanetSWE. The cutoff reduces the total unresolved weather width by 59.83\%. On the same sample as the total-utility audit, using the cutoff raises the weather certificate from 7.71\% to 9.32\%; sampling by widths at the cutoff raises it to 12.68\%. Actual weather yield also increases. The 4.96-point certificate improvement falls short of the predeclared 5-point criterion, and all three archives miss the 50\% certificate and 90\% retention gate. On shear and PlanetSWE, the cutoff removes less than 4\% of the width. Leave-one-out ranking on its own collects 26.16\%, 52.34\%, and 25.70\% of the oracle, compared with 15.91\%, 7.05\%, and 7.52\% for the old margin. The weather public-cap ranking obtains 26.27\%. In 384 retrospective purchase repeats on each fixed archive, the mean weather certificate and actual yield improve by 2.77 and 1.00 percentage points over the total-utility audit. Both mean certificate changes are below 0.01 percentage points in magnitude in the flow archives.
+
+Constructed after scoring, the shear witness raises 8 out of 2,878 eligible zero-gain windows, and the PlanetSWE witness raises 13 out of 3,011, each to 0.4. The oracle more than doubles in both. At $\alpha=1/60$, any adaptive audit with 128 reads can certify half of oracle utility on those original archives with probability at most 2.40\% and 2.94\%, respectively. This statement even grants the largest numerator any same-budget auditor could obtain on the original archive. These examples rule out high certification power from the observed inputs and per-window constraints alone. Their likelihood under the physical systems was not estimated.

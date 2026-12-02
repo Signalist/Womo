@@ -3,7 +3,7 @@ A weather station has archived three forecasts and six subsequent hours of obser
 
 The same purchase supplies a correction and evidence about missed errors. When errors are rare this creates a difficulty for an otherwise good ranking. Suppose every error lies in its recommended quarter, but at the very end of that quarter. Replacing a deterministic suffix with a small random sample can miss almost every error. Yet on a different archive a small sample can be enough, because the highest-ranked windows already account for most errors. We ask how much can be certified without assuming that either arrangement is typical.
 
-We give a procedure whose worst-case expected shortfall depends on the number of errors an oracle could correct, even when that number is small relative to the budget and unknown at purchase time. A matching bound applies to any adaptive auditor. A separate finite calculation helps interpret sparse measurements: after a fixed core produces 183 corrections, 316 additional reads with zero hits can certify 69.32\% of oracle yield in a shear-flow archive. Nine more zero-hit reads would suffice for 70\% with that core fixed. The exact calculation explains this small difference without relying on asymptotic constants.
+We give a procedure whose worst-case expected shortfall depends on the number of errors an oracle could correct, even when that number is small relative to the budget and unknown at purchase time. A matching bound applies to any adaptive auditor. A separate finite calculation helps interpret sparse measurements: after a fixed core produces 183 corrections, 316 additional reads with zero hits can certify 69.32\% of oracle yield in a shear-flow archive. Nine more zero-hit reads would suffice for 70\% with that core fixed. The exact calculation explains this small difference without relying on asymptotic constants. For weighted corrections, we also give a finite bound on the probability that any valid audit certifies a target fraction. On two flow archives, altering a small set of unseen gains makes a half-oracle certificate unattainable with useful probability at the tight budget.
 
 \section{What the audit promises}
 Fix an archive of $N$ windows and a purchase budget $B<N$. The experiments use $N=4B$. Visible data and issued forecasts determine a ranking. The first $B$ form the proposal $A$. A previously unread binary label $y_i$ reveals whether paying to complete window $i$ corrects its provisional forecast choice. All purchases have unit cost. With access to all labels an oracle could correct $D=\min(B,\sum_i y_i)$ errors. We consider $D>0$ and impose no independence on the archive labels.
@@ -72,6 +72,7 @@ We also prespecified an archive with all $d=\lfloor\sqrt B\rfloor$ errors in the
 
 
 \input{audit_weighted.tex}
+\input{audit_cutoff.tex}
 
 \input{audit_followthrough.tex}
 

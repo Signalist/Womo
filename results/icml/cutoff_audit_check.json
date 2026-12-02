@@ -1,0 +1,86 @@
+{
+  "exact_hypergeometric_checks": 196,
+  "domains": {
+    "weather": {
+      "verified_paid_windows_per_design": 292,
+      "half_oracle_any_policy": {
+        "certificate_target": 0.5,
+        "read_budget": 292,
+        "numerator_upper": 113.2961198994646,
+        "raised_utility": 0.8,
+        "candidate_windows": 321,
+        "changed_windows": 245,
+        "alternative_oracle": 226.7293787895931,
+        "miss_probability": 0.0,
+        "max_certification_probability": 1.0,
+        "min_reads_for_half_power_with_same_oracle_and_numerator_bound": 3
+      },
+      "half_oracle_common_core": {
+        "certificate_target": 0.5,
+        "read_budget": 73,
+        "numerator_upper": 61.26552421540636,
+        "raised_utility": 0.4,
+        "candidate_windows": 2070,
+        "changed_windows": 64,
+        "alternative_oracle": 122.56832124750309,
+        "miss_probability": 0.09689534413187322,
+        "max_certification_probability": 0.17200688862803945,
+        "min_reads_for_half_power_with_same_oracle_and_numerator_bound": 106
+      }
+    },
+    "shear_flow": {
+      "verified_paid_windows_per_design": 128,
+      "half_oracle_any_policy": {
+        "certificate_target": 0.5,
+        "read_budget": 128,
+        "numerator_upper": 2.925717589703891,
+        "raised_utility": 0.4,
+        "candidate_windows": 2878,
+        "changed_windows": 8,
+        "alternative_oracle": 6.089652039886298,
+        "miss_probability": 0.6946054998753701,
+        "max_certification_probability": 0.02399443521489118,
+        "min_reads_for_half_power_with_same_oracle_and_numerator_bound": 996
+      },
+      "half_oracle_common_core": {
+        "certificate_target": 0.5,
+        "read_budget": 32,
+        "numerator_upper": 2.269919668524609,
+        "raised_utility": 0.4,
+        "candidate_windows": 2814,
+        "changed_windows": 5,
+        "alternative_oracle": 4.903438602016799,
+        "miss_probability": 0.9443813274144429,
+        "max_certification_probability": 0.01764823825169987,
+        "min_reads_for_half_power_with_same_oracle_and_numerator_bound": 1388
+      }
+    },
+    "planetswe": {
+      "verified_paid_windows_per_design": 128,
+      "half_oracle_any_policy": {
+        "certificate_target": 0.5,
+        "read_budget": 128,
+        "numerator_upper": 4.929840267354668,
+        "raised_utility": 0.4,
+        "candidate_windows": 3011,
+        "changed_windows": 13,
+        "alternative_oracle": 9.93473126365696,
+        "miss_probability": 0.5678578242066786,
+        "max_certification_probability": 0.029350069605804427,
+        "min_reads_for_half_power_with_same_oracle_and_numerator_bound": 692
+      },
+      "half_oracle_common_core": {
+        "certificate_target": 0.5,
+        "read_budget": 32,
+        "numerator_upper": 3.0927088946768073,
+        "raised_utility": 0.2,
+        "candidate_windows": 5196,
+        "changed_windows": 7,
+        "alternative_oracle": 6.228129406860126,
+        "miss_probability": 0.9576542767816886,
+        "max_certification_probability": 0.017403636229430305,
+        "min_reads_for_half_power_with_same_oracle_and_numerator_bound": 1999
+      }
+    }
+  }
+}

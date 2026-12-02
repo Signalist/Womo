@@ -117,3 +117,8 @@ Barnes、Cameron、Howard 研究给定均值与秩限制的最小 Frobenius 失�
 有限总体的超几何上界和最大值的交并检验已有先例。论文将完全相同的一批读数同时用于纠错和认证实际纠错数，并比较为这项证明牺牲了多少实测收益。保证的分母是预先定义的最佳整组。[超几何反演](https://doi.org/10.1080/01621459.2014.966191) · [交并检验](https://www.public.asu.edu/~rlberge1/papers/statsci96.pdf)
 
 筛查文献已用超几何抽样核实漏检量；当全部阳性数小于购买预算时，本文逐窗收益率就是召回率。本文进一步给出必须保留已提议集合收益时、对允许自适应购买的算法仍紧的最坏比，以及对照最多替换 d 次时的已实现收益曲线。[既有筛查方法](https://doi.org/10.1186/s13643-020-01521-4) · [预测辅助算法](https://papers.nips.cc/paper_files/paper/2018/hash/73a427badebe0e32caa2e1fc7530b7f3-Abstract.html)
+
+
+## 紧预算下的加权纠错认证
+
+预期短缺已有按阈值最小化的精确形式。金融风险限制审计利用加权抽样和侧信息估计有限总体总量。本文利用阈值把对同预算最优收益无影响的未读窗口移出抽样范围，并将逐窗锐界与任何自适应审计都面临的有限样本辨别障碍相连。两个模拟档案上的成功概率上界取决于可见信息下的允许补全。 [阈值形式](https://sites.math.washington.edu/~rtr/papers/rtr179-CVaR1.pdf) · [金融审计](https://proceedings.mlr.press/v216/shekhar23a.html) · [本稿](paper/icml2027/audit_cutoff.tex)

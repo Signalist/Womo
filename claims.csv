@@ -268,3 +268,6 @@ U-Net错位测试沿固定预测对的逐窗凸混合事后最多改进1.12%,VER
 连续加权的有限总体证书及未知严重度规模下的最优速率,DERIVED,7fdaeb9,severity-audit,results/icml/severity_audit_check.json,paper/icml2027/audit_severity_proofs.tex
 加权证书与原推荐收益保留同时达到冻结门槛,FAILED,a808fba,severity-audit-confirm,results/icml/severity_confirmation.json,paper/icml2027/audit_weighted.tex
 预测分歧上限抽查通过三个档案的加权门槛,FAILED,configs/icml/envelope_audit.md,envelope-audit,results/icml/envelope_audit.json,paper/icml2027/audit_weighted.tex
+小预算天气与PlanetSWE最优加权收益严格少于总收益,VERIFIED,configs/icml/cutoff_audit.md,cutoff-audit,results/icml/cutoff_audit.json,paper/icml2027/audit_cutoff.tex
+单阈值加权认证通过预设购买和收益门槛,FAILED,configs/icml/cutoff_audit.md,cutoff-audit,results/icml/cutoff_audit.json,paper/icml2027/audit_cutoff.tex
+两份留出流场任意有效128窗审计认证半数同预算最优收益的概率低于3%,VERIFIED,src/cutoff_audit_check.py,indistinguishable-completions,results/icml/cutoff_audit_check.json,paper/icml2027/audit_cutoff.tex

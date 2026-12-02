@@ -943,5 +943,16 @@
     "new_velocity_bytes": 50331648,
     "calibration_round_reused": true,
     "finite_compositions_checked": 660
+  },
+  "cutoff_audit": {
+    "gpu_hours": 0,
+    "new_training_runs": 0,
+    "candidate_station_files": 129,
+    "eligible_stations": 32,
+    "weather_file_bytes": 25683106,
+    "velocity_blocks": 8,
+    "velocity_bytes": 25165824,
+    "local_cpu_only": true,
+    "calibration_archives_reused": true
   }
 }

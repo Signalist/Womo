@@ -78,3 +78,8 @@ The severity scales use the earlier 2022 inputs. No Torch is required.
 Run bash configs/icml/channel_analysis.sh envelope-audit for the forecast-
 disagreement bound and locked capped-MAE audit. This reuses the earlier 2022
 archives to obtain the scale. The output includes all three held-out ledgers.
+
+Run bash configs/icml/channel_analysis.sh cutoff-audit to reconstruct the
+smaller-budget archive, single-cutoff confidence endpoint and diagnostic
+bound on any valid audit's certification power. The checker recomputes paid
+receipts and indistinguishable archive constructions from the saved ledgers.
