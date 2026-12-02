@@ -1176,6 +1176,38 @@ The two states have positive conductances throughout the nonempty interval
 \]
 Indeed, at its upper edge the smallest branch share still exceeds the positive-conductance floor. The six-per-ring construction has window error at most $5\varepsilon$ and distinguishes all promised inputs throughout this interval. Consequently any fixed installation correct throughout the pressure promise must cover both rings with window sensors at each noise level in this interval. If $1\le k_1,k_2$ and $k_1+k_2\le12$, the noiseless lower bound alone requires at least $96-2(k_1+k_2)\ge72$ branch reads. Zero noise is an admissible realization. Six window reads per ring and 72 branch reads attain this bound for all admissible errors. The robust fixed-layout minimum is therefore exactly 72 throughout the interval, compared with 71 in the noiseless problem. At $\varepsilon=1/6400$, the two peak shares are $65/256$ and $1673/6400$. Independent fixed-head and fixed-flow assemblies give normalized peak pressures 1.108269 and 1.111966. If the decoder uses measured regional totals, each reconstructed sum contains its regional total with coefficient zero or one. At this operating point an additional absolute error strictly below $1/19200$ in each total still preserves the balanced-layout guarantee, since $5/6400+1/19200=1/1200$. These fractions concern adversarially bounded errors in the constructed hydraulic network.
 
+\subsection{Matching an inlet meter to the affected ports}\label{app:saigup-ports}
+We use four disjoint horizontal strips of one public SAIGUP realization \citep{saigup}, with 21, 30, 34 and 37 inlet connections. Within layer 10 (zero-based) the strips begin at rows 0, 30, 60 and 90 and span 16 rows. The single-phase network keeps active through-connected cells, positive same-layer vertical face overlap, directional permeability, net-to-gross and directional multipliers. Sealed lateral boundaries and equipotential inlet and outlet headers replace production wells. The terminal connections have resistance $r$, the median internal face resistance. Cross-layer fault contacts lie outside the slice model.
+
+At unit total flow, let $q_i$ be the nominal inlet flows. Double the resistance on the set $T$ of affected inlet connections. For $E=\sum_{i\in T}q_i^2$, the nominal fixed-head and fixed-flow trials bound the new pressure by
+\[
+ P_0/(1-rE/(2P_0))\ \le\ P_T\ \le\ P_0+rE.
+\]
+The nominal head field corresponds to unit total flow. Halving the affected conductances removes $rE/2$ from the old head's energy. The old flux remains feasible in the second trial and adds $rE$ to dissipation. If a meter measures the two affected ports together and bounds their sum by $[L,U]$, nonnegativity gives $L^2/2\le E\le U^2$. If just one port is affected, that port can carry zero under the same two-port sum and the conservation-only decoder cannot infer a positive lower flow from that meter alone.
+
+Four dispersed meters cover consecutive pairs starting at $\lfloor jm/4\rfloor$ for $j=0,1,2,3$, where $m$ counts inlet connections. Four concentrated pairs cover the first eight ports. The four direct meters observe the first member of each dispersed pair, and the eight direct meters observe both members. The primary cap is $P_0+|T|r/m^2$ and the error half-width is $1/6400$ of total flow. The primary replay centers each report on its exact value. Each decision concerns a specified blockage. After the single-port prediction failed, we froze the two-port follow-up on all consecutive pairs. Both pressure assemblies agree on all 240 changed pressures. Each uncertain case receives an exact fallback.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Meter layout & One port & Two ports \\
+\midrule
+Four concentrated pairs & 2 & 4 \\
+Four dispersed pairs & 0 & 5 \\
+Four direct ports & 9 & 0 \\
+Eight direct ports & 19 & 10 \\
+Full operator, low-rank update & 122 & 118 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Entries count correct pre-fallback decisions out of 122 and 118. For one-port blockages the dispersed layout resolved zero in each strip. For two-port blockages the same layout resolved 2, 1, 0 and 2, comprising two passes and three rejections. All five occurred among the 16 pairs with a matching meter. Omitting the sum constraint for $E$ removed all five early decisions. In a post-hoc check we minimized and maximized $q_i^2+q_j^2$ over the entire flow simplex consistent with each layout's reports. Projecting onto two ports yields a rectangle clipped by lower and upper bounds on their total. On a fixed-total line the minimum is nearest to equal sharing and the maximum is at an endpoint. Using these sharp energy ranges left every meter decision unchanged at cap multipliers $1/4,1,4$. The eight-port comparison charges both components of a synthesized sum. The archive provides simulated geology and supplies no group-flow meters or measured acquisition prices.
+
+For the primary two-port cap, the counts also determine a price boundary. Charge each nominal meter once per strip and a common cost $F$ for each fallback. Write $c_g$ and $c_s$ for one group and one individual report. Omitting costs common to all three interfaces, zero reads, four dispersed pairs and eight individual meters respectively cost $118F$, $16c_g+113F$ and $32c_s+108F$. The grouped layout strictly improves on both alternatives exactly when
+\[
+ c_g<5F/16\quad\text{and}\quad c_g<2c_s-5F/16 .
+\]
+At $c_g=c_s$ its cost is the arithmetic mean of the alternatives for every $F$. This boundary uses the observed counts and uniform costs with reuse across all ports of a strip. Physical meter prices and location-dependent fallback times can change the comparison.
+
 \subsection{Grouped reads in heterogeneous Darcy flow.}\label{app:spe10-groups}
 We use a held-out $32\times16$ native-cell window from each of the 85 SPE10 permeability layers \citep{spe10}. Splitting each native cell in two along the horizontal direction with 20 ft spacing gives the existing square-cell fixture. The two test strips have zero-based starts $(y,x)=(158,22)$ and $(188,40)$ and are disjoint from the older SPE10 windows. The first uses four previously fixed pressure caps. The second uses three caps frozen at the first strip's 25th, 50th and 75th percentiles of worst pressure. Both retain every layer. The fixed-head and fixed-flow assemblies independently verify the nominal state and every blocked pressure. The permeability layers describe a single geological model.
 

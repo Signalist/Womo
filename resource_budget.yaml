@@ -454,3 +454,10 @@ strength_verify_holdout:
   verification: fixed-flow and fixed-head direct assemblies for each footprint, plus sparse audit on six layers per strip
   stopping: wrong pressure verdict, dual assembly disagreement, or CPU ceiling
   gpu: 0
+
+saigup_inlet_layout:
+  resource: single CPU process, single BLAS thread, no GPU
+  frozen_limits: 180 CPU seconds for initial single-port run, 180 CPU seconds for the combined follow-up comparison
+  geometry: four disjoint same-layer strips of one checksum-pinned SAIGUP archive
+  stop: retain geometry gate failures and stop interpreting results on a wrong certified decision
+  records: equilibrium/reuse/saigup-inlet-timing.csv and equilibrium/reuse/saigup-pair-timing.csv
