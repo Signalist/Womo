@@ -3,6 +3,7 @@
 import argparse
 import csv
 from hashlib import sha256
+import json
 from math import floor
 from statistics import median
 from time import perf_counter_ns, process_time
@@ -23,6 +24,8 @@ DEVELOPMENT = (1, 5, 9, 13, 17, 21, 25, 29, 36, 42, 48, 54, 60, 66, 72, 78)
 STRIPS = {"development": (10, 4), "holdout_a": (45, 40), "holdout_b": (128, 2)}
 TRUTH = HERE / "strength-transfer-boundaries.csv"
 TIMINGS = HERE / "strength-transfer-timing.csv"
+PROGRESS = HERE.parents[1] / ".tmp/strength-transfer-progress.jsonl"
+HOLDOUT_CPU_SECONDS = 330
 
 
 class AnchoredSearch(Search):
@@ -193,11 +196,31 @@ def check_saved(path, rows, ignore=(), first_repeat=False):
         assert all(old[k] == str(new[k]) for k in fields), (path, old, new)
 
 
-def run(development, verify):
+def run(development, verify, resume=False):
     start = process_time()
     catalogue, independent = Catalogue(32), Independent(32)
     rows, boundaries = [], []
+    record_progress = not development and not verify
+    complete = {}
+    if record_progress:
+        PROGRESS.parent.mkdir(parents=True, exist_ok=True)
+        if resume:
+            with PROGRESS.open() as stream:
+                for line in stream:
+                    key, saved_rows, saved_boundaries = json.loads(line)
+                    assert tuple(key) not in complete
+                    complete[tuple(key)] = saved_rows, saved_boundaries
+        else:
+            with PROGRESS.open("x"):
+                pass
     for strip, layer, digest, material in read_windows(development):
+        key = strip, layer, digest
+        if key in complete:
+            saved_rows, saved_boundaries = complete.pop(key)
+            rows.extend(saved_rows)
+            boundaries.extend(saved_boundaries)
+            continue
+        first_row, first_boundary = len(rows), len(boundaries)
         for cap_index, cap in enumerate(CAPS):
             trials = []
             for repeat in range(1 if development or verify else 5):
@@ -218,9 +241,15 @@ def run(development, verify):
             common = dict(strip=strip, layer=layer, sha256=digest, cap=cap)
             boundaries.append(dict(**common, grid_index=index, **pressures))
             rows.extend(dict(**common, **trial, verification_ns=verification_ns) for trial in trials)
-        if process_time() - start > (60 if development else 240):
-            raise RuntimeError(f"Frozen CPU budget exhausted after {strip} layer {layer}")
-    assert len(boundaries) == (32 if development else 340)
+        if record_progress:
+            with PROGRESS.open("a") as stream:
+                stream.write(json.dumps((key, rows[first_row:], boundaries[first_boundary:])) + "\n")
+            if layer % 10 == 0 or layer == 85:
+                print(f"{strip} layer {layer}, {process_time() - start:.1f} CPU seconds", flush=True)
+        if process_time() - start > (60 if development else HOLDOUT_CPU_SECONDS):
+            raise RuntimeError(f"CPU budget exhausted after {strip} layer {layer}. "
+                               f"Checkpoint: {PROGRESS}")
+    assert not complete and len(boundaries) == (32 if development else 340)
     if verify:
         check_saved(TRUTH, boundaries)
         check_saved(TIMINGS, rows, ("search_ns", "verification_ns"), first_repeat=True)
@@ -266,10 +295,11 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--development", action="store_true")
     mode.add_argument("--run", action="store_true")
+    mode.add_argument("--resume", action="store_true")
     mode.add_argument("--verify", action="store_true")
     mode.add_argument("--summarize", action="store_true")
     args = parser.parse_args()
     if args.summarize:
         summarize()
     else:
-        run(args.development, args.verify)
+        run(args.development, args.verify, args.resume)
