@@ -1,0 +1,22 @@
+{
+  "dataset_url": "https://archive.ics.uci.edu/static/public/507/wisdm+smartphone+and+smartwatch+activity+and+biometrics+dataset.zip",
+  "first_participant": 1600,
+  "last_participant": 1650,
+  "split_seed": 991738,
+  "training_people": 12,
+  "calibration_people": 9,
+  "window_frames": 24,
+  "prefix_frames": 18,
+  "maximum_gap_ns": 250000000,
+  "acceleration_divisor": 9.81,
+  "histories": [4, 18],
+  "ridge": 0.001,
+  "covariance_diagonal_fraction": 0.01,
+  "alpha": 0.1,
+  "bootstrap_repetitions": 50000,
+  "bootstrap_seed": 19723,
+  "minimum_test_people": 20,
+  "minimum_fleet_saving": 0.15,
+  "minimum_saving_over_band": 0.02,
+  "minimum_mse_saving_over_fixed": 0.05
+}
