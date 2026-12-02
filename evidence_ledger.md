@@ -4,6 +4,8 @@
 
 **REPRODUCED · 冻结空间留出的设计加速边界。** 340 件设计在五种搜索和两套独立压力装配下返回相同强度。单位置导数反解计入独立复核后比名义矩二分慢约 0.422%，预设的 20% 加速在该两条 SPE10 空间带的层块区间外。首轮 CPU 上限用尽后登记原样重跑并保留运行入口。[协议](equilibrium/reuse/strength-transfer-protocol.md) · [独立边界](equilibrium/reuse/strength-transfer-boundaries.csv) · [计时](equilibrium/reuse/strength-transfer-timing.csv)
 
+**REPRODUCED · 开发集上的独立名义场验收。** 在同一条开发带逐项确认 32 个通过档和 32 个拒绝档。通过档的精算从直接全量真值的 1,056 次降到 43 次，交换位置试探没有进一步降低次数。正式留出的验收成本及最强提前停止对照仍为 NOT_RUN。[复算](equilibrium/reuse/strength_verify_pilot.py)
+
 **REPORTED · 固定设定流量管路的两位置实测压降。** Yang 等在相同 2.7 US gal/min 设定值下报告三个内径在位置 15 和 50 英寸的压降。学位论文另有 2,600 Pa 空管基线，同源重复数据按包络处理。逐次流量和采集费用没有纳入发布表。[实验表 4](https://doi.org/10.1016/j.petrol.2019.106421) · [空管来源](https://commons.und.edu/theses/2439/)
 
 **REPRODUCED · 跨位置压降证书的归档回放。** 核对六个区间相容性条件和 192 条逐项记录。按三个内径留出，100 Pa 灵敏度下的空管基线比例消除 42.730 kPa 的明确加性误判区间总长，同时把未决区间从 15.060 kPa 增至 57.520 kPa。汇总由同一装置的配对复用组成。[报告及逐项输出](equilibrium/reuse/REPORT.md#固定设定流量水管的跨位置压力验收)

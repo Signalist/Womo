@@ -440,3 +440,8 @@ nominal_local_reads:
   purpose: exact coordinate-query lower bound on the existing transverse 96-branch pressure fixture
   budget: 30 serial CPU seconds, 2256 rational witnesses, 12 additional dual-assembly profiles
   gpu: 0
+
+strength_verify_pilot:
+  scope: independent nominal-field verification on the 32 development cases and their rejected next strengths
+  budget: 60 serial CPU seconds, development strip only
+  gpu: 0
