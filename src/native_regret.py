@@ -126,7 +126,7 @@ def calibration_scores(confidence, regret, budget):
                 exact_winner=float(record_scores(confidence[:, :-1], regret[:, :-1] > ERR_TOL).max()))
 
 
-def stop(confidence, regret, cutoff):
+def stop(confidence, cutoff):
     eligible = confidence > cutoff
     eligible[:, -1] = True
     return eligible.argmax(axis=1)
@@ -134,7 +134,7 @@ def stop(confidence, regret, cutoff):
 
 def replay(confidence, regret, baseline, budget, cuts):
     zero, full = np.zeros(len(regret), dtype=int), np.full(len(regret), regret.shape[1] - 1)
-    stops = {name: stop(confidence, regret, cuts[name]) for name in ("exact", "separable", "exact_winner")}
+    stops = {name: stop(confidence, cuts[name]) for name in ("exact", "separable", "exact_winner")}
     stops.update(fixed_count=np.minimum(full, cuts["fixed_count"]).astype(int), full=full, no_read=zero)
     assert (stops["exact"] <= stops["separable"]).all()
     out = {}

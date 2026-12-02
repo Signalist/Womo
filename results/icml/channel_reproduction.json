@@ -1038,5 +1038,23 @@
     "page_count": 67,
     "main_body_ends_on_page": 6,
     "text_members_inspected_for_workspace_identifiers": 526
+  },
+  "native_regret_release": {
+    "archive_sha256": "5dc57bc377663ccecd99cc40d4ec5cb2af1e30e8a4951e7ac517c97529f3f525",
+    "release_members": 549,
+    "checksums_before_and_after_raw_replay": 548,
+    "publisher_paal_sha256": {
+      "data.zip": "8d7eb8c0993ba91e4be9183d48f6b830e5312158986c0741c9a83d90d521856d",
+      "users.csv": "62e22f0376f2363a14bce60b060f8e81802da7bdd2c664adfeee5af05f61f18c"
+    },
+    "rebuilt_outputs_sha256": {
+      "native_regret.json": "878e4a4d335b264b191a4a169e303230b48ef77332765e136dfabb74a0d823cf"
+    },
+    "paper_sha256": "868c1d7866e78cdbb7350228cbc2c091f96eaeb4f5664c59c0e8380f0bd98bb6",
+    "clean_paper_sha256": "17728d779bcd3ef5d0b51aa48d0128218ac9e8d91b7c27989d9a692572a20ff3",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 69,
+    "main_body_ends_on_page": 7,
+    "text_members_inspected_for_workspace_identifiers": 530
   }
 }

@@ -222,3 +222,5 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 正确的半量十九单位比全量九单位降低两个档案的校准读数,FAILED,configs/icml/native_sparsecal.json,native-sparsecal-half,results/icml/native_sparsecal_weather.json,results/icml/native_sparsecal_physical.json
 独立 WISDM 整帧缓冲核验达到预定全流程与匹配带读数门槛,FAILED,bd96f7f,native-wisdm,results/icml/native_wisdm.json,paper/icml2027/joint_decode_appendix.tex
 独立 WISDM 整帧缓冲选模相对训练固定预测达到预定 MSE 降幅,VERIFIED,bd96f7f,native-wisdm,results/icml/native_wisdm.json,paper/icml2027/joint_decode_appendix.tex
+共同阈值多窗口后悔的精确安全上尾阈值不高于分窗口上界,VERIFIED,d5964bf,native-regret,results/icml/native_regret.json,paper/icml2027/joint_decode_appendix.tex
+独立 PAAL 达到逐时整单位平均损失预算的全流程和匹配基线读数门槛,FAILED,16bc358,native-regret,results/icml/native_regret.json,paper/icml2027/joint_decode_appendix.tex

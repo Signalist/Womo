@@ -630,6 +630,40 @@ Full verification & 6.000 & 0/30 & 0.00\% \\
 \end{center}
 Frames are means of participant-level test averages. Fleet savings weight all requests equally and charge full verification for the nine calibration clients. The buffered decision saves 1.74\% [1.46, 2.04] of test reads in the participant mean. Its read savings versus the buffered band are 0.41\% [0.36, 0.47]. It fails the 15\% fleet and 2\% matched-band effect-size gates despite positive intervals. As a separate pilot, the calibration requests increase total cost by 27.95\% on this split. The measured rate would require about 2.02 million test windows to recover those requests. The buffered methods attain the same complete-target squared error as full verification on this cohort. Against the fixed no-read forecast, the buffered rule reduces subject-balanced MSE by 14.15\% [11.42, 16.73]. The chronological direct rule's 14 wrong windows cause only $7.41\times10^{-6}$ mean regret (acceleration squared after dividing each axis by 9.81), though eight participants are affected. Intervals are paired percentile intervals from 50,000 participant resamples, conditional on the realized training and calibration split. The archive does not measure physical sampling or communications cost.
 
+
+\subsection{Exact split calibration for a unit regret budget}\label{app:native-regret}
+Fix each window's readout path as a function of readings available at each step. Fix a confidence $c_{jk}\ge0$ and choice at each proper step $k$ in window $j$. The next unread value, and thus every no-stop trajectory, is the same for all thresholds. If there are $m$ windows, let $g_{jk}$ be the complete-data MSE excess of the step's choice over that window's full-read oracle, divided by $m$. For threshold $t\ge0$ the rule stops at the first $c_{jk}>t$. It otherwise reads every value and incurs zero excess. Write $a_{jk}=\max(0,\max_{i<k}c_{ji})$ with empty maximum clipped to zero. Thus the mean excess is
+\[
+R(t)=\sum_{j,k:a_{jk}<c_{jk}}
+       g_{jk}\,\mathbf{1}\{a_{jk}\le t<c_{jk}\}.
+\]
+The pairs are exactly the strict records above zero. Store the signed endpoints $(a_{jk},+g_{jk})$ and $(c_{jk},-g_{jk})$. Sort endpoints, combine ties and scan their prefix sum. The value after updating an endpoint is the regret at that endpoint. If $R$ exceeds a prescribed budget on any cell, the right edge of the last such cell is $S$. Set $S=0$ if there is no such cell. The work is $O(J\log J)$ for $J$ nonzero record intervals. Every $t\ge S$ is safe, and for every $t<S$ some $u\ge t$ is unsafe. Hence $S$ is the exact minimal cutoff for the upper tail of the threshold family.
+
+With an exchangeable new unit and $n$ fully scored calibration units, set $t$ to the $\lceil(n+1)(1-\alpha)\rceil$-th smallest $S$, or infinity if the rank exceeds $n$. A budget violation at $t$ implies $S_{\rm new}>t$. Exchangeability bounds that event by $\alpha$, averaging over calibration and the new unit. The proof allows per-unit budgets computed from full data by the same rule, including differences between a frozen reference and oracle. It does not require monotone realized regret. General nonmonotone expected-loss calibration also uses stability or uniform control \citep{angelopoulos2026nonmonotone,jazbec2024fast}. Here the ordered first exits give the exact upper-tail score for a whole-unit exceedance event.
+
+For the separable upper envelope, replace each window's attained regret at $t$ by the maximum of its regrets at thresholds $u\ge t$, then sum. This can be computed by replacing record weights with the reverse cumulative maximum along records and retaining the same intervals. The supremum of the sum is no greater than the sum of suprema. The corresponding $S$ and its split cutoff are thus at least as large, and the exact rule stops no later on the same path. For example, let two windows have weight $1/2$ over disjoint intervals $[0,2)$ and $[2,5)$, with zero regret elsewhere. The first can have confidence 2 at its first step and zero regret thereafter. The second can have confidence 2 at its first step with zero regret, followed by confidence 5 and positive regret. With budget $0.51$, the exact score is zero and the separable score is 2. For the fixed count comparison, the calibration score is one past the largest unsafe count, or zero if all counts are safe. The same rank applies.
+
+\paragraph{Locked experiment.}
+PAAL v2.0 contains 32 Hz recordings from a wrist accelerometer, in separate task recordings \citep{paaldata}. We convert native counts to units of $g$ by dividing by 64. Each complete, nonoverlapping block of 24 frames supplies 18 past and six target frames. We split 52 participants into 12 training, nine calibration and 31 test participants before reading any signals. Each request obtains all three axes at its target frame. The menu, ridge fit and covariance follow the WISDM protocol. A training-only comparison of the fixed and prefix-selected no-read choices ties on mean MSE, and the fixed choice is used. The unit budget is 10\% of the difference between its no-read reference MSE and the oracle MSE, plus $10^{-12}$ for numerical ties. Training, calibration and testing supply 12 independent people, nine independent people with 9,353 eligible windows and 31 held-out people with 33,406 eligible windows, respectively. Thresholds and readout decisions use no activity labels. The two cutoffs for chronological confidence are 1.951 and 2.094. Both buffered confidence cutoffs are 4.006.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+Rule & Frames & Over budget & Fleet saved \\
+\midrule
+Chronological exact & 5.112 & 0/31 & 11.66\% \\
+Chronological separable & 5.168 & 0/31 & 10.91\% \\
+Chronological fixed & 5.000 & 0/31 & 13.02\% \\
+Buffered exact & 4.627 & 1/31 & 17.99\% \\
+Buffered separable & 4.627 & 1/31 & 17.99\% \\
+Buffered fixed & 3.000 & 0/31 & 39.06\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Frames average participants equally. Fleet savings count all requests for test participants and calibration clients. Test-only savings of chronological exact are 14.81\% [13.62, 15.95]. If calibration is additional pilot work, chronological exact spends 13.08\% more than full test-only reads. Chronological direct calibration for exact winner agreement saves 1.27\% including calibration clients. Both regret-based rules use fewer reads than this stricter exact-winner rule. The fixed count retains 98.21\% of oracle improvement and the exact rule uses 2.23\% [0.86, 3.65] more reads than this fixed count. The primary exact rule misses both the 15\% paid savings gate and the 5\% gain over both matched baselines. With the same assessment, fixed buffered retains 98.04\%, and buffered exact retains 97.23\%. The buffered result is secondary. These comparisons replay recorded accelerations and do not measure device costs.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.
