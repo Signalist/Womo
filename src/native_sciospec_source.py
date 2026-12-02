@@ -13,6 +13,7 @@ from zipfile import ZipFile
 from zlib import crc32, decompress
 
 LOCK = Path("configs/icml/native_sciospec.json")
+STEADY_LOCK = Path("configs/icml/native_sciospec_steady.json")
 ROOT = Path("data/native_sciospec")
 LOCAL_HEADER = Struct("<4s5H3I2H")
 
@@ -105,7 +106,11 @@ def main():
     args = parser.parse_args()
     lock = json.loads(LOCK.read_text())
     ROOT.mkdir(parents=True, exist_ok=True)
-    archive, members = lock["archive"], lock["members"]
+    archive = lock["archive"]
+    steady = json.loads(STEADY_LOCK.read_text())
+    if archive != steady["archive"]:
+        raise ValueError("The two source locks identify different archives.")
+    members = lock["members"] + steady["members"]
     if args.full_archive:
         fetch_full(archive, members)
     else:

@@ -12,7 +12,7 @@ from joint_decode import MASKS
 from native_exchange import optimize
 from native_product import energies, mean_geometry, product
 from native_menu import error_matrix
-from native_sciospec_source import LOCK, csv_path, validate
+from native_sciospec_source import LOCK, STEADY_LOCK, csv_path, validate
 
 OUT = Path("results/icml")
 BASIS = helmert(3).T
@@ -57,29 +57,31 @@ def read_member(member):
     }
 
 
-def forecast(data, scale):
-    prefix = data[:, :4] / scale
-    anchor = np.repeat(prefix.mean(axis=1, keepdims=True), 6, axis=1)
-    persistence = np.repeat(prefix[:, 3:4], 6, axis=1)
-    slope = np.einsum("h,nhe->ne", [-.3, -.1, .1, .3], prefix)
+def forecast(data, scale, mode):
+    steady = mode == "steady"
+    prefix = data[:, int(steady):4] / scale
+    mean = np.repeat(prefix.mean(axis=1, keepdims=True), 6, axis=1)
+    persistence = np.repeat(prefix[:, -1:], 6, axis=1)
+    slope_weights = [-.5, 0, .5] if steady else [-.3, -.1, .1, .3]
+    slope = np.einsum("h,nhe->ne", slope_weights, prefix)
     tail = 1 - 2.**-np.arange(1, 7)
-    trend = anchor + (1.5 + tail[None, :, None]) * slope[:, None, :]
-    scores = np.stack([anchor, persistence, trend], axis=-1).reshape(-1, 18, 3)
+    trend = mean + ((1 if steady else 1.5) + tail[None, :, None]) * slope[:, None, :]
+    scores = np.stack([mean, persistence, trend], axis=-1).reshape(-1, 18, 3)
+    anchor = persistence if mode == "latest" else mean
     return scores, anchor.reshape(-1, 18)
 
 
-def residual_moment(data):
-    first = data[:, :4].mean(axis=1, keepdims=True)
+def residual_moment(data, mode):
+    first = data[:, 3:4] if mode == "latest" else data[:, int(mode == "steady"):4].mean(axis=1, keepdims=True)
     residual = (data[:, 4:] - first).reshape(-1, 18)
     return residual.T @ residual / len(residual)
-
 
 def expected(array, laws):
     return np.mean(np.sum(array[:, None, :] * laws, axis=2), axis=0)
 
 
-def score_member(data, scale, moment):
-    forecasts, anchor = forecast(data, scale)
+def score_member(data, scale, moment, mode):
+    forecasts, anchor = forecast(data, scale, mode)
     contrast = -2 * (forecasts @ BASIS) / 18
     independent, _ = product(energies(contrast, moment))
     weights, reference, cross, cap, noise, pilot = mean_geometry(contrast, moment, independent)
@@ -135,14 +137,16 @@ def score_member(data, scale, moment):
                 persistence_loss=float(full_scores[:, 1].mean()), trend_loss=float(full_scores[:, 2].mean()))
 
 
-def paired_summary(pilot, heldout):
+def paired_summary(pilot, heldout, mode):
     rng = np.random.default_rng(885137)
     fields = ("product_mse", "coupled_mse")
     strata = np.array([[[row[field] for field in fields] for row in heldout if row["diameter_mm"] == diameter]
                        for diameter in (30, 40)])
-    if strata.shape != (2, 6, 2):
+    radii = 3 if mode == "steady" else 6
+    if strata.shape != (2, radii, 2):
         raise ValueError("Held-out paired cluster cells differ from the lock.")
-    samples = np.stack([cluster[rng.integers(0, 6, (50000, 6))].mean(axis=1) for cluster in strata]).mean(axis=0)
+    samples = np.stack([cluster[rng.integers(0, radii, (50000, radii))].mean(axis=1)
+                        for cluster in strata]).mean(axis=0)
     interval = np.quantile(samples[:, 1]/samples[:, 0], [.025, .975])
     mean = strata.mean(axis=(0, 1))
     ratio = mean[1] / mean[0]
@@ -167,7 +171,8 @@ def paired_summary(pilot, heldout):
         "max_residual_cap_ratio": max(row["max_residual_cap_ratio"] for row in heldout),
         "max_relative_pilot_gap": max(row["max_relative_pilot_gap"] for row in heldout),
     }
-    for label, amount, extra in (("scalars", 6, 12), ("bytes", 52, 96), ("bytes_with_context", 148, 96)):
+    for label, amount, extra in (("scalars", 6, 12), ("bytes", 52, 96),
+                                 ("bytes_with_context", 52+24*(3 if mode == "steady" else 4), 96)):
         cost = amount + extra*np.maximum(0, np.r_[alpha, alpha_interval])
         result[f"coupled_{label}"] = amount
         result[f"interpolated_independent_{label}"] = float(cost[0])
@@ -178,27 +183,45 @@ def paired_summary(pilot, heldout):
     return result
 
 
-def main():
-    members = json.loads(LOCK.read_text())["members"]
-    pilot_inputs = [read_member(member) for member in members if member["role"] == "pilot"]
-    moment = np.mean([residual_moment(data) for data, _ in pilot_inputs], axis=0)
-    scale = np.sqrt(moment.trace()/len(moment))
+def evaluate(pilot_inputs, test_inputs, mode, common_scale=None):
+    moment = np.mean([residual_moment(data, mode) for data, _ in pilot_inputs], axis=0)
+    scale = np.sqrt(moment.trace()/len(moment)) if common_scale is None else common_scale
     moment /= scale**2
-    pilot = [dict(**metadata, **score_member(data, scale, moment)) for data, metadata in pilot_inputs]
-    heldout = []
-    for member in members:
-        if member["role"] == "test":
-            data, metadata = read_member(member)
-            heldout.append(dict(**metadata, **score_member(data, scale, moment)))
-    summary = paired_summary(pilot, heldout)
+    pilot = [dict(**metadata, **score_member(data, scale, moment, mode)) for data, metadata in pilot_inputs]
+    heldout = [dict(**metadata, **score_member(data, scale, moment, mode)) for data, metadata in test_inputs]
+    summary = paired_summary(pilot, heldout, mode)
     summary["normalization_scale_in_raw_units"] = float(scale)
-    rows = pilot + heldout
-    with (OUT / "native_sciospec_files.csv").open("w", newline="") as stream:
+    return pilot + heldout, summary
+
+
+def write_rows(path, rows):
+    with path.open("w", newline="") as stream:
         writer = csv.DictWriter(stream, rows[0].keys(), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
-    (OUT / "native_sciospec.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")
-    print(json.dumps(summary, indent=2, allow_nan=False))
+
+
+def write_summary(path, summary):
+    payload = json.dumps(summary, indent=2, allow_nan=False)
+    path.write_text(payload + "\n")
+    print(payload, flush=True)
+
+
+def main():
+    members = json.loads(LOCK.read_text())["members"]
+    pilot_inputs = [read_member(member) for member in members if member["role"] == "pilot"]
+    initial_inputs = [read_member(member) for member in members if member["role"] == "test"]
+    rows, initial = evaluate(pilot_inputs, initial_inputs, "initial")
+    write_rows(OUT / "native_sciospec_files.csv", rows)
+    write_summary(OUT / "native_sciospec.json", initial)
+
+    steady_members = json.loads(STEADY_LOCK.read_text())["members"]
+    steady_rows, steady = evaluate(pilot_inputs, [read_member(member) for member in steady_members], "steady")
+    anchor_rows, latest = evaluate(pilot_inputs, initial_inputs, "latest", initial["normalization_scale_in_raw_units"])
+    write_rows(OUT / "native_sciospec_controls.csv",
+               [dict(variant="steady", **row) for row in steady_rows] +
+               [dict(variant="latest", **row) for row in anchor_rows])
+    write_summary(OUT / "native_sciospec_controls.json", {"steady": steady, "latest": latest})
 
 
 if __name__ == "__main__":
