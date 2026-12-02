@@ -98,24 +98,30 @@ class Search:
                 lower = max(lower, secant - GUARD)
         return lower, upper
 
-    def moment_bounds(self, member, beta, cap, lower, upper):
+    def second_moment(self, member):
         catalogue = self.catalogue
         if member not in self.second:
             residual = catalogue.apply_update(member, self.nominal_field, self.material)
             image = cho_solve_banded((self.factor, True), residual, check_finite=False)
             self.second[member] = float(residual @ image / self.nominal), image
             self.rhs += 1
-        second, image = self.second[member]
+        return self.second[member]
+
+    def third_moment(self, member, image):
+        if member not in self.third:
+            update = self.catalogue.apply_update(member, image, self.material)
+            self.third[member] = float(image @ update / self.nominal)
+            self.products += 1
+        return self.third[member]
+
+    def moment_bounds(self, member, beta, cap, lower, upper):
+        second, image = self.second_moment(member)
         ratio = beta / GAMMA
         first = beta * self.hits[member]
         low, high = two_moment_interval(first, ratio**2 * second, beta)
         lower, upper = max(lower, low - GUARD), min(upper, high + GUARD)
         if lower <= cap < upper:
-            if member not in self.third:
-                update = catalogue.apply_update(member, image, self.material)
-                self.third[member] = float(image @ update / self.nominal)
-                self.products += 1
-            third = ratio**3 * self.third[member]
+            third = ratio**3 * self.third_moment(member, image)
             low, high = moments_interval(first, ratio**2 * second, third, beta)
             lower, upper = max(lower, low - GUARD), min(upper, high + GUARD)
         return lower, upper
@@ -166,9 +172,9 @@ class Search:
         return accepted
 
 
-def physical_boundary(index, material, catalogue, independent, nominal, cache):
+def physical_boundary(index, material, catalogue, independent, nominal, cache, scale=GRID_SCALE):
     if index not in cache:
-        beta = index / GRID_SCALE
+        beta = index / scale
         head, flow = [], []
         for mask in catalogue.mask:
             changed = material * (1 - beta * (mask < 1))
