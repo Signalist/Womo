@@ -36,18 +36,19 @@ SECONDARY = ("winner_bands","path_bands")
 ERR_TOL = 1e-12
 
 
-def system(moment):
-    """Embed the conditional mean and covariance for each native subset."""
-    gain = np.zeros((len(MASKS),18,18))
+def system(moment, subsets=None):
+    """Embed the conditional mean and covariance for each partial observation."""
+    if subsets is None:
+        subsets = [BLOCKS[(mask&BLOCK_BITS)!=0].ravel() for mask in MASKS]
+    gain = np.zeros((len(subsets),18,18))
     covariance = np.empty_like(gain)
     covariance[0] = moment
-    for mask in MASKS[1:-1]:
-        columns = BLOCKS[(mask&BLOCK_BITS)!=0].ravel()
+    for mask,columns in enumerate(subsets[1:-1],1):
         gain[mask,columns] = np.linalg.solve(moment[np.ix_(columns,columns)],moment[columns])
         post = moment-moment[:,columns]@gain[mask,columns]
         covariance[mask] = (post+post.T)/2
-    gain[FULL] = np.eye(18)
-    covariance[FULL] = 0.
+    gain[-1] = np.eye(18)
+    covariance[-1] = 0.
     return gain,covariance
 
 
@@ -63,7 +64,7 @@ def estimates(issued,anchor,target,transform):
     return predicted,np.maximum(variances,0.)
 
 
-def confidence_and_error(predict,variance,full):
+def confidence_and_error(predict,variance,full,final=FULL):
     labels = predict.argmin(axis=2)
     winner_value = np.take_along_axis(predict,labels[...,None],axis=2)
     sd = np.sqrt(np.maximum(variance,1e-24))
@@ -78,16 +79,16 @@ def confidence_and_error(predict,variance,full):
     observed = full[:,PAIR_LIST[:,1]]-full[:,PAIR_LIST[:,0]]
     point = predict[...,PAIR_LIST[:,1]]-predict[...,PAIR_LIST[:,0]]
     standard_error = np.abs(point-observed[:,None])/sd
-    stop_score = np.where(wrong[:,:FULL],confidence[:,:FULL],0.).max(axis=1)
+    stop_score = np.where(wrong[:,:final],confidence[:,:final],0.).max(axis=1)
     band_scores = standard_error.max(axis=2)
-    band_score = band_scores[:,:FULL].max(axis=1)
+    band_score = band_scores[:,:final].max(axis=1)
     sign = np.where(PAIR_LIST[common_pairs,0]==labels[...,None],1.,-1.)
     adverse_band = sign*np.take_along_axis((point-observed[:,None])/sd,common_pairs,axis=2)
     np.put_along_axis(adverse_band,labels[...,None],0.,axis=2)
-    winner_band = adverse_band[:,:FULL].max(axis=(1,2))
+    winner_band = adverse_band[:,:final].max(axis=(1,2))
     np.testing.assert_array_less(stop_score-winner_band,1e-10)
     np.testing.assert_array_less(winner_band-band_score,1e-10)
-    np.testing.assert_array_less(regret[:,FULL],ERR_TOL)
+    np.testing.assert_array_less(regret[:,final],ERR_TOL)
     return labels,confidence,regret,stop_score,band_score,winner_band,band_scores
 
 
@@ -137,21 +138,24 @@ def source_row(metadata,data):
                 path_bands_rank=float(path_band.max())), data
 
 
-def weather_record(job):
-    key,raw,fit,old,transform,split = job
+def weather_case(key,raw,fit,old,transform,split,evaluator):
     region,station,year = key
     label = f"{station}-{year}"
     row = dict(unit=label,region=region,source=label,board=0,split=split,
                sha256=sha256(raw.read_bytes()).hexdigest(),windows=0,exclusion="")
     with gzip.open(raw,"rt",encoding="ascii") as stream:
         if not set(COLUMNS).issubset(stream.readline().split()):
-            return source_row({**row,"exclusion":"missing meteorological column"},None)
+            return {**row,"exclusion":"missing meteorological column"},None
     record = read_weather(raw,*key)
     if not len(record.features):
-        return source_row({**row,"exclusion":"no complete window"},None)
+        return {**row,"exclusion":"no complete window"},None
     issued,anchor = forecasts(record,fit,old)
-    return source_row({**row,"windows":len(anchor)},evaluate(issued,anchor,record.future[:,:18],transform))
+    return {**row,"windows":len(anchor)},evaluator(issued,anchor,record.future[:,:18],transform)
 
+
+
+def weather_record(job):
+    return source_row(*weather_case(*job,evaluate))
 
 def weather(config):
     fit,old = [json.loads(p.read_text()) for p in (FIT,OLD)]
@@ -165,17 +169,20 @@ def weather(config):
         return list(pool.map(weather_record,jobs))
 
 
-def physical_run(job):
-    board,group,member,full,reduced,ids,transform,split = job
+def physical_case(board,group,member,full,reduced,ids,transform,split,evaluator):
     with ZipFile(ARCHIVE) as archive:
         raw,_ = series(archive,member)
     row = dict(unit=group,region=group,source=Path(member).name,board=board,split=split,
                sha256=full["archive_sha256"],windows=len(raw),exclusion="")
     if not len(raw):
-        return source_row({**row,"exclusion":"no complete window"},None)
+        return {**row,"exclusion":"no complete window"},None
     _,issued,anchor,target = prepare(raw,full,reduced,ids)
-    return source_row(row,evaluate(issued,anchor,target,transform))
+    return row,evaluator(issued,anchor,target,transform)
 
+
+
+def physical_run(job):
+    return source_row(*physical_case(*job,evaluate))
 
 def physical(config):
     ancestor = json.loads(GAS_LOCK.read_text())
