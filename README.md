@@ -1,6 +1,6 @@
 # 物理逆向设计与优化
 
-客户端在区域名义耗散之外只能读取一处局部值时，五支路定流量 Darcy 网络给出精确条件，判断换读点是否会改变必须非线性响应的区域。数值留出中，同样的两个读点与区域汇总留下相同的实际压力判决；公开台架回放进一步界定了所用压力律在调压阀工况下的适用范围。已有完整设计的加速结果仍为局部 NO_GO。[当前论文](equilibrium/submission/manuscript.pdf) · [证据与复现](equilibrium/reuse/REPORT.md)
+当前理论稿研究压力初筛需要从名义 Darcy 流场读出多少信息，以及一个局部读数如何改变证书中必须非线性的区域。已知目录下，统一堵塞强度可以返回一个最大命中值分别恢复两条试探界，强度各异时一般需要两个连续标量。工作流的独立场数值复算、台架压力律失配与加速边界分别记入证据账本。[当前论文](equilibrium/submission/manuscript.pdf) · [证据与复现](equilibrium/reuse/REPORT.md)
 
 - [九块砂岩上的共同风险下界、折衷损失和最强基线](equilibrium/reuse/REPORT.md) · [下一步计划](STATUS.md)
 - [重叠缺陷何时可以共用一次分配、固定流量的完整设计与连续压降核验](equilibrium/throughflow/REPORT.md)

@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 import csv
 from fractions import Fraction
+from itertools import product
 from math import ceil, floor, gcd
 from time import process_time
 
@@ -309,11 +310,30 @@ def run():
     return ranks, result
 
 
+def verify_two_strength_disc():
+    """Exact corner checks on a box enclosing the lower-bound disc."""
+    F = Fraction
+    for p1, p2 in product((F(49, 100), F(51, 100)), (F(9, 100), F(11, 100))):
+        p = (p1, p2, 1-p1-p2)
+        assert min(p) > 0 and 3*p2 < p1 < 9*p2
+        masks = ((F(3, 4), F(1), F(1)), (F(1), F(1, 4), F(1)))
+        direct = [1/sum(a*x for a, x in zip(mask, p, strict=True)) for mask in masks]
+        trials = [sum(x/a for a, x in zip(mask, p, strict=True)) for mask in masks]
+        assert max(direct) == 1/(1-p1/4)
+        assert max(trials) == 1+3*p2
+    # The same unweighted hit maximum can leave different acceptance bounds.
+    first, second = (F(1, 2), F(9, 100)), (F(1, 2), F(11, 100))
+    assert max(first) == max(second)
+    cap = F(13, 10)
+    assert 1/(1-first[0]/4) <= 1+3*first[1] < cap < 1+3*second[1]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     start = process_time()
+    verify_two_strength_disc()
     ranks, result = run()
     for path, rows in ((RANKS, ranks), (OUT, result)):
         contents = table(rows)
