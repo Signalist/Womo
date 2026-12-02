@@ -107,9 +107,11 @@ def solve_pressure(point, catalogue, active_drop):
     return max(pressures)
 
 
-def interval_screen(point, regions, masses, catalogue, active_drop, margin, cap=None):
+def interval_screen(point, regions, masses, catalogue, active_drop, margin, cap=None,
+                    *, promised=False):
     beta = max(strength for _, strength in catalogue)
     cutoff = margin * (1 - beta) ** 2 / (4 * active_drop * beta)
+    band = margin if promised else 0
     leaves = list(zip(regions, masses, strict=True))
     reads = 0
     while True:
@@ -120,7 +122,7 @@ def interval_screen(point, regions, masses, catalogue, active_drop, margin, cap=
             upper_hits.append(strength * sum(mass for group, mass in sets if group & mask))
         lower = pressure_from_hit(max(lower_hits), active_drop)
         upper = pressure_from_hit(max(upper_hits), active_drop)
-        if cap is not None and (upper < cap or lower > cap):
+        if cap is not None and (upper < cap + band or lower > cap - band):
             return lower, upper, reads
         children = []
         for group, mass in leaves:
