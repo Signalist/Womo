@@ -14,14 +14,14 @@ from spe10_commission import M, SEGMENTS, TEST, TRAIN, assemble_plate, choose, i
 from spe10_commission_ablation import grade
 
 
-def plates():
+def plates(origin_divisor=2):
     for entry in json.loads(MANIFEST.read_text()):
         site, name = entry["site"], entry["file"]
         raw = (CACHE / (site + "-" + name)).read_bytes()
         assert sha256(raw).hexdigest() == entry["sha256"]
         k, pitch, _ = decode(raw)
         assert list(k.shape) == entry["shape"] and pitch == entry["pitch_m"]
-        y, x = (np.array(k.shape) - [16, M]) // 2
+        y, x = (np.array(k.shape) - [16, M]) // origin_divisor
         tile = k[y:y + 16, x:x + M]
         assert tile.shape == (16, M) and np.isfinite(tile).all() and tile.min() > 0
         gx = 2 / (1 / tile[:, :-1] + 1 / tile[:, 1:])
