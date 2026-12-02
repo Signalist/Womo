@@ -1,0 +1,18 @@
+{
+  "revision": "84bbf17fbdc405d78e97fb80a3cafcaf11cf8b43",
+  "base_url": "https://raw.githubusercontent.com/DOI-USGS/python-for-hydrology/84bbf17fbdc405d78e97fb80a3cafcaf11cf8b43/notebooks/part1_flopy/data/pleasant-lake/",
+  "model_parent": "https://doi.org/10.5066/P9BVFSGJ",
+  "documented_model": "https://doi-usgs.github.io/python-for-hydrology/latest/notebooks/part1_flopy/solutions/03_Loading_and_visualizing_models-solutions.html",
+  "files": {
+    "pleasant.dis": "9c7d2e20ae67915311fb8286317e1a83f1ea59f3ddad4df4ae5fadbdc00ed461",
+    "pleasant.npf": "f9e8e3a6d28942069556ef9b69ee4acae0bb77441d6ba06f1d34aba4969a8ca5",
+    "external/k_000.dat": "04c8df3e5ac79f0a4ec2d0468802cda71ef5ee90f122ef622a687e9a51ca227c",
+    "external/k_001.dat": "6e19f3d5f7b07530ff375b8c531a56892fc47218b617babab3953a0c2e95e578",
+    "external/k_002.dat": "f0299b0a79490674ff0dbb76d95c932a0a7ddf2a560871543002e7a3bada5ee2",
+    "external/k_003.dat": "3da446eddd66d1376f1a9f1fab3de9591c3255aad086d093c4f45d252ffba032",
+    "external/idomain_000.dat": "4a50bdf8b46d30bbefd67a559ca787478a815fcd2e1da849806cd74a2a9bbcd7",
+    "external/idomain_001.dat": "11c7b3395f448b2d96a5ba5718db23a279588a72a1f7dae081fda235a68fce84",
+    "external/idomain_002.dat": "b49a07ae36c973e8d639286f6903fc062d684c73dd82f27ba000e538ccc222f2",
+    "external/idomain_003.dat": "9729532bba853a35e7357ca905dea7b60b10988c1b1e52e92767a1b352b3fbeb"
+  }
+}
