@@ -240,23 +240,84 @@ def controls():
     opposite[:,2]=[1.,-1.]
     np.testing.assert_array_equal(opposite @ w[0],np.zeros((2,2)))
     np.testing.assert_array_equal(opposite @ hidden[0],[[5.,0.],[-5.,0.]])
+    invisible = np.zeros(6)
+    invisible[2] = -1.
+    derivative = invisible @ hidden[0,:,0]
+    reversal_radius = -2./derivative
+    np.testing.assert_allclose(reversal_radius,.4)
+    assert 2. + (reversal_radius-.001)*derivative > 0
+    assert 2. + (reversal_radius+.001)*derivative < 0
     result={"sufficient_prediction_total_energy":float(energy1[0]),
             "sufficient_prediction_omitted_energy":float(loss1[0]),
             "insufficient_prediction_total_energy":float(energy2[0]),
-            "insufficient_prediction_omitted_energy":float(loss2[0])}
+            "insufficient_prediction_omitted_energy":float(loss2[0]),
+            "exact_binary_gap_reversal_radius":float(reversal_radius)}
     text=json.dumps(result,indent=2,allow_nan=False)+"\n"
     (OUT/"native_delayed_controls.json").write_text(text)
     print(text,end="")
 
 
+def verify_sources():
+    """Check two held-out archives with a separate raw parser and scoring path."""
+    from joint_decode_replay import parse_weather
+    from native_menu_replay import predict
+
+    fit,old=[json.loads(p.read_text()) for p in (FIT,OLD)]
+    mapping=np.asarray(json.loads(MAPPING.read_text())["later_mapping"])
+    covariance=np.asarray(old["moments"]["covariance"])
+    pilot=calibration(fit,old)
+    calibration_offset=np.asarray(old["moments"]["center"])
+    with TABLE.open() as stream:
+        benchmark={row["source"]:row for row in csv.DictReader(stream)}
+    results=[]
+    for source in ("44007-2025","41001-2025"):
+        site,year=source.split("-")
+        path=ROOT/f"{site}h{year}.txt.gz"
+        x,p,y,_=parse_weather(path,int(year))
+        row=benchmark[source]
+        assert len(x)==int(row["windows"]) and sha256(path.read_bytes()).hexdigest()==row["sha256"]
+        f=predict(x,p,old["model"])
+        g=predict(x[:,[0,1,2,9,10,11,12]],p,fit["reduced_model"])
+        issued=np.stack([p,g,f],axis=2)
+        anchor=f+calibration_offset
+        sums={f"{selector}_{law}":0. for selector in SELECTORS for law in LAWS}
+        for start in range(0,len(x),24):
+            part=slice(start,start+24)
+            current_issued, ref, actual=issued[part],anchor[part],y[part]
+            al,bo,bm,_,coef,_,mean,laws,_,_=plan(x[part],current_issued,ref,covariance,pilot,mapping)
+            d=-current_issued[:,:18] @ BASIS/9.
+            _,_,probabilities=geometry(d,covariance[:18,:18])
+            future_loss=((actual[:,18:,None]-current_issued[:,18:])**2).mean(axis=1)
+            for j,mask in enumerate(MASKS):
+                known=current_issued[:,mask]
+                anchor_part=ref[:,mask,None]
+                delta=((actual[:,mask,None]-known)**2-(anchor_part-known)**2)/probabilities[:,j,:,None]
+                measured_early=al+delta.sum(axis=1) @ BASIS/18.
+                audit=bo+mapping[0]+measured_early @ mapping[1:]
+                predicted=bm+(np.einsum("ni,nio->no",actual[:,mask]-ref[:,mask]-mean[:,mask],coef[:,j]))
+                for label,prediction in zip(SELECTORS,(predicted,audit)):
+                    idx=np.argmin(prediction @ BASIS.T,axis=1)
+                    cost=future_loss[np.arange(len(idx)),idx]-future_loss.min(axis=1)
+                    for name,val in zip(LAWS,laws[:,:,j] @ cost):
+                        sums[f"{label}_{name}"]+=float(val)
+        gap=max(abs(sums[name]/len(x)-float(row[name])) for name in sums)
+        np.testing.assert_array_less(gap,4e-11)
+        results.append({"source":source,"windows":len(x),"max_regret_discrepancy":float(gap)})
+    text=json.dumps(results,indent=2,allow_nan=False)+"\n"
+    (OUT/"native_delayed_replay.json").write_text(text)
+    print(text,end="")
+
+
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode",choices=("test","stats","controls"))
+    parser.add_argument("mode",choices=("test","stats","controls","verify"))
     args=parser.parse_args()
     if args.mode=="test":
         test()
     elif args.mode=="stats":
         with TABLE.open() as stream:
             summarize(list(csv.DictReader(stream)))
+    elif args.mode=="verify":
+        verify_sources()
     else:
         controls()
