@@ -490,3 +490,7 @@ calibration_population_audit:
   compute: CPU only, one worker per deterministic replay
   cap: 180 CPU seconds for the locked catalogue and 100 for the exact module check
   verification: complete 24-setting catalogue, 17 sections and 16 random schedules per section
+conservation_information_order:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 60 CPU seconds for six fixed layouts
+  verification: exact class counts, 80 dual-assembly pressure evaluations at budget eight
