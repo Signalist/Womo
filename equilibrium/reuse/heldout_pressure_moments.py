@@ -19,18 +19,18 @@ ABLATION = METHODS+('twomoment','progressive')
 OUTPUT = HERE/'heldout-pressure-moments.csv'
 
 
-def moments_interval(first, second, third):
+def moments_interval(first, second, third, gamma=GAMMA):
     pivot = 1-first
     cross = first-second
     remainder = second-third-cross*cross/pivot
     lower = 1/pivot
     if remainder > 1e-15:
         lower += (second-first*first)**2/(pivot*pivot*remainder)
-    upper = 1+first/(1-GAMMA)
-    w = GAMMA*first-second
-    v = GAMMA*second-third
+    upper = 1+first/(1-gamma)
+    w = gamma*first-second
+    v = gamma*second-third
     if w-v > 1e-15 and w >= 0:
-        upper -= w*w/((1-GAMMA)*(w-v))
+        upper -= w*w/((1-gamma)*(w-v))
     # In a near-degenerate finite-precision case the nominal trial is still safe.
     if lower > upper+GUARD:
         lower = 1/pivot
@@ -38,13 +38,13 @@ def moments_interval(first, second, third):
 
 
 
-def two_moment_interval(first, second):
+def two_moment_interval(first, second, gamma=GAMMA):
     lo = 1+first*first/(first-second) if first-second>1e-15 else 1/(1-first)
-    t = GAMMA-first
-    denom = t-GAMMA*first+second
-    hi = 1/(1-GAMMA)
+    t = gamma-first
+    denom = t-gamma*first+second
+    hi = 1/(1-gamma)
     if denom>1e-15 and t>=0:
-        hi -= t*t/((1-GAMMA)*denom)
+        hi -= t*t/((1-gamma)*denom)
     return lo,hi
 
 
