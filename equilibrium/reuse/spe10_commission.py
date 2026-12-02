@@ -65,7 +65,7 @@ def assemble_plate(gx, gy, banks):
     return a, b, g, src, M, r
 
 
-def table(score, targets):
+def table(score, targets, *, include_four=True):
     """Only targets in the survey contribute. Each requires at most four ports."""
     terms = np.zeros((M, 3, 3), dtype=int)
     for j in targets:
@@ -78,6 +78,8 @@ def table(score, targets):
             p, _ = score.block(i - max(1, prev), prev)
             for kind in (FREE, SINGLE, DOUBLE):
                 if i + max(1, kind) > M:
+                    continue
+                if not include_four and prev == DOUBLE and kind == DOUBLE:
                     continue
                 q, _ = score.block(i, kind)
                 terms[i, prev, kind] += score.decided(p[0] + q[0], p[1] + q[1])

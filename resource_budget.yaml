@@ -475,3 +475,9 @@ saigup_layout_transfer:
   scope: four donor strips, two first-test layers, 17 remaining layers and all named adjacent interventions
   stop: retain geometry gate failures and any uniform guarantee or oracle gap
   protocols: [equilibrium/reuse/saigup-layout-transfer-protocol.md, equilibrium/reuse/saigup-priced-layout-protocol.md, equilibrium/reuse/saigup-layout-optimality.md]
+four_inlet_commissioning:
+  compute: single CPU process and one BLAS thread per numerical stage, no GPU
+  caps: 180 CPU seconds per calibration or grading stage
+  data: six SPE10 plates and eleven Herten/Descalvado sections, 24 commissioning and 32 holdout settings per plate
+  purpose: pressure-label transfer, all single-pilot controls, equal-price randomization, lower-order calibration regret and full-operator service comparison
+  decision: retain both site-level nulls and every nonzero calibration ambiguity
