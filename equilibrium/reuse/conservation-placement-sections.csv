@@ -1,0 +1,10 @@
+cohort,family,section,proposals,layout_changed,original_train,selected_train,selected_local_train,original_holdout,selected_holdout
+original,SPE10,60,3,1,600.0,507.0,790.5,787.0,624.5
+original,SPE10,74,9,1,480.0,319.5,787.5,640.0,425.5
+original,SPE10,83,2,0,645.0,645.0,645.0,850.0,850.0
+paid,SPE10,11,2,0,648.0,648.0,648.0,823.0,823.0
+paid,SPE10,45,5,1,498.0,399.0,708.0,643.0,497.5
+paid,SPE10,57,5,1,534.0,480.0,768.0,697.0,640.0
+paid,SPE10,82,5,0,532.5,532.5,532.5,656.5,656.5
+paid,Herten,section3.vti,2,1,624.0,516.0,768.0,832.0,688.0
+paid,Herten,section5.vti,12,1,480.0,120.0,804.0,640.0,160.0
