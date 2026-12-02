@@ -1,0 +1,130 @@
+{
+  "archive": {
+    "doi": "10.5281/zenodo.8133612",
+    "file": "data_csv.zip",
+    "publisher_md5": "c699b1cdafe8f15b79106e94ec88b305",
+    "size": 708158446,
+    "url": "https://zenodo.org/api/records/8133612/files/data_csv.zip/content",
+    "byte_ranges": [
+      "bytes 708158424-708158445/708158446",
+      "bytes 708142379-708158423/708158446"
+    ],
+    "directory_sha256": "7536a4e6f146888574892ea610add4cf46ca31334cc41e39da4a16eb95b05ded"
+  },
+  "members": [
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 35,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_35_mm.csv",
+      "bytes": 12122582,
+      "zip_bytes": 4549857,
+      "crc32": "0d8a97b9",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        58,
+        40
+      ],
+      "local_header": 234253585,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 40,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_40_mm.csv",
+      "bytes": 24213474,
+      "zip_bytes": 9106646,
+      "crc32": "f0539d91",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        58,
+        54
+      ],
+      "local_header": 238803569,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 30,
+      "radius_mm": 45,
+      "path": "data_csv/adj_data_csv/d_30_adj_16_csv/r_45_mm.csv",
+      "bytes": 24240156,
+      "zip_bytes": 9103436,
+      "crc32": "35a44847",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        8,
+        59,
+        8
+      ],
+      "local_header": 247910342,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 35,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_35_mm.csv",
+      "bytes": 12103039,
+      "zip_bytes": 4550589,
+      "crc32": "a5e5be55",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        1,
+        32
+      ],
+      "local_header": 313360388,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 40,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_40_mm.csv",
+      "bytes": 24189976,
+      "zip_bytes": 9099407,
+      "crc32": "f8bcdd35",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        1,
+        42
+      ],
+      "local_header": 317911104,
+      "method": 8
+    },
+    {
+      "role": "test",
+      "diameter_mm": 40,
+      "radius_mm": 45,
+      "path": "data_csv/adj_data_csv/d_40_adj_16_csv/r_45_mm.csv",
+      "bytes": 24181318,
+      "zip_bytes": 9103296,
+      "crc32": "7dc2cf18",
+      "zip_timestamp": [
+        2023,
+        4,
+        4,
+        9,
+        1,
+        54
+      ],
+      "local_header": 327010638,
+      "method": 8
+    }
+  ]
+}
