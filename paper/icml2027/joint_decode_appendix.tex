@@ -575,6 +575,38 @@ The maximization over models and unknown values commutes, and each affine maximu
 
 We apply the same admissibility intervals as Appendix~\ref{app:native-bounded} to the newly measured weather targets after the shared local split. No proper prefix certifies regret zero or $0.001$ in the normalized score units among the 6,445 test windows. Both tolerances require all 18 reads on every window. This is a limit of the declared box and the fixed chronological schedule, and a narrower justified physical domain could change it. Ninety-six vertex enumerations on 24 synthetic boxes verify the worst-regret expression. The gas comparison does not use a box.
 
+\subsection{Partial verification of calibration windows}\label{app:native-sparsecal}
+The whole-unit score $W$ is the maximum of the reachable error scores of its $m$ valid windows. Labeling a window reveals its own score. Let $V$ be the maximum from a uniform subset of $s$ windows, with $s\geq\rho m$ for a fixed $\rho\in(0,1]$. The subset of each unit is drawn independently of its target values and of the subset sampling for all other units. For any fixed cutoff $q$ with $d$ windows exceeding it, the conditional probability of a verified exceedance is
+\[
+ \Pr(V>q\mid\text{complete unit})
+ =1-\frac{\binom{m-d}{s}}{\binom{m}{s}} .
+\]
+Thus $\Pr(V>q\mid\text{complete unit})\geq\rho$ whenever $W>q$. The bound also applies to a cutoff fitted independently of the test unit's hypothetical subset.
+
+Calibrate the subset maxima at level $\rho\alpha$. Since the sampling rule is the same on each unit, their augmented scores, including a hypothetical test subset, remain exchangeable under the original unit assumption. The rank bound then gives
+\[
+ \Pr(W_{\rm test}>q)\leq
+ \rho^{-1}\Pr(V_{\rm test}>q)\leq\alpha .
+\]
+This controls the original whole-unit event while verifying only some windows. It does not need the test subset to be actually labeled. The factor is sharp when an exceeding unit has one bad window and exactly $\rho m$ windows are verified. More generally, with one failing window uniformly hidden and no information from window identities or proxies, any procedure that verifies at most $s$ labels can detect failure with probability at most $s/m$. To see this, follow the queries the procedure makes on all-correct replies. The bad index is found exactly when it belongs to that list. A uniform subset attains the bound against any singleton. Controls enumerate 284 hypergeometric cases.
+
+For the nonrandomized split rank, the first finite cutoff requires $n\geq\lceil1/(\rho\alpha)\rceil-1$ whole units. If all units have the same number of windows and at least a $\rho$ fraction are verified, the label budget in equivalent complete units is therefore at least $1/\alpha-\rho$. At $\alpha=0.10$, nine complete units suffice. Half verification needs 19 units, equivalent to at least 9.5 complete units of the same size. Unequal window counts affect the actual budget. This result concerns uniform verification and its corrected rank. Rank certificates from more informative verification mechanisms can have a different cost \citep{yu2026partialverify}.
+
+\paragraph{Buffered local calibration at fixed risk.}
+We lock a new random split of the previously scored 2025 station cohorts and all 40 conditions on gas-array board 5. The weather cohort enrolls 103 sources, of which 74 have eligible windows. The first 19 eligible units reserve the common calibration pool and exclude those clients from the test for every method. The tests have 55 weather station-years with 26,380 windows and 21 gas conditions with 1,093 windows. All selectors use the same frozen conditional gap predictor and adaptive buffered path. The score for each complete window uses the graph-reachable maximum. The half scheme independently verifies $\lceil m/2\rceil$ windows per calibration unit and uses the maximum of all 19 sampled scores at its corrected 5\% rank.
+
+The full-nine rule uses 12.26 test reads on weather and 10.59 on gas. These are 31.89\% [30.54, 33.16] and 41.15\% [39.76, 42.56] below full test reads. The nested one-sided winner bands with the same nine full calibration units use 15.31 and 11.73 reads. The full-nine decision rule has one wrong window in one weather unit and no observed errors on gas. It saves 27.02\% and 28.24\% when calibration units are served, and passes the locked read and error gates in both archives. Treating those units as extra pilot work leaves 14.17\% savings on weather and a 4.07\% increase on gas, with a measured break-even workload of 1,202 gas windows under the same mean test read rate.
+
+The corrected half-nineteen rule verifies 5,042 weather windows and 516 gas windows, compared with 4,647 and 492 for full-nine. On weather it gives exactly the same cutoff and test decisions. On gas it reads 11.13 scalars on average and also has no observed error. The original buffered weather source cutoff reads 12.10 values and has two observed error units on the same clients. That observed comparator benefits from already available calibration. The original buffered gas source cutoff used records from 12 of the new test conditions. In a separate matched diagnostic, donor calibration uses only boards 3--4 on the same nine calibration conditions and excludes every test condition. It yields 11.78 reads and no observed error on board 5. Reusing those complete donor data avoids new calibration expense if they already exist. These source comparisons give descriptive errors under domain transfer.
+
+\paragraph{Exact averaging over assignment.}
+For a post-replay sensitivity check, fix a test unit $i$ and consider all uniform nine-unit samples of the other $N-1$ eligible units. The cumulative probability that their maximum cutoff is at most $x$ is
+\[
+ \binom{\#\{j\ne i:W_j\leq x\}}{9}
+ \Big/\binom{N-1}{9}.
+\]
+Differences of this cumulative distribution give the exact weights for the observable cutoffs, including ties. Apply the same calculation to the one-sided band scores. Test membership after a 19-unit reserve is uniform and gives these same calibration weights conditional on the test unit. Averaging the realized reads and errors under those assignments gives 12.55 and 9.95 reads for the full-nine rule, compared with 14.33 and 11.97 for the bands. The resulting ratios of expected fleet savings are 25.71\% and 31.17\%. The expected observed wrong-unit probabilities are 1.05\% and 3.94\%. These are exact averages within the two fixed cohorts. They improve on describing a single assignment and are not a new data split or wider population claim.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

@@ -1,0 +1,69 @@
+{
+  "weather": {
+    "full9": {
+      "eligible_units": 74,
+      "expected_test_unit_mean_reads": 12.55056887475293,
+      "expected_probability_wrong_unit": 0.010452465609763035,
+      "expected_probability_score_above_threshold": 0.10000000000000002,
+      "expected_test_scalars": 341805.7136843223,
+      "expected_calibration_scalars": 79811.27027027028,
+      "ratio_of_expected_fleet_saving": 0.2571238602287966,
+      "ratio_of_expected_extra_pilot_saving": 0.1355623100844178
+    },
+    "band9": {
+      "eligible_units": 74,
+      "expected_test_unit_mean_reads": 14.334932671481123,
+      "expected_probability_wrong_unit": 1.556704018853353e-07,
+      "expected_probability_score_above_threshold": 0.1,
+      "expected_test_scalars": 389946.1327766286,
+      "expected_calibration_scalars": 79811.27027027028,
+      "ratio_of_expected_fleet_saving": 0.17230192453060852,
+      "ratio_of_expected_extra_pilot_saving": 0.03686042127198081
+    }
+  },
+  "physical": {
+    "full9": {
+      "eligible_units": 40,
+      "expected_test_unit_mean_reads": 9.945746833444428,
+      "expected_probability_wrong_unit": 0.03938090709350571,
+      "expected_probability_score_above_threshold": 0.1,
+      "expected_test_scalars": 11093.2725751767,
+      "expected_calibration_scalars": 8569.8,
+      "ratio_of_expected_fleet_saving": 0.3116616755871771,
+      "ratio_of_expected_extra_pilot_saving": 0.016659536553110196
+    },
+    "band9": {
+      "eligible_units": 40,
+      "expected_test_unit_mean_reads": 11.971302320638664,
+      "expected_probability_wrong_unit": 0.0016878397102855307,
+      "expected_probability_score_above_threshold": 0.1,
+      "expected_test_scalars": 13348.933527446497,
+      "expected_calibration_scalars": 8569.8,
+      "ratio_of_expected_fleet_saving": 0.23269853926183237,
+      "ratio_of_expected_extra_pilot_saving": -0.09614494391166802
+    },
+    "matched_donor_transfer": {
+      "boards": [
+        3,
+        4
+      ],
+      "conditions": [
+        "CO-020",
+        "CO-050",
+        "CO-100",
+        "Ea-040",
+        "Ey-010",
+        "Ey-030",
+        "Ey-050",
+        "Ey-090",
+        "Me-040"
+      ],
+      "cutoff": 25.36526421029975,
+      "observed_wrong_test_units": 0,
+      "test_units": 21,
+      "unit_mean_reads": 11.77548423757449,
+      "test_scalar_saving": 0.3433973772491613,
+      "original_source_calibration_conditions_in_common_test": 12
+    }
+  }
+}

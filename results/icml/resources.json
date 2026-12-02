@@ -689,5 +689,19 @@
       18
     ],
     "clean_source_and_analysis_wall_seconds": 59
+  },
+  "native_sparsecal_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "weather_source_count": 103,
+    "weather_raw_gzip_bytes": 33620860,
+    "gas_publisher_archive_bytes": 204012393,
+    "weather_test_units": 55,
+    "weather_test_windows": 26380,
+    "gas_test_units": 21,
+    "gas_test_windows": 1093,
+    "masks_per_scored_window": 512,
+    "exact_randomization_calibration_units": 9,
+    "clean_source_and_analysis_wall_seconds": 79
   }
 }

@@ -216,3 +216,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 九单位目标域重校准在2025年天气同时满足测试读数成本和错误门槛,FAILED,configs/icml/native_recal.json,native-recal-weather,results/icml/native_recal_weather_files.csv,results/icml/native_recal_weather.json
 九单位目标域重校准在气敏板同时满足测试读数成本和错误门槛,FAILED,configs/icml/native_recal.json,native-recal-physical,results/icml/native_recal_physical_files.csv,results/icml/native_recal_physical.json
 气敏板十八工况对照零观察错误且校准同时服务口径省6.17%,VERIFIED,configs/icml/native_recal.md,native-recal-physical-large,results/icml/native_recal_physical_files.csv,results/icml/native_recal_physical.json
+均匀子窗口核验的整单位漏检修正及同规模首个有限秩读数下界,VERIFIED,77778f5,native-sparsecal-theory,results/icml/native_sparsecal_controls.json,paper/icml2027/joint_decode_appendix.tex
+含本地完整校准读数的缓冲天气主检验达到预定读数和错误门槛,VERIFIED,configs/icml/native_sparsecal.json,native-sparsecal-weather,results/icml/native_sparsecal_weather_files.csv,results/icml/native_sparsecal_weather.json
+含本地完整校准读数的缓冲气敏板主检验达到预定读数和错误门槛,VERIFIED,configs/icml/native_sparsecal.json,native-sparsecal-physical,results/icml/native_sparsecal_physical_files.csv,results/icml/native_sparsecal_physical.json
+正确的半量十九单位比全量九单位降低两个档案的校准读数,FAILED,configs/icml/native_sparsecal.json,native-sparsecal-half,results/icml/native_sparsecal_weather.json,results/icml/native_sparsecal_physical.json

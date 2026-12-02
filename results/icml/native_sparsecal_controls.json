@@ -1,0 +1,7 @@
+{
+  "hypergeometric_comparisons": 284,
+  "correct_worst_case_singleton_detection": true,
+  "subset_bottleneck_comparisons": 480,
+  "required_dense_units": 9,
+  "required_half_verified_units": 19
+}

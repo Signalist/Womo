@@ -1001,5 +1001,26 @@
     "page_count": 66,
     "main_body_ends_on_page": 6,
     "text_members_inspected_for_workspace_identifiers": 518
+  },
+  "native_sparsecal_release": {
+    "archive_sha256": "de1e4e161b75ed87903069ccf6746e45a82ade7cba0b0c4f0446dcb31ef7a404",
+    "release_members": 540,
+    "checksums_before_and_after_raw_replay": 539,
+    "publisher_weather_inputs_matched": 103,
+    "publisher_gas_sha256": "e8801de3a98d3db2b48fccf0be4d681879a1441f5732ac6fbee1c48a05b49167",
+    "rebuilt_outputs_sha256": {
+      "native_sparsecal_controls.json": "2d6aa6b81072c77ed9402dc28f09f558df603b782dea0102a1d581165ddf4102",
+      "native_sparsecal_diagnostics.json": "cbb205b5c19d4ae235f403dd7ed9ab0b02880c3ce88530c8d53b864fc02a7778",
+      "native_sparsecal_physical.json": "0910b807860343092097cb2f72c63c9d1fb31f44ce6611080bef956e4afc6c05",
+      "native_sparsecal_physical_files.csv": "0f2be92470adc87d2cbb489871ae0ba49696dad580667f5001ef672c1009279d",
+      "native_sparsecal_weather.json": "b41ac9cbe16a1af5b1b33b941c5d846eaf876464e44ac55490bf6430503b1b99",
+      "native_sparsecal_weather_files.csv": "9c20d51bebfb99d771fb13c98a8b4cacd4c111205b90b00dd915cac004b2e67f"
+    },
+    "paper_sha256": "8504e70309aa31a33a46e007c16b1df85c7582130115b8494ea3ce0ad47bc904",
+    "clean_paper_sha256": "2e3a12fc039072189432e7fff5c46ad2bc2c79c724229212361d18c8d521a803",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 67,
+    "main_body_ends_on_page": 6,
+    "text_members_inspected_for_workspace_identifiers": 527
   }
 }

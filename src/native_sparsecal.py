@@ -84,15 +84,18 @@ def weather(cfg):
         return list(pool.map(weather_job,jobs))
 
 
-def physical(cfg):
+def physical(cfg,*,boards=None,conditions=None):
     full,reduced = [json.loads(path.read_text()) for path in (GAS_FIT,REDUCED)]
     assert digest(ARCHIVE)==full["archive_sha256"]
     ids = cfg["gas_coordinates"]
     transform = system(np.asarray(full["moments"]["covariance"])[np.ix_(ids,ids)])
     with ZipFile(ARCHIVE) as archive:
         manifest = members(archive)
+    if boards is None:
+        boards = (cfg["gas_board"],)
     jobs = [(board,condition,member,full,reduced,ids,transform,"enrolled")
-            for (board,condition,_),member in sorted(manifest.items()) if board==cfg["gas_board"]]
+            for (board,condition,_),member in sorted(manifest.items())
+            if board in boards and (conditions is None or condition in conditions)]
     with ProcessPoolExecutor(max_workers=4) as pool:
         return list(pool.map(gas_job,jobs))
 
@@ -224,6 +227,90 @@ def summarize(rows,domain,cfg):
         test_unit_order=tests,exclusions={r["source"]:r["exclusion"] for r in rows if not int(r["windows"])}))
 
 
+def grouped_arrays(records,domain,cfg):
+    by_unit = {}
+    for row,data in records:
+        if data is not None:
+            by_unit.setdefault(row["unit"],[]).append(data)
+    return {unit:tuple(np.concatenate([part[i] for part in by_unit[unit]],axis=0) for i in range(4))
+            for unit in unit_order(cfg,domain) if unit in by_unit}
+
+
+def maximum_distribution(values,n):
+    """Distribution of a uniformly drawn sample maximum without replacement."""
+    support,counts = np.unique(values,return_counts=True)
+    cumulative = np.cumsum(counts)
+    total = math.comb(len(values),n)
+    cdf = np.array([math.comb(k,n)/total if k>=n else 0. for k in cumulative])
+    return support,np.diff(cdf,prepend=0.)
+
+
+def terminal(data,levels):
+    confidence,regret,*_ = data
+    at = confidence[:,None]>levels[None,:,None]
+    at[:,:,-1] = True
+    stops = at.argmax(axis=2)
+    loss = regret[np.arange(len(confidence))[:,None],stops]
+    return 2*stops.mean(axis=0),np.any(loss>ERR_TOL,axis=0)
+
+
+def expected_randomization(units,score_slot,calibration_size,reserve):
+    data = list(units.values())
+    ranks = np.array([row[score_slot].max() for row in data])
+    window_counts = np.array([len(row[0]) for row in data])
+    n = len(units)
+    reads_by_unit,wrong_by_unit,violations = [],[],[]
+    for i,arrays in enumerate(data):
+        levels,probability = maximum_distribution(np.delete(ranks,i),calibration_size)
+        reads,wrong = terminal(arrays,levels)
+        reads_by_unit.append(float(reads@probability))
+        wrong_by_unit.append(float(wrong@probability))
+        violations.append(float((ranks[i]>levels)@probability))
+    assert np.mean(wrong_by_unit)<=np.mean(violations)+1e-12
+    assert np.mean(violations)<=1./(calibration_size+1)+1e-12
+    expected_test_reads = (n-reserve)/n*(window_counts@reads_by_unit)
+    expected_full_test = (n-reserve)/n*18.*window_counts.sum()
+    expected_cal = calibration_size/n*18.*window_counts.sum()
+    return dict(eligible_units=n,expected_test_unit_mean_reads=float(np.mean(reads_by_unit)),
+                expected_probability_wrong_unit=float(np.mean(wrong_by_unit)),
+                expected_probability_score_above_threshold=float(np.mean(violations)),
+                expected_test_scalars=float(expected_test_reads),
+                expected_calibration_scalars=float(expected_cal),
+                ratio_of_expected_fleet_saving=float((expected_full_test-expected_test_reads)
+                                                     /(expected_full_test+expected_cal)),
+                ratio_of_expected_extra_pilot_saving=float((expected_full_test-expected_test_reads-expected_cal)
+                                                           /expected_full_test))
+
+
+def diagnostic(cfg):
+    report = {}
+    small,large = cfg["calibration_sizes"]
+    for domain,driver in (("weather",weather),("physical",physical)):
+        units = grouped_arrays(driver(cfg),domain,cfg)
+        report[domain] = {method:expected_randomization(units,slot,small,large)
+                          for method,slot in (("full9",2),("band9",3))}
+        if domain=="physical":
+            calibration = set(list(units)[:small])
+            earlier = grouped_arrays(physical(cfg,boards=(3,4),conditions=calibration),domain,cfg)
+            assert set(earlier)==calibration
+            q = split_rank([row[2].max() for row in earlier.values()],cfg["alpha"])
+            targets = list(units)[large:]
+            average,errors,window_counts = [],[],[]
+            for unit in targets:
+                reads,wrong = terminal(units[unit],np.array([q]))
+                average.append(float(reads[0]))
+                errors.append(bool(wrong[0]))
+                window_counts.append(len(units[unit][0]))
+            old_split = json.loads(Path("configs/icml/native_stop.json").read_text())
+            report[domain]["matched_donor_transfer"] = dict(
+                boards=[3,4],conditions=sorted(calibration),cutoff=q,observed_wrong_test_units=sum(errors),
+                test_units=len(targets),unit_mean_reads=float(np.mean(average)),
+                test_scalar_saving=float(1.-np.average(average,weights=window_counts)/18.),
+                original_source_calibration_conditions_in_common_test=len(
+                    set(targets)&set(old_split["physical"]["calibration"])))
+    write(OUT/"native_sparsecal_diagnostics.json",report)
+
+
 def controls():
     checked = 0
     for size in range(2,10):
@@ -256,7 +343,7 @@ def controls():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode",choices=("controls","weather","physical","stats"))
+    parser.add_argument("mode",choices=("controls","weather","physical","stats","diagnostic"))
     mode = parser.parse_args().mode
     cfg = json.loads(CONFIG.read_text())
     if mode=="controls":
@@ -266,6 +353,9 @@ def main():
         for domain in ("weather","physical"):
             with (OUT/f"native_sparsecal_{domain}_files.csv").open() as f:
                 summarize(list(csv.DictReader(f)),domain,cfg)
+        return
+    if mode=="diagnostic":
+        diagnostic(cfg)
         return
     for name,digest_value in cfg["parent_locks"].items():
         assert sha256((Path("configs/icml")/name).read_bytes()).hexdigest()==digest_value,name
