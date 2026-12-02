@@ -36,3 +36,31 @@ The Burgers panels with the largest one tenth of forecast changes account for a 
 
 \paragraph{Frozen transfer to a different cadence and horizon.}
 We keep all four-step thresholds fixed and change the common layout to alternating sensor banks. On another 2,048 trajectories per system, we buy the 512 most valuable panels according to the twelve-step covariance criterion and evaluate forecasts twelve steps after assimilation. The forecast cap lowers Burgers MSE by 11.70\% $[6.56,16.72]$ relative to full assimilation. Its reduction against calibrated constant damping is 1.35\% $[-0.32,2.98]$. The current-state cap is slightly better in point estimate. Relative to that cap the forecast reduction is $-0.55\%$ $[-1.70,0.58]$. Reaction--diffusion meets the locked noninferiority rule, with a 0.15\% reduction $[0.00,0.58]$ against full assimilation. Both systems pass the transfer criterion. This test changes the cadence and horizon together. Neither tested horizon shows a clear accuracy advantage for capping the forecast over capping the state update. The maximum realized forecast displacement when capping the state in Burgers is 0.216 and 0.303 at four and twelve steps. The forecast cap enforces 0.159 in both settings.
+
+\subsection{A temporal confirmation on measured airfoil flow}\label{app:foil-cap}
+We test how the same output-weight rule behaves on experimental velocities from the RealPDEBench airfoil PIV archive \citep{realpde}. We reuse the previously studied sets of 12 calibration recordings at six Reynolds numbers and 20 test recordings at 14 disjoint Reynolds numbers. The windows here are new and do not overlap earlier indexed windows on those recordings. We fix two windows per recording from the publisher's indices. The primary backbone is the released fine-tuned U-Net. The secondary analysis uses a fine-tuned DeepONet.
+
+The published forecasting interfaces take 20 dense initial velocity frames. We pass zero in their unavailable pressure channel and score only velocity. In the next ten frames we offer one phase of a four-by-four lattice with 480 sites per frame, or 5.86\% of the downsampled grid. The two forecasts share the same restart calculation. For the updated forecast we replace the predicted velocity at the offered sites with the readings. For the no-read forecast we use its own predicted velocities at those sites. The aligned arm uses the nominal coordinates. A second arm assigns each nominal coordinate a reading four downsampled rows away, retaining the same count. The subsequent ten frames are scored only at the 7,680 sites in neither read mask. The shift is imposed in this offline replay of measured flow.
+
+We fit all damping coefficients and clipping thresholds using the separate calibration Reynolds numbers. The two registration arms have equal calibration weight. The input cap uses the RMS change at the refreshed input coordinates where velocities are inserted. The forecast cap uses the RMS output change on the fixed targets. There are no model updates during calibration. Reynolds-number means equally weight their recordings and windows. Intervals resample 14 whole Reynolds groups 30,000 times.
+
+The primary U-Net result misses the locked superiority gate. With aligned readings the forecast cap increases MSE by 0.35\% relative to full replacement and meets the 1\% noninferiority criterion. Under the imposed offset it reduces MSE by 0.46\%, with a paired interval of $[-0.11,1.16]$ percentage points. The locked constant weight is one for both backbones, so it has the same MSE as full replacement. Even a separate hindsight convex weight chosen with the true future field for every offset U-Net window improves on full replacement by at most 1.12\%. This hindsight calculation uses the same pair of forecasts and the same read budget. The input cap lowers the offset U-Net error by 0.50\% and gets close to the forecast cap.
+
+\begin{table}[t]
+\centering\small
+\caption{Measured airfoil velocity MSE. Values are multiplied by $10^6$. All arms use the same scored coordinates. The hindsight row chooses a distinct convex weight for each window using future truth.}
+\label{tab:foil-cap}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Fine-tuned U-Net} & \multicolumn{2}{c}{Fine-tuned DeepONet}\\
+ & Aligned & Offset & Aligned & Offset\\\midrule
+No read & 7.668 & 7.668 & 43.065 & 43.065\\
+Full update & 7.278 & 7.673 & 39.273 & 39.200\\
+Forecast cap & 7.304 & 7.637 & 39.276 & 39.223\\
+Input cap & 7.311 & 7.634 & 39.273 & 39.206\\
+Hindsight & 7.278 & 7.587 & 39.264 & 39.190\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The U-Net forecast cap reduces MSE by 4.75\% relative to the no-read restart in the aligned case and by 0.40\% with the offset. In DeepONet, the sparse update is beneficial in both arms and clipping slightly increases MSE relative to full replacement. The DeepONet errors remain substantially larger in absolute units. The evidence points to two separable issues. The registration error changes the utility of U-Net reads, and little additional improvement is attainable by rescaling the resulting update. Improving the update itself would be required to exceed the hindsight gain in these windows. This remains a masked replay with a dense prefix and reused acquisition records.

@@ -1,0 +1,44 @@
+{
+  "reynolds_counts": {
+    "cal": 6,
+    "test": 14
+  },
+  "models": {
+    "deeponet-finetune": {
+      "0": {
+        "test_windows": 40,
+        "hindsight_minimum_mse": 3.926375454842973e-05,
+        "hindsight_relative_improvement_over_no_read": 0.08826758517404287,
+        "mean_signal_energy_relative_to_baseline": 0.015150670159008964,
+        "largest_forecast_rms": 0.0012893896610466074,
+        "largest_final_rms": 0.0012797730062439202
+      },
+      "4": {
+        "test_windows": 40,
+        "hindsight_minimum_mse": 3.918959344348882e-05,
+        "hindsight_relative_improvement_over_no_read": 0.08998965898159328,
+        "mean_signal_energy_relative_to_baseline": 0.016788798884362154,
+        "largest_forecast_rms": 0.0013675126874897563,
+        "largest_final_rms": 0.0012797730062439202
+      }
+    },
+    "unet-finetune": {
+      "0": {
+        "test_windows": 40,
+        "hindsight_minimum_mse": 7.2782071768908125e-06,
+        "hindsight_relative_improvement_over_no_read": 0.05079954637081563,
+        "mean_signal_energy_relative_to_baseline": 0.005165714140911238,
+        "largest_forecast_rms": 0.0003425195211461074,
+        "largest_final_rms": 0.0002620605277067881
+      },
+      "4": {
+        "test_windows": 40,
+        "hindsight_minimum_mse": 7.586608485599974e-06,
+        "hindsight_relative_improvement_over_no_read": 0.010578836103589562,
+        "mean_signal_energy_relative_to_baseline": 0.0258350519886281,
+        "largest_forecast_rms": 0.0006694441190269803,
+        "largest_final_rms": 0.0002620605277067881
+      }
+    }
+  }
+}

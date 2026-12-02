@@ -920,5 +920,19 @@
     "shared_panels_each_confirmation": 512,
     "new_training_runs": 0,
     "gpu_hours": 0
+  },
+  "measured_foil_cap": {
+    "gpu_hours": 0,
+    "windows": 64,
+    "calibration_recordings": 12,
+    "test_recordings": 20,
+    "disjoint_reynolds_groups": [
+      6,
+      14
+    ],
+    "source_velocity_bytes": 671088640,
+    "paid_sites_per_frame": 480,
+    "new_training_runs": 0,
+    "cold_workdir_raw_download_repeated": true
   }
 }

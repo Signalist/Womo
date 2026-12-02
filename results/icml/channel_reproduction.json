@@ -1274,5 +1274,16 @@
     "transferred_threshold_manifest_verified": true,
     "pages": 13,
     "rebuilt_text_and_60_dpi_pixels_matched": true
+  },
+  "foil_cap_release": {
+    "archive_sha256": "e6c1ac843546ba9ea1b5f3838d2d1c41d3c8ca875cf4a7d1004dbc1e3545a7d7",
+    "members": 166,
+    "verified_payloads": 165,
+    "fresh_velocity_windows": 64,
+    "fresh_velocity_bytes": 671088640,
+    "independent_inference_score_rows_matched": 8,
+    "clean_package_replayed_fitting_and_all_test_score_arithmetic": true,
+    "pages": 14,
+    "rebuilt_text_and_60_dpi_pixels_matched": true
   }
 }

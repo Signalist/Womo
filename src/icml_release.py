@@ -15,7 +15,7 @@ ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_ce
                "sparse_reserve_figure", "forecast_followthrough", "forecast_followthrough_check",
                "forecast_value", "forecast_value_check", "forecast_assimilation",
                "forecast_assimilation_check", "forecast_update_parts", "forecast_update_cap",
-               "forecast_update_cap_check")
+               "forecast_update_cap_check", "foil_cap", "foil_cap_check")
 
 
 def local_sources():
@@ -52,11 +52,16 @@ def main():
                "sparse_fields.json", "sparse_weather.json", "forecast_followthrough.md",
                "forecast_followthrough_assets.json", "forecast_value.md", "forecast_assimilation.md",
                "forecast_assimilation_table.sha256", "forecast_update_cap.md",
-               "forecast_cap_transfer.md", "forecast_cap_transfer.sha256")
+               "forecast_cap_transfer.md", "forecast_cap_transfer.sha256", "foil_cap.md",
+               "foil_cap_ranges.json", "foil_cap_windows.json", "foil_cap_assets.json",
+               "foil_selection_windows.json", "foil-requirements.txt")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.update(Path("results/icml") / name for name in
                  ("forecast_cap_transfer.json", "forecast_cap_transfer_check.json"))
+    paths.update(Path("results/icml") / name for name in
+                 ("foil_cap_lock.json", "foil_cap_cal_terms.csv", "foil_cap_test_terms.csv",
+                  "foil_cap_predictions.csv"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
     paths.add(Path("results/icml/sparse_reserve_figure.pdf"))
     manifest = ROOT / "configs/icml/forecast_followthrough_assets.json"

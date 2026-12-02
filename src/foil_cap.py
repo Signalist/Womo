@@ -176,12 +176,13 @@ def summarize():
                 resamples = rng.integers(len(table),size=(30000,len(table)))
             values = table.to_numpy()[resamples].mean(1)
             paired = {}
-            for j,k in enumerate(METHODS[:-2]+("input_cap",)):
+            for k in METHODS[:-2]+("input_cap",):
                 ref = METHODS.index(k)
                 chance = 1-values[:,METHODS.index("forecast_cap")]/values[:,ref]
                 paired[k] = dict(reduction=float(1-mean["forecast_cap"]/mean[k]),
                                  interval=np.quantile(chance,[.0125,.9875]).tolist())
-            model_results[str(shift)] = dict(reynolds_groups=len(table),read_sites=int(arm["read_sites"].sum()),
+            model_results[str(shift)] = dict(reynolds_groups=len(table),
+                                            velocity_vector_reads=int(10*arm["read_sites"].sum()),
                                             mean_mse=mean.to_dict(),contrasts=paired)
         s,a = (model_results[k]["contrasts"] for k in ("4","0"))
         model_results["passes"] = bool(s["full"]["reduction"]>=.02 and s["constant"]["reduction"]>=.01
