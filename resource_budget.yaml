@@ -386,3 +386,9 @@ pressure_summary:
   observed_cpu_seconds: 21.62
   verification: 9595 LPs, 190 nominal solves, 330 pressure-cap decisions and 95 closed rank intervals
   gpu: 0
+
+fixed_cap_linear:
+  budget: 240 serial CPU seconds, 26000 LPs, 95 nominal solves, archived caps only
+  observed_cpu_seconds: 35.40
+  verification: 13926 LPs, 330 exact joint ranks, 660 independent interval checks
+  gpu: 0

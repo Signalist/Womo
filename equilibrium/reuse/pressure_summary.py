@@ -141,15 +141,19 @@ def distinct_masks(masses, background):
     return {i: vector for (_, vector), i in order.items()}
 
 
-def feasible_gap(candidate, alternatives, result, masses, background):
+def rounded_hits(allocation, masses, background):
     projected = []
     for mass, sl in zip(masses, SLICES, strict=True):
-        proportions = np.maximum(0, result.x[sl])
+        proportions = np.maximum(0, allocation[sl])
         if mass:
-            projected.extend(partition(proportions if np.any(proportions) else np.ones(len(proportions)), mass))
+            projected.extend(partition(proportions, mass))
         else:
             projected.extend([0]*len(proportions))
-    evaluated = HITS@np.asarray(projected, dtype=np.int64)+background
+    return HITS@np.asarray(projected, dtype=np.int64)+background
+
+
+def feasible_gap(candidate, alternatives, result, masses, background):
+    evaluated = rounded_hits(result.x, masses, background)
     return int(evaluated[candidate]-max(evaluated[alternatives]))
 
 
@@ -176,13 +180,9 @@ def exact_domination(candidate, alternatives, result, masses, background):
     return False
 
 
-def rank_bounds(row):
+def winner_witnesses(row, distinct):
     masses = row["mass"]
     background = np.asarray(row["background"], dtype=np.int64)
-    distinct = distinct_masks(masses, background)
-    if len(distinct) == 1:
-        return dict(classes=1, essential=1, unknown=0, rank_lo=0, rank_hi=0,
-                    rank_gap_0001=0, rank_gap_001=0)
     eq = np.column_stack((GROUPS, np.zeros(len(masses))))
     witnesses = {}
     unresolved = []
@@ -198,6 +198,15 @@ def rank_bounds(row):
             witnesses[i] = gap
         elif not exact_domination(i, other, result, masses, background):
             unresolved.append(i)
+    return witnesses, unresolved
+
+
+def rank_bounds(row):
+    distinct = distinct_masks(row["mass"], row["background"])
+    if len(distinct) == 1:
+        return dict(classes=1, essential=1, unknown=0, rank_lo=0, rank_hi=0,
+                    rank_gap_0001=0, rank_gap_001=0)
+    witnesses, unresolved = winner_witnesses(row, distinct)
     selected = dict(rank_lo=list(witnesses), rank_hi=[*witnesses, *unresolved],
                     rank_gap_0001=[i for i, gap in witnesses.items() if gap*10000 > Q],
                     rank_gap_001=[i for i, gap in witnesses.items() if gap*1000 > Q])
