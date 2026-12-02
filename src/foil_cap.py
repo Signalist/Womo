@@ -89,8 +89,12 @@ def scores(stage,workers,threads):
         locked = read(LOCK)
         assert locked["authority"]==authority()
     records = [r for r in read(WINDOWS) if r["phase"]==stage]
-    chunks = np.array_split(np.array(records,dtype=object),max(1,workers//2))
-    jobs = [(name,list(chunk),threads) for name in MODELS for chunk in chunks]
+    # U-Net dominates CPU time. Reserve one in eight workers for DeepONet.
+    deep_workers = max(1,workers//8)
+    num_chunks = dict(zip(MODELS,(max(1,workers-deep_workers),deep_workers)))
+    jobs = [(name,list(chunk),threads) for name in MODELS
+            for chunk in np.array_split(np.array(records,dtype=object),num_chunks[name])
+            if len(chunk)]
     with ProcessPoolExecutor(workers) as pool:
         outcomes = [r for cohort in pool.map(score_worker,jobs) for r in cohort]
     frame = pd.DataFrame(outcomes).sort_values(["model","re","sim","start","shift"])
