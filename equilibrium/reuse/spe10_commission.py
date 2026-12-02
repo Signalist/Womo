@@ -1,7 +1,6 @@
 """Choose a single pressure-qualification layout for a family of outlet settings."""
 
 import argparse
-import csv
 from itertools import combinations
 import json
 from pathlib import Path
@@ -23,7 +22,8 @@ from saigup_layout_transfer import (
     test_placement,
     write_rows,
 )
-from saigup_meter_error import PairEnvelope, worst_report
+from saigup_layout_transfer import timed_service
+from saigup_meter_error import PairEnvelope, bounds, decisions, worst_report
 from spe10 import ASCII, DIGEST
 
 M = 24
@@ -160,10 +160,102 @@ def commission(archive, out):
     write_rows(out / "spe10-commission-setup.csv", "layer suite_s", timings)
 
 
+def grade(archive, lock, out):
+    begin = perf_counter()
+    raw = fields(archive)
+    decode = perf_counter() - begin
+    records = json.loads(lock.read_text())
+    assert [tuple(v["plate"]) for v in records] == list(PLATES)
+    summary, details, timing = [], [], []
+    for record in records:
+        plate = record["plate"]
+        for banks in TEST:
+            begin = perf_counter()
+            net = network(raw, plate, banks)
+            geometry = perf_counter() - begin
+            a, b, g, src, m, r = net
+            nominal, q = flow(net)
+            independent = fixed_head(a, b, g, src)
+            cap = nominal + 2 * r / m**2
+            refcap = independent + 2 * r / m**2
+            np.testing.assert_allclose(nominal, independent, rtol=2e-8, atol=0)
+            pressure = []
+            for j in range(m - 1):
+                change = g.copy()
+                change[j : j + 2] *= 0.5
+                head, _ = fixed_flux(a, b, change, src)
+                reference = fixed_head(a, b, change, src)
+                np.testing.assert_allclose(reference, head[src], rtol=2e-8, atol=0)
+                assert (reference <= refcap) == (head[src] <= cap)
+                pressure.append(reference)
+            labels = np.where(np.array(pressure) <= refcap, 1, -1)
+            _, actual, _, centered, final, _, _, elapsed = service(net, "full", 0.0, False, 1.0, 2)
+            np.testing.assert_allclose(actual, pressure, rtol=2e-8, atol=0)
+            assert np.array_equal(final, labels)
+            bank_id = "-".join(map(str, banks))
+            timing.append(
+                (plate[0], bank_id, "full", decode, geometry, elapsed, np.count_nonzero(centered == 0))
+            )
+            for name, rule in record["rules"].items():
+                groups = rule["meters"]
+                z = np.array([sum(q[g]) for g in groups])
+                envelope = PairEnvelope(m, groups)
+                sturdy, hit, signs = worst_report(z, envelope, (nominal, r, cap), "relative", PRIMARY)
+                adverse = decisions(
+                    envelope, *bounds(z * (1 + PRIMARY * signs), PRIMARY, "relative", False), nominal, r, cap
+                )[0]
+                assert np.count_nonzero(adverse) == hit
+                for verdict in (adverse, sturdy):
+                    assert np.all((verdict == 0) | (verdict == labels))
+                scores = LocalScore(q, nominal / r, PRIMARY)
+                guaranteed = np.count_nonzero(sturdy)
+                assert scores.count(groups) <= guaranteed <= hit
+                final, nfallback, elapsed = timed_service(net, groups)
+                assert np.array_equal(final, labels)
+                summary.append(
+                    (
+                        plate[0],
+                        bank_id,
+                        name,
+                        len(groups),
+                        sum(map(len, groups)),
+                        rule["commission_reports"],
+                        int((sturdy == 1).sum()),
+                        int((sturdy == -1).sum()),
+                        int(hit),
+                        ",".join(map(str, signs)),
+                    )
+                )
+                for i, (p, truth, robust, observed) in enumerate(
+                    zip(pressure, labels, sturdy, adverse, strict=True)
+                ):
+                    details.append((plate[0], bank_id, i, name, cap, p, truth, robust, observed))
+                timing.append((plate[0], bank_id, name, decode, geometry, elapsed, nfallback))
+    write_rows(
+        out / "spe10-commission-outcomes.csv",
+        "layer banks rule reports constituents commissioning pass reject witness_count signs",
+        summary,
+    )
+    write_rows(
+        out / "spe10-commission-pressure.csv",
+        "layer banks inlet rule cap fixed_head_pressure truth robust adverse",
+        details,
+    )
+    write_rows(
+        out / "spe10-commission-service.csv",
+        "layer banks rule decode_s geometry_s nominal_screen_and_fallback_s centered_fallbacks",
+        timing,
+    )
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("mode", choices=["lock"])
+    p.add_argument("mode", choices=["lock", "grade"])
     p.add_argument("archive", type=Path)
     p.add_argument("--output", type=Path, default=ROOT)
+    p.add_argument("--lock-file", type=Path, default=ROOT / "spe10-commission-lock.json")
     args = p.parse_args()
-    commission(args.archive, args.output)
+    if args.mode == "lock":
+        commission(args.archive, args.output)
+    else:
+        grade(args.archive, args.lock_file, args.output)
