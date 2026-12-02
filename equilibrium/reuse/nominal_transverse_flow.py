@@ -98,6 +98,48 @@ def verify_local_reads(center, phi, lateral, cross, edges, energy_error, reserve
           f"{pressure_checks} dual-assembly pressure profiles.")
 
 
+def verify_spaced_windows(window):
+    """Check which physical reads each reconstructed half-window uses."""
+    width, branches = len(window) // 2, len(window)
+    identity = np.eye(branches, dtype=int)
+    for k in range(1, width + 1):
+        anchors = [i * width // k for i in range(k)]
+        decoding = {}
+        branch_indices = []
+        # Last column multiplies the exact regional total.
+        columns = k + 2 * (width - k) + 1
+        for i, left in enumerate(anchors):
+            right = anchors[i + 1] if i + 1 < k else width
+            middle = (left + right) // 2
+            forward = np.zeros(columns, dtype=int)
+            forward[i] = 1
+            backward = np.zeros(columns, dtype=int)
+            if right == width:
+                backward[-1], backward[0] = 1, -1
+            else:
+                backward[i + 1] = 1
+            decoding[left] = forward.copy()
+            for j in range(left, middle):
+                offset = k + len(branch_indices)
+                branch_indices.extend((j, j + width))
+                forward[offset:offset + 2] = (-1, 1)
+                decoding[j + 1] = forward.copy()
+            for j in range(right - 1, middle, -1):
+                offset = k + len(branch_indices)
+                branch_indices.extend((j, j + width))
+                backward[offset:offset + 2] = (1, -1)
+                decoding[j] = backward.copy()
+        assert len(set(branch_indices)) == len(branch_indices) == 2 * (width - k)
+        reports = np.vstack((window[anchors], identity[branch_indices], identity.sum(axis=0)))
+        decoder = np.stack([decoding[j] for j in range(width)])
+        np.testing.assert_array_equal(decoder @ reports, window[:width])
+        assert np.all(abs(decoder[:, :k]).sum(axis=1) == 1)
+        max_branch_error = abs(decoder[:, k:-1]).sum(axis=1).max()
+        largest_gap = (width + k - 1) // k
+        assert max_branch_error == 2 * (largest_gap // 2)
+    print(f"Checked all {width} equally spaced window budgets and their error coefficients.")
+
+
 def verify_mixed_reads():
     """Check the mixed scalar-read frontier using exact integer window rows."""
     size = len(RINGS[0])
@@ -123,6 +165,7 @@ def verify_mixed_reads():
         assert len(signatures) == len(unmeasured) == max(1, 2 * k)
         np.testing.assert_array_equal(decoded, window[:WIDTH])
         np.testing.assert_array_equal(total - decoded, window[WIDTH:])
+    verify_spaced_windows(window)
     all_ring_options = [size - max(1, 2 * k) for k in range(WIDTH + 1)]
     minimum = [min(all_ring_options[a] + all_ring_options[b]
                    for a in range(WIDTH + 1) for b in range(WIDTH + 1) if a + b <= k)
