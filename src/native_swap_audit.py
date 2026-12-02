@@ -50,13 +50,17 @@ def velocity(row):
     return data
 
 
-def field_scores(data):
+def field_forecasts(data):
     # Independent tiles use the two issued frames as common forecast context.
     patches = (data.astype(np.float64).reshape(3,32,8,64,8,2)
                .transpose(1,3,0,2,4,5).reshape(-1,3,8,8,2))
     earlier, now, target = patches.transpose(1,0,2,3,4)
     increments = np.array([0.,.5,1.])
     forecasts = now[...,None] + (now-earlier)[...,None]*increments
+    return forecasts,target
+
+
+def field_rank(forecasts,target):
     visible = target[:,1::4,1::4]
     probe_loss = ((forecasts[:,1::4,1::4]-visible[...,None])**2).mean(axis=3).reshape(-1,4,3)
     winner = probe_loss.mean(axis=1).argmin(axis=1)
@@ -64,8 +68,14 @@ def field_scores(data):
     diffs = probe_loss-selected
     margin = diffs.mean(axis=1)/(diffs.std(axis=1,ddof=1)/2+1e-12)
     margin[np.arange(len(winner)),winner] = np.inf
+    return margin.min(axis=1),winner
+
+
+def field_scores(data):
+    forecasts,target = field_forecasts(data)
+    margin,winner = field_rank(forecasts,target)
     full = ((forecasts-target[...,None])**2).mean(axis=(1,2,3))
-    return margin.min(axis=1), full[np.arange(len(winner)),winner]-full.min(axis=1)
+    return margin, full[np.arange(len(winner)),winner]-full.min(axis=1)
 
 
 def audit(scores, loss, seed, prefix, full):

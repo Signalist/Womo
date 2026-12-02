@@ -43,7 +43,7 @@ def source_manifest():
     SOURCE.write_text(json.dumps(records, indent=2) + "\n")
 
 
-def replay_window(issued, anchor, target, transform):
+def replay_rank(issued, anchor, target, transform):
     # The four-frame ranking can be computed on an array with the suffix erased.
     prefix = target.copy()
     prefix[:, 12:] = anchor[:, 12:]
@@ -55,6 +55,11 @@ def replay_window(issued, anchor, target, transform):
     std_gap = gap / np.take_along_axis(sd, PAIR_ID[winner], axis=1)
     std_gap[np.arange(len(values)), winner] = np.inf
     confidence = std_gap.min(axis=1)
+    return confidence,winner
+
+
+def replay_window(issued, anchor, target, transform):
+    confidence,winner = replay_rank(issued,anchor,target,transform)
     full = ((target[..., None] - issued)**2).mean(axis=1)
     loss = full[np.arange(len(values)), winner] - full.min(axis=1)
     return confidence, loss
@@ -144,7 +149,7 @@ def outcome(year, conf, regret):
                 direct_margin_gate=bool(direct>0 and main["expected_corrections"]>=1.05*direct))
 
 
-def archive_windows(records, year):
+def archive_windows(records, year, evaluator=replay_window):
     ROOT.mkdir(parents=True, exist_ok=True)
     fit, old = [json.loads(p.read_text()) for p in (FIT, OLD)]
     transform = system(np.asarray(old["moments"]["covariance"])[:18,:18], SUBSETS)
@@ -157,7 +162,7 @@ def archive_windows(records, year):
             metadata.append(dict(unit=key[1], exclusion="publisher HTTP 404"))
             continue
         path = fetch(key)
-        row, scores = weather_case(key, path, fit, old, transform, "archive", replay_window)
+        row, scores = weather_case(key, path, fit, old, transform, "archive", evaluator)
         if row["sha256"] != record["sha256"]:
             raise ValueError(f"Unexpected source revision at {key}")
         metadata.append(row)
