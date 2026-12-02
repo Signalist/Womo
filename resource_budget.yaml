@@ -481,3 +481,8 @@ four_inlet_commissioning:
   data: six SPE10 plates and eleven Herten/Descalvado sections, 24 commissioning and 32 holdout settings per plate
   purpose: pressure-label transfer, all single-pilot controls, equal-price randomization, lower-order calibration regret and full-operator service comparison
   decision: retain both site-level nulls and every nonzero calibration ambiguity
+paid_flow_commissioning:
+  compute: one single-thread CPU process per family and stage, no GPU
+  cap: 180 CPU seconds per family per lock, grade, or diagnostic stage
+  work: 23 plates and mapped sections, 24 commissioning and 32 service settings per plate
+  decision: check frozen 0.345 regret tolerance and 5 percent calibration-report savings against informed controls
