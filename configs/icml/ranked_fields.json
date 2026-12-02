@@ -1,0 +1,258 @@
+[
+  {
+    "dataset": "shear_flow",
+    "source_url": "https://users.flatironinstitute.org/~polymathic/data/the_well/datasets/shear_flow/data/test/shear_flow_Reynolds_1e5_Schmidt_1e0.hdf5",
+    "revision": "Flatiron v2.0 (October 2026)",
+    "license": "CC-BY-4.0",
+    "trajectory": 0,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1.9999999999999998,
+      2.4,
+      2.8
+    ],
+    "source_etag": "\"6acb56c7-64007b38\"",
+    "sha256": "7c61013513debeb504a8bbf09392334ce3c213f3c426e0405ba2a6a7c20896bc",
+    "filename": "ranked_shear_flow_Reynolds_1e5_Schmidt_1e0_0.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      859857720,
+      864052024,
+      868246328
+    ]
+  },
+  {
+    "dataset": "shear_flow",
+    "source_url": "https://users.flatironinstitute.org/~polymathic/data/the_well/datasets/shear_flow/data/test/shear_flow_Reynolds_1e5_Schmidt_1e0.hdf5",
+    "revision": "Flatiron v2.0 (October 2026)",
+    "license": "CC-BY-4.0",
+    "trajectory": 1,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1.9999999999999998,
+      2.4,
+      2.8
+    ],
+    "source_etag": "\"6acb56c7-64007b38\"",
+    "sha256": "407abe5a9f22da75f86076487a1229d7320bfd8dc118fb8b0013e9cf0138a482",
+    "filename": "ranked_shear_flow_Reynolds_1e5_Schmidt_1e0_1.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      1069572920,
+      1073767224,
+      1077961528
+    ]
+  },
+  {
+    "dataset": "shear_flow",
+    "source_url": "https://users.flatironinstitute.org/~polymathic/data/the_well/datasets/shear_flow/data/test/shear_flow_Reynolds_1e5_Schmidt_1e0.hdf5",
+    "revision": "Flatiron v2.0 (October 2026)",
+    "license": "CC-BY-4.0",
+    "trajectory": 2,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1.9999999999999998,
+      2.4,
+      2.8
+    ],
+    "source_etag": "\"6acb56c7-64007b38\"",
+    "sha256": "d7024d575c18e074c8c8bb31649fb160135b63ae8e88eec305fba2ff9984573e",
+    "filename": "ranked_shear_flow_Reynolds_1e5_Schmidt_1e0_2.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      1279288120,
+      1283482424,
+      1287676728
+    ]
+  },
+  {
+    "dataset": "shear_flow",
+    "source_url": "https://users.flatironinstitute.org/~polymathic/data/the_well/datasets/shear_flow/data/test/shear_flow_Reynolds_1e5_Schmidt_1e0.hdf5",
+    "revision": "Flatiron v2.0 (October 2026)",
+    "license": "CC-BY-4.0",
+    "trajectory": 3,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1.9999999999999998,
+      2.4,
+      2.8
+    ],
+    "source_etag": "\"6acb56c7-64007b38\"",
+    "sha256": "6d98a01354137805d03d43562e454a8590f9b42919e95bb5c960c0e81bf0a236",
+    "filename": "ranked_shear_flow_Reynolds_1e5_Schmidt_1e0_3.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      1489003320,
+      1493197624,
+      1497391928
+    ]
+  },
+  {
+    "dataset": "planetswe",
+    "source_url": "https://huggingface.co/datasets/polymathic-ai/planetswe/resolve/33eabc3e7e33454644ce5c10aee76b2e22605abd/data/test/planetswe_IC36_s2.hdf5",
+    "revision": "33eabc3e7e33454644ce5c10aee76b2e22605abd",
+    "license": "CC-BY-4.0",
+    "trajectory": 0,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1280.008056640625,
+      1284.0106201171875,
+      1288.01318359375
+    ],
+    "source_etag": null,
+    "sha256": "e55bc1035b11af1ca873ac5f1b1508cc46843dadf27f0fcb7741a85479171cd9",
+    "filename": "ranked_planetswe_IC36_s2_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
+  },
+  {
+    "dataset": "planetswe",
+    "source_url": "https://huggingface.co/datasets/polymathic-ai/planetswe/resolve/33eabc3e7e33454644ce5c10aee76b2e22605abd/data/test/planetswe_IC37_s2.hdf5",
+    "revision": "33eabc3e7e33454644ce5c10aee76b2e22605abd",
+    "license": "CC-BY-4.0",
+    "trajectory": 0,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1280.0089111328125,
+      1284.010986328125,
+      1288.012939453125
+    ],
+    "source_etag": null,
+    "sha256": "20c5ce8654334d4ce99b31729959a141993a8de06a0a975bae6929bd19a8b24d",
+    "filename": "ranked_planetswe_IC37_s2_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
+  },
+  {
+    "dataset": "planetswe",
+    "source_url": "https://huggingface.co/datasets/polymathic-ai/planetswe/resolve/33eabc3e7e33454644ce5c10aee76b2e22605abd/data/test/planetswe_IC38_s2.hdf5",
+    "revision": "33eabc3e7e33454644ce5c10aee76b2e22605abd",
+    "license": "CC-BY-4.0",
+    "trajectory": 0,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1280.0135498046875,
+      1284.0130615234375,
+      1288.0009765625
+    ],
+    "source_etag": null,
+    "sha256": "57afb8c2f5a0c72518dff2c98a44690e99e8d05d15f7d62a73df77e4470b80b8",
+    "filename": "ranked_planetswe_IC38_s2_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
+  },
+  {
+    "dataset": "planetswe",
+    "source_url": "https://huggingface.co/datasets/polymathic-ai/planetswe/resolve/33eabc3e7e33454644ce5c10aee76b2e22605abd/data/test/planetswe_IC39_s2.hdf5",
+    "revision": "33eabc3e7e33454644ce5c10aee76b2e22605abd",
+    "license": "CC-BY-4.0",
+    "trajectory": 0,
+    "frames": [
+      20,
+      24,
+      28
+    ],
+    "times": [
+      1280.0157470703125,
+      1284.000732421875,
+      1288.015625
+    ],
+    "source_etag": null,
+    "sha256": "10a5501509f51c9ad5e9849bcbc09ba4d76ed0472023d7b8991f66c3556c3ff9",
+    "filename": "ranked_planetswe_IC39_s2_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
+  }
+]
