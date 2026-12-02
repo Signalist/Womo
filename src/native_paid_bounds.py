@@ -69,8 +69,7 @@ def first_true(low, high, predicate):
     return low
 
 
-def bounds(size, pilots, successes):
-    alpha = 0.05 / 16
+def bounds(size, pilots, successes, alpha=0.05/16):
     low, high = int(successes), int(size - pilots + successes)
     lo = first_true(low, high, lambda k: hypergeom.sf(successes - 1, size, k, pilots) > alpha)
     hi = first_true(low, high + 1, lambda k: hypergeom.cdf(successes, size, k, pilots) <= alpha) - 1
@@ -154,29 +153,34 @@ def outcome(year, conf, regret):
                 direct_margin_gate=bool(direct>0 and main["expected_corrections"]>=1.05*direct))
 
 
+def archive_windows(records, year):
+    fit, old = [json.loads(p.read_text()) for p in (FIT, OLD)]
+    transform = system(np.asarray(old["moments"]["covariance"])[:18,:18], SUBSETS)
+    observations, metadata = [], []
+    for record in records:
+        key = record["key"]
+        if key[2] != year:
+            continue
+        if "unavailable" in record:
+            metadata.append(dict(unit=key[1], exclusion="publisher HTTP 404"))
+            continue
+        path = fetch(key)
+        row, scores = weather_case(key, path, fit, old, transform, "archive", replay_window)
+        if row["sha256"] != record["sha256"]:
+            raise ValueError(f"Unexpected source revision at {key}")
+        metadata.append(row)
+        if scores is not None:
+            observations.append(scores)
+    confidence, losses = (np.concatenate(v) for v in zip(*observations))
+    return metadata, confidence, losses
+
+
 def run():
     records = json.loads(SOURCE.read_text())
     assert [r["key"] for r in records] == [list(key) for key in keys()]
-    fit, old = [json.loads(p.read_text()) for p in (FIT, OLD)]
-    transform = system(np.asarray(old["moments"]["covariance"])[:18,:18], SUBSETS)
     result = {}
     for year in (2011, 2025):
-        observations, metadata = [], []
-        for record in records:
-            key = record["key"]
-            if key[2] != year:
-                continue
-            if "unavailable" in record:
-                metadata.append(dict(unit=key[1], exclusion="publisher HTTP 404"))
-                continue
-            path = fetch(key)
-            row, scores = weather_case(key, path, fit, old, transform, "archive", replay_window)
-            if row["sha256"] != record["sha256"]:
-                raise ValueError(f"Unexpected source revision at {key}")
-            metadata.append(row)
-            if scores is not None:
-                observations.append(scores)
-        confidence, losses = (np.concatenate(v) for v in zip(*observations))
+        metadata, confidence, losses = archive_windows(records, year)
         result[str(year)] = dict(sources=metadata, **outcome(year, confidence, losses))
     RESULT.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
 
