@@ -15,6 +15,7 @@ from saigup_meter_error import PairEnvelope, bounds, decisions, worst_report
 
 STARTS = (0, 30, 60, 90)
 LAYERS = (5, 15)
+PRICE_LAYERS = tuple(k for k in range(20) if k not in (5, 10, 15))
 PRIMARY = 0.0025
 FREE, SINGLE, DOUBLE = 0, 1, 2
 
@@ -126,11 +127,15 @@ def test_placement():
                 assert score.optimize(budget, kinds) == brute
 
 
-def donor_layouts(shares, ratio, m):
+def donor_score(shares, ratio, m):
     # Integrate the same donor mass over the new rank-bin boundaries.
     cumulative = np.r_[0.0, np.cumsum(shares)] / sum(shares)
     estimate = np.diff(np.interp(np.linspace(0, 1, m + 1), np.linspace(0, 1, len(cumulative)), cumulative))
-    score = LocalScore(estimate, ratio, PRIMARY)
+    return LocalScore(estimate, ratio, PRIMARY)
+
+
+def donor_layouts(shares, ratio, m):
+    score = donor_score(shares, ratio, m)
     prior = layouts(m)
     groups = score.optimize(4, (DOUBLE,))
     result = {
@@ -149,6 +154,64 @@ def donor_layouts(shares, ratio, m):
         name: {"groups": [list(map(int, g)) for g in placement], "proxy_score": score.count(placement)}
         for name, placement in result.items()
     }
+
+
+def priced_layouts(shares, ratio, m):
+    score = donor_score(shares, ratio, m)
+
+    def cost(groups):
+        return (len(groups) + 1.5 * (m - 1 - score.count(groups)), len(groups))
+
+    budgets = range(9)
+    direct = [score.optimize(k, (SINGLE,)) for k in budgets]
+    mixed = min((score.optimize(k, (SINGLE, DOUBLE)) for k in budgets), key=cost)
+    centered = [tuple((j,) for j in range((m - k) // 2, (m - k) // 2 + k)) for k in budgets]
+    result = {
+        "zero": (),
+        "priced-direct": min(direct, key=cost),
+        "priced-mixed": mixed,
+        "priced-center": min(centered, key=cost),
+        "eight-direct": direct[-1],
+        "mixed-constituents": tuple((i,) for group in mixed for i in group),
+    }
+    return {
+        name: {"groups": [list(map(int, g)) for g in groups], "proxy_score": score.count(groups)}
+        for name, groups in result.items()
+    }
+
+
+def price_lock(archive, out):
+    test_placement()
+    donor = read_source(archive, 10)
+    reference = {}
+    times, specs, cached = [], [], {}
+    for start in STARTS:
+        begin = perf_counter()
+        network = strip(*donor, start)
+        p, q = flow(network)
+        reference[start] = (q, p / network[-1], perf_counter() - begin)
+    for layer in PRICE_LAYERS:
+        data = read_source(archive, layer)
+        for start in STARTS:
+            try:
+                m = strip(*data, start)[4]
+            except ValueError as exc:
+                specs.append({"start": start, "layer": layer, "failed": str(exc)})
+                continue
+            q, ratio, seconds = reference[start]
+            begin = perf_counter()
+            reused = (start, m) in cached
+            if not reused:
+                cached[start, m] = priced_layouts(q, ratio, m)
+            times.append((layer, start, m, seconds, int(reused), perf_counter() - begin))
+            specs.append({"start": start, "layer": layer, "ports": m, "rules": cached[start, m]})
+    records = [json.dumps(s, sort_keys=True, separators=(",", ":")) for s in specs]
+    (out / "saigup-priced-lock.json").write_text("[\n" + ",\n".join(records) + "\n]\n")
+    write_rows(
+        out / "saigup-priced-setup.csv",
+        "layer strip ports donor_geometry_and_solve_s reused selection_s",
+        times,
+    )
 
 
 def lock(archive, out):
@@ -195,11 +258,12 @@ def timed_service(network, groups):
     return final, int(np.count_nonzero(decision == 0)), perf_counter() - begin
 
 
-def grade(archive, lock_path, out):
+def grade(archive, lock_path, out, priced=False):
     rows, results, timing = [], [], []
     specs = json.loads(lock_path.read_text())
-    assert [(s["start"], s["layer"]) for s in specs] == [(a, k) for a in STARTS for k in LAYERS]
-    for layer in LAYERS:
+    layers = PRICE_LAYERS if priced else LAYERS
+    assert sorted((s["layer"], s["start"]) for s in specs) == sorted((k, a) for k in layers for a in STARTS)
+    for layer in layers:
         begin = perf_counter()
         data = read_source(archive, layer)
         read_s = perf_counter() - begin
@@ -237,7 +301,7 @@ def grade(archive, lock_path, out):
                 final, checked, elapsed = timed_service(network, groups)
                 assert np.array_equal(final, labels)
                 timing.append((layer, start, name, read_s, geometry_s, elapsed, checked))
-                for t in (0.0, PRIMARY, 0.01):
+                for t in (PRIMARY,) if priced else (0.0, PRIMARY, 0.01):
                     guaranteed, witnessed, signs = worst_report(
                         values, envelope, (nominal, r, cap), "relative", t
                     )
@@ -285,18 +349,19 @@ def grade(archive, lock_path, out):
                                 center[j],
                             )
                         )
+    prefix = "saigup-priced" if priced else "saigup-layout"
     write_rows(
-        out / "saigup-layout-comparison.csv",
+        out / f"{prefix}-comparison.csv",
         "layer strip targets method tolerance reports constituent_ports proxy_primary local pass reject witnessed signs",
         rows,
     )
     write_rows(
-        out / "saigup-layout-decisions.csv",
+        out / f"{prefix}-decisions.csv",
         "layer strip first_port method tolerance cap fixed_head_pressure truth guaranteed adverse centered",
         results,
     )
     write_rows(
-        out / "saigup-layout-service.csv",
+        out / f"{prefix}-service.csv",
         "layer strip method read_layer_s geometry_s nominal_screen_fallback_s fallbacks",
         timing,
     )
@@ -304,12 +369,16 @@ def grade(archive, lock_path, out):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["lock", "grade"])
+    parser.add_argument("mode", choices=["lock", "grade", "price-lock", "price-grade"])
     parser.add_argument("archive", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT)
-    parser.add_argument("--lock-file", type=Path, default=ROOT / "saigup-layout-lock.json")
+    parser.add_argument("--lock-file", type=Path, default=None)
     args = parser.parse_args()
     if args.mode == "lock":
         lock(args.archive, args.output)
+    elif args.mode == "price-lock":
+        price_lock(args.archive, args.output)
     else:
-        grade(args.archive, args.lock_file, args.output)
+        priced = args.mode == "price-grade"
+        name = "saigup-priced-lock.json" if priced else "saigup-layout-lock.json"
+        grade(args.archive, args.lock_file or ROOT / name, args.output, priced)
