@@ -641,5 +641,20 @@
     "sampled_audit_drives_per_object": 3,
     "reserved_evaluation_drives_per_object": 3,
     "clean_source_and_analysis_wall_seconds": 10
+  },
+  "native_stop_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "weather_source_count": 44,
+    "weather_raw_gzip_bytes": 20514553,
+    "gas_publisher_archive_bytes": 204012393,
+    "weather_calibration_units": 18,
+    "weather_test_units": 17,
+    "weather_test_windows": 8067,
+    "gas_calibration_units": 22,
+    "gas_test_units": 18,
+    "gas_test_windows": 3975,
+    "subset_outcomes_per_window": 512,
+    "clean_source_and_analysis_wall_seconds": 48
   }
 }

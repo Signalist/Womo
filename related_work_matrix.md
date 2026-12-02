@@ -16,6 +16,8 @@
 
 电极槽公开档案直接给出每次注流的多通道读数。这里将同协方差优化和固定模型比较转化为可复验的未读注流预测，候选统一使用三次前缀而两个域共用对象先导。KIT4 的电压差带符号但缺复数相位，Aalto 的档案包含两个空槽记录与六种对象条件。[KIT4 作者仪器说明](https://fips.fi/blog/the-d-bar-method-for-electrical-impedance-tomography-experimental-data/) · [Aalto 档案](https://doi.org/10.5281/zenodo.4475417)
 
+分割共形推断提供可交换单位上的标准秩论证，Learn then Test 也能为任意预测器做有限样本风险校准。本文以整站点或整个工况为单位，校准所有读数子集上选错时的最高置信度。它是确保同一单位所有可到达部分状态正确提前决策的最小非负阈值，并且逐单位不超过同时分差带的对应误差。使用同一条读数路径时，这一关系给出读数支配。[分割共形推断](https://doi.org/10.1080/01621459.2017.1307116) · [Learn then Test](https://doi.org/10.1214/24-AOAS1998) · [停止方案](configs/icml/native_stop.md)
+
 主动模型比较已有固定标签预算下提高检验功效的设计，两两独立事件的尾概率也有精确界。本文将两两约束用于具有原生通道的无偏向量核验，给出完整评分协方差的保持与必要条件，并比较同协方差下的实测当期选模代价。两个来源的效果不同。[主动比较](https://proceedings.neurips.cc/paper/2012/hash/92fb0c6d1758261f10d052e6e2c1123c-Abstract.html) · [两两独立概率界](https://arxiv.org/abs/2006.00516)
 
 独立规则的尺度优化与 Neyman 分配共享按平方根分配的数学结构。逐组可变读数预算也属于分层分配。这里的每组成本点来自局部无偏向量分差解码，两个电极的边际与解码联合优化可化为标准矩阵分式凸问题。[整数分层分配](https://www150.statcan.gc.ca/n1/pub/12-001-x/2015002/article/14249/02-eng.htm) · [矩阵分式函数](https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf)

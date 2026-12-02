@@ -32,6 +32,7 @@ for i,(left,right) in enumerate(PAIR_LIST):
     PAIR_ID[left,right] = PAIR_ID[right,left] = i
 PAIR_CONTRAST = BASIS[PAIR_LIST[:,1]]-BASIS[PAIR_LIST[:,0]]
 METHODS = ("decision","bands","fixed","full")
+SECONDARY = ("winner_bands","path_bands")
 ERR_TOL = 1e-12
 
 
@@ -78,10 +79,16 @@ def confidence_and_error(predict,variance,full):
     point = predict[...,PAIR_LIST[:,1]]-predict[...,PAIR_LIST[:,0]]
     standard_error = np.abs(point-observed[:,None])/sd
     stop_score = np.where(wrong[:,:FULL],confidence[:,:FULL],0.).max(axis=1)
-    band_score = standard_error[:,:FULL].max(axis=(1,2))
-    np.testing.assert_array_less(stop_score-band_score,1e-10)
+    band_scores = standard_error.max(axis=2)
+    band_score = band_scores[:,:FULL].max(axis=1)
+    sign = np.where(PAIR_LIST[common_pairs,0]==labels[...,None],1.,-1.)
+    adverse_band = sign*np.take_along_axis((point-observed[:,None])/sd,common_pairs,axis=2)
+    np.put_along_axis(adverse_band,labels[...,None],0.,axis=2)
+    winner_band = adverse_band[:,:FULL].max(axis=(1,2))
+    np.testing.assert_array_less(stop_score-winner_band,1e-10)
+    np.testing.assert_array_less(winner_band-band_score,1e-10)
     np.testing.assert_array_less(regret[:,FULL],ERR_TOL)
-    return labels,confidence,regret,stop_score,band_score
+    return labels,confidence,regret,stop_score,band_score,winner_band,band_scores
 
 
 def path(labels,variance):
@@ -110,21 +117,24 @@ def evaluate(issued,anchor,target,transform):
         exact_gaps = full[:,PAIR_LIST[:,1]]-full[:,PAIR_LIST[:,0]]
         full_read = prediction[:,FULL,PAIR_LIST[:,1]]-prediction[:,FULL,PAIR_LIST[:,0]]
         np.testing.assert_allclose(full_read,exact_gaps,atol=5e-12,rtol=1e-10)
-        labels,margin,regret,stop_score,band_score = confidence_and_error(prediction,variance,full)
+        labels,margin,regret,stop_score,band_score,winner_band,band_scores = confidence_and_error(
+            prediction,variance,full)
         visited = path(labels,variance)
         arrays.append((np.take_along_axis(margin,visited,axis=1),
-                       np.take_along_axis(regret,visited,axis=1),stop_score,band_score))
-    return tuple(np.concatenate([result[i] for result in arrays],axis=0) for i in range(4))
+                       np.take_along_axis(regret,visited,axis=1),stop_score,band_score,
+                       winner_band,np.take_along_axis(band_scores,visited[:,:-1],axis=1).max(axis=1)))
+    return tuple(np.concatenate([result[i] for result in arrays],axis=0) for i in range(len(arrays[0])))
 
 
 def source_row(metadata,data):
     if data is None:
         return metadata,None
-    margin,regret,decision,band = data
+    margin,regret,decision,band,winner_band,path_band = data
     mask = regret[:,:-1]>ERR_TOL
     fixed = int(np.max(np.where(mask,np.arange(1,len(BLOCKS)+1),0)))
     return dict(**metadata, decision_rank=float(decision.max()),band_rank=float(band.max()),
-                fixed_rank=fixed), data
+                fixed_rank=fixed,winner_bands_rank=float(winner_band.max()),
+                path_bands_rank=float(path_band.max())), data
 
 
 def weather_record(job):
@@ -192,7 +202,7 @@ def calibration(rows,alpha):
     units = sorted({row["unit"] for row in cal})
     quantiles = {}
     details = {}
-    for method in METHODS[:3]:
+    for method in (*METHODS[:3],*SECONDARY):
         details[method] = {unit:max(float(row[f"{'band' if method=='bands' else method}_rank"])
                                     for row in cal if row["unit"]==unit) for unit in units}
         quantiles[method] = split_rank(list(details[method].values()),alpha)
@@ -201,12 +211,12 @@ def calibration(rows,alpha):
 
 
 def end_statistics(data,thresholds):
-    confidence,regret,_,_ = data
+    confidence,regret,*_ = data
     n = len(regret)
     full = len(BLOCKS)
     output = {}
-    for method in METHODS:
-        if method in ("decision","bands"):
+    for method in (*METHODS,*SECONDARY):
+        if method in ("decision","bands",*SECONDARY):
             passes = confidence.copy()>thresholds[method]
             passes[:,full] = True
             step = passes.argmax(axis=1)
@@ -219,6 +229,7 @@ def end_statistics(data,thresholds):
                        f"{method}_early":float(np.mean(step<full)),
                        f"{method}_wrong":float(wrong.mean()),
                        f"{method}_any_wrong":int(wrong.any()),
+                       f"{method}_wrong_windows":int(wrong.sum()),
                        f"{method}_regret":float(losses.mean())})
     assert output["decision_reads"]<=output["bands_reads"]+1e-12
     return output
@@ -249,6 +260,18 @@ def summarize(rows,domain,config):
         contrasts[name] = dict(ratio=pooled["decision_reads"]/pooled[name+"_reads"] if pooled[name+"_reads"] else None,
                                interval=np.quantile(targeted[ok]/base[ok],[.025,.975]).tolist() if ok.any() else None)
     unit_wrong = {name:sum(any(int(r[name+"_any_wrong"]) for r in unit) for unit in files) for name in METHODS}
+    extra = {}
+    decision_by_unit = means[:,0]
+    for name in SECONDARY:
+        comparison = np.array([board_mean(unit,name+"_reads") for unit in files])
+        draws_comparison = comparison[samples].mean(axis=1)
+        usable = draws_comparison>0.
+        interval = np.quantile(resampled[usable,0]/draws_comparison[usable],[.025,.975]).tolist() if usable.any() else None
+        extra[name] = dict(mean_reads=float(comparison.mean()),
+                           decision_to_baseline=float(decision_by_unit.mean()/comparison.mean()) if comparison.mean() else None,
+                           interval=interval,
+                           wrong_stop_units=sum(any(int(r[name+"_any_wrong"]) for r in unit) for unit in files))
+    unweighted = {name:sum(int(row[name+"_wrong_windows"]) for row in test) for name in (*METHODS,*SECONDARY)}
     observed_wrong = unit_wrong["decision"]/len(groups)
     registry = dict(bands=.90,fixed=.95)
     count = len(cal_scores["decision"])
@@ -261,7 +284,8 @@ def summarize(rows,domain,config):
                   test_units=len(groups),test_windows=sum(int(r["windows"]) for r in test),
                   thresholds={k:(v if np.isfinite(v) else None) for k,v in thresholds.items()},
                   score_rank=math.ceil((count+1)*(1.-config["alpha"])),pooled=pooled,
-                  wrong_early_stop_units=unit_wrong,read_ratios=contrasts,
+                  wrong_early_stop_units=unit_wrong,wrong_early_stop_windows=unweighted,read_ratios=contrasts,
+                  posthoc_baselines=extra,
                   primary_criterion_met=passed,calibration_unit_scores=cal_scores,
                   excluded={r["source"]:r["exclusion"] for r in rows if not int(r["windows"])})
     write(OUT/f"native_stop_{domain}.json",result)
@@ -283,7 +307,7 @@ def controls():
     target = rng.normal(size=(n,18))
     a_pred,variance = estimates(issued,anchor,target,transform)
     full = ((target[...,None]-issued)**2).mean(axis=1)
-    labels,_,_,decision,bands = confidence_and_error(a_pred,variance,full)
+    labels,_,_,decision,bands,_,_ = confidence_and_error(a_pred,variance,full)
     visited = path(labels,variance)
     checks = 0
     for stage in (1,3,6):

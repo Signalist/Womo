@@ -1,0 +1,7 @@
+{
+  "subset_counts": 512,
+  "masked_path_checks": 48,
+  "conformal_rank_draws": 140,
+  "conformal_misses": 35,
+  "strictly_smaller_confidence_scores": 16
+}

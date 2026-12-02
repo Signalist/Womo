@@ -4,10 +4,10 @@
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb}
-\icmltitlerunning{Unbiased Forecast Audits with Sparse Sensor Readouts}
+\icmltitlerunning{Sparse Forecast Audits and Choices}
 \begin{document}
 \twocolumn[
-\icmltitle{Unbiased Forecast Audits with Sparse Sensor Readouts}
+\icmltitle{Auditing and Choosing Forecasts from Sparse Sensor Readouts}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -18,7 +18,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Sparse sensor records can support both the audit of issued forecasts and the choice of a forecast. We characterize which readout laws preserve the mean and full covariance of an unbiased audit for every target. Three-way selection probabilities can change selection regret at identical covariance. With full-row-rank score maps, the exact worst-case regret multiplier is the largest ratio of new to original mask probability. Under the fixed inverse-probability scorer, no sequential three-group law can adapt to unrestricted values while preserving both score moments. With bounded contributions that share one contrast direction, every three-group response is affine in the difference of two earlier contributions. It can change pair probabilities while preserving score covariance. We give strict squared-loss examples for this case and for adaptation after one reading in four groups. With six reads, static three-group designs lower observed regret by about 2\% on two weather splits and one electrode drive setting. Sequential gains are much smaller or inconclusive in the held-out recordings.
+A sparse sensor record can both audit an issued forecast and inform which forecast to use. We characterize readout laws that preserve the mean and full covariance of an unbiased audit for every target. Matching those moments still allows selection regret to change, and we give sharp limits for static and sequential laws. We then consider ending an audit as soon as its current winner can be used. A calibration score records the highest winning confidence observed at any readout subset where a model was chosen incorrectly. Its rank controls the chance of any wrong early stop within an exchangeable unit, including under adaptive acquisition. The score is pointwise bounded by simultaneous standardized error over all forecast gaps. With the same readout path, it therefore stops no later than calibrated simultaneous bands. In locked weather and gas-array replays it uses 10.8\% and 12.3\% fewer readings than these bands, with a wrong early stop in one of 17 weather station-years and none of 18 gas conditions. Fixed-count controls buy all 18 values.
 \end{abstract}
 \input{channel_theory.tex}
 \section*{Impact Statement}
@@ -32,6 +32,8 @@ OpenAI Codex contributed to hypotheses, proofs, literature search, experiment sp
 \input{joint_decode_appendix.tex}
 \input{native_pair_appendix.tex}
 \section{Configurable directions and panel measurements}\label{app:projection-companion}
+\subsection{Overview of configurable directions and total budgets}
+For a forecast contrast with leading singular values $s_1\geq s_2\geq s_3$, the configurable one-axis minimax risk is $s_1s_2$ exactly when $s_3\leq s_2/2$. Sections~\ref{sec:spectrum} and~\ref{sec:bias} and Appendix~\ref{app:highrank} give the derivations and the noise and bias variants. The panel analysis compares fixed reads per window with variable allocation at the same total budget, and documents the difference between lower audit risk and improved forecast choice (Section~\ref{sec:panels} and Appendix~\ref{app:hard-budget}).
 \input{projection_details.tex}
 \input{panel_evaluation.tex}
 \input{channel_evaluation.tex}
