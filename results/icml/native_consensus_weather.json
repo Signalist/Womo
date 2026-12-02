@@ -1,0 +1,81 @@
+{
+  "domain": "weather",
+  "scheduled": 32,
+  "eligible": 31,
+  "groups": 8,
+  "windows": 17417,
+  "regret": {
+    "product": 0.002100256014725673,
+    "pooled": 0.002054451961496575,
+    "balanced": 0.002057187675306925,
+    "robust": 0.002076934959860466,
+    "oracle": 0.0018528773998766211,
+    "conditional": 0.0013620905124440469
+  },
+  "paired_robust": {
+    "product": {
+      "ratio": 0.9888960894759048,
+      "interval": [
+        0.9849327389670817,
+        0.9922203187742522
+      ],
+      "groups_improved": 8
+    },
+    "pooled": {
+      "ratio": 1.0109435502923676,
+      "interval": [
+        1.0075757788429116,
+        1.0150089571633527
+      ],
+      "groups_improved": 0
+    },
+    "balanced": {
+      "ratio": 1.009599165302502,
+      "interval": [
+        1.0057962205956013,
+        1.0130094061485249
+      ],
+      "groups_improved": 1
+    }
+  },
+  "secondary_mean_rules_to_product": {
+    "pooled": {
+      "ratio": 0.9781912048302928,
+      "interval": [
+        0.9730412677891109,
+        0.9833793039408131
+      ],
+      "groups_improved": 8
+    },
+    "balanced": {
+      "ratio": 0.979493766894712,
+      "interval": [
+        0.974734771040264,
+        0.9850531424890692
+      ],
+      "groups_improved": 8
+    }
+  },
+  "primary_criterion_met": false,
+  "moved_windows": 17390,
+  "mean_certified_radius_across_windows": 0.0002502023770219986,
+  "group_robust_to_product": {
+    "alaska": 0.9923095458012847,
+    "california": 0.9878445929866063,
+    "central_pacific": 0.9893668424611449,
+    "great_lakes": 0.9781111885780455,
+    "gulf_caribbean": 0.9914644570618956,
+    "north_atlantic": 0.9887194622084624,
+    "northeast_pacific": 0.9962050779039893,
+    "western_atlantic": 0.9880134748023308
+  },
+  "numerical_checks": {
+    "max_pair": 2.740863092043355e-16,
+    "max_covariance": 7.632783294297951e-17,
+    "max_white_noise": 2.2551405187698492e-17,
+    "max_lp_gap": 8.722416885986739e-12
+  },
+  "exclusions": {
+    "46069-2025": "no complete window"
+  }
+}

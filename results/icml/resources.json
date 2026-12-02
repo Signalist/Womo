@@ -553,5 +553,17 @@
     "weather_heldout_windows": 13003,
     "electrode_heldout_windows": 1088,
     "clean_source_and_analysis_wall_seconds": 91
+  },
+  "native_consensus_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "weather_source_count_including_pilot": 40,
+    "weather_raw_gzip_bytes": 22550672,
+    "opposite_drive_source_count_including_pilot": 12,
+    "opposite_drive_selected_compressed_bytes": 51427390,
+    "opposite_drive_selected_csv_bytes": 136314596,
+    "weather_heldout_windows": 17417,
+    "electrode_heldout_windows": 780,
+    "clean_source_and_analysis_wall_seconds": 137
   }
 }

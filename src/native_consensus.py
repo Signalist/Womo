@@ -252,6 +252,12 @@ def summarize(rows, domain):
         ci = np.quantile(draws[:, robust]/draws[:, i], [.025, .975])
         paired[against] = dict(ratio=float(total[robust]/total[i]), interval=ci.tolist(),
                                groups_improved=int((pooled[:,robust] < pooled[:,i]).sum()))
+    mean_rule = {}
+    for name in ("pooled", "balanced"):
+        i = METHODS.index(name)
+        ci = np.quantile(draws[:, i]/draws[:, 0], [.025, .975])
+        mean_rule[name] = dict(ratio=float(total[i]/total[0]), interval=ci.tolist(),
+                               groups_improved=int((pooled[:, i] < pooled[:, 0]).sum()))
     supported = len(groups)>=6 if domain=="weather" else len(data)==8
     for name in ("product","balanced"):
         supported = supported and paired[name]["ratio"] <= .99 and paired[name]["interval"][-1] < 1.
@@ -259,6 +265,7 @@ def summarize(rows, domain):
     result = {
         "domain":domain, "scheduled":len(rows), "eligible":len(data), "groups":len(groups), "windows":count,
         "regret":dict(zip(METHODS,total.tolist())), "paired_robust":paired,
+        "secondary_mean_rules_to_product":mean_rule,
         "primary_criterion_met":bool(supported), "moved_windows":sum(int(row["moved"]) for row in data),
         "mean_certified_radius_across_windows":float(sum(
             float(row["certified_radius"])*int(row["windows"]) for row in data)/count),

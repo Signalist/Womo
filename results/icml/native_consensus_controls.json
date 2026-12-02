@@ -1,0 +1,7 @@
+{
+  "exact_superlevel_boundary": 0.9999999999999998,
+  "opposed_scenarios_robust_gain": 0.0,
+  "agreeing_scenarios_feasible_gain": 0.1047565601747366,
+  "agreeing_optimality_gap": 1.937061622214742e-12,
+  "chosen_policy_certified_radius": 0.6324555320336732
+}

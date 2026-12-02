@@ -175,3 +175,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 在非零通道评分块下逐目标保持完整评分协方差等价于固定抽样的所有两组概率,VERIFIED,configs/icml/native_triplet.md,native-triplet-moments,results/icml/native_triplet_checks.json,paper/icml2027/joint_decode_appendix.tex
 完全相同评分协方差下三组联合抽样在新天气留出降低当期选错代价2.07%,VERIFIED,configs/icml/native_triplet.json,native-triplet-weather,results/icml/native_triplet_sites.csv,results/icml/native_triplet.json
 相同的试点选择算法在新ScioSpec半径文件达到2%选错代价降低并排除零效应,INCONCLUSIVE,configs/icml/native_triplet_electrode.json,native-triplet-electrode,results/icml/native_triplet_electrode_files.csv,results/icml/native_triplet_electrode.json
+保持两两抽样概率时共同严格收益的精确半径等于投影成本凸包到零的距离,VERIFIED,configs/icml/native_consensus.md,native-consensus-radius,results/icml/native_consensus_controls.json,paper/icml2027/joint_decode_appendix.tex
+新天气和对置电极上同配额最坏来源规则优于平均来源规则,FAILED,configs/icml/native_consensus.json,native-consensus-primary,results/icml/native_consensus_weather_files.csv,results/icml/native_consensus_weather.json
+对置驱动留出中原128邻居规则在相同评分协方差和六读数下降低当期选错代价2.17%,VERIFIED,configs/icml/native_consensus.json,native-consensus-opposite-secondary,results/icml/native_consensus_electrode_files.csv,results/icml/native_consensus_electrode.json

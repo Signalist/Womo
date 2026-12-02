@@ -77,6 +77,9 @@ Fetches only the 22 locked adjacent-drive CSV members of the CC BY 4.0 Rostock s
 Decision regret at identical pairwise sampling moments: bash configs/icml/channel_analysis.sh native-triplet
 Rebuilds the locked three-group comparison for 35 NOAA station-years, the original pilot, and six previously unopened ScioSpec radius files. It enumerates every six-scalar mask, checks all pair marginals and the full score covariance, and checks the same result by direct squared losses. A second linear program independently verifies representative designs with all pair constraints. The oracle uses the hidden target only for a possible-effect diagnostic. Offline stats rebuilds the paired geographical and radius intervals. Use --full-archive if ScioSpec range requests are unavailable.
 
+Pilot agreement at fixed score covariance: bash configs/icml/channel_analysis.sh native-consensus
+Fetches 32 registered NOAA station-years and 12 registered opposite-drive ScioSpec CSV members, plus the original weather pilot. Replays the pooled, equal-source, and maximin pilot calculations with all pair probabilities fixed. Reports the two held-out primary outcomes and the pooled and balanced secondary comparisons. The source controls verify the projected uncertainty threshold on exact examples. Use --full-archive if ScioSpec range requests are unavailable.
+
 Independent variable-budget and noise comparison: bash configs/icml/channel_analysis.sh native-budget
 Refetches the ten pilot and steady-context ScioSpec members. The same forecasts and coupled law are replayed. A convex certificate checks the optimal two-trace decoder and law within each group. A separate linear program checks the calibration allocation and the held-out retrospective cost envelope. The fixed-product noise price uses a primal-dual bound and drops the worst residual constraint. It neither modifies the existing holdout nor measures live acquisition.
 
