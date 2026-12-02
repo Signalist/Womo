@@ -98,6 +98,44 @@ def verify_local_reads(center, phi, lateral, cross, edges, energy_error, reserve
           f"{pressure_checks} dual-assembly pressure profiles.")
 
 
+def verify_noisy_pressure_pair(center, phi, lateral, cross, edges, cut_error):
+    """Construct opposite promised verdicts with a common noisy report."""
+    epsilon = F(1, 6400)
+    gap = TARGET - SAFE - cut_error / BETA
+    ambiguity_threshold = (TARGET - SAFE + cut_error / BETA) / (2 * WIDTH)
+    assert ambiguity_threshold < epsilon and 5 * epsilon < gap / 2
+    assert gap / 2 - 5 * epsilon == F(1, 19200)
+    uninstrumented = RINGS[1]
+    target = set(uninstrumented[:WIDTH])
+    baseline_shift = (SAFE - F(WIDTH, N)) / WIDTH
+    smallest_at_upper_edge = F(1, N) - baseline_shift - 2 * F(1, 6000)
+    assert smallest_at_upper_edge > max(lateral)
+    passing, rejecting = list(center), list(center)
+    for i in uninstrumented:
+        sign = 1 if i in target else -1
+        passing[i] += sign * baseline_shift
+        rejecting[i] = passing[i] + sign * 2 * epsilon
+    for state in (passing, rejecting):
+        assert all(v > max(0, leakage) for v, leakage in zip(state, lateral, strict=True))
+        assert all(sum(state[j] for j in ring) == F(1, 2) for ring in RINGS)
+    common = [(a + b) / 2 for a, b in zip(passing, rejecting, strict=True)]
+    assert all(abs(q - y) <= epsilon for state in (passing, rejecting)
+               for q, y in zip(state, common, strict=True))
+    for window in MASKS:
+        if window.isdisjoint(uninstrumented):
+            assert sum(passing[i] for i in window) == sum(rejecting[i] for i in window)
+    hits = [max(sum(state[i] for i in window) for window in MASKS)
+            for state in (passing, rejecting)]
+    assert hits[0] == SAFE and hits[1] - cut_error / BETA > TARGET
+    pressures = [check_pressure(state, phi, lateral, cross, *edges)[0]
+                 for state in (passing, rejecting)]
+    assert pressures[0] <= float(pressure_from_hit(BETA * SAFE, ACTIVE_DROP))
+    assert pressures[1] > float(pressure_from_hit(BETA * TARGET, ACTIVE_DROP))
+    print(f"Common noisy report at {epsilon}: peak hits {hits[0]}, {hits[1]}, "
+          f"peak pressures {pressures[0]:.10f}, {pressures[1]:.10f}. "
+          f"Separation interval ({ambiguity_threshold}, 1/6000).")
+
+
 def verify_spaced_windows(window):
     """Check which physical reads each reconstructed half-window uses."""
     width, branches = len(window) // 2, len(window)
@@ -134,6 +172,7 @@ def verify_spaced_windows(window):
         decoder = np.stack([decoding[j] for j in range(width)])
         np.testing.assert_array_equal(decoder @ reports, window[:width])
         assert np.all(abs(decoder[:, :k]).sum(axis=1) == 1)
+        assert np.all((decoder[:, -1] == 0) | (decoder[:, -1] == 1))
         max_branch_error = abs(decoder[:, k:-1]).sum(axis=1).max()
         largest_gap = (width + k - 1) // k
         assert max_branch_error == 2 * (largest_gap // 2)
@@ -171,6 +210,10 @@ def verify_mixed_reads():
                    for a in range(WIDTH + 1) for b in range(WIDTH + 1) if a + b <= k)
                for k in range(2 * WIDTH + 1)]
     assert minimum == [94, *range(93, 46, -2), *range(46, -1, -2)]
+    # At the separating noise level both rings must have a window sensor.
+    covered = min(all_ring_options[a] + all_ring_options[b]
+                  for a in range(1, 12) for b in range(1, 13 - a))
+    assert minimum[12] == 71 and covered == 2 * all_ring_options[6] == 72
     print(f"Checked the exact window reconstruction and {len(minimum)} mixed budgets.")
 
 
@@ -209,6 +252,7 @@ def records(check_local=False):
             if check_local:
                 verify_local_reads(center, phi, lateral, cross, (left, right), energy_error,
                                    reserve, error_limit)
+                verify_noisy_pressure_pair(center, phi, lateral, cross, (left, right), energy_error)
         placements = [("uniform", center)]
         placements.extend((policy, tuple(floor + (1 - reserve) * value for value in base))
                           for policy, base in rivals(center, adjusted))
