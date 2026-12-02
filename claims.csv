@@ -241,3 +241,8 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 独立胸部数据的方差修正通过全客户成本和对固定五帧的读数门槛,VERIFIED,a732ab0,native-scale,results/icml/native_scale.json,paper/icml2027/joint_decode_appendix.tex
 独立胸部数据同时满足预设被试风险和等读数的实质改善,FAILED,a732ab0,native-scale,results/icml/native_scale.json,paper/icml2027/joint_decode_appendix.tex
 独立区间内的补读收益给出固定批量随机分配的紧乘法保证,VERIFIED,187a818,native-gain-bounds,results/icml/native_gain_bounds.json,paper/icml2027/joint_decode_appendix.tex
+付费先导区间优化相对经验最佳层提高五点保证,FAILED,578d569,native-realized,results/icml/native_paid_bounds.json,paper/icml2027/joint_decode_appendix.tex
+2013年提前停止付费核查达到95%保证,FAILED,f7f69fb,native-realized,results/icml/native_certify_early.json,paper/icml2027/joint_decode_appendix.tex
+双年度实际纠错保证保留最佳整组至少95%并通过预设成本对照,VERIFIED,97e0888,native-realized,results/icml/native_realized_certificate.json,paper/icml2027/joint_decode_appendix.tex
+独立公式复核两年完整分组计数和购买到的纠错数,VERIFIED,65e04a0,native-realized,results/icml/native_realized_check.json,paper/icml2027/joint_decode_appendix.tex
+两年档案的后续三小时预测相对总停四帧的小幅改善及相对直接法的界限,VERIFIED,4de6d2a,native-realized,results/icml/native_realized_check.json,paper/icml2027/joint_decode_appendix.tex

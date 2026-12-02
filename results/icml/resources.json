@@ -822,5 +822,19 @@
       "calibration": 20307,
       "test": 87461
     }
+  },
+  "paid_audit_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "scheduled_station_years": 240,
+    "confirmation_windows": [
+      28432,
+      27444
+    ],
+    "confirmation_completions": [
+      7108,
+      6861
+    ],
+    "public_source": "NOAA NDBC standard meteorological archive"
   }
 }

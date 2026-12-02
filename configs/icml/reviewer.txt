@@ -166,3 +166,6 @@ Independent chest accelerometer replication
 Run bash configs/icml/channel_analysis.sh native-scale with curl and unrar installed. It verifies the 376 MB publisher archive and rebuilds results/icml/native_scale.json. A verified cached copy can be placed at cache/icml/native_scale/dataset.rar.
 
 To check the interval allocation certificate against all vertices of 105 small boxes, run python src/native_gain_bounds.py from the archive root.
+
+Paid finite-population forecast audits
+Run bash configs/icml/channel_analysis.sh native-realized to replay the grouped pilot, early-certificate and realized-certificate studies and the independent decoder. Station archives are fetched from the NOAA NDBC standard meteorological archive. The three source manifests pin each available file by SHA-256. Verified local gzip files can be placed in data/packet_value/ndbc/.

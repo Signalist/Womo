@@ -1,0 +1,116 @@
+{
+  "2010": {
+    "independent_group_totals": [
+      2598,
+      952,
+      261,
+      45
+    ],
+    "independent_paid_hits": [
+      2523,
+      13,
+      0,
+      0
+    ],
+    "repeated_draws": {
+      "draws": 10000,
+      "certificate_at_least_95": 0.9976,
+      "certificate_quantiles": [
+        0.966907320521301,
+        0.9692662312716097,
+        0.9717665013353681
+      ],
+      "observed_max_coverage": 0.9849
+    },
+    "later_hours": {
+      "sites": 47,
+      "equal_site_future_mse": {
+        "four": 0.20321392142460176,
+        "six": 0.19955229595184593,
+        "future_oracle": 0.1926214630733411,
+        "audit": 0.20134158524251103,
+        "direct": 0.20130890266554102
+      },
+      "window_weighted_future_mse": {
+        "four": 0.20339008994390326,
+        "six": 0.1995322856593255,
+        "future_oracle": 0.1923204513272716,
+        "audit": 0.20142387918166338,
+        "direct": 0.20139835185801858
+      },
+      "paired": {
+        "four": {
+          "relative_mse_reduction": 0.009213621630668745,
+          "interval": [
+            0.007767698534366216,
+            0.010710201409593235
+          ]
+        },
+        "direct": {
+          "relative_mse_reduction": -0.00016235038062029084,
+          "interval": [
+            -0.00037385708255002206,
+            4.9769344728170594e-05
+          ]
+        }
+      }
+    }
+  },
+  "2014": {
+    "independent_group_totals": [
+      2522,
+      968,
+      229,
+      26
+    ],
+    "independent_paid_hits": [
+      2441,
+      10,
+      4,
+      1
+    ],
+    "repeated_draws": {
+      "draws": 10000,
+      "certificate_at_least_95": 0.9951,
+      "certificate_quantiles": [
+        0.966824644549763,
+        0.9692671394799054,
+        0.9719367588932807
+      ],
+      "observed_max_coverage": 0.9828
+    },
+    "later_hours": {
+      "sites": 45,
+      "equal_site_future_mse": {
+        "four": 0.21080518295616898,
+        "six": 0.2069489145805824,
+        "future_oracle": 0.19973328831089465,
+        "audit": 0.2089061484254996,
+        "direct": 0.20882470556180707
+      },
+      "window_weighted_future_mse": {
+        "four": 0.20716992203080498,
+        "six": 0.20329955222683013,
+        "future_oracle": 0.19637984420170193,
+        "audit": 0.2052271108577387,
+        "direct": 0.20513932533908658
+      },
+      "paired": {
+        "four": {
+          "relative_mse_reduction": 0.00900848121492459,
+          "interval": [
+            0.007454179989722065,
+            0.010892418860346031
+          ]
+        },
+        "direct": {
+          "relative_mse_reduction": -0.0003900058830368369,
+          "interval": [
+            -0.0006349318398808257,
+            -0.0001844155050043372
+          ]
+        }
+      }
+    }
+  }
+}

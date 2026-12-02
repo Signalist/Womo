@@ -5,7 +5,7 @@ A verifier needs both a statistically reliable audit and a decision about which 
 
 \begin{itemize}
 \item \textbf{Design at a fixed read count.} We characterize when readout laws can change selection regret while preserving the mean and full covariance of the audit for every target. Independent sampling is forced in several small-group settings. A bounded common score direction or a fourth group can permit adaptive gains, and a likelihood-ratio cap gives sharp protection against worst-case regret.
-\item \textbf{Assigning optional reads.} With $B$ extra requests across $N$ independent windows containing two forecasts each, exact gap-update means and variances give a sharp worst-case gain ratio of $B/N$ to an allocator that knows the update laws. We derive exact calibration scores for unit-level error events along a fixed family of readout policies. Independent participant replays test whether a small update from observed measurements improves the allocation at comparable cost.
+\item \textbf{Assigning optional reads.} With $B$ extra requests across $N$ independent windows containing two forecasts each, exact gap-update means and variances give a sharp worst-case gain ratio of $B/N$ to an allocator that knows the update laws. We derive exact calibration scores for unit-level error events along a fixed family of readout policies. On a fixed archive the purchases themselves can certify how many wrong choices were corrected against the best equal-size group. Buoy records test how much correction yield this certificate costs. Independent participant replays evaluate the distinct objective of controlling excess MSE.
 \end{itemize}
 
 The related active-testing problem selects which examples receive a full label \citep{kossen,hara2024active}. Here several coordinates of each label can be omitted, with hardware-defined readout sets. This makes estimating a score a joint problem of measurement and decoding even when every forecast is already known.
@@ -103,6 +103,24 @@ On 30 held-out WISDM participants \citep{wisdmdata}, the buffered wrong-choice r
 
 \paragraph{What gap moments leave unidentified.}
 With two forecasts in each of $N$ conditionally independent windows and $B$ optional requests, the best worst-case expected gain ratio of a moment-only allocator to one that knows the gap-update laws is $B/N$. The comparison allows both allocators to adapt to earlier purchased values. The bound is attained by uniform sampling and holds for bounded squared-score gaps. If each expected gain is known to lie in an interval, a linear program with a number of variables proportional to $N$ gives the sharp guaranteed ratio for a fixed batch under independent interval uncertainty (Appendix~\ref{app:native-gain}). On 50 held-out CAPTURE-24 participants \citep{chan2024capture,capture2021archive}, a ridge model of signed gain saves 16.54\% [16.50, 16.57] of test reads against the strongest calibrated priority, with no observed budget exceedances. Including calibration, savings are 9.66\%, below the 15\% threshold. At equal counts, its regret intervals cross zero against the Gaussian priorities. On OxWalk the Gaussian one-frame rule misses the risk gate (Appendix~\ref{app:native-value}).
+
+\paragraph{What the purchased labels can certify.}
+Partition an archive into four equal groups by the confidence of its four-frame forecast choice. The budget buys both remaining frames in one quarter of all windows. If $C$ purchases correct a wrong choice and $U_j$ upper-bounds the total errors in group $j$ at confidence $1-\alpha$, then $C/\max_j U_j$ lower-bounds the realized yield relative to buying the best whole group, at the same confidence. Indeed, the true best group is fixed by the archive. Covering its total suffices, and $C$ is observed. We sample about 1\% of each higher-margin group and spend the rest on the lowest-margin group. Table~\ref{tab:paid-yield} reports the price of this certificate. The two primary lower bounds hold with joint 95\% confidence. These are retrospective NOAA buoy archives with fixed forecasts. On hours seven through nine, the policy lowers equal-site MSE by 0.92\% and 0.90\% relative to always stopping at four frames. Direct targeting has slightly lower future MSE in both years. An individual-error oracle remains stronger on the audit target (Appendix~\ref{app:native-realized}).
+
+\begin{table}[t]
+\caption{Corrections and certified fractions of the best whole group's corrections at the same purchase budget. The two archives contain 28,432 and 27,444 windows. The fraction checked in each of the three higher-margin groups is set before purchase.}
+\label{tab:paid-yield}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{2010} & \multicolumn{2}{c}{2014}\\
+Per rival group & Corrected & Bound & Corrected & Bound\\\midrule
+0\% & 2,598 & 36.55\% & 2,522 & 36.76\%\\
+1\% & 2,536 & 96.94\% & 2,456 & 97.04\%\\
+5\% & 2,282 & 86.77\% & 2,206 & 86.10\%\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \paragraph{Terminal verification.}
 After a four-frame prefix, an auditor can buy both remaining frames and eliminate the window's selection regret. The last unsafe count in priority order is an exact calibration score for the unit budget. At the same number of requests per participant, a learned priority reduces mean excess loss by 54.94\% against Gaussian risk on 49 held-out KU-HAR participants \citep{sikder2021kuhar,kuhar2021raw}. It misses the all-in and observed-risk gates (Appendix~\ref{app:native-terminal}). On 340 held-out PADS participants \citep{pads2024data,varghese2024pads}, prioritizing requests relative to a predicted participant budget saves 21.66\% after fitting and calibration, with 18 budget violations. The global Gaussian priority needs 0.51\% fewer test frames and has 31 violations. A pooled learned priority also incurs lower mean regret at the same total reads (Appendix~\ref{app:native-batch}).

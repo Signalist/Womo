@@ -1,0 +1,1172 @@
+{
+  "2011": {
+    "sources": [
+      {
+        "unit": "46086-2011",
+        "region": "2.1-meter ionomer foam buoy",
+        "source": "46086-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "0ca716d620d76026216eea54407ba7d332967cb78f2dae458ac8191287ed1098",
+        "windows": 722,
+        "exclusion": ""
+      },
+      {
+        "unit": "41009-2011",
+        "region": "3-meter discus buoy",
+        "source": "41009-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "fdeaee13353612b09809b77e82e76464374aa1f2a4e3c8c30300afa777817f53",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "42036-2011",
+        "region": "3-meter discus buoy",
+        "source": "42036-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "cb447f3611048ee7f7b5f070f94fb49182e3983cc04267b6173c69cd364e9fbe",
+        "windows": 705,
+        "exclusion": ""
+      },
+      {
+        "unit": "42057-2011",
+        "region": "3-meter discus buoy",
+        "source": "42057-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "ca6bdb3aef9e40deb0510de9cdafc2fc592c58b029cd769589f7b83dc51cd121",
+        "windows": 418,
+        "exclusion": ""
+      },
+      {
+        "unit": "46076-2011",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46076-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "fc5fe4c3ef385119c05014fdd8a6ee0192124ca1556154520b29b92d0cc0c1a4",
+        "windows": 595,
+        "exclusion": ""
+      },
+      {
+        "unit": "46087-2011",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46087-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "54773c30e1fe78770bf9aaf2a04e1e7958c0af549ee22dbeb2bd62bae1aede8d",
+        "windows": 475,
+        "exclusion": ""
+      },
+      {
+        "unit": "46088-2011",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46088-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "3eb6c2bfae3714c3cd0147f93fb3acc5261195af4f32864db0189367b9bf6063",
+        "windows": 719,
+        "exclusion": ""
+      },
+      {
+        "unit": "41047-2011",
+        "region": "3-meter foam buoy",
+        "source": "41047-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "1729c7aadcc03f8af932bdb85156f17123d9e624b46729c9382a76e073e1f4f9",
+        "windows": 665,
+        "exclusion": ""
+      },
+      {
+        "unit": "42035-2011",
+        "region": "3-meter foam buoy",
+        "source": "42035-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d0916d9aba10537e845282931a32ecee27ee08bab7318b4bee44a423726ae985",
+        "windows": 725,
+        "exclusion": ""
+      },
+      {
+        "unit": "42040-2011",
+        "region": "3-meter foam buoy",
+        "source": "42040-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "6723922478713f5142509c3a644aaf4e32593d8d677d1f1a59d020feaae9d6b4",
+        "windows": 704,
+        "exclusion": ""
+      },
+      {
+        "unit": "42056-2011",
+        "region": "3-meter foam buoy",
+        "source": "42056-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4fc4db4f04dbf6c70162c6ae9517336a390dd1d5583b6ce9123340c7f53f9977",
+        "windows": 673,
+        "exclusion": ""
+      },
+      {
+        "unit": "42059-2011",
+        "region": "3-meter foam buoy",
+        "source": "42059-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "69ce4897334cbbce8c3742eb1e712848668d3d8aa21681b06c69124a7c46123f",
+        "windows": 717,
+        "exclusion": ""
+      },
+      {
+        "unit": "44027-2011",
+        "region": "3-meter foam buoy",
+        "source": "44027-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "05f35c5432dafc4e6ff2334ca3e9e7d51e579222fe34d761b5dc4c63f05311b9",
+        "windows": 99,
+        "exclusion": ""
+      },
+      {
+        "unit": "46001-2011",
+        "region": "3-meter foam buoy w/ seal cage",
+        "source": "46001-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "09d8ac302af77d72d0bf579a0f2b1899db5b4de7cc1d78fe0cf7069a804d39e9",
+        "windows": 344,
+        "exclusion": ""
+      },
+      {
+        "unit": "46053-2011",
+        "region": "3-meter foam buoy w/ seal cage",
+        "source": "46053-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "ad57e75a1417ad67c262ee5088154553c1a469e643e4834b0ac8dd839046b816",
+        "windows": 721,
+        "exclusion": ""
+      },
+      {
+        "unit": "amaa2-2011",
+        "region": "C-MAN Station",
+        "source": "amaa2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4e50e3de12762bea4356cde1751b9b0e1fcf545e0aae2ee4dc2cb2b7090b3169",
+        "windows": 619,
+        "exclusion": ""
+      },
+      {
+        "unit": "auga2-2011",
+        "region": "C-MAN Station",
+        "source": "auga2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "1874b44588f7d9981bfd9229911a21bef22ece034f6e3cbdffda9f423918cd70",
+        "windows": 724,
+        "exclusion": ""
+      },
+      {
+        "unit": "blia2-2011",
+        "region": "C-MAN Station",
+        "source": "blia2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "aed20525846c18a2f81481822683743331877e924188a717ea4e008f38cdeb84",
+        "windows": 730,
+        "exclusion": ""
+      },
+      {
+        "unit": "burl1-2011",
+        "region": "C-MAN Station",
+        "source": "burl1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "eb98276ca3a4524c5cb594d3086c136a127280ceef0daa701546d7e1d023b2fc",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "buzm3-2011",
+        "region": "C-MAN Station",
+        "source": "buzm3-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "f4212542e97bdabb965be9063b2cdacb90fd1eb6e39782dcf15f4b661773a123",
+        "windows": 726,
+        "exclusion": ""
+      },
+      {
+        "unit": "clkn7-2011",
+        "region": "C-MAN Station",
+        "source": "clkn7-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4fc7e339c1dfdaf53444e5e5df59e898c0180d1e063d32f5e19ba445ae872138",
+        "windows": 663,
+        "exclusion": ""
+      },
+      {
+        "unit": "dbln6-2011",
+        "region": "C-MAN Station",
+        "source": "dbln6-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "61c91bd6257aa4d7fce96bd70a847b97aef40bc0d66a3bd7bf508b3f8bf840bd",
+        "windows": 719,
+        "exclusion": ""
+      },
+      {
+        "unit": "desw1-2011",
+        "region": "C-MAN Station",
+        "source": "desw1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "da46efcb432d6b329516287a47f27e83043aadbbf745d19d2077a217f03bbe5d",
+        "windows": 709,
+        "exclusion": ""
+      },
+      {
+        "unit": "disw3-2011",
+        "region": "C-MAN Station",
+        "source": "disw3-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "08bf87ef4d8633b4b70df84fd75adcf05568080ef843e86080f8a38798a8f6ef",
+        "windows": 723,
+        "exclusion": ""
+      },
+      {
+        "unit": "ffia2-2011",
+        "region": "C-MAN Station",
+        "source": "ffia2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "35a7e13351962d2f5d48dfd8e5389fcaba6bf740070a4c9fb67ca77a98d9c127",
+        "windows": 661,
+        "exclusion": ""
+      },
+      {
+        "unit": "fila2-2011",
+        "region": "C-MAN Station",
+        "source": "fila2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "da11c0ea6ee8e304c61121705846f1a2df0dc62862a4f75d25ff4b73d12c5f63",
+        "windows": 727,
+        "exclusion": ""
+      },
+      {
+        "unit": "iosn3-2011",
+        "region": "C-MAN Station",
+        "source": "iosn3-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4620bd36552e0a479451fe5d46a154c1d33be9f6ad6398755921b6e9b968e672",
+        "windows": 725,
+        "exclusion": ""
+      },
+      {
+        "unit": "lonf1-2011",
+        "region": "C-MAN Station",
+        "source": "lonf1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "837699cfd215418351211df440cbfd08b8d61fbf3dc9173a83559f6535ddcbde",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "mdrm1-2011",
+        "region": "C-MAN Station",
+        "source": "mdrm1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "8b03f87917d95bba80a3fb03e523f5bf4bc77dbf95c66c34674f9d8e2c87ae42",
+        "windows": 719,
+        "exclusion": ""
+      },
+      {
+        "unit": "mism1-2011",
+        "region": "C-MAN Station",
+        "source": "mism1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "912b2f8744cd5005a483e1ddad221f8f697b0832ad03734cfc1e2b8c0c2004e8",
+        "windows": 695,
+        "exclusion": ""
+      },
+      {
+        "unit": "mrka2-2011",
+        "region": "C-MAN Station",
+        "source": "mrka2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "479b9282fceb414ebf23cdb8707a92525274f6db9198cb7bd4452f2b4b623df1",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "nwpo3-2011",
+        "region": "C-MAN Station",
+        "source": "nwpo3-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "932eb64ebcc35b909299d2d00b461951bd5fbec5acc99279baf49946d3a78fb5",
+        "windows": 728,
+        "exclusion": ""
+      },
+      {
+        "unit": "pila2-2011",
+        "region": "C-MAN Station",
+        "source": "pila2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "9188078cf2b24c6a41969d1acb2905c21969d5700a5cf7afb7ada3ba9b2ffa71",
+        "windows": 104,
+        "exclusion": ""
+      },
+      {
+        "unit": "pilm4-2011",
+        "region": "C-MAN Station",
+        "source": "pilm4-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "f3a403e979392ad8e6d14872437105faaa25f35ec672eb7c644a286bfeb26e2d",
+        "windows": 675,
+        "exclusion": ""
+      },
+      {
+        "unit": "pota2-2011",
+        "region": "C-MAN Station",
+        "source": "pota2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "5f74d28877db4501a8a08dd1d062e6484b5d537f86c83ba6b44b887ac088bf02",
+        "windows": 730,
+        "exclusion": ""
+      },
+      {
+        "unit": "ptat2-2011",
+        "region": "C-MAN Station",
+        "source": "ptat2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "8ee0f68d45aa2c47fdafc67a011f17a63ffaf6f1de499b3dea2309a82e7464ec",
+        "windows": 671,
+        "exclusion": ""
+      },
+      {
+        "unit": "roam4-2011",
+        "region": "C-MAN Station",
+        "source": "roam4-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "70b1daacfdfa39b0ac7347ab36e9d20e890b434880fbb1d25d900d06edadfc50",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "sanf1-2011",
+        "region": "C-MAN Station",
+        "source": "sanf1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "6c4d8474aaab288a2a2a61b3d9489b3e796e62474472bece133662c44ccf5eb1",
+        "windows": 633,
+        "exclusion": ""
+      },
+      {
+        "unit": "sauf1-2011",
+        "region": "C-MAN Station",
+        "source": "sauf1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "866198d33f5f7db8709ae245d042e04d1f0cc138d0dc8f8131831e4bcb1561fc",
+        "windows": 726,
+        "exclusion": ""
+      },
+      {
+        "unit": "sbio1-2011",
+        "region": "C-MAN Station",
+        "source": "sbio1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "a8a995f91bca96d812f4c674be848f01f90a98e06a54a9bf33b4068798d8b5b2",
+        "windows": 692,
+        "exclusion": ""
+      },
+      {
+        "unit": "sgnw3-2011",
+        "region": "C-MAN Station",
+        "source": "sgnw3-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "55530ef63d6180ea5960335276fbc0ebb226d7786ed1d13acab0efac5fa21f8a",
+        "windows": 722,
+        "exclusion": ""
+      },
+      {
+        "unit": "sisw1-2011",
+        "region": "C-MAN Station",
+        "source": "sisw1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "c0795a58ee4ba1d759b58307e1912ab7ba727c26fe2f67dbd399ece255bbfaaf",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "smkf1-2011",
+        "region": "C-MAN Station",
+        "source": "smkf1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "a039c323aec947052de02d92a7039d23bb91084d0c8b73f72673685ce7dae9d7",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "spgf1-2011",
+        "region": "C-MAN Station",
+        "source": "spgf1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "cbde84ebc2504ce833296dd56cf80b6079fee7c9d912599474fb6d0d413cd7cd",
+        "windows": 640,
+        "exclusion": ""
+      },
+      {
+        "unit": "srst2-2011",
+        "region": "C-MAN Station",
+        "source": "srst2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d67ef3003e836221fd0b4f54007fc9739359e9df9be118d7ed06607ccf27da9c",
+        "windows": 730,
+        "exclusion": ""
+      },
+      {
+        "unit": "stdm4-2011",
+        "region": "C-MAN Station",
+        "source": "stdm4-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4d2bda3e41b923f8696f9165e422fbad11aa3d19641a85ea95156c7306dc7a7b",
+        "windows": 698,
+        "exclusion": ""
+      },
+      {
+        "unit": "tplm2-2011",
+        "region": "C-MAN Station",
+        "source": "tplm2-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "369a34bbb0ac179f952917ae7ad73bdd0b05ae3c460da54a2672e781ac0ba9a3",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "wpow1-2011",
+        "region": "C-MAN Station",
+        "source": "wpow1-2011",
+        "board": 0,
+        "split": "archive",
+        "sha256": "453ca09a81082f98e0fe5521e90edaa78220a8c7eae2f8b9c3fadf3e33a04682",
+        "windows": 730,
+        "exclusion": ""
+      }
+    ],
+    "windows": 31004,
+    "excluded_tail": 0,
+    "stratum_size": 7751,
+    "pilots_each": 388,
+    "target_frames_requested": 139518,
+    "full_target_frames": 186024,
+    "pilot_hits": [
+      152,
+      50,
+      13,
+      3
+    ],
+    "remaining_intervals": [
+      [
+        2377,
+        3414
+      ],
+      [
+        628,
+        1348
+      ],
+      [
+        97,
+        498
+      ],
+      [
+        4,
+        221
+      ]
+    ],
+    "remaining_hits": [
+      2727,
+      950,
+      248,
+      36
+    ],
+    "simultaneous_cover": true,
+    "policies": {
+      "robust": {
+        "inclusion": [
+          0.8419122640228168,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "certificate": 0.8671588528810703,
+        "expected_corrections": 2513.8947439902213,
+        "realized_population_ratio": 0.8731833080896914,
+        "expected_residual_excess_mse": 0.00026360574319920767
+      },
+      "empirical": {
+        "inclusion": [
+          0.8419122640228168,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "certificate": 0.8671588528810703,
+        "expected_corrections": 2513.8947439902213,
+        "realized_population_ratio": 0.8731833080896914,
+        "expected_residual_excess_mse": 0.00026360574319920767
+      },
+      "uniform": {
+        "inclusion": [
+          0.2104780660057042,
+          0.2104780660057042,
+          0.2104780660057042,
+          0.2104780660057042
+        ],
+        "certificate": 0.30566759042670566,
+        "expected_corrections": 1051.7036194485943,
+        "realized_population_ratio": 0.36530170873518386,
+        "expected_residual_excess_mse": 0.00048289807681451514
+      },
+      "margin": {
+        "inclusion": [
+          0.8419122640228168,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "certificate": 0.8671588528810703,
+        "expected_corrections": 2513.8947439902213,
+        "realized_population_ratio": 0.8731833080896914,
+        "expected_residual_excess_mse": 0.00026360574319920767
+      }
+    },
+    "robust_realized_corrections": 2523,
+    "realized_counts_after_pilot": [
+      6199,
+      0,
+      0,
+      0
+    ],
+    "direct_unpiloted_corrections": 2879,
+    "uniform_unpiloted_expected": 1044.75,
+    "unpiloted_best_stratum": 2879,
+    "individual_oracle": 4179,
+    "direct_unpiloted_residual_excess_mse": 0.00020757630921603923,
+    "substantive_gate": false,
+    "direct_margin_gate": false
+  },
+  "2025": {
+    "sources": [
+      {
+        "unit": "46086-2025",
+        "region": "2.1-meter ionomer foam buoy",
+        "source": "46086-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "bdc6327ea6566491e0862af77591dc97f56ab99529f284b6ec87c736e88f2b5e",
+        "windows": 717,
+        "exclusion": ""
+      },
+      {
+        "unit": "41009-2025",
+        "region": "3-meter discus buoy",
+        "source": "41009-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "5242bf1d110b4a19b4034c309b752d0ee8467271f6f334ab55ec0f85f65986b3",
+        "windows": 664,
+        "exclusion": ""
+      },
+      {
+        "unit": "42036-2025",
+        "region": "3-meter discus buoy",
+        "source": "42036-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "83bb8e8f0cd4e2416083d66639fe3becec05fba410fc3e2452b3d358638923a0",
+        "windows": 711,
+        "exclusion": ""
+      },
+      {
+        "unit": "42057-2025",
+        "region": "3-meter discus buoy",
+        "source": "42057-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "6bf32dfb1006b31a46f39bfdd411bc739a0b51cb0ade0426dba505df4665d576",
+        "windows": 555,
+        "exclusion": ""
+      },
+      {
+        "unit": "46076-2025",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46076-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "29d06722c584a452cd6d672fba0c0855ec7731d01fe166f204655e89220da940",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "46087-2025",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46087-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "ee1ccccd09e234c8b293548d15ccab05ceed73a286704cbbadbed35fc8e9e4f1",
+        "windows": 673,
+        "exclusion": ""
+      },
+      {
+        "unit": "46088-2025",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46088-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "64ee7264ce143a624d10f75b4b2c7ae6a67d89ed20cf9b3c113aad5b69412593",
+        "windows": 624,
+        "exclusion": ""
+      },
+      {
+        "unit": "41047-2025",
+        "region": "3-meter foam buoy",
+        "source": "41047-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "7f3efebc800820a18ce2d9d01634c6128bcdebd533c7a5aa991355921527bc0d",
+        "windows": 189,
+        "exclusion": ""
+      },
+      {
+        "unit": "42035-2025",
+        "region": "3-meter foam buoy",
+        "source": "42035-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "ca634e4f13a3aa31b01aaf350b28469d2b545f8fe3fc643a1fee0c252b7ae36d",
+        "windows": 480,
+        "exclusion": ""
+      },
+      {
+        "unit": "42040-2025",
+        "region": "3-meter foam buoy",
+        "source": "42040-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "0b8d4222a4bf0cd9fe399a7f44101a2b757e917f60cb3b2b5cd407b99ba56aea",
+        "windows": 698,
+        "exclusion": ""
+      },
+      {
+        "unit": "42056-2025",
+        "region": "3-meter foam buoy",
+        "source": "42056-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "2f1570c2cded741c87573e916180c2e4538b066de95f2300a0ae40073bbe8288",
+        "windows": 722,
+        "exclusion": ""
+      },
+      {
+        "unit": "42059-2025",
+        "region": "3-meter foam buoy",
+        "source": "42059-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "972ca3a0c59eb232155dea338181e1643935a3ced401dbc5fa79d940b5cda19b",
+        "windows": 70,
+        "exclusion": ""
+      },
+      {
+        "unit": "44027-2025",
+        "region": "3-meter foam buoy",
+        "source": "44027-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "bfe72d23c1f44b3bca8fe10471a971ae32529c0f0121e8b9da4c2bbc1e3cac72",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "46001-2025",
+        "region": "3-meter foam buoy w/ seal cage",
+        "source": "46001-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "1c9a0afc7031f538ef74a7457befb3e66c114e1c122f8d88c55fb3037c4608a7",
+        "windows": 401,
+        "exclusion": ""
+      },
+      {
+        "unit": "46053-2025",
+        "region": "3-meter foam buoy w/ seal cage",
+        "source": "46053-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "e82f5d8a5048a941dbb0a410a86e8ec9f8e685abacbd9cdae853bcb63bf8ada5",
+        "windows": 675,
+        "exclusion": ""
+      },
+      {
+        "unit": "amaa2-2025",
+        "region": "C-MAN Station",
+        "source": "amaa2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "ffbe7f5097543fc2ac965821579a5e79de1531c6c2dd3290d3d1f08d54492eed",
+        "windows": 650,
+        "exclusion": ""
+      },
+      {
+        "unit": "auga2-2025",
+        "region": "C-MAN Station",
+        "source": "auga2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "de1446aa2b320f5351182e46878c3999c835e737e493e4aad86cc6453f2e53c7",
+        "windows": 358,
+        "exclusion": ""
+      },
+      {
+        "unit": "blia2-2025",
+        "region": "C-MAN Station",
+        "source": "blia2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "e7702d0f40d1d06ebf329835482212e48d17bade0ddb9b26473a002b1926ca68",
+        "windows": 297,
+        "exclusion": ""
+      },
+      {
+        "unit": "burl1-2025",
+        "region": "C-MAN Station",
+        "source": "burl1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "981e0270fd0b3375d36d82c7207021cdd01f9acfd4f827f1d9365e4dd06dfccb",
+        "windows": 497,
+        "exclusion": ""
+      },
+      {
+        "unit": "buzm3-2025",
+        "region": "C-MAN Station",
+        "source": "buzm3-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "2760a6eff5add6c8a8d731611604490320bb2d6f22244043ac237ffc34bc2fb6",
+        "windows": 64,
+        "exclusion": ""
+      },
+      {
+        "unit": "clkn7-2025",
+        "region": "C-MAN Station",
+        "source": "clkn7-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d438bd49829cd50a882a55a422fa53567a962e597781082f071ed119376d692c",
+        "windows": 446,
+        "exclusion": ""
+      },
+      {
+        "unit": "dbln6-2025",
+        "region": "C-MAN Station",
+        "source": "dbln6-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "09a07d9a6da7112105c5fa538d46dd16589f4848e4e57ad67764b5cd4d4143fa",
+        "windows": 601,
+        "exclusion": ""
+      },
+      {
+        "unit": "desw1-2025",
+        "region": "C-MAN Station",
+        "source": "desw1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "385ccb2dc79bf025069ca2ea27f53ce1e0d33bfa2e5b9b45d84678b9bff15c84",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "disw3-2025",
+        "region": "C-MAN Station",
+        "source": "disw3-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "422586ceb5ad20579297bb7176c2a2080a4cd968de2d313aaf32f470ad5f8ce3",
+        "windows": 523,
+        "exclusion": ""
+      },
+      {
+        "unit": "ffia2-2025",
+        "region": "C-MAN Station",
+        "source": "ffia2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "380d4f1733f105a3ea8257d5677d7254838d88c5632d72a01b43e2c0fa388517",
+        "windows": 618,
+        "exclusion": ""
+      },
+      {
+        "unit": "fila2-2025",
+        "region": "C-MAN Station",
+        "source": "fila2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "f869559eca12c4ce072f7159208089fe605bab24e5286a3fed43d19086bdf8c0",
+        "windows": 715,
+        "exclusion": ""
+      },
+      {
+        "unit": "iosn3-2025",
+        "region": "C-MAN Station",
+        "source": "iosn3-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "f487898594241df3b5ce24d248ac3dcb9490aa63ab8690cb21c4139f99a71f09",
+        "windows": 510,
+        "exclusion": ""
+      },
+      {
+        "unit": "lonf1-2025",
+        "region": "C-MAN Station",
+        "source": "lonf1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "16c2ccf6204b28dcdee044440164a6e219fffd552059934ae161354695dd39d9",
+        "windows": 726,
+        "exclusion": ""
+      },
+      {
+        "unit": "mdrm1-2025",
+        "region": "C-MAN Station",
+        "source": "mdrm1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "7987220cccafd350e7194a61f54d2f51b49da105c6df5328c18fdae63e564d73",
+        "windows": 720,
+        "exclusion": ""
+      },
+      {
+        "unit": "mism1-2025",
+        "region": "C-MAN Station",
+        "source": "mism1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "195f292c36c8b06b0d02cb6407a7d8b48733e7a47c11474187466e9aa3d9a42b",
+        "windows": 648,
+        "exclusion": ""
+      },
+      {
+        "unit": "mrka2-2025",
+        "region": "C-MAN Station",
+        "source": "mrka2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "a9fe1a408efe89ca51cd7e779d70a6ead180529f398611a9f0bd55438d08de8f",
+        "windows": 680,
+        "exclusion": ""
+      },
+      {
+        "unit": "nwpo3-2025",
+        "region": "C-MAN Station",
+        "source": "nwpo3-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "dd0e47a9b482c16bea0a7e95ea1919776a4e631d947afc1de468f748856d91ff",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "pila2-2025",
+        "region": "C-MAN Station",
+        "source": "pila2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "aceb0bfbf12703b2310365157adfcfeafc7b0b88d1a64c8502d1a3f27ad0cee8",
+        "windows": 533,
+        "exclusion": ""
+      },
+      {
+        "unit": "pilm4-2025",
+        "region": "C-MAN Station",
+        "source": "pilm4-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "e77d3e27cc2dc3c86e11b237283aa53455276a5c6e93e3051e00f808116fae55",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "pota2-2025",
+        "region": "C-MAN Station",
+        "source": "pota2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "560f96178e81d23fdd05187320cd2365a376fd23088bef3e8a123947272b62f5",
+        "windows": 682,
+        "exclusion": ""
+      },
+      {
+        "unit": "ptat2-2025",
+        "region": "C-MAN Station",
+        "source": "ptat2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "bff0080289eaac1c757b4ab2ccd0b9e7ae624cd1c66d675fc693605f3b421d03",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "roam4-2025",
+        "region": "C-MAN Station",
+        "source": "roam4-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "08131ff1bbeebeabf56325cebbdeacc9b96c3920f7ccd20b0b435dcdc87a9a99",
+        "windows": 690,
+        "exclusion": ""
+      },
+      {
+        "unit": "sanf1-2025",
+        "region": "C-MAN Station",
+        "source": "sanf1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "33e5ae640b5f4a2368cf9a5684ec550202d9649dd1e46daf36e7b722a0269239",
+        "windows": 713,
+        "exclusion": ""
+      },
+      {
+        "unit": "sauf1-2025",
+        "region": "C-MAN Station",
+        "source": "sauf1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "94a61ca497ffe393848b71a7e0a4ce8211c0980bb884ead51b25999383c14b6f",
+        "windows": 709,
+        "exclusion": ""
+      },
+      {
+        "unit": "sbio1-2025",
+        "region": "C-MAN Station",
+        "source": "sbio1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "b69bd7fe2def50a6a69e7eddfb7d7a61ded412404759610c647c21a5a7542b49",
+        "windows": 638,
+        "exclusion": ""
+      },
+      {
+        "unit": "sgnw3-2025",
+        "region": "C-MAN Station",
+        "source": "sgnw3-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "38b33d349f915899dedf5b8b2c2f5a7dc979b18c10b67d2ae3ac979bd7f23368",
+        "windows": 668,
+        "exclusion": ""
+      },
+      {
+        "unit": "sisw1-2025",
+        "region": "C-MAN Station",
+        "source": "sisw1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "130a106622ba5072bac77a23ffa66990dbb00b226f252048659785c09a00761d",
+        "windows": 727,
+        "exclusion": ""
+      },
+      {
+        "unit": "smkf1-2025",
+        "region": "C-MAN Station",
+        "source": "smkf1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "74ebd6434d62d05fcf1692c107de847242692d580502e600bd6a28c0be7a45a2",
+        "windows": 404,
+        "exclusion": ""
+      },
+      {
+        "unit": "spgf1-2025",
+        "region": "C-MAN Station",
+        "source": "spgf1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "cef67e3486e6d4bc501bed02e69476d0cbf5879539d2a432c305cf7674e2c6e9",
+        "windows": 381,
+        "exclusion": ""
+      },
+      {
+        "unit": "srst2-2025",
+        "region": "C-MAN Station",
+        "source": "srst2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "0ea72782437a200f698b45fb6a846c4c127fa6cad748e13d9e557d7fa05c7746",
+        "windows": 26,
+        "exclusion": ""
+      },
+      {
+        "unit": "stdm4-2025",
+        "region": "C-MAN Station",
+        "source": "stdm4-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "8039e26ff5b928c60e9ee4bd5b50bdff3617bd69c202a1cc4496454a7c2e2f1c",
+        "windows": 150,
+        "exclusion": ""
+      },
+      {
+        "unit": "tplm2-2025",
+        "region": "C-MAN Station",
+        "source": "tplm2-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "9239f94608175665a3fbd93332eaa5da94c0fb330da3fc03b0ef2131ec293d0a",
+        "windows": 539,
+        "exclusion": ""
+      },
+      {
+        "unit": "wpow1-2025",
+        "region": "C-MAN Station",
+        "source": "wpow1-2025",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d657ec5bcae6c87b2ea31518b12562e3437a2f37755ff7785e5205c06d011c2d",
+        "windows": 724,
+        "exclusion": ""
+      }
+    ],
+    "windows": 22816,
+    "excluded_tail": 0,
+    "stratum_size": 5704,
+    "pilots_each": 286,
+    "target_frames_requested": 102672,
+    "full_target_frames": 136896,
+    "pilot_hits": [
+      102,
+      32,
+      9,
+      1
+    ],
+    "remaining_intervals": [
+      [
+        1511,
+        2384
+      ],
+      [
+        355,
+        940
+      ],
+      [
+        53,
+        391
+      ],
+      [
+        0,
+        152
+      ]
+    ],
+    "remaining_hits": [
+      2023,
+      754,
+      197,
+      35
+    ],
+    "simultaneous_cover": true,
+    "policies": {
+      "robust": {
+        "inclusion": [
+          0.8416389811738649,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "certificate": 0.8650311066446075,
+        "expected_corrections": 1846.6356589147288,
+        "realized_population_ratio": 0.8690050159598723,
+        "expected_residual_excess_mse": 0.0003150107938037507
+      },
+      "empirical": {
+        "inclusion": [
+          0.8416389811738649,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "certificate": 0.8650311066446075,
+        "expected_corrections": 1846.6356589147288,
+        "realized_population_ratio": 0.8690050159598723,
+        "expected_residual_excess_mse": 0.0003150107938037507
+      },
+      "uniform": {
+        "inclusion": [
+          0.21040974529346623,
+          0.21040974529346623,
+          0.21040974529346623,
+          0.21040974529346623
+        ],
+        "certificate": 0.29423331008019216,
+        "expected_corrections": 777.1229235880398,
+        "realized_population_ratio": 0.3657049052179011,
+        "expected_residual_excess_mse": 0.0005046720883678291
+      },
+      "margin": {
+        "inclusion": [
+          0.8416389811738649,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "certificate": 0.8650311066446075,
+        "expected_corrections": 1846.6356589147288,
+        "realized_population_ratio": 0.8690050159598723,
+        "expected_residual_excess_mse": 0.0003150107938037507
+      }
+    },
+    "robust_realized_corrections": 1856,
+    "realized_counts_after_pilot": [
+      4560,
+      0,
+      0,
+      0
+    ],
+    "direct_unpiloted_corrections": 2125,
+    "uniform_unpiloted_expected": 788.25,
+    "unpiloted_best_stratum": 2125,
+    "individual_oracle": 3153,
+    "direct_unpiloted_residual_excess_mse": 0.0002636772540947856,
+    "substantive_gate": false,
+    "direct_margin_gate": false
+  }
+}

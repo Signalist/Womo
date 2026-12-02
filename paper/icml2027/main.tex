@@ -7,7 +7,7 @@
 \icmltitlerunning{Sparse Forecast Audits and Choices}
 \begin{document}
 \twocolumn[
-\icmltitle{Auditing and Choosing Forecasts from Sparse Sensor Readouts}
+\icmltitle{What Can Sparse Sensor Readouts Certify About Forecast Choice?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -18,7 +18,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Sparse sensor readings can verify issued forecasts and inform which forecast to use. We give two limits on what verification moments reveal about that choice. At a fixed read count, changing which channels are read together can change selection regret while preserving the mean and full covariance of an unbiased audit on every target. With $B$ optional requests across $N$ independent windows, the best worst-case gain ratio based on exact score-gap update means and variances is $B/N$ relative to knowing the update laws. Given intervals for the individual gains, a linear-size program gives the sharp ratio for a fixed batch under rectangular uncertainty. We derive exact unit scores for calibrating reading cutoffs under exchangeability. On 276 held-out smartphone participants, a Student priority conditioned on the four observed frames saves 15.8\% of all reads including fitting and calibration. At equal optional counts it reduces excess loss by 9.4\% against ordinary Gaussian priority and 9.8\% against learned priority, both below the prespecified 15\% effect target. On an independent chest-worn cohort a Gaussian priority with the same variance correction saves 19.6\% when fitting and calibration participants are also served, but 15 of 40 participants exceed the loss budget. The calibrated five-frame rule has zero exceedances.
+An unbiased audit can have the same covariance on every target under two readout designs with different forecast-selection regret. Which missing sensor readings are worth buying to resolve the choice? With $B$ optional reads across $N$ independent windows, the best worst-case gain ratio from exact score-gap update means and variances alone is $B/N$ relative to knowing the update laws. Known gain intervals yield a sharp linear-size program for allocation within a fixed batch. For an archived batch with binary forecast-choice errors, we show how the same purchased labels can correct mistakes and certify the realized number corrected relative to the best equally large confidence group. No independence across windows is required. Across two held-out buoy years, spending about 3\% of the completion budget outside the lowest-margin group certifies at least 96.94\% and 97.04\% of this comparator's yield with joint 95\% confidence. Spending everything on the lowest-margin group corrects 62 and 66 additional errors but certifies only 36.55\% and 36.76\%. The guarantees concern group-level targeting. A comparator that knows every individual error corrects substantially more.
 \end{abstract}
 \input{channel_theory.tex}
 \section*{Impact Statement}

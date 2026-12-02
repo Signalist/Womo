@@ -154,6 +154,7 @@ def outcome(year, conf, regret):
 
 
 def archive_windows(records, year):
+    ROOT.mkdir(parents=True, exist_ok=True)
     fit, old = [json.loads(p.read_text()) for p in (FIT, OLD)]
     transform = system(np.asarray(old["moments"]["covariance"])[:18,:18], SUBSETS)
     observations, metadata = [], []
