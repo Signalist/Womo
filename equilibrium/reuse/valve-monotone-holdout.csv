@@ -1,0 +1,15 @@
+layout,angle,calibration,cap_kpa,measured_low_kpa,measured_high_kpa,predicted_low_kpa,predicted_high_kpa,gap_kpa,measured_verdict,predicted_verdict,branch_upper_anchors,total_upper_anchors
+bare,65,0 60,442.204301,238.978495,244.623656,0.000000,,0.000000,accept,unresolved,,
+bare,65,leave one out,442.204301,238.978495,244.623656,0.000000,,0.000000,accept,unresolved,70 75,
+bare,70,0 60,442.204301,278.494624,284.139785,230.040323,,0.000000,accept,unresolved,,0
+bare,70,leave one out,442.204301,278.494624,284.139785,230.040323,593.682796,0.000000,accept,unresolved,75,0 5 10 15 20 30 35 40 45 50 55 65
+bare,75,0 60,442.204301,364.112903,369.758065,230.040323,,0.000000,accept,unresolved,,0
+bare,75,leave one out,442.204301,364.112903,369.758065,230.040323,,0.000000,accept,unresolved,,0 5 10 15 20 30 35 40 45 50 55 65
+upstream_PRV,65,0 60,442.204301,498.185484,512.298387,0.000000,,0.000000,reject,unresolved,,0 60
+upstream_PRV,65,leave one out,442.204301,498.185484,512.298387,0.000000,,0.000000,reject,unresolved,,0 5 10 15 20 25 30 35 40 45 50 55 60
+upstream_PRV,70,0 60,442.204301,572.513441,579.099462,0.000000,,0.000000,reject,unresolved,,0 60
+upstream_PRV,70,leave one out,442.204301,572.513441,579.099462,0.000000,,0.000000,reject,unresolved,,0 5 10 15 20 25 30 35 40 45 50 55 60 65
+downstream_PRV,65,0 60,442.204301,492.069892,497.715054,0.000000,,0.000000,reject,unresolved,,
+downstream_PRV,65,leave one out,442.204301,492.069892,497.715054,0.000000,,0.000000,reject,unresolved,70,
+downstream_PRV,70,0 60,442.204301,580.510753,586.155914,0.000000,,0.000000,reject,unresolved,,0 60
+downstream_PRV,70,leave one out,442.204301,580.510753,586.155914,0.000000,,0.000000,reject,unresolved,,0 5 10 15 20 25 30 35 40 45 50 55 60 65

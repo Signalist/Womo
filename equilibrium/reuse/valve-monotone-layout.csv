@@ -1,0 +1,10 @@
+layout,flow_radius_factor,angles,dominated_contradictions,minimum_slack_kpa,exact_minimum_slack,certificate_cycle,critical_flow_factor,exact_critical_factor
+bare,1,16,0,0.000000,0,,,
+bare,1/2,16,0,0.000000,0,,,
+bare,0,16,0,0.000000,0,,,
+upstream_PRV,1,15,0,0.000000,0,,,
+upstream_PRV,1/2,15,0,0.000000,0,,,
+upstream_PRV,0,15,23,95.026882,1900537634388603/20000000000000,B0 B70 -T70 -T0 B0,0.000000,0
+downstream_PRV,1,15,0,0.000000,0,,,
+downstream_PRV,1/2,15,0,0.000000,0,,,
+downstream_PRV,0,15,12,43.279570,865591397829463/20000000000000,-T65 -T5 B5 B0 B65 -T65,0.000000,0
