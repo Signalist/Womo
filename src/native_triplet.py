@@ -197,17 +197,21 @@ def site(job):
         return row
     issued, anchor = forecasts(record, fit, old)
     moment = np.asarray(old["moments"]["covariance"])[:18, :18]
+    row.update(evaluate(record.features, issued, anchor, record.future[:, :18], moment, pilot))
+    return row
+
+
+def evaluate(features, issued, anchor, target, moment, pilot):
     sums, peaks = {}, {}
     n = len(anchor)
     for start in range(0, n, 32):
         part = slice(start, start+32)
-        totals, checks = score_batch(record.features[part], issued[part], anchor[part], record.future[part, :18],
+        totals, checks = score_batch(features[part], issued[part], anchor[part], target[part],
                                      moment, pilot, check=start == 0)
         sums = {k: sums.get(k, 0)+value for k, value in totals.items()}
         peaks = {k: max(peaks.get(k, 0), value) for k, value in checks.items()}
-    row.update({k: value if k.startswith("winner_") or k=="changed_law" else float(value/n)
-                for k,value in sums.items()}, **peaks)
-    return row
+    return {**{k: value if k.startswith("winner_") or k == "changed_law" else float(value/n)
+               for k, value in sums.items()}, **peaks}
 
 
 def summarize(rows):
@@ -265,7 +269,15 @@ def controls():
     signs = np.asarray(list(product((-1, 1), repeat=3)))
     parity = np.prod(signs, axis=1)
     probabilities = np.stack([np.full(8, 1/8), (1+parity)/8, (1-parity)/8])
-    estimates = np.stack([2+signs.sum(axis=1), 2-signs.sum(axis=1)])
+    # Two forecasts -1.5 and +1.5 make the full mean-square-loss gap
+    # the sum of the six targets. Doubling sampled contributions is unbiased.
+    target = 1/3 + np.array([[[.5, -.5]], [[-.5, .5]]])
+    target = np.repeat(target, 3, axis=1)
+    full = ((target+1.5)**2 - (target-1.5)**2).mean(axis=(1, 2))
+    np.testing.assert_allclose(full, 2., atol=1e-14)
+    estimates = (2*target[:, np.arange(3), (signs < 0).astype(int)]).sum(axis=2)
+    np.testing.assert_allclose(estimates, np.stack([2+signs.sum(axis=1), 2-signs.sum(axis=1)]), atol=1e-14)
+    estimates = np.rint(estimates)
     regrets = probabilities @ (2*(estimates.T < 0))
     np.testing.assert_array_equal(regrets, [[.25, .25], [0., .5], [.5, 0.]])
     np.testing.assert_array_equal(probabilities @ ((estimates.T-2)**2), np.full((3, 2), 3.))
