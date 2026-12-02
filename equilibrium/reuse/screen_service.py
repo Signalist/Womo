@@ -17,8 +17,10 @@ from pressure_summary import HERE, HIT_MASKS, M, asset_records
 from unequal_screen import GUARD, screen
 
 OUT = HERE / "screen-service.csv"
+FIRST = HERE / "screen-service-first.csv"
 ORDER = (2, 0, 3, 1)
 ARMS = ("fixed", "tagged", "sequential", "batch")
+FIRST_ARMS = ("fixed_first", "tagged_first", "sequential", "batch")
 BITS = 16
 
 
@@ -79,6 +81,11 @@ def worker(channel, engine, material, beta, arm):
         session = PressureSession(engine, material, beta)
         if arm in ("fixed", "tagged"):
             channel.sendall(session.report(arm))
+        if arm.endswith("_first"):
+            request = channel.recv(64)
+            assert len(request) == 1 and request[0] < len(CAPS)
+            verdict = bytes([session.answer(CAPS[request[0]])])
+            channel.sendall(verdict+session.report(arm.removesuffix("_first")))
         if arm == "batch":
             request = channel.recv(64)
             assert sorted(request) == list(range(len(CAPS)))
@@ -115,9 +122,18 @@ class Client:
             reply = self.ask(bytes(ORDER))
             assert len(reply) == 1 and reply[0] < (1 << len(CAPS))
             return [(reply[0] >> i) & 1 for i in range(len(CAPS))]
-        endpoints = decode(self.read(), arm) if arm in ("fixed", "tagged") else None
         observed = {}
-        for i in ORDER:
+        remaining = ORDER
+        endpoints = None
+        if arm in ("fixed", "tagged"):
+            endpoints = decode(self.read(), arm)
+        if arm.endswith("_first"):
+            i, *remaining = ORDER
+            reply = self.ask(bytes([i]))
+            assert reply[0] in (0, 1)
+            observed[i] = reply[0]
+            endpoints = decode(reply[1:], arm.removesuffix("_first"))
+        for i in remaining:
             prior = {p for j, p in observed.items() if (p and j <= i) or (not p and j >= i)}
             assert len(prior) <= 1
             if prior:
@@ -159,7 +175,7 @@ def compatible(pressure, truth):
     return (max(truth) <= pressure)
 
 
-def run(timing):
+def run(timing, arms):
     start = process_time()
     catalogue = {(r["sha256"], r["schedule"]): (r["head"], r["flow"]) for r in read(TRUTH.name)}
     engine = Plenum()
@@ -172,8 +188,8 @@ def run(timing):
             target = "".join(str(int(compatible(cap, head))) for cap in CAPS)
             assert target == "".join(str(int(compatible(cap, flow))) for cap in CAPS)
             for repeat in range(repeats):
-                rotation = (window+schedule+repeat) % len(ARMS)
-                for arm in ARMS[rotation:]+ARMS[:rotation]:
+                rotation = (window+schedule+repeat) % len(arms)
+                for arm in arms[rotation:]+arms[:rotation]:
                     values, details = service_case(engine, material, beta, arm)
                     assert values["verdicts"] == target
                     for j, calculated in details.items():
@@ -181,19 +197,19 @@ def run(timing):
                     rows.append(dict(source=source, sha256=digest, schedule=schedule, arm=arm,
                                      repeat=repeat, **values))
         assert process_time()-start < 280
-    assert len(rows) == 190*len(ARMS)*repeats
+    assert len(rows) == 190*len(arms)*repeats
     assert sum(r["nominal_solves"]+r["exact_solves"] for r in rows) <= 35000
     fields = ("verdicts", "exact_solves", "masks", "exchanges")
     by_case = {(r["sha256"], r["schedule"], r["arm"], r["repeat"]): r for r in rows}
     for r in rows:
         key = (r["sha256"], r["schedule"])
-        if r["arm"] == "tagged":
-            fixed = by_case[(*key, "fixed", r["repeat"])]
+        if r["arm"].startswith("tagged"):
+            fixed = by_case[(*key, r["arm"].replace("tagged", "fixed"), r["repeat"])]
             assert all(r[name] == fixed[name] for name in fields)
     return rows, process_time()-start
 
 
-def evaluate(rows):
+def evaluate(rows, arms):
     samples = {}
     for row in rows:
         key = (row["sha256"], row["schedule"], row["arm"])
@@ -206,7 +222,7 @@ def evaluate(rows):
             assert all(v == row[k] for k, v in record.items() if k not in ("repeat", "wall_ns"))
         panel.append({**record, "wall_ns": median(r["wall_ns"] for r in group)})
     for source in ["all", *dict.fromkeys(r["source"] for r in panel)]:
-        for arm in ARMS:
+        for arm in arms:
             data = [r for r in panel if r["arm"] == arm and (source == "all" or r["source"] == source)]
             counters = [sum(r[k] for r in data)
                         for k in ("exact_solves", "payload_up", "payload_down", "exchanges")]
@@ -217,10 +233,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true",
                         help="rerun one live pass over every arm, verifying all deterministic results")
+    parser.add_argument("--first", action="store_true", help="include the summary in the first verdict reply")
     args = parser.parse_args()
-    rows, cpu = run(timing=not args.verify)
+    output, arms = (FIRST, FIRST_ARMS) if args.first else (OUT, ARMS)
+    rows, cpu = run(timing=not args.verify, arms=arms)
     if args.verify:
-        with OUT.open() as f:
+        with output.open() as f:
             stored = {(r["sha256"], r["schedule"], r["arm"]): r
                       for r in csv.DictReader(f) if r["repeat"] == "0"}
         assert len(stored) == len(rows)
@@ -228,8 +246,8 @@ def main():
             reference = stored[row["sha256"], str(row["schedule"]), row["arm"]]
             assert all(str(v) == reference[k] for k, v in row.items() if k != "wall_ns")
     else:
-        OUT.write_text(table(rows))
-        evaluate(rows)
+        output.write_text(table(rows))
+        evaluate(rows, arms)
     print(f"{len(rows)} live local sessions, {cpu:.2f} CPU seconds")
 
 

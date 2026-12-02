@@ -416,3 +416,11 @@ mild_screen:
   collision_cpu_seconds: 0.24
   collision_verification: 14 nominal solves and 28 exact held-endpoint witnesses
   gpu: 0
+
+screen_service:
+  budget_per_profile: 280 serial CPU seconds and 35000 nominal or changed-material solves
+  primary_cpu_seconds: 3.57
+  first_reply_cpu_seconds: 3.42
+  verification_per_profile: 2280 local sessions and 4644 nominal or exact blockage solves
+  processing: one IPC worker thread, existing fixed-flow solver, local Unix socket pair
+  gpu: 0

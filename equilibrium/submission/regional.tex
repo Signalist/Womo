@@ -814,6 +814,33 @@ Across the full physically possible cap range $[1,40/19]$, the specified $A$-onl
 To certify ambiguity for any decoder of one weighted value, take the rounded realized allocation at a strict rank-two winner pair. Keep one winning score fixed and move the other along a direction preserving the regional totals. We search directions on one or two tangent basis vectors, use half the maximum step before losing a winner or nonnegativity, and verify every altered score and both endpoints in exact rational arithmetic. This gives 14 exact same-$A$ pairs and 14 same-$B$ pairs. The longest witnessed cap interval where a shared value conceals two different trial outcomes is $6.92\times10^{-4}$ for $A$ and $3.50\times10^{-4}$ for $B$. Each prelocked cap lies outside all 28 witnessed intervals. These alternate allocations are within the compatible information set. The unperturbed pressure panel uses the actual finite-element fields.
 
 
+\paragraph{Local service cost for successive caps.}\label{app:screen-service}
+We replay the 190 mild-contrast window--assignments over a local Unix sequenced-packet socket pair. A worker computes the nominal field after the timer starts. Every arm retains its per-mask intervals and exact pressure cache until that record is complete, solves unresolved masks in decreasing upper-bound order, and computes changed pressures during the timed calls. The independent archived pressures verify all 760 final decisions in each arm and every exact fallback. Sequential clients share a monotone cache of prior verdicts. The cap order is $1.08,1.04,1.10,1.06$ for sequential requests. If all four caps are known, a single request supplies their identifiers and a single byte returns all final verdicts. Geometry and material loading precede timing.
+
+A fixed report packs two 16-bit values in four bytes. In the tagged format a shared group sends three bytes and a split sends five after padding. A subsequent exact-service request and reply each take one byte. The table sums median wall times from three interleaved repeats per record. The byte count includes the application payload in both directions; wall time also includes transport calls, worker lifetime, and the nominal solve. Each row uses 190 nominal solves and the same 197 exact blockage solves in the same per-record order.
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Service & Bytes & Exchanges & Wall (ms)\\
+\midrule
+Fixed report & 1,292 & 456 & 267.4\\
+Tagged report & 1,130 & 456 & 272.2\\
+Direct sequential & 1,074 & 537 & 263.2\\
+Known batch & 950 & 190 & 254.9\\
+\midrule
+Fixed in first reply & 1,612 & 426 & 267.9\\
+Tagged in first reply & 1,450 & 426 & 270.9\\
+Direct sequential, retimed & 1,074 & 537 & 262.2\\
+Known batch, retimed & 950 & 190 & 253.9\\
+\bottomrule
+\end{tabular}
+\end{center}
+The bottom rows are a separate framing ablation. The first cap is sent immediately, and the server returns its verdict and the summary in the same message. This removes 30 exchanges from both summary formats and adds 320 payload bytes over the standalone formats. Plain tagging reduces the summary payload from 760 to 598 bytes and the total payload relative to the fixed report by 12.5\%. The direct sequential service is faster locally in each source subset. The existing 20\% improvement gate against that control fails in both runs.
+
+For a sensitivity calculation, add an identical serial delay $d$ per counted exchange, including the standalone report. Relative to the direct sequential control, the aggregate break-even is about 111 microseconds with standalone tagging and 79 microseconds with tagging in the first reply. With the combined reply, even in the limit of large $d$, the exchange count alone precludes 20\% time savings for Bolstern and the MADE outcrop subset. These estimates vary one assumed delay while holding all recorded costs fixed. The experiment measures local IPC; end-to-end network timing and physical design delivery remain open.
+
+
 \paragraph{Pressure intervals from one nominal-factor right-hand side.}\label{app:pressure-moments}
 For nominal stiffness $K$ and blocked stiffness $K-B$, half-strength blockages satisfy $0\preceq B\preceq\gamma K$ with $\gamma=1/2$. Let $u_0=K^{-1}F$ and $C_0=F^Tu_0$. For one candidate form $r=Bu_0$ and solve $z=K^{-1}r$ using the nominal factor. Three normalized values are $m_1=u_0^Tr/C_0$, $m_2=r^Tz/C_0$ and $m_3=z^TBz/C_0$. The last needs one local matrix product after the same solve. For $T=K^{-1/2}BK^{-1/2}$, these are moments of the spectral distribution of $T$ induced by $K^{-1/2}F/\sqrt{C_0}$. The pressure ratio is the integral of $f(t)=(1-t)^{-1}$ on $[0,\gamma]$ against that distribution. This construction uses the material and the nominal operator, beyond the regional record.
 
