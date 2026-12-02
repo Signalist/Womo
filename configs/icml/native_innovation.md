@@ -55,3 +55,12 @@ the fixed-read saving. Use 50,000 shared participant-bootstrap draws with
 seed 63019. Report whether the same-budget Gaussian-scale ablation keeps
 or changes any gains. Charge training and calibration as separate pilots
 as a secondary cost case and report observed results even on gate failure.
+
+Publisher file metadata, archive member inventory, and two forecast-only
+CSV headers were checked before calibration or test outcomes. The raw
+All_Sensor_390 tree has 390 opaque subject directories with exactly ten
+CSV trials each. Lexicographically order these directory keys, assign
+internal ordinals 1 through 390, and apply the frozen permutation to the
+ordinals. Only the ordinals and record counts are retained in outputs.
+Use accx, accy and accz. The archive md5 matches Figshare and its complete
+SHA-256 is locked.

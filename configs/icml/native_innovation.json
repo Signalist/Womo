@@ -12,16 +12,27 @@
   "prefix_frames": 18,
   "floor_frames": 4,
   "gravity": 9.81,
-  "histories": [4, 18],
+  "histories": [
+    4,
+    18
+  ],
   "ridge": 0.001,
   "covariance_diagonal_fraction": 0.01,
   "priority_ridge": 0.01,
   "degrees_of_freedom": 4,
-  "regret_fraction": 0.10,
-  "alpha": 0.10,
+  "regret_fraction": 0.1,
+  "alpha": 0.1,
   "bootstrap_repetitions": 50000,
   "bootstrap_seed": 63019,
   "minimum_fixed_saving": 0.05,
   "minimum_all_in_saving": 0.15,
-  "minimum_matched_regret_reduction": 0.15
+  "minimum_matched_regret_reduction": 0.15,
+  "archive_sha256": "0337826fabf0d4a7ca0be81e65049186b951a96139826923a3ad218526848c5d",
+  "record_root": "Dataset/smartphone-gait-biometric-390/All_Sensor_390/",
+  "acceleration_columns": [
+    "accx",
+    "accy",
+    "accz"
+  ],
+  "available_people": 390
 }

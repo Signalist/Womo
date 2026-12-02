@@ -97,7 +97,7 @@ def four_frame_priorities(data, known, model, cfg):
     return priority
 
 
-def summarize_window_choices(regret, baseline, priority, budget, cuts, floor):
+def summarize_window_choices(regret, baseline, priority, budget, cuts, floor, primary="learned"):
     last = regret.shape[1] - 1
     full = np.full(len(regret), last)
     fixed = np.full(len(regret), min(last, cuts["fixed_count"]), dtype=int)
@@ -109,15 +109,15 @@ def summarize_window_choices(regret, baseline, priority, budget, cuts, floor):
         outcomes[name] = dict(
             frames=int(frames.sum()), over_budget=bool(loss.mean() > budget), mean_regret=float(loss.mean()),
             wrong_windows=int((loss > ERR_TOL).sum()), completed_windows=int((frames == full).sum()))
-    optional_count = outcomes["learned"]["completed_windows"]
+    optional_count = outcomes[primary]["completed_windows"]
     total_floor_loss = regret[:, floor].sum()
-    equal_cost = {"learned": outcomes["learned"]["mean_regret"]}
-    options = {**{key: priority[key] for key in BASELINES}, "oracle": regret[:, floor]}
+    equal_cost = {primary: outcomes[primary]["mean_regret"]}
+    options = {**{key: values for key,values in priority.items() if key != primary}, "oracle": regret[:, floor]}
     for key, value in options.items():
         chosen = np.argsort(-value, kind="stable")[:optional_count]
         reduced = total_floor_loss - regret[chosen, floor].sum()
         equal_cost[key] = float(max(0., reduced / len(regret)))
-    assert equal_cost["oracle"] <= equal_cost["learned"] + ERR_TOL
+    assert equal_cost["oracle"] <= equal_cost[primary] + ERR_TOL
     ordered_losses = np.sort(regret[:, floor])[::-1]
     gain = np.r_[0., np.cumsum(ordered_losses)]
     needed = total_floor_loss - len(regret) * budget
