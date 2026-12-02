@@ -1,0 +1,8 @@
+{
+  "toy_static_regret": 0.24999999999999986,
+  "toy_adaptive_regret": 0.1874999999999999,
+  "toy_max_ratio": 1.25,
+  "toy_static_lp_gap": 0.0,
+  "held_back_values_change_plan": false,
+  "other_first_options_change_branch": false
+}

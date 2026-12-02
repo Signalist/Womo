@@ -2,6 +2,7 @@
 
 论文研究如何用同一批有限读数无偏核验多个已发布的向量预测。正文给出原生通道下的精确最坏风险、第三个预测何时使独立抽样成为唯一同时满足两项风险界的方案，以及放宽残差约束后的平方根收益。目标缺失时给出计数信息的最小长度。可配置方向和多窗口分析见附录。[英文稿](paper/icml2027/manuscript.pdf) · [中文判断](paper/icml2027/assessment_zh.md)
 
+- 固定逆概率评分与每个目标的完整评分协方差时，首个读数不能在三组内按其值改变后续抽样，四组可以。同样六个标量、1.25 倍约束下，读取首值后调整的规则在 12,441 个新天气窗相对最强静态法降低选错代价 0.075%，气敏板 8,895 窗的点估计为 0.87%，区间跨零。两域均未达到主检验门槛。[协议](configs/icml/native_scout.md) · [天气](results/icml/native_scout_weather.json) · [气敏板](results/icml/native_scout_physical.json)
 - 保持核验分数协方差时，充分有秩的选项上，最坏逐目标选错代价倍数恰好等于新旧掩码概率的最大比值。概率上限 1.25 在 11,217 个新天气窗口上把未约束法的最大理论倍数从 69.34 降到 1.25。直接优化相对同上限的插值法改善 0.210% [0.158%, 0.266%]，相对独立抽样改善 0.418% [0.308%, 0.529%]，未达到预定 0.50% 门槛。[冻结协议](configs/icml/native_risk.md) · [主结果](results/icml/native_risk_weather.json) · [数学核对](results/icml/native_risk_controls.json)
 - 对于接收端事后指定的模型附加成本，一字节扩展造成的最坏校准超额代价恰好等于模型分数误差的最大差。按这个差分配比特，在 13,289 个天气窗和 8,895 个已评分气敏窗上比固定四加四位分别低 29.5% 和 22.4%，两域均未达到相对同预算自适应平方半径对照的预设门槛。气敏板超出量化范围的记录占 4.65%，贡献 93.5% 的该项代价。[协议](configs/icml/native_margin.md) · [天气](results/icml/native_margin_weather.json) · [气敏板](results/icml/native_margin_physical.json)
 - 保留原有 20 字节审计帧，在末尾加一字节可用于接收端的后续选模。15,683 个新天气窗比最佳审计分差线性重建的选错代价低 10.4%，距六个原始读数的直接选择为 +0.52% [0.21%, 0.81%]，通过 ±2% 等效检验。在三块气敏板的 8,895 个已评分窗口复算，选错代价比仅审计分差低 27.8%，但未通过等效检验。若可替换整个格式，两源的六个原始值均能用 16 字节精确再生审计字段。[协议](configs/icml/native_report.md) · [天气](results/icml/native_report.json) · [气敏板](results/icml/native_report_physical.json) · [精确原始打包](results/icml/native_report_grid.json)

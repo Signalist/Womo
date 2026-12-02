@@ -92,6 +92,9 @@ Fetches thirty sealed 2022 weather station-years, their original 2021 pilot and 
 Pairwise-matched readouts with a targetwise regret cap: bash configs/icml/channel_analysis.sh native-risk
 Fetches 28 registered weather station-years and the original NOAA pilot. Fits the established uncapped law, its rescaled same-cap counterpart, and the constrained optimum from the same pilot losses. Then computes each held-out loss under its fixed law. Physical squared-loss constructions and independent linear programs check sharp regret and probability bounds. Offline stats regenerates the region comparisons.
 
+One sequential scout at the same audit covariance: bash configs/icml/channel_analysis.sh native-scout
+Refetches 31 locked weather archives, their original pilot and the earlier UCI gas archive. The two static controls and the adaptive policy use four ordered blocks and the same six scalars. The synthetic control checks exact costs and causal input isolation. For every possible first reading the adaptive branch may use that reading alone before deciding on any later option. Offline stats regenerates the paired comparisons.
+
 Independent variable-budget and noise comparison: bash configs/icml/channel_analysis.sh native-budget
 Refetches the ten pilot and steady-context ScioSpec members. The same forecasts and coupled law are replayed. A convex certificate checks the optimal two-trace decoder and law within each group. A separate linear program checks the calibration allocation and the held-out retrospective cost envelope. The fixed-product noise price uses a primal-dual bound and drops the worst residual constraint. It neither modifies the existing holdout nor measures live acquisition.
 

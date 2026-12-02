@@ -193,3 +193,7 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 三组掩码概率在配对边际和相对上限下的精确端点由八格二值表给出,VERIFIED,configs/icml/native_risk.md,native-risk-endpoints,results/icml/native_risk_controls.json,paper/icml2027/joint_decode_appendix.tex
 相同1.25倍风险上限下新法相对插值基线达到0.20%预设改善,VERIFIED,configs/icml/native_risk.json,native-risk-weather,results/icml/native_risk_weather_files.csv,results/icml/native_risk_weather.json
 相同1.25倍风险上限下新法相对独立抽样达到0.50%预设改善,FAILED,configs/icml/native_risk.json,native-risk-primary,results/icml/native_risk_weather_files.csv,results/icml/native_risk_weather.json
+固定逆概率评分时先读一个组保持逐目标全协方差使三组无法按读数值更新尾部抽样,VERIFIED,68bd9af,native-scout-characterization,results/icml/native_scout_controls.json,paper/icml2027/joint_decode_appendix.tex
+四组同1.25倍上限的平方损失构造相对所有固定协方差静态规则降低25%选错代价,VERIFIED,configs/icml/native_scout.md,native-scout-toy,results/icml/native_scout_controls.json,paper/icml2027/joint_decode_appendix.tex
+固定上限下单读数自适应在新天气留出达到全部预设的非零和最小收益门槛,FAILED,configs/icml/native_scout.json,native-scout-weather,results/icml/native_scout_weather_files.csv,results/icml/native_scout_weather.json
+固定上限下单读数自适应在气敏板事先锁定复验达到全部主门槛,FAILED,configs/icml/native_scout.json,native-scout-physical,results/icml/native_scout_physical_files.csv,results/icml/native_scout_physical.json

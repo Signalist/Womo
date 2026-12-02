@@ -1,0 +1,54 @@
+{
+  "domain": "physical",
+  "cap": 1.25,
+  "scheduled": 320,
+  "eligible": 320,
+  "clusters": 40,
+  "windows": 8895,
+  "pooled": {
+    "independent": 0.00021842355894396553,
+    "static_conditional": 0.00021748349920010682,
+    "static_joint": 0.0002175401693003432,
+    "adaptive": 0.00021563762942214388,
+    "oracle": 0.0002083030563574064,
+    "worse_adaptive": 0.08639839548356662,
+    "scout_law_change": 0.9731319475760454
+  },
+  "adaptive_to": {
+    "independent": {
+      "ratio": 0.9872452883045626,
+      "interval": [
+        0.9640688292588869,
+        1.0005827351175491
+      ],
+      "groups_improved": 26
+    },
+    "static_conditional": {
+      "ratio": 0.9915125984971184,
+      "interval": [
+        0.9676857740427396,
+        1.0058442226089226
+      ],
+      "groups_improved": 16
+    },
+    "static_joint": {
+      "ratio": 0.9912543054263573,
+      "interval": [
+        0.9675269437013608,
+        1.005697677183782
+      ],
+      "groups_improved": 17
+    }
+  },
+  "primary_criterion_met": false,
+  "checks": {
+    "max_pair": 1.3183898417423734e-16,
+    "max_bias": 6.661338147750939e-16,
+    "max_covariance": 1.5910666400521868e-17,
+    "max_white_noise": 3.875403877014864e-17,
+    "max_cap": 1.2499999999975007,
+    "max_gap": 1.858901921281131e-12,
+    "max_scorer": 6.661338147750939e-16
+  },
+  "exclusions": {}
+}

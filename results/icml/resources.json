@@ -608,5 +608,16 @@
     "independent_probability_endpoint_optimizations": 576,
     "exact_squared_loss_targets": 324,
     "clean_source_and_analysis_wall_seconds": 44
+  },
+  "native_scout_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "weather_source_count_including_pilot": 39,
+    "weather_raw_gzip_bytes": 21614085,
+    "gas_publisher_archive_bytes": 204012393,
+    "weather_heldout_windows": 12441,
+    "gas_transfer_windows": 8895,
+    "mask_outcomes_per_replayed_window": 81,
+    "clean_source_and_analysis_wall_seconds": 149
   }
 }

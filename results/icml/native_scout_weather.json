@@ -1,0 +1,60 @@
+{
+  "domain": "weather",
+  "cap": 1.25,
+  "scheduled": 31,
+  "eligible": 26,
+  "clusters": 8,
+  "windows": 12441,
+  "pooled": {
+    "independent": 0.002004866838721263,
+    "static_conditional": 0.001999076013470963,
+    "static_joint": 0.0019986541463107095,
+    "adaptive": 0.001997151932772269,
+    "oracle": 0.0019581985771530445,
+    "worse_adaptive": 0.3167765517652688,
+    "scout_law_change": 0.9966557773306567
+  },
+  "adaptive_to": {
+    "independent": {
+      "ratio": 0.9961519110396805,
+      "interval": [
+        0.9948678801356228,
+        0.9972977804816664
+      ],
+      "groups_improved": 8
+    },
+    "static_conditional": {
+      "ratio": 0.9990375149890609,
+      "interval": [
+        0.9983003979736779,
+        0.9998957592910968
+      ],
+      "groups_improved": 7
+    },
+    "static_joint": {
+      "ratio": 0.9992483874505185,
+      "interval": [
+        0.9984551220494202,
+        0.9999924907872281
+      ],
+      "groups_improved": 6
+    }
+  },
+  "primary_criterion_met": false,
+  "checks": {
+    "max_pair": 1.761286429202702e-16,
+    "max_bias": 4.163336342344337e-16,
+    "max_covariance": 1.967445778234926e-17,
+    "max_white_noise": 7.383162684742109e-18,
+    "max_cap": 1.2499999999975007,
+    "max_gap": 8.652537020203965e-11,
+    "max_scorer": 6.2450045135165055e-15
+  },
+  "exclusions": {
+    "46015-2025": "no complete window",
+    "46026-2023": "no complete window",
+    "46028-2025": "no complete window",
+    "46075-2024": "no complete window",
+    "46080-2025": "no complete window"
+  }
+}
