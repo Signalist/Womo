@@ -82,7 +82,7 @@ def binary_packet(audit,index,residual,matrix,bits,limits,step):
     np.testing.assert_array_equal(decoded,code)
     np.testing.assert_array_equal(received["score"].view(np.uint64),audit.view(np.uint64))
     correction=np.einsum("nsij,nsj->nsi",matrix,decoded*step)
-    return correction,decoded,value,blob
+    return correction,decoded,value,received["score"],blob
 
 
 def verify_cells(adjusted,winner,matrix,step,decoded,limit):
@@ -119,7 +119,7 @@ def batch(features,issued,anchor,target,moment,pilot,queries,start):
             actual_half=np.stack([step[...,0]/2,step[...,1]],axis=2)
             bound=np.einsum("nspi,nsi->nsp",np.abs(PAIRS@matrix),actual_half).max(axis=2)
         index=np.arange(start,start+len(target),dtype=np.uint32)[:,None]
-        recovered,code,value,blob=binary_packet(audit,index,residual,matrix,bits,limit,step)
+        recovered,code,value,received_audit,blob=binary_packet(audit,index,residual,matrix,bits,limit,step)
         if method=="margin":
             # The original header and audit fields occupy exactly the first 20 bytes.
             mask_frames.append(blob)
@@ -128,7 +128,10 @@ def batch(features,issued,anchor,target,moment,pilot,queries,start):
             original["score"]=audit
             prefix=np.frombuffer(blob,dtype=np.uint8).reshape(*p.shape,REPORT.itemsize)[...,:AUDIT.itemsize]
             assert np.ascontiguousarray(prefix).tobytes()==original.tobytes()
-        error=recovered-residual
+        audit_part=received_audit-a[:,None]-np.einsum("nsi,nsio->nso",mean[:,MASKS],w)
+        reconstructed=(audit_part[:,:,None] @ beta)[:,:,0]+recovered
+        error=reconstructed-direct
+        np.testing.assert_allclose(error,recovered-residual,atol=3e-11,rtol=1e-10)
         scored=error @ BASIS.T
         worst=np.ptp(scored,axis=2)
         half_width=step*np.maximum(limit,1)
@@ -136,7 +139,7 @@ def batch(features,issued,anchor,target,moment,pilot,queries,start):
         np.testing.assert_array_less(worst[box],bound[box]+1e-11)
         if method not in ("fixed4","single8"):
             planned[method]=bound
-        winner,adjusted,regret=choose(b[:,None]+direct+error,truth,queries)
+        winner,adjusted,regret=choose(b[:,None]+reconstructed,truth,queries)
         exact=verify_cells(adjusted,winner,matrix,step,code,limit)
         assert not np.any(exact & (winner!=direct_winner))
         totals.update({
