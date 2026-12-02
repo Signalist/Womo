@@ -461,3 +461,10 @@ saigup_inlet_layout:
   geometry: four disjoint same-layer strips of one checksum-pinned SAIGUP archive
   stop: retain geometry gate failures and stop interpreting results on a wrong certified decision
   records: equilibrium/reuse/saigup-inlet-timing.csv and equilibrium/reuse/saigup-pair-timing.csv
+
+saigup_meter_precision:
+  resource: single CPU process, one BLAS thread, no GPU
+  limit: 180 CPU seconds
+  scope: meter-table replay, paired-flow simplex bounds and adverse-report checks on the existing four strips
+  stop: preserve any gap between the simultaneous witness count and the individual target guarantee
+  protocol: equilibrium/reuse/saigup-meter-error-protocol.md
