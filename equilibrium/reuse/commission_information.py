@@ -1,11 +1,12 @@
 """Bound the value of four-inlet alignment from lower-order calibration tables."""
 
 import argparse
+from bisect import bisect_left
+from itertools import permutations
 import csv
 from pathlib import Path
 
 import numpy as np
-from scipy.optimize import linear_sum_assignment
 
 from aquifer_commission import plates
 from saigup_inlet import ROOT
@@ -25,6 +26,35 @@ def placement_value(terms, groups, n):
     return 3 * reward - 2 * n * len(groups)
 
 
+def crossing_bounds(left, right):
+    """Extrema over pairings of X+Y<h; each right record accepts a sorted prefix."""
+    left = sorted(left)
+    n = len(left)
+    assert n == len(right)
+    prefixes = [bisect_left(left, threshold, key=lambda x: x + energy)
+                for energy, threshold in right]
+
+    def maximum(lengths):
+        used = 0
+        for length in sorted(lengths):
+            if used < length:
+                used += 1
+        return used
+
+    # On reversing the left order, each right record accepts a prefix for failure.
+    return n - maximum(n - k for k in prefixes), maximum(prefixes)
+
+
+def check_pairings():
+    # Ties, strict equality at the cap, all-pass and all-fail crossings.
+    left = [0, 1, 1, 4, 6, 9]
+    for threshold in (0, 4, 10, 24):
+        right = [(y, threshold + j % 2) for j, y in enumerate((3, 1, 7, 1, 5, 2))]
+        counts = [sum(x + y < h for x, (y, h) in zip(order, right, strict=True))
+                  for order in permutations(left)]
+        assert crossing_bounds(left, right) == (min(counts), max(counts))
+
+
 def analyze(site, section, nets):
     scores = []
     for net in nets:
@@ -38,16 +68,16 @@ def analyze(site, section, nets):
     for i in range(2, M - 1):
         # Only pair marginals are released here. Attach the known pressure
         # threshold to the right-hand pair. Sorting discards state identifiers.
-        left = np.sort([s.block(i - 2, DOUBLE)[0][1] for s in scores])
-        right = sorted((s.block(i, DOUBLE)[0][1], s.pass_energy) for s in scores)
-        energy, threshold = np.array(right).T
-        event = (left[:, None] + energy < threshold).astype(int)
-        for terms, maximize in ((low, False), (high, True)):
-            a, b = linear_sum_assignment(event, maximize=maximize)
-            terms[i, DOUBLE, DOUBLE] += event[a, b].sum()
+        left = [s.block(i - 2, DOUBLE)[0][1] for s in scores]
+        right = [(s.block(i, DOUBLE)[0][1], s.pass_energy) for s in scores]
+        least, most = crossing_bounds(left, right)
+        low[i, DOUBLE, DOUBLE] += least
+        high[i, DOUBLE, DOUBLE] += most
     assert np.all(low[2:M-1, DOUBLE, DOUBLE] <= full[2:M-1, DOUBLE, DOUBLE])
     assert np.all(full[2:M-1, DOUBLE, DOUBLE] <= high[2:M-1, DOUBLE, DOUBLE])
-    select = lambda t: choose(t, n, (SINGLE, DOUBLE))
+    def select(terms):
+        return choose(terms, n, (SINGLE, DOUBLE))
+
     oracle = select(full)
     rows = []
     lower_choice = select(low)
@@ -68,6 +98,7 @@ def analyze(site, section, nets):
 
 
 def run(archive, out):
+    check_pairings()
     raw = fields(archive)
     rows, outcomes = [], []
     with (ROOT / "spe10-commission-pressure.csv").open() as f:

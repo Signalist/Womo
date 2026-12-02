@@ -96,7 +96,23 @@ Can better placement change this comparison? We select meters from a previous la
 On 17 held-out SAIGUP layers the selected mixed layout costs 2,933 against 2,935 for a central direct block. Its 92 fewer fallback solves require 136 additional reports (Appendix~\ref{app:saigup-layout}). The following experiment keeps the instrument locations fixed as the downstream outlets change.
 
 \paragraph{Commissioning one layout for many states.}
-On six SPE10 sections we locked each installation using 24 outlet configurations and tested the remaining 32. Each state has 23 possible two-contact throttles. Dense commissioning resolves 2,013 of 4,416 interventions for every admissible report. Scoring a single mean flow resolves 1,942. Removing just the four-inlet crossing from the placement objective changes five of six layouts and resolves 1,860, with eight meters in all cases. The retrospective comparison gives a 4.27\% online cost saving relative to the ablation. A single complete commissioning profile chosen uniformly costs 5,601 on average including the first service cycle; surveying all 24 costs 8,741. In a separately locked transfer to six Herten and five Descalvado sections \citep{aquiferdata}, full and ablated scoring select identical installations on all eleven. Both sites have zero cost improvement at the registered ten-cycle horizon. The marginal bound certifies zero calibration regret on all eleven and three of the six SPE10 sections. On SPE10 the lower-order layout itself resolves 1,997 targets, only 16 fewer than full scoring. These diagnostics use the empirical calibration laws; future populations can shift (Appendix~\ref{app:commission}).
+On six SPE10 sections we locked each installation using 24 outlet configurations and tested the other 32. Each setting has 23 possible two-contact throttles. Eight meters chosen by scoring a mean flow certify 1,942 of 4,416 interventions for all admissible reports. The full score certifies 2,013. The four-inlet term changes five layouts. Including it reduces online cost by 4.27\% relative to the ablation. The lower-order marginal rule recovers 137 of the 153 lost certificates (Table~\ref{tab:commission-holdout}). Full commissioning costs 8,740.5 including the first service cycle. One uniformly chosen complete profile costs 5,600.94 on average.
+
+\begin{table}[t]
+\centering\small
+\caption{Guaranteed early pressure decisions on held-out settings. Each column gives one fixed layout per section. The last column counts layouts whose calibration optimality is certified from lower-order records.}\label{tab:commission-holdout}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Site & Omit crossing & Marginals & Full & Certified\\
+\midrule
+SPE10 & 1,860 & 1,997 & 2,013 & 3/6\\
+Herten & 406 & 406 & 406 & 6/6\\
+Descalvado & 658 & 658 & 658 & 5/5\\
+\bottomrule
+\end{tabular}
+\end{table}
+In a separately locked transfer to eleven sections of the Herten and Descalvado aquifer analogs \citep{aquiferdata}, both sites have zero improvement over the ablation at the registered ten-cycle horizon. The subsequent marginal diagnostic uses the exact empirical calibration laws. Appendix~\ref{app:commission} gives each site's acquisition costs and the uncertainty about future populations.
 
 \paragraph{Published pressure measurements.}
 At fixed flow in a four-channel heat exchanger, two masks plugging the same number of channels produce measured means near 980 and 1033 mbar \citep{sadir2021}. Calibrated laws can share a nominal split and predict opposite withheld outcomes. In a valve apparatus, two unrestricted monotone loss functions explain 46 digitized records by layout. The seven withheld verdicts remain unresolved \citep{wangntu2025}. On a separate EPA water rig, sharing a monotone response across operating modes increases correctly resolved pressure decisions from 45 to 61 of 104 in one-standard-deviation sensitivity boxes, using one mixed pressure anchor and separate cold and hot sweeps. One of six full configurations violates the shared shape within those boxes \citep{burkhardt2023,epa1526414}. The experiments test calibration and pressure-law assumptions (Appendices~\ref{app:four-channel-matched-flow}, \ref{app:valve-monotone}, and \ref{app:epa-mode-transfer}).
