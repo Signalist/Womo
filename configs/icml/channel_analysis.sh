@@ -278,6 +278,10 @@ case "${1:-stats}" in
   native-batch)
     python src/native_batch.py run
     ;;
+  ranked-reserve)
+    python src/ranked_reserve.py
+    python src/ranked_reserve_check.py
+    ;;
   native-swap)
     python src/native_swap_audit.py run
     python src/native_swap_check.py
@@ -402,5 +406,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-sciospec, native-triplet, native-consensus, native-delayed, native-report, native-margin, native-risk, native-scout, native-bounded, native-eit, native-stop, native-chrono, native-recal, native-sparsecal, native-wisdm, native-regret, native-value, native-gain, native-terminal, native-batch, native-innovation, native-scale, native-realized, native-swap, native-budget, native-product, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-sciospec, native-triplet, native-consensus, native-delayed, native-report, native-margin, native-risk, native-scout, native-bounded, native-eit, native-stop, native-chrono, native-recal, native-sparsecal, native-wisdm, native-regret, native-value, native-gain, native-terminal, native-batch, native-innovation, native-scale, native-realized, native-swap, ranked-reserve, native-budget, native-product, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

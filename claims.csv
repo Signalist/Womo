@@ -249,3 +249,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 保留推荐收益约束下允许自适应购买的最坏逐窗比例是紧界,VERIFIED,e3ed6f6,native-swap,results/icml/native_swap_check.json,paper/icml2027/audit_proofs.tex
 2024年天气对无限制逐窗对照的付费证明达到预设门槛,VERIFIED,feb1549,native-swap,results/icml/native_swap_audit.json,paper/icml2027/audit_proofs.tex
 相同随机交换方案在两种模拟流场均达到预设逐窗强对照门槛,FAILED,feb1549,native-swap,results/icml/native_swap_audit.json,paper/icml2027/audit_proofs.tex
+固定四分之一预算下认证实际纠错收益的极小极大期望差距,DERIVED,configs/icml/ranked_reserve.md,ranked-reserve,results/icml/ranked_reserve_check.json,paper/icml2027/audit_proofs.tex
+排序前缀抽查在三档案上保留90%且认证超过50%,VERIFIED,8a4715a,ranked-reserve,results/icml/ranked_reserve.json,paper/icml2027/audit_purchases.tex
+比固定8%交换增加五个百分点仅两组流场达标,VERIFIED,8a4715a,ranked-reserve,results/icml/ranked_reserve.json,paper/icml2027/audit_purchases.tex

@@ -844,5 +844,23 @@
     "eligible_buoy_sites": 42,
     "public_test_trajectories": 8,
     "velocity_field_bytes": 25165824
+  },
+  "ranked_reserve_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "scheduled_station_years": 48,
+    "eligible_stations": 43,
+    "simulated_trajectory_segments": 8,
+    "velocity_field_bytes": 25165824,
+    "budgets": [
+      6482,
+      2048,
+      2048
+    ],
+    "random_reserves": [
+      690,
+      316,
+      316
+    ]
   }
 }

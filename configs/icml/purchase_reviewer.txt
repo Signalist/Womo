@@ -10,8 +10,10 @@ manifests and pre-scoring protocols are in configs/icml.
 3. Recompute the individual-error tests, small adaptive games, independent
    field reconstructions and figure with
    bash configs/icml/channel_analysis.sh native-swap.
-4. Verify the rebuilt evidence with sha256sum -c SHA256SUMS.
-5. Build the paper using bash paper/icml2027/build.sh (TeX Live).
+4. Recompute the ranked reserve tests, independent ranks and exact integer
+   endpoint checks with bash configs/icml/channel_analysis.sh ranked-reserve.
+5. Verify the rebuilt evidence with sha256sum -c SHA256SUMS.
+6. Build the paper using bash paper/icml2027/build.sh (TeX Live).
 
 The public station archives are retrieved from NOAA NDBC standard
 meteorological observations. Each available source file has a pinned
@@ -22,12 +24,12 @@ The Well numerical velocity fields have CC BY 4.0 licenses. The corresponding
 dataset descriptions and attribution are available from
 https://polymathic-ai.org/the_well/datasets/shear_flow/ and
 https://polymathic-ai.org/the_well/datasets/planetswe/.
-The manifest native_swap_fields.json specifies each publisher, revision,
+The manifests native_swap_fields.json and ranked_fields.json specify each publisher, revision,
 trajectory, byte range, native array layout and original-array SHA-256.
-The loader retrieves 24 velocity frames (24 MiB) and tiles them without
+Each protocol retrieves 24 velocity frames (24 MiB) and tiles them without
 altering the original values. No training or commercial service is required.
 
-The seven scientific entry points are included alongside the local Python
+The scientific entry points are included alongside the local Python
 modules they import. The saved results contain the census diagnostics.
 Only the purchases specified in the protocols enter the reported lower
 confidence bounds.

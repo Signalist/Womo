@@ -1201,5 +1201,27 @@
     "page_count": 7,
     "impact_statement_page": 3,
     "text_members_inspected_for_workspace_identifiers": 62
+  },
+  "ranked_reserve_release": {
+    "archive_sha256": "652df757ea3af70e3fe12638ad585dd5725897b2ef55ff7b3be7af78c5d912b1",
+    "release_members": 77,
+    "checksums_after_all_three_protocols": 76,
+    "fresh_independent_ranked_replay": {
+      "station_archives": 48,
+      "velocity_arrays": 8,
+      "velocity_bytes": 25165824
+    },
+    "replayed_protocols": [
+      "native-realized",
+      "native-swap",
+      "ranked-reserve"
+    ],
+    "ranked_results_sha256": {
+      "ranked_reserve.json": "38d36e154a602ccb381b77cd5770c6e18e36bb2bbb515a28fe3c164c9ad54251",
+      "ranked_reserve_check.json": "b4fa9b03a9c2d5a4ecaa64305d92632dccf3ffa62e9974add84bb550917b7b38"
+    },
+    "paper_sha256": "b6fbc5b2057c77888c619c3ce59369781b695dfbdba319ca3ce26a7c1dbf6865",
+    "clean_paper_text_and_68_dpi_pixels_matched": true,
+    "pages": 9
   }
 }

@@ -1,0 +1,18 @@
+{
+  "small_population_checks": 1392,
+  "weather": {
+    "core_count": 2226,
+    "remaining_count": 1306,
+    "gate_probability": 0.9961959878734981
+  },
+  "shear_flow": {
+    "core_count": 183,
+    "remaining_count": 8,
+    "gate_probability": 0.9996637120814831
+  },
+  "planetswe": {
+    "core_count": 302,
+    "remaining_count": 40,
+    "gate_probability": 0.9994158941106963
+  }
+}

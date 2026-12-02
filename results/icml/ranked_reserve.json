@@ -1,0 +1,276 @@
+{
+  "weather": {
+    "windows": 25928,
+    "trimmed": 1,
+    "budget": 6482,
+    "read_sites": 116676,
+    "full_sites": 155568,
+    "oracle": 3532,
+    "direct": 2386,
+    "policies": {
+      "prefix_fixed": {
+        "reserve": 519,
+        "hits": [
+          2256,
+          31
+        ],
+        "upper": [
+          2256,
+          1707
+        ],
+        "corrected": 2287,
+        "certificate": 0.5770880645975272,
+        "oracle_fraction": 0.6475084937712344,
+        "retention": 0.9585079631181894,
+        "residual_excess_mse": 0.00027953118891857194
+      },
+      "exchange_fixed": {
+        "reserve": 519,
+        "hits": [
+          2201,
+          26
+        ],
+        "upper": [
+          2420,
+          1506
+        ],
+        "corrected": 2227,
+        "certificate": 0.5672440142638818,
+        "oracle_fraction": 0.6305209513023783,
+        "retention": 0.9333612740989103,
+        "residual_excess_mse": 0.00028868828758283325
+      },
+      "prefix_derived": {
+        "reserve": 690,
+        "hits": [
+          2226,
+          36
+        ],
+        "upper": [
+          2226,
+          1467
+        ],
+        "corrected": 2262,
+        "certificate": 0.6125101543460602,
+        "oracle_fraction": 0.6404303510758776,
+        "retention": 0.9480301760268232,
+        "residual_excess_mse": 0.00028487619260916894
+      },
+      "exchange_derived": {
+        "reserve": 690,
+        "hits": [
+          2129,
+          32
+        ],
+        "upper": [
+          2415,
+          1337
+        ],
+        "corrected": 2161,
+        "certificate": 0.5759594882729211,
+        "oracle_fraction": 0.6118346545866364,
+        "retention": 0.9056999161777033,
+        "residual_excess_mse": 0.00030048495508975143
+      },
+      "direct": {
+        "reserve": 0,
+        "hits": [
+          2386
+        ],
+        "upper": [
+          6482
+        ],
+        "corrected": 2386,
+        "certificate": 0.36809626658438754,
+        "oracle_fraction": 0.6755379388448471,
+        "retention": 1.0,
+        "residual_excess_mse": 0.00025955220204870207
+      }
+    },
+    "passes": true,
+    "improves_five_points": false,
+    "eligible_stations": 43
+  },
+  "shear_flow": {
+    "windows": 8192,
+    "trimmed": 0,
+    "budget": 2048,
+    "read_sites": 155648,
+    "full_sites": 524288,
+    "oracle": 191,
+    "direct": 185,
+    "policies": {
+      "prefix_fixed": {
+        "reserve": 164,
+        "hits": [
+          183,
+          0
+        ],
+        "upper": [
+          183,
+          153
+        ],
+        "corrected": 183,
+        "certificate": 0.5446428571428571,
+        "oracle_fraction": 0.9581151832460733,
+        "retention": 0.9891891891891892,
+        "residual_excess_mse": 4.818307073534299e-08
+      },
+      "exchange_fixed": {
+        "reserve": 164,
+        "hits": [
+          164,
+          0
+        ],
+        "upper": [
+          188,
+          174
+        ],
+        "corrected": 164,
+        "certificate": 0.4530386740331492,
+        "oracle_fraction": 0.8586387434554974,
+        "retention": 0.8864864864864865,
+        "residual_excess_mse": 2.42184327682429e-07
+      },
+      "prefix_derived": {
+        "reserve": 316,
+        "hits": [
+          183,
+          0
+        ],
+        "upper": [
+          183,
+          81
+        ],
+        "corrected": 183,
+        "certificate": 0.6931818181818182,
+        "oracle_fraction": 0.9581151832460733,
+        "retention": 0.9891891891891892,
+        "residual_excess_mse": 4.818307073534299e-08
+      },
+      "exchange_derived": {
+        "reserve": 316,
+        "hits": [
+          150,
+          0
+        ],
+        "upper": [
+          191,
+          89
+        ],
+        "corrected": 150,
+        "certificate": 0.5357142857142857,
+        "oracle_fraction": 0.7853403141361257,
+        "retention": 0.8108108108108109,
+        "residual_excess_mse": 3.1734840576556876e-07
+      },
+      "direct": {
+        "reserve": 0,
+        "hits": [
+          185
+        ],
+        "upper": [
+          2048
+        ],
+        "corrected": 185,
+        "certificate": 0.09033203125,
+        "oracle_fraction": 0.9685863874345549,
+        "retention": 1.0,
+        "residual_excess_mse": 2.4478201443332972e-08
+      }
+    },
+    "passes": true,
+    "improves_five_points": true
+  },
+  "planetswe": {
+    "windows": 8192,
+    "trimmed": 0,
+    "budget": 2048,
+    "read_sites": 155648,
+    "full_sites": 524288,
+    "oracle": 342,
+    "direct": 311,
+    "policies": {
+      "prefix_fixed": {
+        "reserve": 164,
+        "hits": [
+          303,
+          2
+        ],
+        "upper": [
+          303,
+          290
+        ],
+        "corrected": 305,
+        "certificate": 0.5143338954468802,
+        "oracle_fraction": 0.8918128654970761,
+        "retention": 0.9807073954983923,
+        "residual_excess_mse": 0.0003822927963308227
+      },
+      "exchange_fixed": {
+        "reserve": 164,
+        "hits": [
+          280,
+          2
+        ],
+        "upper": [
+          316,
+          313
+        ],
+        "corrected": 282,
+        "certificate": 0.4483306836248013,
+        "oracle_fraction": 0.8245614035087719,
+        "retention": 0.9067524115755627,
+        "residual_excess_mse": 0.0005531338234872232
+      },
+      "prefix_derived": {
+        "reserve": 316,
+        "hits": [
+          302,
+          4
+        ],
+        "upper": [
+          302,
+          216
+        ],
+        "corrected": 306,
+        "certificate": 0.5907335907335908,
+        "oracle_fraction": 0.8947368421052632,
+        "retention": 0.9839228295819936,
+        "residual_excess_mse": 0.0003780140410463372
+      },
+      "exchange_derived": {
+        "reserve": 316,
+        "hits": [
+          253,
+          5
+        ],
+        "upper": [
+          316,
+          252
+        ],
+        "corrected": 258,
+        "certificate": 0.45422535211267606,
+        "oracle_fraction": 0.7543859649122807,
+        "retention": 0.8295819935691319,
+        "residual_excess_mse": 0.0007229848072271517
+      },
+      "direct": {
+        "reserve": 0,
+        "hits": [
+          311
+        ],
+        "upper": [
+          2048
+        ],
+        "corrected": 311,
+        "certificate": 0.15185546875,
+        "oracle_fraction": 0.9093567251461988,
+        "retention": 1.0,
+        "residual_excess_mse": 0.00037439597425315127
+      }
+    },
+    "passes": true,
+    "improves_five_points": true
+  }
+}

@@ -65,27 +65,31 @@ def check_oracle():
     return count
 
 
+def field_labels(rows, domain):
+    score,errors=[],[]
+    for row in (r for r in rows if r["dataset"]==domain):
+        x=velocity(row).astype(float)
+        for start in range(0,256,8):
+            for col in range(0,512,8):
+                prev,mid,last=x[:,start:start+8,col:col+8]
+                forecasts=np.stack([mid,mid+(mid-prev)/2,2*mid-prev])
+                sq=np.mean((forecasts-last)**2,axis=-1)
+                probes=sq[:,[1,1,5,5],[1,5,1,5]]
+                winner=probes.mean(axis=1).argmin()
+                diffs=probes-probes[winner]
+                signed=diffs.mean(axis=1)/(diffs.std(axis=1,ddof=1)*.5+1e-12)
+                signed[winner]=np.inf
+                score.append(signed.min())
+                errors.append(sq[winner].mean()-sq.mean(axis=(1,2)).min()>ERR_TOL)
+    return np.array(score),np.array(errors)
+
+
 def check_fields():
     rows=json.loads((CONFIG/"native_swap_fields.json").read_text())
     main=json.loads(RESULT.read_text())
     verified={}
     for domain,seed in (("shear_flow",571105),("planetswe",571106)):
-        score,errors=[],[]
-        for row in (r for r in rows if r["dataset"]==domain):
-            x=velocity(row).astype(float)
-            for start in range(0,256,8):
-                for col in range(0,512,8):
-                    prev,mid,last=x[:,start:start+8,col:col+8]
-                    forecasts=np.stack([mid,mid+(mid-prev)/2,2*mid-prev])
-                    sq=np.mean((forecasts-last)**2,axis=-1)
-                    probes=sq[:,[1,1,5,5],[1,5,1,5]]
-                    winner=probes.mean(axis=1).argmin()
-                    diffs=probes-probes[winner]
-                    signed=diffs.mean(axis=1)/(diffs.std(axis=1,ddof=1)*.5+1e-12)
-                    signed[winner]=np.inf
-                    score.append(signed.min())
-                    errors.append(sq[winner].mean()-sq.mean(axis=(1,2)).min()>ERR_TOL)
-        e=np.array(errors)
+        score,e = field_labels(rows, domain)
         order=np.argsort(score,kind="stable")
         b=len(order)//4
         s=int(np.ceil(.08*b))

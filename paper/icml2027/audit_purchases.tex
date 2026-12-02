@@ -1,16 +1,27 @@
 \section{Introduction}
 A buoy has archived wind speed, air pressure and temperature. Three models have already predicted the next six hours. Reading the first four hours gives a provisional winner. Reading the last two hours reveals whether that choice was wrong. Across thousands of windows, the budget permits only a quarter of these completions. A natural policy targets the windows where the models are hardest to distinguish. If that policy buys only the values it ranks first, how could it know what it missed?
 
-We study this question for a fixed archive. Every purchase serves two purposes: it corrects an error if one was present, and it supplies evidence about the quality of the allocation. In two buoy years, allocating all purchases to the lowest-margin quarter corrected 2,598 and 2,522 errors. Checking a small random sample elsewhere cost 62 and 66 corrections. In return, the purchased labels certified that the allocation achieved at least 96.94\% and 97.04\% of what the best whole quarter could have corrected. Changing the comparator to one that can pick individual windows substantially lowers the guarantees.
+We study this question for a fixed archive. Every purchase serves two purposes: it corrects an error if one was present, and it supplies evidence about the quality of the allocation. Spending all purchases on the top-ranked windows protects the priority rule's yield but leaves open how many errors lay elsewhere. More random checks narrow that uncertainty and can displace valuable purchases.
 
-We characterize both effects. Before seeing the labels, we give the sharp trade-off between preserving a proposed allocation's yield and competing with any allocation, including for adaptive readers. After purchasing the labels, two finite-population counts determine what an oracle could have gained by replacing any number of recommendations. This makes the benchmark itself an explicit part of the verification claim.
+We characterize both effects. Before seeing the labels, we give the sharp trade-off between preserving a proposed allocation's yield and competing with any allocation, including for adaptive readers. After purchasing the labels, two finite-population counts determine what an oracle could have gained by replacing any number of recommendations. We then give an allocation rule that needs only the budget, archive size and confidence level. It attains the minimax rate for the shortfall of a paid lower bound from the original proposal's actual yield fraction.
 
 \section{Corrections at a fixed purchase budget}
 There are $N$ windows. Each has a set of issued forecasts, a partially observed target and a provisional winning forecast. The proposal $A$ contains $B$ windows, $1\le B<N$. It can depend on the issued forecasts, visible values and an independently fitted model. Buying a window reveals the rest of its target at unit cost. All windows within one experiment have the same completion cost.
 
 Let $y_i=1$ if the provisional choice has higher full-target loss than the best issued forecast in window $i$, and zero otherwise. Completing it corrects this choice. For a purchased set $S$ the yield is $C=\sum_{i\in S} y_i$. Let $K_A$ and $K_O$ be the unknown counts inside and outside $A$. A comparator with access to all labels can correct $D=\min(B,K_A+K_O)$ errors. If $D=0$ there are no errors to recover. All ratios below concern $D>0$ or their corresponding positive comparator. This binary objective weights every corrected decision equally. We separately measure the MSE incurred by the chosen forecast.
 
-\subsection{A sharp limit before labels are bought}
+\section{How many purchases should verify the ranking?}
+For a proposal ordered by priority, one random sample suffices. Buy the top $B-s$ windows. Draw $s$ uniformly from \emph{all} remaining windows, including those ranked just below the cutoff. The first purchases reveal their entire error count $H$. Only one unknown total remains. If the random sample finds $X$ errors and gives an upper bound $U$ on the remaining total, publish $L=(H+X)/\min(B,H+U)$, with unit value at a zero denominator. This lower bound on the realized fraction $C/D$ holds with confidence $1-\alpha$ for every fixed archive.
+
+\paragraph{Choosing the reserve.} Imagine knowing the yield $K_A$ of the original top $B$. The quantity $(K_A/D-L)_+$ measures how far the published guarantee falls short of that proposal's actual fraction of oracle yield. Both spending reads elsewhere and leaving many possible errors unchecked can increase this shortfall. Put $M=N-B+s$ and $g_\alpha=1/2+\sqrt{\log(1/\alpha)/2}$. For every $D>0$,
+\[
+  \mathbb E[(K_A/D-L)_+]\le \frac{s+M g_\alpha/\sqrt{s}}{D}.
+\]
+The first term pays for up to $s$ displaced corrections. The second pays for uncertainty about the remaining errors. Minimize the numerator over integers $1\le s\le B$ before opening any labels.
+
+At $N=4B$ this rule reserves $\Theta(B^{2/3})$ reads. Over archives with $D\ge B/2$ it attains worst-case expected shortfall $O(B^{-1/3})$. Every procedure whose lower bound covers realized yield on every archive has worst-case shortfall $\Omega(B^{-1/3})$ on the same class, even with adaptive reads. To see the obstruction, consider two archives drawn with the same high prevalence in the proposal and slightly different low prevalences outside. Buying many outside labels sacrifices corrections. Buying few leaves the two possible oracle denominators statistically indistinguishable. Appendix~\ref{app:reserve} proves both bounds. The rate is asymptotic; the exact coverage calculation and purchasing rule also apply when errors are rare.
+
+\section{What can be guaranteed before purchase?}
 Suppose a policy must preserve fraction $\beta$ of the proposal's yield in expectation on every fixed label configuration. For unrestricted binary labels with no side information about an unopened label beyond the fixed prefix and proposal, even if the policy can use each outcome to choose the next, its best worst-case guarantee is
 \[
   \sup_{\pi:\,\mathbb E_\pi C\ge\beta K_A\;\forall y}
@@ -72,7 +83,25 @@ With tail probability $0.05/6$ for each of the two group counts in each archive,
 
 
 
+\paragraph{Locked comparison.} Table~\ref{tab:reserve} tests the rule on a separate weather year (2023), a different shear condition ($\mathrm{Re}=10^5$, $\mathrm{Sc}=1$), and segment two of the same four PlanetSWE initial-condition identifiers. All rules spend the same total within an archive. Each primary bound uses $\alpha=.05/3$, giving joint coverage of at least 95\% over the three archives. We used 690 of 6,482 purchases for random verification on weather and 316 of 2,048 on each flow. The new rule retained 94.80\%, 98.92\% and 98.39\% of direct corrections while certifying at least half the individual oracle's yield in all three. At the fixed 8\% reserve the prefix design already passed these two gates on each archive. Increasing its reserve improved all three lower bounds. The derived rule exceeded the original exchange certificate by at least five percentage points on both flows and by 4.53 points on weather. This comparison cannot establish that the derived reserve is optimal on a particular archive. Oracle yields were 3,532, 191 and 342. Only weather meets the $D\ge B/2$ density condition. The conservative expected-shortfall upper bound evaluates to 0.61 on weather and exceeds one on both flows. The exact bounds in the table use the purchased counts. Direct targeting had the lowest remaining excess MSE on all three archives.
+
+\begin{table}[t]
+\caption{Lower bounds on individual-oracle yield (percent) at equal budgets. The last row uses the full archive to score the primary rule.}
+\label{tab:reserve}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule & Weather & Shear & PlanetSWE\\\midrule
+Random exchange, 8\% & 56.72 & 45.30 & 44.83\\
+Random exchange, derived & 57.60 & 53.57 & 45.42\\
+Ranked prefix, 8\% & 57.71 & 54.46 & 51.43\\
+Ranked prefix, derived & 61.25 & 69.32 & 59.07\\
+\midrule
+Actual yield, primary & 64.04 & 95.81 & 89.47\\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \section{Related work and scope}
-Active testing allocates labels to estimate model performance or compare candidates \citep{kossen,hara2024active}. Here a purchased label also resolves an individual forecast decision and enters the realized numerator. Screening methods already use samples of unexamined items to certify recall \citep{callaghan2020screening}. When the number of errors is below the purchase budget, unrestricted oracle yield is precisely that recall denominator. The equal-budget replacement curve adds a reference between a frozen proposal and unrestricted choice. The sharp preservation trade-off is related to consistency and robustness in algorithms with predictions \citep{purohit2018improving}. It explicitly allows an auditor to adapt after seeing labels. None of the paid confidence bounds requires that the fitted priority model be correct.
+Active testing allocates labels to estimate model performance or compare candidates \citep{kossen,hara2024active}. Here a purchased label also resolves an individual forecast decision and enters the realized numerator. Screening methods already use samples of unexamined items to certify recall \citep{callaghan2020screening}. When the number of errors is below the purchase budget, unrestricted oracle yield is precisely that recall denominator. The equal-budget replacement curve adds a reference between a frozen proposal and unrestricted choice. The sharp preservation trade-off is related to consistency and robustness in algorithms with predictions \citep{purohit2018improving}. It explicitly allows an auditor to adapt after seeing labels. \citet{lewis2021certifying} quantify how certification sampling changes total review cost at a target recall. \citet{simchilevi2023} derive a regret--estimation trade-off for stochastic treatment effects. Our minimax loss compares a fixed proposal's fraction to a valid lower bound on the fraction actually purchased, with an unknown finite-archive oracle denominator. None of the paid confidence bounds requires that the fitted priority model be correct.
 
 The two group-oracle confirmations come from one measurement system. The unrestricted comparisons add known simulated fields with four trajectories per domain. Design-based coverage applies to each fixed eligible archive and does not imply transport to a new set of trajectories. Equal completion costs, observable batch-wide prefixes and a binary definition of a corrected decision are substantive assumptions. The experiments show how much a fixed set of paid reads establishes about these comparators. Deployment latency, heterogeneous sensor costs and control outcomes require different measurements.

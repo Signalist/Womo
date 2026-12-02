@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PAPER = Path("paper/icml2027")
 OUT = ROOT / PAPER / "supplement.zip"
 ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_certificate",
-               "native_realized_check", "native_swap_audit", "native_swap_check", "native_swap_figure")
+               "native_realized_check", "native_swap_audit", "native_swap_check", "native_swap_figure",
+               "ranked_reserve", "ranked_reserve_check")
 
 
 def local_sources():
@@ -41,7 +42,8 @@ def main():
                "native_paid_bounds.md", "native_paid_bounds_sources.json", "native_certify_early.md",
                "native_certify_early_sources.json", "native_realized_certificate.md",
                "native_realized_certificate_sources.json", "native_swap_audit.md",
-               "native_swap_fields.json", "native_swap_weather.json")
+               "native_swap_fields.json", "native_swap_weather.json", "ranked_reserve.md",
+               "ranked_fields.json", "ranked_weather.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if name!="native_swap_figure")
     paths.add(Path("results/icml/native_swap_curve.pdf"))
