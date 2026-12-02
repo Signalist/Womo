@@ -541,5 +541,17 @@
     "two_trace_group_optimizations": 2280,
     "noise_budget_matches": 649,
     "clean_source_and_analysis_wall_seconds": 58
+  },
+  "native_triplet_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "weather_raw_archives_including_pilot": 43,
+    "weather_raw_gzip_bytes": 18924385,
+    "sciospec_raw_members_including_pilot": 10,
+    "sciospec_selected_member_compressed_bytes": 67173360,
+    "sciospec_selected_member_csv_bytes": 178435534,
+    "weather_heldout_windows": 13003,
+    "electrode_heldout_windows": 1088,
+    "clean_source_and_analysis_wall_seconds": 91
   }
 }

@@ -761,5 +761,29 @@
     "page_count": 52,
     "main_body_ends_on_page": 5,
     "text_members_inspected_for_workspace_identifiers": 415
+  },
+  "native_triplet_release": {
+    "release_members": 444,
+    "hashes_matched_before_and_after_raw_scoring": 443,
+    "final_archive_sha256": "d259ddb37449ca8a0f84e34f3ee4b57e6a7da10818e7b75c7a4dfe4a26547ec4",
+    "final_layout_only_changes_after_raw_replay": [
+      "paper/icml2027/channel_theory.tex",
+      "paper/icml2027/refs.bib"
+    ],
+    "publisher_noaa_archives_sha256_matched": 43,
+    "publisher_sciospec_members_sha256_matched": 10,
+    "rebuilt_outputs_sha256": {
+      "native_triplet.json": "030d4d306f557e3f85a3d62618cbe0218201a73093cfe2798fc9e949d6ef86d6",
+      "native_triplet_checks.json": "f743a409a68f65424f8128a7c7d8774c10be000639e9c85f710b5832162e94c2",
+      "native_triplet_electrode.json": "79d25940b67cc74e9f6cf6c15e628b372d11d971b295dd4a92d364b3cd04ce03",
+      "native_triplet_electrode_files.csv": "787de507b537c9757d81d8af30165358d1a308f9dacc95c8703c5a0fca6a097c",
+      "native_triplet_sites.csv": "f670e60d3af787bab8968a46b399ab8059f85f45ce5171480c58249bb64f1a27"
+    },
+    "paper_sha256": "232a2c60d58ed203378f59d0d146b3fa9f7025d70df89c822e8de9372c2cb80b",
+    "clean_paper_sha256": "0ebcf8d58b7b1ce21c2f64889973eeff08381baeb36b6b88e68bb7681c584577",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 53,
+    "main_body_ends_on_page": 5,
+    "text_members_inspected_for_workspace_identifiers": 425
   }
 }

@@ -172,3 +172,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 更强的独立逐组补读事后达到相同离线精度时预期成本为52.99字节,VERIFIED,configs/icml/native_budget.md,native-budget-price,results/icml/native_budget_files.csv,results/icml/native_budget.json
 固定六读数下独立联合解码可保持原噪声和最坏残差界且达到其最优校准风险,FAILED,configs/icml/native_budget.md,native-budget-unrestricted-joint,results/icml/native_budget_files.csv,results/icml/native_budget.json
 固定独立边际抽样律的最优联合线性解码在251个窗口无法达到耦合校准风险,VERIFIED,configs/icml/native_budget.md,native-budget-noise-price,results/icml/native_budget_noise.csv,results/icml/native_budget.json
+在非零通道评分块下逐目标保持完整评分协方差等价于固定抽样的所有两组概率,VERIFIED,configs/icml/native_triplet.md,native-triplet-moments,results/icml/native_triplet_checks.json,paper/icml2027/joint_decode_appendix.tex
+完全相同评分协方差下三组联合抽样在新天气留出降低当期选错代价2.07%,VERIFIED,configs/icml/native_triplet.json,native-triplet-weather,results/icml/native_triplet_sites.csv,results/icml/native_triplet.json
+相同的试点选择算法在新ScioSpec半径文件达到2%选错代价降低并排除零效应,INCONCLUSIVE,configs/icml/native_triplet_electrode.json,native-triplet-electrode,results/icml/native_triplet_electrode_files.csv,results/icml/native_triplet_electrode.json

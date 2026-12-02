@@ -315,9 +315,14 @@ def controls():
     covariance = coefficient_error.T @ (perturb[:, None]*coefficient_error)
     lower_order_break = float(np.max(np.abs(covariance-before)))
     assert lower_order_break > .17
+    orthogonal_error = 3*ones[:, [0, 3]]-1
+    shift = orthogonal_error.T @ ((perturb-independent)[:, None]*orthogonal_error)
+    np.testing.assert_allclose(shift, [[0, .18], [.18, 0]], atol=1e-14)
     result = {"pair_preserving_dimensions": dimensions, "binary_regrets": regrets.tolist(),
               "binary_mse": 3., "max_operator_change": max_exact, "max_quadratic_change": max_quadratic,
-              "single_marginals_only_operator_change": lower_order_break}
+              "single_marginals_only_operator_change": lower_order_break,
+              "orthogonal_contrast_counterexample": {"trace_change": float(np.trace(shift)),
+                                                    "cross_covariance_change": float(shift[0, 1])}}
     CONTROLS.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
     print(json.dumps(result, indent=2))
 

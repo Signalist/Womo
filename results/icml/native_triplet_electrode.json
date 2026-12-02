@@ -1,0 +1,46 @@
+{
+  "scheduled_radius_files": 6,
+  "eligible_radius_files": 6,
+  "windows": 1088,
+  "heldout_objects": [
+    30,
+    40
+  ],
+  "regret_ratio": 1.0001223843426585,
+  "paired_radius_cluster_interval": [
+    0.990694899042813,
+    1.0112758684857637
+  ],
+  "primary_criterion_met": false,
+  "object_ratios": {
+    "30": 0.9877917121388499,
+    "40": 1.013102469989376
+  },
+  "pooled": {
+    "product": 0.02343185881290007,
+    "triplet": 0.023434726505538156,
+    "oracle": 0.020722107345153104,
+    "conditional_product": 0.01949007701170656,
+    "prefix_only": 0.13336323887852586,
+    "mse_product": 0.1158349949510216,
+    "mse_triplet": 0.11583499495102163,
+    "mistake_product": 0.14265318363331608,
+    "mistake_triplet": 0.1410506985427329,
+    "pilot_regret_product": 0.0252172895593336,
+    "pilot_regret_triplet": 0.02448562550634177
+  },
+  "reference_wins": [
+    763,
+    205,
+    120
+  ],
+  "radius_files_improved": 3,
+  "numerical_checks": {
+    "max_pair_difference": 1.1102230246251565e-16,
+    "max_covariance_difference": 3.3306690738754696e-16,
+    "max_white_noise_difference": 1.231653667943533e-16,
+    "max_direct_score_difference": 1.9184653865522705e-13,
+    "max_lp_gap": 5.400901947893999e-12,
+    "max_independent_lp_disagreement": 2.3517576774878535e-12
+  }
+}
