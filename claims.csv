@@ -178,3 +178,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 保持两两抽样概率时共同严格收益的精确半径等于投影成本凸包到零的距离,VERIFIED,configs/icml/native_consensus.md,native-consensus-radius,results/icml/native_consensus_controls.json,paper/icml2027/joint_decode_appendix.tex
 新天气和对置电极上同配额最坏来源规则优于平均来源规则,FAILED,configs/icml/native_consensus.json,native-consensus-primary,results/icml/native_consensus_weather_files.csv,results/icml/native_consensus_weather.json
 对置驱动留出中原128邻居规则在相同评分协方差和六读数下降低当期选错代价2.17%,VERIFIED,configs/icml/native_consensus.json,native-consensus-opposite-secondary,results/icml/native_consensus_electrode_files.csv,results/icml/native_consensus_electrode.json
+固定掩码的早期审计分差可恢复任意输入的直接后续线性预测当且仅当后者系数在前者列空间,VERIFIED,configs/icml/native_delayed.md,native-delayed-span,results/icml/native_delayed_controls.json,paper/icml2027/joint_decode_appendix.tex
+维持早期评分协方差时未来导向比独立六读数降低后续选错代价1.96%,VERIFIED,configs/icml/native_delayed.json,native-delayed-weather,results/icml/native_delayed_sites.csv,results/icml/native_delayed.json
+未来导向抽样相对当前准则达到预定1%后续选错代价改善门槛,FAILED,configs/icml/native_delayed.md,native-delayed-primary,results/icml/native_delayed_sites.csv,results/icml/native_delayed.json

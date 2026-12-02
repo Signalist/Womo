@@ -1,0 +1,12 @@
+[
+  {
+    "source": "44007-2025",
+    "windows": 725,
+    "max_regret_discrepancy": 3.122502256758253e-17
+  },
+  {
+    "source": "41001-2025",
+    "windows": 328,
+    "max_regret_discrepancy": 1.214306433183765e-17
+  }
+]

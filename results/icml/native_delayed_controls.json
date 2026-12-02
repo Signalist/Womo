@@ -1,0 +1,7 @@
+{
+  "sufficient_prediction_total_energy": 29.0,
+  "sufficient_prediction_omitted_energy": 0.0,
+  "insufficient_prediction_total_energy": 54.0,
+  "insufficient_prediction_omitted_energy": 25.0,
+  "exact_binary_gap_reversal_radius": 0.4
+}
