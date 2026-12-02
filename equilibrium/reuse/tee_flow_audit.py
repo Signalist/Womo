@@ -5,9 +5,8 @@ from fractions import Fraction as F
 from hashlib import sha256
 from itertools import combinations, product
 from pathlib import Path
-from subprocess import run
+from subprocess import check_output, run
 from tempfile import TemporaryDirectory
-from urllib.request import urlopen
 
 import numpy as np
 from PIL import Image
@@ -34,8 +33,20 @@ NEAR_CURVE = {
 def source(path):
     if not path.is_file():
         path.parent.mkdir(parents=True, exist_ok=True)
-        with urlopen(URL, timeout=20) as stream:
-            body = stream.read(3_000_001)
+        body = check_output(
+            [
+                "curl",
+                "--fail",
+                "--silent",
+                "--show-error",
+                "--location",
+                "--max-time",
+                "20",
+                "--max-filesize",
+                "3000000",
+                URL,
+            ]
+        )
         assert sha256(body).hexdigest() == DIGEST
         path.write_bytes(body)
     assert sha256(path.read_bytes()).hexdigest() == DIGEST
