@@ -1,0 +1,455 @@
+{
+  "parent_locks": {
+    "native_menu_fit.json": "e7278eb53693de5b0aa99e69d84e48f97063f296f89f5af5e2d2f826ef5318c6",
+    "joint_decode_weather_lock.json": "392e4658a1dcf300df1c3073554de769e45b11edaa3e8879b29d60de27065a18",
+    "native_report_physical.json": "76cfd7fca6e4e1f7ec6366661c43a662d7fce790e0aa102df514c56150c8197b",
+    "native_exchange_physical.json": "9f299c4836cecd5343adfe8fde17d04385b3df98f48110e00389ce00bcd94776",
+    "twin_native_noise_fit.json": "b3864571f6d4e9a4bda58ec008773960ae89d4dab87048013d43d20cc0dbef3c",
+    "native_stop.json": "d9f83c823d3fa11679641db7eb29324cfaeedaef6bebe0ff6462f37c84285b17"
+  },
+  "alpha": 0.1,
+  "bootstrap_seed": 93744,
+  "weather": {
+    "calibration": [
+      [
+        "north_atlantic",
+        "44009",
+        2022
+      ],
+      [
+        "north_atlantic",
+        "44022",
+        2022
+      ],
+      [
+        "north_atlantic",
+        "44042",
+        2023
+      ],
+      [
+        "western_atlantic",
+        "41002",
+        2023
+      ],
+      [
+        "western_atlantic",
+        "41025",
+        2022
+      ],
+      [
+        "western_atlantic",
+        "41044",
+        2022
+      ],
+      [
+        "western_atlantic",
+        "41052",
+        2024
+      ],
+      [
+        "western_atlantic",
+        "41065",
+        2024
+      ],
+      [
+        "gulf_caribbean",
+        "42020",
+        2022
+      ],
+      [
+        "gulf_caribbean",
+        "42022",
+        2022
+      ],
+      [
+        "gulf_caribbean",
+        "42023",
+        2022
+      ],
+      [
+        "gulf_caribbean",
+        "42084",
+        2023
+      ],
+      [
+        "gulf_caribbean",
+        "42085",
+        2022
+      ],
+      [
+        "northeast_pacific",
+        "46002",
+        2023
+      ],
+      [
+        "northeast_pacific",
+        "46005",
+        2023
+      ],
+      [
+        "northeast_pacific",
+        "46027",
+        2023
+      ],
+      [
+        "northeast_pacific",
+        "46108",
+        2023
+      ],
+      [
+        "northeast_pacific",
+        "46121",
+        2024
+      ],
+      [
+        "alaska",
+        "46035",
+        2023
+      ],
+      [
+        "alaska",
+        "46073",
+        2024
+      ],
+      [
+        "alaska",
+        "46075",
+        2023
+      ],
+      [
+        "alaska",
+        "46078",
+        2024
+      ],
+      [
+        "great_lakes",
+        "45006",
+        2024
+      ],
+      [
+        "great_lakes",
+        "45008",
+        2022
+      ]
+    ],
+    "test": [
+      [
+        "2.1-meter ionomer foam buoy",
+        "46086",
+        2025
+      ],
+      [
+        "3-meter discus buoy",
+        "41009",
+        2025
+      ],
+      [
+        "3-meter discus buoy",
+        "42036",
+        2025
+      ],
+      [
+        "3-meter discus buoy",
+        "42057",
+        2025
+      ],
+      [
+        "3-meter discus buoy w/ seal cage",
+        "46076",
+        2025
+      ],
+      [
+        "3-meter discus buoy w/ seal cage",
+        "46087",
+        2025
+      ],
+      [
+        "3-meter discus buoy w/ seal cage",
+        "46088",
+        2025
+      ],
+      [
+        "3-meter foam buoy",
+        "41047",
+        2025
+      ],
+      [
+        "3-meter foam buoy",
+        "42035",
+        2025
+      ],
+      [
+        "3-meter foam buoy",
+        "42040",
+        2025
+      ],
+      [
+        "3-meter foam buoy",
+        "42056",
+        2025
+      ],
+      [
+        "3-meter foam buoy",
+        "42059",
+        2025
+      ],
+      [
+        "3-meter foam buoy",
+        "44027",
+        2025
+      ],
+      [
+        "3-meter foam buoy w/ seal cage",
+        "46001",
+        2025
+      ],
+      [
+        "3-meter foam buoy w/ seal cage",
+        "46053",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "amaa2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "auga2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "blia2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "burl1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "buzm3",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "clkn7",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "dbln6",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "desw1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "disw3",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "ffia2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "fila2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "iosn3",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "lonf1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "mdrm1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "mism1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "mrka2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "nwpo3",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "pila2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "pilm4",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "pota2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "ptat2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "roam4",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "sanf1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "sauf1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "sbio1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "sgnw3",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "sisw1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "smkf1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "spgf1",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "srst2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "stdm4",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "tplm2",
+        2025
+      ],
+      [
+        "C-MAN Station",
+        "wpow1",
+        2025
+      ]
+    ]
+  },
+  "publisher_index_sha256": "5fe395037be34b8bee942a559a452d67344a42aa6011acd7ada34c16d88910fa",
+  "station_table_sha256": "3835376d8e27562a93546b82354dbeed0e9caf2091fb85046ffdf66b1beebef0",
+  "physical": {
+    "calibration": [
+      "CO-040",
+      "CO-050",
+      "CO-070",
+      "CO-080",
+      "CO-090",
+      "Ea-010",
+      "Ea-040",
+      "Ea-070",
+      "Ea-080",
+      "Ey-010",
+      "Ey-020",
+      "Ey-070",
+      "Ey-080",
+      "Ey-090",
+      "Ey-100",
+      "Me-020",
+      "Me-030",
+      "Me-060",
+      "Me-070",
+      "Me-080",
+      "Me-090",
+      "Me-100"
+    ],
+    "test": [
+      "CO-010",
+      "CO-020",
+      "CO-030",
+      "CO-060",
+      "CO-100",
+      "Ea-020",
+      "Ea-030",
+      "Ea-050",
+      "Ea-060",
+      "Ea-090",
+      "Ea-100",
+      "Ey-030",
+      "Ey-040",
+      "Ey-050",
+      "Ey-060",
+      "Me-010",
+      "Me-040",
+      "Me-050"
+    ]
+  },
+  "physical_boards": {
+    "calibration": [
+      3,
+      4
+    ],
+    "test": [
+      5
+    ]
+  },
+  "gas_coordinates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    18,
+    19,
+    20,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32
+  ]
+}
