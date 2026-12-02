@@ -115,3 +115,5 @@ Barnes、Cameron、Howard 研究给定均值与秩限制的最小 Frobenius 失�
 随机区间组合优化已有加性最坏遗憾框架。这里给出补读收益区间下乘法比值的线性规模判据，并将有效支持和方差联系到可保证的补读价值。已拟合优先级的穿戴实验仅报告留出损失。[Mastin 等](https://arxiv.org/abs/1401.7043) · [区间顶点对照](results/icml/native_gain_bounds.json)
 
 有限总体的超几何上界和最大值的交并检验已有先例。论文将完全相同的一批读数同时用于纠错和认证实际纠错数，并比较为这项证明牺牲了多少实测收益。保证的分母是预先定义的最佳整组。[超几何反演](https://doi.org/10.1080/01621459.2014.966191) · [交并检验](https://www.public.asu.edu/~rlberge1/papers/statsci96.pdf)
+
+筛查文献已用超几何抽样核实漏检量；当全部阳性数小于购买预算时，本文逐窗收益率就是召回率。本文进一步给出必须保留已提议集合收益时、对允许自适应购买的算法仍紧的最坏比，以及对照最多替换 d 次时的已实现收益曲线。[既有筛查方法](https://doi.org/10.1186/s13643-020-01521-4) · [预测辅助算法](https://papers.nips.cc/paper_files/paper/2018/hash/73a427badebe0e32caa2e1fc7530b7f3-Abstract.html)

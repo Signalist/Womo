@@ -1,0 +1,624 @@
+{
+  "weather": {
+    "windows": 25928,
+    "trimmed": 1,
+    "completion_budget": 6482,
+    "exchange_count": 519,
+    "read_sites": 116676,
+    "full_sites": 155568,
+    "purchased_hits": [
+      2237,
+      30
+    ],
+    "upper_totals": [
+      2459,
+      1685
+    ],
+    "certified": {
+      "0": 0.9219194794631964,
+      "324": 0.8145885734818541,
+      "1620": 0.5557734738906595,
+      "6482": 0.5470559845559846
+    },
+    "corrections": 2267,
+    "bare_certificate": 0.34973773526689295,
+    "group_totals": [
+      2428,
+      1066
+    ],
+    "oracle_counts": {
+      "0": 2428,
+      "324": 2752,
+      "1620": 3494,
+      "6482": 3494
+    },
+    "census_covered": true,
+    "oracle_fraction": 0.6488265598168288,
+    "direct_corrections": 2428,
+    "direct_certificate": 0.3745757482258562,
+    "direct_oracle_fraction": 0.6949055523755009,
+    "residual_excess_mse": 0.00025602885440990524,
+    "direct_residual_excess_mse": 0.00023238583460938436,
+    "passes": true,
+    "eligible_sites": 42,
+    "sources": [
+      {
+        "unit": "46086-2024",
+        "region": "2.1-meter ionomer foam buoy",
+        "source": "46086-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "aba15026f7e841c6666c557f3eebbc7ead13e4632140a2733e35cb32068c3749",
+        "windows": 702,
+        "exclusion": ""
+      },
+      {
+        "unit": "41009-2024",
+        "region": "3-meter discus buoy",
+        "source": "41009-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "89d5b3b2343fa0e0419f0ff4b493fdb01096df3dc8127e790970fa43afebeaf1",
+        "windows": 726,
+        "exclusion": ""
+      },
+      {
+        "unit": "42036-2024",
+        "region": "3-meter discus buoy",
+        "source": "42036-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "6a52165309810a12bb74cef96cd87a0f8adb092e8b018513cb18ecd422f42fd9",
+        "windows": 730,
+        "exclusion": ""
+      },
+      {
+        "unit": "42057-2024",
+        "region": "3-meter discus buoy",
+        "source": "42057-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "13ebc66081c08f9c35780c2dac1f7a95760b45d5a078633aefef2ead557d14fe",
+        "windows": 301,
+        "exclusion": ""
+      },
+      {
+        "unit": "46076-2024",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46076-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "6c77a6ebf5dfb9aba6dd5aa40a1ab120aff2f8278bfa44a5d55b0ddd944de155",
+        "windows": 393,
+        "exclusion": ""
+      },
+      {
+        "unit": "46087-2024",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46087-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4546be854afb6ec6750a24f1848879996fcb81b14dd6c7d8ebed8e6f43926996",
+        "windows": 276,
+        "exclusion": ""
+      },
+      {
+        "unit": "46088-2024",
+        "region": "3-meter discus buoy w/ seal cage",
+        "source": "46088-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "1f1aeb24aff4ad6c425fda59e54b2efdbe2de5179a48e17a2ef9dd66421d6813",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "41047-2024",
+        "region": "3-meter foam buoy",
+        "source": "41047-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "0bc4d7a6c0e116cf2b1585267e68b6858f4ec75050f47d969f9a59e7bc6114bb",
+        "windows": 568,
+        "exclusion": ""
+      },
+      {
+        "unit": "42035-2024",
+        "region": "3-meter foam buoy",
+        "source": "42035-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "3d65c86b1e2007eb06ddd4ff28c44394ad6061a5d1c46de152fdbebb2890405e",
+        "windows": 360,
+        "exclusion": ""
+      },
+      {
+        "unit": "42040-2024",
+        "region": "3-meter foam buoy",
+        "source": "42040-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "68ff0a20fba382a2baa5821a67395f7173687216629f8189e390c21874e50cef",
+        "windows": 729,
+        "exclusion": ""
+      },
+      {
+        "unit": "42056-2024",
+        "region": "3-meter foam buoy",
+        "source": "42056-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "8e0d3a45c51f039f60b285f87e56f5c5e4942a7adea72ac0b50b82082bf941bf",
+        "windows": 728,
+        "exclusion": ""
+      },
+      {
+        "unit": "42059-2024",
+        "region": "3-meter foam buoy",
+        "source": "42059-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "eb7d89448a8f94b56cb03dedac8a9fd9eaf07c4adeb09970b5d8c88ee68dc6cc",
+        "windows": 364,
+        "exclusion": ""
+      },
+      {
+        "unit": "44027-2024",
+        "region": "3-meter foam buoy",
+        "source": "44027-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d4a74c21120626d92c5b6dec33a8cfbc7a344c7fa95bd1a4e4079ae2842bd177",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "46001-2024",
+        "region": "3-meter foam buoy w/ seal cage",
+        "source": "46001-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "8e66058acdb567a8a71e60f2efa3d1ab0247614479d14eb65f6b6943300bf630",
+        "windows": 606,
+        "exclusion": ""
+      },
+      {
+        "unit": "46053-2024",
+        "region": "3-meter foam buoy w/ seal cage",
+        "source": "46053-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "42d710a140bec0694a3e929b781aedd6694480a1c1ba9ac959dc258c7a0d1d5f",
+        "windows": 692,
+        "exclusion": ""
+      },
+      {
+        "unit": "amaa2-2024",
+        "region": "C-MAN Station",
+        "source": "amaa2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "c983e6783717803cab102bae22d0097dc8cb6da1dff2366d1e37ca284516afc1",
+        "windows": 731,
+        "exclusion": ""
+      },
+      {
+        "unit": "auga2-2024",
+        "region": "C-MAN Station",
+        "source": "auga2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4be2bd14a13a7b3e2612bccdbec38f92fe9421f69905feb4cad3ef99edcd7ed8",
+        "windows": 731,
+        "exclusion": ""
+      },
+      {
+        "unit": "blia2-2024",
+        "region": "C-MAN Station",
+        "source": "blia2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "0573a7a5526841a4beb8c2167179af8b35bb04e161d97b55b08c5aca264af929",
+        "windows": 59,
+        "exclusion": ""
+      },
+      {
+        "unit": "burl1-2024",
+        "region": "C-MAN Station",
+        "source": "burl1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "062d75e67995790c2e5e61443726505fdd6ed55ae2270a606ec8d8bc2609fd53",
+        "windows": 330,
+        "exclusion": ""
+      },
+      {
+        "unit": "buzm3-2024",
+        "region": "C-MAN Station",
+        "source": "buzm3-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d2b8808f771aec913dfd84b0a6d13f5de5689dd180cd9e53567a7a08f298f73a",
+        "windows": 717,
+        "exclusion": ""
+      },
+      {
+        "unit": "clkn7-2024",
+        "region": "C-MAN Station",
+        "source": "clkn7-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d68ccca991032c1f296c667ca01049277579ead8874fe92e8b0dfe1275d09cac",
+        "windows": 709,
+        "exclusion": ""
+      },
+      {
+        "unit": "dbln6-2024",
+        "region": "C-MAN Station",
+        "source": "dbln6-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4bb02fee468fdf6b21ae3a4d9c888af113131fbe8c130e9d1d414b8d5e7e925f",
+        "windows": 719,
+        "exclusion": ""
+      },
+      {
+        "unit": "desw1-2024",
+        "region": "C-MAN Station",
+        "source": "desw1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "3abf15320199b23202769ad3930fbc8f04af3fe936f45af0ae67518da90c6981",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "disw3-2024",
+        "region": "C-MAN Station",
+        "source": "disw3-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "4625a842bb852324ce6551d45543980518a86c3811ca7303d8ca4bac67ef9d6c",
+        "windows": 721,
+        "exclusion": ""
+      },
+      {
+        "unit": "ffia2-2024",
+        "region": "C-MAN Station",
+        "source": "ffia2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "ea5695d5042ad247c99f95cf3ab3f2e774281f51310e004c704e911aa4f99160",
+        "windows": 727,
+        "exclusion": ""
+      },
+      {
+        "unit": "fila2-2024",
+        "region": "C-MAN Station",
+        "source": "fila2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "fe5efc9aa90ecc038301d200a2c130d6578c9d57acbf807003bb36349d72d018",
+        "windows": 707,
+        "exclusion": ""
+      },
+      {
+        "unit": "iosn3-2024",
+        "region": "C-MAN Station",
+        "source": "iosn3-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "9ed3469e18f92d356ee346613c2795e28c7a90d4151b391272f8c6fb3dc16473",
+        "windows": 719,
+        "exclusion": ""
+      },
+      {
+        "unit": "lonf1-2024",
+        "region": "C-MAN Station",
+        "source": "lonf1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "1186d5faa95913b1d770c19665f17a2a1d2e49934979d32cbf40f93afb47fe8f",
+        "windows": 730,
+        "exclusion": ""
+      },
+      {
+        "unit": "mdrm1-2024",
+        "region": "C-MAN Station",
+        "source": "mdrm1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "89620d95fcbdb4c01f5e60892e40547573d862f0f1a6fb3fc14f719c640c6706",
+        "windows": 728,
+        "exclusion": ""
+      },
+      {
+        "unit": "mism1-2024",
+        "region": "C-MAN Station",
+        "source": "mism1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "355c6454c92eee2483def3cd019c23ae9bab715d744dd52cac386f5f59ec0090",
+        "windows": 720,
+        "exclusion": ""
+      },
+      {
+        "unit": "mrka2-2024",
+        "region": "C-MAN Station",
+        "source": "mrka2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "d967f61f511c3ccc4702bc34ed503e443409a8b0c361b2d97a6b4bf31a648ea4",
+        "windows": 731,
+        "exclusion": ""
+      },
+      {
+        "unit": "nwpo3-2024",
+        "region": "C-MAN Station",
+        "source": "nwpo3-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "41f85a537a2a7668c54b5d70c571d63831554740d83466ac9ac039be372280a0",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "pila2-2024",
+        "region": "C-MAN Station",
+        "source": "pila2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "074391c33d9668754639966a6f4d9a25800840c4df2ff1851c2e1c1592d8af5a",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "pilm4-2024",
+        "region": "C-MAN Station",
+        "source": "pilm4-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "5f069c63e254f86005c9dbfc3412b9f4194fee0f9531bae24289148f7a68e36e",
+        "windows": 728,
+        "exclusion": ""
+      },
+      {
+        "unit": "pota2-2024",
+        "region": "C-MAN Station",
+        "source": "pota2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "7145e23b8663720ce8600070baf3e1896926a22953ce7acc5f3ae213b6512ba5",
+        "windows": 728,
+        "exclusion": ""
+      },
+      {
+        "unit": "ptat2-2024",
+        "region": "C-MAN Station",
+        "source": "ptat2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "0298cb3c30b4aaff801dc1c25cb910a69c36d65bf58f45fd4bbd21faee1b0879",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "roam4-2024",
+        "region": "C-MAN Station",
+        "source": "roam4-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "1b074cb47665cecb74e078ab190cf5658fc67d60201ac8dc5f0df20eb5898f16",
+        "windows": 723,
+        "exclusion": ""
+      },
+      {
+        "unit": "sanf1-2024",
+        "region": "C-MAN Station",
+        "source": "sanf1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "90767c6140fc4d36dcd87b579d80800ca534cae49e58a7a568b6c5cf3c0c6b00",
+        "windows": 726,
+        "exclusion": ""
+      },
+      {
+        "unit": "sauf1-2024",
+        "region": "C-MAN Station",
+        "source": "sauf1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "a5597f68a39b004f51be4756831b75746e1a6eaf37554e7d069560452f11cb00",
+        "windows": 725,
+        "exclusion": ""
+      },
+      {
+        "unit": "sbio1-2024",
+        "region": "C-MAN Station",
+        "source": "sbio1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "547deb7bbcd9cc890cb60cabcd427b6fedbb4e55a30d8489f4a3d272d9000b28",
+        "windows": 720,
+        "exclusion": ""
+      },
+      {
+        "unit": "sgnw3-2024",
+        "region": "C-MAN Station",
+        "source": "sgnw3-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "23a26a8b79da862b657236a372e7ffed85c9e9c472b976110290ee418d0d06e7",
+        "windows": 730,
+        "exclusion": ""
+      },
+      {
+        "unit": "sisw1-2024",
+        "region": "C-MAN Station",
+        "source": "sisw1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "a867cfe23366c25c03ea457c6e4629a9dfc3e677f675c29b7b67ae5714a21fd3",
+        "windows": 731,
+        "exclusion": ""
+      },
+      {
+        "unit": "smkf1-2024",
+        "region": "C-MAN Station",
+        "source": "smkf1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "3b19436ab84b095e2678ad887efa42f104f6938b8c88b3f1be24c31bcb3be3ab",
+        "windows": 104,
+        "exclusion": ""
+      },
+      {
+        "unit": "spgf1-2024",
+        "region": "C-MAN Station",
+        "source": "spgf1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "b911de7021e35a08e4f3422e01961efa3f30f3ed6e9287f4ef05817e0fd0eda1",
+        "windows": 714,
+        "exclusion": ""
+      },
+      {
+        "unit": "srst2-2024",
+        "region": "C-MAN Station",
+        "source": "srst2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "cb71c26f6dffd6097cd01926633d17ea59119faf24fbbb27568ab126f33ca6ab",
+        "windows": 165,
+        "exclusion": ""
+      },
+      {
+        "unit": "stdm4-2024",
+        "region": "C-MAN Station",
+        "source": "stdm4-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "ad3d09ccaee609d9a53d5f5662af99aa162b15c244d6504ac15a76976eba8886",
+        "windows": 0,
+        "exclusion": "no complete window"
+      },
+      {
+        "unit": "tplm2-2024",
+        "region": "C-MAN Station",
+        "source": "tplm2-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "c2061f093082082ef5733d229324b3f70c2c78ff5ef8854ad1f40413e717bd26",
+        "windows": 722,
+        "exclusion": ""
+      },
+      {
+        "unit": "wpow1-2024",
+        "region": "C-MAN Station",
+        "source": "wpow1-2024",
+        "board": 0,
+        "split": "archive",
+        "sha256": "f2701a8962677c4bf731331f142edc3f637cfc25bc8fc13a12da9bfa2b973574",
+        "windows": 730,
+        "exclusion": ""
+      }
+    ]
+  },
+  "shear_flow": {
+    "windows": 8192,
+    "trimmed": 0,
+    "completion_budget": 2048,
+    "exchange_count": 164,
+    "read_sites": 155648,
+    "full_sites": 524288,
+    "purchased_hits": [
+      158,
+      0
+    ],
+    "upper_totals": [
+      181,
+      174
+    ],
+    "certified": {
+      "0": 0.8729281767955801,
+      "102": 0.558303886925795,
+      "512": 0.4450704225352113,
+      "2048": 0.4450704225352113
+    },
+    "corrections": 158,
+    "bare_certificate": 0.0771484375,
+    "group_totals": [
+      180,
+      0
+    ],
+    "oracle_counts": {
+      "0": 180,
+      "102": 180,
+      "512": 180,
+      "2048": 180
+    },
+    "census_covered": true,
+    "oracle_fraction": 0.8777777777777778,
+    "direct_corrections": 180,
+    "direct_certificate": 0.087890625,
+    "direct_oracle_fraction": 1.0,
+    "residual_excess_mse": 2.2405682449308237e-08,
+    "direct_residual_excess_mse": 0.0,
+    "passes": false,
+    "sources": [
+      "30bcb36fcfd76d06b71515babb8640dbe4c375903b6aec816e2e638cf300adb9",
+      "ea48f15ead27791da072189eb686cd2f797edb107cfb312b31e9948357301ad6",
+      "8c087d6550c69323572b7bf7a9b8e839371806d502452b3689685839579f1b5d",
+      "7b9fa007c1eb0ae9c89067901dfaab00f16eb67a46cfd9d3f0cf5e643ca05850"
+    ]
+  },
+  "planetswe": {
+    "windows": 8192,
+    "trimmed": 0,
+    "completion_budget": 2048,
+    "exchange_count": 164,
+    "read_sites": 155648,
+    "full_sites": 524288,
+    "purchased_hits": [
+      528,
+      12
+    ],
+    "upper_totals": [
+      589,
+      833
+    ],
+    "certified": {
+      "0": 0.9168081494057725,
+      "102": 0.7814761215629522,
+      "512": 0.4904632152588556,
+      "2048": 0.379746835443038
+    },
+    "corrections": 540,
+    "bare_certificate": 0.263671875,
+    "group_totals": [
+      570,
+      198
+    ],
+    "oracle_counts": {
+      "0": 570,
+      "102": 672,
+      "512": 768,
+      "2048": 768
+    },
+    "census_covered": true,
+    "oracle_fraction": 0.703125,
+    "direct_corrections": 570,
+    "direct_certificate": 0.2783203125,
+    "direct_oracle_fraction": 0.7421875,
+    "residual_excess_mse": 0.0033345698104162227,
+    "direct_residual_excess_mse": 0.0033291882774184474,
+    "passes": false,
+    "sources": [
+      "380195f32c790adefe09fd33544c2a06ba7803c13b05d1486c6f8a23eb0ba6d8",
+      "e3003cf6f4e02db99fbf23683c4db75353fecc29d198017c2bb7415bf8b1fb81",
+      "66ec5bcc2b5540c1d2da36ed56a2d3156792f08e55f397326f02ce05eb5cd2b0",
+      "5bf4b599dc017a2d38c36ecbe76a49f38c1d4f3c9c708103e794aae5dac7988c"
+    ]
+  },
+  "joint_gate": false
+}

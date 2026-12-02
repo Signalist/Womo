@@ -1,0 +1,78 @@
+\section{Introduction}
+A buoy has archived wind speed, air pressure and temperature. Three models have already predicted the next six hours. Reading the first four hours gives a provisional winner. Reading the last two hours reveals whether that choice was wrong. Across thousands of windows, the budget permits only a quarter of these completions. A natural policy targets the windows where the models are hardest to distinguish. If that policy buys only the values it ranks first, how could it know what it missed?
+
+We study this question for a fixed archive. Every purchase serves two purposes: it corrects an error if one was present, and it supplies evidence about the quality of the allocation. In two buoy years, allocating all purchases to the lowest-margin quarter corrected 2,598 and 2,522 errors. Checking a small random sample elsewhere cost 62 and 66 corrections. In return, the purchased labels certified that the allocation achieved at least 96.94\% and 97.04\% of what the best whole quarter could have corrected. Changing the comparator to one that can pick individual windows substantially lowers the guarantees.
+
+We characterize both effects. Before seeing the labels, we give the sharp trade-off between preserving a proposed allocation's yield and competing with any allocation, including for adaptive readers. After purchasing the labels, two finite-population counts determine what an oracle could have gained by replacing any number of recommendations. This makes the benchmark itself an explicit part of the verification claim.
+
+\section{Corrections at a fixed purchase budget}
+There are $N$ windows. Each has a set of issued forecasts, a partially observed target and a provisional winning forecast. The proposal $A$ contains $B$ windows, $1\le B<N$. It can depend on the issued forecasts, visible values and an independently fitted model. Buying a window reveals the rest of its target at unit cost. All windows within one experiment have the same completion cost.
+
+Let $y_i=1$ if the provisional choice has higher full-target loss than the best issued forecast in window $i$, and zero otherwise. Completing it corrects this choice. For a purchased set $S$ the yield is $C=\sum_{i\in S} y_i$. Let $K_A$ and $K_O$ be the unknown counts inside and outside $A$. A comparator with access to all labels can correct $D=\min(B,K_A+K_O)$ errors. If $D=0$ there are no errors to recover. All ratios below concern $D>0$ or their corresponding positive comparator. This binary objective weights every corrected decision equally. We separately measure the MSE incurred by the chosen forecast.
+
+\subsection{A sharp limit before labels are bought}
+Suppose a policy must preserve fraction $\beta$ of the proposal's yield in expectation on every fixed label configuration. For unrestricted binary labels with no side information about an unopened label beyond the fixed prefix and proposal, even if the policy can use each outcome to choose the next, its best worst-case guarantee is
+\[
+  \sup_{\pi:\,\mathbb E_\pi C\ge\beta K_A\;\forall y}
+     \ \,\inf_{y:D>0}\frac{\mathbb E_\pi C}{D}
+  =\min\!\left\{\frac BN,\frac{(1-\beta)B}{N-B}\right\}.
+\]
+For the upper bound, run the policy on an all-zero archive and record the probability $p_i$ of inspecting each window. Move the only error to window $i$. Until the first time the policy inspects $i$, the two runs have identical observations. Its probability of finding the error is still $p_i$. Preservation forces $p_i\ge\beta$ for all $i\in A$, and the purchase probabilities sum to at most $B$. The smallest probability among all windows is at most $B/N$, and the smallest outside $A$ is at most $(1-\beta)B/(N-B)$. A single replacement suffices for the comparator to acquire any singleton error.
+
+For achievability, give all proposal members inclusion probability $a=\max(\beta,B/N)$ and all other windows probability $b=B(1-a)/(N-B)$. Randomly round the inside count to an integer with expectation $Ba$ and sample uniformly within each part, spending exactly $B$ in total. Expected yield is $aK_A+bK_O$. This guarantees both preservation and fraction $b$ of $D$. When $B=N/4$, requiring 92\% preservation thus allows a worst-case unrestricted ratio of only $0.08/3$. A stronger numerical claim on a particular archive requires evidence from that archive.
+
+\section{What the purchases certify}
+\paragraph{An oracle allowed to change the proposal.}
+An oracle that may replace at most $d$ of the $B$ proposed purchases corrects exactly
+\[
+ D(d)=\min\{B,\ K_A+d,\ K_A+K_O\}.
+\]
+Each useful replacement exchanges one negative inside the proposal for one positive outside. There are $B-K_A$ available negatives and $K_O$ available positives. This yields the formula, including the initial proposal at $d=0$ and unrestricted individual selection at $d=B$.
+
+\paragraph{A two-sample calculation.}
+Retain a uniform sample of $B-s$ proposal members and buy $s$ uniformly sampled outside windows. Relative to purchasing all of $A$, the expected number of corrections forgone is $s[K_A/B-K_O/(N-B)]$. Once purchased, the realized number $C$ is observed exactly. Let $U_A,U_O$ be simultaneous upper confidence bounds on the two unknown totals, from inversion of the hypergeometric distribution in each part \citep{wang2015hyper}. Then a lower confidence bound on the realized ratio is
+\[
+  L(d)=\min\!\left(1,\frac{C}{\min(B,U_A+d,U_A+U_O)}\right).
+\]
+All $d$ share the same coverage event. Dependence between $C$ and the upper bounds is allowed. The archive can contain arbitrary temporal or spatial dependence since the randomness comes from sampling windows without replacement. If $C>0$, the unrestricted bound improves on the bare guarantee $C/B$ exactly when the paid evidence puts the total error count below $B$.
+
+\paragraph{When only a few allocations are admissible.}
+Some users can elect only one of several predefined groups. For four equal groups of size $B$, the oracle yield is $\max_jK_j$. If each group has a one-sided $1-\alpha$ upper bound $U_j$, then $\max_j U_j$ covers the largest count at the same level: a fixed true maximizer must be undercovered for the maximum bound to fail. Thus $C/\max_jU_j$, capped at one, certifies best-group yield. This intersection--union argument does not require simultaneous coverage of every group \citep{berger1996intersection}. With no purchases in a rival group its upper count is $B$. Appendix~\ref{app:native-realized} gives the sampling calculation and earlier tests of how much to spend on verification.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.92\textwidth]{native_swap_curve.pdf}
+\caption{Each policy keeps its purchases fixed. The comparator may change up to the fraction shown of its proposed purchases. Dashed bounds use only purchased labels. Solid ratios require a census. A flat census curve on shear flow follows from the absence of outside errors.}
+\label{fig:swap-curve}
+\end{figure*}
+
+\section{Archive tests}
+\paragraph{Measured weather.}
+We use NOAA buoy records \citep{ndbchistorical}. Three hours of observations precede each six-hour forecast. The candidates are persistence and two frozen ridge forecasts. Their historical fits and error covariance use 2018--2021 data. We estimate full-score gaps after four target hours using the frozen conditional linear predictor of the last two hours. The smallest standardized advantage over a rival ranks windows, with archive order breaking ties. The purchases and the subsequent census refer to the same complete archive windows. Earlier calendar years are retrospective forecasts. The 2024 evaluation postdates fitting.
+
+\paragraph{Group-level targeting.}
+Four equal groups are formed in margin order and the budget funds $N/4$ completions. In 2010 and 2014 the prespecified rule assigned about 1\% of each of the three higher-margin groups to audit and spent every other purchase on the lowest-margin group. Table~\ref{tab:paid-yield} shows the proof obtained for the price paid. The two primary lower bounds hold jointly at 95\%. Reading only the lowest-margin group maximized actual corrections among the tested policies. After the primary experiment, scoring the same selected models on hours seven through nine showed a 0.92\% and 0.90\% reduction in mean future MSE against always stopping at four frames. Direct lowest-margin targeting had slightly lower future MSE in both years. The fixed archive allocation uses batch-wide ranks.
+
+\begin{table}[t]
+\caption{Corrected errors and paid lower bounds relative to the best whole group. The two archives contain 28,432 and 27,444 windows. All rows spend the same budget within each year.}
+\label{tab:paid-yield}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule & \multicolumn{2}{c}{2010} & \multicolumn{2}{c}{2014}\\
+Per rival group & Corrected & Bound & Corrected & Bound\\\midrule
+0\% & 2,598 & 36.55\% & 2,522 & 36.76\%\\
+1\% & 2,536 & 96.94\% & 2,456 & 97.04\%\\
+5\% & 2,282 & 86.77\% & 2,206 & 86.10\%\\
+\bottomrule\end{tabular}
+\end{table}
+
+\paragraph{Individual targeting on measured and simulated fields.}
+A separate protocol exchanged 8\% of the proposed purchases at $B=N/4$ on 2024 weather and two public numerical flow archives from The Well \citep{thewell}. On each of four test trajectories per simulation, we compared persistence, half extrapolation and full extrapolation of the velocity increment between two known fields. For each nonoverlapping $8\times8$ patch of the next field, the choice and margin used four fixed probe sites. Completing a patch bought the other 60 vectors. We weighted native grid cells equally. The target-site cost per simulation was 155,648 of 524,288 two-component readings, including all probes and completions.
+
+With tail probability $0.05/6$ for each of the two group counts in each archive, Figure~\ref{fig:swap-curve} shows simultaneous 95\% lower bounds. The unrestricted 2024 weather bound was 54.71\% and the realized ratio was 64.88\%. On shear flow, all 180 errors lay within the proposal. The audit corrected 158 of them. Zero hits among 164 checked outside patches still allowed 174 outside errors under the prespecified upper limit, leaving a 44.51\% certificate. On PlanetSWE the policy corrected 540 of 768 errors and certified 37.97\%. Only weather passed the locked 50\% certificate, five-point advantage over the direct policy's bare guarantee, and 90\% retention of its realized corrections. All three improved the unrestricted lower bound over direct targeting. Neither flow archive met all criteria. Appendix~\ref{app:native-swap} gives the complete census, cost and numerical checks.
+
+
+
+\section{Related work and scope}
+Active testing allocates labels to estimate model performance or compare candidates \citep{kossen,hara2024active}. Here a purchased label also resolves an individual forecast decision and enters the realized numerator. Screening methods already use samples of unexamined items to certify recall \citep{callaghan2020screening}. When the number of errors is below the purchase budget, unrestricted oracle yield is precisely that recall denominator. The equal-budget replacement curve adds a reference between a frozen proposal and unrestricted choice. The sharp preservation trade-off is related to consistency and robustness in algorithms with predictions \citep{purohit2018improving}. It explicitly allows an auditor to adapt after seeing labels. None of the paid confidence bounds requires that the fitted priority model be correct.
+
+The two group-oracle confirmations come from one measurement system. The unrestricted comparisons add known simulated fields with four trajectories per domain. Design-based coverage applies to each fixed eligible archive and does not imply transport to a new set of trajectories. Equal completion costs, observable batch-wide prefixes and a binary definition of a corrected decision are substantive assumptions. The experiments show how much a fixed set of paid reads establishes about these comparators. Deployment latency, heterogeneous sensor costs and control outcomes require different measurements.

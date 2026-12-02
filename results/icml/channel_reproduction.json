@@ -1173,5 +1173,33 @@
     "page_count": 77,
     "impact_statement_page": 7,
     "text_members_inspected_for_workspace_identifiers": 570
+  },
+  "native_swap_release": {
+    "archive_sha256": "cffe99cc2e2f0132d3447b19cbc632b19d73392392212dfa686e4b30bcd4ce7a",
+    "release_members": 70,
+    "checksums_before_and_after_raw_replay": 69,
+    "archive_bytes": 245206,
+    "independent_field_arrays_fetched": 8,
+    "independent_velocity_bytes": 25165824,
+    "verified_paired_source": "hash equality of publisher byte ranges and the local public_fluids velocity slices",
+    "fresh_weather_check": "one 2024 station re-fetched for initial clean swap replay",
+    "rebuilt_outputs_sha256": {
+      "native_certify_early.json": "cc25aef1b4ff896f67318343bffc386a87e319971f854dea4703ae9315b5496a",
+      "native_paid_bounds.json": "5cc0869f454df407f66c4ec2787ff905412c2906e80f32cd9f493ebf54df285f",
+      "native_realized_certificate.json": "689095d67664df7b3e451550b06c47aa346900a84fefc595ed9d13908b7b16b0",
+      "native_realized_check.json": "e79e4b3c4d710ef28f5374356b8d837b998e53e996a289a4d47550128b656174",
+      "native_swap_audit.json": "c22a85adb8fc556887ca2bcb7b5c327e1436bdf1a14aed6ac5432c92b6a07a7b",
+      "native_swap_check.json": "05bd3772e5428c2700647c32153ce080fc77a9fa15537f052075b1922907ba91",
+      "native_swap_curve.pdf": "1e49185acadc8ac6c236af5757a89ee8707866214326dc58db695929cff93eb4"
+    },
+    "adaptive_game_comparisons": 55,
+    "oracle_count_enumerations": 14336,
+    "cvxpy_torch_h5py_imports_blocked_during_final_replay": true,
+    "paper_sha256": "67d1fb76ba277f88f171b8b41078f3077aada5864a5de963ae253fc58c873730",
+    "clean_paper_sha256": "01fa09d0d10bd89f274fd57efb9dfb3ea0d746c0a518bfbce6c9e2f2098d5f40",
+    "paper_extracted_text_and_65_dpi_pixels_matched": true,
+    "page_count": 7,
+    "impact_statement_page": 3,
+    "text_members_inspected_for_workspace_identifiers": 62
   }
 }

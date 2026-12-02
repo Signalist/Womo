@@ -18,39 +18,17 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-An unbiased audit can have the same covariance on every target under two readout designs with different forecast-selection regret. Which missing sensor readings are worth buying to resolve the choice? With $B$ optional reads across $N$ independent windows, the best worst-case gain ratio from exact score-gap update means and variances alone is $B/N$ relative to knowing the update laws. Known gain intervals yield a sharp linear-size program for allocation within a fixed batch. For an archived batch with binary forecast-choice errors, we show how the same purchased labels can correct mistakes and certify the realized number corrected relative to the best equally large confidence group. No independence across windows is required. Across two held-out buoy years, spending about 3\% of the completion budget outside the lowest-margin group certifies at least 96.94\% and 97.04\% of this comparator's yield with joint 95\% confidence. Spending everything on the lowest-margin group corrects 62 and 66 additional errors but certifies only 36.55\% and 36.76\%. The guarantees concern group-level targeting. A comparator that knows every individual error corrects substantially more.
+An auditor can afford to complete $B$ of $N$ partially observed forecast windows. How much of the best possible correction yield can the purchases themselves certify? If the auditor must preserve fraction $\beta$ of a proposed set's yield in expectation on every archive, the sharp worst-case ratio to an oracle that can pick individual windows is $\min\{B/N,(1-\beta)B/(N-B)\}$, even with adaptive reads. Random exchanges attain the bound. After purchase, the same labels give a finite-population certificate for realized yield, simultaneously for oracles allowed any number of replacements. In two buoy years, checking outside the lowest-margin group certifies 96.94\% and 97.04\% of the best whole group's yield with joint 95\% confidence. In a separate test against unrestricted individual choices, the paid lower bounds are 54.71\% on weather, 44.51\% on shear flow and 37.97\% on rotating shallow water. The full-census ratios are 64.88\%, 87.78\% and 70.31\%. The gap measures what remains unknown about missed errors at the stated budget.
 \end{abstract}
-\input{channel_theory.tex}
+\input{audit_purchases.tex}
 \section*{Impact Statement}
-The study examines whether archived sensor values support comparisons of issued forecast scores. Available-case results concern the observed measurements, and the metadata experiment uses offline frames. The MRI phantom comparison uses a separately acquired scalar scan. The wearable results concern benchmark forecast errors and include activity-indexed pilot estimates in USC-HAD.
+The study concerns retrospective forecast verification on archived measurements and simulated fields. Reporting the comparator and the cost of certification helps distinguish a measured correction from a claim about missed errors. No live sensing or control was performed.
 \section*{AI Disclosure Statement}
-OpenAI Codex contributed to hypotheses, proofs, literature search, experiment specification, software, figures and writing. Separate implementations check the variance formulas, reconstruct weather and electrode scores from raw archives, and verify three-group designs with a second optimizer.
+OpenAI Codex contributed to problem formulation, proofs, literature review, experiments, figures and writing. Separate implementations reconstruct paid hit counts and solve small adaptive games to check the theoretical claims.
 \bibliography{refs}
 \bibliographystyle{icml2027}
 \clearpage
 \appendix
-\input{joint_decode_appendix.tex}
-\input{native_pair_appendix.tex}
-\section{Configurable directions and panel measurements}\label{app:projection-companion}
-\subsection{Overview of configurable directions and total budgets}
-For a forecast contrast with leading singular values $s_1\geq s_2\geq s_3$, the configurable one-axis minimax risk is $s_1s_2$ exactly when $s_3\leq s_2/2$. Sections~\ref{sec:spectrum} and~\ref{sec:bias} and Appendix~\ref{app:highrank} give the derivations and the noise and bias variants. The panel analysis compares fixed reads per window with variable allocation at the same total budget, and documents the difference between lower audit risk and improved forecast choice (Section~\ref{sec:panels} and Appendix~\ref{app:hard-budget}).
-\input{projection_details.tex}
-\input{panel_evaluation.tex}
-\input{channel_evaluation.tex}
-\input{spectrum_appendix.tex}
-\input{directional_noise_appendix.tex}
-\input{rank_two_appendix.tex}
-\input{panel_appendix.tex}
-\input{mixed_budget_appendix.tex}
-\input{acoustic_appendix.tex}
-\input{cohort_appendix.tex}
-\input{deployment_appendix.tex}
-\section{Data and implementation details}
-HAPT and PAMAP2 are distributed through the UCI Machine Learning Repository under CC BY 4.0. We take complete nonoverlapping blocks of 64 samples. With zero-based indexing, prefix frame 31 is the final observed reading and targets are frames 35 and 47. We standardize the last 16 accelerations relative to the last reading, append its three raw components, and use subject-weighted ridge regression with penalty 0.001 and an unpenalized intercept. Standardization uses training data only. The target is the future vector minus the last reading. For PAMAP2 we take even-indexed rows of the 100 Hz protocol logs. At each location we use all three $\pm16g$ channels in units of $g$, require finite values throughout the prefix and at both targets, and allow at most 2 ms deviation from 20 ms spacing through the last target.
-
-The native-axis competitor chooses one physical axis for both leads with sampling probability proportional to its estimated root second moment of the projected score contribution. Dividing its contribution by the sampling probability yields an unbiased estimate. All methods share forecasts, anchor and future leads within a named test. For the transfer interval we reselect the lower pooled denominator on each participant bootstrap draw. The counts of 5,072 and 63,022 describe recording windows. Nine participants supply the independent resampling units in each study. Code, subject-identifying benchmark indices, full HAPT window scores, placement-specific transfer counts, subject-level means and source checksums are specified in the reproduction materials.
-\section{What did the fresh readings change?}
-Before testing directional measurements, we separately froze a comparison of two restarts on other time windows in the same flow recordings. One uses the new sparse velocity readings. The other repeats the last prefix measurement and adds the average forecast correction from two earlier calibration windows. Both share the dense prefix and the learned dynamics. Relative to the measured restart's squared error, the stored-correction forecast incurs 9.78\% [7.92,11.58] more error on the foil, 0.086\% [0.026,0.150] on FSI, and 2.52\% [1.07,4.21] on convection. The six prespecified primary contrasts include swapping the two test corrections between their recipient windows. They use grouped percentile intervals with joint tail correction. Permuting those corrections also increases squared error for each primary model. The matched comparison asks whether a particular forecast correction benefits from seeing its recipient's current readings.
-
-Allowing a pilot to select among all available free alternatives, including continuing the original forecast, changes the deployment comparison. Against the pilot-selected paid approach the selected free-minus-paid error as a fraction of the measured restart's error is 0.73\% [$-1.37$,3.30] on the foil, $-12.05$\% [$-15.53$,$-8.54$] on FSI and 2.47\% [1.38,3.71] on convection. These are secondary pointwise intervals. Whether a new observation improves the useful forecast is a different empirical question from how precisely one can verify the resulting score difference. All restart choices and their pilot calibration are recorded in the supplement.
+\section{Proofs, protocol chronology and additional results}
+\input{audit_proofs.tex}
 \end{document}

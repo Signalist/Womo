@@ -1,0 +1,27 @@
+{
+  "adaptive_game_comparisons": 55,
+  "maximum_game_difference": 1.1102230246251565e-16,
+  "comparator_enumerations": 14336,
+  "independent_field_replay": {
+    "shear_flow": {
+      "full_group_counts": [
+        180,
+        0
+      ],
+      "paid_counts": [
+        158,
+        0
+      ]
+    },
+    "planetswe": {
+      "full_group_counts": [
+        570,
+        198
+      ],
+      "paid_counts": [
+        528,
+        12
+      ]
+    }
+  }
+}

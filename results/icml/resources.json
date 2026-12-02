@@ -836,5 +836,13 @@
       6861
     ],
     "public_source": "NOAA NDBC standard meteorological archive"
+  },
+  "native_swap_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "scheduled_buoy_sites": 48,
+    "eligible_buoy_sites": 42,
+    "public_test_trajectories": 8,
+    "velocity_field_bytes": 25165824
   }
 }

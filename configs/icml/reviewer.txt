@@ -169,3 +169,13 @@ To check the interval allocation certificate against all vertices of 105 small b
 
 Paid finite-population forecast audits
 Run bash configs/icml/channel_analysis.sh native-realized to replay the grouped pilot, early-certificate and realized-certificate studies and the independent decoder. Station archives are fetched from the NOAA NDBC standard meteorological archive. The three source manifests pin each available file by SHA-256. Verified local gzip files can be placed in data/packet_value/ndbc/.
+
+Individual-error oracle and intervention in the proposed purchase set
+Run bash configs/icml/channel_analysis.sh native-swap. This obtains the
+pinned 2024 NDBC files and three velocity frames from each of eight public
+test trajectories, recomputes the figure and checks both field scores and
+the finite adaptive games. The Well velocity arrays are CC BY 4.0,
+attributed to the dataset creators listed at polymathic-ai.org/the_well/.
+The source manifest records revisions, trajectory IDs, byte offsets and
+hashes. Fields are cropped into disjoint evaluation tiles without changing
+the publisher values. No training or additional labels are required.
