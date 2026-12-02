@@ -17,8 +17,8 @@ ERROR_FACTOR = F(401, 399)
 FLOW_PERTURBATION = F(1, 1000)
 
 
-def populations(budget):
-    repeats = (budget + 1) // 2
+def populations(budget, *, min_repeats=1):
+    repeats = max(min_repeats, (budget + 1) // 2)
     choices = [
         [bits for bits in product((2, 4), repeat=4) if bits.count(4) % 2 == parity] for parity in (0, 1)
     ]
