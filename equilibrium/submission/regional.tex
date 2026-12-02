@@ -698,6 +698,31 @@ The first count is the true number of passing windows and the other counts are u
 
 The coarse, column 29, column 31, full-energy, and oracle arms pay for 2,233, 2,206, 2,228, 136, and 2,038 exact blockage solves across the same three caps without public material bounds. The workflow requires a nominal reference solve per case. Each fixed single-read arm also uses a local read per case. The oracle's solve count sees all potential replies and their eventual outcomes to choose the cheapest. The archived affine certificates strictly favor column 29 on 19 windows. Over their 57 window--cap cases, that choice reduces fallback solves in 16, increases them in four, and ties in 37. It certifies the same initial verdict in every case. The Bolstern windows and each of the two MADE model panels are reported separately. These are computed outcomes for a specified variational screen and its fixed caps. The full-energy control also leaves unresolved cases, since the nominal trials bound the pressure of the changed field.
 
+\paragraph{Pressure-cap selection on an independent conductivity map.}\label{app:pleasant-pressure-selection}
+We use 15 eligible $32\times32$ windows of the USGS Pleasant Lake horizontal conductivity arrays \citep{fienen2021pleasant}. We kept the same 33 masks and two separate fixed-flow and fixed-head assemblies. These windows overlap and share one site. We use the source conductivity in the same two-dimensional Darcy problem as above. The pressures come from newly solving the changed materials. We lock comparisons at the three old nontrivial caps and at $1.025,1.035,1.045$ times nominal before computing any of these pressures. The two assemblies agree to $5.5\times10^{-14}$ of nominal pressure and give identical pass or fail outcomes.
+
+The affine comparator minimizes the maximum certificate excess on 33 reply knots for the maximum pressure alone, with the original globally affine parameterization. A conditional minimum peak hit is one LP. At a trial pressure excess, inverting the pressure function yields a linear allowable hit for every knot. Bisection of LP feasibility compares the two fixed reads. A 17-knot check gives the same selections. For the cap comparator we price the length of replies certifying acceptance through all maskwise upper bounds or rejection through a maskwise lower bound. Each hit bound is affine in the reply. The length is calculated on the normalized reply interval. The actual verifier also uses the minimum-peak dual lower bound. Both selectors see only the same regional release before the local read.
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Prior caps} & \multicolumn{2}{c}{Tighter caps} \\
+Record & Pending & Checks & Pending & Checks \\
+\midrule
+Coarse & 44 & 837 & 39 & 39 \\
+Column 29 & 44 & 844 & 36 & 36 \\
+Column 31 & 44 & 857 & 39 & 39 \\
+Affine-selected & 44 & 844 & 36 & 36 \\
+Cap-selected, 62 reads & 44 & 844 & 36 & 36 \\
+Hindsight, 62 reads & 44 & 798 & 36 & 36 \\
+Full nominal field & 17 & 39 & 36 & 36 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Each stratum contains 45 window--cap cases. Pending counts initial unresolved verdicts. Checks count additional exact blockage solves. The affine and cap rules choose column 29 on the shared two-read menu in every case. On the 62-read menu the cap rule changes six choices, with the same verdict and exact-check count in each case. All decisions with or without fallback match both separately solved outcomes. At the tighter caps all true labels are rejection.
+
+For a retrospective check over all caps, write the unresolved pressure-cap interval of a given record as $[L,U)$, where $L$ is its peak lower bound and $U$ the largest mask upper bound. The hindsight oracle's unresolved set is the intersection of the coarse interval and the 62 read intervals. Intersect again with the full-field interval for the full-information comparison. Over the physical cap range $[1,2]$, the sums of unresolved interval lengths over 15 windows are 1.04821, 0.98947, and 0.39587, respectively. Hindsight access to a single reply closes 9.0\% of the interval-length reduction available with the full field. This comparison describes the specified pressure bounds over a continuous cap range. It requires no probability law on caps or replies.
+
 \paragraph{Pressure intervals from one nominal-factor right-hand side.}\label{app:pressure-moments}
 For nominal stiffness $K$ and blocked stiffness $K-B$, half-strength blockages satisfy $0\preceq B\preceq\gamma K$ with $\gamma=1/2$. Let $u_0=K^{-1}F$ and $C_0=F^Tu_0$. For one candidate form $r=Bu_0$ and solve $z=K^{-1}r$ using the nominal factor. Three normalized values are $m_1=u_0^Tr/C_0$, $m_2=r^Tz/C_0$ and $m_3=z^TBz/C_0$. The last needs one local matrix product after the same solve. For $T=K^{-1/2}BK^{-1/2}$, these are moments of the spectral distribution of $T$ induced by $K^{-1/2}F/\sqrt{C_0}$. The pressure ratio is the integral of $f(t)=(1-t)^{-1}$ on $[0,\gamma]$ against that distribution. This construction uses the material and the nominal operator, beyond the regional record.
 

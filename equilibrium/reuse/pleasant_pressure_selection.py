@@ -11,6 +11,7 @@ from urllib.request import urlopen
 import numpy as np
 from scipy.optimize import linprog
 
+from compromise_verify import ALLOCATION
 from fixed_geometry import nominal_field
 from heldout_pressure_acceptance import CAPS, GUARD, HERE, M, Q, READS, certify, evaluate, incidence
 from local import COLS
@@ -25,6 +26,7 @@ SOURCE = HERE / "pleasant-pressure-source.json"
 CHOICES = HERE / "pleasant-pressure-choices.csv"
 RESULTS = HERE / "pleasant-pressure-selection.csv"
 TRUTH = HERE / "pleasant-pressure-truth.json.gz"
+ENVELOPES = HERE / "pleasant-pressure-envelopes.csv"
 TIGHT = (1.025, 1.035, 1.045)
 CACHE = HERE.parents[1] / ".cache" / "pleasant-lake"
 CPU_BUDGET = 240
@@ -137,11 +139,8 @@ def affine_scores(row, loc, budget):
         value = upper
         hits, _ = incidence(tuple(space.cols))
         ends = np.asarray(space.allocations(encoded), dtype=float)
-        ends /= ends.sum(axis=1, keepdims=True)
-        # Allocations from Space include a common ALLOCATION factor. Recover
-        # total unresolved mass in the same units as the fixed background.
         conditioned = [condition(row, loc, point) for point in (0, mass)]
-        end_fields = (ends * (np.asarray([sum(c["mass"]) for c in conditioned])/Q)[:, None]) @ hits.T
+        end_fields = (ends / (Q*ALLOCATION)) @ hits.T
         end_fields += np.asarray([c["background"] for c in conditioned])/Q
         slopes = end_fields[1]-end_fields[0]
         replay = max(1/(1-max(end_fields[0]+(point/mass)*slopes)/2)-1-refs[point] for point in chosen)
@@ -191,7 +190,7 @@ def evidence(start):
 def score(start):
     with CHOICES.open() as file:
         choices = list(csv.DictReader(file))
-    rows, traces = [], []
+    rows, traces, envelopes = [], [], []
     engines = Independent(N), Plenum()
     for layer, y, x, digest, material in materials():
         selected = [entry for entry in choices if entry["sha256"] == digest]
@@ -199,6 +198,18 @@ def score(start):
         assert all((int(e["layer"]), int(e["y"]), int(e["x"])) == (layer, y, x) for e in selected)
         truth, cross, coarse, reads, full, _ = evaluate(material, engines)
         traces.append(dict(layer=layer, y=y, x=x, sha256=digest, head=truth.tolist(), flow=cross.tolist()))
+        # A cap remains unresolved precisely between the peak lower and upper
+        # bounds. An oracle can resolve it if any read can resolve it.
+        coarse_lo, coarse_hi = max(1, coarse[0]), min(2, max(coarse[1]))
+        oracle_lo = max(coarse_lo, *(lower for lower, _ in reads))
+        oracle_hi = min(coarse_hi, *(max(upper) for _, upper in reads))
+        full_lo = max(oracle_lo, full[0])
+        full_hi = min(oracle_hi, max(full[1]))
+        assert coarse_lo <= oracle_lo <= full_lo <= max(truth) <= full_hi <= oracle_hi <= coarse_hi
+        envelopes.append(dict(layer=layer, y=y, x=x, sha256=digest, peak=f"{max(truth):.10f}",
+                              coarse_lo=f"{coarse_lo:.10f}", coarse_hi=f"{coarse_hi:.10f}",
+                              oracle_lo=f"{oracle_lo:.10f}", oracle_hi=f"{oracle_hi:.10f}",
+                              full_lo=f"{full_lo:.10f}", full_hi=f"{full_hi:.10f}"))
         for entry in selected:
             cap = float(entry["cap"])
             passed = max(truth) <= cap
@@ -211,7 +222,7 @@ def score(start):
                              **{f"{arm}_checks": count for arm, count in results.items()}))
         assert process_time()-start < CPU_BUDGET
     assert len(rows) == 90 and 2*len(traces)*(M+1)+len(traces) <= 1100
-    return rows, traces
+    return rows, traces, envelopes
 
 
 def table(rows):
@@ -236,13 +247,15 @@ def main():
         assert programs+15*(len(MENU)+1) <= 10000
         print("Selected", len(rows), "window-cap pairs with", programs, "LPs.", flush=True)
     if phase in ("score", "verify"):
-        rows, traces = score(start)
+        rows, traces, envelopes = score(start)
         if phase == "verify":
             from pressure_gap import read
             assert table(rows) == RESULTS.read_text()
+            assert table(envelopes) == ENVELOPES.read_text()
             assert traces == read(TRUTH.name)
         else:
             RESULTS.write_text(table(rows))
+            ENVELOPES.write_text(table(envelopes))
             write(TRUTH, traces)
         for stratum in ("prior", "tight"):
             subset = [row for row in rows if row["stratum"] == stratum]

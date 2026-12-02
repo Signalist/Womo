@@ -374,3 +374,9 @@ regional_cap_observation:
   observed_cpu_seconds: 0.95
   verification: six original-mask read optimizations, five affine exclusion witnesses, exact envelopes and 17 cap checks
   gpu: 0
+
+pleasant_pressure_selection:
+  budget: 240 serial local CPU seconds, 1100 Darcy solves, 10000 small LPs
+  observed_cpu_seconds: 24.53
+  verification: 1035 nominal or blocked solves, 3735 LPs, 10 source file hashes, 90 frozen window-cap pairs
+  gpu: 0
