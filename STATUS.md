@@ -1,5 +1,10 @@
 # ICML 理论候选 · 逆向设计加速局部 NO_GO
 
+## 2026-12-02 · 独立工况的样本界与有限档案的校准成本
+
+增加了单双口仪表选址的独立工况样本界。每个布局最多影响 $3B$ 个任务，比较两个布局时共有指标相消，因此 $O(B^2arepsilon^{-2}log(m/delta))$ 个完整独立工况足够。构造 $K$ 个看似相同的物理模块，每个总体只偏向其中一个模块，得到 $Omega((B-1)^2arepsilon^{-2}log(K/delta))$ 的下界。另在 17 个剖面的 24 工况档案上复核 544 次随机抽测，95% 同时区间仅在 Descalvado 略微缩短停止点。三个家族同步整组抽测都比分段抽测便宜。[论文](equilibrium/submission/manuscript.pdf) · [有限档案结果](equilibrium/reuse/commission-sample.csv)
+
+
 ## 2026-12-02 · 聚焦正文与完整部署费用
 
 正文按同一个固定流量阈值任务展开，依次写局部信息阶数、精确压力选址下界、校准后悔证书和冻结布局成本。核心构造放在附录 A。保留全部辅助压力筛查、弹性、实验和设计证据。三族采用冻结价格时，SPE10 有针对性调试在第 5–535 轮最省，Descalvado 从第 71 轮起最省，Herten 始终为一次完整校准。补算降到半个读数价格时，三个家族都选择无流量报告。所用台架重复性仍不可验证。 [正文](equilibrium/submission/manuscript.pdf) · [部署前沿](equilibrium/reuse/commission-frontier.csv)

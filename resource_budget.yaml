@@ -486,3 +486,7 @@ paid_flow_commissioning:
   cap: 180 CPU seconds per family per lock, grade, or diagnostic stage
   work: 23 plates and mapped sections, 24 commissioning and 32 service settings per plate
   decision: check frozen 0.345 regret tolerance and 5 percent calibration-report savings against informed controls
+calibration_population_audit:
+  compute: CPU only, one worker per deterministic replay
+  cap: 180 CPU seconds for the locked catalogue and 100 for the exact module check
+  verification: complete 24-setting catalogue, 17 sections and 16 random schedules per section
