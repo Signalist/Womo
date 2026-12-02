@@ -1265,5 +1265,14 @@
     ],
     "pages": 11,
     "tex_rebuild_matched_text_and_60_dpi_pixels": true
+  },
+  "forecast_update_cap_release": {
+    "archive_sha256": "64d6a9a087585bf3df9a11edb69776a71e4fba83744c7e80d6c46b8b7814deda",
+    "members": 147,
+    "verified_payloads": 146,
+    "independent_directory_replay": "forecast-update-cap",
+    "transferred_threshold_manifest_verified": true,
+    "pages": 13,
+    "rebuilt_text_and_60_dpi_pixels_matched": true
   }
 }

@@ -1,0 +1,26 @@
+{
+  "burgers": {
+    "panels_checked": 512,
+    "largest_corrections_count": 52,
+    "full_net_gain_among_largest": -8.826970790025786,
+    "clipped_net_gain_among_largest": 1.4311024572592768,
+    "full_increased_error_count": 163,
+    "clipped_increased_error_count": 129,
+    "full_worst_added_mse": 1.4923618334904303,
+    "clipped_worst_added_mse": 0.07521251520842641,
+    "max_forecast_displacement": 0.15913436925436988,
+    "max_displacement_with_state_cap": 0.21578564514900772
+  },
+  "reaction": {
+    "panels_checked": 512,
+    "largest_corrections_count": 52,
+    "full_net_gain_among_largest": 2.742808601415758,
+    "clipped_net_gain_among_largest": 2.733989849428461,
+    "full_increased_error_count": 50,
+    "clipped_increased_error_count": 50,
+    "full_worst_added_mse": 0.07235622147687,
+    "clipped_worst_added_mse": 0.07235622147687,
+    "max_forecast_displacement": 0.368293222205535,
+    "max_displacement_with_state_cap": 0.38503223486389304
+  }
+}

@@ -21,6 +21,8 @@ def check(system,summary,name,start):
     keys = tuple(summary["mse"])
     total = dict.fromkeys(keys,0.)
     q = []
+    forecast_displacement = []
+    state_displacement = []
     signed_full, signed_capped = [], []
     for i,row in enumerate(rows):
         paid = i in expected
@@ -47,6 +49,13 @@ def check(system,summary,name,start):
             signed_full.append(base-float(row["full"]))
             signed_capped.append(base-float(row["forecast_cap"]))
             assert isclose(q[-1]**2,squared,rel_tol=1e-13)
+            forecast_displacement.append(attention["forecast_cap"]*q[-1])
+            state_displacement.append(attention["state_cap"]*q[-1])
+            cap = stats["forecast_cap"]
+            if cap is not None:
+                assert forecast_displacement[-1] <= cap+1e-14
+                added_mse_bound = 2*base**.5*cap+cap**2
+                assert float(row["forecast_cap"])-base<=added_mse_bound+1e-14
     for key in total:
         assert isclose(total[key]/n,summary["mse"][key],rel_tol=1e-12)
     for key,entry in summary["contrasts"].items():
@@ -59,7 +68,9 @@ def check(system,summary,name,start):
                 full_increased_error_count=int((a<0).sum()),
                 clipped_increased_error_count=int((b<0).sum()),
                 full_worst_added_mse=float(max(0,-a.min())),
-                clipped_worst_added_mse=float(max(0,-b.min())))
+                clipped_worst_added_mse=float(max(0,-b.min())),
+                max_forecast_displacement=max(forecast_displacement),
+                max_displacement_with_state_cap=max(state_displacement))
 
 
 def main(transfer):

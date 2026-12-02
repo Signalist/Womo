@@ -59,3 +59,7 @@ Run bash configs/icml/channel_analysis.sh forecast-assimilation to replay the
 same-panel filtering controls. To check the packaged forecast losses, ranks
 and purchase counts without PyTorch, run
 python -B src/forecast_assimilation_check.py.
+
+Run bash configs/icml/channel_analysis.sh forecast-update-cap for the
+calibration, four-step comparison and frozen twelve-step transfer. These
+replays use the physical-filter assets and require no neural inference.

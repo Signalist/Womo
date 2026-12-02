@@ -1,0 +1,38 @@
+\subsection{Limiting a correction in forecast space}\label{app:forecast-cap}
+The largest paid updates drove much of the mean MSE increase in Burgers. We test whether using their magnitude can improve on fixed damping. Let $f_0$ be the forecast without the extra assimilation and $f_1$ the fully assimilated forecast. After the four extra observations are bought, predict $f_0+w(f_1-f_0)$, with
+\[
+ w=\min\{1,\tau/\|f_1-f_0\|_W\}.
+\]
+Here $\|\cdot\|_W$ is the RMS over the scored coordinates with the same channel weights as the loss. The two forecasts and the predetermined target mask determine the weight. The cap operates on the forecast for a given horizon after filtering and propagation. The endpoints are available from the same paid observations.
+
+If $e=y-f_0$ and $d=f_1-f_0$, the gain in squared error is
+\[
+ 2w\langle e,d\rangle_W - w^2\|d\|_W^2 .
+\]
+For any fixed baseline error with $\|e\|_W\le R$, capping the forecast correction gives a sharp upper bound $2R\tau+\tau^2$ on the possible increase in loss over the baseline. Equality is possible when the correction of length $\tau$ points opposite the baseline error. Measurement innovation clipping is a standard robust-filtering strategy \citep{fang2018saturation,ruckdeschel2014robust}. In nonlinear propagation, clipping a whitened innovation does not directly bound the size of the resulting forecast change. State-update quality control also constrains the projected analysis increment \citep{sakov2017adaptive}. A correction at an unscored coordinate can propagate into a scored coordinate even when the current correction on the target mask is zero. A forecast cap bounds the change at the scored time and coordinates. The bound controls the magnitude of possible harm. If the fully assimilated forecast already equals the conditional mean given the bought data, the conditional expected gain is $(2w-w^2)\|d\|_W^2$ for any weight determined by those data. In that case $w=1$ is optimal.
+
+\paragraph{Matched tests.}
+For each system, we choose the threshold on 1,024 calibration trajectories. We then fix it for 2,048 new test trajectories. Every method buys exactly the same 512 panels as prioritized by the forecast covariance criterion. Alongside full assimilation and no assimilation, we fit the best single convex weight on calibration by minimizing squared loss. We also select clipping thresholds using either the whitened panel innovation magnitude or the RMS field correction at assimilation time in place of the forecast correction. Each cap minimizes calibration error over its own empirical quantile grid and the two endpoints. Test outcomes never choose a weight. The paired bootstrap resamples whole trajectories within the fixed physical strata.
+
+\begin{table}[t]
+\centering\small
+\caption{MSE on the four-step confirmation cohort. All 512 paid panels are held fixed across methods.}
+\label{tab:forecast-cap}
+\begin{tabular}{@{}lrr@{}}
+\toprule & Burgers & Reaction--diffusion\\\midrule
+Joint EKF, no extra panel & .02181 & .01090\\
+Full assimilation & .02468 & .00774\\
+Fixed damping & .01999 & .00774\\
+Whitened innovation cap & .01990 & .00774\\
+Current-state cap & .01916 & .00774\\
+Forecast cap & .01915 & .00774\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Forecast-space clipping meets the locked four-step criteria in both systems. It reduces Burgers MSE by 22.40\% $[13.82,30.90]$ versus full assimilation and 4.21\% $[2.06,6.67]$ versus fixed damping. Its advantage over the current-state cap is 0.06\% $[-0.33,0.47]$. In reaction--diffusion its relative change versus full assimilation is $-0.056\%$ $[-0.17,0.00]$ in reduction, within the prespecified 2\% noninferiority margin. Compared with no purchase, the capped forecast lowers MSE by 12.19\% on Burgers and 29.00\% on reaction--diffusion. The two systems use separately fitted thresholds.
+
+The Burgers panels with the largest one tenth of forecast changes account for a net sum of $-8.83$ in gains before clipping and $+1.43$ afterwards. This is an outcome analysis on fixed purchased windows. The independent check reconstructs the shared purchases, all weights and all per-trajectory losses from the saved terms of the quadratic identity.
+
+\paragraph{Frozen transfer to a different cadence and horizon.}
+We keep all four-step thresholds fixed and change the common layout to alternating sensor banks. On another 2,048 trajectories per system, we buy the 512 most valuable panels according to the twelve-step covariance criterion and evaluate forecasts twelve steps after assimilation. The forecast cap lowers Burgers MSE by 11.70\% $[6.56,16.72]$ relative to full assimilation. Its reduction against calibrated constant damping is 1.35\% $[-0.32,2.98]$. The current-state cap is slightly better in point estimate. Relative to that cap the forecast reduction is $-0.55\%$ $[-1.70,0.58]$. Reaction--diffusion meets the locked noninferiority rule, with a 0.15\% reduction $[0.00,0.58]$ against full assimilation. Both systems pass the transfer criterion. This test changes the cadence and horizon together. Neither tested horizon shows a clear accuracy advantage for capping the forecast over capping the state update. The maximum realized forecast displacement when capping the state in Burgers is 0.216 and 0.303 at four and twelve steps. The forecast cap enforces 0.159 in both settings.

@@ -14,7 +14,8 @@ ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_ce
                "ranked_reserve", "ranked_reserve_check", "sparse_reserve", "sparse_reserve_check",
                "sparse_reserve_figure", "forecast_followthrough", "forecast_followthrough_check",
                "forecast_value", "forecast_value_check", "forecast_assimilation",
-               "forecast_assimilation_check", "forecast_update_parts")
+               "forecast_assimilation_check", "forecast_update_parts", "forecast_update_cap",
+               "forecast_update_cap_check")
 
 
 def local_sources():
@@ -39,7 +40,7 @@ def local_sources():
 def main():
     paths = local_sources()
     paths.update(PAPER / name for name in ("main.tex", "audit_purchases.tex", "audit_proofs.tex",
-                                           "audit_followthrough.tex", "refs.bib", "build.sh"))
+                                           "audit_followthrough.tex", "audit_update_caps.tex", "refs.bib", "build.sh"))
     paths.update(p.relative_to(ROOT) for p in (ROOT/PAPER/"style").iterdir() if p.is_file())
     paths.add(Path("env.sh"))
     configs = ("channel_analysis.sh", "native_chrono.json", "native_menu_fit.json", "joint_decode_weather_lock.json",
@@ -50,15 +51,19 @@ def main():
                "ranked_fields.json", "ranked_weather.json", "sparse_reserve.md",
                "sparse_fields.json", "sparse_weather.json", "forecast_followthrough.md",
                "forecast_followthrough_assets.json", "forecast_value.md", "forecast_assimilation.md",
-               "forecast_assimilation_table.sha256")
+               "forecast_assimilation_table.sha256", "forecast_update_cap.md",
+               "forecast_cap_transfer.md", "forecast_cap_transfer.sha256")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
+    paths.update(Path("results/icml") / name for name in
+                 ("forecast_cap_transfer.json", "forecast_cap_transfer_check.json"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
     paths.add(Path("results/icml/sparse_reserve_figure.pdf"))
     manifest = ROOT / "configs/icml/forecast_followthrough_assets.json"
     paths.update(Path(name) for name in json.loads(manifest.read_text()))
     paths.update(Path(f"results/icml/{experiment}_{name}.csv")
-                 for experiment in ("forecast_followthrough", "forecast_value", "forecast_assimilation")
+                 for experiment in ("forecast_followthrough", "forecast_value", "forecast_assimilation",
+                                    "forecast_update_cap", "forecast_cap_transfer")
                  for name in ("burgers", "reaction"))
     members = {p.as_posix(): (ROOT/p).read_bytes() for p in paths}
     members["README.txt"] = (ROOT/"configs/icml/purchase_reviewer.txt").read_bytes()

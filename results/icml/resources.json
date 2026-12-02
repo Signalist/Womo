@@ -908,5 +908,17 @@
       256
     ],
     "gpu_hours": 0
+  },
+  "forecast_update_cap": {
+    "systems": [
+      "burgers",
+      "reaction"
+    ],
+    "calibration_trajectories_per_system": 1024,
+    "confirmation_trajectories_per_system": 2048,
+    "transfer_trajectories_per_system": 2048,
+    "shared_panels_each_confirmation": 512,
+    "new_training_runs": 0,
+    "gpu_hours": 0
   }
 }

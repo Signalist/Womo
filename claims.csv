@@ -261,3 +261,5 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 固定同一批面板后反应扩散同化误差更低而Burgers选模误差更低,VERIFIED,d0cf7c0,forecast-assimilation,results/icml/forecast_assimilation_check.json,paper/icml2027/audit_proofs.tex
 未来协方差分配同时优于当前协方差与模型选择基线,FAILED,d0cf7c0,forecast-assimilation,results/icml/forecast_assimilation.json,paper/icml2027/audit_proofs.tex
 同化对照的相反效果主要来自物理场更新,VERIFIED,src/forecast_update_parts.py,forecast-assimilation,results/icml/forecast_update_parts.json,paper/icml2027/audit_proofs.tex
+固定同一批付费读数的四步预测限幅达到Burgers优效及反应扩散非劣门槛,VERIFIED,f980e25,forecast-update-cap,results/icml/forecast_update_cap.json,paper/icml2027/audit_update_caps.tex
+冻结四步限幅阈值在交替观测节奏和十二步范围通过预定迁移门槛,VERIFIED,fe98190,forecast-update-cap-transfer,results/icml/forecast_cap_transfer.json,paper/icml2027/audit_update_caps.tex
