@@ -2,7 +2,7 @@
 
 ## 2026-12-02 · 当前 Darcy 稿
 
-最新稿件主贡献是结构化测量下的压力判定与布局价值辨识。四口充分性和三口无法普遍排序的双总体反例给出清晰的理论边界。若提交主会，我会选 **Theory** 作为主要贡献类型。ICML 2027 允许理论稿含有实证验证，首轮由领域主席初筛，原创性和对机器学习社区的意义仍是审稿重点。[投稿规则](https://icml.cc/Conferences/2027/CallForPapers) · [贡献类型](https://icml.cc/Conferences/2027/ContributionTypes)
+最新稿件主贡献是结构化测量下的压力判定与布局价值辨识。宽度为 $b$ 的相邻合计仪表，其充分信息阶数和普适下界都为 $2b$。双口实验是 $b=2$ 的实例。若提交主会，我会选 **Theory** 作为主要贡献类型。ICML 2027 允许理论稿含有实证验证，首轮由领域主席初筛，原创性和对机器学习社区的意义仍是审稿重点。[投稿规则](https://icml.cc/Conferences/2027/CallForPapers) · [贡献类型](https://icml.cc/Conferences/2027/ContributionTypes)
 
 | 主张 | 证据及限制 |
 |---|---|
