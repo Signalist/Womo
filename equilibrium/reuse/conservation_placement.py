@@ -7,7 +7,9 @@ from pathlib import Path
 
 import numpy as np
 
-from conservation_holdout import ERROR_FACTOR, FAMILIES, KINDS, MARGIN, TARGETS, frozen_sections, local_verdicts
+from conservation_holdout import (
+    ERROR_FACTOR, FAMILIES, KINDS, MARGIN, TARGETS, frozen_sections, local_verdicts, max_coverage,
+)
 from saigup_inlet import ROOT
 from saigup_layout_transfer import PRIMARY, LocalScore, flow, optimize_path, write_rows
 from saigup_meter_error import PairEnvelope, bounds, decisions
@@ -46,6 +48,25 @@ def cost_twice(layout, verdicts):
     return 2 * len(layout) * len(verdicts) + 3 * np.count_nonzero(verdicts == 0)
 
 
+def mass_proposals(score):
+    shares = score.shares
+    radius = np.sqrt(score.pass_energy)
+
+    def may_change(mass):
+        return mass * ERROR_FACTOR >= 1 - MARGIN or 1 - mass / ERROR_FACTOR <= radius + MARGIN
+
+    if not may_change(max_coverage(shares, 8)):
+        return
+    for budget in range(1, 9):
+        mass, _, layout = optimize_path(M, budget, KINDS, lambda i, _prev, k: sum(shares[i:i+k]))
+        if may_change(mass):
+            yield layout
+
+
+def select_layout(costs):
+    return min(costs, key=lambda g: (costs[g], len(g), -sum(len(x) == 1 for x in g), g))
+
+
 def lock(archive, out):
     with (out / "conservation-holdout-sections.csv").open() as f:
         selected = {(r["cohort"], r["family"], r["section"]) for r in csv.DictReader(f)
@@ -55,14 +76,9 @@ def lock(archive, out):
         p, q, r = panel(make_net, TRAIN)
         proposals = {dense}
         for pressure, shares, resistance in zip(p, q, r, strict=True):
-            score = LocalScore(shares, pressure / resistance, PRIMARY)
-            radius = np.sqrt(score.pass_energy)
-            for budget in range(1, 9):
-                mass, _, layout = optimize_path(M, budget, KINDS, lambda i, _prev, k: sum(shares[i:i+k]))
-                if mass * ERROR_FACTOR >= 1 - MARGIN or 1 - mass / ERROR_FACTOR <= radius + MARGIN:
-                    proposals.add(layout)
+            proposals.update(mass_proposals(LocalScore(shares, pressure / resistance, PRIMARY)))
         costs = {layout: cost_twice(layout, projected(layout, p, q, r)[0]) for layout in proposals}
-        chosen = min(proposals, key=lambda g: (costs[g], len(g), -sum(len(x) == 1 for x in g), g))
+        chosen = select_layout(costs)
         local = np.array([local_verdicts(LocalScore(x, h / d, PRIMARY), chosen)
                           for h, x, d in zip(p, q, r, strict=True)])
         records.append(dict(
