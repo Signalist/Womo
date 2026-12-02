@@ -144,7 +144,7 @@ def donor_layouts(shares, ratio, m):
         "spaced-direct": prior["direct4"],
         "spaced-pairs": prior["dispersed"],
         "central-direct": [(i,) for i in range((m - 4) // 2, (m - 4) // 2 + 4)],
-        "largest-direct": [(i,) for i in sorted(sorted(range(m), key=lambda j: -estimate[j])[:4])],
+        "largest-direct": [(i,) for i in sorted(sorted(range(m), key=lambda j: -score.shares[j])[:4])],
         "chosen-direct": score.optimize(4, (SINGLE,)),
         "chosen-pairs": groups,
         "chosen-mixed": score.optimize(4, (SINGLE, DOUBLE)),
