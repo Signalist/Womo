@@ -81,6 +81,10 @@ def check_winners(record, integer_hits, numerators):
     # beta and beta/(1-beta) weights, rescaled by 5 and 6 respectively.
     a_values = numerators*integer_hits
     b_values = np.where(numerators == 3, 9, 4)*integer_hits
+    return winning_slopes(record, a_values, b_values)
+
+
+def winning_slopes(record, a_values, b_values):
     a, b = int(np.argmax(a_values)), int(np.argmax(b_values))
     a_gap, b_gap = (int(np.sort(vals)[-1]-np.sort(vals)[-2]) for vals in (a_values, b_values))
     directions = distinct_masks(record["mass"], record["background"])
@@ -91,17 +95,35 @@ def check_winners(record, integer_hits, numerators):
     return a, b, a_gap, b_gap, int(independent)
 
 
+def nominal_trials(engines, material):
+    head_solver, flow_solver = engines
+    head, field = nominal_field(head_solver, material)
+    flow, flow_field = nominal_field(flow_solver, material)
+    np.testing.assert_allclose(head, flow, rtol=1e-8, atol=0)
+    np.testing.assert_allclose(field, flow_field, rtol=1e-6, atol=1e-10)
+    hits = np.sum(HIT_MASKS*field, axis=(1, 2))
+    check_hits = np.sum(HIT_MASKS*flow_field, axis=(1, 2))
+    np.testing.assert_allclose(hits, check_hits, rtol=0, atol=GUARD)
+    return (head, flow), field, hits, check_hits
+
+
+def blocked_pressures(engines, material, scale, hits, beta):
+    head_solver, flow_solver = engines
+    head, flow = scale
+    changed = material*(1-HIT_MASKS*beta[:, None, None])
+    lhs = np.array([pressure(head_solver, candidate)/head for candidate in changed])
+    rhs = np.array([flow_solver.pressure(candidate)/flow for candidate in changed])
+    np.testing.assert_allclose(lhs, rhs, rtol=0, atol=GUARD)
+    np.testing.assert_array_less(1/(1-beta*hits)-GUARD, np.minimum(lhs, rhs))
+    np.testing.assert_array_less(np.maximum(lhs, rhs), 1+beta/(1-beta)*hits+GUARD)
+    return lhs, rhs
+
+
 def solve(start):
-    head_solver, flow_solver = Independent(N), Plenum()
+    engines = Independent(N), Plenum()
     rows, winners, traces = [], [], []
     for source, digest, material, _ in asset_records():
-        head, field = nominal_field(head_solver, material)
-        flow, flow_field = nominal_field(flow_solver, material)
-        np.testing.assert_allclose(head, flow, rtol=1e-8, atol=0)
-        np.testing.assert_allclose(field, flow_field, rtol=1e-6, atol=1e-10)
-        hits = np.sum(HIT_MASKS*field, axis=(1, 2))
-        check_hits = np.sum(HIT_MASKS*flow_field, axis=(1, 2))
-        np.testing.assert_allclose(hits, check_hits, rtol=0, atol=GUARD)
+        scale, field, hits, check_hits = nominal_trials(engines, material)
         record = state(field)
         lo, hi = mask_endpoints(record)
         lo, hi = np.maximum(0, lo), np.minimum(1, hi-1)
@@ -109,12 +131,7 @@ def solve(start):
         integer_hits = HITS@integer_allocation(field, record)+np.asarray(record["background"])
         for schedule in (0, 1):
             numerators, beta = contrasts(schedule)
-            changed = material*(1-HIT_MASKS*beta[:, None, None])
-            lhs = np.array([pressure(head_solver, candidate)/head for candidate in changed])
-            rhs = np.array([flow_solver.pressure(candidate)/flow for candidate in changed])
-            np.testing.assert_allclose(lhs, rhs, rtol=0, atol=GUARD)
-            np.testing.assert_array_less(1/(1-beta*hits)-GUARD, np.minimum(lhs, rhs))
-            np.testing.assert_array_less(np.maximum(lhs, rhs), 1+beta/(1-beta)*hits+GUARD)
+            lhs, rhs = blocked_pressures(engines, material, scale, hits, beta)
             a, b, methods = endpoints(hits, beta, lo, hi)
             a_index, b_index, a_gap, b_gap, separate = check_winners(record, integer_hits, numerators)
             winners.append(dict(source=source, sha256=digest, schedule=schedule,
