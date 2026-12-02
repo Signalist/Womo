@@ -91,7 +91,7 @@ def sample_costs(residuals, d, anchor, weights):
     return losses
 
 
-def plan(features, issued, anchor, moment, pilot, solve=True):
+def plan(features, issued, anchor, moment, pilot):
     d = -2*(issued @ BASIS)/18
     offset = ((issued-anchor[:, :, None])**2).mean(axis=1) @ BASIS
     independent, weights, _ = geometry(d, moment)
@@ -156,8 +156,8 @@ def score(data, moment, pilot):
         np.testing.assert_array_less(peak["pair"], 2e-12)
         np.testing.assert_array_less(peak["covariance"], 2e-10)
         np.testing.assert_array_less(peak["white_noise"], 2e-10)
-        np.testing.assert_allclose(law @ estimated, np.broadcast_to(exact[None,:,None,:],
-                                    (len(law),len(exact),1,2)), atol=1e-11, rtol=1e-10)
+        expected = np.einsum("kns,nso->kno", law, estimated)
+        np.testing.assert_allclose(expected, np.broadcast_to(exact, expected.shape), atol=1e-11, rtol=1e-10)
         maxima = {key: max(float(value), maxima[key]) for key,value in peak.items()}
     sums = {k: v if k == "moved" else v/n for k,v in sums.items()}
     return {**sums, **{f"max_{k}":v for k,v in maxima.items()}}
