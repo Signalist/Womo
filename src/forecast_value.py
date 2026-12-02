@@ -14,8 +14,8 @@ COUNT = 2048
 MODELS = ("joint", "frozen", "hip")
 
 
-def prepare(system, config, first, seed):
-    data = cohort(system, first, COUNT)
+def prepare(system, config, first, seed, count=COUNT):
+    data = cohort(system, first, count)
     masks = data["mask"][:, 1]
     hidden = ~masks.any(axis=1)
     rng = np.random.default_rng(seed)
@@ -25,9 +25,9 @@ def prepare(system, config, first, seed):
     common_data = np.where(common_mask, data["noisy"][:, :CHOICE+1], 0)
     commands = data["a"][:, :FUTURE]
     issued = [issue(system, config, common_data[part], common_mask[part], commands[part])
-              for part in (slice(i,i+256) for i in range(0,COUNT,256))]
+              for part in (slice(i,i+256) for i in range(0,count,256))]
     initial, future = (np.concatenate(batch)[:, [1,0,2]] for batch in zip(*issued))
-    sites = np.where(masks[:, CHOICE])[1].reshape(COUNT, 4)
+    sites = np.where(masks[:, CHOICE])[1].reshape(count, 4)
     observed = np.take_along_axis(common_data[:, CHOICE], sites, axis=1)
     expected = np.take_along_axis(initial[:, :, 0], sites[:, None], axis=2)
     prefix = (expected - observed[:, None])**2
