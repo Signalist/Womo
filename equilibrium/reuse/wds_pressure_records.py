@@ -111,10 +111,12 @@ def read_member(z, member):
     return values
 
 
-def windows(values):
+def windows(values, length=20):
     boundaries = np.r_[0, np.flatnonzero(np.diff(values[:, -1])) + 1, len(values)]
-    starts = np.array([i for a, b in zip(boundaries, boundaries[1:]) for i in range(a, b - 19, 20)])
-    segments = values[starts[:, None] + np.arange(20)]
+    starts = np.array(
+        [i for a, b in zip(boundaries, boundaries[1:]) for i in range(a, b - length + 1, length)]
+    )
+    segments = values[starts[:, None] + np.arange(length)]
     assert (segments[:, :, -1] == segments[:, [0], -1]).all()
     return Windows(starts, segments)
 
@@ -290,14 +292,64 @@ def grade(path, out, plan):
     )
 
 
+def timescale(path, out, plan):
+    record = json.loads(plan.read_text())
+    cuts = record["caps"]
+    layouts = {k: tuple(map(tuple, g)) for k, g in record["layouts"].items()}
+    rows = []
+    with archive(path) as z:
+        for run, member in enumerate(LEAKS, 1):
+            data = read_member(z, member)
+            for length in (1, 5, 10, 40):
+                win = windows(data, length)
+                press, mode = win.pressure(), win.labels()
+                for method, layout in layouts.items():
+                    features = win.features(layout)
+                    for controls in (False, True):
+                        same = matching(*boxes(win, features, 0.01, controls))
+                        for ci, cap in enumerate(cuts):
+                            for pad in (0, 0.05, 0.10):
+                                diff, eligible = opposite(press, cap, pad)
+                                joint = same & diff
+                                a, b = np.where(np.triu(joint, k=1))
+                                gaps = (
+                                    np.maximum(press[a, 0] - press[b, 1], press[b, 0] - press[a, 1])
+                                    - 2 * pad
+                                )
+                                cross = joint & (mode[:, None] != mode)
+                                rows.append(
+                                    (
+                                        f"leak{run}",
+                                        length,
+                                        method,
+                                        int(controls),
+                                        ci,
+                                        pad,
+                                        len(press),
+                                        eligible,
+                                        int(joint.any(axis=1).sum()),
+                                        len(a),
+                                        float(gaps.max(initial=0)),
+                                        int(cross.any(axis=1).sum()),
+                                    )
+                                )
+    write_rows(
+        out / "wds-pressure-timescale.csv",
+        "run length method controls cap_index padding windows eligible ambiguous pairs maximum_gap_psi ambiguous_cross_mode",
+        rows,
+    )
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["lock", "grade"])
+    parser.add_argument("mode", choices=["lock", "grade", "timescale"])
     parser.add_argument("--archive", type=Path, default=CACHE)
     parser.add_argument("--output", type=Path, default=ROOT)
     parser.add_argument("--lock-file", type=Path, default=ROOT / "wds-pressure-lock.json")
     args = parser.parse_args()
     if args.mode == "lock":
         lock(args.archive, args.output)
-    else:
+    elif args.mode == "grade":
         grade(args.archive, args.output, args.lock_file)
+    else:
+        timescale(args.archive, args.output, args.lock_file)
