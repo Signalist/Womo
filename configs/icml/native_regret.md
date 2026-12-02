@@ -57,3 +57,11 @@ zero excess regret for a participant, retain the participant and use only
 numerical tolerance in the budget. Resample test participants 50,000 times
 using shared draws with seed 701294. Report both chronological and buffered
 outcomes regardless of result; the buffered comparison is secondary.
+
+Before calibration and test records were opened, two training participants
+confirmed the release uses three numeric columns without timestamp or
+sampling-rate header rows. Raw counts are divided by 64, following section
+2.1 of the companion data paper (doi:10.1016/j.dib.2022.107896). Use the
+release membership convention dataset/<activity>_<id>_<repetition>.csv,
+with publisher registry IDs only. Do not use activity or trial identifiers
+for weighting, predicting or stopping. Source MD5 and SHA-256 are pinned.

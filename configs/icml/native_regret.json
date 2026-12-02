@@ -9,14 +9,22 @@
   "calibration_people": 9,
   "window_frames": 24,
   "prefix_frames": 18,
-  "histories": [4, 18],
+  "histories": [
+    4,
+    18
+  ],
   "ridge": 0.001,
   "covariance_diagonal_fraction": 0.01,
-  "regret_fraction": 0.10,
-  "alpha": 0.10,
+  "regret_fraction": 0.1,
+  "alpha": 0.1,
   "bootstrap_repetitions": 50000,
   "bootstrap_seed": 701294,
   "minimum_test_people": 20,
   "minimum_fleet_saving": 0.15,
-  "minimum_matched_saving": 0.05
+  "minimum_matched_saving": 0.05,
+  "publisher_sha256": {
+    "data.zip": "8d7eb8c0993ba91e4be9183d48f6b830e5312158986c0741c9a83d90d521856d",
+    "users.csv": "62e22f0376f2363a14bce60b060f8e81802da7bdd2c664adfeee5af05f61f18c"
+  },
+  "counts_per_g": 64
 }
