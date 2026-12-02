@@ -17,7 +17,7 @@ FIRST = 3720000
 
 
 def joint_filter(system, config, data):
-    observer = Filter(Physics(system), SIZE, "joint", **config["joint"])
+    observer = Filter(Physics(system), len(data["x"]), "joint", **config["joint"])
     layout = data["mask"][:, 1]
     for time in range(CHOICE+1):
         mask = layout[:, time]
