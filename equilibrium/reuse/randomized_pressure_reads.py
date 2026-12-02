@@ -19,7 +19,7 @@ HERE = Path(__file__).parent
 AMPLITUDE = F(97, 100) / N
 
 
-def physical_family():
+def varying_fixture():
     center = (F(1, N),) * N
     phi = tuple(F(3, 10) + F(min(j, len(ring) - j), 60) for ring in RINGS for j in range(len(ring)))
     lateral = [F(0)] * N
@@ -32,6 +32,11 @@ def physical_family():
         cross[j, j] += float(CROSS)
         cross[i, j] = cross[j, i] = -float(CROSS)
     left, right = np.array(EDGES).T
+    return center, phi, lateral, cross, left, right
+
+
+def physical_family():
+    center, phi, lateral, cross, left, right = varying_fixture()
     pairs = [(ring[j], ring[j+WIDTH]) for ring in RINGS for j in range(WIDTH)]
     contrasts = np.zeros((N, len(pairs)), dtype=int)
     for column, (i, j) in enumerate(pairs):
@@ -96,10 +101,12 @@ def save(name, header, records, verify):
             previous = list(csv.reader(stream))
         assert len(previous) == len(rows) and tuple(previous[0]) == header
         for actual, old in zip(rows[1:], previous[1:], strict=True):
-            if name == "family":
-                assert actual[:4] == tuple(old[:4])
-                np.testing.assert_allclose(list(map(float, actual[4:])), list(map(float, old[4:])),
-                                           atol=2e-11, rtol=0)
+            if name.endswith("family"):
+                exact_columns = 4 if name == "family" else 2
+                assert actual[:exact_columns] == tuple(old[:exact_columns])
+                current = [float(F(value)) for value in actual[exact_columns:]]
+                reference = [float(F(value)) for value in old[exact_columns:]]
+                np.testing.assert_allclose(current, reference, atol=2e-11, rtol=0)
             else:
                 assert actual == tuple(old)
     else:

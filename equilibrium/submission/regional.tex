@@ -1206,3 +1206,22 @@ This is the conditional Gaussian identity used in adaptive sensing \citep{arias2
  \mathbb E_0 T\ \ge\ \frac{2M\sigma^2}{A^2}(1-2\delta)\log\frac{1-\delta}{\delta}.
 \]
 For the 96-branch example with $t=0.97$ and $\delta=0.1$, $\sigma/A=1/3,1/2,1$ require integer fixed budgets of at least $19,43,169$. The $43$ bound corresponds to $\sigma\simeq0.007145$ for a unit-norm direction. The fixed-head and fixed-flow nodal systems verify all 49 physical inputs, including their nominal flows and pressure margins. This normalization is defined for linear sensing and the Gaussian model specifies a separate noise interface from the bounded errors on raw group sums.
+
+\subsection{The half-window spectrum determines a stronger noisy read bound}\label{app:spectral-pressure}
+Write $x=D^\top q/\sqrt{2}$ for the coordinates along the $M$ orthonormal physical contrasts. Each half-window contains exactly one branch per antipodal pair in its region. Therefore the maximum hit is $w/n+\|Wx\|_\infty$, where one block of $W$ per region has row $i$ equal to $+1/\sqrt{2}$ at columns $j\ge i$ and $-1/\sqrt{2}$ at columns $j<i$. The absolute value accounts for the complementary window. If $S$ advances a row cyclically with a sign change at the end, one block satisfies $(I-S)W=\sqrt{2}I$. The eigenvalues of the signed shift are $e^{(2j+1)\pi\mathrm{i}/w}$ for $0\le j<w$. The mean singular value is
+\[
+ \kappa_w=\frac{1}{\sqrt{2}w}\sum_{j=0}^{w-1}\frac{1}{\sin((2j+1)\pi/(2w))}.
+\]
+The sine bounds on $[0,\pi/2]$ give $\kappa_w=\Theta(1+\log w)$. Because $WW^\top$ commutes with the signed shift on each block, the diagonal entries of $(WW^\top)^{1/2}$ are all $\kappa_w$.
+
+\paragraph{Closer physical alternatives.}
+For an SVD $W=U\operatorname{diag}(s)V^\top$, the columns of $VU^\top$ form an orthonormal family, and the $j$th column gains $\kappa_w$ on window $j$. Scale each column by $t/(n\kappa_w)$ and embed it in $q$ using $D/\sqrt{2}$. In that embedding a coordinate of a unit vector has magnitude at most $1/\sqrt{2}$. Since $\kappa_w\ge1/\sqrt{2}$, each branch changes by at most $t/n$, preserving positivity and the regional totals under the conditions of Appendix~\ref{app:random-pressure}. Every designated window gains $t/n$ and forces rejection. These alternatives reduce the common Euclidean distance to $t/(n\kappa_w)$. The adaptive conditional Gaussian divergence bound gives
+\[
+ \mathbb E_0 T\ \ge\ \frac{2M\sigma^2 n^2\kappa_w^2}{t^2}(1-2\delta)\log\frac{1-\delta}{\delta}.
+\]
+The matched two-branch bound is smaller by the factor $2\kappa_w^2$ before integer rounding.
+
+\paragraph{An allocation with a uniform error guarantee.}
+Put $b=\tau-\tau_--E/\beta>0$ and $c=8\sigma^2\log(2M/\delta)/b^2$. Use each right singular direction in physical coordinates $\lceil c\kappa_w s_j\rceil$ times, all with unit norm. Average repeated readings and apply $U\operatorname{diag}(s)$. The variance of every estimated window is at most $\sigma^2/c$ because the diagonal of $U\operatorname{diag}(s)U^\top$ is $\kappa_w$. The pressure test compares the resulting maximum hit to the midpoint between $\tau_-+E/\beta$ and $\tau$. Gaussian tails and a union bound give error at most $\delta$ uniformly over the promised physical inputs. The fixed budget is at most $cM\kappa_w^2+M$. Equal sampling of the normalized window directions uses $M\lceil cw/2\rceil$ reads for the same tail guarantee. The spectrum-based allocation uses the same singular-value quantity as variance bounds for numerical query workloads \citep{limiklau2012optimal}. For fixed positive $t$, $\sigma n$, and $\delta$, and $nb$ bounded below, the lower and upper orders differ by a factor of at most $O(\log M)$.
+
+In the locked 96-branch example, $\kappa_{24}\simeq2.1113$ and $b=1/600$. With $\delta=0.1$ and $\sigma\simeq0.007145$, the fixed-budget lower bound is 377 and the spectral upper budget is 216,024, compared with 581,520 using equal window sampling. These finite bounds leave a wide gap. We verify the 48 dense rejecting flows and the uniform reference using independent fixed-head and fixed-flow nodal equations for every blockage. We also check the signed difference spectrum and reconstruct the variance of every estimated window after integer rounding. The counts concern normalized Gaussian numerical queries and acquisition costs remain unmeasured.

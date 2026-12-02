@@ -117,6 +117,7 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \paragraph{Core experiments.}
 Run \texttt{pressure\_window\_reads.py --verify}, \texttt{coupled\_window.py --verify}, and \texttt{nominal\_transverse\_flow.py --verify} from \texttt{equilibrium/reuse/} to check cyclic-window budgets and opposite pressure outcomes.
 Run \texttt{randomized\_pressure\_reads.py --verify} to check the orthogonal physical alternatives, exact projection replay, and Gaussian read bounds.
+Run \texttt{spectral\_pressure\_reads.py --verify} for the dense alternatives, spectral allocation and matched noise comparisons.
 Run \texttt{spe10\_group\_pressure.py --verify} for the first SPE10 strip and add \texttt{--strip second} for the second. Use \texttt{--timing} instead of \texttt{--verify} to rerun the interleaved timings.
 Run \texttt{walski\_read\_transfer.py --verify} for the single-closure calibration and threshold replays. Run \texttt{uci\_hydraulic\_matched\_flow.py ARCHIVE --verify} with the public hydraulic zip to reproduce the flow eligibility checks.
 Run \texttt{valve\_monotone.py --verify} from \texttt{equilibrium/reuse/} to rebuild the laboratory calibration and slope bounds from the source PDF. Run \texttt{epa\_mode\_transfer.py --verify} and \texttt{walski\_valves.py --verify} to check the independent water rigs. Run \texttt{strength\_design.py --verify} and \texttt{strength\_frontier.py --verify} to recompute the design boundaries and verify the solve counts.
