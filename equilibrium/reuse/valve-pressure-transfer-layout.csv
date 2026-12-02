@@ -1,0 +1,4 @@
+layout,calibration_angles_deg,holdout_angles_deg,verified_joint_compatible_exponent
+bare,0 60,65 70 75,31/16
+upstream_PRV,0 60,65 70,
+downstream_PRV,0 60,65 70,

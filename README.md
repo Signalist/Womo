@@ -1,6 +1,6 @@
 # 物理逆向设计与优化
 
-在固定流量下，服务端只公开各区域的名义耗散。使用者能再读一个局部和，之后才知道堵塞强度与尾部风险目标。主试 15 个储层难例中，10 层必须非线性地使用回复，4 层可以采用同一对端点的仿射分配，另 1 层无论读哪里都不能保证容差。两个实地测绘含水层各只有一窗触发补读，固定和自适应位置都成功，四个被测位置都需要非线性处理。工程闭环的加速证据仍为局部 NO_GO。[当前论文](equilibrium/submission/manuscript.pdf) · [逐层分类](equilibrium/reuse/affine-decisions.csv) · [理论与复现](equilibrium/reuse/REPORT.md)
+客户端在区域名义耗散之外只能读取一处局部值时，五支路定流量 Darcy 网络给出精确条件，判断换读点是否会改变必须非线性响应的区域。数值留出中，同样的两个读点与区域汇总留下相同的实际压力判决；公开台架回放进一步界定了所用压力律在调压阀工况下的适用范围。已有完整设计的加速结果仍为局部 NO_GO。[当前论文](equilibrium/submission/manuscript.pdf) · [证据与复现](equilibrium/reuse/REPORT.md)
 
 - [九块砂岩上的共同风险下界、折衷损失和最强基线](equilibrium/reuse/REPORT.md) · [下一步计划](STATUS.md)
 - [重叠缺陷何时可以共用一次分配、固定流量的完整设计与连续压降核验](equilibrium/throughflow/REPORT.md)

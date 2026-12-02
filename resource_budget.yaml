@@ -362,3 +362,9 @@ four_channel_nominal_noise:
   observed_cpu_seconds: 4.32
   verification: 1261 feasible source boxes, 36 independent normalized LP objectives, 156 exact two-pressure witness checks
   gpu: 0
+
+valve_pressure_transfer:
+  budget: 120 serial local CPU seconds, published figure replay only
+  observed_cpu_seconds: 1.65
+  verification: 56 held-angle predictions, 526 independent pressure LP objectives, source PDF checksum
+  gpu: 0

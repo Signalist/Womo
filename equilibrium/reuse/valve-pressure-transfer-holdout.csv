@@ -1,0 +1,57 @@
+layout,pressure_model,calibration_angles_deg,test_angle_deg,measured_lo_kpa,measured_hi_kpa,predicted_lo_kpa,predicted_hi_kpa,disjoint_gap_kpa,observed_cap_verdict,predicted_cap_verdict,opposite_definite_verdict,verified_compatible_exponent
+bare,linear,0,65,238.978495,244.623656,216.339307,233.891708,5.086787,accept,accept,0,
+bare,linear,0,70,278.494624,284.139785,214.075667,255.819055,22.675569,accept,accept,0,
+bare,linear,0,75,364.112903,369.758065,214.075667,290.039007,74.073897,accept,accept,0,
+bare,linear,0 60,65,238.978495,244.623656,226.119181,233.891708,5.086787,accept,accept,0,
+bare,linear,0 60,70,278.494624,284.139785,243.296270,255.819055,22.675569,accept,accept,0,
+bare,linear,0 60,75,364.112903,369.758065,267.860153,290.039007,74.073897,accept,accept,0,
+bare,quadratic,0,65,238.978495,244.623656,214.416291,244.302318,0.000000,accept,accept,0,2
+bare,quadratic,0,70,278.494624,284.139785,209.952728,292.256191,0.000000,accept,accept,0,2
+bare,quadratic,0,75,364.112903,369.758065,209.952728,375.673669,0.000000,accept,accept,0,2
+bare,quadratic,0 60,65,238.978495,244.623656,222.264876,244.050883,0.000000,accept,accept,0,2
+bare,quadratic,0 60,70,278.494624,284.139785,250.266479,291.811294,0.000000,accept,accept,0,2
+bare,quadratic,0 60,75,364.112903,369.758065,290.114006,375.101788,0.000000,accept,accept,0,2
+bare,common exponent,0,65,238.978495,244.623656,213.115951,246.208135,0.000000,accept,accept,0,3/2
+bare,common exponent,0,70,278.494624,284.139785,208.679458,294.536099,0.000000,accept,accept,0,27/16
+bare,common exponent,0,75,364.112903,369.758065,208.679458,378.604322,0.000000,accept,accept,0,31/16
+bare,common exponent,0 60,65,238.978495,244.623656,220.181405,246.208135,0.000000,accept,accept,0,3/2
+bare,common exponent,0 60,70,278.494624,284.139785,238.721191,294.536099,0.000000,accept,accept,0,27/16
+bare,common exponent,0 60,75,364.112903,369.758065,258.180717,378.604322,0.000000,accept,accept,0,31/16
+bare,independent power outer,0,65,238.978495,244.623656,191.044208,276.646106,0.000000,accept,accept,0,
+bare,independent power outer,0,70,278.494624,284.139785,190.481306,330.948711,0.000000,accept,accept,0,
+bare,independent power outer,0,75,364.112903,369.758065,190.481306,425.410035,0.000000,accept,accept,0,
+bare,independent power outer,0 60,65,238.978495,244.623656,191.173489,276.646106,0.000000,accept,accept,0,
+bare,independent power outer,0 60,70,278.494624,284.139785,205.930710,330.948711,0.000000,accept,accept,0,
+bare,independent power outer,0 60,75,364.112903,369.758065,205.930710,425.410035,0.000000,accept,accept,0,
+upstream_PRV,linear,0,65,498.185484,512.298387,361.389360,389.269049,108.916435,reject,accept,1,
+upstream_PRV,linear,0,70,572.513441,579.099462,341.006119,389.269049,183.244392,reject,accept,1,
+upstream_PRV,linear,0 60,65,498.185484,512.298387,,,,reject,calibration inconsistent,,
+upstream_PRV,linear,0 60,70,572.513441,579.099462,,,,reject,calibration inconsistent,,
+upstream_PRV,quadratic,0,65,498.185484,512.298387,346.595644,396.199655,101.985828,reject,accept,1,
+upstream_PRV,quadratic,0,70,572.513441,579.099462,308.600567,396.199655,176.313785,reject,accept,1,
+upstream_PRV,quadratic,0 60,65,498.185484,512.298387,,,,reject,calibration inconsistent,,
+upstream_PRV,quadratic,0 60,70,572.513441,579.099462,,,,reject,calibration inconsistent,,
+upstream_PRV,common exponent,0,65,498.185484,512.298387,344.778994,399.290433,98.895051,reject,accept,1,
+upstream_PRV,common exponent,0,70,572.513441,579.099462,306.983064,399.290433,173.223008,reject,accept,1,
+upstream_PRV,common exponent,0 60,65,498.185484,512.298387,376.504487,399.290433,98.895051,reject,accept,1,
+upstream_PRV,common exponent,0 60,70,572.513441,579.099462,366.517273,399.290433,173.223008,reject,accept,1,
+upstream_PRV,independent power outer,0,65,498.185484,512.298387,318.644382,448.653507,49.531976,reject,unresolved,0,
+upstream_PRV,independent power outer,0,70,572.513441,579.099462,283.713424,448.653507,123.859933,reject,unresolved,0,
+upstream_PRV,independent power outer,0 60,65,498.185484,512.298387,330.669607,448.653507,49.531976,reject,unresolved,0,
+upstream_PRV,independent power outer,0 60,70,572.513441,579.099462,294.420400,448.653507,123.859933,reject,unresolved,0,
+downstream_PRV,linear,0,65,492.069892,497.715054,393.333059,413.209335,78.860558,reject,accept,1,
+downstream_PRV,linear,0,70,580.510753,586.155914,385.552564,436.098482,144.412271,reject,accept,1,
+downstream_PRV,linear,0 60,65,492.069892,497.715054,394.257461,413.209335,78.860558,reject,accept,1,
+downstream_PRV,linear,0 60,70,580.510753,586.155914,390.496309,436.098482,144.412271,reject,accept,1,
+downstream_PRV,quadratic,0,65,492.069892,497.715054,386.452597,420.566178,71.503715,reject,accept,1,
+downstream_PRV,quadratic,0,70,580.510753,586.155914,371.315025,468.450001,112.060751,reject,unresolved,0,
+downstream_PRV,quadratic,0 60,65,492.069892,497.715054,387.360828,420.566178,71.503715,reject,accept,1,
+downstream_PRV,quadratic,0 60,70,580.510753,586.155914,380.005363,468.450001,112.060751,reject,unresolved,0,
+downstream_PRV,common exponent,0,65,492.069892,497.715054,383.461193,423.847040,68.222853,reject,accept,1,
+downstream_PRV,common exponent,0,70,580.510753,586.155914,369.131414,472.104408,108.406345,reject,unresolved,0,
+downstream_PRV,common exponent,0 60,65,492.069892,497.715054,384.362394,423.847040,68.222853,reject,accept,1,
+downstream_PRV,common exponent,0 60,70,580.510753,586.155914,377.525327,472.104408,108.406345,reject,unresolved,0,
+downstream_PRV,independent power outer,0,65,492.069892,497.715054,341.270899,476.245974,15.823918,reject,unresolved,0,
+downstream_PRV,independent power outer,0,70,580.510753,586.155914,337.876709,530.469255,50.041497,reject,unresolved,0,
+downstream_PRV,independent power outer,0 60,65,492.069892,497.715054,342.072945,476.245974,15.823918,reject,unresolved,0,
+downstream_PRV,independent power outer,0 60,70,580.510753,586.155914,342.209131,530.469255,50.041497,reject,unresolved,0,
