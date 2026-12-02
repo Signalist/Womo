@@ -62,3 +62,11 @@ draws with seed 36196. Also report the calibration-only co-service and
 extra-pilot cost scenarios. This study evaluates batch retrospective
 access after four chronological frames per window. It makes no clinical
 decision or prospective streaming claim.
+
+The versioned PhysioNet manifest contains hashes for 5,159 selected
+left-wrist records. Only these files are used. Retrieval may use the
+public PhysioNet AWS mirror and verify every returned record against the
+publisher manifest. Two forecast-training members confirm the six
+headerless numeric signal columns in the documented order. The three
+acceleration columns are the first three. Package only result summaries,
+code, and provenance, following the source licence for the recordings.
