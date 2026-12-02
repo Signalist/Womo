@@ -68,6 +68,9 @@ Uses the pinned UCI 501 source and the existing issued forecasts. Enumerates mas
 Count message compression: bash configs/icml/channel_analysis.sh native-count-code
 Checks the sharp count-only alphabet under unrestricted and two-group native reads using exact rational arithmetic. Independently replays the residue code on all archived pollutant masks, including empty audits, with the same original numerator. Certifies the exact worst variance over all count partitions at the unrestricted three-label minimum for uniform six-coordinate sampling. Only the count-message bits are compared.
 
+Serialized status metadata: bash configs/icml/channel_analysis.sh native-wire
+Recreates three framed binary metadata streams from the pinned Beijing archive. It verifies count recovery and identical scores, including empty frames and invalid packet controls. The mode also verifies the two-pattern sharpness example and the collision bounds under uniform native masks. The lengths concern metadata framing in the offline experiment.
+
 Synchronized native-axis experiment: bash configs/icml/channel_analysis.sh native-pair
 Downloads the two CC BY 4.0 UCI accelerometer archives (HARTH and HAR70+), checks the frozen HARTH directory, refits using the designated participants and enumerates each of the nine axis pairs on the two holdouts. Raw archive checksums and CSV CRC values are in the subject statistics. Rebuilds four subjects with a separate parser and direct squared-loss reconstruction, checks sharp variance examples and compares the hindsight coupling calculation with an independent linear program. The primary comparison uses the 18 untouched HAR70+ participants. The diagnostic oracle uses hidden residuals and does not determine the locked rule. Offline stats reconstructs the grouped tables from participant summary records.
 

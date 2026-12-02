@@ -483,6 +483,41 @@ An exact calculation over all 18,564 six-count classes shows that no three disjo
 \paragraph{Replay without changing the sampling rule.}
 We enumerate all nine native masks at each of the 4,269 prefix-eligible Beijing windows, including the seven all-missing cases, with metadata emulated from archived flags. The residue decodes every count correctly across 38,421 masks and reproduces every defined score bit for bit. The 66 incomplete positive-count cases and all complete cases retain their original sampling laws. This comparison counts only the extra global message bits and assumes the local status flags travel with the attempted reads. It does not measure live network overhead.
 
+\subsection{Variance-neutral encoding and serialized metadata}
+\label{app:native-wire}
+
+The preceding algebraic count-code bound assumes that the message is a function of the total count. We now permit any deterministic function of the bitmap and any unbiased decoder. Fix a sampling law independently of the message and of the target. The reference sends the full count and uses inverse-probability weighting. We require that the new decoder's variance be no larger for every fixed availability pattern and score input.
+
+\paragraph{No variance increase forces exact denominator information.}
+Fix a present coordinate $i$ included with probability $p_i>0$. Compare two targets whose only nonzero score contributions are respectively $+1$ and $-1$ at $i$. Couple the sampling and all decoder randomness, and write the two outputs as $B+A$ and $B-A$. The odd part $A$ vanishes whenever $i$ is unobserved. Unbiasedness gives $\mathbb E A=1/N$ and $\mathbb E B=0$. Hence
+\[
+ \frac{\operatorname{Var}(B+A)+\operatorname{Var}(B-A)}2
+ =\operatorname{Var}(A)+\operatorname{Var}(B)
+ \ \geq\ \frac{1/p_i-1}{N^2}.
+\]
+The last inequality is conditional Jensen on inclusion of $i$. Its right-hand side is the full-count variance for both targets. At equality, $A=1/(p_iN)$ on every included mask, and $B=0$. If two bitmaps agree on a possible mask containing $i$ and share a label, then the decoder sees identical inputs under both sign choices. Equality therefore requires their counts to agree.
+
+For a positive-probability mask of size $b$, keep one visible coordinate present and the remaining visible coordinates absent. Vary all $n-b$ unqueried flags. The counts $1,\ldots,n-b+1$ must then receive distinct labels. Conversely the residue modulo $n-b+1$ recovers the count on every mask of size $b$ from its local flags. Thus $n-b+1$ is the exact variance-neutral alphabet for any fixed size-$b$ law with positive inclusion probabilities, even for arbitrary bitmap messages. It includes exact reconstruction of an empty audit at the upper bound. The proof is a zero-error side-information argument \citep{witsenhausen1976} after the variance requirement has forced exact distinguishability. It concerns variance on each target rather than a comparison of two aggregate worst-case values.
+
+\paragraph{A quantitative cost of colliding labels.}
+Let $S$ be the common mask of two ambiguous targets with counts $N_1<N_2$, mask mass $q$ and inclusion $0<q<p_i<1$. For each target the common conditional mean $a=\mathbb E[A\mid S]$ gives relative variance at least
+\[
+ 1+\frac{q}{(p_i-q)(1-p_i)}(p_iNa-1)^2
+\]
+for the worse of its two signed inputs. To obtain this bound, decompose $\operatorname{Var}(A)$ into its full-count lower bound and the squared deviation of $A$ from $1/(p_iN)$ on the inclusion event. The constraint on $\mathbb E A$ fixes the mean on the rest of that event. Applying Jensen separately on the common mask and the remaining inclusion masks yields the displayed expression. Minimizing the maximum deviation for the two counts gives $p_i a=2/(N_1+N_2)$. Thus their worst inflation is at least
+\[
+ 1+\frac{q}{(p_i-q)(1-p_i)}
+          \left(\frac{N_2-N_1}{N_2+N_1}\right)^2 .
+\]
+When $q=p_i$, exact unbiasedness already rules out the collision. For three uniform two-coordinate masks, the availability patterns $(1,0,0)$ and $(1,0,1)$ agree on the first two coordinates and share counts 1 and 2 under an ambiguous label. For the signed inputs on the first coordinate these patterns give a sharp two-pattern factor of $4/3$. The other inclusion mask distinguishes the two counts and can take its conditional mean from the unbiasedness constraint.
+
+For a global alphabet size $k$, apply the bound to the $n-b+1$ counts with the same observed flags. The smallest possible largest separation within a label can be computed by partitioning these consecutive integers into $k$ consecutive groups. For any allowed separation, greedily covering the lowest remaining count and all subsequent counts within that separation uses no more groups than an arbitrary partition. In the uniform nine-mask native example, $q=1/9$ and $p_i=1/3$. Eight labels force the worst relative variance to be at least $487/484$ on the unit-coordinate family. Exact interval-partition enumeration checks the bounds for all alphabet sizes from one through thirteen. These penalty bounds allow decoders to increase variance and need not themselves be attainable for all bitmaps.
+
+\paragraph{Packing the native code.}
+The thirteen residue labels admit a prefix code of maximum width four with one two-bit word and twelve four-bit words. The earlier pilot identifies the residue for the complete target as common. This two-bit symbol is optimal among width-four prefix codes for those pilot frequencies: relative to thirteen four-bit words the tree has spare capacity for one two-bit word or three three-bit words. The most frequent label has weight greater than the next two combined. The codebook therefore favors the complete-target residue and leaves every other label at four bits.
+
+On the 4,269 prefix-eligible archived windows we serialize the complete count, the fixed residue, and the prefix code as actual binary strings using a common four-byte record-count header. Their lengths are 2,673, 2,139, and 1,090 bytes, respectively. With separate frames for the seven stations they total 2,700, 2,165, and 1,116 bytes. All three schemes reconstruct the same counts and scores across 38,421 masks, including seven empty windows. The comparison accounts for padding and count headers. It concerns the extra global metadata stream. The local readout values and their flags are held fixed, and the streams are generated offline.
+
 \subsection{Transfer to a hydraulic pressure rig}
 \label{app:hydraulic-guard}
 The UCI archive reports 2,205 repeated 60-second load cycles from one apparatus \citep{helwighydraulic}. Its six pressure transducers record at 100 Hz. We freeze the split at the level of distinct combinations of cooler, valve, pump and accumulator settings, with 72 for training, 36 for pilot calibration and 36 for testing. There are respectively 1,007, 599 and 599 cycles. Every cycle supplies ten prespecified nonoverlapping windows. In each six-second segment we issue at 0.80 seconds with two earlier prefix values per transducer, at 0.60 and 0.70 seconds. Two forecasts use either a training-phase template or its ridge correction from the common pressure prefix. We normalize channels from training prefixes. The audit leads are at 0.95, 1.10 and 1.25 seconds. Each of two fixed transducer groups contributes one channel over all three times, exactly six observed scalars. The three later leads are at 1.40, 1.55 and 1.70 seconds. Forecasts and pilot moments are frozen before parsing any held-out pressure values. Scores average within and then across distinct settings. Repeated load cycles and settings share one rig and may remain dependent.

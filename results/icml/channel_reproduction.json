@@ -689,5 +689,22 @@
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "page_count": 47,
     "text_members_inspected_for_workspace_identifiers": 390
+  },
+  "native_wire_release": {
+    "release_members": 413,
+    "hashes_matched_before_and_after": 412,
+    "archive_sha256": "e539abcfa09b4b861db004c434d89723c305ebb1694611d633f39b7d71460db7",
+    "publisher_uci_501_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+    "rebuilt_result_sha256": "c9a15b24399b5eba9d96a061d3262fecbe76720e89df0347f0de6c50d62628d2",
+    "independent_literal_bitstream_sha256": {
+      "full": "c92dd7953cbf6171808209b02e412d9cae85b3a3a203c1a88533677119b42d12",
+      "residue": "1a96499bf2810be498cbd0e7485ed12385bd09e69ce7c9c0a0d42ac56fa9a5f6",
+      "prefix": "1e63981181993717f16d7707491efc492fc83a42407094798887fe8ec48cfa2f"
+    },
+    "paper_sha256": "0ae10a6d0a2a8a95beaf7b9b455ce9315e51a159aacb818f4a0c944fdd5e937a",
+    "clean_paper_sha256": "eb1db993184d999443cad3cdce64c25697fc0463077d144c40f519036dd2de28",
+    "page_count": 48,
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "text_members_inspected_for_workspace_identifiers": 394
   }
 }

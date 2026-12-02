@@ -500,5 +500,14 @@
     "exact_variance_count_classes": 18564,
     "publisher_archive_bytes": 8192212,
     "clean_source_and_exact_replay_wall_seconds": 8
+  },
+  "native_wire_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "prefix_eligible_windows": 4269,
+    "mask_count_and_score_replays": 38421,
+    "number_of_framings": 3,
+    "publisher_archive_bytes": 8192212,
+    "clean_source_and_frame_replay_wall_seconds": 5
   }
 }
