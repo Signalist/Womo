@@ -18,7 +18,19 @@
     "source_etag": "\"6acb56c5-64007b38\"",
     "source_oid": null,
     "sha256": "30bcb36fcfd76d06b71515babb8640dbe4c375903b6aec816e2e638cf300adb9",
-    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_0.npy"
+    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_0.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      859857720,
+      864052024,
+      868246328
+    ]
   },
   {
     "dataset": "shear_flow",
@@ -39,7 +51,19 @@
     "source_etag": "\"6acb56c5-64007b38\"",
     "source_oid": null,
     "sha256": "ea48f15ead27791da072189eb686cd2f797edb107cfb312b31e9948357301ad6",
-    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_1.npy"
+    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_1.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      1069572920,
+      1073767224,
+      1077961528
+    ]
   },
   {
     "dataset": "shear_flow",
@@ -60,7 +84,19 @@
     "source_etag": "\"6acb56c5-64007b38\"",
     "source_oid": null,
     "sha256": "8c087d6550c69323572b7bf7a9b8e839371806d502452b3689685839579f1b5d",
-    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_2.npy"
+    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_2.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      1279288120,
+      1283482424,
+      1287676728
+    ]
   },
   {
     "dataset": "shear_flow",
@@ -81,7 +117,19 @@
     "source_etag": "\"6acb56c5-64007b38\"",
     "source_oid": null,
     "sha256": "7b9fa007c1eb0ae9c89067901dfaab00f16eb67a46cfd9d3f0cf5e643ca05850",
-    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_3.npy"
+    "filename": "test_shear_flow_Reynolds_1e4_Schmidt_1e-1_3.npy",
+    "file_bytes": 1677753144,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      1489003320,
+      1493197624,
+      1497391928
+    ]
   },
   {
     "dataset": "planetswe",
@@ -102,7 +150,19 @@
     "source_etag": null,
     "source_oid": "2f55a3b851cdff399a2ee1269b354b00f32235e10d6bce26a482815710c136c0",
     "sha256": "380195f32c790adefe09fd33544c2a06ba7803c13b05d1486c6f8a23eb0ba6d8",
-    "filename": "test_planetswe_IC36_s1_0.npy"
+    "filename": "test_planetswe_IC36_s1_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
   },
   {
     "dataset": "planetswe",
@@ -123,7 +183,19 @@
     "source_etag": null,
     "source_oid": "17d2787ec77531dccc90482a1f4f7a96af94e81a9c5d8edb19c3f2cd0966d631",
     "sha256": "e3003cf6f4e02db99fbf23683c4db75353fecc29d198017c2bb7415bf8b1fb81",
-    "filename": "test_planetswe_IC37_s1_0.npy"
+    "filename": "test_planetswe_IC37_s1_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
   },
   {
     "dataset": "planetswe",
@@ -144,7 +216,19 @@
     "source_etag": null,
     "source_oid": "17b628fb429b86000edfbc9fe2a2844ea53cf4a36061cf89420a0878dc7d78bd",
     "sha256": "66ec5bcc2b5540c1d2da36ed56a2d3156792f08e55f397326f02ce05eb5cd2b0",
-    "filename": "test_planetswe_IC38_s1_0.npy"
+    "filename": "test_planetswe_IC38_s1_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
   },
   {
     "dataset": "planetswe",
@@ -165,6 +249,18 @@
     "source_etag": null,
     "source_oid": "456e21cbcb366cbff3db5376d723f448be1294f78a06ed173a62ce05fdd02009",
     "sha256": "5bf4b599dc017a2d38c36ecbe76a49f38c1d4f3c9c708103e794aae5dac7988c",
-    "filename": "test_planetswe_IC39_s1_0.npy"
+    "filename": "test_planetswe_IC39_s1_0.npy",
+    "file_bytes": 1602224128,
+    "dtype": "<f4",
+    "frame_shape": [
+      256,
+      512,
+      2
+    ],
+    "byte_starts": [
+      566231040,
+      570425344,
+      574619648
+    ]
   }
 ]
