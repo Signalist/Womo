@@ -429,6 +429,8 @@ strength_transfer:
   budget_development: 60 serial local CPU seconds for 32 window-cap designs
   budget_holdout: initial 240 serial CPU seconds and one registered 330-second recovery with unchanged designs and timings
   first_attempt: INCONCLUSIVE, CPU ceiling at second strip layer 67, no comparison results exported
+  observed_development_cpu_seconds: 16.71
+  observed_holdout_cpu_seconds: 270.46
   purpose: test whether inverting a solved-pressure anchor lowers verified design time against CG and the best moment reuse controls
   verification: every catalog pressure at the certified and next grid strengths under independently assembled fixed-flow and fixed-head systems
   stopping: wall-time reduction under the predeclared 20 percent engineering gate, disagreement, or exhausted CPU budget
