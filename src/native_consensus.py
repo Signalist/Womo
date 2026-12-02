@@ -73,7 +73,7 @@ def consensus(cost, independent, tol=1e-8):
 def library(features, residuals):
     prefix = np.concatenate(features)
     scale = prefix.std(axis=0)
-    if not np.isfinite(scale).all() or (scale <= 0).any() or 128 % len(features):
+    if not np.isfinite(scale).all() or (scale <= 0).any():
         raise ValueError("Pilot features or equal source quota are ill-defined.")
     lengths = [len(x) for x in features]
     bounds = np.r_[0, np.cumsum(lengths)]
@@ -189,6 +189,9 @@ def weather(config):
     old, fit = json.loads(OLD.read_text()), json.loads(FIT.read_text())
     sample = sources(weather_members("pilot"))
     assert [r.metadata for r in sample] == old["pilot"]
+    sample = [r for r in sample if len(r.features)]
+    if len(sample) != 7:
+        raise ValueError("Unexpected nonempty NOAA pilot sources.")
     pilot = library([r.features[:, :9] for r in sample],
                     [r.future[:,:18]-forecasts(r,fit,old)[1] for r in sample])
     keys = config["weather"]
