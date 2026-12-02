@@ -28,28 +28,28 @@ MATCH_PARITY = (BINARY.sum(axis=1) % 2 == 1)
 NUMERIC = {"dual_feasibility_tolerance": 1e-9, "primal_feasibility_tolerance": 1e-9}
 
 
-def solve_capped(cost, reference, cap):
+def solve_capped(cost, reference, cap, *, constraints=A, projection=PROJECTION):
     """Minimize pilot regret subject to the original moments and a density cap."""
-    objective = cost - A.T @ (PROJECTION.T @ cost)
+    objective = cost - constraints.T @ (projection.T @ cost)
     scale = np.max(np.abs(objective))
     if scale <= 1e-14 * max(1., np.max(np.abs(cost))):
         return reference, 0.
     objective /= scale
-    marginals = A @ reference
+    marginals = constraints @ reference
     upper = cap*reference
     solution = linprog(
-        objective, A_eq=A, b_eq=marginals, bounds=np.column_stack([np.zeros(len(cost)), upper]),
+        objective, A_eq=constraints, b_eq=marginals, bounds=np.column_stack([np.zeros(len(cost)), upper]),
         method="highs-ds", options=NUMERIC,
     )
     if not solution.success:
         raise ArithmeticError(solution.message)
     delta = solution.x-reference
-    delta -= PROJECTION @ (A @ delta)
+    delta -= projection @ (constraints @ delta)
     relative = delta/reference
     shrink = max(1., float(-relative.min()), float(relative.max())/(cap-1.))
     law = reference+delta/(shrink*(1+1e-11))
     dual = solution.eqlin.marginals
-    lower = dual @ marginals + np.minimum(0., objective-A.T @ dual) @ upper
+    lower = dual @ marginals + np.minimum(0., objective-constraints.T @ dual) @ upper
     gap = float(objective @ law - lower)
     if not -1e-10 <= gap <= 2e-7:
         raise ArithmeticError(f"Capped law's normalized primal-dual gap: {gap:.3g}.")
