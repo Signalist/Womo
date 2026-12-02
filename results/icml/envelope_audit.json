@@ -1,0 +1,128 @@
+{
+  "weather": {
+    "windows": 29484,
+    "budget": 7371,
+    "oracle": 1244.7377993850214,
+    "cap_scale": 0.05687103396755963,
+    "pilot_gain": 492.2962831512515,
+    "reserve": 1707,
+    "tail_envelope_mass": 8366.970060221447,
+    "envelope_fraction": 0.3512581889261733,
+    "duplicate_draws": 118,
+    "uniform": {
+      "obtained": 556.3401146694155,
+      "oracle_fraction": 0.44695365959343597,
+      "retention": 0.9050091718428964,
+      "certificate": 0.34805985710040943,
+      "deterministic_upper": 4824.703174333506,
+      "oracle_upper": 1598.4035599627357,
+      "kl_mass_upper": 1598.4035599627357,
+      "certificate_without_envelopes": 0.34805985710040943
+    },
+    "envelope": {
+      "obtained": 595.3050191638761,
+      "oracle_fraction": 0.47825736428828153,
+      "retention": 0.9683941319017687,
+      "certificate": 0.4162241697150112,
+      "deterministic_upper": 4678.913921276198,
+      "oracle_upper": 1430.2509620512465,
+      "kl_mass_upper": 1430.2509620512465
+    },
+    "direct": {
+      "obtained": 614.7342280924336,
+      "oracle_fraction": 0.49386644190941326,
+      "retention": 1.0,
+      "certificate": 0.12880593171427915,
+      "deterministic_upper": 4772.561479979462,
+      "oracle_upper": 4772.561479979462,
+      "kl_mass_upper": null
+    },
+    "passes": false,
+    "observed_covers": true,
+    "eligible_groups": 47
+  },
+  "shear_flow": {
+    "windows": 8192,
+    "budget": 2048,
+    "oracle": 32.544538735446714,
+    "cap_scale": 0.04564880259345608,
+    "pilot_gain": 9.018132007759315,
+    "reserve": 512,
+    "tail_envelope_mass": 1325.8342987262317,
+    "envelope_fraction": 0.1991938549768978,
+    "duplicate_draws": 46,
+    "uniform": {
+      "obtained": 10.747485761054424,
+      "oracle_fraction": 0.33023930215819974,
+      "retention": 0.8974195058704454,
+      "certificate": 0.08953824275850991,
+      "deterministic_upper": 1013.7026287424342,
+      "oracle_upper": 120.03235075811178,
+      "kl_mass_upper": 120.03235075811178,
+      "certificate_without_envelopes": 0.08953824275850991
+    },
+    "envelope": {
+      "obtained": 13.389792311129685,
+      "oracle_fraction": 0.41142977689666416,
+      "retention": 1.1180531955766917,
+      "certificate": 0.2270704155364104,
+      "deterministic_upper": 870.3944227602819,
+      "oracle_upper": 58.967577434069796,
+      "kl_mass_upper": 58.967577434069796
+    },
+    "direct": {
+      "obtained": 11.975988588112958,
+      "oracle_fraction": 0.3679876579436354,
+      "retention": 1.0,
+      "certificate": 0.011617789921180514,
+      "deterministic_upper": 1030.831911177823,
+      "oracle_upper": 1030.831911177823,
+      "kl_mass_upper": null
+    },
+    "passes": false,
+    "observed_covers": true,
+    "eligible_groups": 4
+  },
+  "planetswe": {
+    "windows": 8192,
+    "budget": 2048,
+    "oracle": 13.114590131805699,
+    "cap_scale": 1.7347516218549572,
+    "pilot_gain": 9.632343438198065,
+    "reserve": 512,
+    "tail_envelope_mass": 2223.8371730677923,
+    "envelope_fraction": 0.3341101522036948,
+    "duplicate_draws": 32,
+    "uniform": {
+      "obtained": 9.86909821798375,
+      "oracle_fraction": 0.7525281475666605,
+      "retention": 0.8869362520470283,
+      "certificate": 0.13149979202666012,
+      "deterministic_upper": 1241.8992732463491,
+      "oracle_upper": 75.05029525813165,
+      "kl_mass_upper": 75.05029525813165,
+      "certificate_without_envelopes": 0.13149979202666012
+    },
+    "envelope": {
+      "obtained": 10.168100113492503,
+      "oracle_fraction": 0.7753273271448016,
+      "retention": 0.9138075643695913,
+      "certificate": 0.2345345732227411,
+      "deterministic_upper": 1202.6826923930605,
+      "oracle_upper": 43.35437617478981,
+      "kl_mass_upper": 43.35437617478981
+    },
+    "direct": {
+      "obtained": 11.127178751805555,
+      "oracle_fraction": 0.8484579876285845,
+      "retention": 1.0,
+      "certificate": 0.008891061537997137,
+      "deterministic_upper": 1251.5017137438622,
+      "oracle_upper": 1251.5017137438622,
+      "kl_mass_upper": null
+    },
+    "passes": false,
+    "observed_covers": true,
+    "eligible_groups": 4
+  }
+}

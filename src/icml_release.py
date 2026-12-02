@@ -16,7 +16,7 @@ ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_ce
                "forecast_value", "forecast_value_check", "forecast_assimilation",
                "forecast_assimilation_check", "forecast_update_parts", "forecast_update_cap",
                "forecast_update_cap_check", "foil_cap", "foil_cap_check", "severity_audit",
-               "severity_audit_check")
+               "severity_audit_check", "envelope_audit")
 
 
 def local_sources():
@@ -58,7 +58,8 @@ def main():
                "foil_cap_ranges.json", "foil_cap_windows.json", "foil_cap_assets.json",
                "foil_selection_windows.json", "foil-requirements.txt", "severity_audit.md",
                "severity_confirmation.md", "severity_scales.json", "severity_weather.json",
-               "severity_fields.json", "severity_confirm_weather.json", "severity_confirm_fields.json")
+               "severity_fields.json", "severity_confirm_weather.json", "severity_confirm_fields.json",
+               "envelope_audit.md", "envelope_scales.json", "envelope_weather.json", "envelope_fields.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.update(Path("results/icml") / name for name in
@@ -68,7 +69,7 @@ def main():
                   "foil_cap_predictions.csv"))
     paths.add(Path("results/icml/severity_confirmation.json"))
     paths.update(Path(f"results/icml/{prefix}_{domain}_windows.csv")
-                 for prefix in ("severity","severity_confirm")
+                 for prefix in ("severity","severity_confirm","envelope")
                  for domain in ("weather","shear_flow","planetswe"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
     paths.add(Path("results/icml/sparse_reserve_figure.pdf"))

@@ -1295,5 +1295,18 @@
     "independent_directory_replay": "severity-audit",
     "pages": 16,
     "matching_extracted_text_and_60_dpi_pixels": true
+  },
+  "envelope_audit_release": {
+    "archive_sha256": "adbd60bcd1abe29f1b3440d889fec0ee17b5404fc2feb767bfb6f71248ed629d",
+    "members": 195,
+    "verified_payloads": 194,
+    "fresh_weather_archives": 95,
+    "fresh_velocity_blocks": 16,
+    "byte_identical_result_ledgers": 4,
+    "independent_directory_replay": "envelope-audit",
+    "synthetic_sharp_envelopes": 200,
+    "exact_small_weighted_sampling_designs": 243,
+    "pages": 16,
+    "matching_extracted_text_and_60_dpi_pixels": true
   }
 }

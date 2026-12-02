@@ -74,3 +74,7 @@ results without Torch or downloads, run python -B src/foil_cap_check.py.
 Run bash configs/icml/channel_analysis.sh severity-audit for the capped-MSE
 weighted certificate, both held-out rounds and the finite-population checks.
 The severity scales use the earlier 2022 inputs. No Torch is required.
+
+Run bash configs/icml/channel_analysis.sh envelope-audit for the forecast-
+disagreement bound and locked capped-MAE audit. This reuses the earlier 2022
+archives to obtain the scale. The output includes all three held-out ledgers.
