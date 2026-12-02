@@ -226,3 +226,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 独立 PAAL 达到逐时整单位平均损失预算的全流程和匹配基线读数门槛,FAILED,16bc358,native-regret,results/icml/native_regret.json,paper/icml2027/joint_decode_appendix.tex
 三模型高斯下一帧价值的边际闭式排序在定追加数下保证半最优期望收益,VERIFIED,8835cfc,native-value,results/icml/native_value.json,paper/icml2027/joint_decode_appendix.tex
 独立 OxWalk 的单帧追加规则达到预设读数和整单位误差的共同门槛,FAILED,9771a39,native-value,results/icml/native_value.json,paper/icml2027/joint_decode_appendix.tex
+仅凭已知分差均值和协方差时独立窗口追加读数的最优最坏收益比例为可读份额,VERIFIED,cbca276,native-gain,results/icml/native_gain.json,paper/icml2027/joint_decode_appendix.tex
+独立 CAPTURE24 直接学习追加收益通过同风险读数优势与测试风险门槛,VERIFIED,cbca276,native-gain,results/icml/native_gain.json,paper/icml2027/joint_decode_appendix.tex
+独立 CAPTURE24 直接学习追加收益达到含完整校准的预设总节省门槛,FAILED,cbca276,native-gain,results/icml/native_gain.json,paper/icml2027/joint_decode_appendix.tex

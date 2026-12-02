@@ -702,6 +702,49 @@ Gain is the fraction of subject-balanced MSE improvement recovered from the no-r
 
 Across the test set the value rule buys 3,365 fifth frames after the common first four. Holding each participant's number of extra frames fixed, an oracle can assign those reads to the largest complete-data loss improvements of five over four frames. Its realized gain is $2.36\times10^{-4}$ averaged by participant, versus $8.11\times10^{-5}$ for the prospective rule. It satisfies all 21 realized budgets. This hindsight calculation uses targets that were unavailable to the deployed policy. It bounds the improvement possible under the same per-participant frame counts in this archive.
 
+
+\subsection{What two moments determine about optional reads}\label{app:native-gain}
+The first two moments can leave a positive-part payoff undetermined, as in classical moment bounds \citep{bertsimas2005optimal}. For optional-frame allocation this leads to an exact worst-case ratio. Consider $N$ conditionally independent windows, each with two candidate forecasts, and a request budget $1\le B\le N$. The allocator knows each current score gap and the first two moments of its update. The law-aware comparator knows all gain distributions and can use the same budget. For positive optimum, the best uniform worst-case ratio over randomized moment-only allocators is $B/N$, even when later requests can use earlier read outcomes.
+
+Take the current winner to beat its rival in expected squared loss by one unit. After the read the rival's advantage is $X-1$. Let $P_0$ put equal mass at $-1$ and $1$, and let $P_1$ put masses $4/5$ and $1/5$ at $-1/2$ and $2$. Both have mean zero and variance one. Their gains $\mathbb E(X-1)_+$ are zero and $1/5$. These are bounded signed score gaps. For example, losses against forecasts zero and one at scalar target $X/2$ give the required affine gap. Additional fixed target components and a dominated third forecast leave the decision unchanged. All score gaps in this construction are affine in the same scalar, so their complete mean vectors and covariance matrices also agree.
+
+On an all-$P_0$ population let $p_i$ be the chance the allocator ever buys window $i$. Some $p_i\le B/N$. Change that window to $P_1$. Couple the algorithm and all other window draws before its first purchase, so its inclusion probability is still $p_i$. Its expected benefit is $p_i/5$ since each request occurs before seeing that window's draw. The comparator buys it and earns $1/5$. Uniformly sampling $B$ distinct windows gives $B/N$ times the sum of nonnegative expected gains, and that sum upper-bounds the law-aware optimum for conditionally independent windows. This proves equality. A fixed deterministic set selected from the moments has zero worst-case ratio for $B<N$. The randomized bound above also covers allocations that use the values in earlier purchases.
+
+Historical complete targets give both sides of a read decision. For a fixed prefix $x_i$, let $G_i$ be the conditional expectation of the signed realized loss reduction $L_{i,k}-L_{i,k+1}$. This is a complete-outcome priority problem with a fixed number of requests \citep{kitagawa2018treated}. If $S^*$ and $\hat S$ are the largest-$B$ sets under $G$ and a predictor $\hat G$, and $e=G-\hat G$, then
+\[
+\sum_{i\in S^*}G_i-\sum_{i\in\hat S}G_i
+\le \sqrt{2\min(B,N-B)}\,\|e-\bar e\mathbf 1\|_2 .
+\]
+Subtract the nonpositive difference of the predicted sums and pair the error vector with the difference of the two set indicators. This indicator difference is orthogonal to constants and has at most $2\min(B,N-B)$ nonzero entries. Thus errors common to all predicted gains have no allocation cost. The policy in the following experiment learns these signed responses from separate participants.
+
+\paragraph{CAPTURE-24 design.}
+The archive contains 151 free-living wrist accelerometer streams \citep{chan2024capture,capture2021archive}. We keep at most the first 180,000 source rows per participant. At the nominal 100 Hz rate this is the first 30 minutes. Splitting at missing values or clock discontinuities and keeping every fourth valid frame gives the 25 Hz stride processed by the same 18-frame context and six-frame verification window as OxWalk. A chronological read retrieves a complete three-axis frame. The split assigns 25 participants to the forecasting menu, 40 to learning the read priority, 36 to risk calibration, and 50 to testing. Activity annotations are excluded.
+
+At each stage a single subject-weighted ridge predicts the signed difference of the complete losses incurred by the prefix choices before and after the next frame. The features are Gaussian next-frame value, remaining Gaussian risk, and the latest and six-difference mean squared acceleration changes. We take scaled logarithms, standardize and include linear and quadratic terms. There are 15 coefficients including the intercept per stage. The only runtime change is exchanging the Gaussian priority for this scalar fitted prediction. At a fixed stage its monotone conversion leaves the priority order unchanged. We use the same exact read-index score and risk budget as in OxWalk. All methods share the forecast fits and decision decoder.
+
+
+\paragraph{CAPTURE-24 results.}
+All 50 test participants contribute 1,875 eligible windows each. The calibration set contains 67,500 windows. The rank is the 34th of 36 participant scores. The learned queue has cutoff 5.4626, buys 254 optional sixth frames, and incurs no observed budget exceedance. The fixed-count comparator is calibrated to six because five calibration participants require more than five fixed reads. The Gaussian next-frame and full-risk priorities also take all six. The confidence comparator skips 547 reads across 93,750 full test windows.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & Frames & Gain & Over & Saved \\
+\midrule
+Signed-gain ridge & 5.003 & 98.87\% & 0/50 & 9.66\% \\
+Gaussian next value & 6.000 & 100.00\% & 0/50 & 0.00\% \\
+Gaussian full risk & 6.000 & 100.00\% & 0/50 & 0.00\% \\
+Confidence & 5.994 & 99.88\% & 0/50 & 0.06\% \\
+Fixed count & 6.000 & 100.00\% & 0/50 & 0.00\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Gain measures recovered oracle improvement relative to the frozen no-read forecaster. Saved includes service to the calibration participants. The signed-gain policy saves 16.62\% [16.61, 16.63] against the calibrated fixed count and 16.54\% [16.50, 16.57] against confidence, the cheapest priority comparator. It passes the locked matched and observed-safety criteria. The five mandatory reads cap its inclusive saving at 9.69\% in this cohort, below the locked 15\% fleet gate. The saving drops to 5.50\% if the fitting participants are also served at full budget. If calibration is an additional pilot, the cost is 55.38\% above full test-only reads.
+
+At each participant's identical realized sixth-frame count, learned minus Gaussian-priority mean regret is $-2.56\times10^{-7}$ [$-6.57$,$0.66$]$\times10^{-7}$. The confidence contrast is $-5.81\times10^{-7}$ [$-10.46$,$-1.94$]$\times10^{-7}$. The gain predictor thus improves relative to confidence at matched counts, with an inconclusive Gaussian contrast. As a post-replay check, five fixed reads also show zero violations on these test participants and retain 98.37\% of oracle improvement. This operating point failed the locked integer calibration on the calibration participants. The study covers early-record windows from one archive.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

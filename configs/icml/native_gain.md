@@ -67,3 +67,10 @@ fractional seconds. Use the public archive entry rpr76f381b. The priority
 comparison uses the minimum point estimate of mean requests among the
 three locked priority baselines, regardless of their realized risk. The
 paired intervals and risk counts of all baselines remain visible.
+
+After the first held-out replay, we added a descriptive check for reading
+only the learned rule's fixed floor, with no optional requests. It uses
+the already recorded floor loss and changes neither calibration nor the
+locked gates. We report the maximum possible inclusive saving for this
+floor and the number of calibration people whose integer safe-tail score
+requires a larger count.

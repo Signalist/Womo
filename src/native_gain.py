@@ -194,6 +194,16 @@ def summarize(cfg, groups, people, cuts, reference, scales, models):
         matched[name] = dict(regret=float(delta.mean()), violations=int(sum(
             people[p]["same_count"][name] > people[p]["budget"] for p in test)),
             learned_minus_regret=float(difference.mean()), paired_interval=quantiles(difference[boot].mean(axis=1)))
+    floor = min(frames, int(cuts["learned"])) if np.isfinite(cuts["learned"]) else frames
+    floor_regret = [people[p]["outcomes"]["learned"]["mean_regret"]
+                    + people[p]["outcomes"]["same_budget_diagnostic"]["realized_gain"] for p in test]
+    floor_only = dict(
+        frames=floor, violations=int(sum(r > people[p]["budget"] for r, p in zip(floor_regret, test))),
+        mean_regret=float(np.mean(floor_regret)),
+        retained_improvement=float(1.-np.mean(floor_regret)/base_gain) if base_gain else None,
+        maximum_fleet_saving_at_floor=(frames-floor)*windows/(full+pilot),
+        calibration_fixed_count_needs_more=sum(
+            people[p]["scores"]["fixed_count"] > floor for p in groups["calibration"] if "scores" in people[p]))
     return dict(
         publisher_sha256=cfg["archive_sha256"], groups=groups, window_counts=totals, calibration_rank=cutoff_rank,
         eligible_test_people=len(test), no_read_reference=reference,
@@ -201,7 +211,8 @@ def summarize(cfg, groups, people, cuts, reference, scales, models):
         scales={k: v.tolist() for k, v in scales.items()},
         gain_models=[{k: v.tolist() if isinstance(v, np.ndarray) else v for k, v in row.items()} for row in models],
         outcomes=outcomes, paired=paired, lowest_read_priority_baseline=best,
-        criteria=criteria, primary_passed=all(criteria.values()), same_count=matched, people=people)
+        criteria=criteria, primary_passed=all(criteria.values()), same_count=matched,
+        post_replay_floor_only=floor_only, people=people)
 
 
 def run(cfg):
@@ -274,7 +285,7 @@ def run(cfg):
 
 def stats(result):
     for key in ("window_counts", "eligible_test_people", "calibration_rank", "cutoffs", "outcomes",
-                "lowest_read_priority_baseline", "paired", "criteria", "primary_passed", "same_count"):
+                "lowest_read_priority_baseline", "paired", "criteria", "primary_passed", "same_count", "post_replay_floor_only"):
         print(key, result[key])
 
 

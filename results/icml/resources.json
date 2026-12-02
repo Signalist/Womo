@@ -744,5 +744,21 @@
     "test_windows": 77195,
     "chronological_states_including_empty": 7,
     "clean_source_and_analysis_wall_seconds": 41
+  },
+  "native_gain_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 2,
+    "new_priority_fits": 6,
+    "publisher_archive_bytes": 6902652480,
+    "forecast_people": 25,
+    "forecast_windows": 46875,
+    "priority_people": 40,
+    "priority_windows": 75000,
+    "calibration_people": 36,
+    "calibration_windows": 67500,
+    "test_people": 50,
+    "test_windows": 93750,
+    "raw_prefix_rows_per_person": 180000,
+    "clean_verified_cached_source_and_analysis_wall_seconds": 57
   }
 }

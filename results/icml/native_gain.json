@@ -1,0 +1,5635 @@
+{
+  "publisher_sha256": "69740c22d3e000367988373336dc6486c10fe3f3f929811fd66e4d84861e40e2",
+  "groups": {
+    "forecast": [
+      100,
+      21,
+      139,
+      6,
+      42,
+      56,
+      97,
+      109,
+      131,
+      33,
+      1,
+      48,
+      71,
+      141,
+      58,
+      44,
+      38,
+      19,
+      68,
+      25,
+      85,
+      83,
+      55,
+      140,
+      13
+    ],
+    "priority": [
+      14,
+      106,
+      70,
+      92,
+      39,
+      115,
+      149,
+      121,
+      86,
+      89,
+      103,
+      67,
+      29,
+      63,
+      27,
+      64,
+      148,
+      75,
+      112,
+      142,
+      9,
+      52,
+      101,
+      76,
+      16,
+      74,
+      111,
+      88,
+      95,
+      10,
+      17,
+      118,
+      47,
+      125,
+      69,
+      34,
+      146,
+      59,
+      81,
+      51
+    ],
+    "calibration": [
+      5,
+      114,
+      134,
+      60,
+      135,
+      22,
+      99,
+      40,
+      117,
+      31,
+      7,
+      102,
+      82,
+      57,
+      124,
+      120,
+      11,
+      37,
+      49,
+      54,
+      138,
+      79,
+      119,
+      137,
+      90,
+      151,
+      94,
+      116,
+      105,
+      41,
+      72,
+      136,
+      65,
+      46,
+      3,
+      91
+    ],
+    "test": [
+      50,
+      23,
+      2,
+      20,
+      108,
+      126,
+      110,
+      77,
+      66,
+      12,
+      61,
+      130,
+      80,
+      133,
+      15,
+      30,
+      24,
+      104,
+      53,
+      93,
+      28,
+      26,
+      96,
+      128,
+      18,
+      123,
+      107,
+      122,
+      113,
+      78,
+      45,
+      35,
+      62,
+      84,
+      144,
+      150,
+      127,
+      43,
+      132,
+      73,
+      129,
+      32,
+      143,
+      98,
+      87,
+      8,
+      36,
+      4,
+      145,
+      147
+    ]
+  },
+  "window_counts": {
+    "forecast": 46875,
+    "priority": 75000,
+    "calibration": 67500,
+    "test": 93750
+  },
+  "calibration_rank": 34,
+  "eligible_test_people": 50,
+  "no_read_reference": "fixed",
+  "cutoffs": {
+    "next_value": 5.75,
+    "current_risk": 5.75,
+    "confidence": 5.689358483366809,
+    "learned": 5.462592466664299,
+    "fixed_count": 6.0
+  },
+  "scales": {
+    "next_value": [
+      2.2278917575364545e-05,
+      1.962107798868961e-05,
+      1.677623586824244e-05,
+      1.417895872349982e-05,
+      1.127905442462169e-05,
+      4.541116337680396e-06
+    ],
+    "current_risk": [
+      4.941864837771318e-05,
+      3.9186299263192054e-05,
+      2.9869870531560633e-05,
+      2.1697311774779048e-05,
+      1.3456976399267665e-05,
+      4.541116337680396e-06
+    ],
+    "confidence": [
+      0.944201052176725,
+      0.9467754172095351,
+      0.9357305561769872,
+      0.9146598415855707,
+      0.8770851371270234,
+      0.7644972428225598
+    ],
+    "learned": [
+      0.4999831981244971,
+      0.49887999544454553,
+      0.491118675584121,
+      0.49334314304113025,
+      0.49575299016833596,
+      0.49825286063221635
+    ]
+  },
+  "gain_models": [
+    {
+      "log_scale": [
+        2.2278917575364545e-05,
+        4.941864837771318e-05,
+        0.000249927547955409,
+        0.0001673933710690396
+      ],
+      "mean": [
+        0.6935533111473614,
+        0.7047905076334823,
+        0.5167365671062496,
+        0.7497410969053455
+      ],
+      "scale": [
+        0.22090269964005155,
+        0.2338410732140725,
+        0.7584060168267368,
+        0.7831581075625615
+      ],
+      "coefficient": [
+        1.0330852834954749e-05,
+        -5.156773195564729e-05,
+        2.479945396918437e-05,
+        4.447845744001972e-05,
+        2.226744273283262e-05,
+        -2.046828438665047e-05,
+        4.868976751300339e-05,
+        -0.00039121065622915713,
+        0.00014645276986517453,
+        4.595534928671046e-05,
+        0.00029076504602922504,
+        -0.00024225316356285263,
+        -9.904462231345069e-05,
+        5.629992691886096e-05,
+        6.93219187938452e-05
+      ],
+      "target_scale": 0.002694178716926443
+    },
+    {
+      "log_scale": [
+        1.962107798868961e-05,
+        3.9186299263192054e-05,
+        0.000249927547955409,
+        0.00016713123659126635
+      ],
+      "mean": [
+        0.7147692085425431,
+        0.7161747378844735,
+        0.5146301506193529,
+        0.7503000782411202
+      ],
+      "scale": [
+        0.2726588071795382,
+        0.278171564301343,
+        0.7589122968145171,
+        0.783624849143532
+      ],
+      "coefficient": [
+        -7.312296837526663e-05,
+        -0.00026182343875528303,
+        0.0002505520371762241,
+        -0.00012007451441818287,
+        7.253318900170863e-05,
+        -0.00030034232130478876,
+        0.0005766488750939117,
+        -5.0198844213940524e-05,
+        -3.699106206752009e-05,
+        -0.00017533264374835453,
+        0.00020308639375847534,
+        -0.00011766413274541159,
+        0.0002580547260456737,
+        -0.0004200983351720949,
+        0.0002063529292957922
+      ],
+      "target_scale": 0.00251965371480384
+    },
+    {
+      "log_scale": [
+        1.677623586824244e-05,
+        2.9869870531560633e-05,
+        0.00024943148356000214,
+        0.0001672517505953335
+      ],
+      "mean": [
+        0.7092927680469105,
+        0.7142713154773703,
+        0.5181522602066642,
+        0.7501003632066218
+      ],
+      "scale": [
+        0.2752945953869577,
+        0.26615346196552364,
+        0.7542878350873472,
+        0.7837073423244341
+      ],
+      "coefficient": [
+        -0.00020331993230686965,
+        -4.938630122785575e-05,
+        -5.647227712608449e-05,
+        2.724347853380045e-05,
+        -0.0002788563017290166,
+        5.1445029747976394e-05,
+        6.117527454674752e-06,
+        -0.00033336294585144596,
+        0.0003001745127766827,
+        2.977715065916583e-05,
+        0.0002133296973306168,
+        -0.00012331061664092957,
+        0.0002850904149452462,
+        -0.0005969575367959213,
+        0.0003554669147971131
+      ],
+      "target_scale": 0.0018324795704953705
+    },
+    {
+      "log_scale": [
+        1.417895872349982e-05,
+        2.1697311774779048e-05,
+        0.000249487079425601,
+        0.000167421704179533
+      ],
+      "mean": [
+        0.7047421135235961,
+        0.7087190346896312,
+        0.5156336848587099,
+        0.7494129785719114
+      ],
+      "scale": [
+        0.27191385553536046,
+        0.2576036172272389,
+        0.7546279756072286,
+        0.7837607459893254
+      ],
+      "coefficient": [
+        -3.173565904262649e-05,
+        2.869747022933818e-05,
+        -3.090629117803586e-05,
+        -2.492746877312037e-05,
+        -6.904777803019714e-05,
+        2.6699632637560422e-06,
+        -8.511939764397365e-05,
+        -1.4689452750797264e-05,
+        -0.00013633105309613112,
+        0.00010421712866463534,
+        2.2132256101352152e-05,
+        0.00013006898850410418,
+        -7.598694051550176e-05,
+        0.00012767822122332153,
+        -1.4910254320030068e-05
+      ],
+      "target_scale": 0.0010624734875414445
+    },
+    {
+      "log_scale": [
+        1.127905442462169e-05,
+        1.3456976399267665e-05,
+        0.00024948739532890254,
+        0.0001674213876709671
+      ],
+      "mean": [
+        0.699010185777124,
+        0.7010330344483828,
+        0.5152322499438384,
+        0.7489709341709299
+      ],
+      "scale": [
+        0.2776606563907362,
+        0.2674276910238061,
+        0.7518536197770738,
+        0.7824240167488219
+      ],
+      "coefficient": [
+        -1.953606779265889e-05,
+        2.625872426127043e-06,
+        -8.983114022832595e-06,
+        -9.306002864489824e-06,
+        -1.6697770757773258e-05,
+        6.548324893603107e-06,
+        -2.4468169480314484e-05,
+        -6.50992881903115e-05,
+        -2.470747488952343e-05,
+        3.266610280292209e-05,
+        0.00010554110054623185,
+        5.056444589024527e-06,
+        1.086152335147579e-07,
+        2.9411726534089018e-05,
+        -9.343079242218593e-06
+      ],
+      "target_scale": 0.0005799494864131478
+    },
+    {
+      "log_scale": [
+        4.541116337680396e-06,
+        4.541116337680396e-06,
+        0.00024948739532890254,
+        0.0001671308127713338
+      ],
+      "mean": [
+        0.6881315124721059,
+        0.6881315124721059,
+        0.5140949624352835,
+        0.7494816233268068
+      ],
+      "scale": [
+        0.3415941039650904,
+        0.3415941039650904,
+        0.7526654042264909,
+        0.7821241841031386
+      ],
+      "coefficient": [
+        -1.552255387250316e-05,
+        1.6412676032479994e-06,
+        1.6412676031818135e-06,
+        5.003624713265084e-06,
+        -2.810716969013731e-05,
+        -3.9569103311364065e-07,
+        -3.9569103311722105e-07,
+        1.5318980075394433e-06,
+        -3.192224714144091e-07,
+        -3.956910331115145e-07,
+        1.5318980075087028e-06,
+        -3.192224714321086e-07,
+        4.1309562709959765e-05,
+        -9.077118286001979e-05,
+        5.746323730107544e-05
+      ],
+      "target_scale": 0.00059888286193624
+    }
+  ],
+  "outcomes": {
+    "next_value": {
+      "mean_reads": 6.0,
+      "requests": 562500,
+      "test_saving_interval": [
+        0.0,
+        0.0
+      ],
+      "fleet_saving": 0.0,
+      "co_serving_training_saving": 0.0,
+      "extra_pilot_saving": -0.72,
+      "violations": 0,
+      "mean_regret": 0.0,
+      "wrong_windows": 0,
+      "mean_mse": 0.0006606110717412329,
+      "retained_improvement": 1.0
+    },
+    "current_risk": {
+      "mean_reads": 6.0,
+      "requests": 562500,
+      "test_saving_interval": [
+        0.0,
+        0.0
+      ],
+      "fleet_saving": 0.0,
+      "co_serving_training_saving": 0.0,
+      "extra_pilot_saving": -0.72,
+      "violations": 0,
+      "mean_regret": 0.0,
+      "wrong_windows": 0,
+      "mean_mse": 0.0006606110717412329,
+      "retained_improvement": 1.0
+    },
+    "confidence": {
+      "mean_reads": 5.994165333333334,
+      "requests": 561953,
+      "test_saving_interval": [
+        0.0007146666666666412,
+        0.0012586666666667412
+      ],
+      "fleet_saving": 0.000565374677002584,
+      "co_serving_training_saving": 0.00032200147167034583,
+      "extra_pilot_saving": -0.7190275555555555,
+      "violations": 0,
+      "mean_regret": 1.42239541093245e-07,
+      "wrong_windows": 5,
+      "mean_mse": 0.0006607533112823261,
+      "retained_improvement": 0.9987823104269976
+    },
+    "learned": {
+      "mean_reads": 5.002709333333333,
+      "requests": 469004,
+      "test_saving_interval": [
+        0.16607644444444436,
+        0.166343111111111
+      ],
+      "fleet_saving": 0.09663669250645995,
+      "co_serving_training_saving": 0.05503811626195732,
+      "extra_pilot_saving": -0.5537848888888889,
+      "violations": 0,
+      "mean_regret": 1.3235934492365363e-06,
+      "wrong_windows": 11802,
+      "mean_mse": 0.0006619346651904694,
+      "retained_improvement": 0.9886689317918074
+    },
+    "fixed_count": {
+      "mean_reads": 6.0,
+      "requests": 562500,
+      "test_saving_interval": [
+        0.0,
+        0.0
+      ],
+      "fleet_saving": 0.0,
+      "co_serving_training_saving": 0.0,
+      "extra_pilot_saving": -0.72,
+      "violations": 0,
+      "mean_regret": 0.0,
+      "wrong_windows": 0,
+      "mean_mse": 0.0006606110717412329,
+      "retained_improvement": 1.0
+    },
+    "full": {
+      "mean_reads": 6.0,
+      "requests": 562500,
+      "test_saving_interval": [
+        0.0,
+        0.0
+      ],
+      "fleet_saving": 0.0,
+      "co_serving_training_saving": 0.0,
+      "extra_pilot_saving": 0.0,
+      "violations": 0,
+      "mean_regret": 0.0,
+      "wrong_windows": 0,
+      "mean_mse": 0.0006606110717412329,
+      "retained_improvement": 1.0
+    },
+    "no_read": {
+      "mean_reads": 0.0,
+      "requests": 0,
+      "test_saving_interval": [
+        1.0,
+        1.0
+      ],
+      "fleet_saving": 1.0,
+      "co_serving_training_saving": 1.0,
+      "extra_pilot_saving": 1.0,
+      "violations": 50,
+      "mean_regret": 0.00011681100359801437,
+      "wrong_windows": 64894,
+      "mean_mse": 0.0007774220753392473,
+      "retained_improvement": 0.0
+    }
+  },
+  "paired": {
+    "next_value": {
+      "saving": 0.1662151111111112,
+      "interval": [
+        0.16607644444444436,
+        0.166343111111111
+      ]
+    },
+    "current_risk": {
+      "saving": 0.1662151111111112,
+      "interval": [
+        0.16607644444444436,
+        0.166343111111111
+      ]
+    },
+    "confidence": {
+      "saving": 0.16540351239338535,
+      "interval": [
+        0.16503746554444704,
+        0.16573506466613336
+      ]
+    },
+    "fixed_count": {
+      "saving": 0.1662151111111112,
+      "interval": [
+        0.16607644444444436,
+        0.166343111111111
+      ]
+    }
+  },
+  "lowest_read_priority_baseline": "confidence",
+  "criteria": {
+    "eligible": true,
+    "observed_safety": true,
+    "fleet_saving": false,
+    "matched_saving": true
+  },
+  "primary_passed": false,
+  "same_count": {
+    "next_value": {
+      "regret": 1.5800400052831617e-06,
+      "violations": 0,
+      "learned_minus_regret": -2.5644655604662524e-07,
+      "paired_interval": [
+        -6.568314985637832e-07,
+        6.60704727678761e-08
+      ]
+    },
+    "current_risk": {
+      "regret": 1.5800400052831617e-06,
+      "violations": 0,
+      "learned_minus_regret": -2.5644655604662524e-07,
+      "paired_interval": [
+        -6.568314985637832e-07,
+        6.60704727678761e-08
+      ]
+    },
+    "confidence": {
+      "regret": 1.9043498364495505e-06,
+      "violations": 0,
+      "learned_minus_regret": -5.807563872130142e-07,
+      "paired_interval": [
+        -1.0459342251164147e-06,
+        -1.9368057124142216e-07
+      ]
+    },
+    "learned": {
+      "regret": 1.3235934492365363e-06,
+      "violations": 0,
+      "learned_minus_regret": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "oracle": {
+      "regret": 4.1850232872670956e-07,
+      "violations": 0,
+      "learned_minus_regret": 9.050911205098267e-07,
+      "paired_interval": [
+        4.131423965636941e-07,
+        1.487032432137765e-06
+      ]
+    }
+  },
+  "post_replay_floor_only": {
+    "frames": 5,
+    "violations": 0,
+    "mean_regret": 1.9098538564985247e-06,
+    "retained_improvement": 0.9836500518130041,
+    "maximum_fleet_saving_at_floor": 0.09689922480620156,
+    "calibration_fixed_count_needs_more": 5
+  },
+  "people": {
+    "100": {
+      "member": "capture24/P100.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "21": {
+      "member": "capture24/P021.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "139": {
+      "member": "capture24/P139.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "6": {
+      "member": "capture24/P006.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "42": {
+      "member": "capture24/P042.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "56": {
+      "member": "capture24/P056.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "97": {
+      "member": "capture24/P097.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "109": {
+      "member": "capture24/P109.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "131": {
+      "member": "capture24/P131.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "33": {
+      "member": "capture24/P033.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "1": {
+      "member": "capture24/P001.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "48": {
+      "member": "capture24/P048.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "71": {
+      "member": "capture24/P071.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "141": {
+      "member": "capture24/P141.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "58": {
+      "member": "capture24/P058.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "44": {
+      "member": "capture24/P044.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "38": {
+      "member": "capture24/P038.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "19": {
+      "member": "capture24/P019.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "68": {
+      "member": "capture24/P068.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "25": {
+      "member": "capture24/P025.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "85": {
+      "member": "capture24/P085.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "83": {
+      "member": "capture24/P083.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "55": {
+      "member": "capture24/P055.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "140": {
+      "member": "capture24/P140.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "13": {
+      "member": "capture24/P013.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "14": {
+      "member": "capture24/P014.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "106": {
+      "member": "capture24/P106.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "70": {
+      "member": "capture24/P070.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "92": {
+      "member": "capture24/P092.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "39": {
+      "member": "capture24/P039.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "115": {
+      "member": "capture24/P115.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "149": {
+      "member": "capture24/P149.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "121": {
+      "member": "capture24/P121.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "86": {
+      "member": "capture24/P086.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "89": {
+      "member": "capture24/P089.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "103": {
+      "member": "capture24/P103.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "67": {
+      "member": "capture24/P067.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "29": {
+      "member": "capture24/P029.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "63": {
+      "member": "capture24/P063.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "27": {
+      "member": "capture24/P027.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "64": {
+      "member": "capture24/P064.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "148": {
+      "member": "capture24/P148.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "75": {
+      "member": "capture24/P075.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "112": {
+      "member": "capture24/P112.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "142": {
+      "member": "capture24/P142.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "9": {
+      "member": "capture24/P009.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "52": {
+      "member": "capture24/P052.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "101": {
+      "member": "capture24/P101.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "76": {
+      "member": "capture24/P076.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "16": {
+      "member": "capture24/P016.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "74": {
+      "member": "capture24/P074.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "111": {
+      "member": "capture24/P111.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "88": {
+      "member": "capture24/P088.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "95": {
+      "member": "capture24/P095.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "10": {
+      "member": "capture24/P010.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "17": {
+      "member": "capture24/P017.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "118": {
+      "member": "capture24/P118.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "47": {
+      "member": "capture24/P047.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "125": {
+      "member": "capture24/P125.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "69": {
+      "member": "capture24/P069.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "34": {
+      "member": "capture24/P034.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "146": {
+      "member": "capture24/P146.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "59": {
+      "member": "capture24/P059.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "81": {
+      "member": "capture24/P081.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "51": {
+      "member": "capture24/P051.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875
+    },
+    "5": {
+      "member": "capture24/P005.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.572378249158238e-05,
+      "reference_improvement": 0.00015723781491582377,
+      "scores": {
+        "fixed_count": 6,
+        "next_value": 5.75,
+        "current_risk": 5.75,
+        "confidence": 5.704486849979616,
+        "learned": 5.449795710995668
+      }
+    },
+    "114": {
+      "member": "capture24/P114.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.12640868212088e-05,
+      "reference_improvement": 0.000212640858212088,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.293385337480852,
+        "current_risk": 3.2938857776362815,
+        "confidence": 3.534720317995518,
+        "learned": 3.4290418321931697
+      }
+    },
+    "134": {
+      "member": "capture24/P134.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 7.835312712067614e-07,
+      "reference_improvement": 7.835302712067613e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.455953683822798,
+        "current_risk": 4.461316307810631,
+        "confidence": 4.492506010165136,
+        "learned": 4.501918591251669
+      }
+    },
+    "60": {
+      "member": "capture24/P060.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 4.975174153684633e-05,
+      "reference_improvement": 0.0004975174053684632,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.45723125658197,
+        "current_risk": 3.390921304574509,
+        "confidence": 3.570599714024472,
+        "learned": 3.4653661121868016
+      }
+    },
+    "135": {
+      "member": "capture24/P135.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.997744428287066e-06,
+      "reference_improvement": 3.997743428287066e-05,
+      "scores": {
+        "fixed_count": 6,
+        "next_value": 5.75,
+        "current_risk": 5.75,
+        "confidence": 5.7285342268631805,
+        "learned": 5.458538994672554
+      }
+    },
+    "22": {
+      "member": "capture24/P022.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.7836724024757827e-05,
+      "reference_improvement": 0.0003783672302475782,
+      "scores": {
+        "fixed_count": 3,
+        "next_value": 2.3280150497211567,
+        "current_risk": 2.2867047217258074,
+        "confidence": 2.561803297094267,
+        "learned": 2.427825349269994
+      }
+    },
+    "99": {
+      "member": "capture24/P099.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.366435571300163e-06,
+      "reference_improvement": 3.366434571300163e-05,
+      "scores": {
+        "fixed_count": 2,
+        "next_value": 1.65849480055329,
+        "current_risk": 1.5148470756779453,
+        "confidence": 1.6076250281642621,
+        "learned": 1.502698012894209
+      }
+    },
+    "40": {
+      "member": "capture24/P040.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.812700867166457e-06,
+      "reference_improvement": 6.812699867166456e-05,
+      "scores": {
+        "fixed_count": 6,
+        "next_value": 5.4330855238744675,
+        "current_risk": 5.4330855238744675,
+        "confidence": 5.601602427082019,
+        "learned": 5.462592466664299
+      }
+    },
+    "117": {
+      "member": "capture24/P117.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 4.78105824702625e-07,
+      "reference_improvement": 4.781048247026249e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.524297707597245,
+        "current_risk": 4.4791562955631,
+        "confidence": 4.595474183173875,
+        "learned": 4.50094622415356
+      }
+    },
+    "31": {
+      "member": "capture24/P031.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.610994692403387e-07,
+      "reference_improvement": 5.610984692403387e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.435443290055726,
+        "current_risk": 4.439297223813263,
+        "confidence": 4.485940741755079,
+        "learned": 4.497734815348708
+      }
+    },
+    "7": {
+      "member": "capture24/P007.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.6551372403322054e-06,
+      "reference_improvement": 3.6551362403322056e-05,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.3626589377549667,
+        "current_risk": 3.3664160426457532,
+        "confidence": 3.4898884884102896,
+        "learned": 3.491278091928519
+      }
+    },
+    "102": {
+      "member": "capture24/P102.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.9103330043125953e-05,
+      "reference_improvement": 0.0001910332904312595,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.746699889067267,
+        "current_risk": 3.643618974854709,
+        "confidence": 3.6274431244414425,
+        "learned": 3.432765291409438
+      }
+    },
+    "82": {
+      "member": "capture24/P082.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.817380405300115e-07,
+      "reference_improvement": 6.817370405300114e-06,
+      "scores": {
+        "fixed_count": 6,
+        "next_value": 5.343285891952185,
+        "current_risk": 5.343285891952185,
+        "confidence": 5.4666335583453165,
+        "learned": 5.492855489835931
+      }
+    },
+    "57": {
+      "member": "capture24/P057.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.7342457313793514e-05,
+      "reference_improvement": 0.00017342456313793514,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.611083400092698,
+        "current_risk": 3.5100642620381386,
+        "confidence": 3.5992422599356684,
+        "learned": 3.4281175756463296
+      }
+    },
+    "124": {
+      "member": "capture24/P124.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.3640636668747036e-05,
+      "reference_improvement": 0.00033640635668747034,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.2596139281172185,
+        "current_risk": 4.259916702562314,
+        "confidence": 4.497190548057457,
+        "learned": 4.422839023825007
+      }
+    },
+    "120": {
+      "member": "capture24/P120.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 4.597381221884315e-06,
+      "reference_improvement": 4.597380221884314e-05,
+      "scores": {
+        "fixed_count": 3,
+        "next_value": 2.3133399038013467,
+        "current_risk": 2.310827181238744,
+        "confidence": 2.5236131332401333,
+        "learned": 2.4364516414609776
+      }
+    },
+    "11": {
+      "member": "capture24/P011.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 9.039611865971599e-07,
+      "reference_improvement": 9.039601865971598e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.534874041182572,
+        "current_risk": 4.46618416441548,
+        "confidence": 4.585574001345771,
+        "learned": 4.497328167554461
+      }
+    },
+    "37": {
+      "member": "capture24/P037.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.5253713793344518e-05,
+      "reference_improvement": 0.00015253712793344518,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.704076099510321,
+        "current_risk": 4.592929397726294,
+        "confidence": 4.629976772066728,
+        "learned": 4.463951436179201
+      }
+    },
+    "49": {
+      "member": "capture24/P049.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.9545984090516907e-05,
+      "reference_improvement": 0.00019545983090516906,
+      "scores": {
+        "fixed_count": 2,
+        "next_value": 1.749995632382206,
+        "current_risk": 1.6923693404465312,
+        "confidence": 1.6384578488583574,
+        "learned": 1.481296616761246
+      }
+    },
+    "54": {
+      "member": "capture24/P054.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.2906596558326802e-05,
+      "reference_improvement": 0.00012906595558326802,
+      "scores": {
+        "fixed_count": 6,
+        "next_value": 5.75,
+        "current_risk": 5.75,
+        "confidence": 5.689358483366809,
+        "learned": 5.466322211090155
+      }
+    },
+    "138": {
+      "member": "capture24/P138.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 4.511091701413683e-07,
+      "reference_improvement": 4.511081701413683e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.5119203971847925,
+        "current_risk": 4.51530556546806,
+        "confidence": 4.5484364887737865,
+        "learned": 4.501914163667825
+      }
+    },
+    "79": {
+      "member": "capture24/P079.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.19850381016852e-05,
+      "reference_improvement": 0.00011985037101685199,
+      "scores": {
+        "fixed_count": 3,
+        "next_value": 2.345295909379354,
+        "current_risk": 2.2838905885971967,
+        "confidence": 2.532892112242327,
+        "learned": 2.4240520299302677
+      }
+    },
+    "119": {
+      "member": "capture24/P119.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 9.883069151108515e-07,
+      "reference_improvement": 9.883059151108514e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.454612498484969,
+        "current_risk": 4.4667168958718975,
+        "confidence": 4.494357418095172,
+        "learned": 4.501864213251421
+      }
+    },
+    "137": {
+      "member": "capture24/P137.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 7.93793292739358e-06,
+      "reference_improvement": 7.937931927393581e-05,
+      "scores": {
+        "fixed_count": 3,
+        "next_value": 2.4519067097708604,
+        "current_risk": 2.467257057219492,
+        "confidence": 2.5706976693946086,
+        "learned": 2.4664653260986604
+      }
+    },
+    "90": {
+      "member": "capture24/P090.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 7.954072918368696e-06,
+      "reference_improvement": 7.954071918368696e-05,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.75,
+        "current_risk": 3.75,
+        "confidence": 3.6977132836422437,
+        "learned": 3.443147601904764
+      }
+    },
+    "151": {
+      "member": "capture24/P151.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.722859221228934e-06,
+      "reference_improvement": 5.7228582212289334e-05,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.320792120560109,
+        "current_risk": 3.3068086020400416,
+        "confidence": 3.522415181478866,
+        "learned": 3.437835893037186
+      }
+    },
+    "94": {
+      "member": "capture24/P094.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 0.0007870905424662408,
+      "reference_improvement": 0.007870905414662408,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.7499859526941237,
+        "current_risk": 3.7449910453094506,
+        "confidence": 3.653434523655659,
+        "learned": 3.4422860467970855
+      }
+    },
+    "116": {
+      "member": "capture24/P116.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.9474001541916024e-05,
+      "reference_improvement": 0.00039474000541916016,
+      "scores": {
+        "fixed_count": 2,
+        "next_value": 1.749332057198148,
+        "current_risk": 1.5881517408757322,
+        "confidence": 1.6311278113972276,
+        "learned": 1.4480823497297775
+      }
+    },
+    "105": {
+      "member": "capture24/P105.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.1788272461989232e-05,
+      "reference_improvement": 0.00011788271461989232,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.739843362125288,
+        "current_risk": 4.70745803521911,
+        "confidence": 4.641399195855412,
+        "learned": 4.438222553043043
+      }
+    },
+    "41": {
+      "member": "capture24/P041.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.509328921935136e-07,
+      "reference_improvement": 5.509318921935135e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.488805901556856,
+        "current_risk": 4.489434420548248,
+        "confidence": 4.494351856314896,
+        "learned": 4.502346721797596
+      }
+    },
+    "72": {
+      "member": "capture24/P072.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 4.561643504407183e-07,
+      "reference_improvement": 4.561633504407183e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.536477448019783,
+        "current_risk": 4.541623375091458,
+        "confidence": 4.504812718659002,
+        "learned": 4.504305114793114
+      }
+    },
+    "136": {
+      "member": "capture24/P136.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.341058158468575e-06,
+      "reference_improvement": 3.341057158468575e-05,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.749999892741977,
+        "current_risk": 4.749993360663949,
+        "confidence": 4.668744157786117,
+        "learned": 4.477860353882683
+      }
+    },
+    "65": {
+      "member": "capture24/P065.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.4496356446746208e-06,
+      "reference_improvement": 3.4496346446746206e-05,
+      "scores": {
+        "fixed_count": 3,
+        "next_value": 2.5807288961575585,
+        "current_risk": 2.482646119943645,
+        "confidence": 2.6035699500722065,
+        "learned": 2.5001898860479463
+      }
+    },
+    "46": {
+      "member": "capture24/P046.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.759337859454193e-07,
+      "reference_improvement": 5.759327859454192e-06,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.50198411953898,
+        "current_risk": 4.506638267356239,
+        "confidence": 4.498690353798968,
+        "learned": 4.50179484522233
+      }
+    },
+    "3": {
+      "member": "capture24/P003.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.539736000683713e-05,
+      "reference_improvement": 0.00015397359006837132,
+      "scores": {
+        "fixed_count": 5,
+        "next_value": 4.741903118880708,
+        "current_risk": 4.719218769690188,
+        "confidence": 4.639938115937981,
+        "learned": 4.426967962575144
+      }
+    },
+    "91": {
+      "member": "capture24/P091.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.317195441821765e-05,
+      "reference_improvement": 0.00023171953418217651,
+      "scores": {
+        "fixed_count": 4,
+        "next_value": 3.7499999986054635,
+        "current_risk": 3.7499974104914306,
+        "confidence": 3.6723124415796464,
+        "learned": 3.46610275779809
+      }
+    },
+    "50": {
+      "member": "capture24/P050.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 8.246748714089891e-06,
+      "reference_improvement": 8.246747714089892e-05,
+      "oracle_mse": 0.00026474468582305435,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11240,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 10
+        },
+        "learned": {
+          "frames": 9378,
+          "mean_regret": 6.051528198546823e-07,
+          "over_budget": false,
+          "wrong_windows": 261,
+          "fewer_than_full": 1872
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 8.246747714089892e-05,
+          "over_budget": true,
+          "wrong_windows": 1201,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 3,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.8740323673348975e-07,
+          "oracle_regret": 4.1774958312119254e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 6.051528198546823e-07,
+        "next_value": 5.76737550175538e-07,
+        "current_risk": 5.76737550175538e-07,
+        "confidence": 6.041967646087233e-07,
+        "oracle": 4.1774958312119254e-07
+      }
+    },
+    "23": {
+      "member": "capture24/P023.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.4646965599880244e-05,
+      "reference_improvement": 0.00014646964599880245,
+      "oracle_mse": 0.00040203209521472865,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11240,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 10
+        },
+        "learned": {
+          "frames": 9380,
+          "mean_regret": 4.4611409002722293e-07,
+          "over_budget": false,
+          "wrong_windows": 269,
+          "fewer_than_full": 1870
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00014646964599880245,
+          "over_budget": true,
+          "wrong_windows": 1277,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 5,
+          "realized_gain": 0.0,
+          "oracle_gain": 6.502959394077263e-08,
+          "oracle_regret": 3.810844960864503e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.4611409002722293e-07,
+        "next_value": 4.055172138225518e-07,
+        "current_risk": 4.055172138225518e-07,
+        "confidence": 4.4475431313935787e-07,
+        "oracle": 3.810844960864503e-07
+      }
+    },
+    "2": {
+      "member": "capture24/P002.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.4178303615800705e-05,
+      "reference_improvement": 0.00024178302615800705,
+      "oracle_mse": 0.0017893459206818631,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11234,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 16
+        },
+        "learned": {
+          "frames": 9389,
+          "mean_regret": 9.713136894771548e-07,
+          "over_budget": false,
+          "wrong_windows": 313,
+          "fewer_than_full": 1861
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00024178302615800705,
+          "over_budget": true,
+          "wrong_windows": 1120,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 14,
+          "realized_gain": 6.350911404024116e-06,
+          "oracle_gain": 6.734193996261482e-06,
+          "oracle_regret": 5.880310972397872e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 9.713136894771548e-07,
+        "next_value": 2.5525570246597555e-06,
+        "current_risk": 2.5525570246597555e-06,
+        "confidence": 7.3095890722808385e-06,
+        "oracle": 5.880310972397872e-07
+      }
+    },
+    "20": {
+      "member": "capture24/P020.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.460274620915756e-07,
+      "reference_improvement": 6.460264620915755e-06,
+      "oracle_mse": 4.9680675155526706e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11249,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 1
+        },
+        "learned": {
+          "frames": 9376,
+          "mean_regret": 4.73888432909221e-07,
+          "over_budget": false,
+          "wrong_windows": 249,
+          "fewer_than_full": 1874
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 6.460264620915755e-06,
+          "over_budget": true,
+          "wrong_windows": 1243,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 1,
+          "realized_gain": 0.0,
+          "oracle_gain": 9.255617966422487e-09,
+          "oracle_regret": 4.646328149427985e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.73888432909221e-07,
+        "next_value": 4.73888432909221e-07,
+        "current_risk": 4.73888432909221e-07,
+        "confidence": 4.73888432909221e-07,
+        "oracle": 4.646328149427985e-07
+      }
+    },
+    "108": {
+      "member": "capture24/P108.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.651859695683514e-07,
+      "reference_improvement": 6.651849695683513e-06,
+      "oracle_mse": 3.606301054338813e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 3.7319765993708437e-07,
+          "over_budget": false,
+          "wrong_windows": 192,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 6.651849695683513e-06,
+          "over_budget": true,
+          "wrong_windows": 1352,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 3.7319765993708437e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 3.7319765993708437e-07,
+        "next_value": 3.7319765993708437e-07,
+        "current_risk": 3.7319765993708437e-07,
+        "confidence": 3.7319765993708437e-07,
+        "oracle": 3.7319765993708437e-07
+      }
+    },
+    "126": {
+      "member": "capture24/P126.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 8.973379153127608e-06,
+      "reference_improvement": 8.973378153127609e-05,
+      "oracle_mse": 0.0006216069966301682,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11241,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 9
+        },
+        "learned": {
+          "frames": 9378,
+          "mean_regret": 1.1759058509530318e-06,
+          "over_budget": false,
+          "wrong_windows": 301,
+          "fewer_than_full": 1872
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 8.973378153127609e-05,
+          "over_budget": true,
+          "wrong_windows": 1167,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 3,
+          "realized_gain": 2.633326128487212e-10,
+          "oracle_gain": 6.04264235627556e-07,
+          "oracle_regret": 5.719049479383247e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 1.1759058509530318e-06,
+        "next_value": 1.0596460807103033e-06,
+        "current_risk": 1.0596460807103033e-06,
+        "confidence": 1.1731964976537658e-06,
+        "oracle": 5.719049479383247e-07
+      }
+    },
+    "110": {
+      "member": "capture24/P110.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.2867368188620874e-06,
+      "reference_improvement": 3.2867358188620876e-05,
+      "oracle_mse": 6.609670386307468e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11246,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 4
+        },
+        "learned": {
+          "frames": 9376,
+          "mean_regret": 5.593365381979133e-07,
+          "over_budget": false,
+          "wrong_windows": 242,
+          "fewer_than_full": 1874
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 3.2867358188620876e-05,
+          "over_budget": true,
+          "wrong_windows": 1309,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 1,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.1413896682700975e-07,
+          "oracle_regret": 4.451975713709036e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.593365381979133e-07,
+        "next_value": 4.451975713709036e-07,
+        "current_risk": 4.451975713709036e-07,
+        "confidence": 5.591047524897996e-07,
+        "oracle": 4.451975713709036e-07
+      }
+    },
+    "77": {
+      "member": "capture24/P077.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.457000734881381e-07,
+      "reference_improvement": 6.45699073488138e-06,
+      "oracle_mse": 4.962103809652077e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11249,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 1
+        },
+        "learned": {
+          "frames": 9377,
+          "mean_regret": 3.6226561510876073e-07,
+          "over_budget": false,
+          "wrong_windows": 216,
+          "fewer_than_full": 1873
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 6.45699073488138e-06,
+          "over_budget": true,
+          "wrong_windows": 1299,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 2,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.666958945883531e-08,
+          "oracle_regret": 3.455960256499254e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 3.6226561510876073e-07,
+        "next_value": 3.5765490290389525e-07,
+        "current_risk": 3.5765490290389525e-07,
+        "confidence": 3.621691695901364e-07,
+        "oracle": 3.455960256499254e-07
+      }
+    },
+    "66": {
+      "member": "capture24/P066.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.753902869393808e-05,
+      "reference_improvement": 0.0003753902769393808,
+      "oracle_mse": 0.0013753815554586356,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11223,
+          "mean_regret": 9.873522139635289e-08,
+          "over_budget": false,
+          "wrong_windows": 1,
+          "fewer_than_full": 27
+        },
+        "learned": {
+          "frames": 9385,
+          "mean_regret": 4.046601089755675e-06,
+          "over_budget": false,
+          "wrong_windows": 303,
+          "fewer_than_full": 1865
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0003753902769393808,
+          "over_budget": true,
+          "wrong_windows": 1236,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 10,
+          "realized_gain": 0.0,
+          "oracle_gain": 3.5780377922910144e-06,
+          "oracle_regret": 4.6856329746466047e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.046601089755675e-06,
+        "next_value": 4.017215105850397e-06,
+        "current_risk": 4.017215105850397e-06,
+        "confidence": 4.041599633711926e-06,
+        "oracle": 4.6856329746466047e-07
+      }
+    },
+    "12": {
+      "member": "capture24/P012.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 8.756125147981122e-06,
+      "reference_improvement": 8.756124147981123e-05,
+      "oracle_mse": 0.00038598766652079175,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11242,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 8
+        },
+        "learned": {
+          "frames": 9377,
+          "mean_regret": 4.3196123597816486e-07,
+          "over_budget": false,
+          "wrong_windows": 251,
+          "fewer_than_full": 1873
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 8.756124147981123e-05,
+          "over_budget": true,
+          "wrong_windows": 1419,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 2,
+          "realized_gain": 0.0,
+          "oracle_gain": 5.476569496826983e-08,
+          "oracle_regret": 3.77195541009895e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.3196123597816486e-07,
+        "next_value": 4.215363254160204e-07,
+        "current_risk": 4.215363254160204e-07,
+        "confidence": 4.3196123597816486e-07,
+        "oracle": 3.77195541009895e-07
+      }
+    },
+    "61": {
+      "member": "capture24/P061.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 7.2008286838470945e-06,
+      "reference_improvement": 7.200827683847094e-05,
+      "oracle_mse": 0.0007589621237919323,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11243,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 7
+        },
+        "learned": {
+          "frames": 9380,
+          "mean_regret": 5.919278006677112e-07,
+          "over_budget": false,
+          "wrong_windows": 214,
+          "fewer_than_full": 1870
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 7.200827683847094e-05,
+          "over_budget": true,
+          "wrong_windows": 1283,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 5,
+          "realized_gain": 0.0,
+          "oracle_gain": 2.3345788960056877e-07,
+          "oracle_regret": 3.5846991106714245e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.919278006677112e-07,
+        "next_value": 5.919278006677112e-07,
+        "current_risk": 5.919278006677112e-07,
+        "confidence": 5.846303368156211e-07,
+        "oracle": 3.5846991106714245e-07
+      }
+    },
+    "130": {
+      "member": "capture24/P130.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.4487182833179448e-06,
+      "reference_improvement": 1.4487172833179446e-05,
+      "oracle_mse": 6.864366544224112e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11249,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 1
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 1.0862414475359105e-06,
+          "over_budget": false,
+          "wrong_windows": 252,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 1.4487172833179446e-05,
+          "over_budget": true,
+          "wrong_windows": 1290,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 1.0862414475359105e-06,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 1.0862414475359105e-06,
+        "next_value": 1.0862414475359105e-06,
+        "current_risk": 1.0862414475359105e-06,
+        "confidence": 1.0862414475359105e-06,
+        "oracle": 1.0862414475359105e-06
+      }
+    },
+    "80": {
+      "member": "capture24/P080.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.2701103242717417e-05,
+      "reference_improvement": 0.00012701102242717417,
+      "oracle_mse": 0.0004500382358314274,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11242,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 8
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 7.023946392022823e-07,
+          "over_budget": false,
+          "wrong_windows": 283,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00012701102242717417,
+          "over_budget": true,
+          "wrong_windows": 1239,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 7.023946392022823e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 7.023946392022823e-07,
+        "next_value": 7.023946392022823e-07,
+        "current_risk": 7.023946392022823e-07,
+        "confidence": 7.023946392022823e-07,
+        "oracle": 7.023946392022823e-07
+      }
+    },
+    "133": {
+      "member": "capture24/P133.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 8.888183042352634e-06,
+      "reference_improvement": 8.888182042352635e-05,
+      "oracle_mse": 0.00024560137450288483,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11243,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 7
+        },
+        "learned": {
+          "frames": 9377,
+          "mean_regret": 5.091433846575582e-07,
+          "over_budget": false,
+          "wrong_windows": 229,
+          "fewer_than_full": 1873
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 8.888182042352635e-05,
+          "over_budget": true,
+          "wrong_windows": 1280,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 2,
+          "realized_gain": 4.039566292979028e-06,
+          "oracle_gain": 4.05364389508219e-06,
+          "oracle_regret": 4.950657825543961e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.091433846575582e-07,
+        "next_value": 4.548709677636586e-06,
+        "current_risk": 4.548709677636586e-06,
+        "confidence": 4.547497841702423e-06,
+        "oracle": 4.950657825543961e-07
+      }
+    },
+    "15": {
+      "member": "capture24/P015.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.3592736245220265e-05,
+      "reference_improvement": 0.00013592735245220264,
+      "oracle_mse": 0.00033161874638789354,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11232,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 18
+        },
+        "learned": {
+          "frames": 9380,
+          "mean_regret": 5.584703677895419e-07,
+          "over_budget": false,
+          "wrong_windows": 250,
+          "fewer_than_full": 1870
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00013592735245220264,
+          "over_budget": true,
+          "wrong_windows": 1203,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 5,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.4609182034737254e-07,
+          "oracle_regret": 4.123785474421693e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.584703677895419e-07,
+        "next_value": 5.406839206062551e-07,
+        "current_risk": 5.406839206062551e-07,
+        "confidence": 5.5134209660006e-07,
+        "oracle": 4.123785474421693e-07
+      }
+    },
+    "30": {
+      "member": "capture24/P030.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 7.544332903588904e-07,
+      "reference_improvement": 7.5443229035889036e-06,
+      "oracle_mse": 5.360824698954663e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11249,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 1
+        },
+        "learned": {
+          "frames": 9376,
+          "mean_regret": 5.42719476822921e-07,
+          "over_budget": false,
+          "wrong_windows": 253,
+          "fewer_than_full": 1874
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 7.5443229035889036e-06,
+          "over_budget": true,
+          "wrong_windows": 1220,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 1,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.3686116208377607e-08,
+          "oracle_regret": 5.290333606145434e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.42719476822921e-07,
+        "next_value": 5.42719476822921e-07,
+        "current_risk": 5.42719476822921e-07,
+        "confidence": 5.42719476822921e-07,
+        "oracle": 5.290333606145434e-07
+      }
+    },
+    "24": {
+      "member": "capture24/P024.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.4351684781957422e-05,
+      "reference_improvement": 0.00014351683781957422,
+      "oracle_mse": 0.00041644695837290236,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11233,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 17
+        },
+        "learned": {
+          "frames": 9383,
+          "mean_regret": 5.015065034113427e-07,
+          "over_budget": false,
+          "wrong_windows": 241,
+          "fewer_than_full": 1867
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00014351683781957422,
+          "over_budget": true,
+          "wrong_windows": 1313,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 8,
+          "realized_gain": 1.6371901662583695e-08,
+          "oracle_gain": 1.221426343772669e-07,
+          "oracle_regret": 3.9573577069665943e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.015065034113427e-07,
+        "next_value": 5.026945832827696e-07,
+        "current_risk": 5.026945832827696e-07,
+        "confidence": 5.089224491825064e-07,
+        "oracle": 3.9573577069665943e-07
+      }
+    },
+    "104": {
+      "member": "capture24/P104.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.3584252773279795e-06,
+      "reference_improvement": 2.3584242773279795e-05,
+      "oracle_mse": 0.0001353879373102322,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11246,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 4
+        },
+        "learned": {
+          "frames": 9378,
+          "mean_regret": 9.084672360369334e-07,
+          "over_budget": false,
+          "wrong_windows": 246,
+          "fewer_than_full": 1872
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 2.3584242773279795e-05,
+          "over_budget": true,
+          "wrong_windows": 1282,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 3,
+          "realized_gain": 0.0,
+          "oracle_gain": 5.630895471766679e-07,
+          "oracle_regret": 3.4537768886026547e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 9.084672360369334e-07,
+        "next_value": 9.04019622204581e-07,
+        "current_risk": 9.04019622204581e-07,
+        "confidence": 8.984438967695786e-07,
+        "oracle": 3.4537768886026547e-07
+      }
+    },
+    "53": {
+      "member": "capture24/P053.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.6060484584070284e-05,
+      "reference_improvement": 0.00016060483584070284,
+      "oracle_mse": 0.0013870722112126913,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11240,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 10
+        },
+        "learned": {
+          "frames": 9381,
+          "mean_regret": 6.313285778568146e-06,
+          "over_budget": false,
+          "wrong_windows": 274,
+          "fewer_than_full": 1869
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00016060483584070284,
+          "over_budget": true,
+          "wrong_windows": 1337,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 6,
+          "realized_gain": 0.0,
+          "oracle_gain": 5.78592581679564e-06,
+          "oracle_regret": 5.273599617725061e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 6.313285778568146e-06,
+        "next_value": 5.654064801221589e-06,
+        "current_risk": 5.654064801221589e-06,
+        "confidence": 6.3047353188475195e-06,
+        "oracle": 5.273599617725061e-07
+      }
+    },
+    "93": {
+      "member": "capture24/P093.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.1945869688840587e-06,
+      "reference_improvement": 2.1945859688840587e-05,
+      "oracle_mse": 8.670432042357445e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11247,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 3
+        },
+        "learned": {
+          "frames": 9377,
+          "mean_regret": 3.9880330493172096e-07,
+          "over_budget": false,
+          "wrong_windows": 193,
+          "fewer_than_full": 1873
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 2.1945859688840587e-05,
+          "over_budget": true,
+          "wrong_windows": 1387,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 2,
+          "realized_gain": 9.520412027426983e-08,
+          "oracle_gain": 1.0664474831744963e-07,
+          "oracle_regret": 3.873626768885412e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 3.9880330493172096e-07,
+        "next_value": 3.9880330493172096e-07,
+        "current_risk": 3.9880330493172096e-07,
+        "confidence": 4.83308004229547e-07,
+        "oracle": 3.873626768885412e-07
+      }
+    },
+    "28": {
+      "member": "capture24/P028.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.4191330647332266e-06,
+      "reference_improvement": 1.4191320647332266e-05,
+      "oracle_mse": 6.265182296909957e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11247,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 3
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 1.3812111877705177e-07,
+          "over_budget": false,
+          "wrong_windows": 132,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 1.4191320647332266e-05,
+          "over_budget": true,
+          "wrong_windows": 1433,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 1.3812111877705177e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 1.3812111877705177e-07,
+        "next_value": 1.3812111877705177e-07,
+        "current_risk": 1.3812111877705177e-07,
+        "confidence": 1.3812111877705177e-07,
+        "oracle": 1.3812111877705177e-07
+      }
+    },
+    "26": {
+      "member": "capture24/P026.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.611119177703214e-06,
+      "reference_improvement": 6.611118177703214e-05,
+      "oracle_mse": 8.55130252064955e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11243,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 7
+        },
+        "learned": {
+          "frames": 9376,
+          "mean_regret": 4.922385772110541e-07,
+          "over_budget": false,
+          "wrong_windows": 185,
+          "fewer_than_full": 1874
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 6.611118177703214e-05,
+          "over_budget": true,
+          "wrong_windows": 1410,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 1,
+          "realized_gain": 0.0,
+          "oracle_gain": 7.379556780646457e-08,
+          "oracle_regret": 4.1844300940458957e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.922385772110541e-07,
+        "next_value": 4.2507659774116207e-07,
+        "current_risk": 4.2507659774116207e-07,
+        "confidence": 4.922385772110541e-07,
+        "oracle": 4.1844300940458957e-07
+      }
+    },
+    "96": {
+      "member": "capture24/P096.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.9165846513869055e-05,
+      "reference_improvement": 0.00029165845513869055,
+      "oracle_mse": 0.0012522144334676025,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11215,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 35
+        },
+        "learned": {
+          "frames": 9382,
+          "mean_regret": 2.881576625432487e-06,
+          "over_budget": false,
+          "wrong_windows": 251,
+          "fewer_than_full": 1868
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00029165845513869055,
+          "over_budget": true,
+          "wrong_windows": 1196,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 7,
+          "realized_gain": 0.0,
+          "oracle_gain": 2.389442424023847e-06,
+          "oracle_regret": 4.921342014086398e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 2.881576625432487e-06,
+        "next_value": 9.432184737953154e-07,
+        "current_risk": 9.432184737953154e-07,
+        "confidence": 2.879210649514793e-06,
+        "oracle": 4.921342014086398e-07
+      }
+    },
+    "128": {
+      "member": "capture24/P128.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.275936125641454e-05,
+      "reference_improvement": 0.0001275936025641454,
+      "oracle_mse": 0.0002530556117301809,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11246,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 4
+        },
+        "learned": {
+          "frames": 9376,
+          "mean_regret": 6.210988490636023e-07,
+          "over_budget": false,
+          "wrong_windows": 214,
+          "fewer_than_full": 1874
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0001275936025641454,
+          "over_budget": true,
+          "wrong_windows": 1400,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 1,
+          "realized_gain": 0.0,
+          "oracle_gain": 6.999892061479255e-08,
+          "oracle_regret": 5.510999284488097e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 6.210988490636023e-07,
+        "next_value": 6.210988490636023e-07,
+        "current_risk": 6.210988490636023e-07,
+        "confidence": 6.210956836975031e-07,
+        "oracle": 5.510999284488097e-07
+      }
+    },
+    "18": {
+      "member": "capture24/P018.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.3718586217134252e-06,
+      "reference_improvement": 1.3718576217134252e-05,
+      "oracle_mse": 8.087104177820379e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11249,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 1
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 4.39441380157569e-07,
+          "over_budget": false,
+          "wrong_windows": 215,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 1.3718576217134252e-05,
+          "over_budget": true,
+          "wrong_windows": 1070,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 4.39441380157569e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.39441380157569e-07,
+        "next_value": 4.39441380157569e-07,
+        "current_risk": 4.39441380157569e-07,
+        "confidence": 4.39441380157569e-07,
+        "oracle": 4.39441380157569e-07
+      }
+    },
+    "123": {
+      "member": "capture24/P123.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.111041189558666e-05,
+      "reference_improvement": 0.0005111041089558665,
+      "oracle_mse": 0.004200550897978643,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11204,
+          "mean_regret": 1.2055111774086283e-06,
+          "over_budget": false,
+          "wrong_windows": 2,
+          "fewer_than_full": 46
+        },
+        "learned": {
+          "frames": 9398,
+          "mean_regret": 7.583865998468538e-06,
+          "over_budget": false,
+          "wrong_windows": 278,
+          "fewer_than_full": 1852
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0005111041089558665,
+          "over_budget": true,
+          "wrong_windows": 1180,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 23,
+          "realized_gain": 1.6544861199729107e-06,
+          "oracle_gain": 8.553802465043851e-06,
+          "oracle_regret": 6.845496533975977e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 7.583865998468538e-06,
+        "next_value": 7.70671380693324e-06,
+        "current_risk": 7.70671380693324e-06,
+        "confidence": 9.17218758609632e-06,
+        "oracle": 6.84549653397596e-07
+      }
+    },
+    "107": {
+      "member": "capture24/P107.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.3805235073563942e-06,
+      "reference_improvement": 1.380522507356394e-05,
+      "oracle_mse": 0.00013565479691545154,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11246,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 4
+        },
+        "learned": {
+          "frames": 9377,
+          "mean_regret": 4.1192295846116665e-07,
+          "over_budget": false,
+          "wrong_windows": 248,
+          "fewer_than_full": 1873
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 1.380522507356394e-05,
+          "over_budget": true,
+          "wrong_windows": 1198,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 2,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.6073961066768414e-08,
+          "oracle_regret": 3.9584899739439824e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.1192295846116665e-07,
+        "next_value": 4.1192295846116665e-07,
+        "current_risk": 4.1192295846116665e-07,
+        "confidence": 4.103025673999504e-07,
+        "oracle": 3.9584899739439824e-07
+      }
+    },
+    "122": {
+      "member": "capture24/P122.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.2940604609395607e-05,
+      "reference_improvement": 0.00022940603609395606,
+      "oracle_mse": 0.0015549025457002811,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11223,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 27
+        },
+        "learned": {
+          "frames": 9390,
+          "mean_regret": 4.84519093426771e-07,
+          "over_budget": false,
+          "wrong_windows": 239,
+          "fewer_than_full": 1860
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00022940603609395606,
+          "over_budget": true,
+          "wrong_windows": 1228,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 15,
+          "realized_gain": 1.7107085923828795e-07,
+          "oracle_gain": 3.1527191417061843e-07,
+          "oracle_regret": 3.403180384944405e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.84519093426771e-07,
+        "next_value": 5.735944240390228e-07,
+        "current_risk": 5.735944240390228e-07,
+        "confidence": 6.509860921588198e-07,
+        "oracle": 3.403180384944405e-07
+      }
+    },
+    "113": {
+      "member": "capture24/P113.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.877192030951703e-06,
+      "reference_improvement": 3.877191030951703e-05,
+      "oracle_mse": 0.0001461055111479215,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11244,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 6
+        },
+        "learned": {
+          "frames": 9380,
+          "mean_regret": 5.215576581613514e-07,
+          "over_budget": false,
+          "wrong_windows": 271,
+          "fewer_than_full": 1870
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 3.877191030951703e-05,
+          "over_budget": true,
+          "wrong_windows": 1150,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 5,
+          "realized_gain": 0.0,
+          "oracle_gain": 5.061800882302952e-08,
+          "oracle_regret": 4.7093964933832185e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.215576581613514e-07,
+        "next_value": 5.055472538389743e-07,
+        "current_risk": 5.055472538389743e-07,
+        "confidence": 5.120264111277452e-07,
+        "oracle": 4.7093964933832185e-07
+      }
+    },
+    "78": {
+      "member": "capture24/P078.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.825591231353177e-06,
+      "reference_improvement": 5.8255902313531764e-05,
+      "oracle_mse": 0.0007991922074483541,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11243,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 7
+        },
+        "learned": {
+          "frames": 9386,
+          "mean_regret": 3.9945898026083957e-07,
+          "over_budget": false,
+          "wrong_windows": 278,
+          "fewer_than_full": 1864
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 5.8255902313531764e-05,
+          "over_budget": true,
+          "wrong_windows": 1380,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 11,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.0593863473662083e-07,
+          "oracle_regret": 2.9352034552421877e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 3.9945898026083957e-07,
+        "next_value": 3.959481323040121e-07,
+        "current_risk": 3.959481323040121e-07,
+        "confidence": 3.964579939203848e-07,
+        "oracle": 2.9352034552421877e-07
+      }
+    },
+    "45": {
+      "member": "capture24/P045.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.094610279801555e-07,
+      "reference_improvement": 5.094600279801555e-06,
+      "oracle_mse": 3.113544931818881e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11249,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 1
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 3.3420125517049954e-07,
+          "over_budget": false,
+          "wrong_windows": 238,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 5.094600279801555e-06,
+          "over_budget": true,
+          "wrong_windows": 1250,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 3.3420125517049954e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 3.3420125517049954e-07,
+        "next_value": 3.3420125517049954e-07,
+        "current_risk": 3.3420125517049954e-07,
+        "confidence": 3.3420125517049954e-07,
+        "oracle": 3.3420125517049954e-07
+      }
+    },
+    "35": {
+      "member": "capture24/P035.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.179934935831007e-06,
+      "reference_improvement": 5.179933935831006e-05,
+      "oracle_mse": 0.0005192184313494583,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11243,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 7
+        },
+        "learned": {
+          "frames": 9380,
+          "mean_regret": 6.460164295632857e-07,
+          "over_budget": false,
+          "wrong_windows": 214,
+          "fewer_than_full": 1870
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 5.179933935831006e-05,
+          "over_budget": true,
+          "wrong_windows": 1327,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 5,
+          "realized_gain": 2.2118677853615322e-07,
+          "oracle_gain": 4.4059023313419914e-07,
+          "oracle_regret": 4.266129749652397e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 6.460164295632857e-07,
+        "next_value": 7.321362760723497e-07,
+        "current_risk": 7.321362760723497e-07,
+        "confidence": 8.670524566468066e-07,
+        "oracle": 4.266129749652397e-07
+      }
+    },
+    "62": {
+      "member": "capture24/P062.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.1432131670005699e-05,
+      "reference_improvement": 0.00011432130670005699,
+      "oracle_mse": 0.0005942415762475198,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11233,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 17
+        },
+        "learned": {
+          "frames": 9383,
+          "mean_regret": 6.168368904940515e-07,
+          "over_budget": false,
+          "wrong_windows": 261,
+          "fewer_than_full": 1867
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00011432130670005699,
+          "over_budget": true,
+          "wrong_windows": 1237,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 8,
+          "realized_gain": 0.0,
+          "oracle_gain": 2.2206182010426502e-07,
+          "oracle_regret": 3.9477507038978646e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 6.168368904940515e-07,
+        "next_value": 6.030310206583364e-07,
+        "current_risk": 6.030310206583364e-07,
+        "confidence": 6.065831477418434e-07,
+        "oracle": 3.9477507038978646e-07
+      }
+    },
+    "84": {
+      "member": "capture24/P084.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.670905471809572e-06,
+      "reference_improvement": 2.670904471809572e-05,
+      "oracle_mse": 0.0001611473896400931,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11241,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 9
+        },
+        "learned": {
+          "frames": 9379,
+          "mean_regret": 5.970323223563786e-07,
+          "over_budget": false,
+          "wrong_windows": 274,
+          "fewer_than_full": 1871
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 2.670904471809572e-05,
+          "over_budget": true,
+          "wrong_windows": 1210,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 4,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.244964285104717e-07,
+          "oracle_regret": 4.725358938459069e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.970323223563786e-07,
+        "next_value": 5.94010726689856e-07,
+        "current_risk": 5.94010726689856e-07,
+        "confidence": 5.889221628950647e-07,
+        "oracle": 4.725358938459069e-07
+      }
+    },
+    "144": {
+      "member": "capture24/P144.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 9.554866096120061e-06,
+      "reference_improvement": 9.554865096120061e-05,
+      "oracle_mse": 0.00014129506694094692,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11246,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 4
+        },
+        "learned": {
+          "frames": 9377,
+          "mean_regret": 9.308168289890155e-07,
+          "over_budget": false,
+          "wrong_windows": 253,
+          "fewer_than_full": 1873
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 9.554865096120061e-05,
+          "over_budget": true,
+          "wrong_windows": 1252,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 2,
+          "realized_gain": 0.0,
+          "oracle_gain": 5.552240547759911e-07,
+          "oracle_regret": 3.7559277421302433e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 9.308168289890155e-07,
+        "next_value": 9.308168289890155e-07,
+        "current_risk": 9.308168289890155e-07,
+        "confidence": 9.29196350237861e-07,
+        "oracle": 3.7559277421302433e-07
+      }
+    },
+    "150": {
+      "member": "capture24/P150.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.8882735453784878e-05,
+      "reference_improvement": 0.00018882734453784877,
+      "oracle_mse": 0.002707724255481358,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11237,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 13
+        },
+        "learned": {
+          "frames": 9383,
+          "mean_regret": 6.822801572600882e-07,
+          "over_budget": false,
+          "wrong_windows": 294,
+          "fewer_than_full": 1867
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00018882734453784877,
+          "over_budget": true,
+          "wrong_windows": 1252,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 8,
+          "realized_gain": 5.559640586735289e-06,
+          "oracle_gain": 5.848122029396285e-06,
+          "oracle_regret": 3.937987145990934e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 6.822801572600882e-07,
+        "next_value": 6.218362369444825e-06,
+        "current_risk": 6.218362369444825e-06,
+        "confidence": 6.237440933568399e-06,
+        "oracle": 3.937987145990934e-07
+      }
+    },
+    "127": {
+      "member": "capture24/P127.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.8273893363872312e-06,
+      "reference_improvement": 1.827388336387231e-05,
+      "oracle_mse": 5.967434455528538e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11248,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 2
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 4.0321933545880106e-07,
+          "over_budget": false,
+          "wrong_windows": 226,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 1.827388336387231e-05,
+          "over_budget": true,
+          "wrong_windows": 1326,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 4.0321933545880106e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.0321933545880106e-07,
+        "next_value": 4.0321933545880106e-07,
+        "current_risk": 4.0321933545880106e-07,
+        "confidence": 4.0321933545880106e-07,
+        "oracle": 4.0321933545880106e-07
+      }
+    },
+    "43": {
+      "member": "capture24/P043.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.901987512061935e-05,
+      "reference_improvement": 0.0001901987412061935,
+      "oracle_mse": 0.0013230204144525476,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11227,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 23
+        },
+        "learned": {
+          "frames": 9390,
+          "mean_regret": 8.425686399013912e-07,
+          "over_budget": false,
+          "wrong_windows": 246,
+          "fewer_than_full": 1860
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0001901987412061935,
+          "over_budget": true,
+          "wrong_windows": 1236,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 15,
+          "realized_gain": 1.495880037943827e-06,
+          "oracle_gain": 2.03737232880372e-06,
+          "oracle_regret": 3.010763490414983e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 8.425686399013912e-07,
+        "next_value": 1.8562895276389688e-06,
+        "current_risk": 1.8562895276389688e-06,
+        "confidence": 2.3276985099333305e-06,
+        "oracle": 3.010763490414983e-07
+      }
+    },
+    "132": {
+      "member": "capture24/P132.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 5.377998691513844e-06,
+      "reference_improvement": 5.377997691513843e-05,
+      "oracle_mse": 0.00043579435041503145,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11241,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 9
+        },
+        "learned": {
+          "frames": 9379,
+          "mean_regret": 1.1426573004914155e-06,
+          "over_budget": false,
+          "wrong_windows": 244,
+          "fewer_than_full": 1871
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 5.377997691513843e-05,
+          "over_budget": true,
+          "wrong_windows": 1330,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 4,
+          "realized_gain": 0.0,
+          "oracle_gain": 7.450855020044028e-07,
+          "oracle_regret": 3.975717984870127e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 1.1426573004914155e-06,
+        "next_value": 5.235667782734122e-07,
+        "current_risk": 5.235667782734122e-07,
+        "confidence": 1.1322919798115513e-06,
+        "oracle": 3.975717984870127e-07
+      }
+    },
+    "73": {
+      "member": "capture24/P073.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.564826000136985e-06,
+      "reference_improvement": 6.564825000136984e-05,
+      "oracle_mse": 0.0005316104254145682,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11238,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 12
+        },
+        "learned": {
+          "frames": 9377,
+          "mean_regret": 4.243633283866606e-07,
+          "over_budget": false,
+          "wrong_windows": 159,
+          "fewer_than_full": 1873
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 6.564825000136984e-05,
+          "over_budget": true,
+          "wrong_windows": 1407,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 2,
+          "realized_gain": 0.0,
+          "oracle_gain": 2.1753751489497325e-07,
+          "oracle_regret": 2.0682581349168736e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.243633283866606e-07,
+        "next_value": 2.1337165599077574e-07,
+        "current_risk": 2.1337165599077574e-07,
+        "confidence": 4.242043540587363e-07,
+        "oracle": 2.0682581349168736e-07
+      }
+    },
+    "129": {
+      "member": "capture24/P129.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.518680281386184e-05,
+      "reference_improvement": 0.00035186801813861835,
+      "oracle_mse": 0.0018684195348030327,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11217,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 33
+        },
+        "learned": {
+          "frames": 9392,
+          "mean_regret": 5.407319066180011e-06,
+          "over_budget": false,
+          "wrong_windows": 206,
+          "fewer_than_full": 1858
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00035186801813861835,
+          "over_budget": true,
+          "wrong_windows": 1420,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 17,
+          "realized_gain": 0.0,
+          "oracle_gain": 5.149188700391294e-06,
+          "oracle_regret": 2.5813036578871647e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.407319066180011e-06,
+        "next_value": 5.089984834626185e-06,
+        "current_risk": 5.089984834626185e-06,
+        "confidence": 5.387427799786122e-06,
+        "oracle": 2.581303657887156e-07
+      }
+    },
+    "32": {
+      "member": "capture24/P032.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 4.640101222634179e-05,
+      "reference_improvement": 0.00046401011226341785,
+      "oracle_mse": 0.0026474890834160118,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11225,
+          "mean_regret": 5.807730655857269e-06,
+          "over_budget": false,
+          "wrong_windows": 2,
+          "fewer_than_full": 25
+        },
+        "learned": {
+          "frames": 9390,
+          "mean_regret": 8.8982842154163e-06,
+          "over_budget": false,
+          "wrong_windows": 198,
+          "fewer_than_full": 1860
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00046401011226341785,
+          "over_budget": true,
+          "wrong_windows": 1406,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 15,
+          "realized_gain": 5.9610865286251245e-06,
+          "oracle_gain": 1.4563671033433175e-05,
+          "oracle_regret": 2.9569971060825223e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 8.8982842154163e-06,
+        "next_value": 1.4534881867206048e-05,
+        "current_risk": 1.4534881867206048e-05,
+        "confidence": 1.4850106798170308e-05,
+        "oracle": 2.956997106082539e-07
+      }
+    },
+    "143": {
+      "member": "capture24/P143.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.6637011829077015e-06,
+      "reference_improvement": 2.6637001829077016e-05,
+      "oracle_mse": 6.80065227423815e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11246,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 4
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 3.4177076413361684e-07,
+          "over_budget": false,
+          "wrong_windows": 225,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 2.6637001829077016e-05,
+          "over_budget": true,
+          "wrong_windows": 1439,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 3.4177076413361684e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 3.4177076413361684e-07,
+        "next_value": 3.4177076413361684e-07,
+        "current_risk": 3.4177076413361684e-07,
+        "confidence": 3.4177076413361684e-07,
+        "oracle": 3.4177076413361684e-07
+      }
+    },
+    "98": {
+      "member": "capture24/P098.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.978024508910807e-05,
+      "reference_improvement": 0.00039780244089108064,
+      "oracle_mse": 0.001759025444235707,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11204,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 46
+        },
+        "learned": {
+          "frames": 9391,
+          "mean_regret": 5.375614124320354e-06,
+          "over_budget": false,
+          "wrong_windows": 264,
+          "fewer_than_full": 1859
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00039780244089108064,
+          "over_budget": true,
+          "wrong_windows": 1242,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 16,
+          "realized_gain": 2.218736587751291e-08,
+          "oracle_gain": 4.901577827895846e-06,
+          "oracle_regret": 4.962236623020207e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.375614124320354e-06,
+        "next_value": 4.449488580468351e-06,
+        "current_risk": 4.449488580468351e-06,
+        "confidence": 5.378393331110651e-06,
+        "oracle": 4.962236623020207e-07
+      }
+    },
+    "87": {
+      "member": "capture24/P087.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.5631997278525874e-05,
+      "reference_improvement": 0.00015631996278525875,
+      "oracle_mse": 0.0007881524628917455,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11239,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 11
+        },
+        "learned": {
+          "frames": 9381,
+          "mean_regret": 2.127743760118815e-06,
+          "over_budget": false,
+          "wrong_windows": 164,
+          "fewer_than_full": 1869
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.00015631996278525875,
+          "over_budget": true,
+          "wrong_windows": 1479,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 6,
+          "realized_gain": 0.0,
+          "oracle_gain": 1.899844460001699e-06,
+          "oracle_regret": 2.2789930011711583e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 2.127743760118815e-06,
+        "next_value": 1.2750775983184693e-06,
+        "current_risk": 1.2750775983184693e-06,
+        "confidence": 2.1238059330187712e-06,
+        "oracle": 2.2789930011711583e-07
+      }
+    },
+    "8": {
+      "member": "capture24/P008.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 2.3882027477627563e-07,
+      "reference_improvement": 2.3881927477627565e-06,
+      "oracle_mse": 1.1775161807632317e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "learned": {
+          "frames": 9375,
+          "mean_regret": 6.713164550460208e-08,
+          "over_budget": false,
+          "wrong_windows": 101,
+          "fewer_than_full": 1875
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 2.3881927477627565e-06,
+          "over_budget": true,
+          "wrong_windows": 1618,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 0,
+          "realized_gain": 0.0,
+          "oracle_gain": 0.0,
+          "oracle_regret": 6.713164550460208e-08,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 6.713164550460208e-08,
+        "next_value": 6.713164550460208e-08,
+        "current_risk": 6.713164550460208e-08,
+        "confidence": 6.713164550460208e-08,
+        "oracle": 6.713164550460208e-08
+      }
+    },
+    "36": {
+      "member": "capture24/P036.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.0884437485100188e-06,
+      "reference_improvement": 1.0884427485100186e-05,
+      "oracle_mse": 3.744727139907953e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "learned": {
+          "frames": 9376,
+          "mean_regret": 2.9833834811266915e-07,
+          "over_budget": false,
+          "wrong_windows": 152,
+          "fewer_than_full": 1874
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 1.0884427485100186e-05,
+          "over_budget": true,
+          "wrong_windows": 1481,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 1,
+          "realized_gain": 0.0,
+          "oracle_gain": 9.20976462495054e-09,
+          "oracle_regret": 2.891285834877186e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 2.9833834811266915e-07,
+        "next_value": 2.9833834811266915e-07,
+        "current_risk": 2.9833834811266915e-07,
+        "confidence": 2.9833834811266915e-07,
+        "oracle": 2.891285834877186e-07
+      }
+    },
+    "4": {
+      "member": "capture24/P004.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 6.716073946270966e-06,
+      "reference_improvement": 6.716072946270965e-05,
+      "oracle_mse": 0.00042446445752685076,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11240,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 10
+        },
+        "learned": {
+          "frames": 9378,
+          "mean_regret": 4.4524074515061854e-07,
+          "over_budget": false,
+          "wrong_windows": 236,
+          "fewer_than_full": 1872
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 6.716072946270965e-05,
+          "over_budget": true,
+          "wrong_windows": 1347,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 3,
+          "realized_gain": 7.920368112446674e-07,
+          "oracle_gain": 8.247025997872582e-07,
+          "oracle_regret": 4.1257495660802765e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.4524074515061854e-07,
+        "next_value": 1.2270486007672738e-06,
+        "current_risk": 1.2270486007672738e-06,
+        "confidence": 1.227990845906913e-06,
+        "oracle": 4.1257495660802765e-07
+      }
+    },
+    "145": {
+      "member": "capture24/P145.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 1.5028693419054298e-06,
+      "reference_improvement": 1.5028683419054296e-05,
+      "oracle_mse": 5.547511887691632e-05,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11247,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 3
+        },
+        "learned": {
+          "frames": 9376,
+          "mean_regret": 4.966851235475789e-07,
+          "over_budget": false,
+          "wrong_windows": 244,
+          "fewer_than_full": 1874
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 1.5028683419054296e-05,
+          "over_budget": true,
+          "wrong_windows": 1363,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 1,
+          "realized_gain": 0.0,
+          "oracle_gain": 5.139052735904671e-08,
+          "oracle_regret": 4.452945961885322e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 4.966851235475789e-07,
+        "next_value": 4.452945961885322e-07,
+        "current_risk": 4.452945961885322e-07,
+        "confidence": 4.966851235475789e-07,
+        "oracle": 4.452945961885322e-07
+      }
+    },
+    "147": {
+      "member": "capture24/P147.csv.gz",
+      "original_rows": 180000,
+      "invalid_rows": 0,
+      "strided_rows": 45000,
+      "retained_rows": 45000,
+      "windows": 1875,
+      "budget": 3.022795072571633e-05,
+      "reference_improvement": 0.0003022794972571633,
+      "oracle_mse": 0.001320080762951978,
+      "outcomes": {
+        "next_value": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "current_risk": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "confidence": {
+          "frames": 11234,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 16
+        },
+        "learned": {
+          "frames": 9384,
+          "mean_regret": 5.690539800272551e-07,
+          "over_budget": false,
+          "wrong_windows": 260,
+          "fewer_than_full": 1866
+        },
+        "fixed_count": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "full": {
+          "frames": 11250,
+          "mean_regret": 0.0,
+          "over_budget": false,
+          "wrong_windows": 0,
+          "fewer_than_full": 0
+        },
+        "no_read": {
+          "frames": 0,
+          "mean_regret": 0.0003022794972571633,
+          "over_budget": true,
+          "wrong_windows": 1170,
+          "fewer_than_full": 1875
+        },
+        "same_budget_diagnostic": {
+          "floor": 5,
+          "extra": 9,
+          "realized_gain": 2.9331282233728033e-06,
+          "oracle_gain": 3.014118475206804e-06,
+          "oracle_regret": 4.880637281932541e-07,
+          "oracle_over_budget": false
+        }
+      },
+      "same_count": {
+        "learned": 5.690539800272551e-07,
+        "next_value": 5.478875174663778e-07,
+        "current_risk": 5.478875174663778e-07,
+        "confidence": 3.4990696475948164e-06,
+        "oracle": 4.880637281932541e-07
+      }
+    }
+  }
+}
