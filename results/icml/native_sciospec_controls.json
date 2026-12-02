@@ -1,0 +1,120 @@
+{
+  "steady": {
+    "heldout_diameters_mm": [
+      30,
+      40
+    ],
+    "heldout_radius_files": 6,
+    "heldout_windows": 900,
+    "pilot_windows": 240,
+    "heldout_mse": {
+      "product_mse": 0.16098086422134114,
+      "coupled_mse": 0.14531306873749258
+    },
+    "coupled_over_optimized_independent_mse": 0.9026729322169245,
+    "paired_radius_cluster_interval": [
+      0.8864081933693483,
+      0.9181509788337613
+    ],
+    "coupling_improves_radius_files": 6,
+    "object_mse_ratio": [
+      0.9036766545718286,
+      0.9015890241131589
+    ],
+    "implied_equal_precision_full_upgrade_fraction": 0.09732706778307554,
+    "equal_precision_full_upgrade_fraction_interval": [
+      0.08184902116623871,
+      0.11359180663065171
+    ],
+    "pilot_locked_product_full_upgrade_fraction": 0.08858200281454776,
+    "heldout_mse_ratio_pilot_upgraded_product_over_coupled": 1.0096879663235834,
+    "max_residual_cap_ratio": 1.009999999999972,
+    "max_relative_pilot_gap": 3.458862970013469e-06,
+    "coupled_scalars": 6,
+    "interpolated_independent_scalars": 7.1679248133969065,
+    "interpolated_independent_scalars_interval": [
+      6.982188253994865,
+      7.363101679567821
+    ],
+    "coupled_scalars_saved_fraction": 0.16293764845496794,
+    "coupled_bytes": 52,
+    "interpolated_independent_bytes": 61.34339850717525,
+    "interpolated_independent_bytes_interval": [
+      59.85750603195892,
+      62.90481343654257
+    ],
+    "coupled_bytes_saved_fraction": 0.15231302364316135,
+    "coupled_bytes_with_context": 124,
+    "interpolated_independent_bytes_with_context": 133.34339850717527,
+    "interpolated_independent_bytes_with_context_interval": [
+      131.8575060319589,
+      134.90481343654255
+    ],
+    "coupled_bytes_with_context_saved_fraction": 0.07007019928828717,
+    "product_regret": 0.030263901678601508,
+    "coupled_regret": 0.026938012439344693,
+    "mean_four_loss": 1.1199740952415138,
+    "persistence_loss": 1.7052465952275335,
+    "trend_loss": 2.5174930615095796,
+    "normalization_scale_in_raw_units": 6.321336681195254e-05
+  },
+  "latest": {
+    "heldout_diameters_mm": [
+      30,
+      40
+    ],
+    "heldout_radius_files": 12,
+    "heldout_windows": 810,
+    "pilot_windows": 240,
+    "heldout_mse": {
+      "product_mse": 0.0017164825105206846,
+      "coupled_mse": 0.0010505610054015325
+    },
+    "coupled_over_optimized_independent_mse": 0.6120429418665333,
+    "paired_radius_cluster_interval": [
+      0.590179037277763,
+      0.6382335820677292
+    ],
+    "coupling_improves_radius_files": 12,
+    "object_mse_ratio": [
+      0.6150220321393366,
+      0.6088632592094819
+    ],
+    "implied_equal_precision_full_upgrade_fraction": 0.3879570581334667,
+    "equal_precision_full_upgrade_fraction_interval": [
+      0.3617664179322708,
+      0.409820962722237
+    ],
+    "pilot_locked_product_full_upgrade_fraction": 0.3745615697822662,
+    "heldout_mse_ratio_pilot_upgraded_product_over_coupled": 1.0218865171622575,
+    "max_residual_cap_ratio": 1.0099999999999627,
+    "max_relative_pilot_gap": 5.9641663784780775e-06,
+    "coupled_scalars": 6,
+    "interpolated_independent_scalars": 10.6554846976016,
+    "interpolated_independent_scalars_interval": [
+      10.34119701518725,
+      10.917851552666844
+    ],
+    "coupled_scalars_saved_fraction": 0.43690970704030807,
+    "coupled_bytes": 52,
+    "interpolated_independent_bytes": 89.2438775808128,
+    "interpolated_independent_bytes_interval": [
+      86.729576121498,
+      91.34281242133476
+    ],
+    "coupled_bytes_saved_fraction": 0.41732697626330095,
+    "coupled_bytes_with_context": 148,
+    "interpolated_independent_bytes_with_context": 185.2438775808128,
+    "interpolated_independent_bytes_with_context_interval": [
+      182.72957612149798,
+      187.34281242133477
+    ],
+    "coupled_bytes_with_context_saved_fraction": 0.20105321734352666,
+    "product_regret": 1.0497157567828571e-06,
+    "coupled_regret": 5.296760667804137e-07,
+    "mean_four_loss": 1.1293839421824763,
+    "persistence_loss": 0.0006498630379958161,
+    "trend_loss": 3.71785963414618,
+    "normalization_scale_in_raw_units": 0.0031693171953594674
+  }
+}

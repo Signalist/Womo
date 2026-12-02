@@ -1,0 +1,24 @@
+{
+  "initial": {
+    "reference_wins": {
+      "mean": 0,
+      "persistence": 810,
+      "trend": 0
+    },
+    "median_first_jump_fraction_common_mode": 0.9974918239301409,
+    "first_jump_over_ten_times_subsequent_rms_windows": 798,
+    "max_absolute_reference_loss_discrepancy": 3.9968028886505635e-15
+  },
+  "steady": {
+    "reference_wins": {
+      "mean": 608,
+      "persistence": 168,
+      "trend": 124
+    },
+    "median_first_jump_fraction_common_mode": 0.9977908694313992,
+    "first_jump_over_ten_times_subsequent_rms_windows": 877,
+    "max_absolute_reference_loss_discrepancy": 1.7763568394002505e-15
+  },
+  "latest_anchor_product_over_initial_product_mse": 0.0669042635758722,
+  "latest_anchor_product_over_initial_coupled_mse": 0.07526349643260216
+}

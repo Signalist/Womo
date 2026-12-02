@@ -518,5 +518,16 @@
     "complete_windows_rescored": 8953,
     "independent_numerical_optimization_checks": 24,
     "clean_source_and_product_replay_wall_seconds": 49
+  },
+  "native_sciospec_revision": {
+    "gpu_hours": 0,
+    "publisher_csv_members_redownloaded": 22,
+    "publisher_compressed_member_bytes": 98533441,
+    "uncompressed_selected_csv_bytes": 262391690,
+    "calibration_windows_per_context_rule": 240,
+    "initial_held_out_windows": 810,
+    "steady_held_out_windows": 900,
+    "anchor_control_windows_reusing_initial_holdout": 810,
+    "clean_raw_fetch_replay_and_independent_check_wall_seconds": 161
   }
 }

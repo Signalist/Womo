@@ -723,5 +723,26 @@
     "page_count": 51,
     "main_body_pages": 4,
     "text_members_inspected_for_workspace_identifiers": 399
+  },
+  "native_sciospec_release": {
+    "release_members": 429,
+    "hashes_matched_before_and_after": 428,
+    "archive_sha256": "db1d796f7dd159bbd148109db3d444c8f79dd13e2ad0f52368cd25454906cdcc",
+    "publisher_csv_members_redownloaded": 22,
+    "member_sha256_identical_in_both_raw_replays": 22,
+    "rebuilt_outputs_sha256": {
+      "native_sciospec.json": "a3f63e7168a9b85a5dac5ba47cdedc756d9a75db31b182a597449fe74ffee57f",
+      "native_sciospec_check.json": "1c761c9bea74ad5e2f89cb26faea4b803db0d2a878b90f6ae568749a38c5f11a",
+      "native_sciospec_controls.csv": "d9f33e71bb80cc87a808743d198de0a7415b6e1c2110f75ebacf32bacbc6bc76",
+      "native_sciospec_controls.json": "c679ee2dedeb2d400aa1dc08d097901399415fb4d4c242642be5b4757e749255",
+      "native_sciospec_files.csv": "3875b6d5b984137e13e6481054cb634d6d768645a42729d80aeccb8f1eeb1f14"
+    },
+    "initial_replay_unchanged_after_steady_extension": true,
+    "paper_sha256": "b94a04de26627261b7940b6266c18a32562d71c02d49cfa33407ed21af663eae",
+    "clean_paper_sha256": "a63275f756e182896657d3f97cd1a521c3ff0ca265e4c370c9638d7d71813af9",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 51,
+    "main_body_ends_on_page": 5,
+    "text_members_inspected_for_workspace_identifiers": 410
   }
 }
