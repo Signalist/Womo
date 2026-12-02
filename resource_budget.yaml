@@ -398,3 +398,12 @@ adaptive_cap_linear:
   observed_cpu_seconds: 31.42
   verification: 10182 LPs, 337 exact coactive witnesses, 330 adaptive intervals, parallel margin arithmetic
   gpu: 0
+
+unequal_screen:
+  budget: 240 serial CPU seconds and 12800 solves for the locked pressure panel
+  observed_cpu_seconds: 38.61
+  verification: 12730 Darcy solves, 760 window-cap cases, independent fixed-head and fixed-flow assemblies
+  compatibility_budget: 120 serial CPU seconds and 3200 LPs
+  compatibility_cpu_seconds: 5.04
+  compatibility_verification: 95 nominal solves, 974 LPs, exact distinction for 190 coarse window-schedule records
+  gpu: 0
