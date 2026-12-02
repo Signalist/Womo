@@ -1,0 +1,1602 @@
+[
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13125_0.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00020-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "9f4e6ef5a89b6b27135582b105897462a1906341c1cf8a4b95a419197ac29bbf",
+    "u": {
+      "offset": 335546928,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524216,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13125_0.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00020-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "9f4e6ef5a89b6b27135582b105897462a1906341c1cf8a4b95a419197ac29bbf",
+    "u": {
+      "offset": 422054448,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031736,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13125_20.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00023-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "1dfa270b68abbf57643cb8e40cda9eb0eccd71860d6f38f24e510cd45d2c0ffc",
+    "u": {
+      "offset": 332925456,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902744,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13125_20.0.h5",
+    "window": 1,
+    "start": 3310,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.6,
+    "time_end": 16.795,
+    "file": "foil/hf_dataset/real/data-00023-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "1dfa270b68abbf57643cb8e40cda9eb0eccd71860d6f38f24e510cd45d2c0ffc",
+    "u": {
+      "offset": 433850896,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 956828184,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13906_0.0.h5",
+    "window": 0,
+    "start": 2770,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 13.9,
+    "time_end": 14.095,
+    "file": "foil/hf_dataset/real/data-00025-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "781ace28014361a888f16db194a0faba5795b07f93dfe0e12237485783546773",
+    "u": {
+      "offset": 363072040,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 886049328,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13906_0.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00025-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "781ace28014361a888f16db194a0faba5795b07f93dfe0e12237485783546773",
+    "u": {
+      "offset": 419433000,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410288,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13906_20.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00028-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "e98588b3a31e6b90064fd8dbd1bcec1baf263dfbe585fdc1039d2faae386d252",
+    "u": {
+      "offset": 335546928,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524216,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "13906_20.0.h5",
+    "window": 1,
+    "start": 2700,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 13.55,
+    "time_end": 13.745,
+    "file": "foil/hf_dataset/real/data-00028-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "e98588b3a31e6b90064fd8dbd1bcec1baf263dfbe585fdc1039d2faae386d252",
+    "u": {
+      "offset": 353897008,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 876874296,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "2968_0.0.h5",
+    "window": 0,
+    "start": 2490,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.5,
+    "time_end": 12.695,
+    "file": "foil/hf_dataset/real/data-00054-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "492782858513a982179215af053e683f590fb8fba1f06a8b0d635c1467d5feeb",
+    "u": {
+      "offset": 326371864,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 849349152,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "2968_0.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00054-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "492782858513a982179215af053e683f590fb8fba1f06a8b0d635c1467d5feeb",
+    "u": {
+      "offset": 419432984,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410272,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "2968_20.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00057-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "265b828d85cf9eedb9e7eaf82ca9d3b922c21207c134438d6ad34ad77f38e6d1",
+    "u": {
+      "offset": 332925480,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902768,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "2968_20.0.h5",
+    "window": 1,
+    "start": 3250,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.3,
+    "time_end": 16.495,
+    "file": "foil/hf_dataset/real/data-00057-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "265b828d85cf9eedb9e7eaf82ca9d3b922c21207c134438d6ad34ad77f38e6d1",
+    "u": {
+      "offset": 425986600,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 948963888,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "4531_0.0.h5",
+    "window": 0,
+    "start": 2490,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.5,
+    "time_end": 12.695,
+    "file": "foil/hf_dataset/real/data-00064-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "ea26beaca30452373a63c5ae373e01fe97b590406231946f94862be400ff3a7a",
+    "u": {
+      "offset": 326371888,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 849349176,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "4531_0.0.h5",
+    "window": 1,
+    "start": 2990,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 15.0,
+    "time_end": 15.195,
+    "file": "foil/hf_dataset/real/data-00064-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "ea26beaca30452373a63c5ae373e01fe97b590406231946f94862be400ff3a7a",
+    "u": {
+      "offset": 391907888,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 914885176,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "4531_20.0.h5",
+    "window": 0,
+    "start": 3000,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 15.05,
+    "time_end": 15.245,
+    "file": "foil/hf_dataset/real/data-00067-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "3c25a9b94e7c69591af8424fa931d21205a28f4e3772aa9f080430585b02d56d",
+    "u": {
+      "offset": 393218576,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 916195864,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "4531_20.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00067-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "3c25a9b94e7c69591af8424fa931d21205a28f4e3772aa9f080430585b02d56d",
+    "u": {
+      "offset": 419432976,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410264,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "6875_20.0.h5",
+    "window": 0,
+    "start": 2220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 11.15,
+    "time_end": 11.345,
+    "file": "foil/hf_dataset/real/data-00081-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7e0ec5fb4904a59f74f688eda30b968bf5f6ed4e4073faf1d8f4c7380134ca46",
+    "u": {
+      "offset": 290982440,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 813959728,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "6875_20.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00081-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7e0ec5fb4904a59f74f688eda30b968bf5f6ed4e4073faf1d8f4c7380134ca46",
+    "u": {
+      "offset": 419433000,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410288,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "6875_5.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00082-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "e7835b42d7b91950110169585cb6eaee16906de69997554b2f7bcb8a12588a76",
+    "u": {
+      "offset": 335546904,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524192,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "6875_5.0.h5",
+    "window": 1,
+    "start": 3560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 17.85,
+    "time_end": 18.045,
+    "file": "foil/hf_dataset/real/data-00082-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "e7835b42d7b91950110169585cb6eaee16906de69997554b2f7bcb8a12588a76",
+    "u": {
+      "offset": 466618904,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 989596192,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "8437_0.0.h5",
+    "window": 0,
+    "start": 2750,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 13.8,
+    "time_end": 13.995,
+    "file": "foil/hf_dataset/real/data-00088-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "63f6a2ad4da98c2a54b07c1d020c67d740c0f3b9df571fc4ec22436bbf28fa72",
+    "u": {
+      "offset": 360450608,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 883427896,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "8437_0.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00088-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "63f6a2ad4da98c2a54b07c1d020c67d740c0f3b9df571fc4ec22436bbf28fa72",
+    "u": {
+      "offset": 419433008,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410296,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "8437_20.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00091-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cec6d3560ce79e259f4edeb83fca86e9f8e64191fee1d49bd7ae2b65608a7468",
+    "u": {
+      "offset": 332925456,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902744,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "cal",
+    "sim": "8437_20.0.h5",
+    "window": 1,
+    "start": 3310,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.6,
+    "time_end": 16.795,
+    "file": "foil/hf_dataset/real/data-00091-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cec6d3560ce79e259f4edeb83fca86e9f8e64191fee1d49bd7ae2b65608a7468",
+    "u": {
+      "offset": 433850896,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 956828184,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "10000_10.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00001-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "58bc1853b79eaa10d2c5ca309ef08604383b6b2afb6cd52596c47086d7c39252",
+    "u": {
+      "offset": 332925480,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902768,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "10000_10.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00001-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "58bc1853b79eaa10d2c5ca309ef08604383b6b2afb6cd52596c47086d7c39252",
+    "u": {
+      "offset": 422054440,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031728,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "10781_10.0.h5",
+    "window": 0,
+    "start": 2580,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.95,
+    "time_end": 13.145,
+    "file": "foil/hf_dataset/real/data-00006-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "15c44e1d6b5717f574797f4b3694625bab7e9f2830e2e1387ff50cf17e9ab59a",
+    "u": {
+      "offset": 338168344,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 861145632,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "10781_10.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00006-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "15c44e1d6b5717f574797f4b3694625bab7e9f2830e2e1387ff50cf17e9ab59a",
+    "u": {
+      "offset": 419432984,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410272,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "11562_0.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00010-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "1913071714eed3ce1a926c40666c8675fa6a7758e874d397c0ed0e409c7a69af",
+    "u": {
+      "offset": 332925464,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902752,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "11562_0.0.h5",
+    "window": 1,
+    "start": 3280,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.45,
+    "time_end": 16.645,
+    "file": "foil/hf_dataset/real/data-00010-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "1913071714eed3ce1a926c40666c8675fa6a7758e874d397c0ed0e409c7a69af",
+    "u": {
+      "offset": 429918744,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 952896032,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "11562_10.0.h5",
+    "window": 0,
+    "start": 2500,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.55,
+    "time_end": 12.745,
+    "file": "foil/hf_dataset/real/data-00011-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "5797ff232299d1a26129324da3f71b0fd262fce87ed31c5ac9fab12e76247da1",
+    "u": {
+      "offset": 327682576,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 850659864,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "11562_10.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00011-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "5797ff232299d1a26129324da3f71b0fd262fce87ed31c5ac9fab12e76247da1",
+    "u": {
+      "offset": 422054416,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031704,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "12343_0.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00015-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "efd3412f9eae46df31819071dd61e823728206b3205b85fd4f98f8ad73816f7a",
+    "u": {
+      "offset": 332925456,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902744,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "12343_0.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00015-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "efd3412f9eae46df31819071dd61e823728206b3205b85fd4f98f8ad73816f7a",
+    "u": {
+      "offset": 422054416,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031704,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "12343_10.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00016-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "22ac2649e6c9d5682912ef3f123a6752f2dcc9f398548a12923df551a7e5a76f",
+    "u": {
+      "offset": 332925488,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902776,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "12343_10.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00016-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "22ac2649e6c9d5682912ef3f123a6752f2dcc9f398548a12923df551a7e5a76f",
+    "u": {
+      "offset": 422054448,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031736,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "14687_20.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00033-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "b7e247330af12e9ef1a3169d873adcd9202a434c4bd7380e3e8f29a3b235108f",
+    "u": {
+      "offset": 332925480,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902768,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "14687_20.0.h5",
+    "window": 1,
+    "start": 3240,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.25,
+    "time_end": 16.445,
+    "file": "foil/hf_dataset/real/data-00033-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "b7e247330af12e9ef1a3169d873adcd9202a434c4bd7380e3e8f29a3b235108f",
+    "u": {
+      "offset": 424675880,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 947653168,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "15468_0.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00034-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "fe19c869962b01638d49bb2efdc639eb1b574ae0fe5fb7eb3720393b8b9e94e1",
+    "u": {
+      "offset": 335546904,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524192,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "15468_0.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00034-of-00098.arrow",
+    "file_size": 1046513488,
+    "shard_sha256": "fe19c869962b01638d49bb2efdc639eb1b574ae0fe5fb7eb3720393b8b9e94e1",
+    "u": {
+      "offset": 422054424,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031712,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "16250_10.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00040-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "84fb3d58084369fc3e668002d8421145b73603df8b8ffff5591194ea692be7de",
+    "u": {
+      "offset": 335546928,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524216,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "16250_10.0.h5",
+    "window": 1,
+    "start": 3240,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.25,
+    "time_end": 16.445,
+    "file": "foil/hf_dataset/real/data-00040-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "84fb3d58084369fc3e668002d8421145b73603df8b8ffff5591194ea692be7de",
+    "u": {
+      "offset": 424675888,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 947653176,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "17031_10.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00045-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7bdfd00adf474b830dc53cc424362d45a7b750f1fd07c29e487f26eb668347f7",
+    "u": {
+      "offset": 332925480,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902768,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "17031_10.0.h5",
+    "window": 1,
+    "start": 3180,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 15.95,
+    "time_end": 16.145,
+    "file": "foil/hf_dataset/real/data-00045-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "7bdfd00adf474b830dc53cc424362d45a7b750f1fd07c29e487f26eb668347f7",
+    "u": {
+      "offset": 416811560,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 939788848,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "17812_15.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00051-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "da2a70b92f295b15563ccf1c9bf7b30d9da91256248f74fb84d71e8a64a941c9",
+    "u": {
+      "offset": 332925456,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902744,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "17812_15.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00051-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "da2a70b92f295b15563ccf1c9bf7b30d9da91256248f74fb84d71e8a64a941c9",
+    "u": {
+      "offset": 419432976,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410264,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "3750_0.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00059-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cd473834436f3ecd12f1f17b6348143c9b023d31a20ac0019910f14ed136c7b9",
+    "u": {
+      "offset": 332925456,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902744,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "3750_0.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00059-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "cd473834436f3ecd12f1f17b6348143c9b023d31a20ac0019910f14ed136c7b9",
+    "u": {
+      "offset": 422054416,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031704,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "3750_10.0.h5",
+    "window": 0,
+    "start": 2520,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.65,
+    "time_end": 12.845,
+    "file": "foil/hf_dataset/real/data-00060-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "def930534501e715266e3256a6e7c988f07e7fb083803fed5220816ab5500532",
+    "u": {
+      "offset": 330304048,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 853281336,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "3750_10.0.h5",
+    "window": 1,
+    "start": 3240,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.25,
+    "time_end": 16.445,
+    "file": "foil/hf_dataset/real/data-00060-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "def930534501e715266e3256a6e7c988f07e7fb083803fed5220816ab5500532",
+    "u": {
+      "offset": 424675888,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 947653176,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "5312_0.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00069-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "e00d55735482cde45869b893e01c5fd05517380f49515688e95d9c818256bf43",
+    "u": {
+      "offset": 335546920,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524208,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "5312_0.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00069-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "e00d55735482cde45869b893e01c5fd05517380f49515688e95d9c818256bf43",
+    "u": {
+      "offset": 419433000,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410288,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "5312_10.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00070-of-00098.arrow",
+    "file_size": 1046513496,
+    "shard_sha256": "0ae8dbdac354724b7134cd9376b84e53da18bdd192256f76e82d6567d5ba2bd3",
+    "u": {
+      "offset": 335546912,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524200,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "5312_10.0.h5",
+    "window": 1,
+    "start": 3160,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 15.85,
+    "time_end": 16.045,
+    "file": "foil/hf_dataset/real/data-00070-of-00098.arrow",
+    "file_size": 1046513496,
+    "shard_sha256": "0ae8dbdac354724b7134cd9376b84e53da18bdd192256f76e82d6567d5ba2bd3",
+    "u": {
+      "offset": 414190112,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 937167400,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "5312_20.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00072-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "3bc3b8b809a08cc0426401f76bfe287b43327c4372b63079f11f794f9339a706",
+    "u": {
+      "offset": 332925488,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902776,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "5312_20.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00072-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "3bc3b8b809a08cc0426401f76bfe287b43327c4372b63079f11f794f9339a706",
+    "u": {
+      "offset": 422054448,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031736,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "6093_10.0.h5",
+    "window": 0,
+    "start": 2540,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.75,
+    "time_end": 12.945,
+    "file": "foil/hf_dataset/real/data-00075-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "155b0c07113b6b9f3257cbf8c3de1cc70cb74773010a37707eb523519ed49a4d",
+    "u": {
+      "offset": 332925456,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 855902744,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "6093_10.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00075-of-00098.arrow",
+    "file_size": 1046513464,
+    "shard_sha256": "155b0c07113b6b9f3257cbf8c3de1cc70cb74773010a37707eb523519ed49a4d",
+    "u": {
+      "offset": 422054416,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031704,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "7656_10.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00084-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "09ad9952490891e0d0ac0beabc3c710bfa70279e810663488a55007898bcde09",
+    "u": {
+      "offset": 335546928,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524216,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "7656_10.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00084-of-00098.arrow",
+    "file_size": 1046513576,
+    "shard_sha256": "09ad9952490891e0d0ac0beabc3c710bfa70279e810663488a55007898bcde09",
+    "u": {
+      "offset": 422054448,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031736,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "9218_0.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00093-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "f8a636928baf2d77b00afddeb8c66695892a467365eeae4139327164e06a29ae",
+    "u": {
+      "offset": 335546920,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524208,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "9218_0.0.h5",
+    "window": 1,
+    "start": 3220,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.15,
+    "time_end": 16.345,
+    "file": "foil/hf_dataset/real/data-00093-of-00098.arrow",
+    "file_size": 1046513504,
+    "shard_sha256": "f8a636928baf2d77b00afddeb8c66695892a467365eeae4139327164e06a29ae",
+    "u": {
+      "offset": 422054440,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 945031728,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "9218_20.0.h5",
+    "window": 0,
+    "start": 2560,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 12.85,
+    "time_end": 13.045,
+    "file": "foil/hf_dataset/real/data-00096-of-00098.arrow",
+    "file_size": 1046513472,
+    "shard_sha256": "f55c446fdc21a09751e4a2cda340a70bd288041a0ae182dd4eccffd17f471f63",
+    "u": {
+      "offset": 335546888,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 858524176,
+      "size": 5242880
+    }
+  },
+  {
+    "scene": "foil",
+    "phase": "test",
+    "sim": "9218_20.0.h5",
+    "window": 1,
+    "start": 3200,
+    "shape": [
+      40,
+      128,
+      256
+    ],
+    "time_start": 16.05,
+    "time_end": 16.245,
+    "file": "foil/hf_dataset/real/data-00096-of-00098.arrow",
+    "file_size": 1046513472,
+    "shard_sha256": "f55c446fdc21a09751e4a2cda340a70bd288041a0ae182dd4eccffd17f471f63",
+    "u": {
+      "offset": 419432968,
+      "size": 5242880
+    },
+    "v": {
+      "offset": 942410256,
+      "size": 5242880
+    }
+  }
+]
