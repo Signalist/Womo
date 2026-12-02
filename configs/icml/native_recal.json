@@ -1,0 +1,391 @@
+{
+  "parent_locks": {
+    "native_menu_fit.json": "e7278eb53693de5b0aa99e69d84e48f97063f296f89f5af5e2d2f826ef5318c6",
+    "joint_decode_weather_lock.json": "392e4658a1dcf300df1c3073554de769e45b11edaa3e8879b29d60de27065a18",
+    "native_report_physical.json": "76cfd7fca6e4e1f7ec6366661c43a662d7fce790e0aa102df514c56150c8197b",
+    "native_exchange_physical.json": "9f299c4836cecd5343adfe8fde17d04385b3df98f48110e00389ce00bcd94776",
+    "twin_native_noise_fit.json": "b3864571f6d4e9a4bda58ec008773960ae89d4dab87048013d43d20cc0dbef3c",
+    "native_stop.json": "d9f83c823d3fa11679641db7eb29324cfaeedaef6bebe0ff6462f37c84285b17",
+    "native_chrono.json": "bcfed98ca041b8773b4834734b9903a951ac3204e10d6ab93520ab1690b6c10a",
+    "native_bounded.json": "3a963820a9a9f22bebcb47a5915a981cd79f0ebc841c6a0bf7d1bea11a398322"
+  },
+  "publisher_index_sha256": "5fe395037be34b8bee942a559a452d67344a42aa6011acd7ada34c16d88910fa",
+  "publisher_station_table_sha256": "3835376d8e27562a93546b82354dbeed0e9caf2091fb85046ffdf66b1beebef0",
+  "alpha": 0.1,
+  "seed": 68117,
+  "bootstrap_seed": 93301,
+  "calibration_sizes": [
+    9,
+    18
+  ],
+  "weather": [
+    [
+      "Weather Station",
+      "sisa2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "gelo1",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "gtlm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "ygnn6",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "cygm4",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "coxa2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "pclm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "barn6",
+      2025
+    ],
+    [
+      "Weather Station",
+      "lcna2",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "mdxa2",
+      2025
+    ],
+    [
+      "Weather Station",
+      "sipf1",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "slvm5",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "fptm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "sblm4",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "mrna2",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "jmla2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "rprn6",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "sptm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "tawm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "whri2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "pwaw3",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "bigm4",
+      2025
+    ],
+    [
+      "Weather Station",
+      "prta2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "cblo1",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "nabm4",
+      2025
+    ],
+    [
+      "Weather Station",
+      "eroa2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "olcn6",
+      2025
+    ],
+    [
+      "Weather Station",
+      "abya2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "grmm4",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "icya2",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "hmsa2",
+      2025
+    ],
+    [
+      "Weather Station",
+      "cdea2",
+      2025
+    ],
+    [
+      "Weather Station",
+      "gslm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "pngw3",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "ptla2",
+      2025
+    ],
+    [
+      "Weather Station",
+      "npdw3",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "sjom4",
+      2025
+    ],
+    [
+      "Weather Station",
+      "sdia2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "otnm4",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "tkea2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "prim4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "bsbm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "cnii2",
+      2025
+    ],
+    [
+      "Weather Station",
+      "wats1",
+      2025
+    ],
+    [
+      "Weather Station",
+      "cspa2",
+      2025
+    ],
+    [
+      "Weather Station",
+      "pbpa2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "bhri3",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "sxhw3",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "mrya2",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "cbrw3",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "gtrm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "clsm4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "meem4",
+      2025
+    ],
+    [
+      "GLOS Weather Station",
+      "hhlo1",
+      2025
+    ],
+    [
+      "Fixed Structure Weather Station",
+      "nkla2",
+      2025
+    ]
+  ],
+  "physical": [
+    "CO-010",
+    "CO-090",
+    "Ea-020",
+    "Me-070",
+    "Me-020",
+    "Ea-040",
+    "Me-060",
+    "CO-060",
+    "Ey-030",
+    "Me-090",
+    "Ey-020",
+    "Me-030",
+    "Ea-010",
+    "Ey-080",
+    "Ea-050",
+    "Ea-100",
+    "Me-010",
+    "Ea-030",
+    "Ey-060",
+    "Ey-050",
+    "Ea-080",
+    "CO-040",
+    "CO-100",
+    "Ea-070",
+    "Ey-070",
+    "Me-080",
+    "CO-050",
+    "Me-100",
+    "CO-070",
+    "CO-020",
+    "Ey-090",
+    "Ea-090",
+    "CO-030",
+    "Me-040",
+    "Ey-040",
+    "Me-050",
+    "Ey-010",
+    "Ey-100",
+    "CO-080",
+    "Ea-060"
+  ],
+  "gas_board": 5,
+  "gas_coordinates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    18,
+    19,
+    20,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32
+  ],
+  "source_cutoffs": {
+    "weather": 6.353076350945554,
+    "physical": 19.07078772903283
+  },
+  "raw_bounds": [
+    [
+      0,
+      850,
+      -80
+    ],
+    [
+      100,
+      1100,
+      65
+    ]
+  ],
+  "raw_center": [
+    8,
+    1013,
+    15
+  ],
+  "raw_scale": [
+    5,
+    8,
+    4
+  ],
+  "box_regret_levels": [
+    0.0,
+    0.001
+  ]
+}
