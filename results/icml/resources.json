@@ -934,5 +934,14 @@
     "paid_sites_per_frame": 480,
     "new_training_runs": 0,
     "cold_workdir_raw_download_repeated": true
+  },
+  "weighted_audit": {
+    "gpu_hours": 0,
+    "protocol_rounds": 2,
+    "new_weather_archives": 94,
+    "new_velocity_blocks": 16,
+    "new_velocity_bytes": 50331648,
+    "calibration_round_reused": true,
+    "finite_compositions_checked": 660
   }
 }

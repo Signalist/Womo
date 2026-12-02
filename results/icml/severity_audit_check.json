@@ -1,0 +1,88 @@
+{
+  "finite": {
+    "graded_composition_designs": 660,
+    "nontrivial_refined_endpoints": 64
+  },
+  "archives": {
+    "severity_audit": {
+      "weather": {
+        "severity": {
+          "reserve": 1496,
+          "weighted_capture": 0.5397617400502814,
+          "count_capture": 0.5877373011800924
+        },
+        "count": {
+          "reserve": 880,
+          "weighted_capture": 0.5793887916487811,
+          "count_capture": 0.6246793227296049
+        }
+      },
+      "shear_flow": {
+        "severity": {
+          "reserve": 512,
+          "weighted_capture": 0.949956982621034,
+          "count_capture": 0.9166666666666666
+        },
+        "count": {
+          "reserve": 512,
+          "weighted_capture": 0.949956982621034,
+          "count_capture": 0.9166666666666666
+        }
+      },
+      "planetswe": {
+        "severity": {
+          "reserve": 512,
+          "weighted_capture": 0.7734766136082175,
+          "count_capture": 0.8563049853372434,
+          "exact_zero_hit_certificate": 0.5101066125162343,
+          "exact_zero_hit_count_limit": 50
+        },
+        "count": {
+          "reserve": 494,
+          "weighted_capture": 0.7734766136082175,
+          "count_capture": 0.8563049853372434,
+          "exact_zero_hit_certificate": 0.5003028109630213,
+          "exact_zero_hit_count_limit": 52
+        }
+      }
+    },
+    "severity_confirmation": {
+      "weather": {
+        "severity": {
+          "reserve": 1545,
+          "weighted_capture": 0.5913222789632425,
+          "count_capture": 0.602847324496809
+        },
+        "count": {
+          "reserve": 927,
+          "weighted_capture": 0.6234868186640586,
+          "count_capture": 0.6325478645066274
+        }
+      },
+      "shear_flow": {
+        "severity": {
+          "reserve": 512,
+          "weighted_capture": 0.7587476561585335,
+          "count_capture": 0.8615916955017301
+        },
+        "count": {
+          "reserve": 512,
+          "weighted_capture": 0.7587476561585335,
+          "count_capture": 0.8615916955017301
+        }
+      },
+      "planetswe": {
+        "severity": {
+          "reserve": 512,
+          "weighted_capture": 0.7537120987948277,
+          "count_capture": 0.8856382978723404
+        },
+        "count": {
+          "reserve": 475,
+          "weighted_capture": 0.7538992681463197,
+          "count_capture": 0.8882978723404256
+        }
+      }
+    }
+  }
+}

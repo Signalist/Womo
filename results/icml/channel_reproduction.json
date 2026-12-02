@@ -1285,5 +1285,15 @@
     "clean_package_replayed_fitting_and_all_test_score_arithmetic": true,
     "pages": 14,
     "rebuilt_text_and_60_dpi_pixels_matched": true
+  },
+  "severity_audit_release": {
+    "archive_sha256": "6689459954638d22b1d26a5cc15d62d6cde055bcf94d7edca07b1c6f2c4db660",
+    "members": 186,
+    "verified_payloads": 185,
+    "fresh_weather_archives": 141,
+    "fresh_velocity_blocks": 24,
+    "independent_directory_replay": "severity-audit",
+    "pages": 16,
+    "matching_extracted_text_and_60_dpi_pixels": true
   }
 }

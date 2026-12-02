@@ -1,0 +1,364 @@
+{
+  "weather": {
+    "windows": 28256,
+    "budget": 7064,
+    "oracle": 870.5817502261344,
+    "uncapped_oracle": 19.823318254018645,
+    "count_oracle": 3898,
+    "clipped_count": 190,
+    "positive_count": 3898,
+    "policies": {
+      "severity": {
+        "pilot": 430.5382180040149,
+        "reserve": 1496,
+        "corrected": 469.9067203580787,
+        "oracle_center": 815.8541558871193,
+        "expanded_tail": 370.36879092501283,
+        "radius": 503.8909600413176,
+        "upper": 1319.745115928437,
+        "total_only_upper": 1319.745115928437,
+        "fraction": 0.5397617400502824,
+        "certificate": 0.35605869246009725,
+        "total_only_certificate": 0.35605869246009725,
+        "uncapped_fraction": 0.518754558215565,
+        "count_fraction": 0.5877373011800924,
+        "count_certificate": 0.5525808007718283
+      },
+      "count": {
+        "pilot": 2119,
+        "reserve": 880,
+        "corrected": 504.40530829500204,
+        "oracle_center": 842.0033470816784,
+        "expanded_tail": 351.616832394277,
+        "radius": 716.1443910826828,
+        "upper": 1558.1477381643613,
+        "total_only_upper": 1558.1477381643613,
+        "fraction": 0.5793887916487823,
+        "certificate": 0.32372110547696653,
+        "total_only_certificate": 0.32372110547696653,
+        "uncapped_fraction": 0.555424072285319,
+        "count_fraction": 0.6246793227296049,
+        "count_certificate": 0.5566986739826246
+      },
+      "direct": {
+        "corrected": 547.4908723328556,
+        "certificate": 0.0775043703755458,
+        "fraction": 0.6288793352153825,
+        "uncapped_fraction": 0.6124217445202299,
+        "count_fraction": 0.6718830169317599
+      }
+    },
+    "passes": false,
+    "eligible_groups": 46
+  },
+  "shear_flow": {
+    "windows": 8192,
+    "budget": 2048,
+    "oracle": 105.04537749363217,
+    "uncapped_oracle": 0.03280553189416327,
+    "count_oracle": 276,
+    "clipped_count": 80,
+    "positive_count": 276,
+    "policies": {
+      "severity": {
+        "pilot": 98.89647315935458,
+        "reserve": 512,
+        "corrected": 99.78858984213832,
+        "oracle_center": 110.49399003554328,
+        "expanded_tail": 11.597516876188678,
+        "radius": 260.05195531226695,
+        "upper": 370.54594534781023,
+        "total_only_upper": 370.54594534781023,
+        "fraction": 0.9499569826210342,
+        "certificate": 0.2693015295268512,
+        "total_only_certificate": 0.2693015295268512,
+        "uncapped_fraction": 0.9808515968407118,
+        "count_fraction": 0.9166666666666666,
+        "count_certificate": 0.6277915632754343
+      },
+      "count": {
+        "pilot": 248,
+        "reserve": 512,
+        "corrected": 99.78858984213832,
+        "oracle_center": 110.49399003554328,
+        "expanded_tail": 11.597516876188678,
+        "radius": 260.05195531226695,
+        "upper": 370.54594534781023,
+        "total_only_upper": 370.54594534781023,
+        "fraction": 0.9499569826210342,
+        "certificate": 0.2693015295268512,
+        "total_only_certificate": 0.2693015295268512,
+        "uncapped_fraction": 0.9808515968407118,
+        "count_fraction": 0.9166666666666666,
+        "count_certificate": 0.6277915632754343
+      },
+      "direct": {
+        "corrected": 103.3936200299795,
+        "certificate": 0.05048516603026343,
+        "fraction": 0.9842757720228784,
+        "uncapped_fraction": 0.9904966243988907,
+        "count_fraction": 0.9347826086956522
+      }
+    },
+    "passes": false,
+    "eligible_groups": 4
+  },
+  "planetswe": {
+    "windows": 8192,
+    "budget": 2048,
+    "oracle": 67.31040335590319,
+    "uncapped_oracle": 17.53193800347146,
+    "count_oracle": 341,
+    "clipped_count": 21,
+    "positive_count": 341,
+    "policies": {
+      "severity": {
+        "pilot": 52.06302284832725,
+        "reserve": 512,
+        "corrected": 52.06302284832726,
+        "oracle_center": 52.06302284832724,
+        "expanded_tail": 0.0,
+        "radius": 248.9495706246664,
+        "upper": 301.0125934729936,
+        "total_only_upper": 301.0125934729937,
+        "fraction": 0.7734766136082184,
+        "certificate": 0.17295961689721887,
+        "total_only_certificate": 0.17295961689721884,
+        "uncapped_fraction": 0.7756813477737686,
+        "count_fraction": 0.8563049853372434,
+        "count_certificate": 0.8538011695906432
+      },
+      "count": {
+        "pilot": 292,
+        "reserve": 494,
+        "corrected": 52.06302284832726,
+        "oracle_center": 52.06302284832724,
+        "expanded_tail": 0.0,
+        "radius": 257.32283553511917,
+        "upper": 309.3858583834464,
+        "total_only_upper": 309.3858583834464,
+        "fraction": 0.7734766136082184,
+        "certificate": 0.16827861208769737,
+        "total_only_certificate": 0.16827861208769737,
+        "uncapped_fraction": 0.7756813477737686,
+        "count_fraction": 0.8563049853372434,
+        "count_certificate": 0.8488372093023255
+      },
+      "direct": {
+        "corrected": 60.25262122522895,
+        "certificate": 0.029420225207631323,
+        "fraction": 0.8951457459947717,
+        "uncapped_fraction": 0.9210236829533124,
+        "count_fraction": 0.9178885630498533
+      }
+    },
+    "passes": false,
+    "eligible_groups": 4
+  },
+  "dense_control": [
+    {
+      "windows": 16384,
+      "budget": 4096,
+      "oracle": 1843.2000000000005,
+      "uncapped_oracle": 1843.2000000000005,
+      "count_oracle": 4096,
+      "clipped_count": 0,
+      "positive_count": 16384,
+      "policies": {
+        "severity": {
+          "pilot": 1382.4000000000003,
+          "reserve": 589,
+          "corrected": 1730.4000000000005,
+          "oracle_center": 1843.1999999999884,
+          "expanded_tail": 3328.5623938879457,
+          "radius": 1408.2387541354478,
+          "upper": 3251.4387541354363,
+          "total_only_upper": 4096,
+          "fraction": 0.9388020833333334,
+          "certificate": 0.5321951698457003,
+          "total_only_certificate": 0.42246093750000013,
+          "uncapped_fraction": 0.9388020833333334,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "count": {
+          "pilot": 3072,
+          "reserve": 451,
+          "corrected": 1755.6500000000005,
+          "oracle_center": 1843.1999999999907,
+          "expanded_tail": 3259.6022172949006,
+          "radius": 1625.5595652226705,
+          "upper": 3468.759565222661,
+          "total_only_upper": 4096,
+          "fraction": 0.9525010850694445,
+          "certificate": 0.5061319376534259,
+          "total_only_certificate": 0.42862548828125013,
+          "uncapped_fraction": 0.9525010850694445,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "direct": {
+          "corrected": 1843.2000000000005,
+          "certificate": 0.4500000000000001,
+          "fraction": 1.0,
+          "uncapped_fraction": 1.0,
+          "count_fraction": 1.0
+        }
+      },
+      "passes": true
+    },
+    {
+      "windows": 65536,
+      "budget": 16384,
+      "oracle": 7372.800000000002,
+      "uncapped_oracle": 7372.800000000002,
+      "count_oracle": 16384,
+      "clipped_count": 0,
+      "positive_count": 65536,
+      "policies": {
+        "severity": {
+          "pilot": 5529.600000000001,
+          "reserve": 1483,
+          "corrected": 7086.800000000001,
+          "oracle_center": 7372.800000000176,
+          "expanded_tail": 13020.672454484155,
+          "radius": 3262.982894974971,
+          "upper": 10635.782894975146,
+          "total_only_upper": 16384,
+          "fraction": 0.961208767361111,
+          "certificate": 0.6663167225186728,
+          "total_only_certificate": 0.43254394531250007,
+          "uncapped_fraction": 0.961208767361111,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "count": {
+          "pilot": 12288,
+          "reserve": 1136,
+          "corrected": 7151.000000000002,
+          "oracle_center": 7361.763380281902,
+          "expanded_tail": 12811.045070422533,
+          "radius": 3746.49286797426,
+          "upper": 11108.256248256163,
+          "total_only_upper": 16384,
+          "fraction": 0.9699164496527778,
+          "certificate": 0.6437554050054082,
+          "total_only_certificate": 0.4364624023437501,
+          "uncapped_fraction": 0.9699164496527778,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "direct": {
+          "corrected": 7372.800000000002,
+          "certificate": 0.4500000000000001,
+          "fraction": 1.0,
+          "uncapped_fraction": 1.0,
+          "count_fraction": 1.0
+        }
+      },
+      "passes": true
+    },
+    {
+      "windows": 262144,
+      "budget": 65536,
+      "oracle": 29491.200000000008,
+      "uncapped_oracle": 29491.200000000008,
+      "count_oracle": 65536,
+      "clipped_count": 0,
+      "positive_count": 262144,
+      "policies": {
+        "severity": {
+          "pilot": 22118.400000000005,
+          "reserve": 3735,
+          "corrected": 28755.850000000006,
+          "oracle_center": 29461.979638550783,
+          "expanded_tail": 50710.64851405623,
+          "radius": 7749.157403647815,
+          "upper": 37211.1370421986,
+          "total_only_upper": 65536,
+          "fraction": 0.975065443250868,
+          "certificate": 0.7727753647352933,
+          "total_only_certificate": 0.4387794494628907,
+          "uncapped_fraction": 0.975065443250868,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "count": {
+          "pilot": 49152,
+          "reserve": 2863,
+          "corrected": 28923.800000000007,
+          "oracle_center": 29417.077314002716,
+          "expanded_tail": 50230.04451624171,
+          "radius": 8880.683162335386,
+          "upper": 38297.7604763381,
+          "total_only_upper": 65536,
+          "fraction": 0.9807603624131944,
+          "certificate": 0.7552347615174598,
+          "total_only_certificate": 0.4413421630859376,
+          "uncapped_fraction": 0.9807603624131944,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "direct": {
+          "corrected": 29491.200000000008,
+          "certificate": 0.4500000000000001,
+          "fraction": 1.0,
+          "uncapped_fraction": 1.0,
+          "count_fraction": 1.0
+        }
+      },
+      "passes": true
+    },
+    {
+      "windows": 1048576,
+      "budget": 262144,
+      "oracle": 117964.79999999993,
+      "uncapped_oracle": 117964.79999999993,
+      "count_oracle": 262144,
+      "clipped_count": 0,
+      "positive_count": 1048576,
+      "policies": {
+        "severity": {
+          "pilot": 88473.59999999998,
+          "reserve": 9412,
+          "corrected": 116104.89999999994,
+          "oracle_center": 117846.71155977016,
+          "expanded_tail": 200863.51699957502,
+          "radius": 18862.432720769764,
+          "upper": 136709.14428053994,
+          "total_only_upper": 262144,
+          "fraction": 0.9842334323459202,
+          "certificate": 0.8492840812589817,
+          "total_only_certificate": 0.4429050445556638,
+          "uncapped_fraction": 0.9842334323459202,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "count": {
+          "pilot": 196608,
+          "reserve": 7213,
+          "corrected": 116535.99999999994,
+          "oracle_center": 117939.1361500677,
+          "expanded_tail": 199929.66134063495,
+          "radius": 21605.301390976296,
+          "upper": 139544.437541044,
+          "total_only_upper": 262144,
+          "fraction": 0.987887912326389,
+          "certificate": 0.8351174869705815,
+          "total_only_certificate": 0.4445495605468748,
+          "uncapped_fraction": 0.987887912326389,
+          "count_fraction": 1.0,
+          "count_certificate": 1.0
+        },
+        "direct": {
+          "corrected": 117964.79999999993,
+          "certificate": 0.44999999999999973,
+          "fraction": 1.0,
+          "uncapped_fraction": 1.0,
+          "count_fraction": 1.0
+        }
+      },
+      "passes": true
+    }
+  ]
+}

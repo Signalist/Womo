@@ -70,3 +70,7 @@ bash configs/icml/channel_analysis.sh foil-cap. The reader fetches the pinned
 public checkpoints and 640 MiB of velocity windows by byte range. The archive
 includes only the input manifests and derived score terms. To check saved
 results without Torch or downloads, run python -B src/foil_cap_check.py.
+
+Run bash configs/icml/channel_analysis.sh severity-audit for the capped-MSE
+weighted certificate, both held-out rounds and the finite-population checks.
+The severity scales use the earlier 2022 inputs. No Torch is required.

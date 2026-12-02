@@ -1,0 +1,53 @@
+\subsection{The severity of a corrected decision}\label{app:severity}
+Let $y_i\in[0,1]$ be the utility revealed by buying a window. Keep the same definitions of paid utility $C$ and proposal utility $a$. Define $D$ as the sum of the $B$ largest utilities in the full archive. The distribution and ordering of the utilities can be arbitrary. The binary problem is the special case $y_i\in\{0,1\}$. Our continuous extension retains the same unknown-$D$ minimax order for $\mathbb E[(a/D-L)_+]$.
+
+Write $H(t)$ and $K(t)$ for the survivor counts above threshold $t$ in the final core of $B-s$ purchases and in its $M=N-B+s$ remaining windows. Write $p(t)=K(t)/M$ and $q(t)$ for the survivor fraction in the final uniform sample of size $s$. Define
+\begin{align*}
+ D&=\int_0^1\min\{B,H(t)+Mp(t)\}\,dt,\\
+ \widehat D&=\int_0^1\min\{B,H(t)+Mq(t)\}\,dt.
+\end{align*}
+The first expression follows by integrating the number of the top $B$ items above $t$. The second evaluates the same functional on a weighted empirical archive. Sort the paid utilities with unit weight for core items and weight $M/s$ for audit items, then allocate a fractional last item if needed. By the same argument $\widehat D\ge C$. This functional is equivalent to the variational expected shortfall \citep{rockafellar2000optimization} multiplied by $B$ at upper fraction $B/N$.
+
+\paragraph{Finite certificate.}
+Conditional on the core, sampling without replacement gives for each $p(t)>0$
+\[
+ Z(t)=\frac{s(p(t)-q(t))_+^2}{2p(t)},\qquad
+ \Pr(Z(t)>z)\le e^{-z}.
+\]
+For $p(t)=0$ set $Z(t)=0$. The tail estimate follows from the usual multiplicative lower-tail bound by the convex-order comparison between sampling with and without replacement \citep{hoeffding1963bound}. Thus $\mathbb E e^{Z(t)/2}\le2$. Jensen's inequality on $[0,1]$ and expectation interchange give $\mathbb E\exp(\int_0^1 Z(t)\,dt/2)\le2$. Markov's inequality traps the integral at $2\log(2/\alpha)$ with conditional probability at least $1-\alpha$. It requires no control of the number of distinct utilities.
+
+Set $K=M\int p(t)\,dt$, $\widehat K=M\int q(t)\,dt$ and $E=M\int(p(t)-q(t))_+\,dt$. On this event, Cauchy--Schwarz gives
+\[
+ E\le\sqrt{kK},\quad K\le\widehat K+E,\quad
+ k=4M\log(2/\alpha)/s.
+\]
+The capped-count functional is monotone and 1-Lipschitz in its argument, so $D\le\widehat D+E$. Solving $E^2\le k(\widehat K+E)$ yields the observed penalty
+\[
+ r=\tfrac12\big(k+\sqrt{k^2+4k\widehat K}\big).
+\]
+Consequently $U=\min(B,\widehat D+r)$ is an honest upper endpoint for $D$. Also $H_{\rm sum}+\widehat K+r$, capped at $B$, is valid on the same event, where $H_{\rm sum}$ is the known core utility. The integral improves on this total-only estimate whenever restricting to the best $B$ offers information. The report is $L=C/U$, taking the trivial convention if $U=0$.
+
+\paragraph{Minimax rate.}
+Use the original randomized lower half of the proposal and compute the adaptive reserve $s$ from the pilot sum of weighted utilities. Let $J$ be the utility in the part of the proposal excluded from the final core. Given the pilot and its sum, the omitted positions are a uniform $s$-subset of its remaining $u$ positions, hence $\mathbb E[J\mid\mathrm{pilot}]\le as/u$. The weighted lower-half pilot samples at least half of its marks. Its actual expected sum plus the deterministic top-half sum is at least $a/2$. The scalar multiplicative lower-tail bound for bounded marks, obtained using Hoeffding's comparison and $\mathbb E e^{-tY}\le 1+(e^{-t}-1)\mathbb E Y$ for $Y\in[0,1]$, gives $\Pr(h<a/4)\le e^{-a/16}$. This also holds with an added deterministic top-half sum, whose negative-exponential moment is at most the product of Bernoulli moments with the same individual means. It follows that $\mathbb E J=O((1+a)^{2/3})$ and $s\gtrsim B/(1+a)^{1/3}$, as in the binary case.
+
+Conditional on the completed core, for each threshold $t$, $\operatorname{Var}(q(t))\le p(t)/s$. Integration, Cauchy--Schwarz, and 1-Lipschitzness give $\mathbb E|\widehat D-D|\le\sqrt{MK/s}$. Since $\mathbb E\widehat K=K$, Jensen gives $\mathbb E r\le k+\sqrt{kK}$. At any fixed positive purchase fraction $B/N$, $M=O(B)$ and $K=O(D)$ because the top-$B$ average is at least the full-archive average. Also $a\le D$. The same pathwise shortfall argument as in Appendix~\ref{app:reserve} bounds the loss by $[J+(U-D)_+]/D$. Combining the bounds yields $O(D^{-1/3})$ for $D\ge1$. The adaptive lower bound on binary archives supplies the matching lower bound at every growing integer scale of $D$ for this continuous class.
+
+\paragraph{A tighter bound when the sampled tail has low mass.}
+For a $[0,1]$ population of unknown mean $p$ and sample mean $q$, the lower-tail Chernoff inequality is $\Pr(\bar Y\le q)\le \exp[-s\,\mathrm{kl}(q,p)]$ for fixed $q\le p$. Here $\mathrm{kl}$ is Bernoulli relative entropy. First use the convex comparison to sampling with replacement, then majorize its exponential moment by that of a Bernoulli variable with the same mean \citep{hoeffding1963bound}. Invert at level $\alpha/2$ for an upper bound on the mean and add the exact core utility to $M$ times that bound. The minimum of this total-only limit and the integral bound at $\alpha/2$ covers $D$ at level $1-\alpha$. Unlike the first certificate's additive term at zero sampled mass, the KL penalty at zero is $M[1-(\alpha/2)^{1/s}]$.
+
+In the all-zero case, conditional on a fixed audited core and exactly $s$ further reads, we can also characterize the strongest deterministic zero-hit claim. Let $k_0$ be the largest $k$ such that $\binom{M-k}{s}/\binom{M}{s}>\alpha$. Add $k_0$ unit utilities to the core and take the top-$B$ sum, denoted $D_0$. Observing zero permits a certificate $H_{\rm sum}/D_0$ at level $1-\alpha$ with a uniformly random sample by the exact finite-population argument. Conversely, any rule that always certifies beyond that fraction on an actually empty tail must fail with probability greater than $\alpha$ on some completion with $k_0$ unit utilities. Place those utilities at uniformly random positions and condition on the path observed under an empty tail. The probability that none of the selected positions contains one is fixed at the stated hypergeometric probability, even when the $s$ purchases are label-adaptive. This result concerns the strength of a claim always issued on zero, rather than selecting it after examining other possible outcomes. On the first-round PlanetSWE test, the observed core contributes 52.063 and the tail sample contains zero mass. At $\alpha=1/60$ the exact count limit is 50, giving a best always-issued zero-hit claim of 51.01\%. The design retains 86.41\% of the direct severity yield there.
+
+\paragraph{Dense stress test.}
+A fixed archive made of four equal-sized groups with utilities $0.45$, $0.30$, $0.25$, and $0.20$ has total utility $1.20 B$ but top-$B$ utility $0.45 B$. The adaptive severity rule with the first group as its proposal gives the following results. Both endpoints use the same purchases and radius.
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$B$ & Actual (\%) & Integral (\%) & Total only (\%)\\\midrule
+4,096 & 93.88 & 53.22 & 42.25\\
+16,384 & 96.12 & 66.63 & 43.25\\
+65,536 & 97.51 & 77.28 & 43.88\\
+262,144 & 98.42 & 84.93 & 44.29\\
+\bottomrule
+\end{tabular}
+\end{center}
+This is a constructed arithmetic and interpretation check. The scale test does not estimate the minimax exponent.

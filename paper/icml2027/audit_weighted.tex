@@ -1,0 +1,28 @@
+\section{Certifying the size of the correction}\label{sec:severity}
+We can assign a utility in $[0,1]$ to each correction. A top-$B$ oracle then collects the sum $D$ of the $B$ largest utilities. A count guarantee alone supplies no positive worst-case guarantee for this objective. For example, $B$ bought windows could each correct a loss of size $\varepsilon$, while $B$ outside windows each correct a loss of size one. Both selections are optimal by count, but the bought fraction of available severity is $\varepsilon$.
+
+The same pilot and reserve design uses the sum of pilot utilities in place of the count. To estimate $D$, weight every core utility by one and every random audit utility by $M/s$, and take the top $B$ of this weighted empirical archive, with fractional weight at its boundary. Denote the result by $\widehat D$. It integrates the estimated number of units above each severity threshold, capped at $B$. This is the same weighted order-statistic functional as expected shortfall \citep{rockafellar2000optimization}. To get a confidence upper bound, add $[k+\sqrt{k^2+4k\widehat K}]/2$ and cap at $B$. Here $\widehat K$ is the expanded sample utility and $k=4M\log(2/\alpha)/s$. Report the actual paid utility divided by this upper endpoint. Appendix~\ref{app:severity} integrates a sampling-without-replacement tail inequality to prove that coverage holds for arbitrary bounded severities, including continuously varying ones. The worst-case expected shortfall is of optimal order $D^{-1/3}$ at every growing severity scale. The proof needs no histogram or union bound across the observed severity levels.
+
+\begin{table}[t]
+\caption{Bounded weighted yield on separate historical weather and simulated field archives. Values are percentages of an oracle using the same purchase budget. The count certificate uses the same paid windows.}
+\label{tab:severity}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule & Weather & Shear & PlanetSWE\\\midrule
+\multicolumn{4}{@{}l}{First weighted test}\\
+Actual weighted fraction & 53.98 & 95.00 & 77.35\\
+Integral certificate & 35.61 & 26.93 & 17.30\\
+\midrule
+\multicolumn{4}{@{}l}{Separate confirmation}\\
+Actual weighted fraction & 59.13 & 75.87 & 75.37\\
+Integral certificate & 35.83 & 10.46 & 18.11\\
+Combined certificate & 42.72 & 25.15 & 43.87\\
+Count certificate & 52.93 & 72.38 & 71.61\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Which gains matter in the archives?}
+We take utility to be corrected MSE divided by the 95th percentile of positive gains on an earlier cohort, capped at one. Calibration and the new physical conditions and times are fixed before scoring. The first round uses 2017 weather, shear flow at $\mathrm{Sc}=2$, and earlier PlanetSWE segment-three trajectories at disjoint times. The integral certificate improves on the bare no-audit bound, but all three archives miss the locked threshold of 50\% certified severity and 90\% retention of the original severity. The first shear audit actually captures 95.00\% of available severity, while it certifies only 26.93\%. That difference is uncertainty about a small unseen region of the severity distribution.
+
+We then fix a stronger joint report before a separate confirmation with 2016 weather, shear $\mathrm{Sc}=0.1$, and another disjoint PlanetSWE time window. It spends half the type-I error budget on the integral bound and half on a one-sided scalar KL limit for total mass, using the smaller valid bound. The same windows are bought for both bounds. It certifies more in all three archives, while the locked success gate still fails in each (Table~\ref{tab:severity}). The three combined bounds have joint coverage at least 95\%. The retrospective weather years precede the frozen models' training period. The shear conditions are simulated and the PlanetSWE windows reuse trajectory identifiers. On a dense constructed archive where severity is widespread, using the top-$B$ functional materially tightens the same-data certificate. At $B=262{,}144$ it guarantees 84.93\%, versus 44.29\% using only total mass. The full design holds in either regime. The small-archive bounds identify where large practical margins remain.

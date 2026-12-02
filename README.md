@@ -1,5 +1,7 @@
 # 用稀疏传感器读数核验与选择预测
 
+把每个纠正按截断后的 MSE 降幅加权，最优对照改为同预算下最大的若干项收益之和。新方法给出有限总体置信下界，在未知总收益尺度时仍达到原有极小极大速率。三份后续档案中，实际找回了 59.13%、75.87%、75.37% 的加权收益，分别只能认证 42.72%、25.15%、43.87%。相同读数按纠错次数计算的下界为 52.93%、72.38%、71.61%。 [加权方法与两轮实验](paper/icml2027/audit_weighted.tex) · [确认数据](results/icml/severity_confirmation.json) · [独立复核](results/icml/severity_audit_check.json)
+
 算法在读数过程中根据已经发现的错误数调整抽查量。在固定购买比例下，令 D 为同预算逐窗预知真值时能纠正的错误数。付费置信下界相对原推荐真实纠错比例的最坏期望差距，在每个增长的错误数尺度都达到 D 的负三分之一次方量级。2022 浮标、新剪切工况及 PlanetSWE 第三片段的联合 95% 下界为 54.52%、74.01%、72.35%，分别保留原推荐纠错数的 92.02%、94.93%、96.02%。 [锁定方案](configs/icml/sparse_reserve.md) · [独立复算](results/icml/sparse_reserve_check.json) · [论文](paper/icml2027/manuscript.pdf)
 
 新前瞻实验在 Burgers 和反应扩散各 512 条独立轨迹上复用冻结的物理与学习模型。自适应核验名义上比同预算直接购买降低未来隐藏场 MSE 0.31% 和 0.85%，两组均未过预锁定的 5% 门槛。反应扩散上，校准集选出的固定联合 EKF 更准确。 [前瞻实验协议](configs/icml/forecast_followthrough.md) · [独立复算](results/icml/forecast_followthrough_check.json)

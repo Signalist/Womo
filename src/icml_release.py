@@ -15,7 +15,8 @@ ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_ce
                "sparse_reserve_figure", "forecast_followthrough", "forecast_followthrough_check",
                "forecast_value", "forecast_value_check", "forecast_assimilation",
                "forecast_assimilation_check", "forecast_update_parts", "forecast_update_cap",
-               "forecast_update_cap_check", "foil_cap", "foil_cap_check")
+               "forecast_update_cap_check", "foil_cap", "foil_cap_check", "severity_audit",
+               "severity_audit_check")
 
 
 def local_sources():
@@ -40,7 +41,8 @@ def local_sources():
 def main():
     paths = local_sources()
     paths.update(PAPER / name for name in ("main.tex", "audit_purchases.tex", "audit_proofs.tex",
-                                           "audit_followthrough.tex", "audit_update_caps.tex", "refs.bib", "build.sh"))
+                                           "audit_followthrough.tex", "audit_update_caps.tex", "audit_weighted.tex",
+                                           "audit_severity_proofs.tex", "refs.bib", "build.sh"))
     paths.update(p.relative_to(ROOT) for p in (ROOT/PAPER/"style").iterdir() if p.is_file())
     paths.add(Path("env.sh"))
     configs = ("channel_analysis.sh", "native_chrono.json", "native_menu_fit.json", "joint_decode_weather_lock.json",
@@ -54,7 +56,9 @@ def main():
                "forecast_assimilation_table.sha256", "forecast_update_cap.md",
                "forecast_cap_transfer.md", "forecast_cap_transfer.sha256", "foil_cap.md",
                "foil_cap_ranges.json", "foil_cap_windows.json", "foil_cap_assets.json",
-               "foil_selection_windows.json", "foil-requirements.txt")
+               "foil_selection_windows.json", "foil-requirements.txt", "severity_audit.md",
+               "severity_confirmation.md", "severity_scales.json", "severity_weather.json",
+               "severity_fields.json", "severity_confirm_weather.json", "severity_confirm_fields.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.update(Path("results/icml") / name for name in
@@ -62,6 +66,10 @@ def main():
     paths.update(Path("results/icml") / name for name in
                  ("foil_cap_lock.json", "foil_cap_cal_terms.csv", "foil_cap_test_terms.csv",
                   "foil_cap_predictions.csv"))
+    paths.add(Path("results/icml/severity_confirmation.json"))
+    paths.update(Path(f"results/icml/{prefix}_{domain}_windows.csv")
+                 for prefix in ("severity","severity_confirm")
+                 for domain in ("weather","shear_flow","planetswe"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
     paths.add(Path("results/icml/sparse_reserve_figure.pdf"))
     manifest = ROOT / "configs/icml/forecast_followthrough_assets.json"

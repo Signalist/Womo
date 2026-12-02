@@ -265,3 +265,5 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 冻结四步限幅阈值在交替观测节奏和十二步范围通过预定迁移门槛,VERIFIED,fe98190,forecast-update-cap-transfer,results/icml/forecast_cap_transfer.json,paper/icml2027/audit_update_caps.tex
 实测翼型错位压力测试中预测限幅达到相对完整更新的2%门槛,FAILED,8e5e916,foil-cap,results/icml/foil_cap.json,paper/icml2027/audit_update_caps.tex
 U-Net错位测试沿固定预测对的逐窗凸混合事后最多改进1.12%,VERIFIED,f747586,foil-cap-check,results/icml/foil_cap_check.json,paper/icml2027/audit_update_caps.tex
+连续加权的有限总体证书及未知严重度规模下的最优速率,DERIVED,7fdaeb9,severity-audit,results/icml/severity_audit_check.json,paper/icml2027/audit_severity_proofs.tex
+加权证书与原推荐收益保留同时达到冻结门槛,FAILED,a808fba,severity-audit-confirm,results/icml/severity_confirmation.json,paper/icml2027/audit_weighted.tex
