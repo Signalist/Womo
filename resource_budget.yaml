@@ -424,3 +424,11 @@ screen_service:
   verification_per_profile: 2280 local sessions and 4644 nominal or exact blockage solves
   processing: one IPC worker thread, existing fixed-flow solver, local Unix socket pair
   gpu: 0
+
+strength_transfer:
+  budget_development: 60 serial local CPU seconds for 32 window-cap designs
+  budget_holdout: 240 serial local CPU seconds for 340 window-cap designs and five interleaved timing trials
+  purpose: test whether inverting a solved-pressure anchor lowers verified design time against CG and the best moment reuse controls
+  verification: every catalog pressure at the certified and next grid strengths under independently assembled fixed-flow and fixed-head systems
+  stopping: wall-time reduction under the predeclared 20 percent engineering gate, disagreement, or exhausted CPU budget
+  gpu: 0
