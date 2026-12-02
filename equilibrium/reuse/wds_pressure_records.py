@@ -1,7 +1,6 @@
 """Replay finite-archive pressure ambiguities on four real water-network records."""
 
 import argparse
-import csv
 from dataclasses import dataclass
 from hashlib import sha256
 from io import BytesIO
@@ -340,9 +339,68 @@ def timescale(path, out, plan):
     )
 
 
+def matched_density(path, out, plan):
+    record = json.loads(plan.read_text())
+    cap = record["caps"][1]
+    layouts = {k: tuple(map(tuple, g)) for k, g in record["layouts"].items()}
+    rng = np.random.default_rng(20261202)
+    rows = []
+    with archive(path) as z:
+        for run, member in enumerate(LEAKS, 1):
+            data = read_member(z, member)
+            long = windows(data)
+            p = long.pressure()
+            reference = [
+                (long.labels() == mode) & valid
+                for mode in (0, 1)
+                for valid in (p[:, 1] < cap, p[:, 0] > cap)
+            ]
+            for length in (1, 5, 10):
+                short = windows(data, length)
+                p = short.pressure()
+                indicators = [
+                    (short.labels() == mode) & valid
+                    for mode in (0, 1)
+                    for valid in (p[:, 1] < cap, p[:, 0] > cap)
+                ]
+                draws = [
+                    np.sort(
+                        np.concatenate(
+                            [
+                                rng.choice(np.flatnonzero(available), int(needed.sum()), replace=False)
+                                for needed, available in zip(reference, indicators, strict=True)
+                            ]
+                        )
+                    )
+                    for _ in range(128)
+                ]
+                short_features = {method: short.features(layout) for method, layout in layouts.items()}
+                for sample, ids in enumerate(draws):
+                    sampled = Windows(short.start[ids], short.values[ids])
+                    differing, num = opposite(p[ids], cap, 0)
+                    assert num == len(ids)
+                    for method, values in short_features.items():
+                        for controls in (False, True):
+                            common = matching(*boxes(sampled, values[ids], 0.01, controls)) & differing
+                            rows.append(
+                                (
+                                    f"leak{run}",
+                                    length,
+                                    sample,
+                                    method,
+                                    int(controls),
+                                    num,
+                                    int(common.any(axis=1).sum()),
+                                )
+                            )
+    write_rows(
+        out / "wds-pressure-density.csv", "run length draw method controls eligible ambiguous", rows
+    )
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["lock", "grade", "timescale"])
+    parser.add_argument("mode", choices=["lock", "grade", "timescale", "density"])
     parser.add_argument("--archive", type=Path, default=CACHE)
     parser.add_argument("--output", type=Path, default=ROOT)
     parser.add_argument("--lock-file", type=Path, default=ROOT / "wds-pressure-lock.json")
@@ -351,5 +409,7 @@ if __name__ == "__main__":
         lock(args.archive, args.output)
     elif args.mode == "grade":
         grade(args.archive, args.output, args.lock_file)
-    else:
+    elif args.mode == "timescale":
         timescale(args.archive, args.output, args.lock_file)
+    else:
+        matched_density(args.archive, args.output, args.lock_file)
