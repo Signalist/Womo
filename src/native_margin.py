@@ -112,6 +112,7 @@ def batch(features,issued,anchor,target,moment,pilot,queries,start):
     mask_frames=[]
     rank_shape=np.divide(singular[...,1],singular[...,0],out=np.zeros_like(p),where=singular[...,0]>0.)
     totals["mean_singular_ratio"]=float(np.sum(p*rank_shape))
+    totals["same_adaptive_shape"]=float(np.sum(p*(choices[0]==choices[1])))
     for method,choice in zip(METHODS,choices):
         matrix,bits,limit,step,bound=thresholds(rotations,width,design_bound,choice)
         if method=="single8":
@@ -146,6 +147,7 @@ def batch(features,issued,anchor,target,moment,pilot,queries,start):
             f"{method}_max_offset":float(np.sum(p*worst)),
             f"{method}_bound":float(np.sum(p*bound)),
             f"{method}_coverage":float(np.sum(p*box)),
+            f"{method}_outside_error":float(np.sum(p*(~box)*worst)),
             f"{method}_exact":float(np.sum(p*exact[:,:,1:].mean(axis=2))),
             f"{method}_regret":float(np.sum(p*regret[:,:,1:].mean(axis=2))),
             f"{method}_default":float(np.sum(p*regret[:,:,0])),
@@ -239,9 +241,9 @@ def gas():
 def summarize(rows,domain):
     valid=[r for r in rows if int(r["windows"])]
     groups=sorted({r["group"] for r in valid})
-    keys=["raw_query_regret","mean_singular_ratio",
+    keys=["raw_query_regret","mean_singular_ratio","same_adaptive_shape",
           *[f"{method}_{field}" for method in METHODS for field in
-            ("max_offset","bound","coverage","exact","regret","default","mse","dropped")]]
+            ("max_offset","bound","coverage","outside_error","exact","regret","default","mse","dropped")]]
     def values(selected):
         return np.mean([[float(r[k]) for k in keys] for r in selected],axis=0)
     if domain=="physical":
@@ -296,7 +298,11 @@ def controls():
             exact.append(np.ptp(err @ BASIS.T,axis=2))
         np.testing.assert_allclose(bound,np.max(exact,axis=0),atol=1e-12)
         assert np.all(bits.sum(axis=2)==8)
+    sharp=np.array([[1.,-.5,-.5],[1.,0.,-1.]])
+    ratios=np.ptp(sharp,axis=1)/np.linalg.norm(sharp,axis=1)
+    np.testing.assert_allclose(ratios,[np.sqrt(1.5),np.sqrt(2)])
     result={"worst_fee_supremum_examples":len(error),"corner_bound_checks":int(13*7*len(METHODS)),
+            "sharp_spread_over_euclidean_endpoints":ratios.tolist(),
             "quantizer_shapes":[list(x) for x in SPLITS],"packet_bytes":REPORT.itemsize}
     text=json.dumps(result,indent=2,allow_nan=False)+"\n"
     (OUT/"native_margin_controls.json").write_text(text)
