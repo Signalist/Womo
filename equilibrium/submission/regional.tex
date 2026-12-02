@@ -222,6 +222,54 @@ The last bound follows from $G/(1-\mu)\le1/5$ and $K-G\ge2/15$. Both $A$ and $B$
 \]
 At the 25 fixed feed settings the increase ranges from $22.88$ to $49.93$ percentage points, rounded. At a certificate tolerance of $.06522\%$, the $c$-read exclusion remains certified at 24 of those settings. At the remaining setting $(\alpha_L,\alpha_R)=(0,.39)$, the globally affine rule $b=0$, $x=1009(q-c)/200000$ gives excess at most $.0649\%$ for every reply. To check it, subdivide $[0,q]$ into intervals $[l,u]$. The candidate pressure is convex in $c$, so its maximum on each interval is at an endpoint. The conditional optimum hit is at least $\max(f(q-u),V(l))$. A feasible balance trial at $l$ bounds $V(l)$ below by the smaller of its two hits, or by $f(l)$ when the balance clips at zero. With exact rational evaluations 2,986 intervals cover the reply domain. Thus $c$ meets both criteria at that finite-tolerance setting. The fallback in this comparison verifies the threshold verdict independently after one read. It can require measuring multiple blockage pressures. The result specifies no elapsed time or prevalence on a physical device.
 
+\paragraph{Identifying a read that cannot decide the cap.}\label{app:cap-observation}
+Let $q_g$ be the known nominal share of region $g$ and $w_{jk}$ the conductance loss on branch $k$ in blockage $j$, per unit of nominal branch conductance. For a read $t$ on branch $i$ of region $g$, with at least one other branch in $g$, the highest compatible conductance loss across all blockages is
+\[
+\begin{aligned}
+ U_i(t)=\max_j\biggl[&w_{ji}t+(q_g-t)\max_{k\in g\setminus\{i\}}w_{jk}\\
+ &+\sum_{v\ne g}q_v\max_{k\in v}w_{jk}\biggr].
+\end{aligned}
+\]
+For each blockage the maximum assigns the free mass in each region to a most affected branch. Taking the maximum over blockages then gives the expression. A pressure cap $P_0/(1-h)$ is certified to pass exactly if $U_i(t)\le h$. The set of passing states is the intersection of the product of regional simplexes with a half-space for every blockage. If each of the two extreme $i$ replies admits a passing state, convexity ensures that every reply does. Therefore $h<\min_t U_i(t)$ makes every reply of that read inconclusive. If another read can give $U_s(t)<h$, it certifies acceptance on a nonempty interval without enlarging the read budget. The minima in this sufficient comparison use the upper envelopes of lines from the known blockage menu.
+
+For an example with two cross-region blockages, take the shares $(a,b,c)$ and $(x,y,z)$ with respective totals $q=3/5$ and $r=2/5$. Weaken each affected branch by half. The five hit masses are $q-a,q-c,c+x,a+y,r-x$. In the rest of this paragraph we put the common half factor outside the hit, so the pressure cap is $P_0/(1-h/2)$. The reading $x=t$ admits the all-affine state
+\[
+ ((q+t)/2,0,(q-t)/2,t,0,r-t).
+\]
+Its maximum hit is $\max\{(q+t)/2,r-t\}$. The first term also lower bounds any compatible state by averaging $q-c$ and $c+t$; the second is fixed.
+
+For reads $a,b,c$, summing $y+z$ gives the five-branch model used above. Every allocation there extends here by setting $y=0$, because the added hit $a+y$ is then bounded by $q-c$. This projection and extension preserve affinity and the conditional optimum for these three reads. For $y=t$ at $t=0,1/15$, the hit optimum is $1/3$, since $(q-c)+(c+x)+(r-x)=1$. It is attained with $a=c=4/15$, $b=x=1/15$, and $z=r-t-x$. At $t=r$ the optimum is $1/2$ by averaging $q-a$ and $a+y$, attained with $a=c=1/10$ and $x=z=0$. For $z=t$ at $t=0$, summing the first four hits gives $1+q$ and the optimum is $2/5$, attained by giving all five other branches share $1/5$. At $t=1/3$ the optimum is $1/3$, attained by setting $a=c=4/15,b=x=1/15,y=0$. At $t=r$ the optimum is $r$, attained by setting $a=c=q/2,x=y=b=0$.
+
+Write $\delta=1/250$. The table gives the reply triple for each remaining read, the corresponding optimum hits, and the coordinate tested for affinity. The bounds listed below allow a hit excess of up to $\delta$ and follow from the five hits and conservation. For example, at $y=0$ or $1/15$ the hits $r-x,q-c,c+x$ impose $1/15-\delta\le x\le1/15+2\delta$. For every row, the interval at the middle reply is disjoint from the linear interpolation of the other two intervals. Since the derivative of $1/(1-h/2)$ is at least $1/2$ on $[0,1]$, these witnesses exclude an all-affine pressure excess of $P_0/500$ for all reads except $x$.
+\begin{center}
+\small
+\begin{tabular}{cccc}
+\toprule
+Read & Replies & Optimum hits & Coordinate \\
+\midrule
+$a$ & $4/15,1/3,q$ & $1/3,1/3,q$ & $b$ \\
+$b$ & $0,1/15,q$ & $1/3,1/3,q$ & $c$ \\
+$c$ & $1/3,r,q$ & $11/30,r,q$ & $x$ \\
+$y$ & $0,1/15,r$ & $1/3,1/3,1/2$ & $x$ \\
+$z$ & $0,1/3,r$ & $r,1/3,r$ & $y$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+With $I(u)=[u-\delta,u+2\delta]$, the coordinate intervals in reply order are
+\[
+\begin{array}{rlll}
+ a:&[1/15-2\delta,q],&[0,\delta],&\{0\},\\
+ b:&I(4/15),&I(4/15),&\{0\},\\
+ c:&[1/30-\delta,r],&[0,\delta],&[0,\delta],\\
+ y:&I(1/15),&I(1/15),&\{0\},\\
+ z:&[1/5-2\delta,r],&[0,\delta],&\{0\}.
+\end{array}
+\]
+
+The hit upper envelopes are $\max(q,r+t,1-t)$ for $a,c$, $\max(q,q+t,1-t)$ for $x,y$, and $\max(q,1-t)$ for $b,z$. At $h=q$ the two extreme replies at every read admit passing states. At an extreme reply in the first region put the entire remote mass on $z$. At an extreme reply in the second region put $q/2$ on each of $a,c$ if the mass was put on $z$, and use the affine $x$ policy or its mirror if the mass was put on $x$ or $y$. Therefore for $q\le h<4/5$ every $x$ reply is inconclusive, while $b\ge1-h$ certifies acceptance. All conclusions so far hold without assigning probabilities to the unknown shares.
+
+Under uniform independent splits of the two regional simplexes, a share in a region of mass $m$ has CDF $1-(1-t/m)^2$. Write $d=1-h$. The unresolved fraction at $b$ is this CDF at $d$, with $m=q$. For $z$ it is the same CDF with the smaller total $m=r$, giving a larger fraction. For $a,c$, the unresolved event additionally includes the high tail $t>q-d$; for $x,y$ it is the full reply range. Thus $b$ is uniquely best on this cap band. At $h=3/4$, the unresolved fractions for $(a,b,c,x,y,z)$ are $(5/6,95/144,5/6,1,1,55/64)$. The verification program checks the hit optima and all affine exclusions on the original five masks using independent linear programs.
+
 \paragraph{Optimal sequential certification.}\label{app:sequential-branch-reads}
 An exact branch read reveals one nominal share from $(a,b,c,x,r-x)$. A certificate must give the correct verdict for every feasible configuration with those readings. This is an instance of explorable uncertainty \citep{erlebach2021}, with two conservation constraints coupling the coordinates. We count individual reads with equal costs, allowing both early stopping and adaptive continuation.
 

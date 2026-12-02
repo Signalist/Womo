@@ -368,3 +368,9 @@ valve_pressure_transfer:
   observed_cpu_seconds: 1.65
   verification: 56 held-angle predictions, 526 independent pressure LP objectives, source PDF checksum
   gpu: 0
+
+regional_cap_observation:
+  budget: 120 serial local CPU seconds, one constructed network, no new flow solves
+  observed_cpu_seconds: 0.95
+  verification: six original-mask read optimizations, five affine exclusion witnesses, exact envelopes and 17 cap checks
+  gpu: 0
