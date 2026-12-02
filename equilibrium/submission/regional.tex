@@ -198,7 +198,7 @@ Reading $y=r-x$ gives the last row at $x=r-y$. The first three lower endpoints c
 Consider the probability of an ambiguous read under a uniform local simplex and uniform remote split. The local share has CDF $F(u)=1-(1-u/q)^2$. All ambiguity probabilities vanish for $h<1/3$ or $h\ge1$. For $1/3\le h<q$, the ambiguous intervals for $a,b,c,x$ are respectively
 \[
 \begin{gathered}
- [q-h,h],\quad [0,2h-q],\quad [q-h,\min(h,2h-r)],\\
+ \relax[q-h,h],\quad [0,2h-q],\quad [q-h,\min(h,2h-r)],\\
  [\max(0,r-h),\min(r,2h-q)] .
 \end{gathered}
 \]
@@ -753,6 +753,27 @@ A linear read returns its real value and its coefficients may depend on all earl
 For the 330 window--cap cases we find compatible interior points at the given thresholds by maximizing the smallest relative share subject to selected ties. We try all interior-cutting facets together, then add individual ties in mask order while retaining feasible strictly interior points. We check group totals, positivity and all hits in exact rational arithmetic. The 337 nontrivial sublevel cutoffs each yield a verified witness. Taking the largest coactive rank across the two cutoffs gives a median adaptive lower bound of 10. In 82 cases it is at least 20. In 49 cases it meets the fixed-linear upper bound, including 14 cases with a positive read budget. The remaining intervals express a gap in the certificate. The witness argument uses exact boundary equality on these numerical fields.
 
 The parallel-network construction in Section~\ref{sec:pressure-information} gives the finite-margin case for definite acceptance and rejection.
+
+\paragraph{Finite pressure margins with overlapping masks.}\label{app:margin-reads}
+Let the unknown positive branch conductances be proportional to $p_i$ with $\sum_i p_i=1$. In parallel flow, the $p_i$ are nominal flow shares and nominal energies normalized within the bank. A known shared series resistance contributes fraction $1-\lambda$ of the nominal pressure, with $0<\lambda\le 1$. The blockage masks affect only the parallel bank. Define $A$ as in Eq.~\eqref{eq:peak-screen} using the bank-normalized shares. The corresponding full-field energy statistic including the inlet is $\lambda A$. Under fixed total flow the exact worst normalized pressure is
+\[
+ W(p)=\psi(A(p)),\qquad \psi(a)=1-\lambda+\frac{\lambda}{1-a}.
+\]
+This follows by summing the changed parallel conductances and adding the unchanged inlet drop. The client knows $\lambda$, the nominal pressure, and the masses $m_g>0$ of disjoint regions $g=1,\ldots,r$, which exhaust the branches. Write $n_g$ for their sizes, $n=\sum_g n_g$, and $\gamma_g=\min_{i\in g}\max_{j:i\in S_j}\beta_j$ for the weakest coverage of a branch in region $g$, with the empty maximum set to zero. For an integer budget $k\ge 0$ put
+\[
+ T_k=\min_{\substack{1\le s_g\le n_g,\ s_g\in\mathbb Z\\
+                        \sum_g s_g\le r+k}}
+               \max_g\frac{\gamma_g m_g}{s_g}.
+\]
+Take a positive reference $p^0$, let $a_-=\min_j\beta_j h_j(p^0)$, and choose $0<\alpha<1$ with $a_* = \alpha a_-+(1-\alpha)T_k>A(p^0)$. At the fixed cap $C=[W(p^0)+\psi(a_*)]/2$, any correct deterministic adaptive procedure with the stated linear reads needs more than $k$ reads on $p^0$, even under a promised absolute normalized pressure margin $\Delta=[\psi(a_*)-W(p^0)]/2$.
+
+Indeed, freeze the read rows on the history at $p^0$. Intersect their equality constraints with the coarse region equalities and the nonnegative orthant. The resulting bounded polytope has a vertex $q$ with at most $r+k$ positive coordinates. Otherwise the columns indexed by its support are dependent, and displacing $q$ by a small multiple of the dependence in either direction contradicts extremality. Each region contains a positive coordinate of size at least $m_g/s_g$, where $s_g$ is its support. A mask covering that coordinate gives $A(q)\ge T_k$. Choose a mask realizing $A(q)$. Its hit at $p^1=\alpha p^0+(1-\alpha)q$ is at least $a_*$ after weighting by its weakening. The new point is positive and preserves all the reads and the free regional totals. Induction on the history shows that adaptivity supplies the same rows. The two physical pressures are separated from $C$ by at least $\Delta$. The construction uses the usual bound on support at a vertex of a nonnegative linear system.
+
+For two equally sized regions with equal masses and all adjacent pairs on each region's cycle, common $\beta$ gives $T_k\ge \beta/(2+k)$ and uniform hits $a_-=A(p^0)=2\beta/n$. If $2+k\le n/4$, taking $\alpha=1/4$ and using $\psi'(a)\ge\lambda$ yields a margin at least $3\lambda\beta/[16(k+2)]$. For $n=96$, $k=8$, $\beta=1/2$, and $\lambda=3/4$, the exact cap is $37583/36860$ and the guaranteed margin exceeds $1.17\%$. Pressure margins here are fractions of nominal pressure. The same calculation permits different weakening strengths and region masses.
+
+For an upper bound, assume each mask occupies a single interval of one region's linear or cyclic branch order. Start with the known region masses. Bisect any nonsingleton group whose mass exceeds $\eta$ by reading one child's mass and subtracting from the parent's. The final leaves wholly inside a mask give a lower hit, and its at most two partial boundary leaves add at most $2\eta$ to the upper hit. Taking weighted maxima brackets $A$. For $b=\max_j\beta_j<1$, the resulting interval for $W$ has width at most $2b\eta\lambda/(1-b)^2$. Set $\eta=\Delta(1-b)^2/(4b\lambda)$ to decide the margin promise, with early termination when the running interval already resolves the cap. At most $1/\eta$ groups per depth are split since their masses sum to at most one. Thus the read count is bounded by $\min\{n-r,\lceil\log_2(\max_g n_g)\rceil/\eta\}$. The bound for adaptive queries and this guarantee have a gap in their dependence on network size.
+
+We verify 40 paired transcripts in three constructed networks by exact elimination and direct solves of the modified pressure balance. The 96-branch eight-read case takes 62 bisection reads with early termination on all four paired trials and their common reference, against 94 independent branch reads for full recovery. At the separately fixed 12-read cap in the same network the full-field variational screen leaves the reference unresolved, while its actual pressure lies below the cap. These counts describe constructed witnesses, with no distribution over device realizations.
 
 \paragraph{One footprint sum.}
 Choose the mask with largest coarse pressure upper bound, with the original index breaking ties. The read is one sum over that footprint. Let $s_g$ be the energy inside its footprint in region $g$. Whenever both the inside and outside are nonempty, the largest contribution of any other linear score from this region is
