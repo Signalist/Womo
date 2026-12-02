@@ -80,34 +80,43 @@ class LocalScore:
         def block(i, kind):
             return self.block(i, kind)
 
-        @lru_cache(None)
-        def best(i, remaining, previous):
-            if i == self.m:
-                return (0, 0, ()) if remaining == 0 else None
-            if remaining > self.m - i:
-                return None
-            options = []
-            for kind in (FREE, *kinds):
-                width = max(1, kind)
-                if i + width > self.m or (kind and remaining == 0):
-                    continue
-                continuation = best(i + width, remaining - int(kind != FREE), kind)
-                if continuation is None:
-                    continue
-                score, direct, groups = continuation
-                endpoint, internal = block(i, kind)
-                score += internal
-                if i:
-                    prev, _ = block(i - max(1, previous), previous)
-                    score += self.decided(prev[0] + endpoint[0], prev[1] + endpoint[1])
-                if kind:
-                    groups = (tuple(range(i, i + width)),) + groups
-                options.append((score, direct + int(kind == SINGLE), groups))
-            return min(options, key=lambda v: (-v[0], -v[1], v[2])) if options else None
+        def reward(i, previous, kind):
+            endpoint, result = block(i, kind)
+            if i:
+                prev, _ = block(i - max(1, previous), previous)
+                result += self.decided(prev[0] + endpoint[0], prev[1] + endpoint[1])
+            return result
 
-        score, _, groups = best(0, budget, FREE)
+        score, _, groups = optimize_path(self.m, budget, kinds, reward)
         assert len(groups) == budget and self.count(groups) == score
         return groups
+
+
+def optimize_path(m, budget, kinds, reward):
+    """Best tiling for an additive score at successive block boundaries."""
+
+    @lru_cache(None)
+    def best(i, remaining, previous):
+        if i == m:
+            return (0, 0, ()) if remaining == 0 else None
+        if remaining > m - i:
+            return None
+        options = []
+        for kind in (FREE, *kinds):
+            width = max(1, kind)
+            if i + width > m or (kind and remaining == 0):
+                continue
+            continuation = best(i + width, remaining - int(kind != FREE), kind)
+            if continuation is None:
+                continue
+            score, direct, groups = continuation
+            score += reward(i, previous, kind)
+            if kind:
+                groups = (tuple(range(i, i + width)),) + groups
+            options.append((score, direct + int(kind == SINGLE), groups))
+        return min(options, key=lambda v: (-v[0], -v[1], v[2])) if options else None
+
+    return best(0, budget, FREE)
 
 
 def test_placement():
