@@ -190,7 +190,11 @@ def query_costs(fit,old):
             late=((record.future[:,18:,None]-issued[:,18:])**2).mean(axis=1)
             ranked=np.sort(late,axis=1)
             separations.append(ranked[:,1]-ranked[:,0])
-    half_width=np.median(np.concatenate(separations))
+    return query_from_gaps(np.concatenate(separations))
+
+
+def query_from_gaps(gaps):
+    half_width=np.median(gaps)
     offsets=(2*Sobol(d=2,scramble=True,seed=51040).random_base2(4)-1)*half_width
     return np.vstack([np.zeros(3),offsets @ BASIS.T]),float(half_width)
 
@@ -209,12 +213,17 @@ def worker(job):
     issued=model_pair(record,fit,old,restricted)
     anchor=issued[:,:,2]+np.asarray(old["moments"]["center"])
     moment=np.asarray(old["moments"]["covariance"])
+    return score_run(meta,record.features,issued,anchor,record.future,moment,pilot,queries)
+
+
+def score_run(meta,features,issued,anchor,target,moment,pilot,queries):
+    n=len(target)
     digest=sha256()
     sums={}
     for start in range(0,n,32):
         part=slice(start,start+32)
-        outcome,frames=batch(record.features[part],issued[part],anchor[part],
-                             record.future[part],moment,pilot,queries,start)
+        outcome,frames=batch(features[part],issued[part],anchor[part],
+                             target[part],moment,pilot,queries,start)
         digest.update(frames)
         sums={k:sums.get(k,0.)+value for k,value in outcome.items()}
     meta.update(dict(exclusion="",packet_sha256=digest.hexdigest(),
@@ -222,14 +231,25 @@ def worker(job):
     return dict(**meta,**{k:int(v) if k=="certified_events" else v/n for k,v in sums.items()})
 
 
-def summarize(rows, half_width):
+def summarize(rows, half_width, physical=False):
     valid=[row for row in rows if int(row["windows"])]
     groups=sorted({row["group"] for row in valid})
     excluded={"group","source","sha256","windows","exclusion","packet_sha256","encoded_possible_frames",
-              "encoded_possible_bytes","certified_events"}
+              "encoded_possible_bytes","certified_events","board"}
     keys=[key for key in valid[0] if key not in excluded]
-    pooled=np.stack([np.mean([[float(row[k]) for k in keys] for row in valid if row["group"]==g],axis=0)
-                     for g in groups])
+    def means(selected):
+        return np.mean([[float(row[k]) for k in keys] for row in selected],axis=0)
+
+    if physical:
+        pooled=[]
+        for group in groups:
+            by_board=[means([r for r in valid if r["group"]==group and int(r["board"])==board])
+                      for board in (3,4,5)]
+            pooled.append(np.mean(by_board,axis=0))
+        pooled=np.stack(pooled)
+    else:
+        pooled=np.stack([means([r for r in valid if r["group"]==g]) for g in groups])
+    size_gate=len(groups)==40 if physical else len(groups)>=6
     mean=pooled.mean(axis=0)
     pooled_metrics=dict(zip(keys,mean.tolist()))
     rng=np.random.default_rng(384320)
@@ -251,8 +271,8 @@ def summarize(rows, half_width):
         "correction_to_equal_byte_score_mse":comparison,
         "correction_to_direct64_query_regret":equivalent,
         "correction_to_audit_query_regret":compare("correction4_regret","audit_regret"),
-        "primary_criterion_met":bool(len(groups)>=6 and all(row["interval"][1]<1 for row in comparison.values())),
-        "regret_equivalent_to_raw_direct":bool(len(groups)>=6 and
+        "primary_criterion_met":bool(size_gate and all(row["interval"][1]<1 for row in comparison.values())),
+        "regret_equivalent_to_raw_direct":bool(size_gate and
                                               equivalent["interval"][0]>=.98 and equivalent["interval"][1]<=1.02),
         "audit_byte_identical_possible_frames":sum(int(r["encoded_possible_frames"]) for r in valid),
         "encoded_possible_report_bytes":sum(int(r["encoded_possible_bytes"]) for r in valid),
@@ -262,8 +282,12 @@ def summarize(rows, half_width):
         "bytes_per_raw_float32":RAW.itemsize,"bytes_per_raw_float64":52,
         "exclusions":{r["source"]:r["exclusion"] for r in rows if not int(r["windows"])},
     }
+    if physical:
+        payload["conditions"]=payload.pop("regions")
+        payload["tested_boards"]=[3,4,5]
     text=json.dumps(payload,indent=2,allow_nan=False)+"\n"
-    (OUT/"native_report.json").write_text(text)
+    output="native_report_physical.json" if physical else "native_report.json"
+    (OUT/output).write_text(text)
     print(text,end="",flush=True)
 
 
