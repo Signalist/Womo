@@ -435,3 +435,8 @@ strength_transfer:
   verification: every catalog pressure at the certified and next grid strengths under independently assembled fixed-flow and fixed-head systems
   stopping: wall-time reduction under the predeclared 20 percent engineering gate, disagreement, or exhausted CPU budget
   gpu: 0
+
+nominal_local_reads:
+  purpose: exact coordinate-query lower bound on the existing transverse 96-branch pressure fixture
+  budget: 30 serial CPU seconds, 2256 rational witnesses, 12 additional dual-assembly profiles
+  gpu: 0

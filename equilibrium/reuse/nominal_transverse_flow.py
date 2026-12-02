@@ -3,6 +3,7 @@
 import argparse
 import csv
 from fractions import Fraction as F
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -72,7 +73,32 @@ def verify_trial_energy(phi, lateral):
         assert flow_energy - correction == replacement
 
 
-def records():
+def verify_local_reads(center, phi, lateral, cross, edges, energy_error, reserve, error_limit):
+    transfer = (SLACK + N * energy_error / BETA + 1 - reserve) / (2 * N)
+    assert transfer == F(97, 9600)
+    assert error_limit / WIDTH == F(1, 28800)
+    reject_pressure = pressure_from_hit(BETA * TARGET, ACTIVE_DROP)
+    checked_pairs = pressure_checks = 0
+    for ring in RINGS:
+        for raised, lowered in combinations(ring, 2):
+            point = list(center)
+            point[raised] += transfer
+            point[lowered] -= transfer
+            assert point[lowered] > max(0, lateral[lowered])
+            assert sum(point[i] for i in ring) == F(1, 2)
+            witness = next(mask for mask in MASKS if raised in mask and lowered not in mask)
+            assert sum(point[i] for i in witness) - energy_error / BETA > TARGET
+            checked_pairs += 1
+            if raised == ring[0] and lowered - raised in (1, 12, 23, 24, 25, 47):
+                pressure, _, _ = check_pressure(point, phi, lateral, cross, *edges)
+                assert pressure > float(reject_pressure)
+                pressure_checks += 1
+    assert (checked_pairs, pressure_checks) == (2256, 12)
+    print(f"Checked {checked_pairs} single-branch read witnesses and "
+          f"{pressure_checks} dual-assembly pressure profiles.")
+
+
+def records(check_local=False):
     center = (F(1, N),) * N
     left, right = np.array(EDGES).T
     cross = np.zeros((N, N))
@@ -104,6 +130,9 @@ def records():
             assert all(phi[i] != phi[j] for i, j in EDGES)
             assert energy_error == F(43, 38400) and adjusted == F(193, 195)
             assert error_limit == F(1, 1200)
+            if check_local:
+                verify_local_reads(center, phi, lateral, cross, (left, right), energy_error,
+                                   reserve, error_limit)
         placements = [("uniform", center)]
         placements.extend((policy, tuple(floor + (1 - reserve) * value for value in base))
                           for policy, base in rivals(center, adjusted))
@@ -137,11 +166,12 @@ def records():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true", help="Compare with the archived predictions")
+    parser.add_argument("--local-reads", action="store_true", help="Check individual-branch witnesses")
     args = parser.parse_args()
     header = ("midpoint_head_profile", "adjusted_slack", "cut_energy_bound", "flow_reserve",
               "reference_policy", "min_nominal_inlet_flow", "peak_pressure", "nominal_lateral_flow",
               "assembly_error")
-    rows = [header, *[tuple(map(str, row)) for row in records()]]
+    rows = [header, *[tuple(map(str, row)) for row in records(args.local_reads)]]
     if args.verify:
         with OUT.open(newline="") as stream:
             expected = list(csv.reader(stream))

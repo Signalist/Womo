@@ -1145,6 +1145,11 @@ For half-region windows, $d_*<1$ forces $n/2$ reads. The $n/2$ complementary-win
 
 For the 96-branch half-ring at $d=3/4$, equal midpoint heads $1/2$ give $\eta=0$ and recover the cut bound $\beta^2 g/2$ for nearest-neighbor links of conductance $g$. The original optimal count is 48 for $g<1/96$. We check 17 profiles against independent unit-head and unit-flow nodal systems. To give every link nonzero nominal flow, fix $g=1/128$ and $\phi_j=3/10+\min(j,48-j)/60$ in each ring. Then $\eta=1/40$, $E=43/38400$, and $d_*=193/195<1$. Each link carries $1/7680$ of total nominal flow in magnitude, or $1.25\%$ of a uniform branch share. The same optimal 48 reads apply for absolute errors below $1/1200$ of total nominal flow, given exact regional totals. We verify ten profiles, four 47-read rivals for each of the two head profiles and the two uniform references. All changed pressures and nominal inlet shares agree under the two boundary-condition computations.
 
+\paragraph{Reading one inlet branch at a time.}
+In the transverse fixture let one read return a single nominal inlet share $q_i$, with both regional totals given. If any ring has two unmeasured branches, choose an unordered pair $i,j$ of those branches. From the uniform state add $t/n$ to $i$ and subtract it from $j$, with $d+nE/\beta<t<1-\eta$. Some half-ring window contains $i$ without $j$. Its hit increases by $t/n$, so the cut bound forces its pressure above the rejecting threshold. Every measured branch and both regional totals remain unchanged. For a deterministic strategy, fewer than $n-r$ reads at the passing state therefore permit a rejecting input with the same transcript, where $r$ is the number of rings. For a randomized strategy that accepts the uniform state and stops early with positive probability, one of the finitely many witness pairs must keep the same transcript on a positive-probability set of seeds. This contradicts probability-one correctness at that rejecting input. Measuring all but one branch per ring determines the missing shares and attains the bound.
+
+For errors bounded by $\varepsilon$ in the individual readings, sum the $w$ readings in a half-window that excludes the missing branch. Use the exact region total for its complement. Every window share then has error at most $w\varepsilon$. Thus the deterministic threshold test remains valid for $2w\varepsilon<\tau-\tau_- - E/\beta$. The noiseless rivals also satisfy the bounded-error promise. In the 96-branch fixture the count is 94 and the sufficient half-width is strictly below $1/28800$ of total flow. With $t=97/100$, rational arithmetic checks a rejecting witness for each of the 2,256 pairs. Both nodal assembly routes verify 12 of these physical pressure profiles.
+
 \subsection{Grouped reads in heterogeneous Darcy flow.}\label{app:spe10-groups}
 We use a held-out $32\times16$ native-cell window from each of the 85 SPE10 permeability layers \citep{spe10}. Splitting each native cell in two along the horizontal direction with 20 ft spacing gives the existing square-cell fixture. The two test strips have zero-based starts $(y,x)=(158,22)$ and $(188,40)$ and are disjoint from the older SPE10 windows. The first uses four previously fixed pressure caps. The second uses three caps frozen at the first strip's 25th, 50th and 75th percentiles of worst pressure. Both retain every layer. The fixed-head and fixed-flow assemblies independently verify the nominal state and every blocked pressure. The permeability layers describe a single geological model.
 
@@ -1266,3 +1271,27 @@ Excess ratio & 0 & 0 & 662.480 & 57.520 \\
 \end{tabular}
 \end{center}
 At $e=0$, the excess-drop ratio has a combined false-decision length of 0.893 kPa. The interval widths are sensitivity parameters. The archive does not provide individual flow and pressure traces, local dissipation, or costs of acquiring readings. The result checks cross-position pressure transfer in this rig.
+
+\subsection{Verified strength-design cost on two new SPE10 strips}\label{app:strength-transfer}
+
+At a solved strength $a$ let $v=C_a/C_0$ and $z=(1-a)d_a/C_0$ in Appendix~\ref{app:strength-design}. Solving the upper envelope at cap $c$ gives the safe endpoint $a+(c-v)(1-a)/(c-v+z)$. If the upper envelope at zero already exceeds the cap, it supplies no safe endpoint. Solving the lower envelope gives the possible endpoint $a+(1-v/c)(1-a)v/z$. A zero derivative leaves the existing bracket in place. We retain current brackets, round outward with the same pressure guard as the other moment comparisons, and always impose the exact verdict of the solved strength. The search bisects the catalogue-wide bracket. Each candidate with an unresolved current midpoint receives one changed-system solve, whose field supplies the local derivative.
+
+We lock two $32\times16$ native-cell strips at zero-based starts $(45,40)$ and $(128,2)$ in SPE10 \citep{spe10}, distinct from the earlier windows. Each strip includes all 85 layers, and each layer receives caps 1.05370 and 1.09969 times its nominal pressure. The task is to find the maximum strength for which all 33 footprints pass, on a grid of step $1/1024$ capped at $3/4$. We compare direct bisection, a cached nominal-factor CG certificate, cached moment bisection with nominal brackets and moment inversion with a catalogue midpoint. The methods agree on all 340 grid strengths. Fixed-head and fixed-flow assemblies independently agree at all footprints for the returned feasible strength and its next, rejected grid strength. The closest boundary is $3.151\times10^{-8}$ of nominal pressure from its cap, and the largest discrepancy between the archived peak pressures is $5.8\times10^{-11}$.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Solves & RHS & Search & Verified \\
+\midrule
+Solved-strength bound & 962 & 0 & 0.652 & 65.357 \\
+Direct & 57,864 & 0 & 24.285 & 88.989 \\
+Cached CG & 177 & 3,593 & 0.526 & 65.230 \\
+Moment bisection & 259 & 617 & 0.378 & 65.082 \\
+Moment inversion & 247 & 617 & 0.398 & 65.102 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The times in seconds sum per-design medians from five interleaved single-thread trials. Search includes nominal assembly, all search operations and any exact fallbacks. Verified time adds the measured fixed-head verification of the returned design across all 33 locations. The cost of checking its next grid strength belongs to the offline audit. Holding the verification procedure fixed, a drop from 0.378 seconds of search to zero could reduce the fastest verified time by only 0.58\%. The anchor search is 72.73\% slower than the strongest control in search alone and 0.422\% slower with verification. We resample paired five-layer blocks separately within the Tarbert and Upper Ness formations, retaining both strips and caps within each block. The 90\% interval for the slowdown with verification is 0.401\%--0.445\%, and the search-only interval is 69.02\%--76.43\%. These comparisons resolve the 20\% time-reduction target for the specified numerical workflow. Both strips come from one reservoir.
