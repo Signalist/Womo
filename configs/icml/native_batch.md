@@ -71,3 +71,13 @@ six documented signal columns. Its median interval is 0.010 seconds.
 Use headerless columns two through four for acceleration. This format
 correction was frozen before reading any calibration or test signals. Package only result summaries,
 code, and provenance, following the source licence for the recordings.
+
+After inspecting the locked replay, add two finite-cohort hindsight
+diagnostics at the locked total number of completions. In the first
+replace the predicted budget by the true budget while holding the learned
+regret path and ordering fixed. In the second replace the regret path and
+ordering by full-target truth while keeping the fitted budget. For each
+variant, sort the ratios immediately preceding individual completion
+increments across participants. Take the largest values up to the same
+total number of completions. Preserve within-participant prefix order on
+ties. Neither substitution contributes to any locked test or decision.

@@ -787,6 +787,36 @@ Gain is the fraction of the complete-read MSE improvement retained. Saved charge
 
 At the same number of completed windows per participant as the learned rule, Gaussian risk has mean regret $8.50\times10^{-4}$ versus $3.83\times10^{-4}$ for the learned rule, a difference of $-4.67\times10^{-4}$ [$-7.01$,$-2.67$]$\times10^{-4}$. Observed violations are 23/49 and 10/49 at these equal read counts. The hindsight allocation that assigns reads directly to the largest observed four-frame regrets attains all 49 budgets with 301 completions and 16.95\% all-in saving. It establishes a remaining opportunity in this archived cohort. In a post-replay sensitivity, using the 19th instead of the 18th calibration score reduces learned violations to 2/49, with 13.93\% all-in saving. All policies replay the archived accelerations with shared decoder and cost accounting.
 
+
+\subsection{Calibrating a participant's predicted remaining loss}\label{app:native-batch}
+A participant's four-frame prefix in every window is available as a batch. Fix an order of windows by nonnegative predicted regret $\hat r_{ij}$. Let $L_i(k)$ and $\hat L_i(k)$ be the actual and predicted mean remaining loss after completing the first $k$ windows in that order. Both are nonincreasing in $k$. Predict a positive budget $\hat B_i$ from the same four-frame data. The policy chooses the smallest $k$ for which $\hat L_i(k)/\hat B_i<t$, with full completion if none qualifies.
+
+Let $k_i^*$ be the first $k$ for which $L_i(k)$ is at most the true budget. If $k_i^*=0$, set $b_i=+\infty$. Otherwise put $b_i=\hat L_i(k_i^*-1)/\hat B_i$. The realized policy violates budget exactly when $t>b_i$. For $t\le b_i$, every $k<k_i^*$ has predicted ratio at least $t$. For $t>b_i$, count $k_i^*-1$ qualifies, so the policy selects an unsafe count. Thus the exact split-conformal score is $-b_i$. The strict gate supplies the conservative tie convention, including zero predicted residuals. Scaling both the predicted residuals and the positive predicted budget of a participant by the same factor preserves all decisions and scores for that participant. Locally scaled conformal residuals use a related invariance for regression intervals \citep{lei2018conformal}. Here the object is a cumulative read-allocation threshold and the event is a participant's realized loss exceeding budget.
+
+\paragraph{Locked PADS comparison.}
+Use the left-wrist triaxial acceleration streams from PADS v1.0.0 \citep{pads2024data,varghese2024pads,pollard2026physionet}. We verify all 5,159 selected files against their publisher hashes. Discard the documented initial 50 rows of each 100 Hz assessment and retain every fourth value within consecutive valid rows. The eligible 24-frame windows use the same 18-frame forecasting context, four-frame verification start and two-frame completion as above. The split allocates 35 participants to forecast training, 45 to score training, 49 to calibration and 340 to final testing. Clinical annotations and personal attributes are excluded. The two responses of the ridge with the four KU-HAR prefix features are the four-frame regret and no-read to full-read improvement. The predicted budget is one tenth of the clipped mean predicted improvement plus $10^{-12}$. All controls share forecasts, the terminal oracle and the true unit-budget definition. The absolute batch rule sets the denominator to one. The global learned and Gaussian risk rules allocate by individual-window scores, and the integer rule calibrates fixed counts. Each uses the 45th of 49 scores.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & Frames & Gain & Over & Saved \\
+\midrule
+Relative batch & 4.207 & 96.77\% & 18/340 & 21.66\% \\
+Absolute batch & 4.261 & 98.32\% & 17/340 & 21.02\% \\
+Global learned & 4.244 & 98.35\% & 11/340 & 21.22\% \\
+Global Gaussian & 4.186 & 95.94\% & 31/340 & 21.92\% \\
+Fixed count & 6.000 & 100.00\% & 0/340 & 0.00\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Gain is the share of oracle improvement over the no-read reference. Saved includes both training cohorts and calibration clients. The relative batch rule meets the locked all-in savings gate and the observed 10\% violation gate. It saves 29.88\% [29.72, 30.04] of test requests against fixed six. The relative savings against absolute batch, global learned and global Gaussian are 1.26\% [0.84, 1.69], 0.87\% [0.44, 1.31] and $-0.51$\% [$-0.74$,$-0.29$]. The locked matched comparison therefore fails. Counting calibration clients alone gives 26.12\% savings. Treating all fitting and calibration reads as incremental pilot cost increases requests by 8.06\% over full test-only service.
+
+The equal-total diagnostic reassigns the same 4,925 optional completions across test windows by pooled raw learned regret. Both replay policies use 200,250 test requests. Pooled allocation has 16 participants over budget and mean regret $6.40\times10^{-5}$. The normalized batch rule has 18 and regret $9.92\times10^{-5}$. The paired excess $3.52\times10^{-5}$ has interval [1.96, 5.40] $\times10^{-5}$. Matching total requests fixes the read cost but gives the pooled comparator access to the other participants' prefixes. These experiments count accesses to recorded signals for mechanical verification.
+
+Two post-replay substitutions hold the same 4,925 completions fixed. Substituting true unit budgets while keeping learned regrets and the same ordering yields 29 budget violations and mean regret $1.73\times10^{-4}$. Substituting true window regrets in both the ordering and its remainder, while keeping predicted budgets, yields zero violations and mean regret $1.70\times10^{-6}$. To match the total exactly, take the largest pre-completion ratios across units while retaining each unit's prefix order on ties. The diagnosis separates the effect of the estimated denominator from the window-loss prediction in this archive. Both substitutions use complete targets.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

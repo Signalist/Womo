@@ -127,6 +127,10 @@ On 50 held-out CAPTURE-24 participants \citep{chan2024capture,capture2021archive
 On 49 KU-HAR participants \citep{sikder2021kuhar,kuhar2021raw}, a gate trained to estimate four-frame regret either stops or buys both remaining frames. Buying both removes all regret for that window, making the unit error monotone in the cutoff and allowing exact calibration by a weighted order statistic. At the same number of requests per participant, the learned priority has 54.94\% lower mean excess loss than the Gaussian risk priority. The calibrated learned rule saves 14.73\% including all fitting and calibration clients, with ten participants over budget. A stricter post-replay rank gives 13.93\% saving and two violations (Appendix~\ref{app:native-terminal}).
 
 
+\paragraph{Allocating across participant batches.}
+A cutoff for remaining predicted regret relative to a predicted participant budget can be calibrated exactly by its value at the last unsafe completion count. On 340 held-out PADS participants \citep{pads2024data,varghese2024pads}, the relative batch rule saves 21.66\% after charging all fitting and calibration clients, with 18 participants over budget. The global Gaussian priority uses 0.51\% fewer test frames and observes 31 violations. At equal total reads the pooled learned priority also has lower mean regret than the batch rule. The all-cost and observed-risk gates pass, and the matched advantage gate fails (Appendix~\ref{app:native-batch}).
+
+
 \section{Evidence on recorded measurements}
 \label{sec:native-evidence}
 All design choices use the issued forecasts, their prefixes, or a separate pilot. The evaluator uses the archived targets to enumerate losses under the allowed masks. Numerical values in Table~\ref{tab:native-evidence} describe matched readout budgets. Intervals resample the registered regions, conditions, or archived radius files.

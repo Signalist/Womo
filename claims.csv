@@ -232,3 +232,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 读完余下目标使整单位超额损失随阈值单调且具有精确加权秩,VERIFIED,1b22753,native-terminal,results/icml/native_terminal.json,paper/icml2027/joint_decode_appendix.tex
 独立 KUHAR 相同每人读数下学习优先级比高斯风险排序降低超额损失,VERIFIED,7d8c2dd,native-terminal,results/icml/native_terminal.json,paper/icml2027/joint_decode_appendix.tex
 独立 KUHAR 四帧终末核验同时达到训练校准全成本及测试风险门槛,FAILED,7d8c2dd,native-terminal,results/icml/native_terminal.json,paper/icml2027/joint_decode_appendix.tex
+参与者剩余预测损失与预算之比的精确校准边界及共同缩放不变性,VERIFIED,22eed83,native-batch,results/icml/native_batch.json,paper/icml2027/joint_decode_appendix.tex
+独立 PADS 的归一化按被试分配通过实测风险和含全部训练校准的成本门槛,VERIFIED,22eed83,native-batch,results/icml/native_batch.json,paper/icml2027/joint_decode_appendix.tex
+独立 PADS 的归一化按被试分配同时达到相对最省风险校准对照的预设读数优势,FAILED,22eed83,native-batch,results/icml/native_batch.json,paper/icml2027/joint_decode_appendix.tex

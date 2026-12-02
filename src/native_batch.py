@@ -14,6 +14,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 import numpy as np
 import pandas as pd
 import requests
+from scipy.stats import spearmanr
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -156,7 +157,7 @@ def state(data, predictions, cfg, decoder_model, decoder, reference):
     baseline = baselines[reference] - oracle
     budget = cfg["regret_fraction"] * baseline.mean() + ERR_TOL
     return dict(regret=regret, oracle=oracle, ranked=ranked, real=real, absolute=predicted,
-                relative=predicted/denominator, budget=float(budget), raw_risk=risk,
+                relative=predicted/denominator, budget=float(budget), predicted_budget=float(denominator), raw_risk=risk,
                 gaussian_risk=known["current_risk"][:, floor], baseline=baseline)
 
 
@@ -210,6 +211,32 @@ def equal_total(case_cache, people, groups, count, floor, full):
         frames = np.where(flags, full, floor)
         people[p]["same_total_global"] = outcome(loss, frames, full, people[p]["budget"])
         start += len(regret)
+
+
+def diagnostic_at_fixed_count(cases, count, floor):
+    """Compare truth substitutions after the locked replay at identical total reads."""
+    budgets = np.array([case["budget"] for case in cases])
+    predicted = np.array([case["predicted_budget"] for case in cases])
+    actual_sorted = [suffix_mean(np.sort(case["regret"][:, floor])[::-1]) for case in cases]
+    sizes = np.array([len(case["regret"]) for case in cases])
+    owner = np.repeat(np.arange(len(cases)), sizes)
+
+    variants = {
+        "true_budget_using_learned_regret": ([case["absolute"] for case in cases], budgets, [case["real"] for case in cases]),
+        "true_regret_using_learned_budget": (actual_sorted, predicted, actual_sorted),
+    }
+    result = {}
+    for name, (tails, scales, losses) in variants.items():
+        change_points = np.concatenate([tail[:-1]/scale for tail,scale in zip(tails,scales)])
+        completions = np.argsort(-change_points, kind="stable")[:count]
+        per_person = np.bincount(owner[completions], minlength=len(cases))
+        incurred = np.array([values[k] for values,k in zip(losses,per_person)])
+        result[name] = dict(
+            completions=int(per_person.sum()), over_budget_units=int((incurred>budgets).sum()),
+            mean_regret=float(incurred.mean()))
+    result["predicted_budget_spearman"] = float(spearmanr(predicted,budgets).statistic)
+    result["predicted_to_true_budget_quartiles"] = np.quantile(predicted/budgets,[.25,.5,.75]).tolist()
+    return result
 
 
 def summarize(cfg, groups, people, cuts, reference, selected_members):
@@ -331,6 +358,7 @@ def run(cfg):
         cuts = {k:split_rank(v,cfg["alpha"]) for k,v in calibrations.items()}
         print("Frozen PADS cutoffs",cuts,flush=True)
         case_cache = {}
+        diagnostic_cases = []
         for p in groups["test"]:
             data, people[p] = participant(archive, files[p], checks, cfg)
             if len(data):
@@ -338,16 +366,18 @@ def run(cfg):
                 people[p].update(budget=case["budget"], oracle_mse=float(case["oracle"].mean()),
                                  reference_improvement=float(case["baseline"].mean()),outcomes=evaluate(case,cuts,floor))
                 case_cache[p] = (case["raw_risk"],case["regret"][:,floor])
+                diagnostic_cases.append(case)
         count = sum(people[p]["outcomes"]["relative_batch"]["completed"] for p in case_cache)
         equal_total(case_cache,people,groups,count,floor,full)
     result = summarize(cfg,groups,people,cuts,reference,len(have))
+    result["post_replay_fixed_count_substitutions"] = diagnostic_at_fixed_count(diagnostic_cases,count,floor)
     RESULT.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     report(result)
 
 
 def report(result):
     for key in ("eligible_test_people","verified_members","windows","calibration_rank","cutoffs",
-                "outcomes","strongest_adaptive","comparisons","gates","primary_passed","same_total_global"):
+                "outcomes","strongest_adaptive","comparisons","gates","primary_passed","same_total_global","post_replay_fixed_count_substitutions"):
         print(key,result[key])
 
 
