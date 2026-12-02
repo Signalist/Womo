@@ -16,7 +16,7 @@
 
 两组固定原生通道下，共用读数核验多模型。固定边际时，若最坏方向在第一组且唯一、第二组各通道对评分差满列秩，同时守住最坏残差方差与最低白噪声放大的联合采样自由度可精确计算。第三个预测可将自由度降为零。21 个新 NOAA 站点、八个地区的留出回放中，六读数固定法保持最坏残差界，联合评分 RMSE 降低 3.63% [2.76%, 5.08%]，白噪声系数增加 15.4%。当期选错代价降低 2.85%，同掩码有偏规则的代价更低。两站点原始记录的 1,219 个窗口独立复算吻合。[定理与证明](joint_decode_appendix.tex) · [预先协议](../../configs/icml/native_menu.md) · [留出结果](../../results/icml/native_menu.json) · [独立复算](../../results/icml/native_menu_replay.json)
 
-Verifying Vector Forecasts with Fixed-Direction Readouts 面向 ICML 的理论贡献评审。现稿以多个预测共享同一批受限读数为核心。可配置方向的精确谱阈值与秩三公式描述另一种读数约束。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
+Unbiased Forecast Audits with Sparse Sensor Readouts 面向 ICML 的理论贡献评审。正文聚焦固定原生通道下的多模型无偏核验、最坏残差风险与缺失状态信息。可配置方向的谱阈值和多窗口分析保留在附录。[稿件](manuscript.pdf) · [摘要](submission_abstract.txt) · [中文判断](assessment_zh.md)
 
 通道噪声方差不等时，秩二对比的最优风险和整条噪声—残差权衡均有闭式解。一个右预条件矩阵即可复用三方向设计。对任一个可行噪声预算，限制为两种候选方向使最低最坏残差方差翻倍。相同设置数下，六台静止陀螺的实测噪声回放显示混合风险的中位改善 0.11%。[证明](directional_noise_appendix.tex) · [留出结果](../../results/icml/miluv_directional_noise.json)
 

@@ -1,117 +1,114 @@
-\section{What must the instrument measure?}
-A verifier compares issued vector forecasts of a future trajectory using squared error. Within each group, an instrument retains one scalar per lead using a fixed native channel or a configurable projection. We ask how these constraints limit the precision of forecast verification.
+\section{Introduction}
+Suppose two forecast models predict a wind, pressure, and temperature trajectory at a monitoring station. Days later, a verifier wants to compare their errors, but the station retained only one channel over each of two three-hour blocks. The missing values are also the labels needed to check the forecasts. This problem occurs whenever a sensor, an archive, or a verification link delivers only a subset of measurements.
 
-For a pair, let $F,G,Y\in\mathbb R^{T\times p}$ be the two issued forecasts and their future verification target. Write $\ell_Y(F)=\|Y-F\|_F^2/(Tp)$. For any anchor $Z$ known before verification, set $D=G-F$, $R=Y-Z$, and $\Delta_Y=\ell_Y(F)-\ell_Y(G)$. Then
+We give a design-based theory for comparing already issued forecasts in this setting. It separates three quantities that a sparse verification system must manage: the largest error over target residuals, amplification of sensor noise, and the information needed when a measurement was unavailable. A verifier may improve mean precision using a pilot distribution. A worst-case guarantee then constrains how far it can move from the independent design. The forecasts, pilot and readout law are given to the verifier before the audit measurements arrive.
+
+\begin{itemize}
+\item \textbf{Fixed native channels.} Independent choices with inverse-probability decoding attain the exact worst residual risk for given marginals, even against sequential unbiased rules in the noiseless model. When white-noise sensitivity must also be minimal, adding a third forecast can force the choices to be independent. A small variance allowance restores calibrated gain at a sharp square-root rate.
+\item \textbf{Unavailable targets.} Estimating the mean score over available values can require a global status message. We determine the smallest count-only alphabet for two native groups and show that maintaining the full-count variance on every target gives the same alphabet lower bound for arbitrary bitmap encoders. With 18 scheduled values and six reads, four bits suffice and are necessary at fixed width.
+\item \textbf{Measured consequences.} We compare with an independent design whose probabilities are optimized for the same pilot. At a 1\% worst-variance allowance, the coupled design lowers score RMSE on 23 held-out weather stations by 5.67\% against it. The replay also identifies settings with little gain and separates audit accuracy from the decision about which model to run next.
+\end{itemize}
+
+The related active-testing problem selects which examples receive a full label \citep{kossen,hara2024active}. Here several coordinates of each label can be omitted, with hardware-defined readout sets. This makes estimating a score a joint problem of measurement and decoding even when every forecast is already known.
+
+\section{Forecast contrasts and native channels}
+\label{sec:native-minimax}
+For a pair of issued forecasts $F,G\in\mathbb R^{T\times p}$ and target $Y$, let $\ell_Y(F)=\|Y-F\|_F^2/(Tp)$. With a known pre-audit anchor $Z$, write $D=G-F$, $R=Y-Z$, and $\Delta_Y=\ell_Y(F)-\ell_Y(G)$. Then
 \begin{equation}
-\Delta_Y=\Delta_Z+\frac{2}{Tp}\langle R,D\rangle_F .\label{eq:target}
+  \Delta_Y=\Delta_Z+\frac{2}{Tp}\langle R,D\rangle_F .\label{eq:target}
 \end{equation}
-In particular, the midpoint $Z=(F+G)/2$ gives $\Delta_Z=0$. For paired directional designs we often estimate the unnormalized inner product. To convert their variances to score units, square the scale factor in~\eqref{eq:target}.
+For $K$ forecasts, let $B$ have orthonormal columns spanning $\mathbf{1}^\perp\subset\mathbb R^K$. The score to recover is $B^\top\ell_Y$. Up to its known anchor value it has the form $D^\top r$, where here $D$ is a matrix of contrast coefficients and $r$ is the vectorized residual. Canceling the common target norm gives this affine form directly. We measure squared Euclidean error in the $K-1$ score coordinates. It equals $1/K$ times the sum of squared errors in all unordered score gaps.
 
-Reading along the row $D_t$ recovers that lead's contribution. For several forecasts, exact verification of all gaps requires the deterministic measurement row space at each lead to contain the forecast differences. Otherwise two targets that differ in a null direction can have different gaps and the same readings. A fixed measurement subspace must contain the span across leads, so one fixed direction suffices for two forecasts exactly when $\mathrm{rank}(D)\leq1$.
+Coordinates belong to disjoint native groups. Each group is partitioned by its channel choices. In a three-hour group, for example, keeping temperature gives the three temperature values. Choice $i$ has positive marginal probability $p_i$. If it is read, the inverse-probability estimator gives its known coefficient block $D_i$ weight $D_i/p_i$; the other coefficients are zero. Let $E_J$ denote the resulting coefficient error matrix for realized choices $J$. Its noise-free MSE at $r$ is $r^\top H r$, with $H=\mathbb E[E_JE_J^\top]$. The largest MSE on $\|r\|_2\leq1$ is $\lambda_{\max}(H)$.
 
-\section{Fixed native channels}\label{sec:native-minimax}
-Some devices can select one existing channel in each group of measurements. For example, a station can retain one of wind speed, pressure or temperature per three-hour block. The groups are disjoint, the native choices partition each group's coordinates, and each group has a known nonzero probability for each choice. We condition on the issued forecasts and hold the probabilities fixed across decoders. Write $d$ for the vector of score coefficients in~\eqref{eq:target}. The inverse-probability decoder divides each observed coefficient by its inclusion probability \citep{horvitz}.
+\paragraph{The exact worst residual risk.}
+Let $H_g$ be the local coefficient covariance of the inverse-probability estimator in group $g$. Fix the marginal channel probabilities at zero residual. With noiseless reads and one visit to each group, the best worst residual risk against arbitrary sequential unbiased rules is
+\[
+                    t=\max_g\lambda_{\max}(H_g).
+\]
+Pairwise independent group choices attain it by making $H$ block diagonal. For the lower bound, activate just one group. Its channel is picked before any nonzero signal is seen, so this choice has the same law as at zero. Unbiasedness restricts the conditional mean on each possible local reading to its inverse-probability contribution plus a constant. Average the two opposite top-eigenvector residuals to cancel that constant in the cross term. This lower bound includes nonlinear terminal estimators and reordering the groups. Appendix~\ref{app:native-minimax-proof} gives the full argument and characterizes fixed-law decoder improvements at the bound.
 
-\paragraph{Native-channel theorem (minimax variance and strict improvement).}
-For noiseless reads on the unit residual ball, the minimax squared error over sequential rules with prescribed group marginals at zero residual and all design-unbiased estimators is $t=\max_g t_g$, where $t_g$ is the largest eigenvalue of the local inverse-probability error covariance. Pairwise independent choices with inverse-probability weights attain $t$. Under such a law, a linear decoder strictly lowers calibrated risk at the same $t$ exactly when its unconstrained correction has a nonzero covariance-weighted projection onto the directions preserving the top eigenspace and its covariances. An eigenvalue-limited step of size $\alpha$ in $[0,1]$ along that projection captures at least $2\alpha-\alpha^2$ of the best calibrated gain. The minimax result permits data-dependent readout order. At the same bound, a sequential rule achieves average MSE $1/[3(m-1)]$ of the best fixed law in a constructed $m$-option family (Appendix~\ref{app:native-minimax-proof}).
+\paragraph{White readout noise.}
+For fixed marginal probabilities, independent equal-variance scalar noise has minimum linear unbiased amplification $\sum_i\|D_i\|_F^2/p_i$. Conditioning the weight of each coordinate on its inclusion and applying Jensen proves the bound. Equality forces the inverse-probability weights wherever a coordinate is read. With Gaussian group noise and signal-invariant marginals, a sequential version remains exact, including nonlinear estimators (Appendix~\ref{app:sequential-noise}). The following coupling comparison holds the noise coefficient at its fixed-marginal minimum.
 
-\paragraph{When a third forecast removes the freedom to coordinate.}
-Project the issued loss vector onto an orthonormal basis of $\mathbf{1}^{\perp}$ and write its residual part as $D^\top r$. Independent inverse-probability sampling attains the same form of minimax bound for these joint scores. For two native groups, suppose the first has a simple, strictly dominant worst direction $v$. On its option $i$ form the vector $D_i^\top v_i/p_i$ of inverse-probability score contributions in that direction. If the second group's native blocks have full score rank, the dimension of couplings that preserve both minimum worst variance and minimum white-noise sensitivity is $(m-1-a)(n-1)$, where $m,n$ are the numbers of options and $a$ is the affine dimension of those vectors. With three options, a third forecast can force independence even if the second group has strict variance slack. At uniqueness, a relaxation $\eta$ of worst residual variance recovers an optimal calibrated MSE gain proportional to $\sqrt{\eta}$ to leading order, with a closed-form feasible step and unchanged white-noise sensitivity. For $K$ forecasts, an unbiased joint score with RMSE $s$ gives expected same-window winner regret at most $\sqrt{1-1/K}\,s$, with a sharp constant (Appendix~\ref{app:native-menu}).
-
-\paragraph{Shared weather readings.}
-On 21 NDBC stations \citep{ndbchistorical}, the three-forecast independence certificate holds numerically in all 11,216 windows. Changing the decoder at the exact residual bound lowers RMSE 3.63\% [2.76, 5.08] with a 15.4\% increase in white-noise sensitivity. On a disjoint test of 25 stations, changing the coupling under just 0.01\% residual variance allowance gives a 2.04\% [1.33, 3.08] gain with unchanged noise sensitivity (Appendix~\ref{app:native-menu}).
-
-\paragraph{Finite allowances and later decisions.}
-A four-variable linear program with spectral cuts bounds the gap to the optimal coupling at any positive allowance. In a new 23-station test at the 1\% cap, it lowers RMSE $3.76\%$ [3.44, 4.14] against the closed ray and $5.63\%$ [4.91, 6.47] against independence, at the same minimum white-noise coefficient. A shared pilot map from the audit to the later forecast gaps reduces later regret from 0.01279 with the ray to 0.01243 with the certified law. On three previously scored sensor arrays, the certified rule lowers joint RMSE $4.97\%$ against the ray under the same cap, and audit-based later regret is practically unchanged. Direct later-gap prediction gives lower regret in both datasets (Appendix~\ref{app:native-menu}).
-
-\paragraph{Repeated audits of pollutant forecasts.}
-In a new air-quality application \citep{chen2017beijing}, six measurements per window verify repeated forecasts on seven previously unused stations. At the same 1\% cap, the 28-day joint RMSE falls by 2.81\% [1.63, 4.11] from independence with unchanged noise sensitivity. A same-mask biased conditional predictor is more accurate at one day. At 28 days, its squared mean bias accounts for 64\% of its MSE, and the certified-to-conditional ratio is 0.913 [0.825, 1.082]. For separate pairs of synchronized stations, each score can also use the other station's readings and remain design-unbiased. At an additional 1\% allowance each in paired residual variance and white-noise sensitivity, 28-day RMSE drops 1.62\% [1.15, 2.42] from the same masks with separate decoding (Appendices~\ref{app:native-menu} and~\ref{app:native-neighbors}).
-
-\paragraph{When some scheduled values are unavailable.}
-An audit of the available-case mean can have unavoidable design bias if the total number of available values is hidden. A count suffices for exact unbiasedness. With 18 scheduled coordinates and six native reads, maintaining full-count variance for every target requires 13 metadata labels even for arbitrary bitmap encoders. A four-bit residue code attains the bound. With prefix coding, the archived count stream falls from 2,673 to 1,090 bytes while reproducing all scores. On the 66 incomplete windows, using the count reduces RMSE by 26.6\% against the same-mask sampled ratio. Preserving the exact independent relative variance cap for every bitmap forces zero cross covariance (Appendices~\ref{app:native-availability}--\ref{app:native-wire}).
-
-\paragraph{When coordination remains possible.}
-Under independent Gaussian group noise and signal-invariant marginals, sequential minimax MSE equals residual risk plus the inverse-probability noise coefficient, and equality forces inverse-probability weights. Fixing marginals only at zero can allow a strict adaptive improvement (Appendix~\ref{app:sequential-noise}). For two forecasts and three choices per group, minimizing calibrated risk over couplings that preserve both guarantees reduces to a disk with linear probability constraints. The leading singular value of the cross moment on unsaturated modes gives the sharp uncertainty radius under colored noise. On three held-out physical gas-sensor arrays \citep{fonollosa2016twin}, this coupling reduces RMSE $7.8\%$ [6.0, 9.5] at the same six-read budget across 40 shared conditions. The interval describes conditions within these boards. Six measured gyroscope noise streams replayed at the prespecified scale give a median gain of $7.7\%$, with noise at about $1\%$ of independent MSE (Appendix~\ref{app:noise-neutral}).
-
-\paragraph{Independent instrument and settings.}
-On 5,990 windows from 36 unseen settings of a hydraulic pressure rig \citep{helwighydraulic}, fixed-law guarded decoding gives RMSE ratio $1.0010$ [0.9998, 1.0030] and meets the worst-variance bound in every window. White-noise-preserving coupling also gives negligible change on this rig (Appendix~\ref{app:hydraulic-guard}).
-
-\section{One channel held through the window}
-Given $D$, draw a unit direction $q\in\mathbb R^p$ and weights $a\in\mathbb R^T$ before observing $Y$. At lead $t$ the instrument supplies $R_tq+\epsilon_t$ by subtracting the known projected anchor. The verifier returns $a^\top(Rq+\epsilon)$. The noise has conditional mean zero and covariance $\sigma^2 I$. Designs may depend on the forecasts and on separate pilot data. Conditional on them, unbiasedness for every $R$ means $\mathbb E X=D$ for $X=aq^\top$. For $\|R\|_F\le L$ the largest mean squared estimation error is
+\section{When coordinating channels helps}
+Consider two native groups with $m,n$ options and independent covariance $\mathrm{diag}(H_A,H_B)$. With fixed weights and marginals, a coupling changes only the off-diagonal block $C$ of the coefficient covariance. Suppose $H_A$ has a simple top unit eigenvector $v$ at $t>\lambda_{\max}(H_B)$ and each choice in the opposite group has full column rank in the contrast space. On option $i$ of the first group let
+\[
+ u_i=D_i^\top v_i/p_i,\qquad a=\dim\operatorname{aff}\{u_1,\ldots,u_m\}.
+\]
+The dimension of the couplings attaining both minimum residual risk and minimum white-noise amplification is
 \begin{equation}
-L^2\lambda_{\max}\!\left(\mathrm{Cov}(\mathrm{vec}\,X)\right)
-       +\sigma^2\mathbb E\|a\|_2^2 . \label{eq:minimax}
+                       (m-1-a)(n-1).
+ \label{eq:main-coupling-dimension}
 \end{equation}
-A direction and its negative are the same physical axis when the decoder changes sign. The number of available axes counts possible settings conditional on the issued forecasts. Only one is sampled and used in a window.
+To see this, write the joint probability as $\Pi=pq^\top+\Gamma$ with zero row and column sums in $\Gamma$. Because $v$ saturates $t$, the upper semidefinite bound forces $v^\top C=0$. On option $j$ of the other group, full column rank turns that condition into $\sum_i\Gamma_{ij}u_i=0$. Thus each column lies in a space of dimension $m-1-a$, and their sum must vanish. Every sufficiently small allowed change is feasible since all independent probabilities are positive and the orthogonal complement has strict spectral slack. This proves the dimension, including uniqueness when it is zero.
 
-\section{When the first two singular values suffice}\label{sec:spectrum}
-Let $D=USV^\top$ have positive singular values $s_1\ge\cdots\ge s_r$; pad with zeros when needed. Conditional on the forecasts, denote by $\tau(D)$ the infimum of $\lambda_{\max}(\mathrm{Cov}(\mathrm{vec}\,X))$ among all unbiased designs with one fixed measurement direction. The minimum noise coefficient is $\|D\|_*^2=(\sum_i s_i)^2$ by the triangle inequality for the nuclear norm and Jensen's inequality. The following statements concern a worst residual over the unit Frobenius ball.
+\paragraph{A third forecast can eliminate the freedom to coordinate.}
+Consider three options in each group. Two forecasts produce one score coordinate, for which $a\leq1$. Three forecasts give two coordinates and permit $a=2$, even with slack in the other group. For example choose equal first-group probabilities with contrast rows $(1,0)$, $(-1/2,\sqrt{3}/2)$ and $(-1/2,-\sqrt{3}/2)$. The top vector on these rows is proportional to $(1,1,1)$, so the three $u_i$ are affinely independent. Choose small full-rank opposite blocks. This fixes independence. Restricting the same design to the first score coordinate leaves two directions for changing the probabilities, which can give a strict average gain for a suitable pilot covariance. Appendix~\ref{app:native-menu} gives the explicit construction.
 
-\paragraph{Theorem 1 (arbitrary forecast rank).}
-For $r\ge2$ the following are equivalent:
-\begin{align}
-  \tau(D)=s_1s_2 \quad &\Longleftrightarrow\quad s_3\le s_2/2 . \label{eq:threshold}
-\end{align}
-On this entire class, a single design also minimizes measurement noise. In every rank the same construction has residual coefficient $u=\max(s_1s_2,2s_1s_3)$, at most twice the optimum. A tighter universal lower bound is the unique positive solution $\ell$ of
-\begin{equation}
-   \big\|(2s_1 s_{2:r}-\ell\,\mathbf{1})_+\big\|_2=\ell .
-   \label{eq:spectralroot}
-\end{equation}
-Thus $\ell\le\tau(D)\le u$. At rank one the right singular direction recovers the score with zero residual variance; at rank zero no reading is needed.
-
-\paragraph{Lower bound.}
-Compress $X$ to $A=U^\top X V$. Its centered entry covariance and each principal submatrix lie between $0$ and $tI$, where $t$ is the original worst-direction variance coefficient. Subtracting $tI/2$ shows that the off-diagonal part of any covariance row has Euclidean norm at most $t/2$. Write $C$ for the covariance of the diagonal of $A$. The rank-one minor identity gives, for $j>1$,
+\paragraph{A small relaxation has an exact price.}
+At uniqueness, let $\eta>0$ be an additive allowance over $t$. In zero-marginal coordinates $\theta$ write $C(\theta)^\top v=W\theta$ and let $g^\top\theta$ be the calibrated reduction in MSE. With $Q=W^\top(tI-H_B)^{-1}W\succ0$, the optimal gain is
 \[
-s_1s_j+C_{1j}=\mathbb E[A_{11}A_{jj}]
-=\mathbb E[A_{1j}A_{j1}]\le t/2 .
+     \sqrt{\eta}\,(g^\top Q^{-1}g)^{1/2}+O(\eta^{3/2}).
 \]
-The last two entries have mean zero and are distinct covariance coordinates. Applying the row-norm bound to $C$ proves $\|(2s_1s_{2:r}-t\mathbf1)_+\|_2\le t$. Its left side decreases with $t$. At $t=s_1s_2$ its first term already equals $t$, and a further positive term occurs exactly when $s_3>s_2/2$. This proves both the lower bound and strictness outside the stated region.
-
-\paragraph{A design attaining the upper bound.}
-Set $c=s_1+s_2$. Draw nonnegative diagonal masses $x$ independent of the target: with probability $s_1/(s_1+2s_2)$, take $(x_1,x_2)=(c,0)$; otherwise take $(s_1/2,s_2+s_1/2)$. Keep $x_j=s_j$ for all $j\ge3$. Let $v_i=\epsilon_i\sqrt{x_i}$ using independent random signs. Choose physical axis $q=Vv/\|v\|$ and decoder $a=Uv\|v\|$. A full window uses one axis even at high rank. Its singular-frame matrix is $vv^\top$ with mean $S$, and $\|a\|^2=(\sum_i s_i)^2$ on every draw.
-
-Sign symmetry separates the diagonal covariance $\mathrm{Cov}(x)$ from the symmetric off-diagonal directions, which have individual variances $2\mathbb E x_ix_j$. The first two masses sum to $c$ and $\mathrm{Var}(x_1)=s_1s_2/2$. The diagonal block and the $(1,2)$ direction therefore both have largest eigenvalue $s_1s_2$. The largest remaining variance is $2s_1s_3$ when $r\ge3$. Transforming back by $U,V$ preserves these nonzero eigenvalues. This proves~\eqref{eq:threshold} and the factor-two guarantee.
-
-\paragraph{Comparison with two classical unbiased sketches.}
-Two Frobenius-optimal rank-one samplers give useful reference points. The balanced sign rule holds every mass at $s_i$ and draws only the signs. Its worst residual coefficient is $2s_1s_2$. Sampling singular atom $i$ with probability $s_i/\sum s_j$ gives diagonal covariance $(\sum_i s_i)S-ss^\top$. Its Rayleigh quotient at $(1,-1,0,\ldots)/\sqrt2$ is $2s_1s_2+(s_1+s_2)\sum_{i>2}s_i/2$. The new rule therefore has no larger worst coefficient than either baseline in any rank, at the same noise penalty. Relative to balanced signs its coefficient ratio is exactly $\max(1/2,s_3/s_2)$.
-
-There is a corresponding pointwise cost. For $J=U^\top R V$, the new variance minus balanced-sign variance is
+The principal block on $\operatorname{span}(v)\oplus B$ gives an ellipsoidal upper bound. A closed-form step along $Q^{-1}g$ is feasible for the entire covariance and matches the leading constant. At finite $\eta$, whitening the two slack blocks converts the exact constraint to
 \[
- \tfrac{s_1s_2}{2}\big[(J_{11}-J_{22})^2-(J_{12}+J_{21})^2\big].
+ \big\|((t+\eta)I-H_A)^{-1/2}
+                C(\theta)((t+\eta)I-H_B)^{-1/2}\big\|_2\leq1.
 \]
-Only the leading two singular directions change their variances. This explains how a uniform improvement in the largest covariance eigenvalue can coexist with worse average accuracy when a particular residual mode dominates.
+For the three-by-three case, the marginals leave four variables. We add singular-vector constraints to a linear program and bound both the feasible gain and the remaining gap. Appendix~\ref{app:native-menu} derives and verifies the bounds.
 
-\paragraph{What happens at rank two?}
-The construction above has three possible undirected axes at rank two. All randomized unbiased rules limited to two possible axes incur at least $2s_1s_2$ residual variance, with equality attainable at the same noise sensitivity. The extra option halves worst-direction variance while each window still uses one scalar at each lead. Appendix~\ref{app:ranktwo} gives the support lower bound and the complete noise-optimal covariance family used by the pilot comparison.
+\section{Unavailable audit targets}
+Some scheduled values may fail to arrive. If $m_i$ indicates actual availability, a natural target is the mean of the available score contributions, $\sum_i m_i g_i/N$, where $N=\sum_i m_i>0$. This estimand uses the realized available set without a model for missing values.
 
-For rank three the exact worst residual variance solves a scalar equation (Theorem~2 in Appendix~\ref{app:highrank}). The same appendix gives a family starting at rank three for which no single design minimizes both residual amplification and white-noise amplification.
+\paragraph{An unknown denominator can force bias.}
+Even if the reader knows the contribution one from a reference coordinate, two optional zero-score flags may be mutually exclusive under the readout design. When only one can be queried, the expectation of any estimate has zero two-flag interaction. The desired function $1/(1+m_1+m_2)$ has alternating sum $1/3$, yielding a sharp worst design bias of $1/12$ on this family. A broadcast of $N$ suffices for unbiasedness by inverse weighting the numerator. A bitmap also permits exact anchor centering (Appendix~\ref{app:native-availability}).
 
-\paragraph{Unequal noise across channels.}
-Suppose the noise stays uncorrelated across leads and a unit axis $q$ has variance $q^\top Cq$. For a rank-two contrast put $\rho=s_1s_2$ and let $\ell\le h$ be the eigenvalues of $C$ compressed to its right singular space. The exact unbiased minimax risk on a residual ball of radius $L$ is
-\[
- \operatorname{tr}(DCD^\top)+\rho\sqrt{(L^2+2\ell)(L^2+2h)}.
-\]
-Draw the same three-setting rule after right preconditioning by $(L^2 I+2C_V)^{1/2}$ within that space. Then undo the preconditioner on the sensing factors. At matched noise sensitivity, using only two possible settings doubles the minimum residual variance. If $h>\ell$, minimizing residual variance exactly costs an additional $\rho(\sqrt h-\sqrt\ell)^2$ in noise compared with minimizing noise alone. These results allow arbitrary ambient channel correlations. In a replay of held-out stationary gyro noise from six calibrated sensors \citep{shalaby2026miluv}, the three-setting design lowers mixed risk by 14.1--17.2\% relative to two settings. Its median gain over the pilot-selected three-setting endpoint is 0.11\%. Appendix~\ref{app:directional-noise} gives the entire frontier and the two-setting optimum.
+\paragraph{How many status labels are needed?}
+For fixed size-$b$ masks and arbitrary bitmap messages, preserving full-count variance on every target needs $n-b+1$ labels. On a signed unit contribution at a present coordinate, conditional Jensen forces a variance-neutral estimate's odd part to be $1/(Np_i)$ whenever that coordinate is sampled. Two patterns that agree on the sampled flags must therefore distinguish their counts. Keeping the flags on a fixed mask constant while varying the other flags exhibits $n-b+1$ distinct counts. A residue modulo $n-b+1$ attains the bound by recovering the exact count from the local flags. The same alphabet lower bound holds with no variance restriction for count-only messages in the two native groups with at least three options per group (Appendices~\ref{app:native-count-code} and~\ref{app:native-wire}).
 
-\section{The price of an unbiased score}\label{sec:bias}
-When scores will be averaged over repeated measurements, unbiasedness prevents a persistent error for a fixed target. A verifier interested in the error of one comparison may accept bias. How much can this change the best possible guarantee?
+A status bitmap revealed after measurement changes the relevant residual subspace. For fixed weights, a full-grid spectral guarantee carries to the actual subspace as an absolute bound. If the cap is instead defined relative to independent sampling on every possible available set, retaining the exact cap forces $C=0$: one can mask out every coordinate except the two involved in any nonzero entry of $C$. Appendix~\ref{app:native-availability} gives a sufficient relative condition for positive slack.
 
-\paragraph{Theorem 3 (randomized linear readout with unrestricted bias).}
-Let the forecast difference have rank two with singular values $p\ge q>0$. With no additional readout noise and unit residual radius, the optimal worst squared error is
-\[
- d^2,\qquad d=p+q-\sqrt{p^2+q^2}.
-\]
-This holds for arbitrary randomized fixed-axis linear readouts. Three possible settings suffice and two cannot attain the optimum. Requiring unbiasedness increases the optimum to $pq$. As $q/p\to0$, the price ratio $pq/d^2$ grows like $p/q$. For $p=q$, the ratio is $1/(2-\sqrt 2)^2$. The best deterministic readout has coefficient $q^2$ (Section~\ref{sec:hardware}).
+\section{Evidence on recorded measurements}
+\label{sec:native-evidence}
+All design choices use the issued forecasts, their prefixes, or a separate pilot. The evaluator uses the archived targets to enumerate losses under the allowed masks. Numerical values in Table~\ref{tab:native-evidence} describe matched readout budgets. Intervals resample the registered regions, conditions, or settings rather than individual frames.
 
-The optimal rule intentionally shifts its mean in direction $(q,p)$ in the singular frame. When $p\ne q$, a uniform rescaling of an unbiased comparison cannot attain this optimum. For $J=U^\top R V$, the exhibited rule has pointwise MSE $d^2\|\operatorname{sym} J\|_F^2$. The unbiased three-setting rule has MSE $pq\|\operatorname{sym}_0 J\|_F^2$, where the subscript removes the trace. Allowing bias reduces error on traceless residuals but introduces error on the trace mode. Appendix~\ref{app:bias} constructs the physical axes, proves optimality, and gives its extension to small higher singular values.
+\begin{table*}[t]
+\centering
+\caption{Joint score RMSE on native readouts at matched scalar budgets. The reference and data unit differ by row. Changes are relative to the corresponding reference.}
+\label{tab:native-evidence}
+\begin{tabular}{p{.22\textwidth}p{.36\textwidth}p{.14\textwidth}p{.17\textwidth}}
+\toprule
+Audit target & Reference and risk constraint & Evaluation units & RMSE reduction [95\% interval]\\
+\midrule
+Gas-sensor forecast pair & Independence at the exact residual and white-noise minima & 3 held-out boards & $7.8\%$ [6.0, 9.5]\\
+Weather forecast menu & Pilot-optimal independent sampler. Coupling uses the fixed-marginal noise minimum and 1\% residual slack & 23 held-out stations & $5.67\%$ [4.98, 6.51]\\
+28-day pollutant audit & Independence at fixed marginals. Coupling retains the noise floor and 1\% residual slack & 7 held-out stations & $2.81\%$ [1.63, 4.11]\\
+Hydraulic forecast pair & Same-mask inverse-probability decoder at the exact residual bound & 36 unseen settings & $-0.10\%$ [$-0.30$, 0.02]\\
+\bottomrule
+\end{tabular}
+\end{table*}
 
-When bias is allowed at rank three, the exact problem reduces to three pair constraints (Theorem~4 in Appendix~\ref{app:bias}).
+\paragraph{Independent choices with optimized probabilities.}
+For each group, put $w_i=\operatorname{tr}(D_i^\top M_{ii}D_i)$ for the pilot residual moment $M$. The only part of the independent estimator's pilot MSE depending on $p$ is $\sum_i w_i/p_i$. The exact independent optimum has $p_i\propto\sqrt{w_i}$, or a clipped square-root solution with a minimum inclusion probability. On 8,953 complete windows at 23 NDBC sites \citep{ndbchistorical}, the certified law beats the unrestricted independent pilot lower bound in every window. Against the floored optimal independent rule, filed after the original replay as a stronger comparator, its audit RMSE is 0.03270 versus 0.03467. Seven region means improve. The correlated design's 1\% guarantee is relative to the original fixed-marginal reference. The optimized product comparator may have different noise and worst residual coefficients. Appendix~\ref{app:native-product} reports those differences.
 
-\begin{figure}[t]
-\centering\includegraphics[width=.96\columnwidth]{bias_cost.pdf}
-\caption{Both estimators use one fixed direction. As the leading singular component dominates, requiring an unbiased score can multiply the optimal worst squared error. Curves use the exact noiseless rules.}
-\label{fig:biascost}
-\end{figure}
+\paragraph{Physical measurement and calibration transfer.}
+For two forecasts and three options per group, the exact noise-neutral coupling optimization reduces to a disk with linear probability constraints. The leading singular value of the cross moment in unsaturated directions gives a sharp uncertainty radius under colored noise. We calibrate a coupling before testing three other physical gas-sensor arrays \citep{fonollosa2016twin}. The six-read experiment spans 8,895 windows and 40 conditions, and variance and noise terms attain both minima on every window. Its interval concerns conditions within the three boards. In a separate test of 36 unseen settings of a hydraulic pressure rig \citep{helwighydraulic}, the same-budget score gains are negligible despite the retained bound. For three forecasts, the weather test of the closed-form rule at 0.01\% allowance gives a 2.04\% gain [1.33, 3.08]. These domain and noise comparisons are detailed in Appendices~\ref{app:noise-neutral}, \ref{app:native-menu}, and \ref{app:hydraulic-guard}.
 
-\paragraph{Transfer to new measurements.}
-Before scoring the UCI MHEALTH chest accelerations \citep{mhealthdata}, we froze the two rules and reused the HAPT forecast weights. All ten participants were held out from development. With two scalar projections per forecast pair, the biased/unbiased score RMSE ratio was $0.518$ [0.501, 0.534] under paired resampling by participant. Wrong-winner probabilities were 4.69\% and 7.39\%, respectively. The simpler deterministic first singular direction did better on these realized residuals, with a ratio of $0.288$ [0.255, 0.317] to unbiased minimax. Scaling the unbiased design alone gave $0.857$ and preserved every sampled winner. This experiment concerns scoring two already issued forecasts on recorded vectors; the projected readings are emulated. The exact worst-case ordering and the observed average ordering answer different questions.
+\paragraph{Repeated audits and incomplete readings.}
+In the Beijing pollutant archive \citep{chen2017beijing}, the 28-day audit uses six measurements per window. The comparison against independent reads is in Table~\ref{tab:native-evidence}. A same-mask conditional decoder is more precise at one day. At 28 days, squared bias contributes 64\% of its MSE, and the certified-to-conditional RMSE ratio is 0.913 [0.825, 1.082]. Borrowing each station's independent reads to center the other station's score yields an additional 1.62\% reduction [1.15, 2.42] over separate decoding on 1,517 earlier paired windows. Both paired residual variance and noise amplification are permitted an additional 1\%. The interaction between the two corrections is included (Appendices~\ref{app:native-menu} and~\ref{app:native-neighbors}).
+
+Replaying natural availability flags retains 66 incomplete but auditable pollutant windows. A status count reduces RMSE by 26.6\% against the same-mask sampled ratio on these windows. The full-grid optimized design has no clear gain over independence on this subset. The four-bit residue and a prefix code of maximum width four reproduce the full-count scores on all 38,421 replayed masks. The extra count stream falls from 2,673 to 1,090 bytes with the same frame header. This evaluates archived metadata framing (Appendices~\ref{app:native-availability}--\ref{app:native-wire}).
+
+\paragraph{Which forecast to run next.}
+For an unbiased score vector for the current window, the worst uniform constant relating its RMSE to expected wrong-winner regret is $\sqrt{1-1/K}$. This concerns the scored window. Using a pilot map from audit scores to the next-window gaps reduces weather regret from 0.01279 to 0.01243 relative to the closed-form coupling. On the physical sensor arrays the comparable effect is practically zero. A direct predictor of later gaps has lower regret on both datasets. The audit and subsequent selection need not use the same information (Appendices~\ref{app:native-menu} and~\ref{app:deployment}).
+
+\section{Configurable directions and total budgets}
+Instruments can sometimes retain a configurable projection held fixed across leads. For a pairwise forecast difference $D$ with singular values $s_1\geq s_2\geq s_3$, the minimum worst residual coefficient of an unbiased one-axis score equals $s_1s_2$ exactly when $s_3\leq s_2/2$. Our rule attains the minimum noise coefficient throughout that regime and is within a factor two of the optimal residual coefficient at every rank. At rank three, a scalar equation gives the exact coefficient. With no noise, allowing bias at rank two with singular values $p,q$ changes the optimal risk from $pq$ to $(p+q-\sqrt{p^2+q^2})^2$. The corresponding results, and the noise results for configurable directions, are proved in Sections~\ref{sec:spectrum} and~\ref{sec:bias} and Appendices~\ref{app:highrank} and~\ref{app:directional-noise}. The beam-data studies test the formulas in Sections~\ref{sec:acoustic} and~\ref{sec:hardware}.
+
+Unbiasedness prevents signed bias from accumulating across fixed targets. A related panel result gives the exact cost of allowing one fixed direction in every window versus allocating a fixed total budget across a panel. On scaled wind-turbine recordings, a variable allocation lowers the audit RMSE from 0.03338 to 0.01892~$\mathrm{W}^2$ against the best pilot-selected whole-window schedule, with identical total reads. The interval for same-panel regret change crosses zero. A later panel's regret reverses the point estimate. Section~\ref{sec:panels} and Appendix~\ref{app:hard-budget} give the proof and other budget comparisons.
+
+\section{Related work and limitations}
+Active testing estimates risk or loss differences from selected examples \citep{kossen,hara2024active}. Model-assisted and balanced sampling use auxiliary information while maintaining a design guarantee \citep{devilletille2004,sanguiaozhang2020}. This paper's native equality constraints instead arise from the worst residual direction, with one of several mutually exclusive channels selected in each group. Goal-oriented sensor placement targets an estimand using an assumed prior \citep{attiagoal}. The residual and metadata lower bounds here do not require the pilot to match the test distribution. The variance-neutral metadata argument also connects to zero-error side-information coding \citep{witsenhausen1976}. The companion projection results are related to trace estimation, unbiased low-rank approximation, and matrix completion \citep{wimmertrace,atomo,benzingrank,klobouk2017}.
+
+The conditional gains depend on the forecasts, hardware groups, and calibration moments. The field applications replay published measurements. Status overhead is measured for offline frames. Live acquisition latency and energy remain open measurements. The missing-value estimand concerns available coordinates. The comparison to the best independent rule covers inverse-probability decoding and pilot MSE. Alternative decoders and future forecast choice can favor other objectives. The directional claims assume the stated linear projection and noise model.

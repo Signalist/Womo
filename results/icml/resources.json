@@ -509,5 +509,14 @@
     "number_of_framings": 3,
     "publisher_archive_bytes": 8192212,
     "clean_source_and_frame_replay_wall_seconds": 5
+  },
+  "native_product_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "publisher_ndbc_2025_archives_redownloaded": 28,
+    "publisher_archive_bytes": 10955784,
+    "complete_windows_rescored": 8953,
+    "independent_numerical_optimization_checks": 24,
+    "clean_source_and_product_replay_wall_seconds": 49
   }
 }

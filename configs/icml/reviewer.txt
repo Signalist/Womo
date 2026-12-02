@@ -1,4 +1,4 @@
-Verifying Vector Forecasts with Fixed-Direction Readouts
+Unbiased Forecast Audits with Sparse Sensor Readouts
 
 From the extracted folder, use sha256sum -c SHA256SUMS to check the snapshot. The package contains the anonymized paper sources, measurement rules, manifests of the publisher inputs, pilot locks, and the per-window or per-participant sufficient statistics behind the tables. The physical beam example adds the FREEFORM-ADCP example reconstruction at focal cell 11. Its one record contains 51 held-out time windows, seven cells with complete test readings, and four immutable beam directions. The three flow datasets contribute 20 foil records, 12 fluid-structure records and 20 simulated convection trajectories. The archive contains derived accelerometer scores. Original signals are fetched from UCI and the USC Signal and Image Processing Institute.
 
@@ -70,6 +70,9 @@ Checks the sharp count-only alphabet under unrestricted and two-group native rea
 
 Serialized status metadata: bash configs/icml/channel_analysis.sh native-wire
 Recreates three framed binary metadata streams from the pinned Beijing archive. It verifies count recovery and identical scores, including empty frames and invalid packet controls. The mode also verifies the two-pattern sharpness example and the collision bounds under uniform native masks. The lengths concern metadata framing in the offline experiment.
+
+Optimal independent inverse-probability comparison: bash configs/icml/channel_analysis.sh native-product
+Replays all registered NDBC 2025 archives with the same forecasts and calibrated covariance. The comparator optimizes product probabilities under the original inclusion floor. The certified law and raw archive scores match the frozen results. Controls check the exact floor-constrained solution and confirm that the certified calibration exceeds even the unrestricted independent floor. Offline stats reconstructs the regional comparison.
 
 Synchronized native-axis experiment: bash configs/icml/channel_analysis.sh native-pair
 Downloads the two CC BY 4.0 UCI accelerometer archives (HARTH and HAR70+), checks the frozen HARTH directory, refits using the designated participants and enumerates each of the nine axis pairs on the two holdouts. Raw archive checksums and CSV CRC values are in the subject statistics. Rebuilds four subjects with a separate parser and direct squared-loss reconstruction, checks sharp variance examples and compares the hindsight coupling calculation with an independent linear program. The primary comparison uses the 18 untouched HAR70+ participants. The diagnostic oracle uses hidden residuals and does not determine the locked rule. Offline stats reconstructs the grouped tables from participant summary records.

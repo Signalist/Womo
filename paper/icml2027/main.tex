@@ -4,10 +4,10 @@
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb}
-\icmltitlerunning{Verifying Vector Forecasts with Fixed-Direction Readouts}
+\icmltitlerunning{Unbiased Forecast Audits with Sparse Sensor Readouts}
 \begin{document}
 \twocolumn[
-\icmltitle{Verifying Vector Forecasts with Fixed-Direction Readouts}
+\icmltitle{Unbiased Forecast Audits with Sparse Sensor Readouts}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -18,19 +18,23 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-We study how to verify several issued vector forecasts with shared, limited sensor readings. For native channels, independent sampling and inverse-probability decoding attain exact worst-case residual risk against sequential unbiased rules. A third forecast can make independence the unique coupling at this bound and minimum white-noise sensitivity, with the optimal calibrated gain returning at the square root of a relaxed residual variance allowance. Two-forecast coupling reduces score-gap RMSE by 7.8\% on three held-out physical arrays at both minima. At a 1\% variance allowance, certified three-forecast coupling lowers RMSE by 5.63\% on 23 held-out weather stations with the same minimum noise sensitivity and six-read budget. For missing targets, the four-bit count code in our native example is optimal among arbitrary bitmap messages that preserve full-count variance on every target. With fixed inverse-probability weights, retaining the exact independent variance cap on every availability pattern forces zero cross covariance.
+We study how to verify several issued vector forecasts when a sensor retains only a few coordinates of its future target. With given native-channel marginals, independent sampling and inverse-probability decoding attain the minimum worst residual risk among sequential unbiased rules. A third forecast can make independence the only coupling that also minimizes white-noise amplification, and a small residual allowance restores calibrated gain at a sharp square-root rate. At a 1\% allowance, certified coupling lowers score RMSE by 5.67\% against a pilot-optimized independent rule on 23 held-out weather stations. Two-forecast coupling lowers RMSE by 7.8\% on three held-out physical arrays at both minima. For unavailable targets, we characterize how many status labels are needed for unbiasedness at the full-count variance and attain the bound with four bits in an 18-coordinate native audit.
 \end{abstract}
 \input{channel_theory.tex}
-\input{panel_evaluation.tex}
-\input{channel_evaluation.tex}
 \section*{Impact Statement}
-The MRI phantom comparison uses a separately acquired scalar scan. Configurable projections are emulated on public experimental recordings and simulation outputs. The acceleration forecasts use sensor prefixes. The USC-HAD measurement rule can use the designated activity to index its pilot estimates. It makes no health or participant-level performance assessment.
+The study examines whether archived sensor values support comparisons of issued forecast scores. Available-case results concern the observed measurements, and the metadata experiment uses offline frames. The MRI phantom comparison uses a separately acquired scalar scan. The wearable results concern benchmark forecast errors and include activity-indexed pilot estimates in USC-HAD.
 \section*{AI Disclosure Statement}
 OpenAI Codex contributed to hypotheses, proofs, literature search, experiment specification, software, figures and writing. Separate implementations check the variance formulas, reconstruct shared weather scores from raw archives, and repeat full-panel decisions with independent draws.
 \bibliography{refs}
 \bibliographystyle{icml2027}
 \clearpage
 \appendix
+\input{joint_decode_appendix.tex}
+\input{native_pair_appendix.tex}
+\section{Configurable directions and panel measurements}\label{app:projection-companion}
+\input{projection_details.tex}
+\input{panel_evaluation.tex}
+\input{channel_evaluation.tex}
 \input{spectrum_appendix.tex}
 \input{directional_noise_appendix.tex}
 \input{rank_two_appendix.tex}
@@ -39,8 +43,6 @@ OpenAI Codex contributed to hypotheses, proofs, literature search, experiment sp
 \input{acoustic_appendix.tex}
 \input{cohort_appendix.tex}
 \input{deployment_appendix.tex}
-\input{native_pair_appendix.tex}
-\input{joint_decode_appendix.tex}
 \section{Data and implementation details}
 HAPT and PAMAP2 are distributed through the UCI Machine Learning Repository under CC BY 4.0. We take complete nonoverlapping blocks of 64 samples. With zero-based indexing, prefix frame 31 is the final observed reading and targets are frames 35 and 47. We standardize the last 16 accelerations relative to the last reading, append its three raw components, and use subject-weighted ridge regression with penalty 0.001 and an unpenalized intercept. Standardization uses training data only. The target is the future vector minus the last reading. For PAMAP2 we take even-indexed rows of the 100 Hz protocol logs. At each location we use all three $\pm16g$ channels in units of $g$, require finite values throughout the prefix and at both targets, and allow at most 2 ms deviation from 20 ms spacing through the last target.
 

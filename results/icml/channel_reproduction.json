@@ -706,5 +706,22 @@
     "page_count": 48,
     "paper_extracted_text_and_45_dpi_pixels_matched": true,
     "text_members_inspected_for_workspace_identifiers": 394
+  },
+  "native_product_release": {
+    "release_members": 418,
+    "hashes_matched_before_and_after": 417,
+    "archive_sha256": "2c9d38a23a6a857b7229d7fe54a004a09ec2b34e4fbc44c6b4b9a596ada47495",
+    "ndbc_2025_station_archives_redownloaded": 28,
+    "complete_windows_replayed": 8953,
+    "rebuilt_outputs_sha256": {
+      "native_product.json": "f482ae175ced6e09017cf5288f4665b699504f42490245d6fabe5909d0e572b0",
+      "native_product_sites.csv": "bd9016845bfbbcdaae194df0785445c5e8e1a528b39ac80af8c0a78a29678cff"
+    },
+    "paper_sha256": "e284f9788edb1ee45cc74cd45264fd9fffcb6eda838135cc97a535c839166c7f",
+    "clean_paper_sha256": "a44385f10487c72d48f1d0b509525f7a8c3ad843231470bc81ce41a3fe28df6d",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 51,
+    "main_body_pages": 4,
+    "text_members_inspected_for_workspace_identifiers": 399
   }
 }

@@ -30,12 +30,12 @@ def main():
         "native_neighbors", "native_neighbors_air", "native_neighbors_replay",
         "native_availability", "native_availability_replay", "native_availability_robust",
         "native_count_code", "native_count_code_check", "native_count_variance",
-        "native_wire", "native_wire_check",
+        "native_wire", "native_wire_check", "native_product",
         "native_colored_source", "native_colored_replay", "native_colored_check", "native_colored_balance",
         "wake_fetch", "wake_stats", "selection_data", "selection_forecasts", "buoyancy_fetch", "buoyancy_eval"
     ):
         paths.append(f"src/{module}.py")
-    for name in ("native_wire.md", "native_count_code.md", "native_availability.md", "native_availability.json", "native_availability_fit.json",
+    for name in ("native_product.md", "native_wire.md", "native_count_code.md", "native_availability.md", "native_availability.json", "native_availability_fit.json",
                  "native_neighbors.md", "native_neighbors.json", "native_neighbors_fit.json",
                  "native_air.md", "native_air.json", "native_air_fit.json",
                  "native_exchange.md", "native_exchange.json", "native_exchange_physical.json",
@@ -48,7 +48,7 @@ def main():
                  "replay_channels.sh", "foil_selection_windows.json", "fsi_windows.json", "selection_assets.json",
                  "fsi_assets.json", "buoyancy_assets.json", "foil-requirements.txt", "convection-requirements.txt"):
         paths.append(f"configs/icml/{name}")
-    for name in ("main.tex", "channel_theory.tex", "channel_evaluation.tex", "spectrum_appendix.tex",
+    for name in ("main.tex", "channel_theory.tex", "channel_evaluation.tex", "projection_details.tex", "spectrum_appendix.tex",
                  "directional_noise_appendix.tex", "native_pair_appendix.tex", "joint_decode_appendix.tex", "rank_two_appendix.tex", "acoustic_appendix.tex", "cohort_appendix.tex", "deployment_appendix.tex", "panel_appendix.tex", "panel_evaluation.tex", "mixed_budget_appendix.tex", "refs.bib", "build.sh"):
         paths.append(f"paper/icml2027/{name}")
     paths.extend(str(p.relative_to(ROOT)) for p in (ROOT/"paper/icml2027/style").glob("*") if p.is_file())
@@ -102,7 +102,7 @@ def main():
                  "native_neighbors_replay.json", "native_availability.json", "native_availability_batches.csv",
                  "native_availability_sites.csv", "native_availability_replay.json",
                  "native_availability_robust.json", "native_count_code.json", "native_count_variance.json",
-                 "native_wire.json"):
+                 "native_wire.json", "native_product.json", "native_product_sites.csv"):
         paths.append(f"results/icml/{name}")
     for scene in ("foil", "fsi", "convection"):
         for suffix in ("bank_inputs.csv", "bank.csv", "pilot_inputs.csv", "pilot.csv", "axis_pilot.csv",

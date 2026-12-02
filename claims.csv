@@ -163,3 +163,5 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 18选六任意均匀抽样中的三标签线性估计器的最小最坏相对方差精确为127753除11375,VERIFIED,src/native_count_variance.py,native-count-variance,results/icml/native_count_variance.json,paper/icml2027/joint_decode_appendix.tex
 固定掩码分布下任意基于位图的元数据要逐目标保持完整计数方差至少需要未查坐标数加一标签,VERIFIED,configs/icml/native_wire.md,native-wire-variance-neutral,paper/icml2027/joint_decode_appendix.tex,results/icml/native_wire.json
 等帧头的归档计数流由2673字节压缩到1090字节且所有评分完全相同,VERIFIED,configs/icml/native_wire.md,native-wire-packed,results/icml/native_wire.json,paper/icml2027/joint_decode_appendix.tex
+固定试点和六标量预算下独立逆概率规则具有平方根分配最优值,VERIFIED,configs/icml/native_product.md,native-product-optimum,results/icml/native_product.json,paper/icml2027/joint_decode_appendix.tex
+认证耦合在2025年留出事后复分析中比重新优化边际的独立逆概率对照降低评分RMSE 5.67%,VERIFIED,configs/icml/native_product.md,native-product-replay,results/icml/native_product_sites.csv,results/icml/native_product.json

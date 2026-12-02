@@ -41,6 +41,7 @@ case "${1:-stats}" in
     python src/native_slack_weather.py stats
     python src/native_exchange_weather.py stats
     python src/native_exchange_weather.py physical-stats
+    python src/native_product.py stats
     python src/native_air.py stats
     python src/native_neighbors_air.py stats
     python src/native_availability.py stats
@@ -156,6 +157,9 @@ case "${1:-stats}" in
   native-wire)
     python src/native_wire_check.py
     ;;
+  native-product)
+    python src/native_product.py test
+    ;;
   native-pair)
     python src/native_pair.py fit
     python src/native_pair.py test
@@ -256,5 +260,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-product, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

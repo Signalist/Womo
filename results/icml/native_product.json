@@ -1,0 +1,27 @@
+{
+  "sites": 23,
+  "windows": 8953,
+  "regions": 7,
+  "rmse": {
+    "fixed": 0.03465571433401294,
+    "opt_product": 0.03467199534332876,
+    "certified": 0.03270455529744753
+  },
+  "certified_over_opt_product": 0.943255644032042,
+  "resampling_interval": [
+    0.9348627471604128,
+    0.9502215648133439
+  ],
+  "regions_improved": 7,
+  "mean_pilot_costs": {
+    "fixed": 0.00045606753730329793,
+    "opt_product": 0.00045601393890553607,
+    "unfloored": 0.0004560139383522983,
+    "certified": 0.0004024358418924904
+  },
+  "certified_below_unfloored_product_windows": 8953,
+  "max_opt_product_cap_over_fixed": 1.4911100799246078,
+  "max_opt_product_noise_over_fixed": 1.0876454326088039,
+  "mean_product_noise_over_fixed": 1.0023494882775934,
+  "independent_numerical_control_error": 3.232969447708456e-13
+}

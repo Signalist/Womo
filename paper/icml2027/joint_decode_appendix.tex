@@ -252,9 +252,11 @@ For $K$ issued forecasts let $\ell$ denote their squared losses and let $B$ be a
 \paragraph{The shared minimax value and the best local correction.}
 The noiseless sequential bound in Appendix~\ref{app:native-minimax-proof} applies with $f_i(x)-f_i(0)=D_i^\top x/p_i$ and with squared Euclidean norm in Jensen's inequality. Averaging the signed extremal signals in a group gives $t+\sum_i p_i\|f_i(0)\|^2$, where $t=\max_g\lambda_{\max}(H_g)$ for the local inverse-probability matrices $H_g$. Pairwise independent native draws attain $t$. For fixed such draws, write $E_j=E_j^0+\delta_j$, where $E_j^0$ is the inverse-probability error and $\delta_j$ is supported on the selected coordinates. For a unit saturated eigenvector $v$ supported in one group, $\mathbb E[\delta_g\mid J_g]=0$ implies $v^\top H v=t+\mathbb E\|\delta_J^\top v\|^2$. Thus a minimax change must satisfy the linear restrictions
 \[
+\begin{gathered}
  \mathbb E\delta_J=0,\qquad
- V^\top\delta_j=0\quad(\pi_j>0),\qquad
+ V^\top\delta_j=0\quad(\pi_j>0),\\
  \mathbb E[\delta_J(E_J^0)^\top V]=0 .
+\end{gathered}
 \]
 Here $V$ spans the top eigenspace of the independent covariance. The first condition gives unbiasedness, the second leaves the saturated quadratic forms intact, and the third follows from $(tI-H)V=0$. Conversely these conditions preserve the saturated eigenspace and allow all sufficiently short steps by strict slack on its complement. The calibrated projection uses the squared norm $\mathbb E\operatorname{tr}(\delta_J^\top M\delta_J)$. The scalar proof then gives the same strict improvement criterion and the $2\alpha-\alpha^2$ guarantee. In the eigenvalue step concatenate all columns of each $\sqrt{\pi_j}E_j^0$ and $\sqrt{\pi_j}\delta_j$. The white-noise price of changing weights is $\sigma^2\mathbb E\|\delta_J\|_F^2$, by the coordinatewise identity in~\eqref{eq:joint-decoder-price}. These statements bound the joint contrast error.
 
@@ -314,10 +316,11 @@ A second parser and direct probability enumeration verify 1,102 windows at the f
 \paragraph{Solving at a finite allowance.}
 For $\eta>0$ and positive baseline variance $t$, set $S_A=(t+\eta)I-H_A$ and $S_B=(t+\eta)I-H_B$. They are positive definite. In any basis for zero-marginal perturbations let $L\theta$ denote the change in the vector of joint probabilities. The exact finite problem for minimum white-noise sensitivity is
 \[
- \max_\theta\ g^\top\theta\quad
- \text{s.t.}\quad p\otimes q+L\theta\geq0,\qquad
- \|T(\theta)\|_2\leq1,\qquad
+\begin{gathered}
+ \max_\theta\ g^\top\theta,\\
+ p\otimes q+L\theta\geq0,\qquad \|T(\theta)\|_2\leq1,\\
  T(\theta)=S_A^{-1/2}C(\theta)S_B^{-1/2}.
+\end{gathered}
 \]
 The last condition is the Schur complement of the full variance inequality, with no asymptotic approximation. For two groups of three, $\theta$ has four coordinates at every forecast-menu size. Each unit pair $(u,v)$ gives the linear inequality $u^\top T(\theta)v\leq1$. A separation step uses just the leading singular vectors. For any trial point $\theta$ from the outer linear program, contraction by
 \[
@@ -339,6 +342,21 @@ Conditional on the issued forecasts, for two feasible couplings with cross-covar
 We reuse the issued three-forecast menu and pilot covariance, and freeze a disjoint list of 28 station IDs from the 2025 file index. Five archives have no eligible window. The remaining 23 supply 8,953 windows in seven groups. The primary endpoint is audit RMSE against the closed ray under the same 1\% residual-variance allowance and unchanged minimum white-noise sensitivity. The independent, ray, and certified RMSEs are 0.03466, 0.03398 and 0.03270. The certified rule improves on the ray by 3.76\% [3.44, 4.14] under paired region resampling and on independent draws by 5.63\% [4.91, 6.47]. Each region improves against both. The average certified upper-to-lower pilot gain gap relative to the upper bound is $4.3\times10^{-6}$, with maximum relative per-window gap below $10^{-5}$. The closed ray achieves 29.1\% of the certified rule's calibrated gain. The algorithm takes 8.7 linear programs per window on average and 33 at most. Comparison to 36 independent cone optima brackets every case up to the conic solve tolerance. On the fresh records the maximum variance ratio is 1.0100 and the white-noise coefficient differs by at most $5.7\times10^{-18}$. Direct probability enumeration and a second raw parser agree on 804 windows at two sites, with maximum per-site MSE discrepancy $1.1\times10^{-18}$.
 
 For later selection, a single pilot fit maps the current two score contrasts to the correction of the later two contrasts. The same map uses the same inverse-probability estimates for all three laws. Later regrets for independence, the ray, and the certified rule are 0.01296, 0.01279, and 0.01243. The certified-minus-ray difference interval is $[-4.59,-2.65]\times10^{-4}$. A predictor fitted to the later contrast with the same observed coordinates has respective regrets 0.00994, 0.00984 and 0.00957. Its certified-minus-ray interval is $[-3.82,-1.69]\times10^{-4}$. This compares fixed readout laws replayed from archives and an available set of forecasts.
+
+\subsection{Optimizing the independent baseline}
+\label{app:native-product}
+For independent group selections with inverse-probability weights, the expected pilot risk is
+\[
+ \sum_g\left[
+    \sum_{i\in g}\frac{\operatorname{tr}(D_i^\top M_{ii}D_i)}{p_i}
+    -\operatorname{tr}(D_g^\top M_{gg}D_g)
+ \right].
+\]
+The cross-group covariance vanishes. Within each group a single option is chosen, giving the block diagonal second moment with entries $D_iD_i^\top/p_i$. Subtracting the known mean outer product gives the displayed risk. If $w_i=\operatorname{tr}(D_i^\top M_{ii}D_i)$, Cauchy--Schwarz yields the minimum probability-dependent term $(\sum_i\sqrt{w_i})^2$. Positive weights attain it at $p_i\propto\sqrt{w_i}$, with zero weights understood as a limit if positive probabilities are required. With common positive floor $\epsilon$, the KKT conditions give $p_i=\max(\epsilon,\sqrt{w_i/\lambda})$ with $\lambda$ chosen to make the sum one. If all weights vanish, any allowed probabilities have the same risk. These are exact reference optima over product laws with inverse-probability decoding and pilot squared error.
+
+In the post-replay comparison we retain the 28 original records of NDBC 2025, frozen forecasts and covariance, six reads, and the original certified coupling. The independent comparator uses the same 1/300 inclusion floor. All 8,953 eligible windows across 23 sites and seven regions agree with the original coupled scores. The coupled pilot risk is below the unfloored independent lower bound on every tested window. The equal-region means of these two pilot risks are 0.00040244 and 0.00045601, respectively. In empirical score units the floored optimized independent RMSE is 0.03467 and the certified RMSE is 0.03270, yielding a 5.67\% gain [4.98, 6.51] by paired region resampling. All seven regions favor certification. The original fixed-mixture comparator gives 0.03466. Independently minimizing the constrained reciprocal objective in 24 numerical controls reproduces its optimum within $3.3\times10^{-13}$.
+
+The optimized independent rule is allowed to change marginals. Its mean white-noise coefficient ratio relative to the original mixture is 1.00235, with maximum 1.08765, and its largest residual variance ratio reaches 1.49111. Certification retains the original noise coefficient and 1\% residual allowance. The product reference class is defined by independent sampling, inverse-probability decoding and pilot MSE.
 
 \paragraph{Three-forecast replay on physical arrays.}
 We retain the original gas-sensor board division and issue a third ridge forecast using only the latest six prefix measurements. The reduced ridge uses board 1 and the subsequent selection map uses board 2. All measurement times and native groups remain unchanged. Across 8,895 windows in 320 previously scored runs and 40 conditions on boards 3--5, at the same 1\% cap the certified rule lowers joint RMSE from 0.01148 to 0.01091 against the ray (4.97\% [3.78, 6.68]), and by 9.68\% [7.80, 11.20] against independence. The reductions against the ray by board are 3.2\%, 12.6\% and 3.5\%. We resample conditions within this hardware set. Worst variance stays within the bound and the white-noise coefficient change is at most $1.4\times10^{-17}$. Across both domains the largest per-window relative pilot certificate gap is below $10^{-5}$.
@@ -491,9 +509,11 @@ The preceding algebraic count-code bound assumes that the message is a function 
 \paragraph{No variance increase forces exact denominator information.}
 Fix a present coordinate $i$ included with probability $p_i>0$. Compare two targets whose only nonzero score contributions are respectively $+1$ and $-1$ at $i$. Couple the sampling and all decoder randomness, and write the two outputs as $B+A$ and $B-A$. The odd part $A$ vanishes whenever $i$ is unobserved. Unbiasedness gives $\mathbb E A=1/N$ and $\mathbb E B=0$. Hence
 \[
- \frac{\operatorname{Var}(B+A)+\operatorname{Var}(B-A)}2
- =\operatorname{Var}(A)+\operatorname{Var}(B)
- \ \geq\ \frac{1/p_i-1}{N^2}.
+\begin{aligned}
+ \tfrac12[\operatorname{Var}(B+A)+\operatorname{Var}(B-A)]
+ &=\operatorname{Var}(A)+\operatorname{Var}(B)\\
+ &\geq (1/p_i-1)/N^2 .
+\end{aligned}
 \]
 The last inequality is conditional Jensen on inclusion of $i$. Its right-hand side is the full-count variance for both targets. At equality, $A=1/(p_iN)$ on every included mask, and $B=0$. If two bitmaps agree on a possible mask containing $i$ and share a label, then the decoder sees identical inputs under both sign choices. Equality therefore requires their counts to agree.
 

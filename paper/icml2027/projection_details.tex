@@ -1,0 +1,79 @@
+\subsection{One channel held through the window}
+Given $D$, draw a unit direction $q\in\mathbb R^p$ and weights $a\in\mathbb R^T$ before observing $Y$. At lead $t$ the instrument supplies $R_tq+\epsilon_t$ by subtracting the known projected anchor. The verifier returns $a^\top(Rq+\epsilon)$. The noise has conditional mean zero and covariance $\sigma^2 I$. Designs may depend on the forecasts and on separate pilot data. Conditional on them, unbiasedness for every $R$ means $\mathbb E X=D$ for $X=aq^\top$. For $\|R\|_F\le L$ the largest mean squared estimation error is
+\begin{equation}
+L^2\lambda_{\max}\!\left(\mathrm{Cov}(\mathrm{vec}\,X)\right)
+       +\sigma^2\mathbb E\|a\|_2^2 . \label{eq:minimax}
+\end{equation}
+A direction and its negative are the same physical axis when the decoder changes sign. The number of available axes counts possible settings conditional on the issued forecasts. Only one is sampled and used in a window.
+
+\subsection{When the first two singular values suffice}\label{sec:spectrum}
+Let $D=USV^\top$ have positive singular values $s_1\ge\cdots\ge s_r$; pad with zeros when needed. Conditional on the forecasts, denote by $\tau(D)$ the infimum of $\lambda_{\max}(\mathrm{Cov}(\mathrm{vec}\,X))$ among all unbiased designs with one fixed measurement direction. The minimum noise coefficient is $\|D\|_*^2=(\sum_i s_i)^2$ by the triangle inequality for the nuclear norm and Jensen's inequality. The following statements concern a worst residual over the unit Frobenius ball.
+
+\paragraph{Theorem 1 (arbitrary forecast rank).}
+For $r\ge2$ the following are equivalent:
+\begin{align}
+  \tau(D)=s_1s_2 \quad &\Longleftrightarrow\quad s_3\le s_2/2 . \label{eq:threshold}
+\end{align}
+On this entire class, a single design also minimizes measurement noise. In every rank the same construction has residual coefficient $u=\max(s_1s_2,2s_1s_3)$, at most twice the optimum. A tighter universal lower bound is the unique positive solution $\ell$ of
+\begin{equation}
+   \big\|(2s_1 s_{2:r}-\ell\,\mathbf{1})_+\big\|_2=\ell .
+   \label{eq:spectralroot}
+\end{equation}
+Thus $\ell\le\tau(D)\le u$. At rank one the right singular direction recovers the score with zero residual variance; at rank zero no reading is needed.
+
+\paragraph{Lower bound.}
+Compress $X$ to $A=U^\top X V$. Its centered entry covariance and each principal submatrix lie between $0$ and $tI$, where $t$ is the original worst-direction variance coefficient. Subtracting $tI/2$ shows that the off-diagonal part of any covariance row has Euclidean norm at most $t/2$. Write $C$ for the covariance of the diagonal of $A$. The rank-one minor identity gives, for $j>1$,
+\[
+s_1s_j+C_{1j}=\mathbb E[A_{11}A_{jj}]
+=\mathbb E[A_{1j}A_{j1}]\le t/2 .
+\]
+The last two entries have mean zero and are distinct covariance coordinates. Applying the row-norm bound to $C$ proves $\|(2s_1s_{2:r}-t\mathbf1)_+\|_2\le t$. Its left side decreases with $t$. At $t=s_1s_2$ its first term already equals $t$, and a further positive term occurs exactly when $s_3>s_2/2$. This proves both the lower bound and strictness outside the stated region.
+
+\paragraph{A design attaining the upper bound.}
+Set $c=s_1+s_2$. Draw nonnegative diagonal masses $x$ independent of the target: with probability $s_1/(s_1+2s_2)$, take $(x_1,x_2)=(c,0)$; otherwise take $(s_1/2,s_2+s_1/2)$. Keep $x_j=s_j$ for all $j\ge3$. Let $v_i=\epsilon_i\sqrt{x_i}$ using independent random signs. Choose physical axis $q=Vv/\|v\|$ and decoder $a=Uv\|v\|$. A full window uses one axis even at high rank. Its singular-frame matrix is $vv^\top$ with mean $S$, and $\|a\|^2=(\sum_i s_i)^2$ on every draw.
+
+Sign symmetry separates the diagonal covariance $\mathrm{Cov}(x)$ from the symmetric off-diagonal directions, which have individual variances $2\mathbb E x_ix_j$. The first two masses sum to $c$ and $\mathrm{Var}(x_1)=s_1s_2/2$. The diagonal block and the $(1,2)$ direction therefore both have largest eigenvalue $s_1s_2$. The largest remaining variance is $2s_1s_3$ when $r\ge3$. Transforming back by $U,V$ preserves these nonzero eigenvalues. This proves~\eqref{eq:threshold} and the factor-two guarantee.
+
+\paragraph{Comparison with two classical unbiased sketches.}
+Two Frobenius-optimal rank-one samplers give useful reference points. The balanced sign rule holds every mass at $s_i$ and draws only the signs. Its worst residual coefficient is $2s_1s_2$. Sampling singular atom $i$ with probability $s_i/\sum s_j$ gives diagonal covariance $(\sum_i s_i)S-ss^\top$. Its Rayleigh quotient at $(1,-1,0,\ldots)/\sqrt2$ is $2s_1s_2+(s_1+s_2)\sum_{i>2}s_i/2$. The new rule therefore has no larger worst coefficient than either baseline in any rank, at the same noise penalty. Relative to balanced signs its coefficient ratio is exactly $\max(1/2,s_3/s_2)$.
+
+There is a corresponding pointwise cost. For $J=U^\top R V$, the new variance minus balanced-sign variance is
+\[
+ \tfrac{s_1s_2}{2}\big[(J_{11}-J_{22})^2-(J_{12}+J_{21})^2\big].
+\]
+Only the leading two singular directions change their variances. This explains how a uniform improvement in the largest covariance eigenvalue can coexist with worse average accuracy when a particular residual mode dominates.
+
+\paragraph{What happens at rank two?}
+The construction above has three possible undirected axes at rank two. All randomized unbiased rules limited to two possible axes incur at least $2s_1s_2$ residual variance, with equality attainable at the same noise sensitivity. The extra option halves worst-direction variance while each window still uses one scalar at each lead. Appendix~\ref{app:ranktwo} gives the support lower bound and the complete noise-optimal covariance family used by the pilot comparison.
+
+For rank three the exact worst residual variance solves a scalar equation (Theorem~2 in Appendix~\ref{app:highrank}). The same appendix gives a family starting at rank three for which no single design minimizes both residual amplification and white-noise amplification.
+
+\paragraph{Unequal noise across channels.}
+Suppose the noise stays uncorrelated across leads and a unit axis $q$ has variance $q^\top Cq$. For a rank-two contrast put $\rho=s_1s_2$ and let $\ell\le h$ be the eigenvalues of $C$ compressed to its right singular space. The exact unbiased minimax risk on a residual ball of radius $L$ is
+\[
+ \operatorname{tr}(DCD^\top)+\rho\sqrt{(L^2+2\ell)(L^2+2h)}.
+\]
+Draw the same three-setting rule after right preconditioning by $(L^2 I+2C_V)^{1/2}$ within that space. Then undo the preconditioner on the sensing factors. At matched noise sensitivity, using only two possible settings doubles the minimum residual variance. If $h>\ell$, minimizing residual variance exactly costs an additional $\rho(\sqrt h-\sqrt\ell)^2$ in noise compared with minimizing noise alone. These results allow arbitrary ambient channel correlations. In a replay of held-out stationary gyro noise from six calibrated sensors \citep{shalaby2026miluv}, the three-setting design lowers mixed risk by 14.1--17.2\% relative to two settings. Its median gain over the pilot-selected three-setting endpoint is 0.11\%. Appendix~\ref{app:directional-noise} gives the entire frontier and the two-setting optimum.
+
+\subsection{The price of an unbiased score}\label{sec:bias}
+When scores will be averaged over repeated measurements, unbiasedness prevents a persistent error for a fixed target. A verifier interested in the error of one comparison may accept bias. How much can this change the best possible guarantee?
+
+\paragraph{Theorem 3 (randomized linear readout with unrestricted bias).}
+Let the forecast difference have rank two with singular values $p\ge q>0$. With no additional readout noise and unit residual radius, the optimal worst squared error is
+\[
+ d^2,\qquad d=p+q-\sqrt{p^2+q^2}.
+\]
+This holds for arbitrary randomized fixed-axis linear readouts. Three possible settings suffice and two cannot attain the optimum. Requiring unbiasedness increases the optimum to $pq$. As $q/p\to0$, the price ratio $pq/d^2$ grows like $p/q$. For $p=q$, the ratio is $1/(2-\sqrt 2)^2$. The best deterministic readout has coefficient $q^2$ (Section~\ref{sec:hardware}).
+
+The optimal rule intentionally shifts its mean in direction $(q,p)$ in the singular frame. When $p\ne q$, a uniform rescaling of an unbiased comparison cannot attain this optimum. For $J=U^\top R V$, the exhibited rule has pointwise MSE $d^2\|\operatorname{sym} J\|_F^2$. The unbiased three-setting rule has MSE $pq\|\operatorname{sym}_0 J\|_F^2$, where the subscript removes the trace. Allowing bias reduces error on traceless residuals but introduces error on the trace mode. Appendix~\ref{app:bias} constructs the physical axes, proves optimality, and gives its extension to small higher singular values.
+
+When bias is allowed at rank three, the exact problem reduces to three pair constraints (Theorem~4 in Appendix~\ref{app:bias}).
+
+\begin{figure}[t]
+\centering\includegraphics[width=.96\columnwidth]{bias_cost.pdf}
+\caption{Both estimators use one fixed direction. As the leading singular component dominates, requiring an unbiased score can multiply the optimal worst squared error. Curves use the exact noiseless rules.}
+\label{fig:biascost}
+\end{figure}
+
+\paragraph{Transfer to new measurements.}
+Before scoring the UCI MHEALTH chest accelerations \citep{mhealthdata}, we froze the two rules and reused the HAPT forecast weights. All ten participants were held out from development. With two scalar projections per forecast pair, the biased/unbiased score RMSE ratio was $0.518$ [0.501, 0.534] under paired resampling by participant. Wrong-winner probabilities were 4.69\% and 7.39\%, respectively. The simpler deterministic first singular direction did better on these realized residuals, with a ratio of $0.288$ [0.255, 0.317] to unbiased minimax. Scaling the unbiased design alone gave $0.857$ and preserved every sampled winner. This experiment concerns scoring two already issued forecasts on recorded vectors; the projected readings are emulated. The exact worst-case ordering and the observed average ordering answer different questions.
