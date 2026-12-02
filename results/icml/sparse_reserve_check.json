@@ -1,0 +1,116 @@
+{
+  "causal_purchase_checks": 15,
+  "finite_coverage_cases": 3158,
+  "zero_hit_design": {
+    "core_hits": 183,
+    "tail_windows": 6460,
+    "zero_hit_samples": {
+      "1/2": 141,
+      "7/10": 325,
+      "9/10": 1143
+    }
+  },
+  "clean_tail_games": 166,
+  "exact_stress_means": {
+    "adaptive_64": 0.9189149413255558,
+    "ranked_dense_64": 0.9780408871281389,
+    "adaptive_256": 0.874855570958004,
+    "ranked_dense_256": 0.9822557716405406
+  },
+  "weather": {
+    "top_half_errors": 1399,
+    "proposal_errors": 2319,
+    "all_errors": 3360,
+    "repetitions": 20000,
+    "repeated_purchases": {
+      "adaptive": {
+        "mean_certificate": 0.5684413873525824,
+        "mcse": 0.0001867155446111968,
+        "mean_retention": 0.9197322552824494,
+        "gate_probability": 0.9979
+      },
+      "ranked_dense": {
+        "mean_certificate": 0.5815517245677498,
+        "mcse": 0.00020843187844083556,
+        "mean_retention": 0.9489385726606295,
+        "gate_probability": 0.9988
+      },
+      "ranked_fixed": {
+        "mean_certificate": 0.5799796546410285,
+        "mcse": 0.00023992061324055168,
+        "mean_retention": 0.9633702242345838,
+        "gate_probability": 0.99585
+      },
+      "shuffled_dense": {
+        "mean_certificate": 0.5712704686370558,
+        "mcse": 0.00020860937362270185,
+        "mean_retention": 0.9331244286330316,
+        "gate_probability": 0.9957
+      }
+    }
+  },
+  "shear_flow": {
+    "top_half_errors": 334,
+    "proposal_errors": 375,
+    "all_errors": 387,
+    "repetitions": 20000,
+    "repeated_purchases": {
+      "adaptive": {
+        "mean_certificate": 0.7746496943422714,
+        "mcse": 0.00035589331036310786,
+        "mean_retention": 0.9562758666666666,
+        "gate_probability": 1.0
+      },
+      "ranked_dense": {
+        "mean_certificate": 0.763336443670087,
+        "mcse": 0.00035285999111135387,
+        "mean_retention": 0.9812862666666666,
+        "gate_probability": 1.0
+      },
+      "ranked_fixed": {
+        "mean_certificate": 0.6725258733493181,
+        "mcse": 0.0003459477345497777,
+        "mean_retention": 0.9878270666666668,
+        "gate_probability": 0.99945
+      },
+      "shuffled_dense": {
+        "mean_certificate": 0.7509367386428627,
+        "mcse": 0.00037795534324573194,
+        "mean_retention": 0.9694393333333334,
+        "gate_probability": 1.0
+      }
+    }
+  },
+  "planetswe": {
+    "top_half_errors": 295,
+    "proposal_errors": 327,
+    "all_errors": 353,
+    "repetitions": 20000,
+    "repeated_purchases": {
+      "adaptive": {
+        "mean_certificate": 0.7300576154437788,
+        "mcse": 0.00038751697998476865,
+        "mean_retention": 0.9629914373088684,
+        "gate_probability": 1.0
+      },
+      "ranked_dense": {
+        "mean_certificate": 0.7094285109730321,
+        "mcse": 0.00041929889184664474,
+        "mean_retention": 0.9864200305810398,
+        "gate_probability": 0.9999
+      },
+      "ranked_fixed": {
+        "mean_certificate": 0.6217689245893449,
+        "mcse": 0.0004282943156340913,
+        "mean_retention": 0.9961217125382263,
+        "gate_probability": 0.9654
+      },
+      "shuffled_dense": {
+        "mean_certificate": 0.6978950947982343,
+        "mcse": 0.00043477410475177536,
+        "mean_retention": 0.9750607033639144,
+        "gate_probability": 0.99985
+      }
+    }
+  }
+}

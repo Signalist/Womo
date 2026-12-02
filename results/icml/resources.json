@@ -862,5 +862,26 @@
       316,
       316
     ]
+  },
+  "sparse_reserve_revision": {
+    "gpu_hours": 0,
+    "new_forecast_fits": 0,
+    "eligible_stations": 41,
+    "simulated_trajectory_segments": 8,
+    "velocity_field_bytes": 25165824,
+    "budgets": [
+      6255,
+      2048,
+      2048
+    ],
+    "random_reserves": [
+      813,
+      464,
+      484
+    ],
+    "stress_draws_per_budget": 20000,
+    "posthoc_draws_per_archive_rule": 20000,
+    "scheduled_station_years": 48,
+    "available_station_archives": 47
   }
 }

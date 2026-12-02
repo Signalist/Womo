@@ -252,3 +252,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 固定四分之一预算下认证实际纠错收益的极小极大期望差距,DERIVED,configs/icml/ranked_reserve.md,ranked-reserve,results/icml/ranked_reserve_check.json,paper/icml2027/audit_proofs.tex
 排序前缀抽查在三档案上保留90%且认证超过50%,VERIFIED,8a4715a,ranked-reserve,results/icml/ranked_reserve.json,paper/icml2027/audit_purchases.tex
 比固定8%交换增加五个百分点仅两组流场达标,VERIFIED,8a4715a,ranked-reserve,results/icml/ranked_reserve.json,paper/icml2027/audit_purchases.tex
+未知错误总数下诚实认证的极小极大期望差距按D的负三分之一次方缩放,DERIVED,configs/icml/sparse_reserve.md,sparse-reserve,results/icml/sparse_reserve_check.json,paper/icml2027/audit_proofs.tex
+固定核心之后零命中报告的精确功效上界及可达性,DERIVED,src/sparse_reserve_check.py,clean-tail-games,results/icml/sparse_reserve_check.json,paper/icml2027/audit_purchases.tex
+新规则三个档案都保留九成且认证超过一半,VERIFIED,e7b9536,sparse-reserve,results/icml/sparse_reserve.json,paper/icml2027/audit_purchases.tex

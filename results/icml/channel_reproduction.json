@@ -1223,5 +1223,27 @@
     "paper_sha256": "b6fbc5b2057c77888c619c3ce59369781b695dfbdba319ca3ce26a7c1dbf6865",
     "clean_paper_text_and_68_dpi_pixels_matched": true,
     "pages": 9
+  },
+  "sparse_reserve_release": {
+    "archive_sha256": "ca11030c75168a18b68ebf2c0081f0d67b79283e0a6f1e4c6f52b76709029df6",
+    "release_members": 88,
+    "verified_payload_after_replay": 87,
+    "fresh_2022_station_files": 47,
+    "fresh_velocity_arrays": 8,
+    "replayed_protocols": [
+      "sparse-reserve",
+      "native-realized",
+      "native-swap",
+      "ranked-reserve"
+    ],
+    "derived_sha256": {
+      "sparse_reserve.json": "7ac82976da2d5d7fb47b3043fba57ffde37087bcbf33f6d06f763ac664e48cfc",
+      "sparse_reserve_check.json": "bfdea6b4b44d3a7c7561b6509676d89934e94ff771698bf81ffba9faa450cb13",
+      "sparse_reserve_figure.pdf": "fdcaf04fbb0d839ee4f2d0ae084bd9be948be9b59bce695afd94e1d5138b6dd3"
+    },
+    "prescoring_implementation_and_label_callback_results_matched": true,
+    "paper_sha256": "91a57d4f6e65b143b331d5d7f85e8bec904f829147201e0f299ea8ec53d65d0f",
+    "paper_extracted_text_and_68_dpi_pixels_matched": true,
+    "page_count": 9
   }
 }

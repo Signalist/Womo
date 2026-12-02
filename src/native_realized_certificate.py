@@ -6,20 +6,13 @@ from math import comb
 from pathlib import Path
 
 import numpy as np
-from scipy.stats import hypergeom
+from finite_counts import upper_total
 
-from native_paid_bounds import ERR_TOL, archive_windows, first_true, keys
+from native_paid_bounds import ERR_TOL, archive_windows, keys
 
 SOURCE = Path("configs/icml/native_realized_certificate_sources.json")
 RESULT = Path("results/icml/native_realized_certificate.json")
 TAIL = .025
-
-
-def upper_total(size, paid, hits, tail=TAIL):
-    if not paid:
-        return size
-    return first_true(hits, size-paid+hits+1,
-                      lambda k: hypergeom.cdf(hits, size, k, paid) <= tail) - 1
 
 
 def controls():

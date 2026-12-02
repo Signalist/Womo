@@ -48,6 +48,12 @@ One protocol set $B=N/4$, $s=\lceil .08B\rceil$ and tail probability $0.05/6$ fo
 For weather, shear flow and PlanetSWE, the inside/outside census totals are respectively $(2428,1066)$, $(180,0)$ and $(570,198)$. The paid policy corrects 2267, 158 and 540 errors. Its unrestricted certificates are 54.71\%, 44.51\% and 37.97\%, against direct targeting's 37.46\%, 8.79\% and 27.83\%. Its actual oracle fractions are 64.88\%, 87.78\% and 70.31\%. Weather meets the three locked criteria. Shear flow fails the 50\% certification and 90\% proposal-retention criteria. PlanetSWE fails the certification criterion. In shear flow zero positives are observed among 164 uniformly sampled outside patches. If 136 of the 6144 outside patches were positive, this observation would still have probability 0.0242, above the assigned one-sided tail. Keeping the observed inside upper limit of 181 and $C=158$, a 50\% certificate would require an outside upper limit of at most 135. At least 211 zero-hit outside purchases are needed for this particular limit. Changing the allocation would also change the inside sample and realized numerator. Independent patch-by-patch scoring reproduced both simulated censuses and paid hit counts. Enumerating small archives checked 14,336 comparator counts. Optimization over mixtures of adaptive decision trees agreed with the sharp worst-case ratio in 55 small games covering one and unrestricted replacements.
 
 
+\begin{figure*}[t]
+\centering\includegraphics[width=.92\textwidth]{native_swap_curve.pdf}
+\caption{Each policy keeps its purchases fixed. The comparator may change up to the fraction shown of its proposed purchases. Dashed bounds use only purchased labels. Solid ratios require a census. A flat census curve on shear flow follows from the absence of outside errors.}
+\label{fig:swap-curve}
+\end{figure*}
+
 \subsection{The cost of certifying a proposed allocation}\label{app:reserve}
 Fix the ranking and binary archive. Let $A$ be its first $B$ windows and $D=\min(B,\sum_i y_i)>0$. An honest procedure reports $L\in[0,1]$ satisfying $\Pr(L\le C/D)\ge1-\alpha$ on every such archive, where $C$ is its realized yield. Its risk is $\mathbb E[(K_A/D-L)_+]$, the expected shortfall of its published lower bound from the proposal's actual fraction. Buying only the proposal can preserve yield perfectly while incurring positive risk. Buying all $B$ uniformly can estimate prevalence precisely while incurring positive risk through lost corrections.
 
@@ -63,16 +69,62 @@ Sampling-without-replacement concentration \citep{hoeffding1963bound} gives $U/M
 \]
 This conservative inequality selects $s$ using only the archive size, budget and confidence level. At $N=4B$ comparison with $s=\lceil B^{2/3}\rceil$ gives an $O(B^{2/3})$ numerator. Conversely either term in the objective forces its minimizer to satisfy $s=\Theta(B^{2/3})$. The resulting risk is $O(B^{-1/3})$ when $D\ge B/2$. The same upper rate holds for any fixed positive lower bound on $D/B$.
 
-\paragraph{Matching lower bound for adaptive purchases.} For $N=4B$ and fixed $0<\alpha<1/4$, every honest procedure buying $B$ distinct windows incurs risk $\Omega(B^{-1/3})$ on some fixed archive with $D\ge B/2$, even if purchases and the reported bound are randomized and adaptive. The proof uses two distributions over fixed archives, both with uninformative visible prefixes. Inside $A$ the labels are independent Bernoulli with $p=1/2$. Outside they are independent Bernoulli with $q_0=1/20$ under $P_0$, and $q_1=q_0+\epsilon B^{-1/3}$ under $P_1$, independent of the inside. Write $d_j=p+3q_j$, $r_j=p/d_j$, $m=\lceil B^{2/3}\rceil$ and $T$ for the number of outside purchases. For large $B$, both $d_j$ lie strictly between $1/2$ and one. In either experiment, except with probability $o(1)$,
-\begin{align*}
- |K_A-pB|+|D-d_j B|&=O(B^{7/12}),\\
- |C-pB+(p-q_j)T|&=O(B^{7/12}).
-\end{align*}
-The first line follows by bounded independent-sum concentration and the second by bounded martingale differences: conditional on the next chosen index, an unread label has its group's Bernoulli law. These errors in normalized yield are $O(B^{-5/12})=o(B^{-1/3})$, uniformly in the procedure.
+\paragraph{An unknown number of errors.}
+Write $a=K_A$, $u=\lfloor B/4\rfloor$, $\ell=\log(1/\alpha)$ and assume $N=4B$, $B\ge4$. Keep the top $\lfloor B/2\rfloor$ proposal windows in order and uniformly permute the rest of the proposal. Buy the first $B-u$ of this list, obtaining $h$ hits. Fix
+\[
+s=\min\{u,\lceil B(\ell/(1+h))^{1/3}\rceil\}.
+\]
+Buy the next $u-s$ on the list, then buy $s$ uniformly from the entire unread population with fresh randomness. Conditional on the completed core, the final sample still has the hypergeometric distribution. Thus the same one-sided bound covers $C/D$ for every archive, including after the reserve was chosen from labels. For fixed $0<\alpha<1/4$ this procedure satisfies, for all $D\ge1$,
+\[
+ \mathbb E[(a/D-L)_+]\le c_\alpha D^{-1/3}.
+\]
+Here and below constants depend only on confidence. $D$ is unknown to the algorithm.
 
-If $P_0(T\ge m)\ge1/2$, intersect this event with concentration and honest coverage. With probability at least $1/2-\alpha-o(1)$ the loss on $P_0$ is at least $(p-q_0)m/(2B)$, since $K_A-C\ge(p-q_0)T-O(B^{7/12})$ and $D\le B$.
+First bound the number $J$ of proposal positives omitted from the final core. Conditional on the pilot, the $s$ omitted positions are uniform among $u$ remaining proposal members, so $\mathbb E[J\mid\mathrm{pilot}]\le as/u$. Always $h\le a$. Every positive is either deterministically inspected in the top half or in the lower half of which at least half is sampled. For the latter positives the number inspected is hypergeometric (view their locations as a sample of positions). The multiplicative lower-tail bound gives $\Pr(h<a/4)\le e^{-a/16}$: the deterministic positives and the random count have combined mean at least $a/2$, and the moment generating function for the random count is bounded by that for independent location indicators \citep{hoeffding1963bound}. Hence $\mathbb E[(1+h)^{-1/3}]\le c(1+a)^{-1/3}$, including $a=0$. Substitution and $u\ge B/7$ give $\mathbb E J\le c_\alpha(1+a)^{2/3}$. Also $s\ge c'_\alpha B/(1+a)^{1/3}$ deterministically.
 
-Otherwise stop the transcript immediately when its $m$th outside purchase is observed, or retain its output if it finishes first. The KL divergence from the stopped law under $P_0$ to that under $P_1$ is at most $m\,\mathrm{kl}(q_0,q_1)$ by the chain rule. All inside draws and the policy's decision kernels agree conditionally. Since $q_0$ is fixed in $(0,1)$, taking a sufficiently small constant $\epsilon>0$ bounds total variation by $1/8$ for large $B$ by Pinsker's inequality. Put $t=(r_0+r_1)/2$. The gap $r_0-r_1$ is a positive constant times $B^{-1/3}$ to leading order. Under $P_1$, concentration gives $C/D\le r_1+o(B^{-1/3})$ with probability $1-o(1)$. Honesty then gives $P_1(T<m,L>t)\le\alpha+o(1)$. This event is measurable in the stopped transcript. Consequently $P_0(T<m,L\le t)\ge1/2-\alpha-1/8-o(1)$. There $K_A/D-L\ge (r_0-r_1)/2-o(B^{-1/3})$ on the concentration event. In both cases a positive probability of a loss of this order remains on $D\ge B/2$. Averaging over the fixed archives in that event gives the asserted worst-case lower bound. This proves an asymptotic minimax order. It allows sharper constants and substantially better performance on particular archives.
+Next fix the final core. Write $K$ for its remaining population's total, $M=3B+s$ and $\mu=sK/M$. For mean $v=sU(x)/M$ and $x\le v$, the hypergeometric lower-tail bound is $F_{U(x)}(x)\le\exp(-(v-x)^2/(2v))$. Since this CDF exceeds $\alpha$, solving the quadratic yields $v\le x+2\ell+\sqrt{2\ell x}$. The same bound holds for $x>v$. Using $\operatorname{Var}(X)\le\mu$ and Jensen's inequality gives
+\[
+ \mathbb E[(U-K)_+\mid\mathrm{core}]
+ \le (1+\sqrt{2\ell})\sqrt{MK/s}+2\ell M/s .
+\]
+In the pathwise shortfall inequality above, $J$ can replace $s$ because $a-C\le J$. Since $K\le4D$, $M\le4B$, and $a\le D$, the expected numerator is bounded by a constant times
+\[
+ (1+a)^{2/3} + \sqrt{D(1+a)^{1/3}}+(1+a)^{1/3}
+ = O(D^{2/3}).
+\]
+Division by $D$ proves the upper bound. The choice to keep the first half in order protects high-priority purchases. Randomizing the rest prevents all of the proposal's errors being placed in a deterministically excluded suffix.
+
+\paragraph{Matching lower bound at every growing error scale.}
+For any sequence of integers $d\to\infty$ with $d\le B$, every procedure with coverage on every fixed archive has worst-case expected shortfall $\Omega_\alpha(d^{-1/3})$ within $d/2\le D\le d$. Purchases and the reported bound may be adaptive and randomized. Take two distributions over fixed binary archives with identical visible prefixes. The inside labels are independent Bernoulli with $p=d/(2B)$. Outside labels are independent with $q_0=d/(20B)$ under $P_0$ and $q_1=q_0+\epsilon d^{2/3}/B$ under $P_1$. Write $v_j=B(p+3q_j)$, $r_j=pB/v_j$, $m=\lceil B/d^{1/3}\rceil$ and $T$ for the number of outside purchases.
+
+With probability $1-o(1)$ under each prior, $|K_A-pB|$, $|D-v_j|$ and $|C-pB+(p-q_j)T|$ are each at most $O(d^{7/12})$. The total count and inside count have variance $O(d)$, and $v_j/d\to .65$ so the budget cap does not bind on this event. The last quantity is the absolute sum of bounded martingale differences whose total expected conditional variance is at most $B\max(p,q_j)=O(d)$. Chebyshev's inequality suffices uniformly over policies. Consequently $d/2\le D\le d$ with probability $1-o(1)$ and the ratio approximation errors are $O(d^{-5/12})=o(d^{-1/3})$.
+
+If $P_0(T\ge m)\ge1/2$, intersect this event with concentration and honest coverage. The loss is at least $(p-q_0)m/(2d)$ with probability at least $1/2-\alpha-o(1)$, since $K_A-C\ge(p-q_0)T-O(d^{7/12})$. This is of order $d^{-1/3}$. Otherwise stop the transcript when its $m$th outside purchase is observed, or retain its output if it finishes first. By the KL chain rule its divergence from $P_0$ to $P_1$ is at most $m\,\mathrm{kl}(q_0,q_1)$, since only outside observations differ conditionally. The Bernoulli divergence is at most $(q_0-q_1)^2/[q_1(1-q_1)]$, so Pinsker's inequality bounds total variation by $1/8$ for sufficiently small fixed $\epsilon$. Put $t=(r_0+r_1)/2$. The gap $r_0-r_1$ is of order $d^{-1/3}$. Under $P_1$, $C/D\le r_1+o(d^{-1/3})$ with probability $1-o(1)$. Honesty gives $P_1(T<m,L>t)\le\alpha+o(1)$. This event is measurable in the stopped transcript. Therefore $P_0(T<m,L\le t)\ge1/2-\alpha-1/8-o(1)$ and the loss there is at least $(r_0-r_1)/2-o(d^{-1/3})$ on the concentration event. In either case averaging within $d/2\le D\le d$ gives a fixed archive with the stated risk. Setting $d=B$ recovers the dense lower bound.
+
+\paragraph{Other fixed sampling fractions.}
+The same algorithm and minimax order hold for any fixed purchase fraction $0<\lambda=B/N<1$, with constants allowed to depend on $\lambda$ and $\alpha$. In the upper proof use $M=N-B+s\le B/\lambda$ and $K\le D/\lambda$; the pilot and displacement bounds are unchanged. In the lower proof put $k=(1-\lambda)/\lambda$, $q_0=\eta d/B$ with $\eta=\min(1/4,3/(20k))$, and $q_1=q_0+\epsilon d^{2/3}/B$. The expected total $B(p+kq_0)$ is a fixed fraction of $d$ strictly between $d/2$ and $d$. The loss per outside purchase is at least $d/(4B)$ under $P_0$, the shift in the oracle mean is $k\epsilon d^{2/3}$, and the per-outside-draw KL is $O_\lambda(\epsilon^2 d^{1/3}/B)$. The same stopped-transcript argument applies. This extension makes no uniform claim as $\lambda$ approaches zero or one with $B$.
+
+\paragraph{A failure of a deterministic prefix.}
+With a predetermined reserve $s$, put all $d\le s$ positives in the last $d$ proposal positions. The direct fraction is one, the prefix finds none, and the expected purchased fraction is $s/(3B+s)$. Any honest $L\in[0,1]$ has $\mathbb E L\le s/(3B+s)+\alpha$ here. Thus a sublinear reserve can yield a shortfall bounded away from zero even for $d\to\infty$. This construction requires a poor ranking within a good proposed set. The sparse minimax theorem also covers such rankings.
 
 \paragraph{Randomization diagnostic after the locked comparison.}
 A second implementation reconstructed weather scores and tiled the velocity fields patch by patch. Integer combinatorial sums verified both adjacent hypergeometric tail probabilities at every reported endpoint. On 1,392 small finite populations and reserve configurations, enumeration checked coverage and the pathwise shortfall inequality. In the three confirmation archives the ranked cores contained 2,226, 183 and 302 errors, and the remaining populations contained 1,306, 8 and 40. Holding each archive and core fixed, we integrated over the hypergeometric distribution of random purchases. The probabilities of passing both original gates were 99.62\%, 99.97\% and 99.94\%, respectively. This calculation uses census labels after the experiment. It describes repeat purchases on the same archives.
+
+\subsection{Earlier deterministic-prefix comparison}
+Table~\ref{tab:reserve} tests the rule on a separate weather year (2023), a different shear condition ($\mathrm{Re}=10^5$, $\mathrm{Sc}=1$), and segment two of the same four PlanetSWE initial-condition identifiers. All rules spend the same total within an archive. Each primary bound uses $\alpha=.05/3$, giving joint coverage of at least 95\% over the three archives. We used 690 of 6,482 purchases for random verification on weather and 316 of 2,048 on each flow. The new rule retained 94.80\%, 98.92\% and 98.39\% of direct corrections while certifying at least half the individual oracle's yield in all three. At the fixed 8\% reserve the prefix design already passed these two gates on each archive. Increasing its reserve improved all three lower bounds. The derived rule exceeded the original exchange certificate by at least five percentage points on both flows and by 4.53 points on weather. This comparison cannot establish that the derived reserve is optimal on a particular archive. Oracle yields were 3,532, 191 and 342. Only weather meets the $D\ge B/2$ density condition. The conservative expected-shortfall upper bound evaluates to 0.61 on weather and exceeds one on both flows. The exact bounds in the table use the purchased counts. Direct targeting had the lowest remaining excess MSE on all three archives.
+
+\begin{table}[t]
+\caption{Lower bounds on individual-oracle yield (percent) at equal budgets. The last row uses the full archive to score the primary rule.}
+\label{tab:reserve}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule & Weather & Shear & PlanetSWE\\\midrule
+Random exchange, 8\% & 56.72 & 45.30 & 44.83\\
+Random exchange, derived & 57.60 & 53.57 & 45.42\\
+Ranked prefix, 8\% & 57.71 & 54.46 & 51.43\\
+Ranked prefix, derived & 61.25 & 69.32 & 59.07\\
+\midrule
+Actual yield, primary & 64.04 & 95.81 & 89.47\\
+\bottomrule
+\end{tabular}
+\end{table}

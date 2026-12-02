@@ -1,0 +1,299 @@
+{
+  "weather": {
+    "windows": 25020,
+    "trimmed": 0,
+    "budget": 6255,
+    "read_sites": 112590,
+    "full_sites": 150120,
+    "oracle": 3360,
+    "direct": 2319,
+    "pilot_hits": 1864,
+    "passes": true,
+    "policies": {
+      "adaptive": {
+        "reserve": 813,
+        "core_hits": 2075,
+        "tail_hits": 59,
+        "denominator_upper": 3914,
+        "corrected": 2134,
+        "certificate": 0.5452222789984671,
+        "oracle_fraction": 0.6351190476190476,
+        "retention": 0.9202242345838724,
+        "residual_excess_mse": 0.00027644449815437944
+      },
+      "ranked_dense": {
+        "reserve": 673,
+        "core_hits": 2159,
+        "tail_hits": 47,
+        "denominator_upper": 3973,
+        "corrected": 2206,
+        "certificate": 0.5552479234835137,
+        "oracle_fraction": 0.656547619047619,
+        "retention": 0.951272100043122,
+        "residual_excess_mse": 0.00026666980962895993
+      },
+      "ranked_fixed": {
+        "reserve": 501,
+        "core_hits": 2204,
+        "tail_hits": 32,
+        "denominator_upper": 3954,
+        "corrected": 2236,
+        "certificate": 0.5655032878098128,
+        "oracle_fraction": 0.6654761904761904,
+        "retention": 0.9642087106511428,
+        "residual_excess_mse": 0.00025882321680846564
+      },
+      "shuffled_dense": {
+        "reserve": 673,
+        "core_hits": 2108,
+        "tail_hits": 47,
+        "denominator_upper": 3922,
+        "corrected": 2155,
+        "certificate": 0.5494645588985212,
+        "oracle_fraction": 0.6413690476190477,
+        "retention": 0.9292798620094869,
+        "residual_excess_mse": 0.00027662910065729074
+      },
+      "direct": {
+        "reserve": 0,
+        "core_hits": 2319,
+        "tail_hits": 0,
+        "denominator_upper": 6255,
+        "corrected": 2319,
+        "certificate": 0.37074340527577937,
+        "oracle_fraction": 0.6901785714285714,
+        "retention": 1.0,
+        "residual_excess_mse": 0.0002350117492106412
+      }
+    },
+    "eligible_stations": 41
+  },
+  "shear_flow": {
+    "windows": 8192,
+    "trimmed": 0,
+    "budget": 2048,
+    "read_sites": 155648,
+    "full_sites": 524288,
+    "oracle": 387,
+    "direct": 375,
+    "pilot_hits": 353,
+    "passes": true,
+    "policies": {
+      "adaptive": {
+        "reserve": 464,
+        "core_hits": 353,
+        "tail_hits": 3,
+        "denominator_upper": 481,
+        "corrected": 356,
+        "certificate": 0.7401247401247402,
+        "oracle_fraction": 0.9198966408268734,
+        "retention": 0.9493333333333334,
+        "residual_excess_mse": 1.031444911702579e-07
+      },
+      "ranked_dense": {
+        "reserve": 316,
+        "core_hits": 367,
+        "tail_hits": 4,
+        "denominator_upper": 583,
+        "corrected": 371,
+        "certificate": 0.6363636363636364,
+        "oracle_fraction": 0.958656330749354,
+        "retention": 0.9893333333333333,
+        "residual_excess_mse": 6.068957072680993e-08
+      },
+      "ranked_fixed": {
+        "reserve": 164,
+        "core_hits": 370,
+        "tail_hits": 1,
+        "denominator_upper": 596,
+        "corrected": 371,
+        "certificate": 0.62248322147651,
+        "oracle_fraction": 0.958656330749354,
+        "retention": 0.9893333333333333,
+        "residual_excess_mse": 6.46545326339002e-08
+      },
+      "shuffled_dense": {
+        "reserve": 316,
+        "core_hits": 363,
+        "tail_hits": 2,
+        "denominator_upper": 517,
+        "corrected": 365,
+        "certificate": 0.7059961315280464,
+        "oracle_fraction": 0.9431524547803618,
+        "retention": 0.9733333333333334,
+        "residual_excess_mse": 5.738294029652127e-08
+      },
+      "direct": {
+        "reserve": 0,
+        "core_hits": 375,
+        "tail_hits": 0,
+        "denominator_upper": 2048,
+        "corrected": 375,
+        "certificate": 0.18310546875,
+        "oracle_fraction": 0.9689922480620154,
+        "retention": 1.0,
+        "residual_excess_mse": 4.864650477768697e-08
+      }
+    }
+  },
+  "planetswe": {
+    "windows": 8192,
+    "trimmed": 0,
+    "budget": 2048,
+    "read_sites": 155648,
+    "full_sites": 524288,
+    "oracle": 353,
+    "direct": 327,
+    "pilot_hits": 310,
+    "passes": true,
+    "policies": {
+      "adaptive": {
+        "reserve": 484,
+        "core_hits": 311,
+        "tail_hits": 3,
+        "denominator_upper": 434,
+        "corrected": 314,
+        "certificate": 0.7235023041474654,
+        "oracle_fraction": 0.8895184135977338,
+        "retention": 0.9602446483180428,
+        "residual_excess_mse": 0.00018722409073085528
+      },
+      "ranked_dense": {
+        "reserve": 316,
+        "core_hits": 321,
+        "tail_hits": 1,
+        "denominator_upper": 441,
+        "corrected": 322,
+        "certificate": 0.7301587301587301,
+        "oracle_fraction": 0.9121813031161473,
+        "retention": 0.9847094801223242,
+        "residual_excess_mse": 0.00018138420637645188
+      },
+      "ranked_fixed": {
+        "reserve": 164,
+        "core_hits": 325,
+        "tail_hits": 0,
+        "denominator_upper": 478,
+        "corrected": 325,
+        "certificate": 0.6799163179916318,
+        "oracle_fraction": 0.9206798866855525,
+        "retention": 0.9938837920489296,
+        "residual_excess_mse": 0.0001500405857505062
+      },
+      "shuffled_dense": {
+        "reserve": 316,
+        "core_hits": 320,
+        "tail_hits": 2,
+        "denominator_upper": 474,
+        "corrected": 322,
+        "certificate": 0.679324894514768,
+        "oracle_fraction": 0.9121813031161473,
+        "retention": 0.9847094801223242,
+        "residual_excess_mse": 0.0001431758656207547
+      },
+      "direct": {
+        "reserve": 0,
+        "core_hits": 327,
+        "tail_hits": 0,
+        "denominator_upper": 2048,
+        "corrected": 327,
+        "certificate": 0.15966796875,
+        "oracle_fraction": 0.9263456090651558,
+        "retention": 1.0,
+        "residual_excess_mse": 0.0001355925128085989
+      }
+    }
+  },
+  "stress": [
+    {
+      "budget": 64,
+      "errors": 8,
+      "draws": 20000,
+      "adaptive": {
+        "mean_shortfall": 0.9187789513618733,
+        "mcse": 0.00015882639137342104,
+        "mean_reserve": 16.0
+      },
+      "ranked_dense": {
+        "mean_shortfall": 0.978034375853825,
+        "mcse": 0.0001191172497534413,
+        "mean_reserve": 29.0
+      }
+    },
+    {
+      "budget": 256,
+      "errors": 16,
+      "draws": 20000,
+      "adaptive": {
+        "mean_shortfall": 0.8749437281663343,
+        "mcse": 0.00022453997079536925,
+        "mean_reserve": 64.0
+      },
+      "ranked_dense": {
+        "mean_shortfall": 0.9822349100084519,
+        "mcse": 7.814389577105178e-05,
+        "mean_reserve": 76.0
+      }
+    },
+    {
+      "budget": 1024,
+      "errors": 32,
+      "draws": 20000,
+      "adaptive": {
+        "mean_shortfall": 0.80888224906336,
+        "mcse": 0.00033197216429921376,
+        "mean_reserve": 256.0
+      },
+      "ranked_dense": {
+        "mean_shortfall": 0.9859576985010478,
+        "mcse": 5.064817420301148e-05,
+        "mean_reserve": 197.0
+      }
+    },
+    {
+      "budget": 4096,
+      "errors": 64,
+      "draws": 20000,
+      "adaptive": {
+        "mean_shortfall": 0.7373480278444376,
+        "mcse": 0.0004211718262277102,
+        "mean_reserve": 1024.0
+      },
+      "ranked_dense": {
+        "mean_shortfall": 0.9891238784143265,
+        "mcse": 3.120916611747698e-05,
+        "mean_reserve": 506.0
+      }
+    },
+    {
+      "budget": 16384,
+      "errors": 128,
+      "draws": 20000,
+      "adaptive": {
+        "mean_shortfall": 0.67297453019645,
+        "mcse": 0.0004242793777428062,
+        "mean_reserve": 4096.0
+      },
+      "ranked_dense": {
+        "mean_shortfall": 0.9919622290150979,
+        "mcse": 1.887460280654881e-05,
+        "mean_reserve": 1288.0
+      }
+    },
+    {
+      "budget": 65536,
+      "errors": 256,
+      "draws": 20000,
+      "adaptive": {
+        "mean_shortfall": 0.6198612242135607,
+        "mcse": 0.0003672801521193129,
+        "mean_reserve": 16384.0
+      },
+      "ranked_dense": {
+        "mean_shortfall": 0.9941671327840479,
+        "mcse": 1.0999201883173618e-05,
+        "mean_reserve": 3266.0
+      }
+    }
+  ]
+}

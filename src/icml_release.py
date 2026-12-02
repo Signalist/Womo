@@ -10,7 +10,8 @@ PAPER = Path("paper/icml2027")
 OUT = ROOT / PAPER / "supplement.zip"
 ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_certificate",
                "native_realized_check", "native_swap_audit", "native_swap_check", "native_swap_figure",
-               "ranked_reserve", "ranked_reserve_check")
+               "ranked_reserve", "ranked_reserve_check", "sparse_reserve", "sparse_reserve_check",
+               "sparse_reserve_figure")
 
 
 def local_sources():
@@ -43,10 +44,12 @@ def main():
                "native_certify_early_sources.json", "native_realized_certificate.md",
                "native_realized_certificate_sources.json", "native_swap_audit.md",
                "native_swap_fields.json", "native_swap_weather.json", "ranked_reserve.md",
-               "ranked_fields.json", "ranked_weather.json")
+               "ranked_fields.json", "ranked_weather.json", "sparse_reserve.md",
+               "sparse_fields.json", "sparse_weather.json")
     paths.update(Path("configs/icml")/name for name in configs)
-    paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if name!="native_swap_figure")
+    paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
+    paths.add(Path("results/icml/sparse_reserve_figure.pdf"))
     members = {p.as_posix(): (ROOT/p).read_bytes() for p in paths}
     members["README.txt"] = (ROOT/"configs/icml/purchase_reviewer.txt").read_bytes()
     packages = {"numpy", "pandas", "matplotlib", "scipy", "requests"}

@@ -11,6 +11,7 @@ import numpy as np
 from scipy.optimize import linprog
 from scipy.stats import hypergeom
 
+from finite_counts import first_true
 from native_chrono import SUBSETS
 from native_stop import ERR_TOL, PAIR_ID, estimates, system, weather_case
 from native_triplet import FIT, OLD
@@ -57,16 +58,6 @@ def replay_window(issued, anchor, target, transform):
     full = ((target[..., None] - issued)**2).mean(axis=1)
     loss = full[np.arange(len(values)), winner] - full.min(axis=1)
     return confidence, loss
-
-
-def first_true(low, high, predicate):
-    while low < high:
-        mid = (low + high)//2
-        if predicate(mid):
-            high = mid
-        else:
-            low = mid + 1
-    return low
 
 
 def bounds(size, pilots, successes, alpha=0.05/16):

@@ -12,8 +12,11 @@ manifests and pre-scoring protocols are in configs/icml.
    bash configs/icml/channel_analysis.sh native-swap.
 4. Recompute the ranked reserve tests, independent ranks and exact integer
    endpoint checks with bash configs/icml/channel_analysis.sh ranked-reserve.
-5. Verify the rebuilt evidence with sha256sum -c SHA256SUMS.
-6. Build the paper using bash paper/icml2027/build.sh (TeX Live).
+5. Recompute the unknown-error-count tests, adverse rankings, independent
+   archive scoring and finite games with
+   bash configs/icml/channel_analysis.sh sparse-reserve.
+6. Verify the rebuilt evidence with sha256sum -c SHA256SUMS.
+7. Build the paper using bash paper/icml2027/build.sh (TeX Live).
 
 The public station archives are retrieved from NOAA NDBC standard
 meteorological observations. Each available source file has a pinned
@@ -24,7 +27,7 @@ The Well numerical velocity fields have CC BY 4.0 licenses. The corresponding
 dataset descriptions and attribution are available from
 https://polymathic-ai.org/the_well/datasets/shear_flow/ and
 https://polymathic-ai.org/the_well/datasets/planetswe/.
-The manifests native_swap_fields.json and ranked_fields.json specify each publisher, revision,
+The manifests native_swap_fields.json, ranked_fields.json and sparse_fields.json specify each publisher, revision,
 trajectory, byte range, native array layout and original-array SHA-256.
 Each protocol retrieves 24 velocity frames (24 MiB) and tiles them without
 altering the original values. No training or commercial service is required.
@@ -33,3 +36,8 @@ The scientific entry points are included alongside the local Python
 modules they import. The saved results contain the census diagnostics.
 Only the purchases specified in the protocols enter the reported lower
 confidence bounds.
+
+For another archive, call audit_ranking in src/sparse_purchase.py with the
+ranked proposal indices, population size, binary-label purchase callback,
+and an independent NumPy Generator. The callback receives exactly B distinct
+indices across its calls. The returned bound uses only their labels.
