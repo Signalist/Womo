@@ -32,8 +32,8 @@ def completed_gain(issued,target,winner):
 def weather_case(issued, anchor, target, transform):
     margin,winner = replay_rank(issued,anchor,target,transform)
     visible = np.arange(18)<12
-    return np.column_stack((margin,observable_bound(issued,target[:,visible],visible,winner),
-                            completed_gain(issued,target,winner)))
+    return margin,np.column_stack((observable_bound(issued,target[:,visible],visible,winner),
+                                   completed_gain(issued,target,winner)))
 
 
 def field_case(raw):
@@ -51,8 +51,8 @@ def field_case(raw):
 def inputs(calibration):
     tag,year = ("sparse",2022) if calibration else ("envelope",2015)
     rows = json.loads((CONFIG/f"{tag}_weather.json").read_text())
-    meta,values = archive_windows(rows,year,weather_case)
-    yield "weather",values,sum(bool(x.get("windows")) for x in meta)
+    meta,margin,values = archive_windows(rows,year,weather_case)
+    yield "weather",np.column_stack((margin,values)),sum(bool(x.get("windows")) for x in meta)
     fields = json.loads((CONFIG/f"{tag}_fields.json").read_text())
     for name in DOMAINS[1:]:
         cases = [r for r in fields if r["dataset"]==name]
