@@ -1,0 +1,156 @@
+"""Reproduce pressure witnesses in a network with nominal transverse flow."""
+
+import argparse
+import csv
+from fractions import Fraction as F
+from pathlib import Path
+
+import numpy as np
+
+from coupled_window import EDGES, MASKS, N, RINGS, SLACK, WIDTH, rivals
+from pressure_margin_reads import observe, pressure_from_hit
+from pressure_window_reads import ACTIVE_DROP, BETA
+
+
+OUT = Path(__file__).with_name("nominal-transverse-flow.csv")
+CROSS = F(1, 128)
+TARGET = (WIDTH + SLACK) / N
+SAFE = (WIDTH + SLACK / 2) / N
+
+
+def check_pressure(point, phi, lateral, cross, left, right):
+    """Evaluate the same blocked circuit under unit head and unit inflow."""
+    upstream = np.array([q / (1 - v) for q, v in zip(point, phi, strict=True)], dtype=float)
+    downstream = np.array([(q - k) / v for q, k, v in zip(point, lateral, phi, strict=True)], dtype=float)
+    assert min(upstream) > 0 and min(downstream) > 0
+    weakening = np.array([(1 - BETA) * (1 - v) / (1 - (1 - BETA) * v) for v in phi], dtype=float)
+    peaks, assembly_errors = [], []
+    nominal_transverse = 0.0
+    for mask in (frozenset(), *MASKS):
+        current = upstream.copy()
+        current[list(mask)] *= weakening[list(mask)]
+        stiffness = cross + np.diag(current + downstream)
+        midpoints = np.linalg.solve(stiffness, current)
+        inlet = current * (1 - midpoints)
+        head_conductance = inlet.sum()
+
+        flow_stiffness = np.zeros((N + 1, N + 1))
+        flow_stiffness[:N, :N] = stiffness
+        flow_stiffness[N, :N] = flow_stiffness[:N, N] = -current
+        flow_stiffness[N, N] = current.sum()
+        source = np.zeros(N + 1)
+        source[N] = 1
+        solution = np.linalg.solve(flow_stiffness, source)
+        pressure = float(1 - ACTIVE_DROP) + float(ACTIVE_DROP) * solution[N]
+        disagreement = abs(pressure - (float(1 - ACTIVE_DROP) + float(ACTIVE_DROP) / head_conductance))
+        assert disagreement < 1e-10
+
+        hit = sum(point[i] for i in mask)
+        base = 1 - BETA * hit
+        cut = CROSS * sum(phi[i] * phi[j] for i, j in EDGES if (i in mask) != (j in mask))
+        assert float(base) - 1e-12 <= head_conductance <= float(base + BETA**2 * cut) + 1e-12
+        if not mask:
+            np.testing.assert_allclose(midpoints, np.array(phi, dtype=float), rtol=0, atol=1e-12)
+            np.testing.assert_allclose(inlet, np.array(point, dtype=float), rtol=0, atol=1e-12)
+            fixed_flow_inlet = current * (solution[N] - solution[:N])
+            np.testing.assert_allclose(fixed_flow_inlet, inlet, rtol=0, atol=1e-12)
+            assert abs(pressure - 1) < 1e-10
+            nominal_transverse = max(abs(midpoints[left] - midpoints[right])) * float(CROSS)
+        else:
+            peaks.append(pressure)
+            assembly_errors.append(disagreement)
+    return max(peaks), nominal_transverse, max(assembly_errors)
+
+
+def verify_trial_energy(phi, lateral):
+    for mask in (frozenset(), *MASKS):
+        scale = tuple(1 - BETA if i in mask else F(1) for i in range(N))
+        trial = tuple(v * w for v, w in zip(phi, scale, strict=True))
+        flow_energy = CROSS * sum((trial[i] - trial[j])**2 for i, j in EDGES)
+        correction = sum(k * u**2 / v for k, u, v in zip(lateral, trial, phi, strict=True))
+        replacement = CROSS * sum(phi[i] * phi[j] * (scale[i] - scale[j])**2 for i, j in EDGES)
+        assert flow_energy - correction == replacement
+
+
+def records():
+    center = (F(1, N),) * N
+    left, right = np.array(EDGES).T
+    cross = np.zeros((N, N))
+    cross[left, right] = cross[right, left] = -float(CROSS)
+    np.fill_diagonal(cross, 2 * float(CROSS))
+    low_pressure = pressure_from_hit(BETA * SAFE, ACTIVE_DROP)
+    high_pressure = pressure_from_hit(BETA * TARGET, ACTIVE_DROP)
+    for profile, phi in (
+        ("equal", (F(1, 2),) * N),
+        ("varying", tuple(F(3, 10) + F(min(j, len(ring) - j), 60)
+                          for ring in RINGS for j in range(len(ring)))),
+    ):
+        lateral = [F(0)] * N
+        for i, j in EDGES:
+            edge_flow = CROSS * (phi[i] - phi[j])
+            lateral[i] += edge_flow
+            lateral[j] -= edge_flow
+        verify_trial_energy(phi, lateral)
+        maximum_cut = CROSS * max(sum(phi[i] * phi[j] for i, j in EDGES if (i in mask) != (j in mask))
+                                  for mask in MASKS)
+        energy_error = BETA**2 * maximum_cut
+        floor = max(0, *lateral)
+        reserve = N * floor
+        adjusted = (SLACK + N * energy_error / BETA) / (1 - reserve)
+        assert adjusted < 1 and SAFE + energy_error / BETA < TARGET
+        separating_hit = (SAFE + energy_error / BETA + TARGET) / 2
+        error_limit = TARGET - separating_hit
+        if profile == "varying":
+            assert all(phi[i] != phi[j] for i, j in EDGES)
+            assert energy_error == F(43, 38400) and adjusted == F(193, 195)
+            assert error_limit == F(1, 1200)
+        placements = [("uniform", center)]
+        placements.extend((policy, tuple(floor + (1 - reserve) * value for value in base))
+                          for policy, base in rivals(center, adjusted))
+        for policy, point in placements:
+            assert all(q > max(0, k) for q, k in zip(point, lateral, strict=True))
+            assert all(sum(point[i] for i in ring) == F(1, 2) for ring in RINGS)
+            if policy != "uniform":
+                assert observe(point, RINGS, 47, policy) == observe(center, RINGS, 47, policy)
+            pressure, transverse, agreement = check_pressure(point, phi, lateral, cross, left, right)
+            predicted_reject = policy != "uniform"
+            if predicted_reject:
+                assert pressure > float(high_pressure)
+            else:
+                assert pressure < float(low_pressure)
+            first_half = [sum(point[i] for i in mask) for j, mask in enumerate(MASKS) if j % 48 < 24]
+            assert len(first_half) == 48
+            peak_hit = max(max(h, F(1, 2) - h) for h in first_half)
+            assert peak_hit == max(sum(point[i] for i in mask) for mask in MASKS)
+            assert (peak_hit >= TARGET) == predicted_reject
+            error = F(9, 10) * error_limit
+            if predicted_reject:
+                assert peak_hit - error > separating_hit
+            else:
+                assert peak_hit + error < separating_hit
+            expected_flow = float(max(abs(CROSS * (phi[i] - phi[j])) for i, j in EDGES))
+            assert abs(transverse - expected_flow) < 1e-12
+            yield (profile, adjusted, energy_error, reserve, policy, min(point),
+                   f"{pressure:.12f}", f"{transverse:.12f}", f"{agreement:.3e}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify", action="store_true", help="Compare with the archived predictions")
+    args = parser.parse_args()
+    header = ("midpoint_head_profile", "adjusted_slack", "cut_energy_bound", "flow_reserve",
+              "reference_policy", "min_nominal_inlet_flow", "peak_pressure", "nominal_lateral_flow",
+              "assembly_error")
+    rows = [header, *[tuple(map(str, row)) for row in records()]]
+    if args.verify:
+        with OUT.open(newline="") as stream:
+            expected = list(csv.reader(stream))
+        assert len(expected) == len(rows) and tuple(expected[0]) == header
+        for actual, previous in zip(rows[1:], expected[1:], strict=True):
+            assert actual[:6] == tuple(previous[:6])
+            np.testing.assert_allclose(list(map(float, actual[6:])), list(map(float, previous[6:])),
+                                       atol=2e-11, rtol=0)
+    else:
+        with OUT.open("w", newline="") as stream:
+            csv.writer(stream, lineterminator="\n").writerows(rows)
+    print(f"Checked {len(rows) - 1} pressure profiles and their physical nominal flows.")
