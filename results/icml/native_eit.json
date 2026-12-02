@@ -1,0 +1,322 @@
+{
+  "prefix_drives": 3,
+  "audit_drives": 3,
+  "evaluation_only_drives": 3,
+  "full_audit_drives": 9,
+  "archives": {
+    "kit4": {
+      "cases": 32,
+      "clusters": 8,
+      "means": {
+        "regret_audit_independent": 5.650871687669727e-05,
+        "regret_audit_audit": 5.0223524075541844e-05,
+        "regret_audit_choice": 4.593757329198661e-05,
+        "regret_audit_capped_audit": 6.0835029150250135e-05,
+        "regret_audit_capped_choice": 5.9910406741535215e-05,
+        "regret_audit_direct": 0.0005960794093261955,
+        "regret_audit_prefix": 0.004974724628421265,
+        "regret_audit_full_audit": 0.0,
+        "regret_audit_oracle": 4.597805189308472e-05,
+        "regret_audit_pilot_fixed": 0.00046906171195690825,
+        "regret_later_independent": 0.0001330823351979792,
+        "regret_later_audit": 0.00012624012166977363,
+        "regret_later_choice": 0.00013572164361709928,
+        "regret_later_capped_audit": 0.00013554964728012517,
+        "regret_later_capped_choice": 0.00013640043162925443,
+        "regret_later_direct": 0.0006262781555324057,
+        "regret_later_prefix": 0.004635433287717948,
+        "regret_later_full_audit": 9.998676449121743e-05,
+        "regret_later_oracle": 0.00011011941922204589,
+        "regret_later_pilot_fixed": 0.000319644626840269,
+        "mse_later_independent": 0.00596928743649355,
+        "mse_later_audit": 0.005962445222965344,
+        "mse_later_choice": 0.00597192674491267,
+        "mse_later_capped_audit": 0.005971754748575696,
+        "mse_later_capped_choice": 0.0059726055329248256,
+        "mse_later_direct": 0.006462483256827976,
+        "mse_later_prefix": 0.010471638389013521,
+        "mse_later_full_audit": 0.005936191865786788,
+        "mse_later_oracle": 0.005946324520517617,
+        "mse_later_pilot_fixed": 0.0061558497281358395
+      },
+      "choice_to": {
+        "regret_later_to_independent": {
+          "ratio": 1.0198321468825575,
+          "interval": [
+            0.9654240479731716,
+            1.0998979439482972
+          ],
+          "undefined_bootstrap_draws": 1152
+        },
+        "regret_later_to_audit": {
+          "ratio": 1.0751070406295073,
+          "interval": [
+            0.9722066690770816,
+            1.1047438900389417
+          ],
+          "undefined_bootstrap_draws": 1152
+        },
+        "mse_later_to_independent": {
+          "ratio": 1.0004421479862045,
+          "interval": [
+            0.9994753173353765,
+            1.003054978721146
+          ],
+          "undefined_bootstrap_draws": 0
+        },
+        "mse_later_to_audit": {
+          "ratio": 1.0015902069692493,
+          "interval": [
+            0.9997808011367041,
+            1.0041495314034437
+          ],
+          "undefined_bootstrap_draws": 0
+        }
+      },
+      "primary_criterion_met": false,
+      "leave_one_cluster_out_regret_ratio": {
+        "1": 1.0198321468825575,
+        "2": 0.9859720313547816,
+        "3": 1.0198321468825575,
+        "4": 1.0273723262206287,
+        "5": 1.060827355828977,
+        "6": 1.0198321468825575,
+        "7": 1.0198321468825575,
+        "8": 1.0198321468825575
+      },
+      "numerical": {
+        "max_bias": 3.642919299551295e-17,
+        "max_covariance": 1.0124690697649059e-21,
+        "max_pair": 9.020562075079397e-17,
+        "max_capped_ratio": 1.2499999999975
+      },
+      "posthoc": {
+        "regret_later_audit_to_independent": {
+          "ratio": 0.9485866135574883,
+          "interval": [
+            0.9152246264235799,
+            0.9956135117520553
+          ],
+          "undefined_bootstrap_draws": 1152,
+          "absolute_difference_interval": [
+            -1.9953620166361356e-05,
+            -1.1300868173017719e-07
+          ]
+        },
+        "mse_later_audit_to_full_audit": {
+          "ratio": 1.0044225924249295,
+          "interval": [
+            0.9936782598172482,
+            1.0355007152437823
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            -4.894443252901221e-05,
+            0.0001229224427711942
+          ]
+        },
+        "mse_later_audit_to_pilot_fixed": {
+          "ratio": 0.9685819970090362,
+          "interval": [
+            0.912192914712869,
+            1.0298665836160807
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            -0.0006841292255748574,
+            0.00011102804577053963
+          ]
+        },
+        "mse_later_independent_to_pilot_fixed": {
+          "ratio": 0.969693494824997,
+          "interval": [
+            0.9147858569906729,
+            1.0300125092573778
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            -0.0006643491069358943,
+            0.0001116615590344623
+          ]
+        },
+        "mse_later_full_audit_to_pilot_fixed": {
+          "ratio": 0.9643172149987538,
+          "interval": [
+            0.9149844064418587,
+            1.0
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            -0.0006351847930458454,
+            0.0
+          ]
+        }
+      },
+      "reserved_winner_counts": [
+        0,
+        30,
+        2
+      ],
+      "matching_full_audit_and_reserved_choices": 30
+    },
+    "aalto": {
+      "cases": 6,
+      "clusters": 6,
+      "means": {
+        "regret_audit_independent": 4.18387266711747e-05,
+        "regret_audit_audit": 4.1157452978028885e-05,
+        "regret_audit_choice": 4.479564388568051e-05,
+        "regret_audit_capped_audit": 4.191250823965458e-05,
+        "regret_audit_capped_choice": 4.229108143069267e-05,
+        "regret_audit_direct": 0.0001578058754568004,
+        "regret_audit_prefix": 0.0011895237689546329,
+        "regret_audit_full_audit": 0.0,
+        "regret_audit_oracle": 3.363031503217022e-05,
+        "regret_audit_pilot_fixed": 0.00010531976462663355,
+        "regret_later_independent": 6.655704313589655e-05,
+        "regret_later_audit": 6.0130174794505484e-05,
+        "regret_later_choice": 6.92578081351905e-05,
+        "regret_later_capped_audit": 6.542527203454492e-05,
+        "regret_later_capped_choice": 6.637505102309153e-05,
+        "regret_later_direct": 0.00015579673033721644,
+        "regret_later_prefix": 0.0011288370111007993,
+        "regret_later_full_audit": 0.0,
+        "regret_later_oracle": 5.1187480145537265e-05,
+        "regret_later_pilot_fixed": 0.00010246690745422135,
+        "mse_later_independent": 0.001103161262007382,
+        "mse_later_audit": 0.001096734393665991,
+        "mse_later_choice": 0.0011058620270066757,
+        "mse_later_capped_audit": 0.0011020294909060303,
+        "mse_later_capped_choice": 0.001102979269894577,
+        "mse_later_direct": 0.0011924009492087018,
+        "mse_later_prefix": 0.002165441229972285,
+        "mse_later_full_audit": 0.0010366042188714854,
+        "mse_later_oracle": 0.0010877916990170227,
+        "mse_later_pilot_fixed": 0.0011390711263257068
+      },
+      "choice_to": {
+        "regret_later_to_independent": {
+          "ratio": 1.040578199872544,
+          "interval": [
+            0.9924875089968422,
+            1.1224470388584413
+          ],
+          "undefined_bootstrap_draws": 764
+        },
+        "regret_later_to_audit": {
+          "ratio": 1.1517978847039552,
+          "interval": [
+            1.0,
+            1.3162217335185098
+          ],
+          "undefined_bootstrap_draws": 764
+        },
+        "mse_later_to_independent": {
+          "ratio": 1.0024482050741876,
+          "interval": [
+            0.999399302017883,
+            1.006683390716568
+          ],
+          "undefined_bootstrap_draws": 0
+        },
+        "mse_later_to_audit": {
+          "ratio": 1.0083225559382472,
+          "interval": [
+            0.9999999999999998,
+            1.0194778791824555
+          ],
+          "undefined_bootstrap_draws": 0
+        }
+      },
+      "primary_criterion_met": false,
+      "leave_one_cluster_out_regret_ratio": {
+        "3": 1.040578199872544,
+        "4": 1.040578199872544,
+        "5": 1.1056803807800382,
+        "6": 0.9931775920817403,
+        "7": 1.040578199872544,
+        "8": 1.0430846724301557
+      },
+      "numerical": {
+        "max_bias": 1.8973538018496328e-18,
+        "max_covariance": 5.045801736573469e-23,
+        "max_pair": 9.020562075079397e-17,
+        "max_capped_ratio": 1.2499999999975
+      },
+      "posthoc": {
+        "regret_later_audit_to_independent": {
+          "ratio": 0.9034381931861267,
+          "interval": [
+            0.7540427906046919,
+            1.1224470388584413
+          ],
+          "undefined_bootstrap_draws": 764,
+          "absolute_difference_interval": [
+            -2.8245631607989107e-05,
+            8.96502658381587e-06
+          ]
+        },
+        "mse_later_audit_to_full_audit": {
+          "ratio": 1.0580068783242722,
+          "interval": [
+            1.0074925941272506,
+            1.0787100197158772
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            3.871989566738276e-06,
+            0.0001178594980710836
+          ]
+        },
+        "mse_later_audit_to_pilot_fixed": {
+          "ratio": 0.962832230857891,
+          "interval": [
+            0.8570551871683106,
+            1.0676668150718436
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            -0.0002213481620274919,
+            8.659398491486741e-05
+          ]
+        },
+        "mse_later_independent_to_pilot_fixed": {
+          "ratio": 0.968474431939857,
+          "interval": [
+            0.8513651810210655,
+            1.0887940061683572
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            -0.00023031318861130767,
+            0.00011483961652285646
+          ]
+        },
+        "mse_later_full_audit_to_pilot_fixed": {
+          "ratio": 0.9100434511190287,
+          "interval": [
+            0.8033900176378466,
+            1.0
+          ],
+          "undefined_bootstrap_draws": 0,
+          "absolute_difference_interval": [
+            -0.00030740072236266403,
+            0.0
+          ]
+        }
+      },
+      "reserved_winner_counts": [
+        0,
+        5,
+        1
+      ],
+      "matching_full_audit_and_reserved_choices": 6
+    }
+  },
+  "posthoc_fixed_model": 1,
+  "pilot_candidate_mse": [
+    0.012856293245047213,
+    0.0071253049122834995,
+    0.00943689803294147
+  ]
+}

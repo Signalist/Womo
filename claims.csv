@@ -201,3 +201,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 有界标量三组的允许读数依赖为两次贡献差的仿射响应并可严格改善平方损失选模,VERIFIED,configs/icml/native_bounded.md,native-bounded-scalar,results/icml/native_bounded_controls.json,paper/icml2027/joint_decode_appendix.tex
 有界三组自适应在新天气留出达到两个预定实际改善门槛,FAILED,configs/icml/native_bounded.json,native-bounded-weather,results/icml/native_bounded_weather_files.csv,results/icml/native_bounded_weather.json
 同1.25风险上限的逐窗真值自适应法比同样获得真值的静态法仅降低0.013%选错代价,VERIFIED,configs/icml/native_bounded.md,native-bounded-posthoc-oracle,results/icml/native_bounded_weather_files.csv,results/icml/native_bounded_weather.json
+两套盐水槽上三读数核验可保持完整评分协方差并在独立三次注流评价预测,VERIFIED,configs/icml/native_eit.md,native-eit-moments,results/icml/native_eit_cases.csv,paper/icml2027/joint_decode_appendix.tex
+为未读注流优化的三组抽样在KIT4和Aalto达到预设选错代价与预测误差改善,FAILED,a01b1eb,native-eit-primary,results/icml/native_eit_cases.csv,results/icml/native_eit.json
+三次额外核验降低相对先导固定模型的预测均方误差并排除零效应,INCONCLUSIVE,configs/icml/native_eit.md,native-eit-fixed-posthoc,results/icml/native_eit_cases.csv,results/icml/native_eit.json

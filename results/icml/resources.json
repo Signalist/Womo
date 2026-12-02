@@ -629,5 +629,17 @@
     "alternate_lp_solver_comparisons": 32,
     "fixed_target_moment_checks": 2048,
     "clean_source_and_analysis_wall_seconds": 47
+  },
+  "native_eit_revision": {
+    "gpu_hours": 0,
+    "new_neural_forecast_fits": 0,
+    "independent_publisher_archives": 2,
+    "raw_zip_bytes": 2122993,
+    "kit4_test_objects": 32,
+    "aalto_test_objects": 6,
+    "measured_prefix_drives_per_object": 3,
+    "sampled_audit_drives_per_object": 3,
+    "reserved_evaluation_drives_per_object": 3,
+    "clean_source_and_analysis_wall_seconds": 10
   }
 }

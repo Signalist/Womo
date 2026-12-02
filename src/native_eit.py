@@ -21,7 +21,7 @@ DATA = Path("data/packet_value/native_eit")
 OUT = Path("results/icml")
 BALANCE = helmert(16)
 MTH = ("independent", "audit", "choice", "capped_audit", "capped_choice", "direct", "prefix",
-       "full_audit", "oracle")
+       "full_audit", "oracle", "pilot_fixed")
 
 
 def digest(path):
@@ -124,12 +124,16 @@ def coordinates(values):
 
 
 def pilot_operators(archive, conf, neutral):
-    operators = []
+    operators, pilot_losses = [], []
+    reserve = conf["heldout"]
     for name in conf["kit4"]["pilot"]:
         x,y,_,_ = raw_case(archive,"kit4",name)
         issued,scale = forecast(x,conf["prefix"],y[:,conf["prefix"]],neutral,conf["relative_damping"])
         operators.append(np.linalg.solve(x.T,(y/scale-issued[...,0]).T).T)
-    return np.stack(operators)
+        delta = y[:,reserve,None]/scale-issued[:,reserve]
+        pilot_losses.append(np.sum(delta**2,axis=(0,1))/(16*len(reserve)))
+    mean_losses = np.mean(pilot_losses,axis=0)
+    return np.stack(operators),int(np.argmin(mean_losses)),mean_losses.tolist()
 
 
 def costs(losses, winners):
@@ -140,10 +144,10 @@ def direct_selector(analogs, scores, residual):
     mean = analogs.mean(axis=0)
     features = analogs-mean
     baseline = scores.mean(axis=0)
-    envy = scores-baseline
+    centered_scores = scores-baseline
     ridge = .01*max(1e-15,float(np.mean(features**2)))*len(analogs)
     penalty = features@features.T+ridge*np.eye(len(analogs))
-    return int(np.argmin(baseline+(residual-mean)@features.T@np.linalg.solve(penalty,envy)))
+    return int(np.argmin(baseline+(residual-mean)@features.T@np.linalg.solve(penalty,centered_scores)))
 
 
 def design(x, issued, pilot, config):
@@ -151,7 +155,6 @@ def design(x, issued, pilot, config):
     masks = groups[np.arange(3),CHOICES]
     aud = groups.ravel()
     future = np.asarray(config["heldout"])
-    anchor = issued[...,0]
     hypothesis = np.stack([coordinates(matrix@x) for matrix in pilot])
     predicted = np.stack([coordinates(issued[...,i]) for i in range(3)],axis=-1)
     center = predicted[...,0]
@@ -175,7 +178,7 @@ def design(x, issued, pilot, config):
     return laws, masks, marginals, predicted, coef, known, hypothesis, full_late, aud, future
 
 
-def score(x,y,neutral,pilot,config):
+def score(x,y,neutral,pilot,config,fixed_model):
     prefix = config["prefix"]
     issued,scale = forecast(x,prefix,y[:,prefix],neutral,config["relative_damping"])
     laws,masks,marginals,predicted,coef,known,analog,analog_late,aud,future = design(x,issued,pilot,config)
@@ -200,11 +203,12 @@ def score(x,y,neutral,pilot,config):
                        for features,values in zip(analog_data.transpose(1,0,2),mask_data,strict=True)])
     prefix_winner = int(np.argmin(analog_late.mean(axis=0)))
     vectors = dict(
-        regret_audit=[*(laws@a_loss),p@costs(audit,direct),audit[prefix_winner]-audit.min(),0.,oracle@a_loss],
+        regret_audit=[*(laws@a_loss),p@costs(audit,direct),audit[prefix_winner]-audit.min(),0.,oracle@a_loss,
+                      audit[fixed_model]-audit.min()],
         regret_later=[*(laws@d_loss),p@costs(later,direct),later[prefix_winner]-later.min(),
-                      later[full_winner]-later.min(),oracle@d_loss],
+                      later[full_winner]-later.min(),oracle@d_loss,later[fixed_model]-later.min()],
         mse_later=[*(laws@later[winners]),p@later[direct],later[prefix_winner],
-                   later[full_winner],oracle@later[winners]],
+                   later[full_winner],oracle@later[winners],later[fixed_model]],
     )
     results = {f"{key}_{method}":float(value) for key,vector in vectors.items()
                for method,value in zip(MTH,vector,strict=True)}
@@ -224,15 +228,16 @@ def evaluate(config):
     with ZipFile(get_archive(config["kit4"])) as kit, ZipFile(get_archive(config["aalto"])) as torso:
         kit_neutral = neutral_response([raw_case(kit,"kit4",name) for name in config["kit4"]["neutral"]])
         torso_neutral = neutral_response([raw_case(torso,"aalto",name) for name in config["aalto"]["neutral"]])
-        pilot = pilot_operators(kit,config,kit_neutral)
+        pilot,fixed,pilot_losses = pilot_operators(kit,config,kit_neutral)
         rows = []
         for instrument,archive,center in (("kit4",kit,kit_neutral),("aalto",torso,torso_neutral)):
             for name in config[instrument]["targets"]:
                 x,y,census,projection = raw_case(archive,instrument,name)
                 group = name.split("_")[0] if instrument=="kit4" else name
                 row = dict(instrument=instrument,case=name,group=group,source_sha256=census,
-                           measurement_projection_mismatch=projection)
-                row.update(score(x,y,center,pilot,config))
+                           measurement_projection_mismatch=projection,pilot_fixed_model=fixed,
+                           **{f"pilot_mse_{i}":value for i,value in enumerate(pilot_losses)})
+                row.update(score(x,y,center,pilot,config,fixed))
                 rows.append(row)
     with (OUT/"native_eit_cases.csv").open("w",newline="") as stream:
         writer = csv.DictWriter(stream,fieldnames=list(rows[0]),lineterminator="\n")
@@ -242,10 +247,10 @@ def evaluate(config):
 
 
 def ratio_interval(num,den,draws):
-    if den.mean()<=0.:
-        return dict(ratio=None,interval=None)
     n = num[draws].mean(axis=1)
     d = den[draws].mean(axis=1)
+    if den.mean()<=0.:
+        return dict(ratio=None,interval=None)
     finite = d>0.
     values = n[finite]/d[finite]
     return dict(ratio=float(num.mean()/den.mean()),
@@ -275,6 +280,16 @@ def summarize(rows,config):
                     and result["interval"][-1]<1.)
         primary = all(passed(outcome[f"regret_later_to_{other}"],.98) for other in ("independent","audit"))
         primary = primary and passed(outcome["mse_later_to_independent"],.99)
+        secondary = {}
+        checks = [("regret_later","audit","independent"), ("mse_later","audit","full_audit"),
+                  ("mse_later","audit","pilot_fixed"), ("mse_later","independent","pilot_fixed"),
+                  ("mse_later","full_audit","pilot_fixed")]
+        for metric,chosen,reference in checks:
+            n,d = [pool[:,keys.index(f"{metric}_{method}")] for method in (chosen,reference)]
+            draws_absolute = (n-d)[draws].mean(axis=1)
+            values = ratio_interval(n,d,draws)
+            values["absolute_difference_interval"] = np.quantile(draws_absolute,[.025,.975]).tolist()
+            secondary[f"{metric}_{chosen}_to_{reference}"] = values
         compared = pool[:,[keys.index("regret_later_choice"),keys.index("regret_later_independent")]]
         loo = {}
         for i,g in enumerate(groups):
@@ -283,11 +298,14 @@ def summarize(rows,config):
         changes = {field:max(float(r[field]) for r in portion) for field in portion[0] if field.startswith("max_")}
         comparisons[instrument] = dict(
             cases=len(portion),clusters=len(groups),means=avg,choice_to=outcome,primary_criterion_met=primary,
-            leave_one_cluster_out_regret_ratio=loo,numerical=changes,
+            leave_one_cluster_out_regret_ratio=loo,numerical=changes,posthoc=secondary,
+            reserved_winner_counts=[sum(int(r["true_reserved_winner"])==k for r in portion) for k in range(3)],
             matching_full_audit_and_reserved_choices=sum(
                 int(r["true_audit_winner"])==int(r["true_reserved_winner"]) for r in portion))
     result = dict(prefix_drives=3,audit_drives=3,evaluation_only_drives=3,
-                  full_audit_drives=9,archives=comparisons)
+                  full_audit_drives=9,archives=comparisons,
+                  posthoc_fixed_model=int(rows[0]["pilot_fixed_model"]),
+                  pilot_candidate_mse=[float(rows[0][f"pilot_mse_{i}"]) for i in range(3)])
     content = json.dumps(result,indent=2,allow_nan=False)+"\n"
     (OUT/"native_eit.json").write_text(content)
     print(content,end="")
