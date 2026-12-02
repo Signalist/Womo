@@ -29,7 +29,7 @@ def window_block(width):
     return block, left, spectrum, polar
 
 
-def dense_family(block, scale, fixture, cut):
+def dense_family(block, scale, fixture, cut, *, base_hit=F(WIDTH, N), shift=AMPLITUDE):
     center, phi, lateral, cross, left, right = fixture
     accept_pressure = float(pressure_from_hit(BETA * SAFE, ACTIVE_DROP))
     reject_pressure = float(pressure_from_hit(BETA * TARGET, ACTIVE_DROP))
@@ -49,7 +49,7 @@ def dense_family(block, scale, fixture, cut):
             assert all(sum(point[i] for i in group) == F(1, 2) for group in RINGS)
             index = ring_index * len(ring) + at
             hit = sum(point[i] for i in MASKS[index])
-            assert hit > reject_hit and abs(hit - F(WIDTH, N) - AMPLITUDE) < F(1, 10**11)
+            assert hit > reject_hit and abs(hit - base_hit - shift) < F(1, 10**11)
             distance = sqrt(float(sum((q-q0)**2 for q, q0 in zip(point, center, strict=True))))
             assert abs(distance-scale) < 1e-11
             pressure, flow, agreement = check_pressure(point, phi, lateral, cross, left, right)
@@ -58,8 +58,15 @@ def dense_family(block, scale, fixture, cut):
                    f"{pressure:.12f}", f"{flow:.12f}", f"{agreement:.2e}")
 
 
-def budgets(block, distance, cut):
+def spectral_plan(block, sigma, scale):
     _, left, spectrum, _ = block
+    allocation = np.ceil(scale * spectrum.mean() * spectrum).astype(int)
+    variance = sigma**2 * (left**2) @ (spectrum**2 / allocation)
+    return allocation, variance
+
+
+def budgets(block, distance, cut):
+    spectrum = block[2]
     gap = float(TARGET - SAFE - BETA * cut)
     assert TARGET - SAFE - BETA * cut == F(1, 600)
     dimension = N // 2
@@ -71,8 +78,7 @@ def budgets(block, distance, cut):
         factor = 2*dimension*sigma**2 * divergence
         sparse, dense = ceil(factor/sparse_distance**2), ceil(factor/distance**2)
         numerator = 8 * sigma**2 * log(2*dimension / error) / gap**2
-        allocation = np.ceil(numerator * spectrum.mean() * spectrum).astype(int)
-        variance = sigma**2 * (left**2) @ (spectrum**2 / allocation)
+        allocation, variance = spectral_plan(block, sigma, numerator)
         independent_repeats = ceil(numerator * WIDTH / 2)
         union_bound = 2 * len(RINGS) * sum(exp(-gap**2/(8*v)) for v in variance)
         assert union_bound <= error
