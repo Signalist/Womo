@@ -39,3 +39,16 @@ Record whether each beats direct in raw corrections, individual oracle
 and residual MSE. Check upper-limit coverage against complete hidden
 labels after decisions. Exhaustively validate small population coverage
 and compare one-sided endpoint calculations with finite enumeration.
+
+Following completion of both confirmation tests, record a secondary
+diagnostic using the same purchases and the existing nine-hour forecast
+outputs. This is a retrospective check on the same two archives. In each
+window compare the four-frame selected model with the winner after all
+six target frames. Score their issued predictions strictly on hours seven
+through nine. Apply the already determined primary and direct purchase
+masks. Also score all-four, all-six and the later-outcome oracle. Report
+equal-site future MSE, window-weighted future MSE and paired equal-site
+relative improvement intervals over 50,000 bootstrap resamples at seed
+326911 plus the year, against four frames and direct allocation. This
+cannot establish a causal deployment advantage because the batch margin
+quantiles were formed across the archive and the fits postdate these years.
