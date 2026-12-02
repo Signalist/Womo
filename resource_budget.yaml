@@ -445,3 +445,11 @@ strength_verify_pilot:
   scope: independent nominal-field verification on the 32 development cases and their rejected next strengths
   budget: 60 serial CPU seconds, development strip only
   gpu: 0
+
+strength_verify_holdout:
+  purpose: transfer search directions across boundary representations and audit independently verified design time
+  budget_development: 60 serial local CPU seconds
+  budget_holdout: 240 serial local CPU seconds, 340 designs and 340 immediately rejected strengths
+  verification: fixed-flow and fixed-head direct assemblies for each footprint, plus sparse audit on six layers per strip
+  stopping: wrong pressure verdict, dual assembly disagreement, or CPU ceiling
+  gpu: 0
