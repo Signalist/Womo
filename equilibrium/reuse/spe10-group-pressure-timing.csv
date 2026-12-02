@@ -1,0 +1,127 @@
+formation,layer,repeat,method,verdict,reads,exact_checks,wall_ns
+Tarbert,1,0,single4,reject,1,0,1133309
+Tarbert,1,0,group4,reject,4,1,1789956
+Tarbert,1,0,single6,reject,1,0,801008
+Tarbert,1,0,field,reject,0,0,595781
+Tarbert,1,0,material,reject,0,1,1193032
+Tarbert,1,0,cg,reject,0,0,691731
+Tarbert,1,0,coarse,reject,0,1,1086757
+Tarbert,1,1,group4,reject,4,1,17889849
+Tarbert,1,1,single6,reject,1,0,793149
+Tarbert,1,1,field,reject,0,0,584451
+Tarbert,1,1,material,reject,0,1,1153266
+Tarbert,1,1,cg,reject,0,0,591524
+Tarbert,1,1,coarse,reject,0,1,1087296
+Tarbert,1,1,single4,reject,1,0,787266
+Tarbert,1,2,single6,reject,1,0,778468
+Tarbert,1,2,field,reject,0,0,590723
+Tarbert,1,2,material,reject,0,1,1107613
+Tarbert,1,2,cg,reject,0,0,577635
+Tarbert,1,2,coarse,reject,0,1,1042930
+Tarbert,1,2,single4,reject,1,0,758045
+Tarbert,1,2,group4,reject,4,1,1617077
+Tarbert,18,0,field,reject,0,0,634008
+Tarbert,18,0,material,reject,0,1,1130827
+Tarbert,18,0,cg,reject,0,0,591212
+Tarbert,18,0,coarse,reject,0,1,1066562
+Tarbert,18,0,single4,reject,1,0,778566
+Tarbert,18,0,group4,reject,4,1,1541209
+Tarbert,18,0,single6,reject,1,0,781365
+Tarbert,18,1,material,reject,0,1,1130257
+Tarbert,18,1,cg,reject,0,0,588132
+Tarbert,18,1,coarse,reject,0,1,1050891
+Tarbert,18,1,single4,reject,1,0,758177
+Tarbert,18,1,group4,reject,4,1,1631326
+Tarbert,18,1,single6,reject,1,0,762256
+Tarbert,18,1,field,reject,0,0,598661
+Tarbert,18,2,cg,reject,0,0,591996
+Tarbert,18,2,coarse,reject,0,1,1066621
+Tarbert,18,2,single4,reject,1,0,754364
+Tarbert,18,2,group4,reject,4,1,1550647
+Tarbert,18,2,single6,reject,1,0,762824
+Tarbert,18,2,field,reject,0,0,587206
+Tarbert,18,2,material,reject,0,1,1110865
+Tarbert,35,0,coarse,reject,0,1,1069420
+Tarbert,35,0,single4,reject,1,0,780245
+Tarbert,35,0,group4,reject,4,1,1568519
+Tarbert,35,0,single6,reject,1,0,754195
+Tarbert,35,0,field,reject,0,0,637476
+Tarbert,35,0,material,reject,0,1,1180882
+Tarbert,35,0,cg,reject,0,0,573030
+Tarbert,35,1,single4,reject,1,0,807898
+Tarbert,35,1,group4,reject,4,1,1605070
+Tarbert,35,1,single6,reject,1,0,763780
+Tarbert,35,1,field,reject,0,0,582760
+Tarbert,35,1,material,reject,0,1,1107972
+Tarbert,35,1,cg,reject,0,0,574931
+Tarbert,35,1,coarse,reject,0,1,1036518
+Tarbert,35,2,group4,reject,4,1,1538558
+Tarbert,35,2,single6,reject,1,0,756800
+Tarbert,35,2,field,reject,0,0,592259
+Tarbert,35,2,material,reject,0,1,1111670
+Tarbert,35,2,cg,reject,0,0,568979
+Tarbert,35,2,coarse,reject,0,1,1051163
+Tarbert,35,2,single4,reject,1,0,800673
+Upper Ness,36,0,single4,reject,1,0,781285
+Upper Ness,36,0,group4,reject,4,1,1579441
+Upper Ness,36,0,single6,reject,1,0,740523
+Upper Ness,36,0,field,reject,0,0,580376
+Upper Ness,36,0,material,reject,0,1,1145746
+Upper Ness,36,0,cg,reject,0,0,575246
+Upper Ness,36,0,coarse,reject,0,1,1053556
+Upper Ness,36,1,group4,reject,4,1,1593544
+Upper Ness,36,1,single6,reject,1,0,776261
+Upper Ness,36,1,field,reject,0,0,579956
+Upper Ness,36,1,material,reject,0,1,1103017
+Upper Ness,36,1,cg,reject,0,0,562855
+Upper Ness,36,1,coarse,reject,0,1,1044014
+Upper Ness,36,1,single4,reject,1,0,768987
+Upper Ness,36,2,single6,reject,1,0,754653
+Upper Ness,36,2,field,reject,0,0,588859
+Upper Ness,36,2,material,reject,0,1,1118097
+Upper Ness,36,2,cg,reject,0,0,568693
+Upper Ness,36,2,coarse,reject,0,1,1078862
+Upper Ness,36,2,single4,reject,1,0,790920
+Upper Ness,36,2,group4,reject,4,1,1563985
+Upper Ness,60,0,field,reject,0,0,623549
+Upper Ness,60,0,material,reject,0,7,3542429
+Upper Ness,60,0,cg,reject,0,0,605172
+Upper Ness,60,0,coarse,reject,0,1,1054411
+Upper Ness,60,0,single4,reject,1,0,764209
+Upper Ness,60,0,group4,reject,1,0,777092
+Upper Ness,60,0,single6,reject,1,0,755452
+Upper Ness,60,1,material,reject,0,7,3591089
+Upper Ness,60,1,cg,reject,0,0,16611381
+Upper Ness,60,1,coarse,reject,0,1,1062142
+Upper Ness,60,1,single4,reject,1,0,755064
+Upper Ness,60,1,group4,reject,1,0,766040
+Upper Ness,60,1,single6,reject,1,0,737790
+Upper Ness,60,1,field,reject,0,0,614176
+Upper Ness,60,2,cg,reject,0,0,566197
+Upper Ness,60,2,coarse,reject,0,1,1042436
+Upper Ness,60,2,single4,reject,1,0,745977
+Upper Ness,60,2,group4,reject,1,0,768932
+Upper Ness,60,2,single6,reject,1,0,742963
+Upper Ness,60,2,field,reject,0,0,585742
+Upper Ness,60,2,material,reject,0,7,3604835
+Upper Ness,85,0,single4,reject,0,0,661829
+Upper Ness,85,0,group4,reject,0,0,623781
+Upper Ness,85,0,single6,reject,0,0,627808
+Upper Ness,85,0,field,reject,0,0,576960
+Upper Ness,85,0,material,reject,0,1,1115684
+Upper Ness,85,0,cg,reject,0,0,595463
+Upper Ness,85,0,coarse,reject,0,0,619211
+Upper Ness,85,1,group4,reject,0,0,621160
+Upper Ness,85,1,single6,reject,0,0,613952
+Upper Ness,85,1,field,reject,0,0,573455
+Upper Ness,85,1,material,reject,0,1,1138301
+Upper Ness,85,1,cg,reject,0,0,570082
+Upper Ness,85,1,coarse,reject,0,0,663406
+Upper Ness,85,1,single4,reject,0,0,623330
+Upper Ness,85,2,single6,reject,0,0,613930
+Upper Ness,85,2,field,reject,0,0,575603
+Upper Ness,85,2,material,reject,0,1,1122537
+Upper Ness,85,2,cg,reject,0,0,571239
+Upper Ness,85,2,coarse,reject,0,0,620744
+Upper Ness,85,2,single4,reject,0,0,608845
+Upper Ness,85,2,group4,reject,0,0,603524

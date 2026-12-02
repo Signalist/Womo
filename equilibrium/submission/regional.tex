@@ -844,6 +844,37 @@ where the two $m$ values are the largest coefficients on their respective sets. 
 
 On the 80 Bolstern/MADE and 15 Pleasant Lake windows, the frozen pressure caps give 330 cases. The new footprint inspects 32 previously unreleased cells per window. It reduces initial unresolved verdicts from 301 to 294. The fixed column takes 298 and the best of 62 columns in hindsight takes 292. The footprint run uses 3,142 subsequent exact checks, compared with 3,109 using only regional sums. The catalogue maximum inspects all 512 unreleased cells, evaluates the 33 mask sums, and matches all 330 full-field initial verdicts, with 177 unresolved. Rounding the maximum uniformly on $[0,1]$ and propagating the quantization interval preserves all verdicts at 12 and 16 bits. At 8 bits, ten more cases remain unresolved. Recovery of the initial verdict uses the scalar, and the full-field exact-check schedule uses the maskwise upper bounds. The pressure truths and mask values have fixed site and catalogue dependencies. These are screening and fallback counts on saved numerical pressure labels.
 
+\paragraph{Grouped reads in heterogeneous Darcy flow.}\label{app:spe10-groups}
+We use a held-out $32\times16$ native-cell window from each of the 85 SPE10 permeability layers \citep{spe10}. Splitting each native cell in two along the horizontal direction with 20 ft spacing gives the existing square-cell fixture. The two test strips have zero-based starts $(y,x)=(158,22)$ and $(188,40)$ and are disjoint from the older SPE10 windows. The first uses four previously fixed pressure caps. The second uses three caps frozen at the first strip's 25th, 50th and 75th percentiles of worst pressure. Both retain every layer. The fixed-head and fixed-flow assemblies independently verify the nominal state and every blocked pressure. The permeability layers describe a single geological model.
+
+The client starts with regional upper-half energies and individual lower-half column energies. Write $s_i$ for membership in one target mask's upper footprint, and $q_i$ for membership in the queried set. If the read is $a$ and region $g$ has mass $m_g$, the compatible upper contribution to the target hit is
+\[
+ \min_{\lambda\in\{-1,0,1\}}\left[\lambda a+\sum_g m_g\max_{i\in g}(s_i-\lambda q_i)\right].
+\]
+Taking the maximum of the analogous expression with regional minima gives the lower contribution. These are the single-read linear programming duals. All breakpoints are in $\{-1,0,1\}$ because $s_i,q_i\in\{0,1\}$. Feasibility guarantees an optimum at a breakpoint or a flat segment that includes one. For successive reads we intersect the individual intervals. We add the known lower-half contributions and apply Eq.~\eqref{eq:field}. An independent linear program checks the individual-read decoder on six prespecified layers in each strip.
+
+At each read both policies prioritize the unresolved mask with the largest pressure upper bound. A single read requests its upper footprint. A grouped read requests the union of two adjacent upper footprints, giving priority to groups containing two unresolved masks in a tie. We verify remaining masks in descending order of their pressure upper bounds. The six-read single-footprint arm matches the maximum cell-access budget of the four-read grouped arm. The exact-pressure count includes changed-system solves; the full-operator conjugate-gradient arm additionally uses 126 and 266 nominal-factor right-hand sides in the two strips. No initial certificate disagrees with the true verdict.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{First strip} & \multicolumn{2}{c}{Second strip}\\
+Method & Pending & Exact & Pending & Exact\\
+\midrule
+Regional totals & 250 & 256 & 216 & 751\\
+Four single reads & 66 & 96 & 140 & 438\\
+Four grouped reads & 171 & 199 & 173 & 477\\
+Six single reads & 65 & 92 & 129 & 343\\
+Full nominal field & 63 & 63 & 110 & 133\\
+Public material trials & 337 & 637 & 252 & 4,520\\
+Cached CG & 63 & 0 & 110 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+All 340 decisions in the first strip reject. Among the 255 decisions in the second strip, 123 pass. There the four grouped reads use 349 exact checks on passing cases and 128 on rejecting cases; the four single reads use 279 and 159, respectively. Grouping uses 36,352 cell accesses including repeats, compared with 21,920 for single reads. Relative to four single reads, grouping uses fewer exact solves on 35 cases, ties on 147, and uses more on 73. Aggregating the three caps by layer, the better, tied and worse counts are $(5,14,16)$ on Tarbert and $(10,15,25)$ on Upper Ness.
+
+We time the nominal assembly, online reads, and actual changed-system verification in three interleaved repeats per method on six locked layers at the middle tested cap of each strip (1.035 and 1.09969). The sums of layer medians for four grouped reads, four single reads, and cached CG are $7.88$, $4.51$, and $3.50$ ms in the first strip, and $7.60$, $7.49$, and $3.96$ ms in the second. Material loading and the common geometry preprocessing precede timing. These are in-process numerical costs. They bound the evidence for the practical transfer of the parallel-window upper construction to heterogeneous fixtures with a different coarse record and a variational pressure interval.
+
 \paragraph{Holdout with two weakening strengths.}\label{app:unequal-screen}
 We fix the two complementary assignments of $2/5$ and $3/5$ to alternate positions in the 33-mask catalogue before any changed solve. On the same 95 windows, both fixed-head and fixed-flow assemblies solve every mask under both assignments. Their normalized pressures differ by at most $8.5\times10^{-12}$, and every computed pressure is enclosed by its nominal trial interval. We test caps $1.04,1.06,1.08,1.10$ times nominal, frozen before opening these pressure outcomes.
 
