@@ -1,0 +1,15 @@
+{
+  "configs/selected.json": "005394568e6c299c1dfaa9292691838ae62306bc64d64af96f9cebc69c2ed7c9",
+  "results/burgers_fit.npz": "ebbcca1f5493c3f3895aa6c13cf6d0916248c9a01737223ed2dabf02c41fc3ed",
+  "runs/burgers_hip_11/best.pt": "1d90de2e4b257e3ab646ced633bc26a791b5ef85cd147c0bc3bd5860a685484f",
+  "runs/burgers_hip_17/best.pt": "5701a453c585b01704669b2d44e55c7374583203376d5a4fef53111a33495911",
+  "runs/burgers_hip_23/best.pt": "40128cd7ac4218f00da7da06629bc7e8c67e9badef48cd0565a2530705816f2c",
+  "runs/burgers_hip_37/best.pt": "bfb4fcbc7ddd2f675912b198a1204a79902dcae2c3a936585f07090fcb089cb7",
+  "runs/burgers_hip_41/best.pt": "68fca0ebca33155641dd71010198d613f3074227a16e072d9fc0557ff105aaf5",
+  "results/reaction_fit.npz": "94860ead11387468683b96bdf569865a4a70338b73e7bc7acf2d8803086dd4c4",
+  "runs/reaction_hip_11/best.pt": "4b8831b74e02d50cdbc9c009095d2cf6b906a199fa8562162c9d4bbd06d0d76b",
+  "runs/reaction_hip_17/best.pt": "8d8c662669e68c8da6f8694cea3f30c6a75676161b0789a382396b9841ad036f",
+  "runs/reaction_hip_23/best.pt": "f2e0730396596c07bc2bb57d1fe00d65d762bf29118ae4d2ff0ef5f59a82d9d3",
+  "runs/reaction_hip_37/best.pt": "410178c74d28df0ee18a20616b6ed8f336712bc64e93873a395d2ab675856c4d",
+  "runs/reaction_hip_41/best.pt": "201c5609276a25378e97130c8ce72788e62c8ded601d8691c74c0560f613dddf"
+}
