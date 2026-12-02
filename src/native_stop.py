@@ -92,20 +92,20 @@ def confidence_and_error(predict,variance,full,final=FULL):
     return labels,confidence,regret,stop_score,band_score,winner_band,band_scores
 
 
-def path(labels,variance):
+def path(labels,variance,block_bits=BLOCK_BITS):
     """Build a common acquisition path from current winning gaps and known variances."""
     n = len(labels)
     row = np.arange(n)
-    visited = np.zeros((n,len(BLOCKS)+1),dtype=int)
-    for step in range(len(BLOCKS)):
+    visited = np.zeros((n,len(block_bits)+1),dtype=int)
+    for step in range(len(block_bits)):
         state = visited[:,step]
-        next_masks = state[:,None]|BLOCK_BITS
-        observed = (state[:,None]&BLOCK_BITS)!=0
+        next_masks = state[:,None]|block_bits
+        observed = (state[:,None]&block_bits)!=0
         pairs = INCIDENT[labels[row,state]]
         path_variance = variance[row[:,None,None],next_masks[...,None],pairs[:,None]].sum(axis=-1)
         costs = np.where(observed,np.inf,path_variance)
         visited[:,step+1] = next_masks[row,costs.argmin(axis=1)]
-    np.testing.assert_array_equal(visited[:,-1],FULL)
+    np.testing.assert_array_equal(visited[:,-1],block_bits.sum())
     return visited
 
 

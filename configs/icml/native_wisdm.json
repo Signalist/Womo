@@ -9,7 +9,10 @@
   "prefix_frames": 18,
   "maximum_gap_ns": 250000000,
   "acceleration_divisor": 9.81,
-  "histories": [4, 18],
+  "histories": [
+    4,
+    18
+  ],
   "ridge": 0.001,
   "covariance_diagonal_fraction": 0.01,
   "alpha": 0.1,
@@ -18,5 +21,6 @@
   "minimum_test_people": 20,
   "minimum_fleet_saving": 0.15,
   "minimum_saving_over_band": 0.02,
-  "minimum_mse_saving_over_fixed": 0.05
+  "minimum_mse_saving_over_fixed": 0.05,
+  "archive_sha256": "6e0147f181d8f5275918db65eeb9dc842a0185d37cb6b2f30cbf74ee6e205469"
 }
