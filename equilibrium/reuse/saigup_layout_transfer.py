@@ -11,7 +11,7 @@ from time import perf_counter
 import numpy as np
 
 from saigup_inlet import ROOT, fixed_flux, fixed_head, layouts, read_source, service, strip
-from saigup_meter_error import PairEnvelope, worst_report
+from saigup_meter_error import PairEnvelope, bounds, decisions, worst_report
 
 STARTS = (0, 30, 60, 90)
 LAYERS = (5, 15)
@@ -177,10 +177,139 @@ def lock(archive, out):
     )
 
 
+def timed_service(network, groups):
+    """One digital deployment, including the nominal solve and actual fallbacks."""
+    begin = perf_counter()
+    pressure, q = flow(network)
+    a, b, g, source, m, r = network
+    cap = pressure + 2 * r / m**2
+    values = np.array([sum(q[group]) for group in groups])
+    envelope = PairEnvelope(m, groups)
+    decision = decisions(envelope, *bounds(values, PRIMARY, "relative", False), pressure, r, cap)[0]
+    final = decision.copy()
+    for j in np.flatnonzero(decision == 0):
+        changed = g.copy()
+        changed[j : j + 2] *= 0.5
+        head, _ = fixed_flux(a, b, changed, source)
+        final[j] = 1 if head[source] <= cap else -1
+    return final, int(np.count_nonzero(decision == 0)), perf_counter() - begin
+
+
+def grade(archive, lock_path, out):
+    rows, results, timing = [], [], []
+    specs = json.loads(lock_path.read_text())
+    assert [(s["start"], s["layer"]) for s in specs] == [(a, k) for a in STARTS for k in LAYERS]
+    for layer in LAYERS:
+        begin = perf_counter()
+        data = read_source(archive, layer)
+        read_s = perf_counter() - begin
+        for spec in (s for s in specs if s["layer"] == layer and "failed" not in s):
+            start = spec["start"]
+            begin = perf_counter()
+            network = strip(*data, start)
+            geometry_s = perf_counter() - begin
+            a, b, g, source, m, r = network
+            assert spec["ports"] == m
+            nominal, q = flow(network)
+            independent = fixed_head(a, b, g, source)
+            np.testing.assert_allclose(nominal, independent, rtol=2e-8, atol=0)
+            cap = nominal + 2 * r / m**2
+            ref_cap = independent + 2 * r / m**2
+            exact = []
+            for j in range(m - 1):
+                changed = g.copy()
+                changed[j : j + 2] *= 0.5
+                p = fixed_head(a, b, changed, source)
+                head, _ = fixed_flux(a, b, changed, source)
+                np.testing.assert_allclose(p, head[source], rtol=2e-8, atol=0)
+                assert (p <= ref_cap) == (head[source] <= cap)
+                exact.append(p)
+            exact = np.asarray(exact)
+            labels = np.where(exact <= ref_cap, 1, -1)
+            _, approx, _, _, final, _, _, elapsed = service(network, "full", 0.0, False, 1.0, 2)
+            np.testing.assert_allclose(approx, exact, rtol=2e-8, atol=0)
+            assert np.array_equal(final, labels)
+            timing.append((layer, start, "full", read_s, geometry_s, elapsed, 0))
+            for name, rule in spec["rules"].items():
+                groups = rule["groups"]
+                values = np.array([sum(q[group]) for group in groups])
+                envelope = PairEnvelope(m, groups)
+                final, checked, elapsed = timed_service(network, groups)
+                assert np.array_equal(final, labels)
+                timing.append((layer, start, name, read_s, geometry_s, elapsed, checked))
+                for t in (0.0, PRIMARY, 0.01):
+                    guaranteed, witnessed, signs = worst_report(
+                        values, envelope, (nominal, r, cap), "relative", t
+                    )
+                    center = decisions(envelope, *bounds(values, t, "relative", False), nominal, r, cap)[0]
+                    adverse = decisions(
+                        envelope, *bounds(values * (1 + t * signs), t, "relative", False), nominal, r, cap
+                    )[0]
+                    for v in (guaranteed, center, adverse):
+                        assert np.all((v == 0) | (v == labels))
+                    local = LocalScore(q, nominal / r, t).count(groups)
+                    count = np.count_nonzero(guaranteed)
+                    assert local <= count <= witnessed == np.count_nonzero(adverse)
+                    if t == PRIMARY:
+                        assert checked == np.count_nonzero(center == 0)
+                    rows.append(
+                        (
+                            layer,
+                            start,
+                            m - 1,
+                            name,
+                            t,
+                            len(groups),
+                            sum(map(len, groups)),
+                            rule["proxy_score"],
+                            local,
+                            int((guaranteed == 1).sum()),
+                            int((guaranteed == -1).sum()),
+                            int(witnessed),
+                            ",".join(map(str, signs)),
+                        )
+                    )
+                    for j in range(m - 1):
+                        results.append(
+                            (
+                                layer,
+                                start,
+                                j,
+                                name,
+                                t,
+                                cap,
+                                exact[j],
+                                labels[j],
+                                guaranteed[j],
+                                adverse[j],
+                                center[j],
+                            )
+                        )
+    write_rows(
+        out / "saigup-layout-comparison.csv",
+        "layer strip targets method tolerance reports constituent_ports proxy_primary local pass reject witnessed signs",
+        rows,
+    )
+    write_rows(
+        out / "saigup-layout-decisions.csv",
+        "layer strip first_port method tolerance cap fixed_head_pressure truth guaranteed adverse centered",
+        results,
+    )
+    write_rows(
+        out / "saigup-layout-service.csv",
+        "layer strip method read_layer_s geometry_s nominal_screen_fallback_s fallbacks",
+        timing,
+    )
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["lock"])
+    parser.add_argument("mode", choices=["lock", "grade"])
     parser.add_argument("archive", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT)
+    parser.add_argument("--lock-file", type=Path, default=ROOT / "saigup-layout-lock.json")
     args = parser.parse_args()
-    lock(args.archive, args.output)
+    if args.mode == "lock":
+        lock(args.archive, args.output)
+    else:
+        grade(args.archive, args.lock_file, args.output)
