@@ -450,6 +450,7 @@ strength_verify_holdout:
   purpose: transfer search directions across boundary representations and audit independently verified design time
   budget_development: 60 serial local CPU seconds
   budget_holdout: 240 serial local CPU seconds, 340 designs and 340 immediately rejected strengths
+  observed_holdout_cpu_seconds: 74.17
   verification: fixed-flow and fixed-head direct assemblies for each footprint, plus sparse audit on six layers per strip
   stopping: wrong pressure verdict, dual assembly disagreement, or CPU ceiling
   gpu: 0

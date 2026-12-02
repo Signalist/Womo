@@ -1,5 +1,9 @@
 # 证据账本
 
+**REPRODUCED · 混合窗口与支路仪器的精确代价。** 同一具横流的固定压力任务，窗口预算为 $k$ 时最少支路读为 $94-2k+\lceil k/24\rceil$。有限拒绝见证约束随机自适应策略，整数矩阵复验 49 个上界。阈值公式给出相对单价，设备耗时未测。[机制与复算](equilibrium/reuse/REPORT.md#窗口与支路读数可混用时的精确代价)
+
+**REPRODUCED · 固定流量搜索与独立固定水头验收。** 680 个压力标签及跨边界方向均复验。保留同等质量时，复用方向相对独立 CG 的名义右端减半，端到端降幅区间 2.026%–2.259%。此冻结条件下 20% 收益得到局部负结果。[协议](equilibrium/reuse/strength-verify-protocol.md) · [计时](equilibrium/reuse/strength-verify-timing.csv)
+
 **REPRODUCED · 物理逐支路观测的精确下界。** 96 支路在共同压力帽下，当接口只给单支路入口流量，均匀工况需要 94 读。2,256 对未测支路都有可行的拒绝见证，12 个代表状态由定水头、定总流量双装配复算。窗口合计的确定性最坏预算为 48。量测费用未测试。[证明和结果](equilibrium/reuse/REPORT.md#同一压力任务下窗口读数与单支路读数)
 
 **REPRODUCED · 冻结空间留出的设计加速边界。** 340 件设计在五种搜索和两套独立压力装配下返回相同强度。单位置导数反解计入独立复核后比名义矩二分慢约 0.422%，预设的 20% 加速在该两条 SPE10 空间带的层块区间外。首轮 CPU 上限用尽后登记原样重跑并保留运行入口。[协议](equilibrium/reuse/strength-transfer-protocol.md) · [独立边界](equilibrium/reuse/strength-transfer-boundaries.csv) · [计时](equilibrium/reuse/strength-transfer-timing.csv)

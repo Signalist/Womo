@@ -98,6 +98,39 @@ def verify_local_reads(center, phi, lateral, cross, edges, energy_error, reserve
           f"{pressure_checks} dual-assembly pressure profiles.")
 
 
+def verify_mixed_reads():
+    """Check the mixed scalar-read frontier using exact integer window rows."""
+    size = len(RINGS[0])
+    eye = np.eye(size, dtype=int)
+    total = eye.sum(axis=0)
+    window = np.stack([np.roll((np.arange(size) < WIDTH).astype(int), j)
+                       for j in range(size)])
+    for k in range(WIDTH + 1):
+        if k == 0:
+            single = list(range(size - 1))
+            branches = np.vstack((eye[single], total - eye[single].sum(axis=0)))
+            decoded = np.stack([branches[np.flatnonzero(row)].sum(axis=0)
+                                for row in window[:WIDTH]])
+        else:
+            starts = range(k - 1, WIDTH - 1)
+            single = [i for j in starts for i in (j, j + WIDTH)]
+            decoded = list(window[:k])
+            for j in starts:
+                decoded.append(decoded[-1] + eye[j + WIDTH] - eye[j])
+        assert len(single) == size - max(1, 2 * k)
+        unmeasured = sorted(set(range(size)) - set(single))
+        signatures = {tuple(window[:k, i]) for i in unmeasured}
+        assert len(signatures) == len(unmeasured) == max(1, 2 * k)
+        np.testing.assert_array_equal(decoded, window[:WIDTH])
+        np.testing.assert_array_equal(total - decoded, window[WIDTH:])
+    all_ring_options = [size - max(1, 2 * k) for k in range(WIDTH + 1)]
+    minimum = [min(all_ring_options[a] + all_ring_options[b]
+                   for a in range(WIDTH + 1) for b in range(WIDTH + 1) if a + b <= k)
+               for k in range(2 * WIDTH + 1)]
+    assert minimum == [94, *range(93, 46, -2), *range(46, -1, -2)]
+    print(f"Checked the exact window reconstruction and {len(minimum)} mixed budgets.")
+
+
 def records(check_local=False):
     center = (F(1, N),) * N
     left, right = np.array(EDGES).T
@@ -172,6 +205,8 @@ if __name__ == "__main__":
               "reference_policy", "min_nominal_inlet_flow", "peak_pressure", "nominal_lateral_flow",
               "assembly_error")
     rows = [header, *[tuple(map(str, row)) for row in records(args.local_reads)]]
+    if args.local_reads:
+        verify_mixed_reads()
     if args.verify:
         with OUT.open(newline="") as stream:
             expected = list(csv.reader(stream))
