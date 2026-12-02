@@ -392,3 +392,9 @@ fixed_cap_linear:
   observed_cpu_seconds: 35.40
   verification: 13926 LPs, 330 exact joint ranks, 660 independent interval checks
   gpu: 0
+
+adaptive_cap_linear:
+  budget: 240 serial CPU seconds, 24000 LPs, 95 nominal solves, archived caps only
+  observed_cpu_seconds: 31.42
+  verification: 10182 LPs, 337 exact coactive witnesses, 330 adaptive intervals, parallel margin arithmetic
+  gpu: 0
