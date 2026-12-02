@@ -745,6 +745,48 @@ Gain measures recovered oracle improvement relative to the frozen no-read foreca
 
 At each participant's identical realized sixth-frame count, learned minus Gaussian-priority mean regret is $-2.56\times10^{-7}$ [$-6.57$,$0.66$]$\times10^{-7}$. The confidence contrast is $-5.81\times10^{-7}$ [$-10.46$,$-1.94$]$\times10^{-7}$. The gain predictor thus improves relative to confidence at matched counts, with an inconclusive Gaussian contrast. As a post-replay check, five fixed reads also show zero violations on these test participants and retain 98.37\% of oracle improvement. This operating point failed the locked integer calibration on the calibration participants. The study covers early-record windows from one archive.
 
+
+\subsection{Terminal completion after a four-frame prefix}\label{app:native-terminal}
+Each window first receives four frames and has a frozen priority $a_{ij}$ for buying both remaining frames. Let $r_{ij}\ge0$ denote the full-target regret of unit $i$'s four-frame choice in window $j$. Reading both frames enables the exact oracle choice, at zero verification regret. For $n_i$ windows and cutoff $t$ the unit regret is therefore
+\[
+R_i(t)=\frac{1}{n_i}\sum_{j=1}^{n_i}r_{ij}\mathbf{1}\{a_{ij}<t\}.
+\]
+Sort the priorities, group ties and sum their regret weights in ascending order. Let $b_i$ be the first priority whose inclusive cumulative regret exceeds the unit budget. Set $b_i=+\infty$ if all frames can be skipped after the first four. Then $R_i(t)$ exceeds budget exactly when $t>b_i$. The single decision buys both remaining frames for priorities at or above $t$, including ties at its boundary. The split rank of $-b_i$ protects a new exchangeable unit's marginal violation probability. It is an exact calibration score even if the priority model is misspecified. The score removes the nonmonotone loss effects of intermediate partial choices because each purchase performs terminal verification.
+
+The realized error rate can vary across calibration draws. Conditional on a fixed pool of $N$ units with distinct scores, draw $n$ calibration units uniformly. If the $r$-th calibration score is at pooled position $J=j$, then
+\[
+\Pr(J=j)=
+\frac{\binom{j-1}{r-1}\binom{N-j}{n-r}}{\binom{N}{n}},
+\qquad X=N-j-(n-r),
+\]
+where $X$ counts violating test units. The number of choices on the left chooses $r-1$ calibration units below position $j$ and the number on the right selects the rest above it. Ties can only reduce the violating count relative to an arbitrary refinement of the pooled order. In the KU-HAR split the tie-free reference has mean test violation proportion 10\%. Its probability of at least ten observed violations in 49 held-out units is 12.09\%. The marginal result and a single split's empirical safety criterion answer distinct questions.
+
+\paragraph{Locked KU-HAR comparison.}
+We use the original smartphone accelerometer trials from KU-HAR v5 \citep{sikder2021kuhar,kuhar2021raw}. The released CSVs have 89 distinct participant IDs. Assign 10 to the forecast fit, 11 to priority fitting, 19 to calibration and 49 to test. Keep the first frame of each valid trial segment and subsequent original rows at least 40 ms apart. A new segment begins at an invalid or nonincreasing timestamp or when the gap exceeds 200 ms. No acceleration values are interpolated. Each window has 18 past and six future frames. The learned priority uses one 15-coefficient quadratic ridge to predict the observed four-frame regret. Its four inputs and fitted transformations follow Appendix~\ref{app:native-gain}. The competing priorities are full Gaussian remaining risk, confidence and uniform draws. These share the same four-frame start and the same option to verify fully. The integer comparator calibrates the safe tail among fixed chronological read counts. The locked rank is 18 of 19 for each rule.
+
+
+\paragraph{KU-HAR results.}
+The calibration and test groups supply 13,842 and 26,891 windows. At the locked rank the learned gate completes 3,774 test windows and reads 4.31 frames per window averaged across participants. It retains 94.63\% of the full-read improvement over the training-selected no-read forecast.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & Frames & Gain & Over & Saved \\
+\midrule
+Learned & 4.309 & 94.63\% & 10/49 & 14.73\% \\
+Gaussian risk & 5.941 & 97.89\% & 3/49 & 0.50\% \\
+Confidence & 5.952 & 97.74\% & 3/49 & 0.41\% \\
+Uniform & 5.518 & 94.25\% & 6/49 & 3.93\% \\
+Fixed count & 6.000 & 100.00\% & 0/49 & 0.00\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Gain is the fraction of the complete-read MSE improvement retained. Saved charges full verification for forecast fitting, priority fitting and calibration clients. Mean test frame savings are 28.18\% [26.65, 29.51] versus the risk-calibrated fixed count and 21.90\% [20.08, 23.47] versus the uniform comparator, the cheapest calibrated priority. The locked 15\% all-in savings and 10\% observed-violation gates both fail. Charging only calibration clients gives 18.92\% savings. Treating both fitting and calibration as separate pilots raises request cost by 65.82\% relative to reading test targets in full.
+
+At the same number of completed windows per participant as the learned rule, Gaussian risk has mean regret $8.50\times10^{-4}$ versus $3.83\times10^{-4}$ for the learned rule, a difference of $-4.67\times10^{-4}$ [$-7.01$,$-2.67$]$\times10^{-4}$. Observed violations are 23/49 and 10/49 at these equal read counts. The hindsight allocation that assigns reads directly to the largest observed four-frame regrets attains all 49 budgets with 301 completions and 16.95\% all-in saving. It establishes a remaining opportunity in this archived cohort. In a post-replay sensitivity, using the 19th instead of the 18th calibration score reduces learned violations to 2/49, with 13.93\% all-in saving. All policies replay the archived accelerations with shared decoder and cost accounting.
+
 \subsection{Choice for a later window and sufficiency of the audit}
 \label{app:native-delayed}
 For a fixed mask, the early audit has coefficient matrix $W$ on the observed residual $r$, and a direct affine predictor of the later score contrasts has coefficient matrix $L$. Their offsets are known. An audit-only predictor can recover those later contrasts for every $r$ exactly when $\operatorname{col}(L)\subseteq\operatorname{col}(W)$. Sufficiency follows by writing $L=WB$. For necessity, a component outside $\operatorname{col}(W)$ yields some $u\in\ker W^\top$ with $L^\top u\ne0$, so the residuals $r+tu$ have the same audit and different predicted later contrasts. With unrestricted residuals, there is also no audit-only rule reproducing the direct winner everywhere in this case. The centered candidate scores along that line have nonconstant slopes, and their minimizing indices for $t\to+\infty$ and $t\to-\infty$ lie in disjoint sets.

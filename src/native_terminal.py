@@ -186,6 +186,11 @@ def aggregate(cfg, groups, people, cuts, reference, learning):
                              violations=int(sum(r > people[p]["budget"] for r, p in zip(regret, test))))
     floor = cfg["floor_frames"]
     hindsight_pairs = sum(people[p]["hindsight_min_completions"] for p in test)
+    strict = [people[p]["post_replay_max_rank"] for p in test]
+    stricter_requests = sum(row["frames"] for row in strict)
+    max_rank = dict(
+        requests=stricter_requests, all_in_saving=(test_full-stricter_requests)/all_in_full,
+        violations=sum(row["over_budget"] for row in strict))
     theoretical_requests = floor * windows["test"] + (full-floor) * hindsight_pairs
     return dict(
         source_sha256=cfg["archive_sha256"], people_groups=groups, windows=windows, no_read_reference=reference,
@@ -194,7 +199,8 @@ def aggregate(cfg, groups, people, cuts, reference, learning):
         learned_fit=[{k: v.tolist() if isinstance(v, np.ndarray) else v for k, v in rec.items()} for rec in learning],
         outcomes=result, lowest_cost_priority=lowest, paired=paired, criteria=checks, primary_passed=all(checks.values()),
         same_optional_count=matched, hindsight_min_completions=hindsight_pairs,
-        hindsight_saving_all_in=(test_full-theoretical_requests)/all_in_full, people=people)
+        hindsight_saving_all_in=(test_full-theoretical_requests)/all_in_full,
+        post_replay_max_rank=max_rank, people=people)
 
 
 def run(cfg):
@@ -248,6 +254,7 @@ def run(cfg):
                 for name, value in score.items():
                     cal_scores[name].append(value)
         cuts = {key: split_rank(values, cfg["alpha"]) for key, values in cal_scores.items()}
+        strict_cut = max(cal_scores["learned"], default=np.inf)
         print("Frozen KU-HAR terminal cutoffs", cuts, "reference", reference, flush=True)
         for person in groups["test"]:
             data, people[person] = participant(archive, members[person], cfg)
@@ -259,9 +266,13 @@ def run(cfg):
                 values = four_frame_priorities(data, known, priority_model, cfg)
                 performance, equal_cost, optimistic_count = summarize_window_choices(
                     regret, baseline, values, budget, cuts, floor)
-                people[person].update(budget=budget, oracle_mse=float(oracle.mean()), reference_improvement=gain,
-                                      outcomes=performance, same_optional_count=equal_cost,
-                                      hindsight_min_completions=optimistic_count)
+                strict_reads = values["learned"] >= -strict_cut
+                strict_regret = float(np.where(strict_reads, 0., regret[:, floor]).mean())
+                people[person].update(
+                    budget=budget, oracle_mse=float(oracle.mean()), reference_improvement=gain,
+                    outcomes=performance, same_optional_count=equal_cost, hindsight_min_completions=optimistic_count,
+                    post_replay_max_rank=dict(frames=floor*len(data)+(final-floor)*int(strict_reads.sum()),
+                                              over_budget=bool(strict_regret > budget)))
     result = aggregate(cfg, groups, people, cuts, reference, priority_model)
     RESULT.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
     report(result)
@@ -270,7 +281,7 @@ def run(cfg):
 def report(result):
     for key in ("eligible_test_people", "windows", "calibration_rank", "cutoffs", "outcomes",
                 "lowest_cost_priority", "paired", "criteria", "primary_passed", "same_optional_count",
-                "hindsight_min_completions", "hindsight_saving_all_in"):
+                "hindsight_min_completions", "hindsight_saving_all_in", "post_replay_max_rank"):
         print(key, result[key])
 
 

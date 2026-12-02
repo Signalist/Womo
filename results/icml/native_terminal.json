@@ -1,0 +1,4490 @@
+{
+  "source_sha256": "53f8887a0481518f948ce0181f7a0025c5af4b85481dddd4fface0482e4b62dd",
+  "people_groups": {
+    "forecast": [
+      1027,
+      1019,
+      1044,
+      1046,
+      1084,
+      1032,
+      1075,
+      1022,
+      1038,
+      1080
+    ],
+    "priority": [
+      1067,
+      1050,
+      1008,
+      1061,
+      1077,
+      1025,
+      1072,
+      1029,
+      1060,
+      1047,
+      1053
+    ],
+    "calibration": [
+      1021,
+      1085,
+      1041,
+      1087,
+      1005,
+      1006,
+      1031,
+      1056,
+      1004,
+      1081,
+      1026,
+      1024,
+      1003,
+      1090,
+      1043,
+      1078,
+      1101,
+      1039,
+      1082
+    ],
+    "test": [
+      1088,
+      1066,
+      1071,
+      1079,
+      1068,
+      1017,
+      1011,
+      1074,
+      1042,
+      1009,
+      1018,
+      1057,
+      1086,
+      1063,
+      1062,
+      1069,
+      1048,
+      1052,
+      1064,
+      1070,
+      1055,
+      1007,
+      1089,
+      1076,
+      1049,
+      1014,
+      1033,
+      1040,
+      1065,
+      1023,
+      1058,
+      1051,
+      1073,
+      1015,
+      1001,
+      1083,
+      1013,
+      1035,
+      1002,
+      1045,
+      1034,
+      1030,
+      1028,
+      1054,
+      1016,
+      1020,
+      1037,
+      1010,
+      1036
+    ]
+  },
+  "windows": {
+    "forecast": 5964,
+    "priority": 5598,
+    "calibration": 13842,
+    "test": 26891
+  },
+  "no_read_reference": "fixed",
+  "calibration_rank": 18,
+  "cutoffs": {
+    "learned": -0.6242471339486768,
+    "current_risk": -1.0869159507564641e-06,
+    "confidence": -0.202749979124371,
+    "uniform": -0.22159459044852992,
+    "fixed_count": 6.0
+  },
+  "eligible_test_people": 49,
+  "learned_fit": [
+    {
+      "log_scale": [
+        0.0002777941402389541,
+        0.0003987048728578787,
+        0.001079131958586744,
+        0.001982113644755281
+      ],
+      "mean": [
+        0.9099836373714847,
+        0.9148669699318124,
+        1.4694179442747908,
+        1.3585066672841324
+      ],
+      "scale": [
+        0.6370013890365666,
+        0.6313537260946013,
+        1.7560928822601198,
+        1.6048111642183538
+      ],
+      "coefficient": [
+        -0.0017973999634703396,
+        0.00012728407635596256,
+        0.00032400062948672876,
+        0.0020073759234386108,
+        -0.0017604342735418335,
+        -0.003566551104331628,
+        0.00268949272798875,
+        -0.00031039118005562013,
+        -0.0029631876138431624,
+        0.002468955591171868,
+        -0.0007918783416744083,
+        0.004580451353466373,
+        -0.001494691169328573,
+        0.0006030369812873471,
+        0.0017351399198109944
+      ],
+      "target_scale": 0.012695199797115283
+    }
+  ],
+  "outcomes": {
+    "learned": {
+      "mean_reads": 4.3092888532236024,
+      "requests": 115112,
+      "test_read_saving_interval": [
+        0.26650073941265595,
+        0.29512289612530246
+      ],
+      "violations": 10,
+      "wrong_windows": 4121,
+      "completed_windows": 3774,
+      "mean_regret": 0.0003828502334552495,
+      "mean_mse": 0.03708007320632969,
+      "retained_improvement": 0.9463371440702476,
+      "all_in_saving": 0.14734996972304554,
+      "calibration_co_service_saving": 0.18917503416558237,
+      "external_training_and_calibration_saving": -0.6581508063416509
+    },
+    "current_risk": {
+      "mean_reads": 5.9414945855302825,
+      "requests": 159762,
+      "test_read_saving_interval": [
+        0.007162227736994905,
+        0.012607005477204654
+      ],
+      "violations": 3,
+      "wrong_windows": 47,
+      "completed_windows": 26099,
+      "mean_regret": 0.00015048941871986031,
+      "mean_mse": 0.036847712391594296,
+      "retained_improvement": 0.9789063939629019,
+      "all_in_saving": 0.005048283774739459,
+      "calibration_co_service_saving": 0.006481231433972455,
+      "external_training_and_calibration_saving": -0.9348852776021718
+    },
+    "confidence": {
+      "mean_reads": 5.952222833676567,
+      "requests": 160052,
+      "test_read_saving_interval": [
+        0.005859850977008633,
+        0.01028981760950568
+      ],
+      "violations": 3,
+      "wrong_windows": 45,
+      "completed_windows": 26244,
+      "mean_regret": 0.00016141918017372248,
+      "mean_mse": 0.036858642153048154,
+      "retained_improvement": 0.9773744053078298,
+      "all_in_saving": 0.004124039901838927,
+      "calibration_co_service_saving": 0.005294642345682043,
+      "external_training_and_calibration_saving": -0.9366826571467529
+    },
+    "uniform": {
+      "mean_reads": 5.517800373696801,
+      "requests": 149010,
+      "test_read_saving_interval": [
+        0.07797294636372167,
+        0.08313388653558024
+      ],
+      "violations": 6,
+      "wrong_windows": 1181,
+      "completed_windows": 20723,
+      "mean_regret": 0.00041030156628420937,
+      "mean_mse": 0.037107524539158644,
+      "retained_improvement": 0.9424893811855677,
+      "all_in_saving": 0.03931542212448609,
+      "calibration_co_service_saving": 0.0504750448039673,
+      "external_training_and_calibration_saving": -0.8682458815216987
+    },
+    "fixed_count": {
+      "mean_reads": 6.0,
+      "requests": 161346,
+      "test_read_saving_interval": [
+        0.0,
+        0.0
+      ],
+      "violations": 0,
+      "wrong_windows": 0,
+      "completed_windows": 26891,
+      "mean_regret": 0.0,
+      "mean_mse": 0.036697222972874435,
+      "retained_improvement": 1.0,
+      "all_in_saving": 0.0,
+      "calibration_co_service_saving": 0.0,
+      "external_training_and_calibration_saving": -0.9447026886318842
+    },
+    "full": {
+      "mean_reads": 6.0,
+      "requests": 161346,
+      "test_read_saving_interval": [
+        0.0,
+        0.0
+      ],
+      "violations": 0,
+      "wrong_windows": 0,
+      "completed_windows": 26891,
+      "mean_regret": 0.0,
+      "mean_mse": 0.036697222972874435,
+      "retained_improvement": 1.0,
+      "all_in_saving": 0.0,
+      "calibration_co_service_saving": 0.0,
+      "external_training_and_calibration_saving": 0.0
+    },
+    "no_read": {
+      "mean_reads": 0.0,
+      "requests": 0,
+      "test_read_saving_interval": [
+        1.0,
+        1.0
+      ],
+      "violations": 49,
+      "wrong_windows": 22724,
+      "completed_windows": 0,
+      "mean_regret": 0.007134361875119385,
+      "mean_mse": 0.04383158484799382,
+      "retained_improvement": 0.0,
+      "all_in_saving": 1.0,
+      "calibration_co_service_saving": 1.0,
+      "external_training_and_calibration_saving": 1.0
+    }
+  },
+  "lowest_cost_priority": "uniform",
+  "paired": {
+    "current_risk": {
+      "saving": 0.27471298825748314,
+      "interval": [
+        0.25737951591983027,
+        0.2898656904658357
+      ]
+    },
+    "confidence": {
+      "saving": 0.27602024090186106,
+      "interval": [
+        0.2591391868173284,
+        0.2907656291300353
+      ]
+    },
+    "uniform": {
+      "saving": 0.21902052242305448,
+      "interval": [
+        0.2008346564863116,
+        0.23467690373262076
+      ]
+    },
+    "fixed_count": {
+      "saving": 0.2817851911293996,
+      "interval": [
+        0.26650073941265595,
+        0.29512289612530246
+      ]
+    }
+  },
+  "criteria": {
+    "eligible_people": true,
+    "eligible_error": false,
+    "all_in_saving": false,
+    "matched_saving": true
+  },
+  "primary_passed": false,
+  "same_optional_count": {
+    "learned": {
+      "mean_regret": 0.0003828502334552495,
+      "learned_minus_regret": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ],
+      "violations": 10
+    },
+    "current_risk": {
+      "mean_regret": 0.0008496567175592282,
+      "learned_minus_regret": -0.0004668064841039786,
+      "paired_interval": [
+        -0.0007006499399258677,
+        -0.000266672226259972
+      ],
+      "violations": 23
+    },
+    "confidence": {
+      "mean_regret": 0.0015354838492535872,
+      "learned_minus_regret": -0.0011526336157983376,
+      "paired_interval": [
+        -0.001512372317046968,
+        -0.000824772723568909
+      ],
+      "violations": 40
+    },
+    "uniform": {
+      "mean_regret": 0.0014073439011571662,
+      "learned_minus_regret": -0.0010244936677019168,
+      "paired_interval": [
+        -0.0013263670692592632,
+        -0.0007585307041048273
+      ],
+      "violations": 40
+    },
+    "oracle": {
+      "mean_regret": 2.722051421410298e-05,
+      "learned_minus_regret": 0.00035562971924114656,
+      "paired_interval": [
+        0.00025284813415743057,
+        0.00047574593714252414
+      ],
+      "violations": 1
+    }
+  },
+  "hindsight_min_completions": 301,
+  "hindsight_saving_all_in": 0.16948720400293207,
+  "post_replay_max_rank": {
+    "requests": 117630,
+    "all_in_saving": 0.13932498326799886,
+    "violations": 2
+  },
+  "people": {
+    "1027": {
+      "recordings": 33,
+      "raw_rows": 84848,
+      "invalid_rows": 0,
+      "available_after_subsample": 20201,
+      "used_rows": 18216,
+      "windows": 759
+    },
+    "1019": {
+      "recordings": 20,
+      "raw_rows": 60073,
+      "invalid_rows": 0,
+      "available_after_subsample": 13192,
+      "used_rows": 12288,
+      "windows": 512
+    },
+    "1044": {
+      "recordings": 38,
+      "raw_rows": 95328,
+      "invalid_rows": 0,
+      "available_after_subsample": 23062,
+      "used_rows": 22392,
+      "windows": 933
+    },
+    "1046": {
+      "recordings": 34,
+      "raw_rows": 89589,
+      "invalid_rows": 0,
+      "available_after_subsample": 19805,
+      "used_rows": 16224,
+      "windows": 676
+    },
+    "1084": {
+      "recordings": 3,
+      "raw_rows": 14064,
+      "invalid_rows": 0,
+      "available_after_subsample": 3433,
+      "used_rows": 2664,
+      "windows": 111
+    },
+    "1032": {
+      "recordings": 12,
+      "raw_rows": 47828,
+      "invalid_rows": 0,
+      "available_after_subsample": 10607,
+      "used_rows": 7992,
+      "windows": 333
+    },
+    "1075": {
+      "recordings": 8,
+      "raw_rows": 34640,
+      "invalid_rows": 0,
+      "available_after_subsample": 8168,
+      "used_rows": 7728,
+      "windows": 322
+    },
+    "1022": {
+      "recordings": 57,
+      "raw_rows": 180389,
+      "invalid_rows": 0,
+      "available_after_subsample": 42377,
+      "used_rows": 38520,
+      "windows": 1605
+    },
+    "1038": {
+      "recordings": 31,
+      "raw_rows": 73649,
+      "invalid_rows": 0,
+      "available_after_subsample": 16640,
+      "used_rows": 14040,
+      "windows": 585
+    },
+    "1080": {
+      "recordings": 13,
+      "raw_rows": 14383,
+      "invalid_rows": 0,
+      "available_after_subsample": 3371,
+      "used_rows": 3072,
+      "windows": 128
+    },
+    "1067": {
+      "recordings": 11,
+      "raw_rows": 35345,
+      "invalid_rows": 0,
+      "available_after_subsample": 8753,
+      "used_rows": 8592,
+      "windows": 358
+    },
+    "1050": {
+      "recordings": 17,
+      "raw_rows": 49221,
+      "invalid_rows": 0,
+      "available_after_subsample": 11586,
+      "used_rows": 10392,
+      "windows": 433
+    },
+    "1008": {
+      "recordings": 33,
+      "raw_rows": 122971,
+      "invalid_rows": 0,
+      "available_after_subsample": 28840,
+      "used_rows": 25800,
+      "windows": 1075
+    },
+    "1061": {
+      "recordings": 19,
+      "raw_rows": 61161,
+      "invalid_rows": 0,
+      "available_after_subsample": 15178,
+      "used_rows": 14832,
+      "windows": 618
+    },
+    "1077": {
+      "recordings": 14,
+      "raw_rows": 51218,
+      "invalid_rows": 0,
+      "available_after_subsample": 11907,
+      "used_rows": 10440,
+      "windows": 435
+    },
+    "1025": {
+      "recordings": 20,
+      "raw_rows": 62235,
+      "invalid_rows": 0,
+      "available_after_subsample": 14629,
+      "used_rows": 13128,
+      "windows": 547
+    },
+    "1072": {
+      "recordings": 11,
+      "raw_rows": 42791,
+      "invalid_rows": 0,
+      "available_after_subsample": 10050,
+      "used_rows": 8736,
+      "windows": 364
+    },
+    "1029": {
+      "recordings": 14,
+      "raw_rows": 55894,
+      "invalid_rows": 0,
+      "available_after_subsample": 12365,
+      "used_rows": 10008,
+      "windows": 417
+    },
+    "1060": {
+      "recordings": 19,
+      "raw_rows": 59529,
+      "invalid_rows": 0,
+      "available_after_subsample": 14049,
+      "used_rows": 12576,
+      "windows": 524
+    },
+    "1047": {
+      "recordings": 18,
+      "raw_rows": 49960,
+      "invalid_rows": 0,
+      "available_after_subsample": 11762,
+      "used_rows": 10200,
+      "windows": 425
+    },
+    "1053": {
+      "recordings": 11,
+      "raw_rows": 45945,
+      "invalid_rows": 0,
+      "available_after_subsample": 10838,
+      "used_rows": 9648,
+      "windows": 402
+    },
+    "1021": {
+      "recordings": 19,
+      "raw_rows": 68489,
+      "invalid_rows": 0,
+      "available_after_subsample": 15050,
+      "used_rows": 13824,
+      "windows": 576,
+      "budget": 0.0006739279586303448,
+      "reference_improvement": 0.006739279576303448,
+      "scores": {
+        "learned": -0.6893528400407775,
+        "current_risk": -2.5712078232011866e-06,
+        "confidence": -0.2108856467643627,
+        "uniform": -0.06011173767050393,
+        "fixed_count": 6
+      }
+    },
+    "1085": {
+      "recordings": 2,
+      "raw_rows": 12408,
+      "invalid_rows": 0,
+      "available_after_subsample": 2894,
+      "used_rows": 2736,
+      "windows": 114,
+      "budget": 0.002543714017557742,
+      "reference_improvement": 0.025437140165577417,
+      "scores": {
+        "learned": -0.799604898464927,
+        "current_risk": -0.0028228061113811593,
+        "confidence": -0.7355873828512942,
+        "uniform": -0.37973130711765435,
+        "fixed_count": 5
+      }
+    },
+    "1041": {
+      "recordings": 49,
+      "raw_rows": 129684,
+      "invalid_rows": 0,
+      "available_after_subsample": 30541,
+      "used_rows": 28248,
+      "windows": 1177,
+      "budget": 0.0008896249379180142,
+      "reference_improvement": 0.008896249369180141,
+      "scores": {
+        "learned": -0.7136350587093819,
+        "current_risk": -0.001996915862819765,
+        "confidence": -0.5903251230021871,
+        "uniform": -0.519874237080464,
+        "fixed_count": 5
+      }
+    },
+    "1087": {
+      "recordings": 2,
+      "raw_rows": 12212,
+      "invalid_rows": 0,
+      "available_after_subsample": 2892,
+      "used_rows": 2688,
+      "windows": 112,
+      "budget": 0.003799775411594527,
+      "reference_improvement": 0.03799775410594527,
+      "scores": {
+        "learned": -0.8395807976492147,
+        "current_risk": -0.0035259082734207096,
+        "confidence": -0.7065096020142039,
+        "uniform": -0.5414312314209488,
+        "fixed_count": 5
+      }
+    },
+    "1005": {
+      "recordings": 14,
+      "raw_rows": 62414,
+      "invalid_rows": 0,
+      "available_after_subsample": 14487,
+      "used_rows": 14280,
+      "windows": 595,
+      "budget": 0.0004075555336819065,
+      "reference_improvement": 0.004075555326819065,
+      "scores": {
+        "learned": -0.7541100678891777,
+        "current_risk": -0.00392642044659564,
+        "confidence": -0.7797906999062801,
+        "uniform": -0.4313743682196651,
+        "fixed_count": 5
+      }
+    },
+    "1006": {
+      "recordings": 15,
+      "raw_rows": 54023,
+      "invalid_rows": 0,
+      "available_after_subsample": 12652,
+      "used_rows": 12456,
+      "windows": 519,
+      "budget": 0.0007109969475399305,
+      "reference_improvement": 0.007109969465399305,
+      "scores": {
+        "learned": -0.6297213532390626,
+        "current_risk": -0.0007240529181501264,
+        "confidence": -0.4831202396714421,
+        "uniform": -0.33604457273558375,
+        "fixed_count": 6
+      }
+    },
+    "1031": {
+      "recordings": 22,
+      "raw_rows": 66778,
+      "invalid_rows": 0,
+      "available_after_subsample": 14984,
+      "used_rows": 12144,
+      "windows": 506,
+      "budget": 0.00029360112103345094,
+      "reference_improvement": 0.0029360112003345095,
+      "scores": {
+        "learned": -0.7033973453985634,
+        "current_risk": -0.0031918791075383262,
+        "confidence": -0.7404534497114131,
+        "uniform": -0.4661008543823456,
+        "fixed_count": 5
+      }
+    },
+    "1056": {
+      "recordings": 18,
+      "raw_rows": 52905,
+      "invalid_rows": 0,
+      "available_after_subsample": 12439,
+      "used_rows": 11376,
+      "windows": 474,
+      "budget": 0.0006790306569581494,
+      "reference_improvement": 0.006790306559581493,
+      "scores": {
+        "learned": -0.6242471339486768,
+        "current_risk": -3.979209211577706e-05,
+        "confidence": -0.2526739487143103,
+        "uniform": -0.43062156466226076,
+        "fixed_count": 6
+      }
+    },
+    "1004": {
+      "recordings": 31,
+      "raw_rows": 86716,
+      "invalid_rows": 0,
+      "available_after_subsample": 20239,
+      "used_rows": 19872,
+      "windows": 828,
+      "budget": 0.0018474173509393915,
+      "reference_improvement": 0.018474173499393915,
+      "scores": {
+        "learned": -0.904737574782148,
+        "current_risk": -0.005564446986046088,
+        "confidence": -0.7708566026115063,
+        "uniform": -0.6485724484643122,
+        "fixed_count": 5
+      }
+    },
+    "1081": {
+      "recordings": 15,
+      "raw_rows": 26936,
+      "invalid_rows": 0,
+      "available_after_subsample": 6309,
+      "used_rows": 5832,
+      "windows": 243,
+      "budget": 0.002676523208919198,
+      "reference_improvement": 0.02676523207919198,
+      "scores": {
+        "learned": -0.869273165891546,
+        "current_risk": -0.004105598260366262,
+        "confidence": -0.8833754023026836,
+        "uniform": -0.6000256838859694,
+        "fixed_count": 5
+      }
+    },
+    "1026": {
+      "recordings": 51,
+      "raw_rows": 158575,
+      "invalid_rows": 0,
+      "available_after_subsample": 37217,
+      "used_rows": 33336,
+      "windows": 1389,
+      "budget": 0.0007795275989505239,
+      "reference_improvement": 0.007795275979505238,
+      "scores": {
+        "learned": -0.8380749329460302,
+        "current_risk": -0.0023712301139640355,
+        "confidence": -0.608443900105272,
+        "uniform": -0.6369298947109826,
+        "fixed_count": 5
+      }
+    },
+    "1024": {
+      "recordings": 54,
+      "raw_rows": 119289,
+      "invalid_rows": 0,
+      "available_after_subsample": 27171,
+      "used_rows": 22968,
+      "windows": 957,
+      "budget": 0.001480737825055756,
+      "reference_improvement": 0.014807378240557558,
+      "scores": {
+        "learned": -0.7927257302482678,
+        "current_risk": -0.001861143783208858,
+        "confidence": -0.5478289490109847,
+        "uniform": -0.6690096980740379,
+        "fixed_count": 5
+      }
+    },
+    "1003": {
+      "recordings": 18,
+      "raw_rows": 62881,
+      "invalid_rows": 0,
+      "available_after_subsample": 14860,
+      "used_rows": 14640,
+      "windows": 610,
+      "budget": 0.0006970305203571789,
+      "reference_improvement": 0.006970305193571788,
+      "scores": {
+        "learned": -0.6563891319817214,
+        "current_risk": -1.7149844538781703e-05,
+        "confidence": -0.2322746644821799,
+        "uniform": -0.22463691091163152,
+        "fixed_count": 6
+      }
+    },
+    "1090": {
+      "recordings": 2,
+      "raw_rows": 17266,
+      "invalid_rows": 0,
+      "available_after_subsample": 4095,
+      "used_rows": 3672,
+      "windows": 153,
+      "budget": 0.001970982840159203,
+      "reference_improvement": 0.01970982839159203,
+      "scores": {
+        "learned": -0.7763347087964045,
+        "current_risk": -0.004027181578909982,
+        "confidence": -0.767111196440727,
+        "uniform": -0.46729665459579095,
+        "fixed_count": 5
+      }
+    },
+    "1043": {
+      "recordings": 44,
+      "raw_rows": 102002,
+      "invalid_rows": 0,
+      "available_after_subsample": 24818,
+      "used_rows": 24072,
+      "windows": 1003,
+      "budget": 0.001069355890395463,
+      "reference_improvement": 0.01069355889395463,
+      "scores": {
+        "learned": -0.7839945151451557,
+        "current_risk": -0.0035554636197784252,
+        "confidence": -0.6620904249742865,
+        "uniform": -0.5182691776958529,
+        "fixed_count": 5
+      }
+    },
+    "1078": {
+      "recordings": 10,
+      "raw_rows": 44454,
+      "invalid_rows": 0,
+      "available_after_subsample": 10491,
+      "used_rows": 8976,
+      "windows": 374,
+      "budget": 0.000569179858210352,
+      "reference_improvement": 0.00569179857210352,
+      "scores": {
+        "learned": -0.6632472064372008,
+        "current_risk": -1.0869159507564641e-06,
+        "confidence": -0.202749979124371,
+        "uniform": -0.22159459044852992,
+        "fixed_count": 6
+      }
+    },
+    "1101": {
+      "recordings": 111,
+      "raw_rows": 589213,
+      "invalid_rows": 0,
+      "available_after_subsample": 193333,
+      "used_rows": 57600,
+      "windows": 2400,
+      "budget": 0.0008239507680937383,
+      "reference_improvement": 0.008239507670937382,
+      "scores": {
+        "learned": -0.6909097215266992,
+        "current_risk": -0.002679122471481837,
+        "confidence": -0.6797194650948836,
+        "uniform": -0.4570558187434831,
+        "fixed_count": 5
+      }
+    },
+    "1039": {
+      "recordings": 55,
+      "raw_rows": 153757,
+      "invalid_rows": 0,
+      "available_after_subsample": 35503,
+      "used_rows": 30960,
+      "windows": 1290,
+      "budget": 0.0008777612574034852,
+      "reference_improvement": 0.00877761256403485,
+      "scores": {
+        "learned": -0.586730395348722,
+        "current_risk": -3.882478533725181e-07,
+        "confidence": -0.1915768654998754,
+        "uniform": -0.6156926829807403,
+        "fixed_count": 5
+      }
+    },
+    "1082": {
+      "recordings": 37,
+      "raw_rows": 96224,
+      "invalid_rows": 0,
+      "available_after_subsample": 25811,
+      "used_rows": 12528,
+      "windows": 522,
+      "budget": 0.005886023190047171,
+      "reference_improvement": 0.05886023189047171,
+      "scores": {
+        "learned": "-inf",
+        "current_risk": "-inf",
+        "confidence": "-inf",
+        "uniform": "-inf",
+        "fixed_count": 4
+      }
+    },
+    "1088": {
+      "recordings": 2,
+      "raw_rows": 12408,
+      "invalid_rows": 0,
+      "available_after_subsample": 2888,
+      "used_rows": 2784,
+      "windows": 116,
+      "budget": 0.0016012974316430295,
+      "oracle_mse": 0.09008204615625746,
+      "reference_improvement": 0.016012974306430294,
+      "outcomes": {
+        "learned": {
+          "frames": 596,
+          "over_budget": false,
+          "mean_regret": 0.0009512060849926642,
+          "wrong_windows": 14,
+          "completed_windows": 66
+        },
+        "current_risk": {
+          "frames": 674,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 105
+        },
+        "confidence": {
+          "frames": 678,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 107
+        },
+        "uniform": {
+          "frames": 626,
+          "over_budget": true,
+          "mean_regret": 0.0023588818263520052,
+          "wrong_windows": 10,
+          "completed_windows": 81
+        },
+        "fixed_count": {
+          "frames": 696,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 116
+        },
+        "full": {
+          "frames": 696,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 116
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.016012974306430294,
+          "wrong_windows": 85,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0009512060849926642,
+        "current_risk": 0.0015387681779895203,
+        "confidence": 0.0015314077957389316,
+        "uniform": 0.002754528529744422,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 10,
+      "post_replay_max_rank": {
+        "frames": 624,
+        "over_budget": false
+      }
+    },
+    "1066": {
+      "recordings": 11,
+      "raw_rows": 39830,
+      "invalid_rows": 0,
+      "available_after_subsample": 9853,
+      "used_rows": 9744,
+      "windows": 406,
+      "budget": 0.00047928654791542613,
+      "oracle_mse": 0.018239290735004625,
+      "reference_improvement": 0.004792865469154261,
+      "outcomes": {
+        "learned": {
+          "frames": 1684,
+          "over_budget": false,
+          "mean_regret": 0.00015943952014492931,
+          "wrong_windows": 62,
+          "completed_windows": 30
+        },
+        "current_risk": {
+          "frames": 2426,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 401
+        },
+        "confidence": {
+          "frames": 2426,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 401
+        },
+        "uniform": {
+          "frames": 2238,
+          "over_budget": false,
+          "mean_regret": 0.00011576193340360173,
+          "wrong_windows": 23,
+          "completed_windows": 307
+        },
+        "fixed_count": {
+          "frames": 2436,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 406
+        },
+        "full": {
+          "frames": 2436,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 406
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.004792865469154261,
+          "wrong_windows": 352,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00015943952014492931,
+        "current_risk": 0.0001790928762214956,
+        "confidence": 0.00042296093251614997,
+        "uniform": 0.0004248720949942776,
+        "oracle": 1.8097656835544867e-05
+      },
+      "hindsight_min_completions": 0,
+      "post_replay_max_rank": {
+        "frames": 1694,
+        "over_budget": false
+      }
+    },
+    "1071": {
+      "recordings": 25,
+      "raw_rows": 82072,
+      "invalid_rows": 0,
+      "available_after_subsample": 19283,
+      "used_rows": 17232,
+      "windows": 718,
+      "budget": 0.0005546368411805971,
+      "oracle_mse": 0.02269164287194196,
+      "reference_improvement": 0.005546368401805971,
+      "outcomes": {
+        "learned": {
+          "frames": 3020,
+          "over_budget": false,
+          "mean_regret": 0.00012092504440593021,
+          "wrong_windows": 77,
+          "completed_windows": 74
+        },
+        "current_risk": {
+          "frames": 4276,
+          "over_budget": false,
+          "mean_regret": 0.0002709273341890177,
+          "wrong_windows": 2,
+          "completed_windows": 702
+        },
+        "confidence": {
+          "frames": 4278,
+          "over_budget": false,
+          "mean_regret": 0.0002709273341890177,
+          "wrong_windows": 2,
+          "completed_windows": 703
+        },
+        "uniform": {
+          "frames": 3990,
+          "over_budget": false,
+          "mean_regret": 0.00047983626644645694,
+          "wrong_windows": 28,
+          "completed_windows": 559
+        },
+        "fixed_count": {
+          "frames": 4308,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 718
+        },
+        "full": {
+          "frames": 4308,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 718
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.005546368401805971,
+          "wrong_windows": 641,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00012092504440593021,
+        "current_risk": 0.0007342495205676653,
+        "confidence": 0.002005309216277176,
+        "uniform": 0.001982940506094483,
+        "oracle": 8.55097462251555e-06
+      },
+      "hindsight_min_completions": 9,
+      "post_replay_max_rank": {
+        "frames": 3070,
+        "over_budget": false
+      }
+    },
+    "1079": {
+      "recordings": 10,
+      "raw_rows": 46612,
+      "invalid_rows": 0,
+      "available_after_subsample": 10971,
+      "used_rows": 9576,
+      "windows": 399,
+      "budget": 0.0007162456779825865,
+      "oracle_mse": 0.04432260182790632,
+      "reference_improvement": 0.007162456769825865,
+      "outcomes": {
+        "learned": {
+          "frames": 1668,
+          "over_budget": false,
+          "mean_regret": 0.00036445488100304987,
+          "wrong_windows": 60,
+          "completed_windows": 36
+        },
+        "current_risk": {
+          "frames": 2376,
+          "over_budget": false,
+          "mean_regret": 0.0003504541114209526,
+          "wrong_windows": 2,
+          "completed_windows": 390
+        },
+        "confidence": {
+          "frames": 2378,
+          "over_budget": false,
+          "mean_regret": 0.0003504541114209526,
+          "wrong_windows": 2,
+          "completed_windows": 391
+        },
+        "uniform": {
+          "frames": 2196,
+          "over_budget": false,
+          "mean_regret": 0.0005927481156047437,
+          "wrong_windows": 20,
+          "completed_windows": 300
+        },
+        "fixed_count": {
+          "frames": 2394,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 399
+        },
+        "full": {
+          "frames": 2394,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 399
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.007162456769825865,
+          "wrong_windows": 344,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00036445488100304987,
+        "current_risk": 0.0033746152983631884,
+        "confidence": 0.005036949069640669,
+        "uniform": 0.005024914489257265,
+        "oracle": 1.400998944157491e-05
+      },
+      "hindsight_min_completions": 6,
+      "post_replay_max_rank": {
+        "frames": 1686,
+        "over_budget": false
+      }
+    },
+    "1068": {
+      "recordings": 15,
+      "raw_rows": 51687,
+      "invalid_rows": 0,
+      "available_after_subsample": 12679,
+      "used_rows": 12480,
+      "windows": 520,
+      "budget": 0.00019323487683391692,
+      "oracle_mse": 0.012612389366048238,
+      "reference_improvement": 0.0019323487583391692,
+      "outcomes": {
+        "learned": {
+          "frames": 2166,
+          "over_budget": false,
+          "mean_regret": 0.00013684156329151176,
+          "wrong_windows": 77,
+          "completed_windows": 43
+        },
+        "current_risk": {
+          "frames": 3106,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 513
+        },
+        "confidence": {
+          "frames": 3118,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 519
+        },
+        "uniform": {
+          "frames": 2888,
+          "over_budget": false,
+          "mean_regret": 9.27833954648599e-05,
+          "wrong_windows": 17,
+          "completed_windows": 404
+        },
+        "fixed_count": {
+          "frames": 3120,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 520
+        },
+        "full": {
+          "frames": 3120,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 520
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0019323487583391692,
+          "wrong_windows": 433,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00013684156329151176,
+        "current_risk": 0.00012581032542287104,
+        "confidence": 0.0003224146811484284,
+        "uniform": 0.00030701043414652545,
+        "oracle": 8.694749033270567e-06
+      },
+      "hindsight_min_completions": 6,
+      "post_replay_max_rank": {
+        "frames": 2214,
+        "over_budget": false
+      }
+    },
+    "1017": {
+      "recordings": 15,
+      "raw_rows": 59049,
+      "invalid_rows": 0,
+      "available_after_subsample": 13911,
+      "used_rows": 11952,
+      "windows": 498,
+      "budget": 0.00030898859509343693,
+      "oracle_mse": 0.019534228727700047,
+      "reference_improvement": 0.003089885940934369,
+      "outcomes": {
+        "learned": {
+          "frames": 2052,
+          "over_budget": false,
+          "mean_regret": 0.0002675203497111108,
+          "wrong_windows": 102,
+          "completed_windows": 30
+        },
+        "current_risk": {
+          "frames": 2976,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 492
+        },
+        "confidence": {
+          "frames": 2976,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 492
+        },
+        "uniform": {
+          "frames": 2760,
+          "over_budget": false,
+          "mean_regret": 0.0001278433583532857,
+          "wrong_windows": 28,
+          "completed_windows": 384
+        },
+        "fixed_count": {
+          "frames": 2988,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 498
+        },
+        "full": {
+          "frames": 2988,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 498
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.003089885940934369,
+          "wrong_windows": 445,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0002675203497111108,
+        "current_risk": 0.00021338136525392287,
+        "confidence": 0.0006742674508985557,
+        "uniform": 0.0006584750148587957,
+        "oracle": 8.652493859065313e-05
+      },
+      "hindsight_min_completions": 7,
+      "post_replay_max_rank": {
+        "frames": 2092,
+        "over_budget": false
+      }
+    },
+    "1011": {
+      "recordings": 12,
+      "raw_rows": 51524,
+      "invalid_rows": 0,
+      "available_after_subsample": 11941,
+      "used_rows": 11736,
+      "windows": 489,
+      "budget": 0.00013344105482786475,
+      "oracle_mse": 0.0037107973341450277,
+      "reference_improvement": 0.0013344105382786474,
+      "outcomes": {
+        "learned": {
+          "frames": 1998,
+          "over_budget": true,
+          "mean_regret": 0.00013370009356749823,
+          "wrong_windows": 78,
+          "completed_windows": 21
+        },
+        "current_risk": {
+          "frames": 2934,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 489
+        },
+        "confidence": {
+          "frames": 2934,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 489
+        },
+        "uniform": {
+          "frames": 2708,
+          "over_budget": false,
+          "mean_regret": 3.572793996348039e-05,
+          "wrong_windows": 15,
+          "completed_windows": 376
+        },
+        "fixed_count": {
+          "frames": 2934,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 489
+        },
+        "full": {
+          "frames": 2934,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 489
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0013344105382786474,
+          "wrong_windows": 449,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00013370009356749823,
+        "current_risk": 0.00017055492711002637,
+        "confidence": 0.00024714476146958696,
+        "uniform": 0.00023505216897626064,
+        "oracle": 5.185797953059435e-05
+      },
+      "hindsight_min_completions": 6,
+      "post_replay_max_rank": {
+        "frames": 2012,
+        "over_budget": false
+      }
+    },
+    "1074": {
+      "recordings": 9,
+      "raw_rows": 34860,
+      "invalid_rows": 0,
+      "available_after_subsample": 8216,
+      "used_rows": 7824,
+      "windows": 326,
+      "budget": 0.0004331628364330804,
+      "oracle_mse": 0.034171099091982224,
+      "reference_improvement": 0.004331628354330804,
+      "outcomes": {
+        "learned": {
+          "frames": 1360,
+          "over_budget": false,
+          "mean_regret": 0.0001074082565190069,
+          "wrong_windows": 30,
+          "completed_windows": 28
+        },
+        "current_risk": {
+          "frames": 1928,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 312
+        },
+        "confidence": {
+          "frames": 1928,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 312
+        },
+        "uniform": {
+          "frames": 1790,
+          "over_budget": false,
+          "mean_regret": 5.358564256700946e-05,
+          "wrong_windows": 8,
+          "completed_windows": 243
+        },
+        "fixed_count": {
+          "frames": 1956,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 326
+        },
+        "full": {
+          "frames": 1956,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 326
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.004331628354330804,
+          "wrong_windows": 298,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0001074082565190069,
+        "current_risk": 0.0008031986700312012,
+        "confidence": 0.0008579714818437195,
+        "uniform": 0.0001732778465686593,
+        "oracle": 4.4989088543447335e-06
+      },
+      "hindsight_min_completions": 1,
+      "post_replay_max_rank": {
+        "frames": 1374,
+        "over_budget": false
+      }
+    },
+    "1042": {
+      "recordings": 46,
+      "raw_rows": 102122,
+      "invalid_rows": 0,
+      "available_after_subsample": 23132,
+      "used_rows": 19464,
+      "windows": 811,
+      "budget": 0.0018555973690247227,
+      "oracle_mse": 0.10049098118466944,
+      "reference_improvement": 0.018555973680247227,
+      "outcomes": {
+        "learned": {
+          "frames": 3838,
+          "over_budget": false,
+          "mean_regret": 0.00018894917817205626,
+          "wrong_windows": 76,
+          "completed_windows": 297
+        },
+        "current_risk": {
+          "frames": 4718,
+          "over_budget": false,
+          "mean_regret": 5.978105526162465e-05,
+          "wrong_windows": 1,
+          "completed_windows": 737
+        },
+        "confidence": {
+          "frames": 4762,
+          "over_budget": false,
+          "mean_regret": 5.978105526162465e-05,
+          "wrong_windows": 1,
+          "completed_windows": 759
+        },
+        "uniform": {
+          "frames": 4498,
+          "over_budget": false,
+          "mean_regret": 0.00073116885192613,
+          "wrong_windows": 34,
+          "completed_windows": 627
+        },
+        "fixed_count": {
+          "frames": 4866,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 811
+        },
+        "full": {
+          "frames": 4866,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 811
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.018555973680247227,
+          "wrong_windows": 591,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00018894917817205626,
+        "current_risk": 0.0009118301986389114,
+        "confidence": 0.0015318980255206453,
+        "uniform": 0.0013311032618065724,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 0,
+      "post_replay_max_rank": {
+        "frames": 3990,
+        "over_budget": false
+      }
+    },
+    "1009": {
+      "recordings": 7,
+      "raw_rows": 36554,
+      "invalid_rows": 0,
+      "available_after_subsample": 8578,
+      "used_rows": 8472,
+      "windows": 353,
+      "budget": 9.032223989561715e-05,
+      "oracle_mse": 0.0009472461914612219,
+      "reference_improvement": 0.0009032223889561714,
+      "outcomes": {
+        "learned": {
+          "frames": 1424,
+          "over_budget": true,
+          "mean_regret": 0.00012512645898818376,
+          "wrong_windows": 59,
+          "completed_windows": 6
+        },
+        "current_risk": {
+          "frames": 2118,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 353
+        },
+        "confidence": {
+          "frames": 2118,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 353
+        },
+        "uniform": {
+          "frames": 1942,
+          "over_budget": false,
+          "mean_regret": 5.550052688503293e-06,
+          "wrong_windows": 10,
+          "completed_windows": 265
+        },
+        "fixed_count": {
+          "frames": 2118,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 353
+        },
+        "full": {
+          "frames": 2118,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 353
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0009032223889561714,
+          "wrong_windows": 316,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00012512645898818376,
+        "current_risk": 0.00013550315059965504,
+        "confidence": 0.0003100482446793376,
+        "uniform": 0.0003105320647422512,
+        "oracle": 7.862814168787749e-05
+      },
+      "hindsight_min_completions": 6,
+      "post_replay_max_rank": {
+        "frames": 1432,
+        "over_budget": false
+      }
+    },
+    "1018": {
+      "recordings": 18,
+      "raw_rows": 64898,
+      "invalid_rows": 0,
+      "available_after_subsample": 15244,
+      "used_rows": 13512,
+      "windows": 563,
+      "budget": 0.0009818574392038719,
+      "oracle_mse": 0.04279837981690158,
+      "reference_improvement": 0.009818574382038718,
+      "outcomes": {
+        "learned": {
+          "frames": 2376,
+          "over_budget": false,
+          "mean_regret": 0.0002658845362452425,
+          "wrong_windows": 86,
+          "completed_windows": 62
+        },
+        "current_risk": {
+          "frames": 3354,
+          "over_budget": false,
+          "mean_regret": 0.0006670502533707343,
+          "wrong_windows": 2,
+          "completed_windows": 551
+        },
+        "confidence": {
+          "frames": 3356,
+          "over_budget": false,
+          "mean_regret": 0.0006670502533707343,
+          "wrong_windows": 2,
+          "completed_windows": 552
+        },
+        "uniform": {
+          "frames": 3126,
+          "over_budget": true,
+          "mean_regret": 0.0014195633994335119,
+          "wrong_windows": 19,
+          "completed_windows": 437
+        },
+        "fixed_count": {
+          "frames": 3378,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 563
+        },
+        "full": {
+          "frames": 3378,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 563
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.009818574382038718,
+          "wrong_windows": 501,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0002658845362452425,
+        "current_risk": 0.001962664980585729,
+        "confidence": 0.003947988900634451,
+        "uniform": 0.0035537830424966143,
+        "oracle": 2.7006799016656206e-05
+      },
+      "hindsight_min_completions": 5,
+      "post_replay_max_rank": {
+        "frames": 2460,
+        "over_budget": false
+      }
+    },
+    "1057": {
+      "recordings": 11,
+      "raw_rows": 45884,
+      "invalid_rows": 0,
+      "available_after_subsample": 11371,
+      "used_rows": 11136,
+      "windows": 464,
+      "budget": 0.0002585152892356872,
+      "oracle_mse": 0.008574748008859526,
+      "reference_improvement": 0.0025851528823568714,
+      "outcomes": {
+        "learned": {
+          "frames": 1926,
+          "over_budget": false,
+          "mean_regret": 0.00022002336538591322,
+          "wrong_windows": 70,
+          "completed_windows": 35
+        },
+        "current_risk": {
+          "frames": 2784,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 464
+        },
+        "confidence": {
+          "frames": 2784,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 464
+        },
+        "uniform": {
+          "frames": 2566,
+          "over_budget": false,
+          "mean_regret": 7.859545936448395e-05,
+          "wrong_windows": 19,
+          "completed_windows": 355
+        },
+        "fixed_count": {
+          "frames": 2784,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 464
+        },
+        "full": {
+          "frames": 2784,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 464
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0025851528823568714,
+          "wrong_windows": 420,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00022002336538591322,
+        "current_risk": 0.0002404566848067001,
+        "confidence": 0.0006308086774340176,
+        "uniform": 0.000596850030097873,
+        "oracle": 5.3394535860149186e-05
+      },
+      "hindsight_min_completions": 11,
+      "post_replay_max_rank": {
+        "frames": 1940,
+        "over_budget": false
+      }
+    },
+    "1086": {
+      "recordings": 2,
+      "raw_rows": 17772,
+      "invalid_rows": 0,
+      "available_after_subsample": 4157,
+      "used_rows": 4008,
+      "windows": 167,
+      "budget": 0.0021599224529268404,
+      "oracle_mse": 0.1211777911871355,
+      "reference_improvement": 0.021599224519268403,
+      "outcomes": {
+        "learned": {
+          "frames": 882,
+          "over_budget": false,
+          "mean_regret": 0.0006550647163052366,
+          "wrong_windows": 12,
+          "completed_windows": 107
+        },
+        "current_risk": {
+          "frames": 964,
+          "over_budget": false,
+          "mean_regret": 4.3677478792952175e-06,
+          "wrong_windows": 1,
+          "completed_windows": 148
+        },
+        "confidence": {
+          "frames": 976,
+          "over_budget": false,
+          "mean_regret": 4.3677478792952175e-06,
+          "wrong_windows": 1,
+          "completed_windows": 154
+        },
+        "uniform": {
+          "frames": 912,
+          "over_budget": false,
+          "mean_regret": 0.0010584642903398876,
+          "wrong_windows": 10,
+          "completed_windows": 122
+        },
+        "fixed_count": {
+          "frames": 1002,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 167
+        },
+        "full": {
+          "frames": 1002,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 167
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.021599224519268403,
+          "wrong_windows": 121,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0006550647163052366,
+        "current_risk": 0.00012548169534851145,
+        "confidence": 0.0001254816953485121,
+        "uniform": 0.0012118938310072998,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 5,
+      "post_replay_max_rank": {
+        "frames": 918,
+        "over_budget": false
+      }
+    },
+    "1063": {
+      "recordings": 16,
+      "raw_rows": 69583,
+      "invalid_rows": 0,
+      "available_after_subsample": 17210,
+      "used_rows": 16920,
+      "windows": 705,
+      "budget": 0.0003922110348608515,
+      "oracle_mse": 0.013194123133912711,
+      "reference_improvement": 0.003922110338608515,
+      "outcomes": {
+        "learned": {
+          "frames": 2918,
+          "over_budget": false,
+          "mean_regret": 0.00019807048640855515,
+          "wrong_windows": 91,
+          "completed_windows": 49
+        },
+        "current_risk": {
+          "frames": 4214,
+          "over_budget": false,
+          "mean_regret": 1.640316110063746e-05,
+          "wrong_windows": 1,
+          "completed_windows": 697
+        },
+        "confidence": {
+          "frames": 4218,
+          "over_budget": false,
+          "mean_regret": 1.640316110063746e-05,
+          "wrong_windows": 1,
+          "completed_windows": 699
+        },
+        "uniform": {
+          "frames": 3918,
+          "over_budget": false,
+          "mean_regret": 0.0001222764086599672,
+          "wrong_windows": 22,
+          "completed_windows": 549
+        },
+        "fixed_count": {
+          "frames": 4230,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 705
+        },
+        "full": {
+          "frames": 4230,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 705
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.003922110338608515,
+          "wrong_windows": 626,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00019807048640855515,
+        "current_risk": 0.00036154543938590684,
+        "confidence": 0.0009081433784154569,
+        "uniform": 0.0008267039147238165,
+        "oracle": 1.7648366074430553e-05
+      },
+      "hindsight_min_completions": 7,
+      "post_replay_max_rank": {
+        "frames": 2948,
+        "over_budget": false
+      }
+    },
+    "1062": {
+      "recordings": 13,
+      "raw_rows": 39722,
+      "invalid_rows": 0,
+      "available_after_subsample": 9316,
+      "used_rows": 8640,
+      "windows": 360,
+      "budget": 0.0010633399062220312,
+      "oracle_mse": 0.04070853803129594,
+      "reference_improvement": 0.010633399052220311,
+      "outcomes": {
+        "learned": {
+          "frames": 1532,
+          "over_budget": false,
+          "mean_regret": 0.0010101571830079526,
+          "wrong_windows": 46,
+          "completed_windows": 46
+        },
+        "current_risk": {
+          "frames": 2134,
+          "over_budget": false,
+          "mean_regret": 0.00018355111611445695,
+          "wrong_windows": 3,
+          "completed_windows": 347
+        },
+        "confidence": {
+          "frames": 2136,
+          "over_budget": false,
+          "mean_regret": 0.00018355111611445695,
+          "wrong_windows": 3,
+          "completed_windows": 348
+        },
+        "uniform": {
+          "frames": 1976,
+          "over_budget": false,
+          "mean_regret": 0.00021661479540153168,
+          "wrong_windows": 15,
+          "completed_windows": 268
+        },
+        "fixed_count": {
+          "frames": 2160,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 360
+        },
+        "full": {
+          "frames": 2160,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 360
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.010633399052220311,
+          "wrong_windows": 318,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0010101571830079526,
+        "current_risk": 0.0031269700825494297,
+        "confidence": 0.0037869080545708056,
+        "uniform": 0.0032705486201842523,
+        "oracle": 6.629079416966801e-06
+      },
+      "hindsight_min_completions": 4,
+      "post_replay_max_rank": {
+        "frames": 1540,
+        "over_budget": false
+      }
+    },
+    "1069": {
+      "recordings": 17,
+      "raw_rows": 58687,
+      "invalid_rows": 0,
+      "available_after_subsample": 13806,
+      "used_rows": 12312,
+      "windows": 513,
+      "budget": 0.0005925486360765257,
+      "oracle_mse": 0.0192543200561136,
+      "reference_improvement": 0.005925486350765257,
+      "outcomes": {
+        "learned": {
+          "frames": 2136,
+          "over_budget": true,
+          "mean_regret": 0.0010877852302919027,
+          "wrong_windows": 125,
+          "completed_windows": 42
+        },
+        "current_risk": {
+          "frames": 3058,
+          "over_budget": true,
+          "mean_regret": 0.0010108474553828352,
+          "wrong_windows": 3,
+          "completed_windows": 503
+        },
+        "confidence": {
+          "frames": 3060,
+          "over_budget": true,
+          "mean_regret": 0.0010078890425113977,
+          "wrong_windows": 2,
+          "completed_windows": 504
+        },
+        "uniform": {
+          "frames": 2848,
+          "over_budget": true,
+          "mean_regret": 0.000902784373217564,
+          "wrong_windows": 26,
+          "completed_windows": 398
+        },
+        "fixed_count": {
+          "frames": 3078,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 513
+        },
+        "full": {
+          "frames": 3078,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 513
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.005925486350765257,
+          "wrong_windows": 433,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0010877852302919027,
+        "current_risk": 0.001976430521515625,
+        "confidence": 0.002380732211095633,
+        "uniform": 0.0018071868041167208,
+        "oracle": 7.405699002246995e-05
+      },
+      "hindsight_min_completions": 6,
+      "post_replay_max_rank": {
+        "frames": 2170,
+        "over_budget": false
+      }
+    },
+    "1048": {
+      "recordings": 18,
+      "raw_rows": 53802,
+      "invalid_rows": 0,
+      "available_after_subsample": 12704,
+      "used_rows": 10488,
+      "windows": 437,
+      "budget": 0.0003396343487428615,
+      "oracle_mse": 0.015392295880793503,
+      "reference_improvement": 0.0033963434774286145,
+      "outcomes": {
+        "learned": {
+          "frames": 1834,
+          "over_budget": false,
+          "mean_regret": 0.0002411040772268194,
+          "wrong_windows": 45,
+          "completed_windows": 43
+        },
+        "current_risk": {
+          "frames": 2616,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 434
+        },
+        "confidence": {
+          "frames": 2616,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 434
+        },
+        "uniform": {
+          "frames": 2414,
+          "over_budget": false,
+          "mean_regret": 0.00016262374853948965,
+          "wrong_windows": 12,
+          "completed_windows": 333
+        },
+        "fixed_count": {
+          "frames": 2622,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 437
+        },
+        "full": {
+          "frames": 2622,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 437
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0033963434774286145,
+          "wrong_windows": 382,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0002411040772268194,
+        "current_risk": 0.00019682049123129647,
+        "confidence": 0.0006743168046531287,
+        "uniform": 0.0006712167464479126,
+        "oracle": 1.4142791581631775e-05
+      },
+      "hindsight_min_completions": 8,
+      "post_replay_max_rank": {
+        "frames": 1882,
+        "over_budget": false
+      }
+    },
+    "1052": {
+      "recordings": 18,
+      "raw_rows": 55834,
+      "invalid_rows": 0,
+      "available_after_subsample": 13171,
+      "used_rows": 11472,
+      "windows": 478,
+      "budget": 0.00021455353585562824,
+      "oracle_mse": 0.007321888789103828,
+      "reference_improvement": 0.0021455353485562824,
+      "outcomes": {
+        "learned": {
+          "frames": 1962,
+          "over_budget": false,
+          "mean_regret": 0.00013240558997938885,
+          "wrong_windows": 83,
+          "completed_windows": 25
+        },
+        "current_risk": {
+          "frames": 2864,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 476
+        },
+        "confidence": {
+          "frames": 2866,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 477
+        },
+        "uniform": {
+          "frames": 2644,
+          "over_budget": false,
+          "mean_regret": 7.647762685351718e-05,
+          "wrong_windows": 20,
+          "completed_windows": 366
+        },
+        "fixed_count": {
+          "frames": 2868,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 478
+        },
+        "full": {
+          "frames": 2868,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 478
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0021455353485562824,
+          "wrong_windows": 402,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00013240558997938885,
+        "current_risk": 0.00015427885431020273,
+        "confidence": 0.00041782904770913356,
+        "uniform": 0.000414245366428322,
+        "oracle": 6.416864946254444e-05
+      },
+      "hindsight_min_completions": 5,
+      "post_replay_max_rank": {
+        "frames": 1990,
+        "over_budget": false
+      }
+    },
+    "1064": {
+      "recordings": 12,
+      "raw_rows": 49605,
+      "invalid_rows": 0,
+      "available_after_subsample": 11691,
+      "used_rows": 10776,
+      "windows": 449,
+      "budget": 0.0002529213381976967,
+      "oracle_mse": 0.012253774401849538,
+      "reference_improvement": 0.002529213371976967,
+      "outcomes": {
+        "learned": {
+          "frames": 1856,
+          "over_budget": false,
+          "mean_regret": 0.00011447324365363602,
+          "wrong_windows": 73,
+          "completed_windows": 30
+        },
+        "current_risk": {
+          "frames": 2682,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 443
+        },
+        "confidence": {
+          "frames": 2686,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 445
+        },
+        "uniform": {
+          "frames": 2480,
+          "over_budget": false,
+          "mean_regret": 4.783966144154835e-05,
+          "wrong_windows": 15,
+          "completed_windows": 342
+        },
+        "fixed_count": {
+          "frames": 2694,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 449
+        },
+        "full": {
+          "frames": 2694,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 449
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.002529213371976967,
+          "wrong_windows": 400,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00011447324365363602,
+        "current_risk": 7.949477379901904e-05,
+        "confidence": 0.00038078346086248635,
+        "uniform": 0.00041962345874761736,
+        "oracle": 2.0747422919652837e-05
+      },
+      "hindsight_min_completions": 3,
+      "post_replay_max_rank": {
+        "frames": 1874,
+        "over_budget": false
+      }
+    },
+    "1070": {
+      "recordings": 16,
+      "raw_rows": 54918,
+      "invalid_rows": 0,
+      "available_after_subsample": 12929,
+      "used_rows": 11544,
+      "windows": 481,
+      "budget": 0.0009229555955138683,
+      "oracle_mse": 0.03517515718757651,
+      "reference_improvement": 0.009229555945138683,
+      "outcomes": {
+        "learned": {
+          "frames": 2014,
+          "over_budget": true,
+          "mean_regret": 0.0012802987595004985,
+          "wrong_windows": 79,
+          "completed_windows": 45
+        },
+        "current_risk": {
+          "frames": 2852,
+          "over_budget": false,
+          "mean_regret": 0.0008723708696422941,
+          "wrong_windows": 5,
+          "completed_windows": 464
+        },
+        "confidence": {
+          "frames": 2856,
+          "over_budget": false,
+          "mean_regret": 0.0008723708696422941,
+          "wrong_windows": 5,
+          "completed_windows": 466
+        },
+        "uniform": {
+          "frames": 2662,
+          "over_budget": false,
+          "mean_regret": 0.00012454321888393457,
+          "wrong_windows": 14,
+          "completed_windows": 369
+        },
+        "fixed_count": {
+          "frames": 2886,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 481
+        },
+        "full": {
+          "frames": 2886,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 481
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.009229555945138683,
+          "wrong_windows": 419,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0012802987595004985,
+        "current_risk": 0.0017181613214999458,
+        "confidence": 0.004081391858317667,
+        "uniform": 0.002131361164082071,
+        "oracle": 5.8791206174847404e-05
+      },
+      "hindsight_min_completions": 6,
+      "post_replay_max_rank": {
+        "frames": 2046,
+        "over_budget": false
+      }
+    },
+    "1055": {
+      "recordings": 18,
+      "raw_rows": 60517,
+      "invalid_rows": 0,
+      "available_after_subsample": 15014,
+      "used_rows": 14688,
+      "windows": 612,
+      "budget": 0.0004009651469517882,
+      "oracle_mse": 0.009926534231867038,
+      "reference_improvement": 0.004009651459517882,
+      "outcomes": {
+        "learned": {
+          "frames": 2534,
+          "over_budget": true,
+          "mean_regret": 0.000761135408906519,
+          "wrong_windows": 115,
+          "completed_windows": 43
+        },
+        "current_risk": {
+          "frames": 3662,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 607
+        },
+        "confidence": {
+          "frames": 3668,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 610
+        },
+        "uniform": {
+          "frames": 3390,
+          "over_budget": false,
+          "mean_regret": 5.352604098798326e-05,
+          "wrong_windows": 25,
+          "completed_windows": 471
+        },
+        "fixed_count": {
+          "frames": 3672,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 612
+        },
+        "full": {
+          "frames": 3672,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 612
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.004009651459517882,
+          "wrong_windows": 556,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.000761135408906519,
+        "current_risk": 0.0007403442781696272,
+        "confidence": 0.0010503726422402195,
+        "uniform": 0.00105420446529247,
+        "oracle": 7.20075435142575e-05
+      },
+      "hindsight_min_completions": 6,
+      "post_replay_max_rank": {
+        "frames": 2576,
+        "over_budget": false
+      }
+    },
+    "1007": {
+      "recordings": 14,
+      "raw_rows": 65285,
+      "invalid_rows": 0,
+      "available_after_subsample": 15349,
+      "used_rows": 15168,
+      "windows": 632,
+      "budget": 0.0003034272993517118,
+      "oracle_mse": 0.015031158362813926,
+      "reference_improvement": 0.0030342729835171178,
+      "outcomes": {
+        "learned": {
+          "frames": 2634,
+          "over_budget": false,
+          "mean_regret": 0.00019882339578260189,
+          "wrong_windows": 121,
+          "completed_windows": 53
+        },
+        "current_risk": {
+          "frames": 3786,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 629
+        },
+        "confidence": {
+          "frames": 3786,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 629
+        },
+        "uniform": {
+          "frames": 3504,
+          "over_budget": false,
+          "mean_regret": 0.00016652673644079855,
+          "wrong_windows": 34,
+          "completed_windows": 488
+        },
+        "fixed_count": {
+          "frames": 3792,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 632
+        },
+        "full": {
+          "frames": 3792,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 632
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0030342729835171178,
+          "wrong_windows": 563,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00019882339578260189,
+        "current_risk": 0.00015447659244921907,
+        "confidence": 0.0008443435057588482,
+        "uniform": 0.0007960133521791496,
+        "oracle": 2.9023661408492882e-05
+      },
+      "hindsight_min_completions": 9,
+      "post_replay_max_rank": {
+        "frames": 2684,
+        "over_budget": false
+      }
+    },
+    "1089": {
+      "recordings": 2,
+      "raw_rows": 12840,
+      "invalid_rows": 0,
+      "available_after_subsample": 3002,
+      "used_rows": 2832,
+      "windows": 118,
+      "budget": 0.002037443605508115,
+      "oracle_mse": 0.0856880164626318,
+      "reference_improvement": 0.020374436045081146,
+      "outcomes": {
+        "learned": {
+          "frames": 600,
+          "over_budget": false,
+          "mean_regret": 0.0008161802194572413,
+          "wrong_windows": 12,
+          "completed_windows": 64
+        },
+        "current_risk": {
+          "frames": 692,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 110
+        },
+        "confidence": {
+          "frames": 696,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 112
+        },
+        "uniform": {
+          "frames": 636,
+          "over_budget": false,
+          "mean_regret": 0.0006082723479704068,
+          "wrong_windows": 11,
+          "completed_windows": 82
+        },
+        "fixed_count": {
+          "frames": 708,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 118
+        },
+        "full": {
+          "frames": 708,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 118
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.020374436045081146,
+          "wrong_windows": 100,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0008161802194572413,
+        "current_risk": 0.0003678696792382287,
+        "confidence": 0.0004925583008574471,
+        "uniform": 0.001599932190326898,
+        "oracle": 9.408669700213191e-19
+      },
+      "hindsight_min_completions": 7,
+      "post_replay_max_rank": {
+        "frames": 620,
+        "over_budget": false
+      }
+    },
+    "1076": {
+      "recordings": 13,
+      "raw_rows": 58207,
+      "invalid_rows": 0,
+      "available_after_subsample": 13727,
+      "used_rows": 11616,
+      "windows": 484,
+      "budget": 0.0005818247613781641,
+      "oracle_mse": 0.02820193279041445,
+      "reference_improvement": 0.0058182476037816405,
+      "outcomes": {
+        "learned": {
+          "frames": 2026,
+          "over_budget": false,
+          "mean_regret": 0.00026323373509665784,
+          "wrong_windows": 88,
+          "completed_windows": 45
+        },
+        "current_risk": {
+          "frames": 2886,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 475
+        },
+        "confidence": {
+          "frames": 2888,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 476
+        },
+        "uniform": {
+          "frames": 2680,
+          "over_budget": false,
+          "mean_regret": 0.00024922729823188556,
+          "wrong_windows": 22,
+          "completed_windows": 372
+        },
+        "fixed_count": {
+          "frames": 2904,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 484
+        },
+        "full": {
+          "frames": 2904,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 484
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0058182476037816405,
+          "wrong_windows": 409,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00026323373509665784,
+        "current_risk": 0.00048092383713595037,
+        "confidence": 0.0014899225958403353,
+        "uniform": 0.0011111362397711883,
+        "oracle": 3.839010750299658e-05
+      },
+      "hindsight_min_completions": 5,
+      "post_replay_max_rank": {
+        "frames": 2070,
+        "over_budget": false
+      }
+    },
+    "1049": {
+      "recordings": 19,
+      "raw_rows": 54155,
+      "invalid_rows": 0,
+      "available_after_subsample": 12796,
+      "used_rows": 10680,
+      "windows": 445,
+      "budget": 0.00031696373061343387,
+      "oracle_mse": 0.02139073152724443,
+      "reference_improvement": 0.0031696372961343387,
+      "outcomes": {
+        "learned": {
+          "frames": 1874,
+          "over_budget": false,
+          "mean_regret": 0.00022054051992047486,
+          "wrong_windows": 67,
+          "completed_windows": 47
+        },
+        "current_risk": {
+          "frames": 2648,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 434
+        },
+        "confidence": {
+          "frames": 2654,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 437
+        },
+        "uniform": {
+          "frames": 2456,
+          "over_budget": false,
+          "mean_regret": 7.490314219804102e-05,
+          "wrong_windows": 16,
+          "completed_windows": 338
+        },
+        "fixed_count": {
+          "frames": 2670,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 445
+        },
+        "full": {
+          "frames": 2670,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 445
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0031696372961343387,
+          "wrong_windows": 375,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00022054051992047486,
+        "current_risk": 0.00024637758621199056,
+        "confidence": 0.0005576901573597521,
+        "uniform": 0.0005283691169663429,
+        "oracle": 1.6844984684205088e-05
+      },
+      "hindsight_min_completions": 7,
+      "post_replay_max_rank": {
+        "frames": 1894,
+        "over_budget": false
+      }
+    },
+    "1014": {
+      "recordings": 59,
+      "raw_rows": 178932,
+      "invalid_rows": 0,
+      "available_after_subsample": 42026,
+      "used_rows": 37296,
+      "windows": 1554,
+      "budget": 0.0005355937786378274,
+      "oracle_mse": 0.03886456087239278,
+      "reference_improvement": 0.005355937776378274,
+      "outcomes": {
+        "learned": {
+          "frames": 6626,
+          "over_budget": false,
+          "mean_regret": 0.00022163391035355637,
+          "wrong_windows": 232,
+          "completed_windows": 205
+        },
+        "current_risk": {
+          "frames": 9208,
+          "over_budget": false,
+          "mean_regret": 0.00013662046521510833,
+          "wrong_windows": 2,
+          "completed_windows": 1496
+        },
+        "confidence": {
+          "frames": 9232,
+          "over_budget": false,
+          "mean_regret": 0.00013662046521510833,
+          "wrong_windows": 2,
+          "completed_windows": 1508
+        },
+        "uniform": {
+          "frames": 8672,
+          "over_budget": false,
+          "mean_regret": 0.00042289553864633024,
+          "wrong_windows": 66,
+          "completed_windows": 1228
+        },
+        "fixed_count": {
+          "frames": 9324,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1554
+        },
+        "full": {
+          "frames": 9324,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1554
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.005355937776378274,
+          "wrong_windows": 1297,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00022163391035355637,
+        "current_risk": 0.0013142884254166989,
+        "confidence": 0.0017370863825531093,
+        "uniform": 0.00163376521734277,
+        "oracle": 6.763924037505605e-06
+      },
+      "hindsight_min_completions": 20,
+      "post_replay_max_rank": {
+        "frames": 6770,
+        "over_budget": false
+      }
+    },
+    "1033": {
+      "recordings": 10,
+      "raw_rows": 41925,
+      "invalid_rows": 0,
+      "available_after_subsample": 10219,
+      "used_rows": 10080,
+      "windows": 420,
+      "budget": 0.0001626844824613439,
+      "oracle_mse": 0.0026141220108409045,
+      "reference_improvement": 0.0016268448146134389,
+      "outcomes": {
+        "learned": {
+          "frames": 1704,
+          "over_budget": true,
+          "mean_regret": 0.00018659606780737658,
+          "wrong_windows": 55,
+          "completed_windows": 12
+        },
+        "current_risk": {
+          "frames": 2520,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 420
+        },
+        "confidence": {
+          "frames": 2520,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 420
+        },
+        "uniform": {
+          "frames": 2318,
+          "over_budget": false,
+          "mean_regret": 8.030165985780803e-05,
+          "wrong_windows": 14,
+          "completed_windows": 319
+        },
+        "fixed_count": {
+          "frames": 2520,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 420
+        },
+        "full": {
+          "frames": 2520,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 420
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0016268448146134389,
+          "wrong_windows": 394,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00018659606780737658,
+        "current_risk": 0.00019911537154475244,
+        "confidence": 0.0004700938349163247,
+        "uniform": 0.00045209805700622814,
+        "oracle": 9.873105797768818e-05
+      },
+      "hindsight_min_completions": 9,
+      "post_replay_max_rank": {
+        "frames": 1722,
+        "over_budget": false
+      }
+    },
+    "1040": {
+      "recordings": 47,
+      "raw_rows": 134477,
+      "invalid_rows": 0,
+      "available_after_subsample": 32455,
+      "used_rows": 30048,
+      "windows": 1252,
+      "budget": 0.0007087774018039962,
+      "oracle_mse": 0.05059123686789726,
+      "reference_improvement": 0.007087774008039961,
+      "outcomes": {
+        "learned": {
+          "frames": 5514,
+          "over_budget": false,
+          "mean_regret": 0.00022742572248557992,
+          "wrong_windows": 203,
+          "completed_windows": 253
+        },
+        "current_risk": {
+          "frames": 7432,
+          "over_budget": false,
+          "mean_regret": 0.00021567219984481637,
+          "wrong_windows": 3,
+          "completed_windows": 1212
+        },
+        "confidence": {
+          "frames": 7446,
+          "over_budget": false,
+          "mean_regret": 0.00021567219984481637,
+          "wrong_windows": 3,
+          "completed_windows": 1219
+        },
+        "uniform": {
+          "frames": 6976,
+          "over_budget": false,
+          "mean_regret": 0.00028390930756581076,
+          "wrong_windows": 58,
+          "completed_windows": 984
+        },
+        "fixed_count": {
+          "frames": 7512,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1252
+        },
+        "full": {
+          "frames": 7512,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1252
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.007087774008039961,
+          "wrong_windows": 1020,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00022742572248557992,
+        "current_risk": 0.000967526161695524,
+        "confidence": 0.0018281860594114533,
+        "uniform": 0.001473201496004222,
+        "oracle": 2.797443882117855e-07
+      },
+      "hindsight_min_completions": 15,
+      "post_replay_max_rank": {
+        "frames": 5658,
+        "over_budget": false
+      }
+    },
+    "1065": {
+      "recordings": 11,
+      "raw_rows": 42660,
+      "invalid_rows": 0,
+      "available_after_subsample": 10085,
+      "used_rows": 8664,
+      "windows": 361,
+      "budget": 0.0004926531101691574,
+      "oracle_mse": 0.013447392174736185,
+      "reference_improvement": 0.004926531091691574,
+      "outcomes": {
+        "learned": {
+          "frames": 1508,
+          "over_budget": false,
+          "mean_regret": 0.00022968678001205025,
+          "wrong_windows": 63,
+          "completed_windows": 32
+        },
+        "current_risk": {
+          "frames": 2154,
+          "over_budget": true,
+          "mean_regret": 0.0008969823333055618,
+          "wrong_windows": 1,
+          "completed_windows": 355
+        },
+        "confidence": {
+          "frames": 2154,
+          "over_budget": true,
+          "mean_regret": 0.0008969823333055618,
+          "wrong_windows": 1,
+          "completed_windows": 355
+        },
+        "uniform": {
+          "frames": 1982,
+          "over_budget": true,
+          "mean_regret": 0.0010623499168475182,
+          "wrong_windows": 25,
+          "completed_windows": 269
+        },
+        "fixed_count": {
+          "frames": 2166,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 361
+        },
+        "full": {
+          "frames": 2166,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 361
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.004926531091691574,
+          "wrong_windows": 306,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00022968678001205025,
+        "current_risk": 0.001003098562681918,
+        "confidence": 0.0013978255477509317,
+        "uniform": 0.0013900244947631986,
+        "oracle": 1.9380003226508986e-05
+      },
+      "hindsight_min_completions": 2,
+      "post_replay_max_rank": {
+        "frames": 1536,
+        "over_budget": false
+      }
+    },
+    "1023": {
+      "recordings": 34,
+      "raw_rows": 86145,
+      "invalid_rows": 0,
+      "available_after_subsample": 20425,
+      "used_rows": 18648,
+      "windows": 777,
+      "budget": 0.0013617061045541872,
+      "oracle_mse": 0.08045734355715,
+      "reference_improvement": 0.013617061035541871,
+      "outcomes": {
+        "learned": {
+          "frames": 3516,
+          "over_budget": false,
+          "mean_regret": 0.0002918190154974729,
+          "wrong_windows": 113,
+          "completed_windows": 204
+        },
+        "current_risk": {
+          "frames": 4590,
+          "over_budget": false,
+          "mean_regret": 5.41718765469714e-06,
+          "wrong_windows": 1,
+          "completed_windows": 741
+        },
+        "confidence": {
+          "frames": 4604,
+          "over_budget": false,
+          "mean_regret": 5.41718765469714e-06,
+          "wrong_windows": 1,
+          "completed_windows": 748
+        },
+        "uniform": {
+          "frames": 4312,
+          "over_budget": false,
+          "mean_regret": 0.0010189240553601423,
+          "wrong_windows": 39,
+          "completed_windows": 602
+        },
+        "fixed_count": {
+          "frames": 4662,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 777
+        },
+        "full": {
+          "frames": 4662,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 777
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.013617061035541871,
+          "wrong_windows": 594,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0002918190154974729,
+        "current_risk": 0.00025290109056880477,
+        "confidence": 0.002819206622269906,
+        "uniform": 0.0026755956892253975,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 5,
+      "post_replay_max_rank": {
+        "frames": 3634,
+        "over_budget": false
+      }
+    },
+    "1058": {
+      "recordings": 20,
+      "raw_rows": 57714,
+      "invalid_rows": 0,
+      "available_after_subsample": 13569,
+      "used_rows": 11928,
+      "windows": 497,
+      "budget": 0.0006076392089302395,
+      "oracle_mse": 0.019789516661398786,
+      "reference_improvement": 0.006076392079302394,
+      "outcomes": {
+        "learned": {
+          "frames": 2096,
+          "over_budget": false,
+          "mean_regret": 0.0003158623037727411,
+          "wrong_windows": 102,
+          "completed_windows": 54
+        },
+        "current_risk": {
+          "frames": 2952,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 482
+        },
+        "confidence": {
+          "frames": 2954,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 483
+        },
+        "uniform": {
+          "frames": 2754,
+          "over_budget": false,
+          "mean_regret": 0.00021016915970576916,
+          "wrong_windows": 27,
+          "completed_windows": 383
+        },
+        "fixed_count": {
+          "frames": 2982,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 497
+        },
+        "full": {
+          "frames": 2982,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 497
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.006076392079302394,
+          "wrong_windows": 437,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0003158623037727411,
+        "current_risk": 0.0002140592990619798,
+        "confidence": 0.0007568199005171605,
+        "uniform": 0.0007230518775535733,
+        "oracle": 3.096561483368994e-05
+      },
+      "hindsight_min_completions": 4,
+      "post_replay_max_rank": {
+        "frames": 2144,
+        "over_budget": false
+      }
+    },
+    "1051": {
+      "recordings": 14,
+      "raw_rows": 37636,
+      "invalid_rows": 0,
+      "available_after_subsample": 8871,
+      "used_rows": 7800,
+      "windows": 325,
+      "budget": 9.333077020263002e-05,
+      "oracle_mse": 0.004702054141539216,
+      "reference_improvement": 0.0009333076920263002,
+      "outcomes": {
+        "learned": {
+          "frames": 1348,
+          "over_budget": true,
+          "mean_regret": 0.00010238799655274582,
+          "wrong_windows": 40,
+          "completed_windows": 24
+        },
+        "current_risk": {
+          "frames": 1950,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 325
+        },
+        "confidence": {
+          "frames": 1950,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 325
+        },
+        "uniform": {
+          "frames": 1784,
+          "over_budget": false,
+          "mean_regret": 8.111493237444781e-05,
+          "wrong_windows": 12,
+          "completed_windows": 242
+        },
+        "fixed_count": {
+          "frames": 1950,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 325
+        },
+        "full": {
+          "frames": 1950,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 325
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0009333076920263002,
+          "wrong_windows": 272,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00010238799655274582,
+        "current_risk": 7.152583543302376e-05,
+        "confidence": 0.0002188749183417204,
+        "uniform": 0.00021617996413554833,
+        "oracle": 1.934616728444493e-05
+      },
+      "hindsight_min_completions": 9,
+      "post_replay_max_rank": {
+        "frames": 1370,
+        "over_budget": false
+      }
+    },
+    "1073": {
+      "recordings": 4,
+      "raw_rows": 25065,
+      "invalid_rows": 0,
+      "available_after_subsample": 5895,
+      "used_rows": 4920,
+      "windows": 205,
+      "budget": 1.9664973096608714e-05,
+      "oracle_mse": 0.0004857555011169821,
+      "reference_improvement": 0.00019664972096608712,
+      "outcomes": {
+        "learned": {
+          "frames": 820,
+          "over_budget": false,
+          "mean_regret": 1.947534958069265e-05,
+          "wrong_windows": 20,
+          "completed_windows": 0
+        },
+        "current_risk": {
+          "frames": 1230,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 205
+        },
+        "confidence": {
+          "frames": 1230,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 205
+        },
+        "uniform": {
+          "frames": 1118,
+          "over_budget": false,
+          "mean_regret": 4.394969346848999e-06,
+          "wrong_windows": 3,
+          "completed_windows": 149
+        },
+        "fixed_count": {
+          "frames": 1230,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 205
+        },
+        "full": {
+          "frames": 1230,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 205
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.00019664972096608712,
+          "wrong_windows": 177,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 1.947534958069265e-05,
+        "current_risk": 1.947534958069265e-05,
+        "confidence": 1.947534958069265e-05,
+        "uniform": 1.947534958069265e-05,
+        "oracle": 1.947534958069265e-05
+      },
+      "hindsight_min_completions": 0,
+      "post_replay_max_rank": {
+        "frames": 820,
+        "over_budget": false
+      }
+    },
+    "1015": {
+      "recordings": 39,
+      "raw_rows": 122869,
+      "invalid_rows": 0,
+      "available_after_subsample": 27970,
+      "used_rows": 24336,
+      "windows": 1014,
+      "budget": 0.000541101625282843,
+      "oracle_mse": 0.022938882381440956,
+      "reference_improvement": 0.0054110162428284295,
+      "outcomes": {
+        "learned": {
+          "frames": 4308,
+          "over_budget": false,
+          "mean_regret": 0.000239301821864912,
+          "wrong_windows": 177,
+          "completed_windows": 126
+        },
+        "current_risk": {
+          "frames": 6040,
+          "over_budget": true,
+          "mean_regret": 0.0006170297338428834,
+          "wrong_windows": 4,
+          "completed_windows": 992
+        },
+        "confidence": {
+          "frames": 6050,
+          "over_budget": true,
+          "mean_regret": 0.0006170297338428834,
+          "wrong_windows": 4,
+          "completed_windows": 997
+        },
+        "uniform": {
+          "frames": 5652,
+          "over_budget": false,
+          "mean_regret": 0.00012518148501371512,
+          "wrong_windows": 52,
+          "completed_windows": 798
+        },
+        "fixed_count": {
+          "frames": 6084,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1014
+        },
+        "full": {
+          "frames": 6084,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1014
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0054110162428284295,
+          "wrong_windows": 860,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.000239301821864912,
+        "current_risk": 0.001280972185723476,
+        "confidence": 0.0017187559217665676,
+        "uniform": 0.001687909238344899,
+        "oracle": 1.9987793398753302e-05
+      },
+      "hindsight_min_completions": 12,
+      "post_replay_max_rank": {
+        "frames": 4396,
+        "over_budget": false
+      }
+    },
+    "1001": {
+      "recordings": 13,
+      "raw_rows": 55139,
+      "invalid_rows": 0,
+      "available_after_subsample": 12899,
+      "used_rows": 12744,
+      "windows": 531,
+      "budget": 0.00039827807864387024,
+      "oracle_mse": 0.028453616437398063,
+      "reference_improvement": 0.003982780776438702,
+      "outcomes": {
+        "learned": {
+          "frames": 2186,
+          "over_budget": false,
+          "mean_regret": 0.00012179457601381959,
+          "wrong_windows": 90,
+          "completed_windows": 31
+        },
+        "current_risk": {
+          "frames": 3168,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 522
+        },
+        "confidence": {
+          "frames": 3170,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 523
+        },
+        "uniform": {
+          "frames": 2952,
+          "over_budget": false,
+          "mean_regret": 4.4340034854735484e-05,
+          "wrong_windows": 25,
+          "completed_windows": 414
+        },
+        "fixed_count": {
+          "frames": 3186,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 531
+        },
+        "full": {
+          "frames": 3186,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 531
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.003982780776438702,
+          "wrong_windows": 470,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00012179457601381959,
+        "current_risk": 0.00018904877906120306,
+        "confidence": 0.0011786468494905979,
+        "uniform": 0.0011736646926909938,
+        "oracle": 2.2197152350168062e-05
+      },
+      "hindsight_min_completions": 1,
+      "post_replay_max_rank": {
+        "frames": 2202,
+        "over_budget": false
+      }
+    },
+    "1083": {
+      "recordings": 2,
+      "raw_rows": 12411,
+      "invalid_rows": 0,
+      "available_after_subsample": 2911,
+      "used_rows": 2736,
+      "windows": 114,
+      "budget": 0.002073640692419574,
+      "oracle_mse": 0.10627218659711331,
+      "reference_improvement": 0.02073640691419574,
+      "outcomes": {
+        "learned": {
+          "frames": 560,
+          "over_budget": false,
+          "mean_regret": 0.000916520776880191,
+          "wrong_windows": 15,
+          "completed_windows": 52
+        },
+        "current_risk": {
+          "frames": 660,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 102
+        },
+        "confidence": {
+          "frames": 662,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 103
+        },
+        "uniform": {
+          "frames": 614,
+          "over_budget": false,
+          "mean_regret": 0.0006117819878879239,
+          "wrong_windows": 6,
+          "completed_windows": 79
+        },
+        "fixed_count": {
+          "frames": 684,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 114
+        },
+        "full": {
+          "frames": 684,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 114
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.02073640691419574,
+          "wrong_windows": 91,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.000916520776880191,
+        "current_risk": 0.0006152556148816823,
+        "confidence": 0.0010955526970705953,
+        "uniform": 0.0022184728169145473,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 3,
+      "post_replay_max_rank": {
+        "frames": 584,
+        "over_budget": false
+      }
+    },
+    "1013": {
+      "recordings": 33,
+      "raw_rows": 109691,
+      "invalid_rows": 0,
+      "available_after_subsample": 24468,
+      "used_rows": 19416,
+      "windows": 809,
+      "budget": 0.0004328143183868356,
+      "oracle_mse": 0.02821717029283296,
+      "reference_improvement": 0.004328143173868356,
+      "outcomes": {
+        "learned": {
+          "frames": 3410,
+          "over_budget": true,
+          "mean_regret": 0.0008753858975056827,
+          "wrong_windows": 135,
+          "completed_windows": 87
+        },
+        "current_risk": {
+          "frames": 4828,
+          "over_budget": false,
+          "mean_regret": 0.00023163564719056687,
+          "wrong_windows": 1,
+          "completed_windows": 796
+        },
+        "confidence": {
+          "frames": 4830,
+          "over_budget": false,
+          "mean_regret": 0.00023163564719056687,
+          "wrong_windows": 1,
+          "completed_windows": 797
+        },
+        "uniform": {
+          "frames": 4486,
+          "over_budget": true,
+          "mean_regret": 0.0005503098643198829,
+          "wrong_windows": 40,
+          "completed_windows": 625
+        },
+        "fixed_count": {
+          "frames": 4854,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 809
+        },
+        "full": {
+          "frames": 4854,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 809
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.004328143173868356,
+          "wrong_windows": 721,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0008753858975056827,
+        "current_risk": 0.0014565613263910451,
+        "confidence": 0.0026233113219305835,
+        "uniform": 0.001969872094467634,
+        "oracle": 2.851974767848549e-05
+      },
+      "hindsight_min_completions": 16,
+      "post_replay_max_rank": {
+        "frames": 3492,
+        "over_budget": true
+      }
+    },
+    "1035": {
+      "recordings": 5,
+      "raw_rows": 7549,
+      "invalid_rows": 0,
+      "available_after_subsample": 1844,
+      "used_rows": 1752,
+      "windows": 73,
+      "budget": 0.000269976462985644,
+      "oracle_mse": 0.0530345473561694,
+      "reference_improvement": 0.0026997646198564404,
+      "outcomes": {
+        "learned": {
+          "frames": 370,
+          "over_budget": false,
+          "mean_regret": 8.04228660516348e-05,
+          "wrong_windows": 1,
+          "completed_windows": 39
+        },
+        "current_risk": {
+          "frames": 432,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 70
+        },
+        "confidence": {
+          "frames": 434,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 71
+        },
+        "uniform": {
+          "frames": 386,
+          "over_budget": false,
+          "mean_regret": 0.0002695736686227465,
+          "wrong_windows": 4,
+          "completed_windows": 47
+        },
+        "fixed_count": {
+          "frames": 438,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 73
+        },
+        "full": {
+          "frames": 438,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 73
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0026997646198564404,
+          "wrong_windows": 24,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 8.04228660516348e-05,
+        "current_risk": 0.0,
+        "confidence": 0.0,
+        "uniform": 0.0002695736686227465,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 2,
+      "post_replay_max_rank": {
+        "frames": 402,
+        "over_budget": false
+      }
+    },
+    "1002": {
+      "recordings": 48,
+      "raw_rows": 153215,
+      "invalid_rows": 0,
+      "available_after_subsample": 34588,
+      "used_rows": 31080,
+      "windows": 1295,
+      "budget": 0.0011116412134213867,
+      "oracle_mse": 0.04893346690048751,
+      "reference_improvement": 0.011116412124213867,
+      "outcomes": {
+        "learned": {
+          "frames": 5632,
+          "over_budget": false,
+          "mean_regret": 0.0002716577034169344,
+          "wrong_windows": 197,
+          "completed_windows": 226
+        },
+        "current_risk": {
+          "frames": 7640,
+          "over_budget": false,
+          "mean_regret": 4.605927668882943e-05,
+          "wrong_windows": 1,
+          "completed_windows": 1230
+        },
+        "confidence": {
+          "frames": 7666,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1243
+        },
+        "uniform": {
+          "frames": 7214,
+          "over_budget": false,
+          "mean_regret": 7.117722063867614e-05,
+          "wrong_windows": 56,
+          "completed_windows": 1017
+        },
+        "fixed_count": {
+          "frames": 7770,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1295
+        },
+        "full": {
+          "frames": 7770,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1295
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.011116412124213867,
+          "wrong_windows": 1044,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0002716577034169344,
+        "current_risk": 0.0006597442480543302,
+        "confidence": 0.0012429313146867565,
+        "uniform": 0.0011785171974488258,
+        "oracle": 4.94555022932165e-07
+      },
+      "hindsight_min_completions": 1,
+      "post_replay_max_rank": {
+        "frames": 5824,
+        "over_budget": false
+      }
+    },
+    "1045": {
+      "recordings": 33,
+      "raw_rows": 82400,
+      "invalid_rows": 0,
+      "available_after_subsample": 19946,
+      "used_rows": 18984,
+      "windows": 791,
+      "budget": 0.0021464312867689175,
+      "oracle_mse": 0.11369596574115748,
+      "reference_improvement": 0.021464312857689176,
+      "outcomes": {
+        "learned": {
+          "frames": 3596,
+          "over_budget": false,
+          "mean_regret": 0.0004208056742085018,
+          "wrong_windows": 107,
+          "completed_windows": 216
+        },
+        "current_risk": {
+          "frames": 4634,
+          "over_budget": false,
+          "mean_regret": 0.0005953635935458676,
+          "wrong_windows": 2,
+          "completed_windows": 735
+        },
+        "confidence": {
+          "frames": 4642,
+          "over_budget": false,
+          "mean_regret": 0.0005953635935458676,
+          "wrong_windows": 2,
+          "completed_windows": 739
+        },
+        "uniform": {
+          "frames": 4388,
+          "over_budget": false,
+          "mean_regret": 0.0016505904772127105,
+          "wrong_windows": 44,
+          "completed_windows": 612
+        },
+        "fixed_count": {
+          "frames": 4746,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 791
+        },
+        "full": {
+          "frames": 4746,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 791
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.021464312857689176,
+          "wrong_windows": 635,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0004208056742085018,
+        "current_risk": 0.0011130876892471457,
+        "confidence": 0.0032753939725539195,
+        "uniform": 0.002926430400191401,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 4,
+      "post_replay_max_rank": {
+        "frames": 3700,
+        "over_budget": false
+      }
+    },
+    "1034": {
+      "recordings": 65,
+      "raw_rows": 170836,
+      "invalid_rows": 0,
+      "available_after_subsample": 39540,
+      "used_rows": 34512,
+      "windows": 1438,
+      "budget": 0.000963290452691325,
+      "oracle_mse": 0.05897599837069156,
+      "reference_improvement": 0.00963290451691325,
+      "outcomes": {
+        "learned": {
+          "frames": 6310,
+          "over_budget": false,
+          "mean_regret": 0.00031677699563346473,
+          "wrong_windows": 221,
+          "completed_windows": 279
+        },
+        "current_risk": {
+          "frames": 8504,
+          "over_budget": false,
+          "mean_regret": 0.00027925867139235035,
+          "wrong_windows": 5,
+          "completed_windows": 1376
+        },
+        "confidence": {
+          "frames": 8528,
+          "over_budget": false,
+          "mean_regret": 0.0002626899901550107,
+          "wrong_windows": 4,
+          "completed_windows": 1388
+        },
+        "uniform": {
+          "frames": 8030,
+          "over_budget": true,
+          "mean_regret": 0.001167061297184433,
+          "wrong_windows": 65,
+          "completed_windows": 1139
+        },
+        "fixed_count": {
+          "frames": 8628,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1438
+        },
+        "full": {
+          "frames": 8628,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 1438
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.00963290451691325,
+          "wrong_windows": 1113,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00031677699563346473,
+        "current_risk": 0.00119155760904549,
+        "confidence": 0.0030754018757299367,
+        "uniform": 0.001918779636278984,
+        "oracle": 2.2223080371191018e-07
+      },
+      "hindsight_min_completions": 12,
+      "post_replay_max_rank": {
+        "frames": 6482,
+        "over_budget": false
+      }
+    },
+    "1030": {
+      "recordings": 20,
+      "raw_rows": 66705,
+      "invalid_rows": 0,
+      "available_after_subsample": 15737,
+      "used_rows": 13704,
+      "windows": 571,
+      "budget": 0.0005040773489921771,
+      "oracle_mse": 0.027323458413479818,
+      "reference_improvement": 0.005040773479921771,
+      "outcomes": {
+        "learned": {
+          "frames": 2422,
+          "over_budget": false,
+          "mean_regret": 0.00024246949221238057,
+          "wrong_windows": 121,
+          "completed_windows": 69
+        },
+        "current_risk": {
+          "frames": 3406,
+          "over_budget": false,
+          "mean_regret": 0.00035100175073409884,
+          "wrong_windows": 2,
+          "completed_windows": 561
+        },
+        "confidence": {
+          "frames": 3410,
+          "over_budget": false,
+          "mean_regret": 0.00035100175073409884,
+          "wrong_windows": 2,
+          "completed_windows": 563
+        },
+        "uniform": {
+          "frames": 3164,
+          "over_budget": false,
+          "mean_regret": 0.00043428779758142717,
+          "wrong_windows": 31,
+          "completed_windows": 440
+        },
+        "fixed_count": {
+          "frames": 3426,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 571
+        },
+        "full": {
+          "frames": 3426,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 571
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.005040773479921771,
+          "wrong_windows": 493,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00024246949221238057,
+        "current_risk": 0.0008987735244119763,
+        "confidence": 0.001548059912268145,
+        "uniform": 0.0014655981750641889,
+        "oracle": 3.386270504081061e-05
+      },
+      "hindsight_min_completions": 8,
+      "post_replay_max_rank": {
+        "frames": 2460,
+        "over_budget": false
+      }
+    },
+    "1028": {
+      "recordings": 13,
+      "raw_rows": 48523,
+      "invalid_rows": 0,
+      "available_after_subsample": 11425,
+      "used_rows": 9792,
+      "windows": 408,
+      "budget": 0.0005063143322317595,
+      "oracle_mse": 0.029804881443095357,
+      "reference_improvement": 0.0050631433123175945,
+      "outcomes": {
+        "learned": {
+          "frames": 1686,
+          "over_budget": false,
+          "mean_regret": 0.00014041762690424783,
+          "wrong_windows": 62,
+          "completed_windows": 27
+        },
+        "current_risk": {
+          "frames": 2434,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 401
+        },
+        "confidence": {
+          "frames": 2434,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 401
+        },
+        "uniform": {
+          "frames": 2250,
+          "over_budget": false,
+          "mean_regret": 6.525903206393218e-05,
+          "wrong_windows": 18,
+          "completed_windows": 309
+        },
+        "fixed_count": {
+          "frames": 2448,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 408
+        },
+        "full": {
+          "frames": 2448,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 408
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0050631433123175945,
+          "wrong_windows": 356,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00014041762690424783,
+        "current_risk": 0.0008421240329345832,
+        "confidence": 0.0013931742096705822,
+        "uniform": 0.001400980885262119,
+        "oracle": 3.2483023069004315e-05
+      },
+      "hindsight_min_completions": 2,
+      "post_replay_max_rank": {
+        "frames": 1720,
+        "over_budget": false
+      }
+    },
+    "1054": {
+      "recordings": 4,
+      "raw_rows": 24361,
+      "invalid_rows": 0,
+      "available_after_subsample": 5875,
+      "used_rows": 5784,
+      "windows": 241,
+      "budget": 2.2208901982644694e-05,
+      "oracle_mse": 0.0006165309719155755,
+      "reference_improvement": 0.00022208900982644694,
+      "outcomes": {
+        "learned": {
+          "frames": 964,
+          "over_budget": false,
+          "mean_regret": 1.4265455598748059e-05,
+          "wrong_windows": 23,
+          "completed_windows": 0
+        },
+        "current_risk": {
+          "frames": 1446,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 241
+        },
+        "confidence": {
+          "frames": 1446,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 241
+        },
+        "uniform": {
+          "frames": 1320,
+          "over_budget": false,
+          "mean_regret": 4.04499179173663e-06,
+          "wrong_windows": 7,
+          "completed_windows": 178
+        },
+        "fixed_count": {
+          "frames": 1446,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 241
+        },
+        "full": {
+          "frames": 1446,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 241
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.00022208900982644694,
+          "wrong_windows": 212,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 1.4265455598748059e-05,
+        "current_risk": 1.4265455598748059e-05,
+        "confidence": 1.4265455598748059e-05,
+        "uniform": 1.4265455598748059e-05,
+        "oracle": 1.4265455598748059e-05
+      },
+      "hindsight_min_completions": 0,
+      "post_replay_max_rank": {
+        "frames": 964,
+        "over_budget": false
+      }
+    },
+    "1016": {
+      "recordings": 20,
+      "raw_rows": 61157,
+      "invalid_rows": 0,
+      "available_after_subsample": 13680,
+      "used_rows": 10728,
+      "windows": 447,
+      "budget": 0.0004261632115476219,
+      "oracle_mse": 0.021357687736541103,
+      "reference_improvement": 0.0042616321054762185,
+      "outcomes": {
+        "learned": {
+          "frames": 1864,
+          "over_budget": false,
+          "mean_regret": 0.00023399057029450587,
+          "wrong_windows": 79,
+          "completed_windows": 38
+        },
+        "current_risk": {
+          "frames": 2666,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 439
+        },
+        "confidence": {
+          "frames": 2674,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 443
+        },
+        "uniform": {
+          "frames": 2468,
+          "over_budget": false,
+          "mean_regret": 0.00022690846511485394,
+          "wrong_windows": 23,
+          "completed_windows": 340
+        },
+        "fixed_count": {
+          "frames": 2682,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 447
+        },
+        "full": {
+          "frames": 2682,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 447
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0042616321054762185,
+          "wrong_windows": 401,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00023399057029450587,
+        "current_risk": 0.0005634190400369199,
+        "confidence": 0.0010046748924292727,
+        "uniform": 0.0009609173510950169,
+        "oracle": 5.4095195759886765e-05
+      },
+      "hindsight_min_completions": 7,
+      "post_replay_max_rank": {
+        "frames": 1908,
+        "over_budget": false
+      }
+    },
+    "1020": {
+      "recordings": 19,
+      "raw_rows": 57345,
+      "invalid_rows": 0,
+      "available_after_subsample": 13426,
+      "used_rows": 12528,
+      "windows": 522,
+      "budget": 0.0014548499789038406,
+      "oracle_mse": 0.021329937487937024,
+      "reference_improvement": 0.014548499779038406,
+      "outcomes": {
+        "learned": {
+          "frames": 2206,
+          "over_budget": true,
+          "mean_regret": 0.0021891663557852526,
+          "wrong_windows": 96,
+          "completed_windows": 59
+        },
+        "current_risk": {
+          "frames": 3122,
+          "over_budget": false,
+          "mean_regret": 0.0004246636773498517,
+          "wrong_windows": 1,
+          "completed_windows": 517
+        },
+        "confidence": {
+          "frames": 3122,
+          "over_budget": false,
+          "mean_regret": 0.0010258083593867042,
+          "wrong_windows": 2,
+          "completed_windows": 517
+        },
+        "uniform": {
+          "frames": 2900,
+          "over_budget": false,
+          "mean_regret": 0.0008289213996569229,
+          "wrong_windows": 21,
+          "completed_windows": 406
+        },
+        "fixed_count": {
+          "frames": 3132,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 522
+        },
+        "full": {
+          "frames": 3132,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 522
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.014548499779038406,
+          "wrong_windows": 489,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0021891663557852526,
+        "current_risk": 0.005764673786875722,
+        "confidence": 0.007347820331094398,
+        "uniform": 0.006551920830861588,
+        "oracle": 5.438995085917933e-05
+      },
+      "hindsight_min_completions": 7,
+      "post_replay_max_rank": {
+        "frames": 2260,
+        "over_budget": false
+      }
+    },
+    "1037": {
+      "recordings": 28,
+      "raw_rows": 88575,
+      "invalid_rows": 0,
+      "available_after_subsample": 19990,
+      "used_rows": 16704,
+      "windows": 696,
+      "budget": 0.0010751962434132805,
+      "oracle_mse": 0.07256888948276247,
+      "reference_improvement": 0.010751962424132804,
+      "outcomes": {
+        "learned": {
+          "frames": 3114,
+          "over_budget": false,
+          "mean_regret": 0.0007052400482346987,
+          "wrong_windows": 92,
+          "completed_windows": 165
+        },
+        "current_risk": {
+          "frames": 4092,
+          "over_budget": false,
+          "mean_regret": 0.00011798994425625111,
+          "wrong_windows": 3,
+          "completed_windows": 654
+        },
+        "confidence": {
+          "frames": 4106,
+          "over_budget": false,
+          "mean_regret": 0.00011798994425625111,
+          "wrong_windows": 3,
+          "completed_windows": 661
+        },
+        "uniform": {
+          "frames": 3866,
+          "over_budget": false,
+          "mean_regret": 0.0007258346434144271,
+          "wrong_windows": 31,
+          "completed_windows": 541
+        },
+        "fixed_count": {
+          "frames": 4176,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 696
+        },
+        "full": {
+          "frames": 4176,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 696
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.010751962424132804,
+          "wrong_windows": 518,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.0007052400482346987,
+        "current_risk": 0.0015141559635731023,
+        "confidence": 0.0029029930814849975,
+        "uniform": 0.001635900335472581,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 5,
+      "post_replay_max_rank": {
+        "frames": 3224,
+        "over_budget": false
+      }
+    },
+    "1010": {
+      "recordings": 8,
+      "raw_rows": 37910,
+      "invalid_rows": 0,
+      "available_after_subsample": 8907,
+      "used_rows": 8760,
+      "windows": 365,
+      "budget": 9.142107430931213e-05,
+      "oracle_mse": 0.0016962201685820565,
+      "reference_improvement": 0.0009142107330931213,
+      "outcomes": {
+        "learned": {
+          "frames": 1474,
+          "over_budget": true,
+          "mean_regret": 0.00014495515139265996,
+          "wrong_windows": 46,
+          "completed_windows": 7
+        },
+        "current_risk": {
+          "frames": 2190,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 365
+        },
+        "confidence": {
+          "frames": 2190,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 365
+        },
+        "uniform": {
+          "frames": 2004,
+          "over_budget": false,
+          "mean_regret": 4.2912591681958825e-05,
+          "wrong_windows": 7,
+          "completed_windows": 272
+        },
+        "fixed_count": {
+          "frames": 2190,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 365
+        },
+        "full": {
+          "frames": 2190,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 365
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.0009142107330931213,
+          "wrong_windows": 334,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00014495515139265996,
+        "current_risk": 0.00016341151559145635,
+        "confidence": 0.00026501266134846993,
+        "uniform": 0.0002705939157884515,
+        "oracle": 0.00011463004934494637
+      },
+      "hindsight_min_completions": 10,
+      "post_replay_max_rank": {
+        "frames": 1488,
+        "over_budget": true
+      }
+    },
+    "1036": {
+      "recordings": 32,
+      "raw_rows": 79817,
+      "invalid_rows": 0,
+      "available_after_subsample": 18213,
+      "used_rows": 15384,
+      "windows": 641,
+      "budget": 0.0017736205937786138,
+      "oracle_mse": 0.1291007907465401,
+      "reference_improvement": 0.017736205927786138,
+      "outcomes": {
+        "learned": {
+          "frames": 2968,
+          "over_budget": false,
+          "mean_regret": 0.00023085138328279481,
+          "wrong_windows": 83,
+          "completed_windows": 202
+        },
+        "current_risk": {
+          "frames": 3736,
+          "over_budget": false,
+          "mean_regret": 2.0533931890424414e-05,
+          "wrong_windows": 1,
+          "completed_windows": 586
+        },
+        "confidence": {
+          "frames": 3756,
+          "over_budget": false,
+          "mean_regret": 2.0533931890424414e-05,
+          "wrong_windows": 1,
+          "completed_windows": 596
+        },
+        "uniform": {
+          "frames": 3552,
+          "over_budget": false,
+          "mean_regret": 0.00016640632044687714,
+          "wrong_windows": 34,
+          "completed_windows": 494
+        },
+        "fixed_count": {
+          "frames": 3846,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 641
+        },
+        "full": {
+          "frames": 3846,
+          "over_budget": false,
+          "mean_regret": 0.0,
+          "wrong_windows": 0,
+          "completed_windows": 641
+        },
+        "no_read": {
+          "frames": 0,
+          "over_budget": true,
+          "mean_regret": 0.017736205927786138,
+          "wrong_windows": 487,
+          "completed_windows": 0
+        }
+      },
+      "same_optional_count": {
+        "learned": 0.00023085138328279481,
+        "current_risk": 0.0012048369645560643,
+        "confidence": 0.0025955025501297993,
+        "uniform": 0.001537287562928723,
+        "oracle": 0.0
+      },
+      "hindsight_min_completions": 2,
+      "post_replay_max_rank": {
+        "frames": 3070,
+        "over_budget": false
+      }
+    }
+  }
+}

@@ -229,3 +229,6 @@ MILUV保留混合噪声在同设置数下相对事前已选端点的改善幅度
 仅凭已知分差均值和协方差时独立窗口追加读数的最优最坏收益比例为可读份额,VERIFIED,cbca276,native-gain,results/icml/native_gain.json,paper/icml2027/joint_decode_appendix.tex
 独立 CAPTURE24 直接学习追加收益通过同风险读数优势与测试风险门槛,VERIFIED,cbca276,native-gain,results/icml/native_gain.json,paper/icml2027/joint_decode_appendix.tex
 独立 CAPTURE24 直接学习追加收益达到含完整校准的预设总节省门槛,FAILED,cbca276,native-gain,results/icml/native_gain.json,paper/icml2027/joint_decode_appendix.tex
+读完余下目标使整单位超额损失随阈值单调且具有精确加权秩,VERIFIED,1b22753,native-terminal,results/icml/native_terminal.json,paper/icml2027/joint_decode_appendix.tex
+独立 KUHAR 相同每人读数下学习优先级比高斯风险排序降低超额损失,VERIFIED,7d8c2dd,native-terminal,results/icml/native_terminal.json,paper/icml2027/joint_decode_appendix.tex
+独立 KUHAR 四帧终末核验同时达到训练校准全成本及测试风险门槛,FAILED,7d8c2dd,native-terminal,results/icml/native_terminal.json,paper/icml2027/joint_decode_appendix.tex

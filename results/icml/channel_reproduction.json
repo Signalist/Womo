@@ -1087,5 +1087,20 @@
     "page_count": 71,
     "main_body_ends_on_page": 7,
     "text_members_inspected_for_workspace_identifiers": 538
+  },
+  "native_terminal_release": {
+    "archive_sha256": "adae725b1003772981c26c9aa30b2c0b6e7ea8ff873cc48530d1e149c512ba07",
+    "release_members": 561,
+    "checksums_before_and_after_raw_replay": 560,
+    "publisher_ku_har_sha256": "53f8887a0481518f948ce0181f7a0025c5af4b85481dddd4fface0482e4b62dd",
+    "rebuilt_outputs_sha256": {
+      "native_terminal.json": "e48d8b0a7f71594ffcbf1cdac47fc8d53103f0d3f79afb83d1dc77cc03b9a15d"
+    },
+    "paper_sha256": "d9f93ebe7e7d347da154bb8300ef5bbfac1e41b11e2b80a833f3c9b63c94f459",
+    "clean_paper_sha256": "6a86442f8decc4be8bb260e84fab63cead04de18d9328898248381cd1ac4ca03",
+    "paper_extracted_text_and_45_dpi_pixels_matched": true,
+    "page_count": 73,
+    "main_body_ends_on_page": 7,
+    "text_members_inspected_for_workspace_identifiers": 542
   }
 }

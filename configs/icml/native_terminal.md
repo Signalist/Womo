@@ -68,8 +68,8 @@ failures independently of the other gate outcomes.
 Archive membership and two forecast-training records were checked before
 opening calibration or test readings. The public ZIP contains all 1,945
 trial CSVs but 89 distinct participant prefixes, consistent with the
-published DAGHAR reader's user-code convention and a separate grouped
-KU-HAR analysis. Therefore the fixed 10/11/19 partition leaves 49 held-out
+[DAGHAR reader's user-code convention](https://github.com/H-IAAC/DAGHAR/blob/master/readers.py#L65)
+and a [separate grouped KU-HAR analysis](https://arxiv.org/abs/2610.23941). Therefore the fixed 10/11/19 partition leaves 49 held-out
 people, with no replacements. The acceleration clock is stored as decimal
 seconds. Two forecast-only standing records span 60.43 and 61.99 seconds
 with a median step of 0.010 seconds, despite the release text referring
@@ -80,3 +80,10 @@ with 1e-9 ms roundoff allowance. The SHA-256 matches the publisher value.
 The secondary hindsight bound sorts observed four-frame regrets within
 each unit and completes the smallest leading set required to meet its
 budget. Charge these hypothetical requests under the locked fleet cost.
+
+After the locked held-out evaluation, additionally evaluate the learned
+priority at the maximum of the existing 19 calibration scores. This is
+a post-replay sensitivity to a more conservative rank, leaving the
+registered 18th-rank test and its gates unchanged. Discuss finite-cohort
+randomization under tie-free scores when assessing a single draw's error
+count.

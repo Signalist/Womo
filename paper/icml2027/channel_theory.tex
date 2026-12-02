@@ -123,6 +123,10 @@ Conditional gap means and variances can agree exactly across windows while the v
 On 50 held-out CAPTURE-24 participants \citep{chan2024capture,capture2021archive}, a single signed-gain ridge per stage uses 5.003 frames and retains 98.87\% of the full-read oracle improvement. It has no observed budget exceedances and saves 16.54\% [16.50, 16.57] relative to the strongest calibrated priority baseline. Risk-calibrated fixed counts require six frames. Savings including calibration clients are 9.66\%, below the locked 15\% target. At equal test read counts its regret interval is clearly below confidence and crosses zero against the Gaussian priorities. The replay uses the first 30 minutes of each record (Appendix~\ref{app:native-gain}).
 
 
+\paragraph{Terminal verification after four frames.}
+On 49 KU-HAR participants \citep{sikder2021kuhar,kuhar2021raw}, a gate trained to estimate four-frame regret either stops or buys both remaining frames. Buying both removes all regret for that window, making the unit error monotone in the cutoff and allowing exact calibration by a weighted order statistic. At the same number of requests per participant, the learned priority has 54.94\% lower mean excess loss than the Gaussian risk priority. The calibrated learned rule saves 14.73\% including all fitting and calibration clients, with ten participants over budget. A stricter post-replay rank gives 13.93\% saving and two violations (Appendix~\ref{app:native-terminal}).
+
+
 \section{Evidence on recorded measurements}
 \label{sec:native-evidence}
 All design choices use the issued forecasts, their prefixes, or a separate pilot. The evaluator uses the archived targets to enumerate losses under the allowed masks. Numerical values in Table~\ref{tab:native-evidence} describe matched readout budgets. Intervals resample the registered regions, conditions, or archived radius files.
