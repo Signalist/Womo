@@ -284,3 +284,7 @@ U-Net错位测试沿固定预测对的逐窗凸混合事后最多改进1.12%,VER
 三个新档案均达到预设1%部署改善及正区间,FAILED,configs/icml/switch_veto.md,switch-veto-test,results/icml/switch_veto_reaction.json,paper/icml2027/switch_veto.tex
 同一付费记录下任意确定模型指派对全档案当前收益的保证分别低于0.520%和6.028%及4.538%,VERIFIED,src/switch_veto_menu.py,switch-veto-menu,results/icml/switch_veto_weather_menu.json,paper/icml2027/switch_veto.tex
 固定每批支付预算后所有可能位置的全档案可证份额上界在浮标3.11%以下而两模拟存在36%以上的可行证据,VERIFIED,src/switch_veto_allocation.py,switch-veto-allocation,results/icml/switch_veto_burgers_allocation.json,paper/icml2027/switch_veto.tex
+基于可证收益选点在两类新非线性模拟都保证至少20%且比最强同终局对照高五个百分点,VERIFIED,configs/icml/archive_acquisition.md,archive-acquisition-test,results/icml/archive_acquisition_burgers.json,paper/icml2027/archive_acquisition.tex
+浮标全档案实际保证约1%且同预算最优保证小于3.82%,VERIFIED,configs/icml/archive_acquisition.md,archive-acquisition-weather,results/icml/archive_acquisition_weather.json,paper/icml2027/archive_acquisition.tex
+可证收益选点相对旧购点未来误差在两模拟均过2%且正区间,FAILED,configs/icml/archive_acquisition.md,archive-acquisition-future,results/icml/archive_acquisition_reaction.json,paper/icml2027/archive_acquisition.tex
+普通均值增益知识梯度相对买证据的期望保证份额增量之比可趋零,VERIFIED,src/archive_acquisition_check.py,archive-acquisition-separation,results/icml/archive_acquisition_theory_check.json,paper/icml2027/audit_decision_proofs.tex

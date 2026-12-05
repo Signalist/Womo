@@ -7,7 +7,7 @@
 \icmltitlerunning{Certifying Corrections with Partial Forecast Verification}
 \begin{document}
 \twocolumn[
-\icmltitle{What Can Partial Verification Guarantee About a Forecast Switch?}
+\icmltitle{Which Sensor Readings Certify a Forecast Improvement?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -18,17 +18,20 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Partial verification can certify a forecast switch before it reveals the loss. Under absolute error we characterize exactly when a choice recovers a specified fraction of the best improvement over an incumbent. With two forecasts any positive fraction requires an exact winner. With three, one reading can guarantee 90\% while an exact winner requires every coordinate. Finding the cheapest certificate is NP-hard even for three forecasts, yet a polynomial-time procedure comes within one reading of optimal. The same calculation prices a veto of a certified switch. With a 90\% floor on total current gain across resolved windows, the maximum later MSE reduction from hindsight vetoes is approximately 1.41\% in each of two nonlinear systems. A causal rule raises MSE by 0.679\% in Burgers and lowers it by 0.976\% in reaction--diffusion. Including unresolved windows exposes a different limit. Even the best hindsight purchases at the original budgets can guarantee less than 3.11\% of all available current gain on buoys, 39.30\% on Burgers and 36.94\% on reaction--diffusion.
+Which sensor reading should be bought when the operator needs to certify how much a forecast switch improves on the incumbent? For absolute loss we give a necessary and sufficient test from partial verification targets. With two forecasts any positive fraction of the available improvement requires an exact winner. With three, one reading can guarantee 90\% while an exact winner requires every coordinate. We use the expected change in the certified surplus to choose the next scalar. A two-forecast construction shows that buying for expected decision gain can yield an arbitrarily smaller improvement in the certified fraction. On fresh Burgers and reaction--diffusion trajectories our rule guarantees 27.34\% and 24.66\% of all available current gain, versus 16.99\% and 10.65\% for the strongest matched control. These reach 69\% and 67\% of the respective hindsight purchasing optima. On buoy measurements the guarantee is 1.00\%, with a hindsight ceiling below 3.82\%. Subsequent forecast error does not meet the prespecified improvement criterion in either simulation.
 \end{abstract}
 \section{Introduction}
-A buoy operator has several forecasts for the same hours. The first observations favor one of them. A few more readings can overturn that choice while leaving most of the verification target unknown. The operator faces two distinct decisions. How much of the available improvement in current error can these readings guarantee? If the revised choice is also to be used for a future forecast, when can the operator afford to keep the original?
+An operator sees several field forecasts and only a few verification measurements. An additional sensor value might change which model looks best. It can also establish how much of the available improvement the operator is guaranteed to recover, even if the forecast choice stays the same. Which measurement should the operator buy?
 
-We use the best current correction attainable by an issued forecast as the comparator. This gives a sharp stopping condition for single windows (Section~\ref{sec:decision-share}). The same condition prices an operator's freedom to decline a switch across windows (Section~\ref{sec:veto}). On a fixed archive we can then measure separately how much future accuracy a rule obtains, how much a better selector could obtain on the same purchased data, and how much the required current guarantee rules out. We compare these quantities on archived buoy measurements and two controlled systems, with purchases made before future outcomes are available.
+We use the best full-panel correction over a provisional model as the comparator. For absolute loss, two possible values of each missing scalar suffice to test a proposed correction against a rival (Section~\ref{sec:decision-share}). This test prices proof on a single window. On an archive it also distinguishes two sources of lost information: the models selected on the paid readings, and the locations where the readings were bought (Section~\ref{sec:archive-menu}).
+
+The resulting acquisition rule uses the expected increase in the worst-case correction that can be established with one more reading (Section~\ref{sec:buy-for-share}). Three forecasts give three hypothetical answers. The rule needs no fitted acquisition model. We compare against a conventional expected-gain rule on the same hypothetical answers. Fresh physical trajectories and buoy station-years test the size of the certified gain, the gain on realized outcomes, and the accuracy of the selected forecast on later data.
 
 \input{audit_decision.tex}
 \input{switch_veto.tex}
+\input{archive_acquisition.tex}
 \section{Scope}
-The prefix floor covers resolved windows. The terminal bounds in Section~\ref{sec:archive-menu} cover every arrived window and expose the cost of the missing labels. Both charge for archived scalar readings. A physical instrument may price an entire frame, and spatial dynamics may restrict admissible completions. Issuing an updated forecast expands the action set. Appendix~\ref{app:archive-wide} studies a separate comparator that also caps the oracle's purchases and gives a finite-population minimax rate.
+The acquisition guarantee covers every arrived window on the realized archive. Its validity permits unrestricted completions of each unpaid target and charges one unit per scalar. The separate prefix guarantee in Appendix~\ref{sec:veto} covers resolved windows. A physical instrument may price an entire frame, and spatial dynamics may restrict admissible completions. Issuing an updated forecast expands the action set. Appendix~\ref{app:archive-wide} studies a separate comparator that also caps the oracle's purchases and gives a finite-population minimax rate.
 \section*{Impact Statement}
 The study concerns retrospective forecast verification on archived measurements and simulated fields. Reporting the comparator and the cost of certification helps distinguish a measured correction from a claim about missed errors. No live sensing or control was performed.
 \section*{AI Disclosure Statement}
@@ -37,6 +40,7 @@ OpenAI Codex contributed to problem formulation, proofs, literature review, expe
 \bibliographystyle{icml2027}
 \clearpage
 \appendix
+\input{switch_veto_appendix.tex}
 \section{Proofs, protocol chronology and additional results}
 \input{audit_decision_proofs.tex}
 \input{audit_purchases.tex}

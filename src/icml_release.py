@@ -22,7 +22,8 @@ ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_ce
 
 DECISION_PROGRAMS = ("decision_share", "decision_share_check", "decision_share_oracle", "decision_share_price",
                      "switch_veto", "switch_veto_stats", "switch_veto_integer", "switch_veto_check", "switch_veto_figure",
-                     "switch_veto_coverage", "switch_veto_menu", "switch_veto_allocation")
+                     "switch_veto_coverage", "switch_veto_menu", "switch_veto_allocation",
+                     "archive_acquisition", "archive_acquisition_test", "archive_acquisition_check")
 
 
 def local_sources():
@@ -49,7 +50,8 @@ def main():
     paths.update(PAPER / name for name in ("main.tex", "audit_purchases.tex", "audit_proofs.tex",
                                            "audit_followthrough.tex", "audit_update_caps.tex", "audit_weighted.tex",
                                            "audit_severity_proofs.tex", "audit_cutoff.tex", "audit_scalar.tex", "audit_decision.tex",
-                                           "audit_decision_proofs.tex", "switch_veto.tex", "refs.bib", "build.sh"))
+                                           "audit_decision_proofs.tex", "switch_veto.tex", "switch_veto_appendix.tex",
+                                           "archive_acquisition.tex", "refs.bib", "build.sh"))
     paths.update(p.relative_to(ROOT) for p in (ROOT/PAPER/"style").iterdir() if p.is_file())
     paths.add(Path("env.sh"))
     configs = ("channel_analysis.sh", "native_chrono.json", "native_menu_fit.json", "joint_decode_weather_lock.json",
@@ -70,7 +72,8 @@ def main():
                "cutoff_audit.md", "cutoff_stations.txt", "cutoff_fields.json", "cutoff_weather.json", "cutoff_values.json",
                "scalar_audit.md", "scalar_prices.json", "scalar_weather.json", "scalar_fields.json", "scalar_stations.txt",
                "decision_share.md", "decision_share_stations.txt", "decision_share_weather.json",
-               "switch_veto.md", "veto_stations.txt", "veto_weather.json")
+               "switch_veto.md", "veto_stations.txt", "veto_weather.json",
+               "archive_acquisition.md", "acquisition_stations.txt", "acquisition_weather.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.update(Path("results/icml") / name for name in
@@ -90,6 +93,11 @@ def main():
                  for suite in ("theory","coverage","menu","allocation"))
     paths.add(Path("results/icml/switch_veto_weather_sites.json"))
     paths.add(Path("results/icml/switch_veto_frontier.pdf"))
+    paths.add(Path("results/icml/archive_acquisition_theory_check.json"))
+    paths.add(Path("results/icml/archive_acquisition_weather_sites.json"))
+    paths.update(Path(f"results/icml/archive_acquisition_{domain}{tail}")
+                 for domain in ("weather","burgers","reaction")
+                 for tail in (".json","_check.json","_pilot.json","_test.csv.gz"))
     for domain in ("weather","burgers","reaction"):
         paths.add(Path(f"configs/icml/switch_veto_{domain}_fit.json"))
         paths.update(Path(f"results/icml/switch_veto_{domain}{tail}") for tail in

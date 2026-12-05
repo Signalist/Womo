@@ -1,0 +1,6 @@
+{
+  "independently_priced_actions": 10240,
+  "verified_finite_archive_roots": 5,
+  "queries_checked_by_direct_lookahead": 384,
+  "windows_with_recomputed_current_and_future_loss": 2048
+}

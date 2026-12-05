@@ -1,51 +1,7 @@
-\section{When should a certified correction be declined?}\label{sec:veto}
-In the first study a better fit to the current window often gave a different answer from a better forecast for the next one. Consider an operator who can keep the provisional forecast on selected windows. The operator specifies a floor on the \emph{total} current gain as each batch arrives. We ask how much later accuracy this permits, on the readings already bought.
-
-\paragraph{The exact price of keeping the provisional forecast.}
-Normalize each $g_i$ by the number of coordinates in its current panel. Let $R_t$ contain the windows resolved by the end of dispatch batch $t$. Unresolved windows keep $p_i$ and are outside the comparator. For the paid record on window $i$, define
-\[
-  h_i(a)=\min_{z_i,k}\{g_i(a;z_i)-\eta g_i(k;z_i)\}.
-\]
-Write $U_i=\max_{z_i,k}g_i(k;z_i)$. Both quantities follow from the endpoint test in Section~\ref{sec:decision-share}, with $h_i(p_i)=-\eta U_i$. The proposed switch $j_i$ has $h_i(j_i)\ge0$ at the required share $\eta$. For any set $V$ of declined switches, the selected forecasts recover at least $\eta$ of the sum of the window-wise best current gains at \emph{every} batch boundary, for every completion, exactly when
-\[
- \sum_{i\in V\cap R_t}\eta U_i\ \le\!
- \sum_{i\in R_t\setminus V}h_i(j_i)\qquad\text{for every }t.
-\]
-Indeed, the smallest joint surplus is the sum of the individual minima: the observed entries are fixed and each unread window may take its own minimizing completion. Thus keeping $p_i$ uses $h_i(j_i)+\eta U_i$ of the surplus available from taking every switch. This necessity uses unrestricted independent choices of missing values, including combinations a physical model might rule out. Sufficiency still holds on a smaller physical completion set.
-
-For example, two fully resolved windows offer best gains of nine and one. At $\eta=.9$, taking the first correction permits declining the second. If the unit gain arrives first in its own batch, the same veto violates the first prefix. Either ordering yields nonnegative current gain on each window. Conservative bandits also maintain performance relative to a baseline throughout deployment \citep{wu2016conservative}. Here the reference is the \emph{unknown best correction on each window}. The paid scalar readings determine both the surplus and its cost exactly.
-
-\paragraph{Recoverable and predictable future gains.}
-For a fixed archive, later scoring reveals how much future squared error each veto would have saved. Maximizing that sum under the displayed prefix constraints gives a hindsight ceiling on all causal veto policies with these purchases. Knowing the complete \emph{current} outcomes additionally replaces $h_i(j_i)$ by $g_i(j_i)-\eta\max_k g_i(k)$ and $U_i$ by $\max_k g_i(k)$. Dropping the current floor permits every veto that actually helps later. The three optima separate the price of incomplete readings, the price of preserving actual current accuracy and the remaining task of predicting \emph{which} switch will hurt. Appendix~\ref{app:veto} gives the optimization and an independent numerical check.
-
-We fixed a causal rule on calibration data. Its inputs are the ordered pair of models, the difference in their future squared errors evaluated at a reference prediction, and the change in this difference after updating the reference with the paid scalars. Within each batch the rule declines predicted harmful switches in descending order of predicted harm per unit cost, while a veto is affordable. We froze the regression coefficients before evaluating the 2023 buoy archive and 2,048 new trajectories per simulated system. All policies deciding whether to veto see identical purchases. The initial per-window requirement and the prefix floor are both 90\%.
-
-\begin{table}[t]
-\centering\small\setlength{\tabcolsep}{3pt}
-\caption{Later MSE reduction relative to taking all proposed switches (percent). Hindsight rows give exact integer optima on the same observations. The last row is the realized share of best current gain on resolved windows under the deployed rule.}
-\label{tab:veto}
-\begin{tabular}{@{}lrrr@{}}\toprule
- & Buoys & Burgers & Reaction\\\midrule
-Deployed veto & $-.002$ & $-.679$ & $.976$\\
-Hindsight, paid readings & .032 & 1.413 & 1.414\\
-Hindsight, known current & .063 & 1.867 & 2.262\\
-Hindsight, no current floor & .076 & 2.385 & 2.682\\\midrule
-Realized current share (\%) & 97.08 & 95.97 & 95.42\\\bottomrule
-\end{tabular}
-\end{table}
-
-Of 156 frozen buoy station-years, 59 yielded 22,024 decision windows. Future labels were available for 21,576. Purchases on the other 448 windows still counted. Even an oracle allowed to abandon every harmful correction could reduce future MSE by only .076\% on this archive. In both simulations the paid readings allowed a 1.41\% reduction while retaining the 90\% floor (Table~\ref{tab:veto}). The deployed rule found 45 harmful switches among 51 declined in reaction--diffusion. In Burgers it correctly declined 12 harmful switches, saving .438\%, but the eight helpful switches it declined cost 1.117\%. The resulting reductions have paired intervals of $[-.018,.011]\%$, $[-2.377,.604]\%$ and $[.512,1.523]\%$ for buoys, Burgers and reaction--diffusion. The latter estimate of .976\% falls below the prespecified 1\% criterion. Relative to whole-window purchase, the reductions were .108\%, 1.498\% and 1.807\%, all below the separate 2\% criterion.
-
-\begin{figure*}[t]
-\centering\includegraphics[width=.87\textwidth]{switch_veto_frontier.pdf}
-\caption{Maximum later MSE improvement when decisions must preserve a specified share of current gain at each dispatch. Circles use only paid evidence to certify that floor. Squares enforce it on the realized current outcomes. Each point on the two curves uses later outcomes to choose vetoes in hindsight. Diamonds use the frozen causal rule and show paired 98.33\% intervals at its prespecified 90\% share.}
-\label{fig:veto}
-\end{figure*}
-
-The cost of certifying current accuracy is observable in both systems (Figure~\ref{fig:veto}). The ability to exploit the remaining opportunity differs between them. In reaction--diffusion the paid-reference rule improves future MSE by .654\% over a rule with the same purchases and only the free-reference contrast, with interval $[.221,1.127]\%$. An uncalibrated sign from the updated reference also gives a 1.052\% point improvement against taking every switch. If a new forecast can be issued directly from that reference, its MSE is .00896, versus .01160 for the deployed selector. The corresponding values in Burgers are .02397 and .02199. These comparisons quantify the restriction to the three issued forecasts.
-
 \section{What limits the guarantee on the whole archive?}\label{sec:archive-menu}
-The 90\% floor counts only resolved windows. We therefore computed, after the locked test, the strongest terminal share when \emph{every arrived window} enters the denominator. Here the comparator can use every current outcome. At the paid locations the deployed choices can guarantee just 0.493\%, 5.675\% and 4.224\% of all available gain. They achieved substantially more on the actual completions (Table~\ref{tab:archive-menu}).
+A 90\% correction on every resolved window can coexist with large missed gains elsewhere. For window $i$, action $a$ and fraction $s$, write $h_i(a;s)=\min_{z,k}\{g_i(a;z)-s g_i(k;z)\}$ calculated by the endpoint test with losses divided by the panel size. For fixed choices the worst total surplus is $\sum_i h_i(a_i;s)$ because the unread values may vary separately in each window. A nonnegative sum certifies that these choices attain at least fraction $s$ of the best available gain over the whole archive.
+
+We first held fixed the purchases of a chronological version of the previous 90\% rule. This evaluation uses 22,024 eligible 2023 buoy windows and 2,048 new trajectories per system. Its frozen selector can decline a switch while preserving a 90\% cumulative floor on resolved windows at each dispatch (Appendix~\ref{sec:veto}). After this test, we computed the sharp terminal share when \emph{every arrived window} enters the denominator. Here the comparator can use every current outcome. At the paid locations the deployed choices can guarantee just 0.493\%, 5.675\% and 4.224\% of all available gain. They achieved substantially more on the actual completions (Table~\ref{tab:archive-menu}).
 
 Could changing the model on previously unresolved windows close that gap? At a proposed share $s$, the best achievable worst-case surplus over all deterministic assignments is $\sum_i\max_a h_i(a;s)$. For each assignment the minimizing completion factors by window; each maximizing model can then be chosen separately. A nonnegative sum supplies an assignment. A negative sum rules out every assignment, even one made after inspecting the entire purchased archive. In all three cases permitting arbitrary reassignment could add less than 0.36 percentage points to the guaranteed fraction.
 

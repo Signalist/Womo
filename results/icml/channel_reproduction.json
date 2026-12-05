@@ -1361,5 +1361,20 @@
     "pages": 25,
     "matching_extracted_text_and_60_dpi_pixels": true,
     "integer_frontiers": 18
+  },
+  "archive_acquisition_release": {
+    "archive_sha256": "41199879b598f3178779edd7e463345060b2ab98d2fee888660c02d7958192bb",
+    "members": 329,
+    "verified_payloads": 328,
+    "byte_identical_outputs": 14,
+    "fresh_station_archives": 432,
+    "source_bytes": 66982032,
+    "independently_priced_actions": 278775,
+    "queries_checked_by_direct_lookahead": 828,
+    "exact_separation_examples": 3,
+    "pages": 27,
+    "matching_extracted_text_and_60_dpi_pixels": true,
+    "protocol_commit": "cf27b93",
+    "evaluation_and_data_lock_commit": "74abb76"
   }
 }

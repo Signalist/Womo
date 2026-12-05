@@ -1,0 +1,114 @@
+{
+  "windows": 2048,
+  "scored": 2048,
+  "groups": 2048,
+  "batches": 32,
+  "source_records": 0,
+  "modes": {
+    "value": {
+      "reads": 2048,
+      "sharp": 0.24655215233064998,
+      "exact": "69707464601890249761/282729085684094486572",
+      "realized": 0.7468742181591883,
+      "harmful_current": 2,
+      "changes": 329,
+      "future_mse": 0.010863928200206444
+    },
+    "bayes": {
+      "reads": 2048,
+      "sharp": 0.0752434286019662,
+      "exact": "78730092547942825745/1046338451221048097267",
+      "realized": 0.6474543597759364,
+      "harmful_current": 11,
+      "changes": 382,
+      "future_mse": 0.010957238731554235
+    },
+    "spread": {
+      "reads": 2048,
+      "sharp": 0.10646241902989671,
+      "exact": "109116730886300658011/1024931913820768660956",
+      "realized": 0.54828393991348,
+      "harmful_current": 7,
+      "changes": 222,
+      "future_mse": 0.011067068818209406
+    },
+    "prior": {
+      "reads": 2048,
+      "sharp": 0.04009544845683173,
+      "exact": "8842349282262002545/220532494898567052798",
+      "realized": 0.4997566324066936,
+      "harmful_current": 7,
+      "changes": 349,
+      "future_mse": 0.011029514010131674
+    },
+    "whole": {
+      "reads": 2048,
+      "sharp": 0.037199038326036084,
+      "exact": "47864733322386911572/1286719643203404204579",
+      "realized": 0.32328971752716307,
+      "harmful_current": 0,
+      "changes": 199,
+      "future_mse": 0.011170987640930151
+    }
+  },
+  "best_hindsight": {
+    "lower": 0.3697,
+    "upper": 0.3698,
+    "lower_best_surplus": "71464892628588327643/368934881474191032320000",
+    "upper_best_surplus": "-239814991604470955749/184467440737095516160000",
+    "witness_reads": 2048,
+    "witness_sha256": "a279f4c64a1fae0af169db326052fb69d7a2b730d1dadd3294269fa4f906a338"
+  },
+  "compared_with": {
+    "prior": {
+      "relative_reduction": 0.015012974259167144,
+      "interval": [
+        -0.011878688305433253,
+        0.04021427342014616
+      ]
+    },
+    "bayes": {
+      "relative_reduction": 0.00851588010755655,
+      "interval": [
+        -0.006844473545493046,
+        0.02415765650074552
+      ]
+    },
+    "spread": {
+      "relative_reduction": 0.01835541292277143,
+      "interval": [
+        0.0032461105244623468,
+        0.03472561817229574
+      ]
+    },
+    "whole": {
+      "relative_reduction": 0.02748722410171245,
+      "interval": [
+        -0.00023151597645587978,
+        0.05379802508068897
+      ]
+    },
+    "direct": {
+      "relative_reduction": -0.41405794313857935,
+      "interval": [
+        -0.4873096802070641,
+        -0.3473019249706224
+      ]
+    }
+  },
+  "fixed_future_mse": [
+    0.014122635685024119,
+    0.010429313024339195,
+    0.0370565362179882
+  ],
+  "direct_future_mse": 0.007682802711813461,
+  "exceeds_strongest_by": 0.14008973330075325,
+  "fraction_of_hindsight": [
+    0.6667175563295024,
+    0.6668978964853935
+  ],
+  "primary_pass": true,
+  "hindsight_half_pass": true,
+  "future_pass": false,
+  "ledger_sha256": "86641d263431a9002c0408d29933ef06d35b3f70fc7bdc87d1ac0d2b5c560aa8"
+}

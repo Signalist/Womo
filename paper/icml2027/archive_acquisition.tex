@@ -1,0 +1,33 @@
+\section{Buying for a certifiable correction}\label{sec:buy-for-share}
+For a target share $s$, define $V_i=\max_a h_i(a;s)$. The sign of $\sum_i V_i$ tests feasibility at $s$. Before spending on coordinate $r$ of window $i$, temporarily reveal each of the $K$ issued forecasts there as a possible target value. Let $V_i(r,y)$ be the recomputed surplus after value $y$. Buy the coordinate maximizing
+\[
+   K^{-1}\sum_{k=1}^K V_i(r,f_{irk})-V_i .
+\]
+Each query affects just one window. At batch close select the action maximizing $h_i(a;s)$ for each window. We froze $s=.10$ across all domains using calibration data. After choices are fixed, compute the largest terminal share supported by all purchased readings (Appendix~\ref{app:veto}). The equal-weight forecasts guide purchasing. Coverage holds at the computed share for every completion, including outcomes outside the forecast range.
+
+Myopic value-of-information and knowledge-gradient policies choose a measurement by the expected change in terminal utility \citep{frazier2008knowledge}. Our rule applies this principle to a worst-case surplus that can be evaluated exactly from shared scalar targets. Our expected-gain control uses the same three hypothetical values per unread scalar and identical final decision rule. For acquisition it measures the change in the best posterior \emph{mean} current gain. This isolates which use of a reading accounts for the result.
+
+\paragraph{A strict difference with one read.}
+Two windows compete for the last reading and a previously resolved window contributes one unit of known gain. In the first window the rival begins one unit behind and two hidden coordinates can each add $-1$ or $+1$ to its gain over the incumbent. In the second window a single coordinate contributes $-\delta$ or $+\delta$. Use independent equiprobable signs for the acquisition lookahead. Absolute losses realize these alternatives at the two issued values of each coordinate; intermediate values are still allowed when certifying. One read in the first window has zero value for posterior mean gain, since the rival cannot take a positive expected lead. Reading the second has positive mean value $\delta/2$. In contrast, the expected surplus increases from the two reads are $s/2$ and $(1+s)\delta/2$. For $0<\delta<s/(1+s)$ the two rules strictly prefer different windows. On the resulting records the expected improvements in the \emph{sharp certified fraction} have ratio $2/[3\delta(1+\delta)]$ in favor of the first read. It can grow without bound (Appendix~\ref{app:acquisition}). The result concerns verification value under the same distribution of query answers.
+
+\paragraph{Independent confirmation.}
+Before opening new scores we froze the rule, controls, three forecasting models, current and future endpoints, and batch budgets. We evaluated the 203 designated 2014 buoy station-years and 2,048 fresh trajectories per simulated system. Of the buoy stations, 121 yielded 51,659 time windows, of which 50,478 had later scores. All eligible windows counted toward purchases and the current denominator. Each arm spent 9,684, 2,048 and 2,048 scalars, respectively. The two simulated archives each contain eight crossed drift and omitted-dynamics strata. The three matched controls change only the purchase criterion. A fourth comparator buys whole panels and selects the full current winner when resolved.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Sharp fraction of all available current MAE gain guaranteed on fresh archives (percent). The final row is the excluded upper endpoint for the best hindsight allocation at the same budgets.}
+\label{tab:acquisition}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Purchase criterion & Buoys & Burgers & Reaction\\\midrule
+Expected certified surplus & 1.003 & 27.344 & 24.655\\
+Expected mean gain & .100 & 13.715 & 7.524\\
+Largest forecast spread & .121 & 16.989 & 10.646\\
+Previous rank and stop & .680 & 5.712 & 4.010\\
+Whole panels & .800 & 5.537 & 3.720\\\midrule
+Hindsight upper limit & 3.82 & 39.68 & 36.98\\\bottomrule
+\end{tabular}
+\end{table}
+
+Both systems passed the prespecified criteria of a 20\% certified fraction and five percentage points over the strongest matched control (Table~\ref{tab:acquisition}). The rule attained 68.9\% and 66.7\% of the respective hindsight purchasing optima. Its actual current gains were 82.88\% and 74.69\% of full information. Nine Burgers and two reaction--diffusion trajectories sustained individual current losses, which are included in the aggregate. Buoys yielded a 1.003\% guarantee and 14.60\% actual gain; the earlier ranked purchases attained 18.39\% actual gain. The annual buoy budget allows less than one complete window per 32 eligible arrivals, counting whole-panel equivalents.
+
+Compared with the earlier rank and stop, later MSE decreased 4.37\% in Burgers, with paired 98.33\% interval $[-0.017,8.80]\%$, and 1.50\% in reaction--diffusion, with interval $[-1.19,4.02]\%$. The prespecified criterion required both a 2\% point reduction and a positive lower endpoint. Neither comparison passed. Directly issuing the physical reference after assimilating the same readings has lower MSE on reaction--diffusion and higher MSE on Burgers. These outcomes constrain the interpretation of the positive current-gain result.

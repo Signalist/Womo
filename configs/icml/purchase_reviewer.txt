@@ -1,12 +1,12 @@
-What Can Partial Verification Guarantee About a Forecast Switch?
+Which Sensor Readings Certify a Forecast Improvement?
 
 Use Python 3.12 and the versions in configs/requirements.txt. Run commands
 from the extracted directory. All archive randomization seeds, source
 manifests and pre-scoring protocols are in configs/icml.
 
 1. Check the supplied evidence with sha256sum -c SHA256SUMS.
-   The main-paper experiments use the decision-share and switch-veto
-   commands described at the end. The intervening commands reproduce
+   The main-paper experiments use decision-share, switch-veto and
+   archive-acquisition. The last command tests the one-step purchasing rule. The intervening commands reproduce
    the separate archive-wide audit and previous controls in the appendix.
 2. Recompute the group-oracle tests, independent scores and later-hour
    diagnostics with bash configs/icml/channel_analysis.sh native-realized.
@@ -121,3 +121,12 @@ permits retrospective reassignment of every issued model on the same purchases.
 The allocation JSON files instead optimize every purchase location under the
 original per-batch budgets. They give pointwise hindsight limits and hashes of
 feasible purchasing and model schedules reconstructed independently.
+
+Run bash configs/icml/channel_analysis.sh archive-acquisition for the new
+purchasing experiment. It uses the 2012 calibration data, all 203 listed 2014
+source files, and disjoint simulation IDs. It generates the pilot, the
+per-window mask and issued choice for every policy, the exact terminal share,
+the hindsight purchasing ceiling, and paired future comparisons. The checker
+enumerates the two-window separation, recomputes the score of each possible
+read on three test dispatches, and independently checks the full-archive
+guarantee and realized current and future outcomes for every window.
