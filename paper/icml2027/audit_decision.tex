@@ -5,7 +5,7 @@ Let $L_j(z)$ be the absolute loss of model $j$ summed over observed and still-hi
 \[
    g_j(z)\ \ge\ \rho\max_k g_k(z) \quad\text{for every completion }z .
 \]
-Thus the comparator always includes keeping $p$, and the inequality also applies when the best improvement is zero. The requirement concerns current verification loss. A separate outcome measures accuracy on subsequently revealed data. Minimax-regret elicitation and robust winner determination have long used partial information to bound decision loss \citep{wang2003utility,lu2011voting}. Here the error allowance scales with the correction available on each hidden completion. That dependence changes when a partial reading suffices.
+Thus the comparator always includes keeping $p$, and the inequality also applies when the best improvement is zero. The requirement concerns current verification loss. A separate outcome measures accuracy on subsequently revealed data. Minimax-regret elicitation and robust winner determination have long used partial information to bound decision loss \citep{wang2003utility,lu2011voting}. Relative regret also compares a decision to a scenario-specific optimum \citep{averbakh2005relative}. Our objective uses the improvement over a specified incumbent. Each purchased scalar simultaneously constrains all candidate losses through their distances to that same target. This geometry determines when a partial reading suffices.
 
 \paragraph{A sharp stopping test.}
 For each competitor $k$, start with the observed contribution to $g_j-\rho g_k$. On each hidden scalar write $p,j,k$ also for the three forecast values. Add

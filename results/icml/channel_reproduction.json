@@ -1348,5 +1348,18 @@
     "exhaustive_toy_knapsacks": 200,
     "small_panel_vertex_checks": 480,
     "partition_instances": 100
+  },
+  "switch_veto_release": {
+    "archive_sha256": "03ed4018a5394b88da662c8094524e068e3627c80658c5ea0c886b818d08eee1",
+    "members": 307,
+    "verified_payloads": 306,
+    "fresh_station_archives": 385,
+    "source_bytes": 74032443,
+    "byte_identical_outputs": 33,
+    "core_plus_menu_replay": 29,
+    "additional_allocation_outputs": 4,
+    "pages": 25,
+    "matching_extracted_text_and_60_dpi_pixels": true,
+    "integer_frontiers": 18
   }
 }

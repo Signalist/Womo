@@ -1,10 +1,13 @@
-What Can Sparse Sensor Readouts Certify About Forecast Choice?
+What Can Partial Verification Guarantee About a Forecast Switch?
 
 Use Python 3.12 and the versions in configs/requirements.txt. Run commands
 from the extracted directory. All archive randomization seeds, source
 manifests and pre-scoring protocols are in configs/icml.
 
 1. Check the supplied evidence with sha256sum -c SHA256SUMS.
+   The main-paper experiments use the decision-share and switch-veto
+   commands described at the end. The intervening commands reproduce
+   the separate archive-wide audit and previous controls in the appendix.
 2. Recompute the group-oracle tests, independent scores and later-hour
    diagnostics with bash configs/icml/channel_analysis.sh native-realized.
 3. Recompute the individual-error tests, small adaptive games, independent
@@ -101,3 +104,20 @@ hindsight prices and future outcomes are scoring inputs only.
 The final pricing step uses SciPy to propose a fractional solution and
 checks the lower and upper price witnesses with exact arithmetic. It reads
 the eight velocity blocks in scalar_fields.json for the long-panel check.
+
+Run bash configs/icml/channel_analysis.sh switch-veto to replay the
+chronological switch decisions, all three calibration fits, future scores and
+integer hindsight frontiers. The source hashes cover 229 station-years for
+calibration and 156 for testing. Each simulated fit and test uses a disjoint
+2,048-trajectory cohort. The two CSV.GZ files per domain contain the changed
+scorable calibration proposals and all eligible test decisions, respectively.
+The 90% current floor covers resolved windows in each dispatch prefix.
+Use the corresponding JSON for uncertainty intervals and achieved, fractional
+and integer-optimal future reductions. Cost is one per queried scalar.
+
+The coverage and menu JSON files additionally evaluate the strongest terminal
+current-gain share when all eligible windows enter the comparator. The latter
+permits retrospective reassignment of every issued model on the same purchases.
+The allocation JSON files instead optimize every purchase location under the
+original per-batch budgets. They give pointwise hindsight limits and hashes of
+feasible purchasing and model schedules reconstructed independently.

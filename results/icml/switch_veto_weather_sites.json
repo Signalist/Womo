@@ -1,0 +1,938 @@
+[
+  {
+    "station": "41008",
+    "eligible": 572,
+    "scorable": 571,
+    "reason": ""
+  },
+  {
+    "station": "41010",
+    "eligible": 213,
+    "scorable": 212,
+    "reason": ""
+  },
+  {
+    "station": "41024",
+    "eligible": 635,
+    "scorable": 627,
+    "reason": ""
+  },
+  {
+    "station": "41029",
+    "eligible": 425,
+    "scorable": 412,
+    "reason": ""
+  },
+  {
+    "station": "41037",
+    "eligible": 677,
+    "scorable": 665,
+    "reason": ""
+  },
+  {
+    "station": "41038",
+    "eligible": 383,
+    "scorable": 378,
+    "reason": ""
+  },
+  {
+    "station": "41040",
+    "eligible": 494,
+    "scorable": 493,
+    "reason": ""
+  },
+  {
+    "station": "41049",
+    "eligible": 722,
+    "scorable": 721,
+    "reason": ""
+  },
+  {
+    "station": "41052",
+    "eligible": 511,
+    "scorable": 496,
+    "reason": ""
+  },
+  {
+    "station": "41053",
+    "eligible": 440,
+    "scorable": 338,
+    "reason": ""
+  },
+  {
+    "station": "41056",
+    "eligible": 407,
+    "scorable": 401,
+    "reason": ""
+  },
+  {
+    "station": "41064",
+    "eligible": 580,
+    "scorable": 570,
+    "reason": ""
+  },
+  {
+    "station": "41065",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41066",
+    "eligible": 483,
+    "scorable": 473,
+    "reason": ""
+  },
+  {
+    "station": "41067",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41068",
+    "eligible": 128,
+    "scorable": 127,
+    "reason": ""
+  },
+  {
+    "station": "41069",
+    "eligible": 169,
+    "scorable": 167,
+    "reason": ""
+  },
+  {
+    "station": "41070",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41076",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41108",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41110",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41112",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41113",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41114",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41115",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41117",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41120",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41121",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41122",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "41159",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "42026",
+    "eligible": 554,
+    "scorable": 536,
+    "reason": ""
+  },
+  {
+    "station": "42039",
+    "eligible": 630,
+    "scorable": 629,
+    "reason": ""
+  },
+  {
+    "station": "42055",
+    "eligible": 413,
+    "scorable": 413,
+    "reason": ""
+  },
+  {
+    "station": "42091",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "42095",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "42097",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "42098",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "42099",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44005",
+    "eligible": 711,
+    "scorable": 709,
+    "reason": ""
+  },
+  {
+    "station": "44017",
+    "eligible": 41,
+    "scorable": 41,
+    "reason": ""
+  },
+  {
+    "station": "44018",
+    "eligible": 726,
+    "scorable": 724,
+    "reason": ""
+  },
+  {
+    "station": "44039",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44040",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44041",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44043",
+    "eligible": 35,
+    "scorable": 35,
+    "reason": ""
+  },
+  {
+    "station": "44058",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44062",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44063",
+    "eligible": 170,
+    "scorable": 168,
+    "reason": ""
+  },
+  {
+    "station": "44064",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44069",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44072",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44073",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44078",
+    "eligible": 193,
+    "scorable": 160,
+    "reason": ""
+  },
+  {
+    "station": "44084",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44085",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44086",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44087",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44088",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44089",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44090",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44091",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44095",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44097",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44098",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44099",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "44100",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45004",
+    "eligible": 421,
+    "scorable": 420,
+    "reason": ""
+  },
+  {
+    "station": "45006",
+    "eligible": 422,
+    "scorable": 422,
+    "reason": ""
+  },
+  {
+    "station": "45012",
+    "eligible": 495,
+    "scorable": 494,
+    "reason": ""
+  },
+  {
+    "station": "45013",
+    "eligible": 410,
+    "scorable": 407,
+    "reason": ""
+  },
+  {
+    "station": "45014",
+    "eligible": 273,
+    "scorable": 271,
+    "reason": ""
+  },
+  {
+    "station": "45025",
+    "eligible": 318,
+    "scorable": 318,
+    "reason": ""
+  },
+  {
+    "station": "45026",
+    "eligible": 402,
+    "scorable": 398,
+    "reason": ""
+  },
+  {
+    "station": "45027",
+    "eligible": 305,
+    "scorable": 304,
+    "reason": ""
+  },
+  {
+    "station": "45161",
+    "eligible": 233,
+    "scorable": 227,
+    "reason": ""
+  },
+  {
+    "station": "45162",
+    "eligible": 316,
+    "scorable": 315,
+    "reason": ""
+  },
+  {
+    "station": "45163",
+    "eligible": 303,
+    "scorable": 297,
+    "reason": ""
+  },
+  {
+    "station": "45164",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45165",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45168",
+    "eligible": 384,
+    "scorable": 379,
+    "reason": ""
+  },
+  {
+    "station": "45170",
+    "eligible": 110,
+    "scorable": 104,
+    "reason": ""
+  },
+  {
+    "station": "45174",
+    "eligible": 375,
+    "scorable": 372,
+    "reason": ""
+  },
+  {
+    "station": "45175",
+    "eligible": 347,
+    "scorable": 347,
+    "reason": ""
+  },
+  {
+    "station": "45176",
+    "eligible": 366,
+    "scorable": 359,
+    "reason": ""
+  },
+  {
+    "station": "45178",
+    "eligible": 140,
+    "scorable": 140,
+    "reason": ""
+  },
+  {
+    "station": "45180",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45183",
+    "eligible": 293,
+    "scorable": 292,
+    "reason": ""
+  },
+  {
+    "station": "45186",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45187",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45194",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45196",
+    "eligible": 347,
+    "scorable": 335,
+    "reason": ""
+  },
+  {
+    "station": "45197",
+    "eligible": 350,
+    "scorable": 290,
+    "reason": ""
+  },
+  {
+    "station": "45198",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45199",
+    "eligible": 315,
+    "scorable": 314,
+    "reason": ""
+  },
+  {
+    "station": "45200",
+    "eligible": 194,
+    "scorable": 178,
+    "reason": ""
+  },
+  {
+    "station": "45201",
+    "eligible": 331,
+    "scorable": 326,
+    "reason": ""
+  },
+  {
+    "station": "45202",
+    "eligible": 274,
+    "scorable": 266,
+    "reason": ""
+  },
+  {
+    "station": "45203",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45204",
+    "eligible": 246,
+    "scorable": 237,
+    "reason": ""
+  },
+  {
+    "station": "45205",
+    "eligible": 271,
+    "scorable": 267,
+    "reason": ""
+  },
+  {
+    "station": "45206",
+    "eligible": 260,
+    "scorable": 255,
+    "reason": ""
+  },
+  {
+    "station": "45207",
+    "eligible": 168,
+    "scorable": 167,
+    "reason": ""
+  },
+  {
+    "station": "45208",
+    "eligible": 115,
+    "scorable": 114,
+    "reason": ""
+  },
+  {
+    "station": "45209",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45210",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45211",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45212",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45213",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "45214",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46029",
+    "eligible": 650,
+    "scorable": 650,
+    "reason": ""
+  },
+  {
+    "station": "46078",
+    "eligible": 409,
+    "scorable": 409,
+    "reason": ""
+  },
+  {
+    "station": "46080",
+    "eligible": 419,
+    "scorable": 419,
+    "reason": ""
+  },
+  {
+    "station": "46083",
+    "eligible": 426,
+    "scorable": 423,
+    "reason": ""
+  },
+  {
+    "station": "46084",
+    "eligible": 414,
+    "scorable": 413,
+    "reason": ""
+  },
+  {
+    "station": "46097",
+    "eligible": 610,
+    "scorable": 581,
+    "reason": ""
+  },
+  {
+    "station": "46114",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46120",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46121",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46125",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46128",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46211",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46213",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46214",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46215",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46218",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46219",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46221",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46222",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46224",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46225",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46229",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46232",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46235",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46237",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46239",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46240",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46243",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46244",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46246",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46248",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46251",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46253",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46254",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46256",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46258",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46259",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46266",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46267",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46268",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46269",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46274",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46275",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46276",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46277",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46278",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  },
+  {
+    "station": "46279",
+    "eligible": 0,
+    "scorable": 0,
+    "reason": "no eligible current panel"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "windows": 22024,
+  "direct_receipts": 3123,
+  "policy_replays": 132144,
+  "independent_lp_frontiers": 6,
+  "independent_integer_optima": 6,
+  "training_rows": 1017
+}

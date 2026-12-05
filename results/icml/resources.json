@@ -989,5 +989,28 @@
       1024,
       1024
     ]
+  },
+  "switch_veto": {
+    "gpu_hours": 0,
+    "new_neural_training_runs": 0,
+    "reused_checkpoints": 10,
+    "calibration_trajectories_per_system": 2048,
+    "test_trajectories_per_system": 2048,
+    "calibration_station_files": 229,
+    "test_station_files": 156,
+    "total_compressed_source_bytes": 74032443,
+    "weather_test_eligible": 22024,
+    "weather_test_scored": 21576,
+    "scalar_budget": [
+      4128,
+      2048,
+      2048
+    ],
+    "bootstraps": 20000,
+    "integer_optima": 18,
+    "fixed_assignment_small_archives": 200,
+    "best_menu_small_archives": 80,
+    "exhaustive_allocation_games": 252,
+    "source_redownload_bytes": 74032443
   }
 }

@@ -1,0 +1,9 @@
+{
+  "lower": 0.00519,
+  "upper": 0.0052,
+  "grid": 100000,
+  "lower_worst_surplus": "1391492428029421505933/8301034833169298227200000",
+  "upper_best_surplus": "-83934541542289551701/23058430092136939520000",
+  "alternative_actions": 328,
+  "whole_archive_breakpoint_checks": 3
+}

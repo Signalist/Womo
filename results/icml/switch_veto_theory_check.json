@@ -1,0 +1,5 @@
+{
+  "brute_margin_comparisons": 540,
+  "integer_and_lp_oracles": 80,
+  "late_gain_cannot_pay_early_veto": true
+}

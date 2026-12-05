@@ -1,0 +1,11 @@
+{
+  "lower": 0.3929,
+  "upper": 0.393,
+  "lower_best_surplus": "184329023900909118263/737869762948382064640000",
+  "upper_best_surplus": "-129302735105983614329/73786976294838206464000",
+  "witness_reads": 2048,
+  "witness_sha256": "51ba633e4656ca41cad1783d4a05a01f6973c1b7644d838de227d62eaf6fdf76",
+  "epochs": 32,
+  "windows": 2048,
+  "scalar_allowance": 2048
+}

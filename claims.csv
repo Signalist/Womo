@@ -279,3 +279,8 @@ U-Net错位测试沿固定预测对的逐窗凸混合事后最多改进1.12%,VER
 三个短面板任意正比例相对精确最便宜证据最多只减少6.10%,VERIFIED,src/decision_share_check.py,decision-share-minimum-price,results/icml/decision_share_weather_check.json,paper/icml2027/audit_decision.tex
 三个预报模型最低价格计算为NP完全且可在多项式时间误差一个标量,VERIFIED,src/decision_share_price.py,decision-price,results/icml/decision_price_shear_flow.json,paper/icml2027/audit_decision_proofs.tex
 对固定档案安全切换的未来收益上界可由各行动最低价格精确计算,VERIFIED,src/decision_share_oracle.py,decision-frontier,results/icml/decision_frontier_weather.json,paper/icml2027/audit_decision_proofs.tex
+相同付费记录上各批次保留规定纠错份额的充要条件,VERIFIED,configs/icml/switch_veto.md,switch-veto-theory,results/icml/switch_veto_theory_check.json,paper/icml2027/switch_veto.tex
+两种非线性模拟各保留90%当前纠错时预知未来均最多降低约1.41%未来MSE,VERIFIED,configs/icml/switch_veto.md,switch-veto-integer,results/icml/switch_veto_burgers_integer.json,paper/icml2027/switch_veto.tex
+三个新档案均达到预设1%部署改善及正区间,FAILED,configs/icml/switch_veto.md,switch-veto-test,results/icml/switch_veto_reaction.json,paper/icml2027/switch_veto.tex
+同一付费记录下任意确定模型指派对全档案当前收益的保证分别低于0.520%和6.028%及4.538%,VERIFIED,src/switch_veto_menu.py,switch-veto-menu,results/icml/switch_veto_weather_menu.json,paper/icml2027/switch_veto.tex
+固定每批支付预算后所有可能位置的全档案可证份额上界在浮标3.11%以下而两模拟存在36%以上的可行证据,VERIFIED,src/switch_veto_allocation.py,switch-veto-allocation,results/icml/switch_veto_burgers_allocation.json,paper/icml2027/switch_veto.tex
