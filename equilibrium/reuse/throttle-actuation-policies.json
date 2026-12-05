@@ -1,0 +1,638 @@
+[
+  {
+    "error": "0",
+    "depth": 3,
+    "steps": {
+      "0003/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "033c/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "000c",
+          "0030",
+          "0300"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "3cc0/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "00c0",
+          "0c00",
+          "3000"
+        ]
+      },
+      "c000/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "7/8",
+        "high_weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "ffff/3": {
+        "selected": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "command": "29118101039027/35184372088832",
+        "high_weakening": "29118101039027/35184372088832",
+        "successors": [
+          "0003",
+          "033c",
+          "3cc0",
+          "c000"
+        ]
+      }
+    }
+  },
+  {
+    "error": "1/400",
+    "depth": 3,
+    "steps": {
+      "0003/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "033c/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "000c",
+          "0030",
+          "0300"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "3cc0/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "00c0",
+          "0c00",
+          "3000"
+        ]
+      },
+      "c000/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "350/401",
+        "high_weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "ffff/3": {
+        "selected": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "command": "727952525975675/881808325476352",
+        "high_weakening": "29118101039027/35184372088832",
+        "successors": [
+          "0003",
+          "033c",
+          "3cc0",
+          "c000"
+        ]
+      }
+    }
+  },
+  {
+    "error": "1/200",
+    "depth": 4,
+    "steps": {
+      "0003/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "000f/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0003",
+          "000c"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "00f0/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0030",
+          "00c0"
+        ]
+      },
+      "00ff/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "000f",
+          "00f0"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "0f00/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0300",
+          "0c00"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "c000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "f000/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "3000",
+          "c000"
+        ]
+      },
+      "ff00/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "0f00",
+          "f000"
+        ]
+      },
+      "ffff/4": {
+        "selected": [
+          0,
+          1
+        ],
+        "command": "175/201",
+        "high_weakening": "7/8",
+        "successors": [
+          "00ff",
+          "ff00"
+        ]
+      }
+    }
+  },
+  {
+    "error": "1193/409600",
+    "depth": 3,
+    "steps": {
+      "0003/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "033c/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "000c",
+          "0030",
+          "0300"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "3cc0/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "00c0",
+          "0c00",
+          "3000"
+        ]
+      },
+      "c000/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "command": "358400/410793",
+        "high_weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "ffff/3": {
+        "selected": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "command": "727952525975675/882171250212864",
+        "high_weakening": "29118101039027/35184372088832",
+        "successors": [
+          "0003",
+          "033c",
+          "3cc0",
+          "c000"
+        ]
+      }
+    }
+  }
+]

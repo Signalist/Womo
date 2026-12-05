@@ -74,7 +74,8 @@ def fixed_head(n, mates, selected, weakening):
 def fixed_flow(n, mates, selected, weakening):
     # Midpoints start at index zero and the source is the last free node.
     # The outlet is ground and absent from the matrix.
-    selected = frozenset(selected)
+    upstream = np.ones(n)
+    upstream[list(selected)] -= weakening
     strong = {frozenset(pair) for pair in mates}
     system = np.zeros((n+1, n+1))
 
@@ -85,7 +86,7 @@ def fixed_flow(n, mates, selected, weakening):
         system[j, i] -= conductance
 
     for i in range(n):
-        add_link(i, n, 1 - weakening * (i in selected))
+        add_link(i, n, upstream[i])
         system[i, i] += 1
     for i, j in combinations(range(n), 2):
         add_link(i, j, 1/n + (frozenset((i, j)) in strong))

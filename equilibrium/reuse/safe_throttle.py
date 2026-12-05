@@ -135,10 +135,11 @@ def transitions(state, probe, cap, optimistic):
 
 
 class PolicySearch:
-    def __init__(self, actions, cap, optimistic):
+    def __init__(self, actions, cap, optimistic, transition=transitions):
         self.actions = actions
         self.cap = cap
         self.optimistic = optimistic
+        self.transition = transition
         self.possible = cache(self.possible)
         self.best_probe = cache(self.best_probe)
         self.cheapest_policy = cache(self.cheapest_policy)
@@ -146,7 +147,7 @@ class PolicySearch:
     def possible(self, state):
         distinct = {}
         for action in self.actions:
-            weakening, successors = transitions(state, action, self.cap, self.optimistic)
+            weakening, successors = self.transition(state, action, self.cap, self.optimistic)
             if state in successors:
                 continue
             minimum = (len(action.selected), action.selected)
