@@ -80,6 +80,8 @@ Identical choices cancel because the two layouts share their actual score there.
 
 When consecutive triple laws are available, condition each pairing on the two shared channels and the common operating label. The resulting conditional crossing extrema give exact worst-case regret for a fixed candidate over laws specified by those triple marginals alone. The overlap constraints permit a common joint law attaining all signed extrema. A known global total can tighten this bound further. In a replay using only a shared coarse nominal-pressure code on both logs, 34 of 38 fixed installations meet the calibration tolerance, compared with 32 using unconstrained pairings. Adding total-flow feasibility leaves the archived calibration certificates unchanged (Appendix~\ref{app:overlap-regret}).
 
+For a specified range of service caps, averaging the local crossing score can reduce dependence on joint calibration. Under a uniform cap distribution it is exactly identified by the separate pair means whenever all compatible energy sums lie in the cap interval. Two clipping terms bound the remaining ambiguity. In 46 numerical sections, moving from a fixed cap to a uniform range at the same mean cuts mean crossing ambiguity by $54\%$. On a wider secondary range, both complete and unlinked calibration reduce certified online cost by at least $16\%$ against reuse of the installation selected at the original point cap (Appendix~\ref{app:cap-averaging}).
+
 We can select a layout minimizing this interval regret by tracking only the crossings with nonzero uncertainty. In the same 38 panels, reselecting by lower endpoints with the public pressure code meets the tolerance on every section. With the two additional coarse overlap codes, the midpoint and exact minmax rules both certify zero calibration regret on all 38, producing the same layouts as complete calibration. Their online costs on new four-bank settings also agree (Appendix~\ref{app:sparse-regret-selection}). When the logs measure their overlap separately, we allow a pair if the two records admit a common latent value. With $0.25\%$ relative error in the linkage readings, unrounded data certify zero regret in all 38 panels. Coarse codes certify 33 in both error replays. The lower-order scores and the threshold record are exact inputs in this comparison (Appendix~\ref{app:noisy-overlap}).
 
 \paragraph{Learning from independent operating states.}
@@ -160,6 +162,7 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \input{commissioning-appendix}
 \input{wide-budget}
 \input{marginal-diameter}
+\input{cap-averaging}
 \input{reactor-evidence}
 \input{valve-law}
 \section{Connected flow networks and pressure-only calibration}
