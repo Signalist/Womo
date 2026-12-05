@@ -18,22 +18,24 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-A forecast-verification service can save measurements if it knows when additional readings cannot change its choice. We study a service that selects among issued forecasts by the improvement it can guarantee, with some targets permanently unobserved. For absolute loss, a choice is constant over all real replies exactly when it is constant over replies that use an issued forecast value at each coordinate. The result gives checkable examples proving when another measurement is necessary. On 9,793 held-out buoy windows, sequential verification preserved every full-service choice while buying 20,399 of 29,379 optional hourly packets. The exact minimum in the same order was 20,392. Including common history, total purchases fell 11.46\%. On electrical-impedance tank recordings the rule saved 40.27\% of optional native current patterns and 2.38\% overall. Directly updating a continuous weather forecast achieved lower future error. The guarantees concern the cost of preserving a specified forecast decision.
+A verification service can stop buying measurements once every possible reply would lead it to release the same forecast. We study a service that selects among issued forecasts by their worst-case improvement when some targets remain unobserved. Under absolute loss, a choice is fixed over all real replies exactly when it is fixed on the finite product of per-coordinate forecast values. These vertices certify stopping, yet restricting an adaptive decision tree to them can underestimate its worst-case depth by an arbitrarily large factor. On 9,793 buoy windows, chronological verification saved 30.57\% of optional requests and preserved every full-service choice. On a second year with 10,404 windows, choosing the retrieval order saved a further 14.86\% relative to chronological stopping with cached quality flags. If validating an hour also costs a full predecessor record, even the best order in hindsight can save only 0.98\%. Electrical-impedance recordings illustrate the same stopping criterion for native current patterns. The results quantify the cost of reproducing an issued forecast decision.
 \end{abstract}
 \section{Introduction}
 A station has issued three forecasts for a partially observed field. Its verification service is scheduled to acquire three more hourly packets before choosing which forecast to release. One later verification hour will remain unpaid. After the first packet, could any reply to either remaining request still change the choice? An answer that holds for every continuation lets the service cancel those requests and release the same forecast.
 
-The decision rule compares each forecast with a provisional model selected on common observations. It rewards the fraction of the best current correction that holds even if unpaid targets take unfavorable values (Section~\ref{sec:decision-share}). This produces a decision rule in which future purchases can reveal some targets and other targets remain unknown after the full schedule. Section~\ref{sec:suffix} shows that a finite set of replies suffices to determine whether the choice can change. We use it to verify near-minimal acquisition costs on real records, charging common history and missing attempts. When the service can also choose the measurement locations, the same worst-case score gives an acquisition criterion tested on two simulated physical systems (Section~\ref{sec:buy-for-share}).
+Preserving a reference decision matters when competing forecasts have already been issued and the service must release one of them. Directly refitting a forecast to new readings is a different service and gives lower later weather errors in our comparison. We ask two questions about verification. Which replies establish that no further purchase can affect the choice? When such a certificate exists, how much will finding it cost?
+
+We prove a finite test for continuous observations, and give a family on which the same finite reduction misprices an adaptive tree. Two prelocked buoy evaluations separate the price of a required chronological prefix from the price of a freely chosen certificate. A recording study tests the prefix rule on measurements returning 32 voltages together. All reported savings concern archive access or native acquisition counts. No claim requires treating archive records as independent instruments.
 
 \input{audit_decision.tex}
 \input{forecast_suffix.tex}
-\input{archive_acquisition.tex}
+\input{forecast_order.tex}
 \section{Scope}
-The reference must select among forecasts already issued. Preserving its identity ensures the same later forecast; certifying the original numerical surplus may still require more data. Native pattern counts and archive retrieval counts quantify different resources. The same-order lower bound permits unrestricted unseen targets. Additional physical constraints or freedom to change the measurement order alter the feasible policies. Appendix~\ref{sec:prepurchase} treats the separate question of the largest gain a purchase could certify even with the most favorable answers.
+The reference selects among issued forecasts under independent unrestricted scalar completions. Restricting future answers by a physical model could lower the price. The exact finite product can grow exponentially with the number of outstanding scalar replies. The fast bound used on tank recordings can require additional purchases. The recorded choices, costs and whole-station uncertainty intervals concern these archives; measuring acquisition latency, energy or monetary cost would require instrument or provider measurements.
 \section*{Impact Statement}
-The study concerns retrospective forecast verification on archived measurements and simulated fields. Reporting the comparator and the cost of certification helps distinguish a measured correction from a claim about missed errors. No live sensing or control was performed.
+The study uses archived weather and tank measurements. A decision-preserving verifier can reduce retrieval work, but an archive without indexed quality metadata may incur extra accesses. A service seeking the lowest future forecast error can also update forecasts directly. These operational objectives affect how the results apply.
 \section*{AI Disclosure Statement}
-OpenAI Codex contributed to problem formulation, proofs, literature review, experiments, figures and writing. Separate implementations reconstruct paid hit counts and solve small adaptive games to check the theoretical claims.
+OpenAI Codex contributed to problem formulation, proofs, literature review, experiments, figures and writing. Separate implementations reconstruct the forecast choices and certificate prices from the publisher archives.
 \bibliography{refs}
 \bibliographystyle{icml2027}
 \clearpage
@@ -42,9 +44,5 @@ OpenAI Codex contributed to problem formulation, proofs, literature review, expe
 \input{forecast_suffix_appendix.tex}
 \input{native_acquisition.tex}
 \input{native_acquisition_appendix.tex}
-\input{audit_decision_prices.tex}
-\input{switch_veto.tex}
-\input{switch_veto_appendix.tex}
-\section{Proofs and protocol chronology}
-\input{audit_decision_proofs.tex}
+\input{forecast_order_appendix.tex}
 \end{document}

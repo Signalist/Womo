@@ -278,6 +278,12 @@ case "${1:-stats}" in
   native-batch)
     python src/native_batch.py run
     ;;
+  forecast-order)
+    mkdir -p data/packet_value/ndbc
+    python src/forecast_order.py
+    python src/forecast_order_check.py
+    python src/forecast_order_figure.py
+    ;;
   forecast-suffix)
     for archive in screen layout; do
       python src/act5_invariance.py "$archive"
@@ -514,5 +520,5 @@ case "${1:-stats}" in
   foil|fsi|convection)
     bash configs/icml/replay_channels.sh "$1"
     ;;
-  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-sciospec, native-triplet, native-consensus, native-delayed, native-report, native-margin, native-risk, native-scout, native-bounded, native-eit, native-stop, native-chrono, native-recal, native-sparsecal, native-wisdm, native-regret, native-value, native-gain, native-terminal, native-batch, native-innovation, native-scale, native-realized, native-swap, ranked-reserve, sparse-reserve, forecast-followthrough, forecast-value, forecast-assimilation, forecast-update-cap, foil-cap, severity-audit, envelope-audit, cutoff-audit, scalar-audit, decision-share, switch-veto, archive-acquisition, act5-acquisition, forecast-suffix, native-budget, native-product, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
+  *) echo 'Choose stats, panel, joint-decode, spectral-guard, hydraulic-guard, native-noise, twin-noise, adaptive-weather, native-gaussian, native-colored, native-menu, native-slack, native-exchange, native-exchange-physical, native-air, native-neighbors, native-availability, native-count-code, native-wire, native-sciospec, native-triplet, native-consensus, native-delayed, native-report, native-margin, native-risk, native-scout, native-bounded, native-eit, native-stop, native-chrono, native-recal, native-sparsecal, native-wisdm, native-regret, native-value, native-gain, native-terminal, native-batch, native-innovation, native-scale, native-realized, native-swap, ranked-reserve, sparse-reserve, forecast-followthrough, forecast-value, forecast-assimilation, forecast-update-cap, foil-cap, severity-audit, envelope-audit, cutoff-audit, scalar-audit, decision-share, switch-veto, archive-acquisition, act5-acquisition, forecast-suffix, forecast-order, native-budget, native-product, native-pair, miluv, ndbc, turbine, falkenberg, acoustic, bias, mri, cook, optimize, wearables, foil, fsi or convection.' >&2; exit 2 ;;
 esac

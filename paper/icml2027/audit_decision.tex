@@ -1,20 +1,15 @@
-\section{How many readings does a forecast choice require?}\label{sec:decision-share}
-A buoy has issued three forecasts. After four hours it provisionally selects one by mean absolute error (MAE). It can read two more hours, one scalar at a time, before selecting a forecast for the next three. If switching would recover only a small amount of loss, an absolute error tolerance may permit the provisional choice even when it recovers none of that gain. We instead ask for a fixed share of the improvement actually available on this window.
-
-Let $L_j(z)$ be the absolute loss of model $j$ summed over observed and still-hidden target coordinates $z$. Let $p$ be the visible-loss minimizer and $g_j=L_p-L_j$. Model $j$ qualifies at level $0<\rho\le1$ if
+\section{The full-service decision}\label{sec:decision-share}
+Let $p$ be the forecast with the lowest summed absolute error on common observations. For a completion $z$ of the targets, let $g_a(z)=L_p(z)-L_a(z)$ be the improvement from switching to model $a$. Fix a target share $s\in[0,1]$. After all scheduled replies $y$ have arrived, define
 \[
-   g_j(z)\ \ge\ \rho\max_k g_k(z) \quad\text{for every completion }z .
+ H_a(y)=\min_{z,k}\{g_a(y,z)-s g_k(y,z)\}.
 \]
-Thus the comparator always includes keeping $p$, and the inequality also applies when the best improvement is zero. The requirement concerns current verification loss. A separate outcome measures accuracy on subsequently revealed data. Minimax-regret elicitation and robust winner determination have long used partial information to bound decision loss \citep{wang2003utility,lu2011voting}. Relative regret also compares a decision to a scenario-specific optimum \citep{averbakh2005relative}. Our objective uses the improvement over a specified incumbent. Each purchased scalar simultaneously constrains all candidate losses through their distances to that same target. This geometry determines when a partial reading suffices.
+Here $z$ ranges over entries still unknown after the service ends, including unavailable packets. The reference selects the $a$ with largest $H_a(y)$, breaking ties by model index. A nonnegative surplus guarantees at least the chosen share of the best achievable improvement. The reference remains defined when every surplus is negative. The experiments use $s=0.10$. Later forecast error is scored separately.
 
-\paragraph{A sharp stopping test.}
-For each competitor $k$, start with the observed contribution to $g_j-\rho g_k$. On each hidden scalar write $p,j,k$ also for the three forecast values. Add
+Minimax-regret elicitation and robust winner determination use partial information to bound decision loss \citep{wang2003utility,lu2011voting}. Relative regret compares a decision to a scenario-specific optimum \citep{averbakh2005relative}. Here the improvement is relative to an already issued forecast and the same target value constrains every candidate's loss.
+
+\paragraph{Computing the terminal score.}
+For a fixed rival $k$, the revealed terms in $g_a-sg_k$ are known. For each unpaid scalar, write $p,a,k$ for the three forecast values at that coordinate. Its worst contribution is
 \[
- \min\{\rho|p-k|-|p-j|,\ (1-\rho)|p-k|-|k-j|\}.
+ \min\{s|p-k|-|p-a|,\ (1-s)|p-k|-|k-a|\}.
 \]
-Action $j$ qualifies exactly when every resulting sum is nonnegative. To see this, the hidden contribution at target $z$ is $(1-\rho)|p-z|+\rho|k-z|-|j-z|$. Projecting $z$ onto the segment between $p$ and $k$ can only decrease it. On the segment it is concave and reaches its minimum at an endpoint. Each unseen scalar may attain its own endpoint. This also constructs a falsifying completion whenever the test fails. The test uses issued forecasts and values already read. The protocol buys coordinates in descending order of the largest pairwise forecast disagreement and stops at the first qualifying action. A full read returns the MAE winner.
-
-\paragraph{Two versus three models.}
-With only $p$ and one rival, certifying \emph{any} positive share requires a full-loss minimizer on every admissible completion. Indeed, keeping $p$ qualifies only if the rival can never improve on it. Choosing the rival qualifies only if it can never lose to $p$. With three models, for every $\rho<1$ and $m\ge2$ there exists a window on which a single read certifies $\rho$ while identifying any full-loss minimizer requires all $m$ reads in \emph{any} order. The realized minimizer is unique. One coordinate establishes that two rivals both improve substantially on $p$. Each of the remaining coordinates can still reverse their order. Appendix~\ref{app:decision-prices} gives the explicit values.
-
-For a model $a$ and target share $s$, denote the minimum of $g_a-sg_k$ over rivals and all unpaid targets by $H_a$. A nonnegative value certifies the target share. The service we study issues the model with the largest $H_a$ after its scheduled reads, including when all choices fall short of the target.
+Indeed its contribution is $(1-s)|p-z|+s|k-z|-|a-z|$. Projecting $z$ onto the segment between $p$ and $k$ can only decrease it. On that segment it is concave, so its minimum is at an endpoint. Independent unpaid targets may select different endpoints. Summing these minima and the revealed terms, then minimizing over $k$, gives $H_a$. The aims below are to reproduce the terminal model and price the measurements required to do so.

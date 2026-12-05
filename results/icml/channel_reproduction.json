@@ -1420,5 +1420,26 @@
       "60b38ed",
       "94f10f8"
     ]
+  },
+  "forecast_order_release": {
+    "entrypoint": "forecast-order",
+    "archive_sha256": "05d8f525d28c4f8a48e05583578da342f946edd2a2723047756dcac0609ce675",
+    "members": 386,
+    "verified_payloads": 385,
+    "fresh_noaa_station_archives": 30,
+    "source_bytes": 4017237,
+    "byte_identical_regenerated_outputs": 4,
+    "independently_reconstructed_arrivals": 10404,
+    "exact_subsets_checked": 83232,
+    "binary_exact_transcripts": 2304,
+    "binary_terminal_ties": 110,
+    "whole_station_bootstrap_draws": 20000,
+    "pages": 8,
+    "matching_extracted_text_and_60_dpi_pixels": true,
+    "protocol_and_source_locks": [
+      "15cd720",
+      "f29e5b0"
+    ],
+    "policy_and_sensitivity_commit": "4f49abd"
   }
 }

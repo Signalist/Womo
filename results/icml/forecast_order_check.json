@@ -1,0 +1,70 @@
+{
+  "binary_exact_transcripts": 2304,
+  "binary_terminal_ties": 110,
+  "depth_separations": [
+    {
+      "units": 2,
+      "vertex_depth": 1,
+      "real_depth": 2
+    },
+    {
+      "units": 3,
+      "vertex_depth": 1,
+      "real_depth": 3
+    },
+    {
+      "units": 4,
+      "vertex_depth": 1,
+      "real_depth": 4
+    },
+    {
+      "units": 5,
+      "vertex_depth": 1,
+      "real_depth": 5
+    },
+    {
+      "units": 6,
+      "vertex_depth": 1,
+      "real_depth": 6
+    },
+    {
+      "units": 7,
+      "vertex_depth": 1,
+      "real_depth": 7
+    },
+    {
+      "units": 8,
+      "vertex_depth": 1,
+      "real_depth": 8
+    },
+    {
+      "units": 9,
+      "vertex_depth": 1,
+      "real_depth": 9
+    },
+    {
+      "units": 10,
+      "vertex_depth": 1,
+      "real_depth": 10
+    }
+  ],
+  "verified_arrivals": 10404,
+  "exact_subset_decisions": 83232,
+  "earliest_release_slot_sum": 21416,
+  "adaptive_later_than_earliest": 7625,
+  "minimum_price_at_earliest_release": 18284,
+  "minimum_indexed_price": 16936,
+  "minimum_price_slope_per_stamp": 4271,
+  "archive_cost_with_uncached_predecessor_timestamps": {
+    "123": 21416,
+    "132": 26933,
+    "213": 23551,
+    "231": 27588,
+    "312": 26377,
+    "321": 26377,
+    "spread": 26362,
+    "adaptive": 26342
+  },
+  "raw_per_arrival_hindsight_minimum": 21207,
+  "crossover_stamp_fraction_adaptive_vs_chronological": 0.3924518993586581
+}

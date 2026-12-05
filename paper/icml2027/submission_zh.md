@@ -1,5 +1,7 @@
 # 当前匿名研究稿
 
+主稿围绕一个问题：要保留全量读取会作出的预测决定，能在何时停止、最少要读多少？2008 年留出实验给出质量索引有无缓存时的整个成本下界，并区分查询次数和最早可发布时刻。正文、附录证明与匿名复现材料已同步。[主稿](manuscript.pdf) · [独立核验](../../results/icml/forecast_order_check.json)
+
 主文改为《When Can Forecast Verification Stop?》，聚焦在不改变完整服务决策的前提下，顺序核验的最小价格。更早的采购诊断和实验材料保留在仓库及补充包。2009 年浮标和三套 ACT5 布局分别计价，并列出直接更新预报的强对照。[论文](manuscript.pdf) · [主实验协议](../../configs/icml/forecast_suffix.md)
 
 可购买组的最佳可能回答可以精确消去，得到买前可行性上界，也可以据此验证某次读取无法改变发出的预测。新增三个预先锁定的 ACT5 实测阶段，包含价格下界、保留预测的原生采集取消以及两种布局在中等预算下的未通过结果。[正文](native_acquisition.tex) · [实测附录](native_acquisition_appendix.tex)

@@ -10,9 +10,10 @@ manifests and pre-scoring protocols are in configs/icml.
    native recordings used in the sequential tests. It recreates individual
    decision rows, fixed-prefix comparisons, exact price checks, and the
    direct-update weather comparison. Missing attempted hours count as paid.
-3. Run bash configs/icml/channel_analysis.sh archive-acquisition for adaptive
-   choice of locations. The earlier decision-share, switch-veto and
-   act5-acquisition commands reproduce the supporting experiments.
+3. Run bash configs/icml/channel_analysis.sh forecast-order for the 2008 archive.
+   This retrieves 30 published station-years and regenerates all subset prices,
+   the metadata-cost curve and the binary depth checks. The archive-acquisition,
+   decision-share, switch-veto and act5-acquisition commands reproduce earlier studies.
 4. Verify the rebuilt evidence with sha256sum -c SHA256SUMS, then use
    bash paper/icml2027/build.sh for the anonymous paper (TeX Live).
 

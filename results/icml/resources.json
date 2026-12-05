@@ -1062,5 +1062,17 @@
     "samples_per_station_bootstrap": 20000,
     "whole_booking_cases": 3044,
     "native_prefix_services": 6088
+  },
+  "forecast_order": {
+    "new_training_runs": 0,
+    "gpu_hours": 0,
+    "new_noaa_files": 30,
+    "source_bytes": 4017237,
+    "prespecified_station_ids": 32,
+    "stations_with_arrivals": 19,
+    "arrivals": 10404,
+    "checked_subsets": 83232,
+    "fixed_retrieval_orders": 6,
+    "whole_station_bootstrap_draws": 20000
   }
 }
