@@ -1,0 +1,9 @@
+fixture,ports,layouts,unconditioned_halfunits,conditioned_halfunits,exhaustive_witness_halfunits,exhaustive_guarantee_halfunits
+0,9,508,48,60,66,66
+1,10,740,66,66,66,66
+2,9,508,45,51,60,60
+3,10,740,57,66,72,72
+4,9,508,48,57,63,63
+5,10,740,57,66,72,72
+6,9,508,48,54,57,57
+7,10,740,48,57,63,63
