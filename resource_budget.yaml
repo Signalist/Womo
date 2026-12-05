@@ -546,3 +546,9 @@ throttle_actuation_error:
   scope: one 16-branch family, four steady calibration caps, six actuator-error levels, exact bounds on continuous strength and pressure intervals
   decision: separate failure of specific probe schedules from a certificate for all adaptive common-strength settings
   protocol: equilibrium/reuse/throttle-actuation-error-protocol.md
+local_pressure_single_valve:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 45 CPU seconds
+  scope: exact midpoint readout and sign thresholds in five sizes, independently solved graphs, and a retrospective five-closure figure audit
+  decision: measure where a single-valve excitation can distinguish the hidden links under bounded setting, sensor, and common-reference errors
+  protocol: equilibrium/reuse/local-pressure-protocol.md
