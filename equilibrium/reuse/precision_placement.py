@@ -77,9 +77,9 @@ def lock(archive, out):
     (out / "precision-placement-lock.json").write_text(json.dumps(records, separators=(",", ":")) + "\n")
 
 
-def reference_panel(make_net):
+def reference_panel(make_net, schedule=TEST):
     nominal, shares, resistance, references, labels, caps = [], [], [], [], [], []
-    for banks in TEST:
+    for banks in schedule:
         net = make_net(banks)
         a, b, g, src, m, r = net
         p, q = flow(net)
