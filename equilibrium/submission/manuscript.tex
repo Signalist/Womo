@@ -139,6 +139,9 @@ With $h$ deployment cycles, a frozen layout with $A$ commissioning reports, $R$ 
 \paragraph{Physical data and scope.}
 A DN63 tee study gives 33 valve-setting pairs with a common flow report and disjoint figure-derived loss heads. Allowing the sensor specifications as independent errors removes the separation. In a physical water-network archive, we locked the layouts on clean data before testing three leakage runs. At $1\%$ flow tolerance the four-channel sum has zero observed pressure conflicts and the chosen two direct flows have two, among 78 resolved pressure references. Short-window advantages for direct reads disappear when the archives are matched in size and label mix. A separate five-outlet laboratory distributor holds total flow fixed. Its measured flow changes after one closure rule out any common rescaling of the other outlets by at least 12.50 percentage points on one branch, at figure resolution. Its pressure records cover two local gauges. The pressure-placement claims use the physical constructions and separate numerical holdouts (Appendix~\ref{app:reactor-blockage}).
 
+\paragraph{Calibration of coupled responses.}
+A connected bank can have identical complete nominal fields and identical single-throttle inlet pressures at every strength, but opposite adjacent-pair decisions. On the constructed family, equal-strength pooled tests recover counts of hidden link patterns. For $m$ four-branch groups, pressure-only calibration needs $m$ tests when each test throttles at most two valves, and $\Theta(m/\log(m+1))$ exact tests with arbitrary pools. The 16-branch case has a sharp identification threshold of $0.1214\%$ relative pressure error even with arbitrary same-strength tests (Appendix~\ref{app:pooled-throttle}).
+
 \section{Relation to prior work}
 Variational displacement and equilibrated-stress trials give the pressure interval \citep{peeters,hoang}. Correlation-robust stochastic optimization studies the cost of uncertainty about a joint law \citep{agrawal2012correlations}. Goal-oriented sensing and decision-dependent observation use downstream criteria to choose measurements \citep{attia2018goal,malings2016,vayanosdiscovery,lopez2022sensors}. We identify the order of local marginals sufficient for a physically defined placement utility, and give exact regret when that order is unavailable. The coupling bounds use classical fixed-marginal arguments \citep{makarov1982}, and the archive tests compare structural information with its measurable acquisition cost.
 
@@ -154,6 +157,7 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \input{commissioning-appendix}
 \input{pressure-information}
 \input{supporting-pressure-evidence}
+\input{pooled-throttle}
 \input{localization}
 \section{Regional energy bounds and overlapping material changes}
 \input{resolution}
