@@ -594,3 +594,9 @@ absolute_headroom:
   scope: 23 primary windows with 40 holdouts and 12 disjoint replica windows with 32 holdouts
   decision: test fixed absolute pressure ratings against shared pressure-only gating and unlinked calibration
   protocol: equilibrium/reuse/absolute-headroom-protocol.md
+paired_layout_pilot:
+  compute: one CPU process, one BLAS thread, no GPU
+  caps: 120 CPU seconds for locking, 300 for independent service grading
+  scope: 35 previously frozen windows, eight pilot and 24 service scenarios with four open banks
+  decision: charge exact paired reconstruction and test the net value of target-condition pilots
+  protocol: equilibrium/reuse/paired-layout-pilot-protocol.md
