@@ -14,20 +14,24 @@ DIVISORS = {"weather": 32, "shear_flow": 64, "planetswe": 64}
 PUBLIC_COLUMNS = ("priority", "mae_gap", "low", "high", "legacy_margin")
 
 
-def window_marks(issued, target, seen, legacy_margin, legacy_winner, channels):
-    row = np.arange(len(issued))
-    visible_error = abs(target[:, seen, None] - issued[:, seen])
-    unit_losses = visible_error.reshape(len(row), -1, channels, issued.shape[-1]).sum(axis=2)
+def visible_choice(visible_error, channels, q):
+    unit_losses = visible_error.reshape(len(visible_error), -1, channels, visible_error.shape[-1]).sum(axis=2)
     local_loss = unit_losses.sum(axis=1)
     winner = local_loss.argmin(axis=1)
     leave_one_out = (local_loss[:, None] - unit_losses).argmin(axis=2)
     held_out_loss = np.take_along_axis(unit_losses, leave_one_out[..., None], axis=2)[..., 0]
     current_loss = np.take_along_axis(unit_losses, winner[:, None, None], axis=2)[..., 0]
-    q = issued.shape[1]
     priority = np.maximum(held_out_loss - current_loss, 0).sum(axis=1) / q
     ordered_loss = np.sort(local_loss, axis=1)
     gap = (ordered_loss[:, 1] - ordered_loss[:, 0]) / q
 
+    return winner, priority, gap, local_loss
+
+
+def window_marks(issued, target, seen, legacy_margin, legacy_winner, channels):
+    row = np.arange(len(issued))
+    q = issued.shape[1]
+    winner, priority, gap, local_loss = visible_choice(abs(target[:, seen, None] - issued[:, seen]), channels, q)
     known_contrast = (local_loss[row, winner, None] - local_loss) / q
     hidden_width = abs(issued[row, :, winner][:, ~seen, None] - issued[:, ~seen]).sum(axis=1) / q
     low = (known_contrast - hidden_width).max(axis=1)
