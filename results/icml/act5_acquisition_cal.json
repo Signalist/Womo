@@ -1,0 +1,604 @@
+{
+  "pooled": {
+    "windows": 744,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 4,
+    "hindsight_surplus_integer_by_cap": [
+      -438633382500,
+      -296514557800,
+      -183989938900,
+      -98314013400,
+      610234200,
+      128067433900,
+      259729428600
+    ],
+    "available_mae_uv": 0.39101556267343046,
+    "provisional_mae_uv": 9.250237697277141,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 9.250237697277141,
+      "mean_gain": 9.250237697277141,
+      "spread": 9.250237697277141,
+      "first": 9.250237697277141
+    },
+    "future_mse_uv2": {
+      "certificate": 239.77579809670786,
+      "mean_gain": 239.77579809670786,
+      "spread": 239.77579809670786,
+      "first": 239.77579809670786,
+      "provisional": 239.77579809670786,
+      "direct": 221.88758913589228,
+      "fixed0": 303.66745479881934,
+      "fixed1": 204.4201279249507,
+      "fixed2": 183.5266595945183
+    },
+    "current_gate_pass": false,
+    "future_gate_pass": false,
+    "future_reduction_vs_best_matched": 0.0,
+    "record_wins": {
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    }
+  },
+  "1mm_199kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 4,
+    "hindsight_surplus_integer_by_cap": [
+      -70911609800,
+      -47885421100,
+      -29571402500,
+      -15429601400,
+      5709738200,
+      30494326400,
+      54269793900
+    ],
+    "available_mae_uv": 0.653613542750607,
+    "provisional_mae_uv": 11.913470690253208,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 11.913470690253208,
+      "mean_gain": 11.913470690253208,
+      "spread": 11.913470690253208,
+      "first": 11.913470690253208
+    },
+    "future_mse_uv2": {
+      "certificate": 325.185287820673,
+      "mean_gain": 325.185287820673,
+      "spread": 325.185287820673,
+      "first": 325.185287820673,
+      "provisional": 325.185287820673,
+      "direct": 292.02730722988207,
+      "fixed0": 450.1911550781955,
+      "fixed1": 235.27884604612177,
+      "fixed2": 207.79039667857924
+    }
+  },
+  "1mm_23kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -42486236700,
+      -28867650900,
+      -18149053800,
+      -10223524500,
+      -1730935200,
+      9639866100,
+      20829887100
+    ],
+    "available_mae_uv": 0.2508706100416233,
+    "provisional_mae_uv": 7.119680335154352,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 7.119680335154352,
+      "mean_gain": 7.119680335154352,
+      "spread": 7.119680335154352,
+      "first": 7.119680335154352
+    },
+    "future_mse_uv2": {
+      "certificate": 168.9611278253664,
+      "mean_gain": 168.9611278253664,
+      "spread": 168.9611278253664,
+      "first": 168.9611278253664,
+      "provisional": 168.9611278253664,
+      "direct": 153.0852384629509,
+      "fixed0": 196.69236539841316,
+      "fixed1": 147.87849551958678,
+      "fixed2": 156.67868965704133
+    }
+  },
+  "2mm_199kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -63733433800,
+      -43971980600,
+      -27389530500,
+      -14770216100,
+      -3380010000,
+      11175333200,
+      28401311700
+    ],
+    "available_mae_uv": 0.3420591939819632,
+    "provisional_mae_uv": 10.373482212539022,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 10.373482212539022,
+      "mean_gain": 10.373482212539022,
+      "spread": 10.373482212539022,
+      "first": 10.373482212539022
+    },
+    "future_mse_uv2": {
+      "certificate": 315.2918781637184,
+      "mean_gain": 315.2918781637184,
+      "spread": 315.2918781637184,
+      "first": 315.2918781637184,
+      "provisional": 315.2918781637184,
+      "direct": 301.20648233733306,
+      "fixed0": 398.53034028695157,
+      "fixed1": 286.75075250952784,
+      "fixed2": 251.55837235097985
+    }
+  },
+  "2mm_23kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -42066545500,
+      -27642065100,
+      -15720802600,
+      -7753816700,
+      -623577800,
+      8552733500,
+      16822260900
+    ],
+    "available_mae_uv": 0.2026036355359001,
+    "provisional_mae_uv": 7.008554392126258,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 7.008554392126258,
+      "mean_gain": 7.008554392126258,
+      "spread": 7.008554392126258,
+      "first": 7.008554392126258
+    },
+    "future_mse_uv2": {
+      "certificate": 161.06123599655305,
+      "mean_gain": 161.06123599655305,
+      "spread": 161.06123599655305,
+      "first": 161.06123599655305,
+      "provisional": 161.06123599655305,
+      "direct": 142.97639814879247,
+      "fixed0": 188.38159346523807,
+      "fixed1": 138.39756568815037,
+      "fixed2": 121.06010164521547
+    }
+  },
+  "3mm_199kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -69757057700,
+      -48158301000,
+      -31767080600,
+      -18922314700,
+      -2299726200,
+      22616957700,
+      49237768800
+    ],
+    "available_mae_uv": 0.593008931668401,
+    "provisional_mae_uv": 11.83555264698231,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 11.83555264698231,
+      "mean_gain": 11.83555264698231,
+      "spread": 11.83555264698231,
+      "first": 11.83555264698231
+    },
+    "future_mse_uv2": {
+      "certificate": 314.2492541484239,
+      "mean_gain": 314.2492541484239,
+      "spread": 314.2492541484239,
+      "first": 314.2492541484239,
+      "provisional": 314.2492541484239,
+      "direct": 295.53399234154966,
+      "fixed0": 386.0151176293466,
+      "fixed1": 253.1599177078022,
+      "fixed2": 232.40590690157822
+    }
+  },
+  "3mm_23kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -41938662600,
+      -28508455900,
+      -17581269200,
+      -9422413300,
+      -479936500,
+      10574181100,
+      20375156700
+    ],
+    "available_mae_uv": 0.24539393643773846,
+    "provisional_mae_uv": 7.144621997485259,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 7.144621997485259,
+      "mean_gain": 7.144621997485259,
+      "spread": 7.144621997485259,
+      "first": 7.144621997485259
+    },
+    "future_mse_uv2": {
+      "certificate": 172.3741542175902,
+      "mean_gain": 172.3741542175902,
+      "spread": 172.3741542175902,
+      "first": 172.3741542175902,
+      "provisional": 172.3741542175902,
+      "direct": 158.53475935820975,
+      "fixed0": 204.30912116919228,
+      "fixed1": 153.89950678506548,
+      "fixed2": 132.20218696475024
+    }
+  },
+  "4mm_199kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 4,
+    "hindsight_surplus_integer_by_cap": [
+      -65384442700,
+      -43950601800,
+      -27689943800,
+      -13557174000,
+      3280811200,
+      27043388800,
+      52176567600
+    ],
+    "available_mae_uv": 0.628403182448838,
+    "provisional_mae_uv": 11.090910466527923,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 11.090910466527923,
+      "mean_gain": 11.090910466527923,
+      "spread": 11.090910466527923,
+      "first": 11.090910466527923
+    },
+    "future_mse_uv2": {
+      "certificate": 294.80372241454216,
+      "mean_gain": 294.80372241454216,
+      "spread": 294.80372241454216,
+      "first": 294.80372241454216,
+      "provisional": 294.80372241454216,
+      "direct": 278.0789203335284,
+      "fixed0": 385.5640878077633,
+      "fixed1": 265.1555655997116,
+      "fixed2": 241.50917669601975
+    }
+  },
+  "4mm_23kHz.mat": {
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 4,
+    "hindsight_surplus_integer_by_cap": [
+      -42355393700,
+      -27530081400,
+      -16120855900,
+      -8234952700,
+      133870500,
+      7970647100,
+      17616681900
+    ],
+    "available_mae_uv": 0.21217146852237254,
+    "provisional_mae_uv": 7.515628837148804,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 7.515628837148804,
+      "mean_gain": 7.515628837148804,
+      "spread": 7.515628837148804,
+      "first": 7.515628837148804
+    },
+    "future_mse_uv2": {
+      "certificate": 166.27972418679545,
+      "mean_gain": 166.27972418679545,
+      "spread": 166.27972418679545,
+      "first": 166.27972418679545,
+      "provisional": 166.27972418679545,
+      "direct": 153.65761487489164,
+      "fixed0": 219.65585755545442,
+      "fixed1": 154.84037354363946,
+      "fixed2": 125.00844586198191
+    }
+  }
+}
