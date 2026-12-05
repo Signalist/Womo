@@ -56,7 +56,7 @@ def noise_ceiling(n):
     return exact_separation(pressure(n, n-2, n//2-2), pressure(n, n-2, n//2-1))
 
 
-def fixed_head(n, mates, selected, weakening):
+def fixed_head(n, mates, selected, weakening, *, return_heads=False):
     upstream = np.ones(n)
     upstream[list(selected)] -= weakening
     laplacian = np.eye(n) - np.full((n, n), 1/n)
@@ -68,10 +68,11 @@ def fixed_head(n, mates, selected, weakening):
     middles = np.linalg.solve(np.diag(upstream + 1) + laplacian, upstream)
     incoming = upstream * (1 - middles)
     np.testing.assert_allclose(incoming.sum(), middles.sum(), rtol=1e-12)
-    return (n/2) / incoming.sum()
+    inlet = (n/2) / incoming.sum()
+    return (inlet * middles, inlet) if return_heads else inlet
 
 
-def fixed_flow(n, mates, selected, weakening):
+def fixed_flow(n, mates, selected, weakening, *, return_heads=False):
     # Midpoints start at index zero and the source is the last free node.
     # The outlet is ground and absent from the matrix.
     upstream = np.ones(n)
@@ -96,7 +97,7 @@ def fixed_flow(n, mates, selected, weakening):
     np.testing.assert_allclose(p[:-1].sum(), n/2, rtol=1e-12)
     np.testing.assert_allclose(system @ p, supply, atol=1e-12, rtol=0)
     assert np.all((p[:-1] > 0) & (p[:-1] < p[-1]))
-    return p[-1]
+    return (p[:-1], p[-1]) if return_heads else p[-1]
 
 
 def all_probes(m):

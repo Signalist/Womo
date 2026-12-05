@@ -1,0 +1,6 @@
+ports,model_worlds,independent_probe_solves
+4,2,48
+8,4,192
+16,16,1536
+32,3,576
+64,3,1152

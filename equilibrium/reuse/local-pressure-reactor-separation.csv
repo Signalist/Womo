@@ -1,0 +1,4 @@
+readout,minimum_gap_kpa,reactor_a,reactor_b,extra_per_gauge_error_threshold_kpa,common_offset_threshold_kpa
+A,2.479077415000,2,3,1.239538707500,1.239538707500
+B,0.185313605000,3,4,0.092656802500,0.092656802500
+A-minus-B,25.338836063000,2,3,6.334709015750,cancels

@@ -1,0 +1,34 @@
+\subsection{Local pressure after a single throttle}\label{app:local-pressure}
+The inlet-pressure obstruction concerns the location of the readout. On the same connected bank, a local measurement after throttling one valve identifies the affected quartet's hidden link. Set $h=1/(6n)$ and $z=4/15+h$. The midpoint inverse in Appendix~\ref{app:pooled-throttle} has diagonal $z$. Its off-diagonal entries are $h+1/15$ on matching edges and $h$ elsewhere. Weaken upper edge $i$ by $d$ and write $Z_{ji}$ for the corresponding entry. The source and midpoint pressures under the same fixed flow are
+\[
+ \begin{aligned}
+  P_{\rm in}(d)&=\frac{1-dz}{1-d(z+1/(2n))},\\
+  p_j(d)&=\frac{1-d(z+Z_{ji})}{2[1-d(z+1/(2n))]}.
+ \end{aligned}
+\]
+Indeed, with unit boundary head the nominal drop on edge $i$ is $1/2$. The rank-one update changes midpoint heads by $-d Z e_i/[2(1-dz)]$. Multiplying by the inlet pressure to hold flow fixed gives the stated formula. Write $M(d)$ for the matched midpoint head and $F(d)$ for any nonpartner distinct from $i$. Their positive difference is
+\[
+ D(d)=F(d)-M(d)=\frac{d}{30[1-d(z+1/(2n))]}.
+\]
+The inlet pressure is independent of the matching, at every strength in the probe model.
+
+\paragraph{One installed midpoint tap per quartet.}
+Excite the first valve in a quartet and read its second midpoint. That midpoint is a possible matching partner. The other candidate gives the nonpartner response. At nominal head the two candidate responses coincide. For $n\ge8$, under a positive throttle the mate drops below nominal local head and the nonpartner rises. This follows by differentiating the formula for $p_j$, whose derivative has the sign of $1/(2n)-Z_{ji}$. When $d$ varies over the allowed interval, each response is monotone. The largest report of the lower class and the smallest report of the upper class follow from the head endpoints. With relative gauge error $e$ and a common additive offset per trial whose magnitude is at most $B$, the exact sufficient and necessary scalar separation is
+\[
+ (1-e)\min_d F(d) - (1+e)\max_d M(d) > 2B.
+\]
+If a quartet has no installed midpoint tap, changing its bit cannot change any exact record from any single-throttle trial. With a throttle outside that quartet, none of the record's resolvent entries use its matching. With a throttle within it, all available taps are outside it and have the constant off-diagonal entry $h$. Hence $m$ installed midpoint taps are necessary for these scalar readout interfaces, even with adaptive trials and known inlet pressure. Each trial can expose at most one new bit, so $m$ trials are also necessary. At the tested precision, the simple local scheme achieves both counts. The four local trials use four valve selections. The four inlet-pressure trials use eight valve selections when actuator precision is sufficient for them to identify the model. The extra midpoint taps are part of the comparison.
+
+\paragraph{An uncertain pressure reference.}
+If the two candidate partners of the excited valve are both instrumented, subtract their simultaneous readings. The signs reverse with the matching. A common additive offset cancels, and relative gauge errors of magnitude $e$ contribute at most $e(F(d)+M(d))$. The exact sign threshold is $D(d)>e[F(d)+M(d)]$ at every allowed strength. The lower strength is least favorable since $D/(F+M)$ increases with $d$. A separate differential measurement with an absolute error below $\min_d D(d)$ also gives that sign.
+
+With at least two quartets, a simpler installation reuses one tap in another quartet as the reference. The other tap is always a nonpartner under the selected excitation. The contrast is either $-D(d)$ or zero. Any shared offset cancels. The necessary and sufficient strict separation on the whole strength interval is
+\[
+ \min_d \{D(d)-e[F(d)+M(d)]\}>2e\max_d F(d).
+\]
+The minimum and maximum are taken at endpoints because the expressions are ratios of affine functions with positive denominators. This retains the minimum of one installed tap per quartet. Each test uses either one differential report with a switched reference or two simultaneous scalar gauge reports.
+
+For 16 branches, command weakening $1/2$, $1\%$ actuation error and $0.25\%$ relative gauge error, the single local gauge with a stable reference recovers all labels using four trials and four valve selections. Its worst source pressure is $1.018692$ times nominal, below the calibration cap $1.08$. Inlet-pressure-only calibration cannot guarantee identification at this actuator error even with a cap of $1.30$ in Appendix~\ref{app:throttle-actuation}. At $1\%$ common reference offset the one-gauge intervals overlap. With the shared reference the four trials remain sufficient, even at $50\%$ relative command error and $2\%$ common offset. At this larger command error the true source pressure is at most $1.030488$, the two-partner contrast has minimum magnitude $0.004477$ times nominal pressure, and the exact relative gauge error limits are $0.9060\%$ for the two-partner contrast and $0.4500\%$ for the shared reference. At that stress, the shared-reference report separation also permits independent additive offsets of less than $0.0997\%$ of nominal inlet pressure at each gauge. Each interval can expand by twice the per-gauge bound, so the separation must exceed four times that bound. The 8-, 32-, and 64-branch banks also meet the same $1.08$ cap and separate the shared-reference intervals on this stress. The four-branch bank exceeds the cap at this stress. We check 3,504 simulated responses using independent fixed-head and fixed-flow assemblies.
+
+\paragraph{Retrospective local-gauge evidence.}
+The five-reactor apparatus in Appendix~\ref{app:reactor-blockage} provides a separate check of simultaneous local pressure changes \citep{tonomura2019blockage}. Across the five closure points in its published figure, the smallest separation of the digitization intervals is 2.48 kPa for gauge A and 0.19 kPa for gauge B. Their difference has a smallest separation of 25.34 kPa, and cancels a shift common to both gauges. These figure intervals leave room for an additional independent additive error below 6.33 kPa on each gauge before any two contrast intervals could intersect. This is a property of the five plotted closure points. The data contain one plotted value per closure and gauge, so repeated gauge errors and applicability to new valve settings remain unmeasured. Run \texttt{local\_pressure.py} to check the constructed bank and reconstruct the empirical comparison from the archived digitization.
