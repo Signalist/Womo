@@ -19,7 +19,7 @@ def placement_value(terms, groups, n):
     by_start = {g[0]: len(g) for g in groups}
     reward = 0
     i, prev = 0, FREE
-    while i < M:
+    while i < len(terms):
         kind = by_start.get(i, FREE)
         reward += terms[i, prev, kind]
         i, prev = i + max(1, kind), kind
