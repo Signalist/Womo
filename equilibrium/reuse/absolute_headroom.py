@@ -18,6 +18,7 @@ from saigup_meter_error import PairEnvelope, bounds
 from spe10_commission import M, TEST, TRAIN, assemble_plate, fields, network
 
 LAYERS = (5,11,21,28,36,46,55,63,70,76,80,82)
+REPLICATION_LAYERS = (0,8,16,29,35,42,49,59,66,73,79,84)
 SEVEN = tuple(combinations(range(8),7))
 SETS = {"three-open": TEST,"seven-open": SEVEN}
 FLOW_ERROR = .0025
@@ -26,12 +27,19 @@ KINDS = (FREE,SINGLE,DOUBLE)
 ALLOWANCE = 2/M**2
 
 
-def sections(archive):
+def sections(archive, replicate):
     raw = fields(archive)
-    for k in LAYERS:
-        yield "SPE10", str(k), partial(network,raw,(k,150,32))
-    for family,name,gx,gy in plates(origin_divisor=4):
-        yield family,name,partial(assemble_plate,gx,gy)
+    layers, y, x = (REPLICATION_LAYERS,80,3) if replicate else (LAYERS,150,32)
+    for k in layers:
+        yield "SPE10", str(k), partial(network,raw,(k,y,x))
+    if not replicate:
+        for family,name,gx,gy in plates(origin_divisor=4):
+            yield family,name,partial(assemble_plate,gx,gy)
+
+
+def filename(replicate, name):
+    part = "replication-" if replicate else ""
+    return f"absolute-headroom-{part}{name}"
 
 
 def pressure_limits(a0,a1,elo,ehi):
@@ -125,16 +133,18 @@ def caps_for(setting, declared, p):
     return np.full(len(p),declared)
 
 
-def lock(archive,out):
+def lock(archive,out,replicate):
     check_assignment()
     locked,measurements = [],[]
-    for family,name,make_net in sections(archive):
+    for family,name,make_net in sections(archive,replicate):
         r = make_net(TRAIN[0])[-1]
         p,q = map(np.array,zip(*(flow(make_net(b)) for b in TRAIN),strict=True))
         ratio = p/r
         levels = {f"absolute{k}":float(np.percentile(ratio,k)+ALLOWANCE) for k in (25,50,75)}
         plans = []
         for region,error in SETTINGS:
+            if replicate and region != "absolute50":
+                continue
             cap = levels.get(region)
             target = caps_for(region,cap,ratio)
             full,low,high,done = local_intervals(ratio,q,target,error)
@@ -145,8 +155,8 @@ def lock(archive,out):
                                  len(midpoint),int(linked==midpoint),np.max(high-low),np.mean((high-low)[:,2,2])))
             plans.append((region,error,cap,{"pressure-only":[],"complete":linked,"unlinked-midpoint":midpoint}))
         locked.append((family,name,plans))
-    (out/"absolute-headroom-lock.json").write_text(json.dumps(locked,separators=(",",":"))+"\n")
-    write_rows(out/"absolute-headroom-calibration.csv",
+    (out/filename(replicate,"lock.json")).write_text(json.dumps(locked,separators=(",",":"))+"\n")
+    write_rows(out/filename(replicate,"calibration.csv"),
                "family section setting pressure_error cap_over_r active_fraction complete_meters unlinked_meters "
                "same_layout max_pair_width mean_pair_width",measurements)
 
@@ -180,13 +190,15 @@ def price(groups,p,flow,error,caps,truth):
     return done,certified,lower,upper
 
 
-def evaluate(archive,out):
-    lock_rows = json.loads((out/"absolute-headroom-lock.json").read_text())
+def evaluate(archive,out,replicate):
+    lock_rows = json.loads((out/filename(replicate,"lock.json")).read_text())
     pressure,service = [],[]
-    for data,frozen in zip(sections(archive),lock_rows,strict=True):
+    for data,frozen in zip(sections(archive,replicate),lock_rows,strict=True):
         family,name,make_net = data
         assert [family,name]==frozen[:2]
         for split,schedule in SETS.items():
+            if replicate and split != "three-open":
+                continue
             p,q,r,refs,_,_ = reference_panel(make_net,schedule)
             tags = [(family,name,split,"-".join(map(str,b))) for b in schedule]
             pressure.extend((*tag,j,p[i],r[i],*refs[i,j]) for i,tag in enumerate(tags) for j in range(M-1))
@@ -202,14 +214,14 @@ def evaluate(archive,out):
                     d,c,low,high = cache[groups]
                     for tag,g,k,a,b in zip(tags,d,c,low,high,strict=True):
                         service.append((*tag,region,error,key,len(groups),g,k,a,b))
-    write_rows(out/"absolute-headroom-pressure.csv",
+    write_rows(out/filename(replicate,"pressure.csv"),
                "family section split banks target p_nominal resistance fixed_head fixed_flux",pressure)
-    write_rows(out/"absolute-headroom-service.csv",
+    write_rows(out/filename(replicate,"service.csv"),
                "family section split banks setting pressure_error rule installed gate guaranteed cost_lower cost_upper",service)
     summary = defaultdict(lambda:np.zeros(5))
     for f,n,split,b,region,e,rule,meters,done,k,lo,hi in service:
         summary[f,split,region,e,rule] += [1,done!=0,k,lo,hi]
-    write_rows(out/"absolute-headroom-cost.csv",
+    write_rows(out/filename(replicate,"cost.csv"),
                "family split setting pressure_error rule states pressure_gated guaranteed cost_lower cost_upper",
                [(*key,*x) for key,x in sorted(summary.items())])
 
@@ -219,5 +231,6 @@ if __name__=="__main__":
     p.add_argument("mode",choices=("lock","grade"))
     p.add_argument("archive",type=Path)
     p.add_argument("--output",type=Path,default=ROOT)
+    p.add_argument("--replicate", action="store_true")
     args=p.parse_args()
-    {"lock":lock,"grade":evaluate}[args.mode](args.archive,args.output)
+    {"lock":lock,"grade":evaluate}[args.mode](args.archive,args.output,args.replicate)
