@@ -1,0 +1,7 @@
+size,staircases,full_pairings,one_step_replies,exact_threshold_tests,exact_tolerance_tests
+1,2,2,4,0,2
+2,6,12,48,2,8
+3,20,120,360,16,36
+4,70,1680,2240,94,164
+5,252,30240,12600,488,740
+6,924,665280,66528,0,0
