@@ -1,0 +1,598 @@
+{
+  "M3": {
+    "pair": [
+      "RBF",
+      "DAMPEN"
+    ],
+    "archive_rows": 3003,
+    "actual_absolute_mean_gap": 0.005145256520624362,
+    "fixed_steps": [
+      {
+        "step": 0.001,
+        "absolute_mean_gap": 3.33000333000333e-07,
+        "pool_rows": 3003,
+        "imbalance": 1,
+        "mean_reads_lower": 2636.001690919883,
+        "median_reads_lower": 3001,
+        "smallest_fixed_budget_at_5_percent": 3003,
+        "probability_all_pool_rows_lower": 0.4001665000665002
+      },
+      {
+        "step": 0.01,
+        "absolute_mean_gap": 3.33000333000333e-06,
+        "pool_rows": 3003,
+        "imbalance": 1,
+        "mean_reads_lower": 2636.001690919883,
+        "median_reads_lower": 3001,
+        "smallest_fixed_budget_at_5_percent": 3003,
+        "probability_all_pool_rows_lower": 0.4001665000665002,
+        "witness": {
+          "pool": 3003,
+          "numerically_realized_steps": 6006,
+          "max_error_per_row": 3.0872873701959236e-14,
+          "worst_assignment_sum_error": 1.3540441337611675e-11,
+          "intended_absolute_sum": 0.01,
+          "positive_and_negative_native_reply_sha256": [
+            "c46785b7e9146fce9ca4c8e731cc740b23581bcb97a89ca56e52d62094f9af8e",
+            "d2009e3a185d56d618dca3c88dcb366c781f0dad438b30c5f8801e66e7e95c1e"
+          ]
+        },
+        "explicit_binary_mean_upper": 2701.80119760479
+      },
+      {
+        "step": 0.1,
+        "absolute_mean_gap": 3.33000333000333e-05,
+        "pool_rows": 2997,
+        "imbalance": 1,
+        "mean_reads_lower": 2630.6703206148118,
+        "median_reads_lower": 2995,
+        "smallest_fixed_budget_at_5_percent": 2997,
+        "probability_all_pool_rows_lower": 0.40016683340016684
+      },
+      {
+        "step": 1.0,
+        "absolute_mean_gap": 0.000333000333000333,
+        "pool_rows": 2651,
+        "imbalance": 1,
+        "mean_reads_lower": 2323.3512791368294,
+        "median_reads_lower": 2649,
+        "smallest_fixed_budget_at_5_percent": 2651,
+        "probability_all_pool_rows_lower": 0.4001886079724255
+      },
+      {
+        "step": 10.0,
+        "absolute_mean_gap": 0.00333000333000333,
+        "pool_rows": 721,
+        "imbalance": 1,
+        "mean_reads_lower": 617.2117138647432,
+        "median_reads_lower": 719,
+        "smallest_fixed_budget_at_5_percent": 721,
+        "probability_all_pool_rows_lower": 0.40069348117600556
+      }
+    ],
+    "matched_gap_families": [
+      {
+        "step": 15.45120533143496,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 403,
+        "imbalance": 1,
+        "mean_reads_lower": 339.4931040857566,
+        "median_reads_lower": 401,
+        "smallest_fixed_budget_at_5_percent": 403,
+        "probability_all_pool_rows_lower": 0.40124069468908186
+      },
+      {
+        "step": 5.150401777144986,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 1349,
+        "imbalance": 3,
+        "mean_reads_lower": 1085.733098992311,
+        "median_reads_lower": 1319,
+        "smallest_fixed_budget_at_5_percent": 1347,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 3.0902410662869917,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 1859,
+        "imbalance": 5,
+        "mean_reads_lower": 1427.754292774061,
+        "median_reads_lower": 1773,
+        "smallest_fixed_budget_at_5_percent": 1851,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 1.716800592381662,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 2339,
+        "imbalance": 9,
+        "mean_reads_lower": 1634.9131397815108,
+        "median_reads_lower": 2079,
+        "smallest_fixed_budget_at_5_percent": 2311,
+        "probability_all_pool_rows_lower": 0.0,
+        "witness": {
+          "pool": 2339,
+          "numerically_realized_steps": 6006,
+          "max_error_per_row": 3.375077994860476e-14,
+          "worst_assignment_sum_error": 1.456503791867767e-11,
+          "intended_absolute_sum": 15.45120533143496,
+          "positive_and_negative_native_reply_sha256": [
+            "33f7ced9044f1e2583e840f9a2fd53dc099780d1f1ae6110cd78528d75ba030b",
+            "fc2e52097d9fc5b0bcaf7812ff9665bd0a50612d90d3c8ff9b1ac3592973ebf5"
+          ]
+        }
+      },
+      {
+        "step": 0.90889443126088,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 2693,
+        "imbalance": 17,
+        "mean_reads_lower": 1564.6063760457596,
+        "median_reads_lower": 1939,
+        "smallest_fixed_budget_at_5_percent": 2591,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.8132213332334189,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 2741,
+        "imbalance": 19,
+        "mean_reads_lower": 1522.2638561311023,
+        "median_reads_lower": 1855,
+        "smallest_fixed_budget_at_5_percent": 2615,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.5722668641272207,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 2857,
+        "imbalance": 27,
+        "mean_reads_lower": 1328.7770309306966,
+        "median_reads_lower": 1483,
+        "smallest_fixed_budget_at_5_percent": 2611,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.46821834337681695,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 2891,
+        "imbalance": 33,
+        "mean_reads_lower": 1179.6257092556427,
+        "median_reads_lower": 1221,
+        "smallest_fixed_budget_at_5_percent": 2539,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.23771085125284552,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 2967,
+        "imbalance": 65,
+        "mean_reads_lower": 643.4331086843212,
+        "median_reads_lower": 481,
+        "smallest_fixed_budget_at_5_percent": 1945,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.2006650043043501,
+        "absolute_mean_gap": 0.005145256520624361,
+        "pool_rows": 2973,
+        "imbalance": 77,
+        "mean_reads_lower": 522.2305308379015,
+        "median_reads_lower": 361,
+        "smallest_fixed_budget_at_5_percent": 1711,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.11977678551499968,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 2993,
+        "imbalance": 129,
+        "mean_reads_lower": 245.45460706617493,
+        "median_reads_lower": 141,
+        "smallest_fixed_budget_at_5_percent": 979,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.06012142152309323,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 3001,
+        "imbalance": 257,
+        "mean_reads_lower": 72.28682318765848,
+        "median_reads_lower": 37,
+        "smallest_fixed_budget_at_5_percent": 327,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.030119308638274774,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 3001,
+        "imbalance": 513,
+        "mean_reads_lower": 19.080885555343084,
+        "median_reads_lower": 9,
+        "smallest_fixed_budget_at_5_percent": 89,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.015074346664814595,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 3001,
+        "imbalance": 1025,
+        "mean_reads_lower": 4.964809897972453,
+        "median_reads_lower": 3,
+        "smallest_fixed_budget_at_5_percent": 23,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.00754085179669837,
+        "absolute_mean_gap": 0.005145256520624362,
+        "pool_rows": 3003,
+        "imbalance": 2049,
+        "mean_reads_lower": 1.4057050688538286,
+        "median_reads_lower": 1,
+        "smallest_fixed_budget_at_5_percent": 5,
+        "probability_all_pool_rows_lower": 0.0
+      }
+    ],
+    "strongest_matched_imbalance": 9,
+    "risk_only_public_baseline": {
+      "exact_price": 2981,
+      "mean_series": 2831.95,
+      "median_series": 2981,
+      "guess_probability": 0.05,
+      "error": 0.05
+    }
+  },
+  "M4": {
+    "pair": [
+      "030",
+      "239"
+    ],
+    "archive_rows": 100000,
+    "actual_absolute_mean_gap": 0.04256761843310981,
+    "fixed_steps": [
+      {
+        "step": 0.001,
+        "absolute_mean_gap": 1e-08,
+        "pool_rows": 99999,
+        "imbalance": 1,
+        "mean_reads_lower": 89604.76626940643,
+        "median_reads_lower": 99997,
+        "smallest_fixed_budget_at_5_percent": 99999,
+        "probability_all_pool_rows_lower": 0.4000049999500005
+      },
+      {
+        "step": 0.01,
+        "absolute_mean_gap": 1e-07,
+        "pool_rows": 99999,
+        "imbalance": 1,
+        "mean_reads_lower": 89604.76626940643,
+        "median_reads_lower": 99997,
+        "smallest_fixed_budget_at_5_percent": 99999,
+        "probability_all_pool_rows_lower": 0.4000049999500005,
+        "witness": {
+          "pool": 99999,
+          "numerically_realized_steps": 200000,
+          "max_error_per_row": 3.0983618448665595e-12,
+          "worst_assignment_sum_error": 2.8595796605311313e-09,
+          "intended_absolute_sum": 0.01,
+          "positive_and_negative_native_reply_sha256": [
+            "0a439aeb79adc05ec5c71937ce6aba6534bc8cac92de1b6bf0e79830c640bb8f",
+            "36eacadb41672b97bdfff4e1a938b96685989d22cbfa18d1c1bb3056d28ebac5"
+          ]
+        },
+        "explicit_binary_mean_upper": 89998.20003599928
+      },
+      {
+        "step": 0.1,
+        "absolute_mean_gap": 1e-06,
+        "pool_rows": 99999,
+        "imbalance": 1,
+        "mean_reads_lower": 89604.76626940643,
+        "median_reads_lower": 99997,
+        "smallest_fixed_budget_at_5_percent": 99999,
+        "probability_all_pool_rows_lower": 0.4000049999500005
+      },
+      {
+        "step": 1.0,
+        "absolute_mean_gap": 1e-05,
+        "pool_rows": 98903,
+        "imbalance": 1,
+        "mean_reads_lower": 88620.54415125218,
+        "median_reads_lower": 98901,
+        "smallest_fixed_budget_at_5_percent": 98903,
+        "probability_all_pool_rows_lower": 0.4000050553583784
+      },
+      {
+        "step": 10.0,
+        "absolute_mean_gap": 0.0001,
+        "pool_rows": 49533,
+        "imbalance": 1,
+        "mean_reads_lower": 44302.758046509756,
+        "median_reads_lower": 49531,
+        "smallest_fixed_budget_at_5_percent": 49533,
+        "probability_all_pool_rows_lower": 0.40001009418058064
+      }
+    ],
+    "matched_gap_families": [
+      {
+        "step": 4256.761843310981,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 1,
+        "imbalance": 1,
+        "mean_reads_lower": 0.8999999999,
+        "median_reads_lower": 1,
+        "smallest_fixed_budget_at_5_percent": 1,
+        "probability_all_pool_rows_lower": 0.8999999999
+      },
+      {
+        "step": 1418.9206144369937,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 15,
+        "imbalance": 3,
+        "mean_reads_lower": 5.773126871826873,
+        "median_reads_lower": 5,
+        "smallest_fixed_budget_at_5_percent": 13,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 851.3523686621962,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 75,
+        "imbalance": 5,
+        "mean_reads_lower": 32.68092709787222,
+        "median_reads_lower": 35,
+        "smallest_fixed_budget_at_5_percent": 67,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 472.9735381456646,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 515,
+        "imbalance": 9,
+        "mean_reads_lower": 274.7392744007349,
+        "median_reads_lower": 329,
+        "smallest_fixed_budget_at_5_percent": 487,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 327.4432187162293,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 1229,
+        "imbalance": 13,
+        "mean_reads_lower": 676.1745242071395,
+        "median_reads_lower": 821,
+        "smallest_fixed_budget_at_5_percent": 1171,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 250.39775548888124,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 1965,
+        "imbalance": 17,
+        "mean_reads_lower": 1063.4156700976425,
+        "median_reads_lower": 1281,
+        "smallest_fixed_budget_at_5_percent": 1865,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 128.9927831306358,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 4735,
+        "imbalance": 33,
+        "mean_reads_lower": 2271.9247601569014,
+        "median_reads_lower": 2579,
+        "smallest_fixed_budget_at_5_percent": 4365,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 121.62176695174232,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 5065,
+        "imbalance": 35,
+        "mean_reads_lower": 2393.9670871980043,
+        "median_reads_lower": 2695,
+        "smallest_fixed_budget_at_5_percent": 4651,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 65.48864374324586,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 9699,
+        "imbalance": 65,
+        "mean_reads_lower": 3745.78554900083,
+        "median_reads_lower": 3755,
+        "smallest_fixed_budget_at_5_percent": 8355,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 61.69220062769538,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 10295,
+        "imbalance": 69,
+        "mean_reads_lower": 3883.9482318233527,
+        "median_reads_lower": 3839,
+        "smallest_fixed_budget_at_5_percent": 8793,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 32.99815382411613,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 18843,
+        "imbalance": 129,
+        "mean_reads_lower": 5312.03022842142,
+        "median_reads_lower": 4475,
+        "smallest_fixed_budget_at_5_percent": 14207,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 24.049501939610064,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 25123,
+        "imbalance": 177,
+        "mean_reads_lower": 5881.811167600349,
+        "median_reads_lower": 4539,
+        "smallest_fixed_budget_at_5_percent": 17197,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 16.56327565490654,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 34337,
+        "imbalance": 257,
+        "mean_reads_lower": 6170.4790617214185,
+        "median_reads_lower": 4295,
+        "smallest_fixed_budget_at_5_percent": 20069,
+        "probability_all_pool_rows_lower": 0.0,
+        "witness": {
+          "pool": 34337,
+          "numerically_realized_steps": 200000,
+          "max_error_per_row": 3.19033688356285e-12,
+          "worst_assignment_sum_error": 2.789970717325641e-09,
+          "intended_absolute_sum": 4256.761843310981,
+          "positive_and_negative_native_reply_sha256": [
+            "d69c55a2e8f7bee55437b32760dd6406a849f57d3b94f32d731d5c0fc24d7765",
+            "5b526669df7f880d5cca8efe9b1a7ef4f5d712dd181d51a75de71efb87e314f4"
+          ]
+        }
+      },
+      {
+        "step": 9.830858760533443,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 50123,
+        "imbalance": 433,
+        "mean_reads_lower": 5622.404124878207,
+        "median_reads_lower": 3433,
+        "smallest_fixed_budget_at_5_percent": 21037,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 8.29778137097657,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 55749,
+        "imbalance": 513,
+        "mean_reads_lower": 5213.482147947452,
+        "median_reads_lower": 3069,
+        "smallest_fixed_budget_at_5_percent": 20311,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 4.476090266362756,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 75011,
+        "imbalance": 951,
+        "mean_reads_lower": 3143.6144106822285,
+        "median_reads_lower": 1673,
+        "smallest_fixed_budget_at_5_percent": 13747,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 4.1529383837180305,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 77129,
+        "imbalance": 1025,
+        "mean_reads_lower": 2893.1676019582064,
+        "median_reads_lower": 1527,
+        "smallest_fixed_budget_at_5_percent": 12781,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 2.4338260968044487,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 90007,
+        "imbalance": 1749,
+        "mean_reads_lower": 1428.5120577147968,
+        "median_reads_lower": 723,
+        "smallest_fixed_budget_at_5_percent": 6637,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 2.077482598004383,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 92799,
+        "imbalance": 2049,
+        "mean_reads_lower": 1116.9553096608129,
+        "median_reads_lower": 561,
+        "smallest_fixed_budget_at_5_percent": 5235,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 1.76117577298758,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 95007,
+        "imbalance": 2417,
+        "mean_reads_lower": 847.877539112381,
+        "median_reads_lower": 423,
+        "smallest_fixed_budget_at_5_percent": 4003,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 1.0389948360534491,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 98755,
+        "imbalance": 4097,
+        "mean_reads_lower": 323.37356433522785,
+        "median_reads_lower": 159,
+        "smallest_fixed_budget_at_5_percent": 1547,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.973419127214951,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 99001,
+        "imbalance": 4373,
+        "mean_reads_lower": 285.54982219162144,
+        "median_reads_lower": 141,
+        "smallest_fixed_budget_at_5_percent": 1367,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.5195608254987161,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 99921,
+        "imbalance": 8193,
+        "mean_reads_lower": 83.40343028477196,
+        "median_reads_lower": 41,
+        "smallest_fixed_budget_at_5_percent": 399,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.2597962675197425,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 99999,
+        "imbalance": 16385,
+        "mean_reads_lower": 21.045671763300945,
+        "median_reads_lower": 11,
+        "smallest_fixed_budget_at_5_percent": 99,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.1299020978153432,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 99999,
+        "imbalance": 32769,
+        "mean_reads_lower": 5.395133755670505,
+        "median_reads_lower": 3,
+        "smallest_fixed_budget_at_5_percent": 25,
+        "probability_all_pool_rows_lower": 0.0
+      },
+      {
+        "step": 0.06495203996690391,
+        "absolute_mean_gap": 0.04256761843310981,
+        "pool_rows": 99999,
+        "imbalance": 65537,
+        "mean_reads_lower": 1.5046023205049077,
+        "median_reads_lower": 1,
+        "smallest_fixed_budget_at_5_percent": 5,
+        "probability_all_pool_rows_lower": 0.0
+      }
+    ],
+    "strongest_matched_imbalance": 257,
+    "risk_only_public_baseline": {
+      "exact_price": 99728,
+      "mean_series": 94741.59999999999,
+      "median_series": 99728,
+      "guess_probability": 0.05,
+      "error": 0.05
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "graphs": {
+    "partial_graphs": 729,
+    "true_orders": 24,
+    "weighted_risk_linear_programs": 48,
+    "direct_path_counterexample": true,
+    "late_cycle_checked": true
+  },
+  "urns": {
+    "exact_budget_comparisons": 408,
+    "complete_seven_row_worlds": 70
+  },
+  "predictable_switch_nodes": 410,
+  "M3": {
+    "witnesses": [
+      {
+        "pool": 3003,
+        "imbalance": 1,
+        "total_error_across_all_rows": 1.3553545438749204e-11,
+        "direct_cdf_budgets": 86,
+        "max_cdf_deviation": 2.2483456204669752e-15
+      },
+      {
+        "pool": 2339,
+        "imbalance": 9,
+        "total_error_across_all_rows": 1.4590559844694467e-11,
+        "direct_cdf_budgets": 88,
+        "max_cdf_deviation": 2.440213829613125e-15
+      }
+    ],
+    "paid_paths": {
+      "seed": 2060129400,
+      "verified_releases": 84,
+      "pairs_unresolved_at_switch": 56
+    }
+  },
+  "M4": {
+    "witnesses": [
+      {
+        "pool": 99999,
+        "imbalance": 1,
+        "total_error_across_all_rows": 2.86121225112542e-09,
+        "direct_cdf_budgets": 86,
+        "max_cdf_deviation": 8.76280020835102e-15
+      },
+      {
+        "pool": 34337,
+        "imbalance": 257,
+        "total_error_across_all_rows": 2.7908492526451858e-09,
+        "direct_cdf_budgets": 88,
+        "max_cdf_deviation": 3.249977327188236e-15
+      }
+    ],
+    "paid_paths": {
+      "seed": 2060129400,
+      "verified_releases": 76,
+      "pairs_unresolved_at_switch": 10
+    }
+  }
+}

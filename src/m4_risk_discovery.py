@@ -13,26 +13,37 @@ from m4_verification import write_csv
 
 
 @njit(nogil=True)
-def crossings(scores, floor, pad, order, weights, levels):
-    n, entrants = scores.shape
+def stream_crossings(acquired, floor, pad, order, before, after, switch, levels):
+    """First directions on the acquired prefix under up to two sampling designs."""
+    n, entrants = len(order), floor.shape[1]
+    limit = len(acquired)
     stops = np.full((len(levels), entrants, entrants), n + 1)
-    remaining = np.cumsum(weights[::-1])[::-1]
+    remaining = np.cumsum(before[::-1])[::-1]
+    if switch < n:
+        remaining[switch:] = np.cumsum(after[switch:][::-1])[::-1]
     rates = np.array([2.**(-j) for j in range(1,10)])
     mid, radius, cap = np.empty(n), np.empty(n), np.empty(n)
     for a in range(entrants):
         for b in range(a + 1, entrants):
+            cap_before = 0.
+            cap_after = 0.
             for t in range(n - 1, -1, -1):
                 i = order[t]
                 mid[t] = (floor[i,a,b] - floor[i,b,a]) / 2
                 radius[t] = 2 * pad[i] - (floor[i,a,b] + floor[i,b,a]) / 2
-                cap[t] = max(radius[t] / weights[t], cap[t+1] if t+1<n else 0.)
+                cap_before = max(radius[t]/before[t],cap_before)
+                if t >= switch:
+                    cap_after = max(radius[t]/after[t],cap_after)
+                    cap[t] = cap_after
+                else:
+                    cap[t] = cap_before
             center = mid.sum()
             width = radius.sum()
             guard = 1e-9 * (1 + np.abs(mid).sum() + width)
             paid_pad = 0.
             wealth = np.ones((2,9))
             open_level = np.ones(len(levels), dtype=np.bool_)
-            for t in range(n + 1):
+            for t in range(limit + 1):
                 v0 = center - paid_pad
                 v1 = -center - paid_pad
                 w0 = wealth[0].sum() / 9
@@ -49,11 +60,11 @@ def crossings(scores, floor, pad, order, weights, levels):
                                 stops[h,a,b] = t
                             else:
                                 stops[h,b,a] = t
-                if t == n or not np.any(open_level):
+                if t == limit or not np.any(open_level):
                     break
                 i = order[t]
-                residual = scores[i,b] - scores[i,a] - mid[t]
-                inverse_q = remaining[t] / weights[t]
+                residual = acquired[t,b] - acquired[t,a] - mid[t]
+                inverse_q = remaining[t] / (before[t] if t<switch else after[t])
                 for side in range(2):
                     v = v0 if side == 0 else v1
                     observed = residual if side == 0 else -residual
@@ -67,6 +78,10 @@ def crossings(scores, floor, pad, order, weights, levels):
                 paid_pad += pad[i]
                 width -= radius[t]
     return stops
+
+
+def crossings(scores, floor, pad, order, weights, levels):
+    return stream_crossings(scores[order],floor,pad,order,weights,weights,len(order),levels)
 
 
 def stream(data, seed):
