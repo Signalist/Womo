@@ -8,7 +8,7 @@ from math import ceil, floor
 from pathlib import Path
 
 import numpy as np
-from scipy.optimize import linprog
+from scipy.optimize import linear_sum_assignment, linprog
 from scipy.sparse import coo_matrix
 
 from commission_information import placement_value
@@ -235,10 +235,108 @@ def run(archive, out):
                crossing_rows)
 
 
+def subtotal_bounds(records):
+    """Optimize both ends of an interval over contiguous short partitions."""
+    low = [0.0]
+    high = [0.0]
+    for end in range(1, records.shape[1]+1):
+        options = []
+        for width in range(1, min(3, end)+1):
+            start = end - width
+            totals = records[:, start:end].sum(axis=1)
+            options.append((low[start] + totals.min(), high[start] + totals.max()))
+        low.append(max(x for x, _ in options))
+        high.append(min(y for _, y in options))
+    return low[-1], high[-1]
+
+
+def matching_bounds(passes, allowed):
+    limits = []
+    for cost in (passes, ~passes):
+        rows, cols = linear_sum_assignment(np.where(allowed, cost, np.inf))
+        assert len(rows) == len(passes) and allowed[rows, cols].all()
+        limits.append(int(passes[rows, cols].sum()))
+    return limits
+
+
+def continuous(archive, out):
+    eligible, previous = original_bounds()
+    crossing_rows, compare_rows = [], []
+    count = len(TRAIN)
+    for cohort, family, name, make_net in sections(archive):
+        key = cohort, family, name
+        if key not in eligible:
+            continue
+        scores, ratios = [], []
+        for banks in TRAIN:
+            net = make_net(banks)
+            p, q = flow(net)
+            ratios.append(p / net[-1])
+            scores.append(LocalScore(q, ratios[-1], PRIMARY))
+        records = np.array([s.shares for s in scores])
+        pressure_codes = np.floor(16 * np.log2(ratios)).astype(int)
+        flow_codes = np.floor(4 * M * records).astype(int)
+        base = sum(table(s, range(M-1), include_four=False) for s in scores)
+        low, high = base.copy(), base.copy()
+        for i, (baseline_lo, baseline_hi, actual_count) in previous[key].items():
+            lo, hi = baseline_lo, baseline_hi
+            if lo != hi:
+                pressure_bounds = {}
+                for tag in np.unique(pressure_codes):
+                    tagged = records[pressure_codes == tag]
+                    before = subtotal_bounds(tagged[:, :i-2])
+                    after = subtotal_bounds(tagged[:, i+2:])
+                    pressure_bounds[tag] = before[0] + after[0], before[1] + after[1]
+                left_mass = records[:, i-2:i].sum(axis=1)
+                right_mass = records[:, i:i+2].sum(axis=1)
+                left_e = np.array([s.block(i-2, DOUBLE)[0][1] for s in scores])
+                right_e = np.array([s.block(i, DOUBLE)[0][1] for s in scores])
+                threshold = np.array([s.pass_energy for s in scores])
+                memberships = defaultdict(list)
+                for j, codes in enumerate(zip(pressure_codes, flow_codes[:, i-1], flow_codes[:, i], strict=True)):
+                    memberships[codes].append(j)
+                lo = hi = base_min = base_max = removed = edges = 0
+                for (tag, _, _), indices in memberships.items():
+                    passes = left_e[indices, None] + right_e[indices] < threshold[indices]
+                    outside = 1 - left_mass[indices, None] - right_mass[indices]
+                    minimum, maximum = pressure_bounds[tag]
+                    allowed = (minimum - 2e-9 <= outside) & (outside <= maximum + 2e-9)
+                    assert np.diag(allowed).all()
+                    a, b = matching_bounds(passes, np.ones_like(allowed))
+                    x, y = matching_bounds(passes, allowed)
+                    base_min += a
+                    base_max += b
+                    lo += x
+                    hi += y
+                    edges += allowed.size
+                    removed += np.count_nonzero(~allowed)
+                assert (base_min, base_max) == (baseline_lo, baseline_hi)
+                crossing_rows.append((*key, i, baseline_lo, baseline_hi, lo, hi, actual_count, edges, removed))
+            assert baseline_lo <= lo <= actual_count <= hi <= baseline_hi
+            low[i, DOUBLE, DOUBLE] += lo
+            high[i, DOUBLE, DOUBLE] += hi
+        old = eligible[key]
+        candidate = tuple(tuple(map(int, g.split(","))) for g in old["layout"].split("|") if g)
+        actual = float(old["actual_regret"])
+        certified = worst_regret(low, high, candidate, count)
+        assert 0 <= actual <= certified <= float(old["regret_bound"])
+        compare_rows.append((*key, actual, float(old["regret_bound"]), certified))
+    assert len(compare_rows) == len(eligible)
+    write_rows(out / "continuous-total-pairing-crossings.csv",
+               "cohort family section boundary old_lower old_upper pass_lower pass_upper pass_actual edges removed",
+               crossing_rows)
+    write_rows(out / "continuous-total-pairing-regret.csv",
+               "cohort family section actual_regret old_regret_bound new_regret_bound", compare_rows)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT)
+    parser.add_argument("--continuous", action="store_true")
     args = parser.parse_args()
-    check_enumeration(args.output)
-    run(args.archive, args.output)
+    if args.continuous:
+        continuous(args.archive, args.output)
+    else:
+        check_enumeration(args.output)
+        run(args.archive, args.output)

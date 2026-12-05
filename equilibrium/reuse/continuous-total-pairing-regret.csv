@@ -1,0 +1,9 @@
+cohort,family,section,actual_regret,old_regret_bound,new_regret_bound
+original,SPE10,7,0.5625,0.625,0.625
+original,SPE10,83,0.25,0.375,0.375
+new-window,SPE10,4,0.5625,0.625,0.625
+new-window,SPE10,14,0.125,0.125,0.125
+new-window,SPE10,22,0.0625,0.0625,0.0625
+new-window,SPE10,54,0.3125,0.3125,0.3125
+new-window,SPE10,64,0.375,0.375,0.375
+new-window,SPE10,78,0.0625,0.0625,0.0625

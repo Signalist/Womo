@@ -1,0 +1,13 @@
+cohort,family,section,boundary,old_lower,old_upper,pass_lower,pass_upper,pass_actual,edges,removed
+original,SPE10,7,4,13,14,13,14,13,38,0
+original,SPE10,83,18,13,15,13,15,13,46,0
+new-window,SPE10,4,11,9,11,9,11,10,42,0
+new-window,SPE10,4,14,11,13,11,13,12,40,0
+new-window,SPE10,14,14,2,6,2,6,3,46,0
+new-window,SPE10,14,15,8,9,8,9,8,38,0
+new-window,SPE10,22,10,15,18,15,18,15,52,0
+new-window,SPE10,22,11,11,12,11,12,12,56,0
+new-window,SPE10,22,12,1,2,1,2,2,42,0
+new-window,SPE10,22,16,3,4,3,4,4,42,0
+new-window,SPE10,22,17,7,10,7,10,8,38,0
+new-window,SPE10,22,19,6,7,6,7,6,32,0

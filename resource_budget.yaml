@@ -508,3 +508,7 @@ overlapping_regret:
   compute: one CPU process, one BLAS thread, no GPU
   cap: 120 serial CPU seconds
   verification: 162 finite global linear programs, one rational fixed-total counterexample, 38 fixed-layout archive replays
+fixed_total_regret:
+  compute: one CPU process, one BLAS thread, no GPU
+  caps: 150 CPU seconds for the integer-state audit and 60 for the continuous pairing audit
+  verification: 60 enumeration comparisons and 8 fixed-layout SPE10 panels
