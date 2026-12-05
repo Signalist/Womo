@@ -21,7 +21,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Structured sensors reveal marginal laws, while their downstream value can depend on which readings occur jointly. We study fixed flow with adjacent throttles, where a layout is valued by the pressure decisions it certifies before a fallback solve. For meters spanning at most $b$ consecutive inlets, $2b$-inlet laws determine the local score. We construct positive-resistance populations with the same $(2b-1)$-inlet marginals and disjoint optimal layouts. With a budget of $B$ meters, the sharp two-population regret for binary flows in the local model scales as $B/\sqrt b$. With more flow levels it can approach $(B-1)/2$, even in smooth populations with the same support and a compatible-pressure decoder. A finite-calibration regret bound identifies when additional joint records cannot improve placement. Retaining unrounded linkage data under $0.25\%$ linkage error certifies all 38 numerical calibration panels. On shifted outlet settings, simpler midpoint rules can cost less online than the layouts selected from complete calibration. With absolute caps, both flow layouts substantially reduce costs versus nominal pressure alone, while complete calibration's advantage reverses across spatial holdouts. In a connected construction, full nominal fields and every single-throttle inlet pressure still leave paired decisions ambiguous. One local tap and one probe per group recover the decisions under measurement errors that defeat inlet-only calibration.
+When a sensor layout is chosen for downstream decisions, different joint laws can give different optima even if their observed marginals agree. We study fixed-flow pressure certification with disjoint meters over consecutive ports. For a maximum width $b$ and budget $B$, positive-resistance populations with the same $(2b-1)$-port laws have disjoint optimal layouts. The sharp two-population regret for binary flows in the local model scales as $B/\sqrt b$ and can approach $(B-1)/2$ with continuous flows. For finite logs, the width $W$ of the compatible threshold-count interval is exactly the worst-case number of partner queries needed to identify the count. We turn this result into a stopping rule for layout calibration. Querying the crossings where candidate layouts differ halves the number of links needed to certify the calibration optimum relative to querying the widest interval on the same numerical panels. On separately locked outlet settings, zero reconciliation gives lower overall cost at the specified prices. A connected construction also shows that local taps can identify coupled effects that all single-throttle inlet pressures leave ambiguous.
 \end{abstract}
 
 \section{Introduction}
@@ -77,6 +77,11 @@ Write $\ell$ and $u$ for the lower and upper calibration averages at each local 
 &-c_r\bigl(|L'|-|L|\bigr).
 \end{align*}
 Identical choices cancel because the two layouts share their actual score there. A block's reward depends on its internal target and the target at its left boundary. The same dynamic program can choose $L$ by its lower utility and compute the regret bound by maximizing over $L'$. Zero certifies that further alignment of the calibration records cannot improve the installation. For paid commissioning from bounded-error records, we stop at a fixed regret tolerance. The certificate concerns the given calibration states. Held-out service settings quantify transfer (Appendix~\ref{app:commission}).
+
+\begin{proposition}[Partner queries]\label{prop:partner-queries}
+For a full crossing whose sharp range of pass counts has width $W$, the exact worst-case budget to reduce the width to an integer tolerance $v\ge0$ is $(W-v)_+$ partner queries. Deciding whether the count is at least $t$ requires $W$ queries in the worst case whenever the lower bound is less than $t$ and the upper bound is at least $t$.
+\end{proposition}
+The stair-shaped pass matrix gives an explicit set of records to query. A swap of two partners changes its count by at most one, which yields the matching lower bound. Common crossings cancel in layout comparisons, letting a layout certificate query only crossings where the contender differs. This halves reconciliation costs relative to globally widest-first acquisition on the unlinked panels, with the same zero-regret target (Appendix~\ref{app:paired-record-queries}).
 
 When consecutive triple laws are available, condition each pairing on the two shared channels and the common operating label. The resulting conditional crossing extrema give exact worst-case regret for a fixed candidate over laws specified by those triple marginals alone. The overlap constraints permit a common joint law attaining all signed extrema. A known global total can tighten this bound further. In a replay using only a shared coarse nominal-pressure code on both logs, 34 of 38 fixed installations meet the calibration tolerance, compared with 32 using unconstrained pairings. Adding total-flow feasibility leaves the archived calibration certificates unchanged (Appendix~\ref{app:overlap-regret}).
 
@@ -167,6 +172,7 @@ OpenAI Codex contributed substantively to the research questions, literature sea
 \input{marginal-diameter}
 \input{multilevel-layout}
 \input{pressure-resolution}
+\input{paired-record-queries}
 \input{cap-averaging}
 \input{absolute-headroom}
 \input{paired-layout-pilot}
