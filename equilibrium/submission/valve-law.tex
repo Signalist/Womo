@@ -1,0 +1,24 @@
+\subsection{One joint probe on two measured hydraulic circuits}\label{app:valve-law}
+A pair measurement can distinguish physical response laws even when each law fits all single changes. At fixed driving pressure, write $q_0$ for the baseline throughput and $q_i$ for the throughput after valve change $i$. Independently closed parallel paths add conductance losses. Independent series resistors add increments to reciprocal throughput. Thus the respective predictions for a set $S$ are
+\[
+ \begin{aligned}
+ q_A(S)&=\sum_{i\in S}q_i-(|S|-1)q_0,\\
+ q_R(S)&=\left[\sum_{i\in S}q_i^{-1}-(|S|-1)q_0^{-1}\right]^{-1}.
+\end{aligned}
+\]
+Whenever the additive law stays positive after all changes and $0<q_i<q_0$, both laws have positive hydraulic realizations. Use one switchable parallel path of conductance $q_0-q_i$ per change, a permanently open path for the remaining conductance, and unit driving head. The series realization uses baseline resistance $1/q_0$ and switches that add $1/q_i-1/q_0$. Each construction gives the same baseline and singleton readings at every driving pressure by linear scaling. For a pair, put $u=q_0/q_i-1$ and $v=q_0/q_j-1$. Direct subtraction gives
+\[
+ \begin{aligned}
+ \frac{q_R(\{i,j\})-q_A(\{i,j\})}{q_0}
+   &=\frac{uv(2+u+v)}{(1+u)(1+v)(1+u+v)}\\
+   &>0.
+ \end{aligned}
+\]
+Thus a throughput floor between the predictions yields opposite verdicts before the joint read. The exact gap increases in each positive increment since $q_R-q_A$ has derivative $q_0[(1+u)^{-2}-(1+u+v)^{-2}]$ with respect to $u$.
+
+The measurement rule propagates intervals on the five baseline and singleton readings, chooses the published pair with the greatest separation between predicted intervals, and discards a law when its prediction does not intersect the joint read. A law predicting strictly negative throughput in an advertised setting can already be discarded. We use the union of surviving predictions for each untouched setting and declare a verdict only if the entire union lies on one side of the floor. This scope comprises two response laws. The experiments can reject either law and do not identify a detailed network.
+
+\paragraph{Published water measurements.}
+Cooksey et al. changed four bypass valves that add series resistance \citep{cooksey2009perfusion}. We use only the eight coded flow markers per complete plotted driving pressure. The 0.5 psi trace displays three markers and lacks calibration states. At 2 psi, the reciprocal model predicts the remaining three- and four-valve throughputs with 1.54\% mean absolute relative error. The additive model already predicts negative throughputs for some settings from the singles. The two models yield the same verdicts at the three registered throughput floors on the two held-out settings. Scaling the 2 psi reciprocal fit to 1 and 3 psi has errors up to 23.28\% and 8.86\%, respectively, across the three plotted compounds at each new pressure. The within-pressure result therefore offers limited evidence for cross-pressure transfer.
+
+Zhou et al. measured the diverted outlet flow from all 16 digital valve codes at a total input of $5{,}000$~$\mu$L/min \citep{zhou2021weighted}. We start with their maximum-flow code 1111. The reciprocal expression is a comparator here, since the output is one metered exit under fixed total input. With marker extraction intervals alone, the selected joint change discards the reciprocal model and gives 26 correct and one unresolved verdict at three floors on nine common held-out settings. The fixed pair of the two least significant changes retains both models, giving 23 correct and four unresolved. At the displayed bar extents, the selected pair still discards the reciprocal model. The selected, fixed and topology-informed rules each give eight correct, 16 unresolved and three ambiguous observed verdicts. The selected method produces zero false verdicts in these comparisons. The reported bars represent the displayed spread and supply no independent run-level sample sizes for this replay. The measured outcome is metered throughput. It does not supply the simultaneous inlet-throttle pressure, all branch flows or bill of our Darcy placement study.
