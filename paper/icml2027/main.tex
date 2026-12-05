@@ -4,10 +4,10 @@
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb}
-\icmltitlerunning{When Can Forecast Verification Stop?}
+\icmltitlerunning{How Many Outcomes Certify a Forecast Winner?}
 \begin{document}
 \twocolumn[
-\icmltitle{When Can Forecast Verification Stop?}
+\icmltitle{How Many Outcomes Certify a Forecast Winner?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -18,22 +18,21 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-A verification service can stop buying measurements once every possible reply would lead it to release the same forecast. We study a service that selects among issued forecasts by their worst-case improvement when some targets remain unobserved. Under absolute loss, a choice is fixed over all real replies exactly when it is fixed on the finite product of per-coordinate forecast values. These vertices certify stopping, yet restricting an adaptive decision tree to them can underestimate its worst-case depth by an arbitrarily large factor. On 9,793 buoy windows, chronological verification saved 30.57\% of optional requests and preserved every full-service choice. On a second year with 10,404 windows, choosing the retrieval order saved a further 14.86\% relative to chronological stopping with cached quality flags. If validating an hour also costs a full predecessor record, even the best order in hindsight can save only 0.98\%. Electrical-impedance recordings illustrate the same stopping criterion for native current patterns. The results quantify the cost of reproducing an issued forecast decision.
+How many held-out outcomes establish who won a forecast competition? An adjudicator can stop once every admissible completion selects the same winner. We derive sharp stopping tests for an interval-score leaderboard and for a robust absolute-loss selector that leaves some targets unobserved. Forecast-valued replies can certify stopping at an observed prefix yet underestimate an adaptive tree's worst-case depth by an arbitrarily large factor. For the 20 submitted methods in the M4 interval competition, we reproduce the organizer's rankings on 100,000 series. A forecast-only order certifies the champion after 96,081 series. Matching primal and dual certificates show that even an adjudicator knowing which series to request needs 85,583 on this archive, and 97,904 to certify the complete ranking. Three rivals, including the thirteenth-place entrant, jointly impose the champion price; removing any one permits a smaller proof. In a separate buoy evaluation, chronological stopping saves 30.57\% of optional requests. A second weather year shows how the saving from changing order depends on the cost of quality metadata. The cost of verification depends on both the decision being certified and the unit of access.
 \end{abstract}
 \section{Introduction}
-A station has issued three forecasts for a partially observed field. Its verification service is scheduled to acquire three more hourly packets before choosing which forecast to release. One later verification hour will remain unpaid. After the first packet, could any reply to either remaining request still change the choice? An answer that holds for every continuation lets the service cancel those requests and release the same forecast.
+An organizer has sealed the submitted forecasts and started reading the test outcomes. Its current leader could still lose on the remaining series. Which outcomes establish that no other entrant can win, and how many more would it cost to verify every rank? This is a question about the actual finite test archive. An estimate of the population risk answers a different evaluation question.
 
-Preserving a reference decision matters when competing forecasts have already been issued and the service must release one of them. Directly refitting a forecast to new readings is a different service and gives lower later weather errors in our comparison. We ask two questions about verification. Which replies establish that no further purchase can affect the choice? When such a certificate exists, how much will finding it cost?
-
-We prove a finite test for continuous observations, and give a family on which the same finite reduction misprices an adaptive tree. Two prelocked buoy evaluations separate the price of a required chronological prefix from the price of a freely chosen certificate. A recording study tests the prefix rule on measurements returning 32 voltages together. All reported savings concern archive access or native acquisition counts. No claim requires treating archive records as independent instruments.
+We study verification when a scheduled reading can be skipped if it cannot affect the requested decision. A competition that scores all outcomes gives one reference. A forecast service that must act with some targets permanently unobserved gives another. We derive an exact test for continuous completions and use explicit counterexamples to price the earliest possible stopping point. We then compare the cost of certifying a champion and a leaderboard on the archived M4 submissions. Buoy and tank records expose the effects of chronological access, native packet size and paid quality checks. When a service can issue a new forecast, directly conditioning it on the same readings can yield lower future error.
 
 \input{audit_decision.tex}
+\input{m4_verification.tex}
 \input{forecast_suffix.tex}
 \input{forecast_order.tex}
 \section{Scope}
 The reference selects among issued forecasts under independent unrestricted scalar completions. Restricting future answers by a physical model could lower the price. The exact finite product can grow exponentially with the number of outstanding scalar replies. The fast bound used on tank recordings can require additional purchases. The recorded choices, costs and whole-station uncertainty intervals concern these archives; measuring acquisition latency, energy or monetary cost would require instrument or provider measurements.
 \section*{Impact Statement}
-The study uses archived weather and tank measurements. A decision-preserving verifier can reduce retrieval work, but an archive without indexed quality metadata may incur extra accesses. A service seeking the lowest future forecast error can also update forecasts directly. These operational objectives affect how the results apply.
+The study uses archived competition entries, weather records and tank measurements. A decision-preserving verifier can reduce retrieval work, but an archive without indexed quality metadata may incur extra accesses. A service seeking the lowest future forecast error can also update forecasts directly. These operational objectives affect how the results apply.
 \section*{AI Disclosure Statement}
 OpenAI Codex contributed to problem formulation, proofs, literature review, experiments, figures and writing. Separate implementations reconstruct the forecast choices and certificate prices from the publisher archives.
 \bibliography{refs}
@@ -45,4 +44,5 @@ OpenAI Codex contributed to problem formulation, proofs, literature review, expe
 \input{native_acquisition.tex}
 \input{native_acquisition_appendix.tex}
 \input{forecast_order_appendix.tex}
+\input{m4_verification_appendix.tex}
 \end{document}

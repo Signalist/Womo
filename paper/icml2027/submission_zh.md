@@ -1,5 +1,7 @@
 # 当前匿名研究稿
 
+现稿标题为 How Many Outcomes Certify a Forecast Winner?，以 M4 官方区间预测评分切入。因为竞赛条目已经提交，直接改写预测无法回答谁赢得原比赛。正文同时给出全榜与冠军的精确核验成本、小部分对手如何决定完整成本，以及索引代价会怎样改变其他实测任务的结论。[匿名稿](manuscript.pdf) · [复现材料](supplement.zip)
+
 主稿围绕一个问题：要保留全量读取会作出的预测决定，能在何时停止、最少要读多少？2008 年留出实验给出质量索引有无缓存时的整个成本下界，并区分查询次数和最早可发布时刻。正文、附录证明与匿名复现材料已同步。[主稿](manuscript.pdf) · [独立核验](../../results/icml/forecast_order_check.json)
 
 主文改为《When Can Forecast Verification Stop?》，聚焦在不改变完整服务决策的前提下，顺序核验的最小价格。更早的采购诊断和实验材料保留在仓库及补充包。2009 年浮标和三套 ACT5 布局分别计价，并列出直接更新预报的强对照。[论文](manuscript.pdf) · [主实验协议](../../configs/icml/forecast_suffix.md)

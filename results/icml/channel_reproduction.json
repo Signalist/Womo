@@ -1441,5 +1441,36 @@
       "f29e5b0"
     ],
     "policy_and_sensitivity_commit": "4f49abd"
+  },
+  "m4_verification_release": {
+    "entrypoint": "m4-verification",
+    "archive_sha256": "6b4ad761d14ee29b5b83bc329df9e69c186625b39b6c52b13f16165aa718501b",
+    "members": 396,
+    "verified_payloads": 395,
+    "fresh_publisher_files": 40,
+    "source_bytes": 662401379,
+    "byte_identical_regenerated_outputs": 3,
+    "series": 100000,
+    "heldout_targets": 1277717,
+    "official_overall_and_frequency_scores_checked": 161,
+    "independent_decimal_comparison_pairs": 46,
+    "exact_entrant_winner_cost": 85583,
+    "exact_entrant_ranking_cost": 97904,
+    "necessary_and_sufficient_rivals_for_full_winner_price": [
+      "245",
+      "238",
+      "211"
+    ],
+    "nonnegative_completion_winner_price": 85583,
+    "expanded_ranking_bounds": [
+      98337,
+      98338
+    ],
+    "pages": 10,
+    "matching_extracted_text_and_60_dpi_pixels": true,
+    "protocol_and_source_locks": [
+      "4b4e5fa",
+      "f466ba2"
+    ]
   }
 }

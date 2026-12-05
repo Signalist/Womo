@@ -1,4 +1,4 @@
-When Can Forecast Verification Stop?
+How Many Outcomes Certify a Forecast Winner?
 
 Use Python 3.12 and the versions in configs/requirements.txt. Run commands
 from the extracted directory. All archive randomization seeds, source
@@ -14,7 +14,14 @@ manifests and pre-scoring protocols are in configs/icml.
    This retrieves 30 published station-years and regenerates all subset prices,
    the metadata-cost curve and the binary depth checks. The archive-acquisition,
    decision-share, switch-veto and act5-acquisition commands reproduce earlier studies.
-4. Verify the rebuilt evidence with sha256sum -c SHA256SUMS, then use
+4. Run bash configs/icml/channel_analysis.sh m4-verification for the M4 leaderboard.
+   This requires the unrar command (tested with UNRAR 7.00). It retrieves 40
+   publisher files, totaling 662,401,379 bytes. It reconstructs every score and
+   independently verifies the reported stop depths and the optimizer certificates.
+   Source archives are not redistributed. To verify supplied price certificates
+   without solving an LP, run python src/m4_archive.py and then
+   python src/m4_verification_check.py from the extracted directory.
+5. Verify the rebuilt evidence with sha256sum -c SHA256SUMS, then use
    bash paper/icml2027/build.sh for the anonymous paper (TeX Live).
 
 The package also contains source and results from predecessor studies.

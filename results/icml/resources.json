@@ -1074,5 +1074,18 @@
     "checked_subsets": 83232,
     "fixed_retrieval_orders": 6,
     "whole_station_bootstrap_draws": 20000
+  },
+  "m4_verification": {
+    "training_runs": 0,
+    "gpu_hours": 0,
+    "publisher_files": 40,
+    "source_bytes": 662401379,
+    "entrant_submissions": 20,
+    "official_references": 3,
+    "series": 100000,
+    "heldout_targets": 1277717,
+    "crossed_endpoints": 1649,
+    "primary_stopping_orders": 3,
+    "primary_decisions": 2
   }
 }

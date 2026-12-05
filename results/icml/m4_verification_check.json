@@ -1,0 +1,137 @@
+{
+  "series": 100000,
+  "realizations": 1277717,
+  "official_scores_checked": 161,
+  "max_overall_difference_to_publisher": 4.748241903662631e-05,
+  "distinct_pairs": 46,
+  "checks": {
+    "entrants": {
+      "winner": {
+        "lower": 85583,
+        "upper": 85583,
+        "dual_value_lower": 85582.75842853768,
+        "primal_margin_lower": 5.7282128101090155,
+        "largest_pair_price": 75583,
+        "largest_pair": [
+          "118",
+          "245"
+        ],
+        "nonnegative_support_lower": 85583,
+        "prefix": {
+          "canonical": {
+            "minimum_after": 164.2529684200323,
+            "counterexample_before": -222.22348315470825
+          },
+          "hash": {
+            "minimum_after": 11.65130438035598,
+            "counterexample_before": -40.26410989552955
+          },
+          "span": {
+            "minimum_after": 20.04596522459998,
+            "counterexample_before": -36.63936457210062
+          }
+        },
+        "necessary_and_sufficient_rivals_for_minimum_price": {
+          "245": {
+            "rank": 2,
+            "omit_series": "Y2",
+            "eligible_deletions": 5387,
+            "other_margins_lower": 6.083090996753441
+          },
+          "238": {
+            "rank": 3,
+            "omit_series": "Y607",
+            "eligible_deletions": 479,
+            "other_margins_lower": 5.455024664906298
+          },
+          "211": {
+            "rank": 13,
+            "omit_series": "Y8",
+            "eligible_deletions": 1953,
+            "other_margins_lower": 5.728212809646957
+          }
+        }
+      },
+      "ranking": {
+        "lower": 97904,
+        "upper": 97904,
+        "dual_value_lower": 97903.80848955132,
+        "primal_margin_lower": 0.11352184916433955,
+        "largest_pair_price": 97050,
+        "largest_pair": [
+          "030",
+          "239"
+        ],
+        "nonnegative_support_lower": 97757,
+        "prefix": {
+          "canonical": {
+            "minimum_after": 33.4273994525022,
+            "counterexample_before": -59.91306948767375
+          },
+          "hash": {
+            "minimum_after": 284.09521951693284,
+            "counterexample_before": -102.8296707854309
+          },
+          "span": {
+            "minimum_after": 2.1299162857043745,
+            "counterexample_before": -47.08184385687022
+          }
+        }
+      }
+    },
+    "expanded": {
+      "winner": {
+        "lower": 85790,
+        "upper": 85790,
+        "dual_value_lower": 85789.02205724917,
+        "primal_margin_lower": 18.056440951815667,
+        "largest_pair_price": 75583,
+        "largest_pair": [
+          "118",
+          "245"
+        ],
+        "nonnegative_support_lower": 85711,
+        "prefix": {
+          "canonical": {
+            "minimum_after": 164.2529684200323,
+            "counterexample_before": -222.22348315470825
+          },
+          "hash": {
+            "minimum_after": 11.65130438035598,
+            "counterexample_before": -40.26410989552955
+          },
+          "span": {
+            "minimum_after": 50.28557834471766,
+            "counterexample_before": -48.65516614946196
+          }
+        }
+      },
+      "ranking": {
+        "lower": 98337,
+        "upper": 98338,
+        "dual_value_lower": 98336.84100362728,
+        "primal_margin_lower": 1.9159026618120707,
+        "largest_pair_price": 97050,
+        "largest_pair": [
+          "030",
+          "239"
+        ],
+        "nonnegative_support_lower": 98272,
+        "prefix": {
+          "canonical": {
+            "minimum_after": 33.4273994525022,
+            "counterexample_before": -59.91306948767375
+          },
+          "hash": {
+            "minimum_after": 284.09521951693284,
+            "counterexample_before": -102.8296707854309
+          },
+          "span": {
+            "minimum_after": 6.8291350082158955,
+            "counterexample_before": -10.915552000803427
+          }
+        }
+      }
+    }
+  }
+}

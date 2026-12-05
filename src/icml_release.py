@@ -26,7 +26,7 @@ DECISION_PROGRAMS = ("decision_share", "decision_share_check", "decision_share_o
                      "archive_acquisition", "archive_acquisition_test", "archive_acquisition_check",
                      "act5_acquisition", "act5_screen", "act5_acquisition_check", "act5_invariance",
                      "forecast_suffix", "forecast_suffix_check", "forecast_suffix_weather_check",
-                     "forecast_order", "forecast_order_check", "forecast_order_figure")
+                     "forecast_order", "forecast_order_check", "forecast_order_figure", "m4_verification", "m4_verification_check")
 
 
 def local_sources():
@@ -56,7 +56,8 @@ def main():
                                            "audit_decision_proofs.tex", "switch_veto.tex", "switch_veto_appendix.tex",
                                            "archive_acquisition.tex", "native_acquisition.tex", "native_acquisition_appendix.tex", "audit_decision_prices.tex",
                                            "forecast_suffix.tex", "forecast_suffix_appendix.tex",
-                                           "forecast_order.tex", "forecast_order_appendix.tex", "refs.bib", "build.sh"))
+                                           "forecast_order.tex", "forecast_order_appendix.tex",
+                                           "m4_verification.tex", "m4_verification_appendix.tex", "refs.bib", "build.sh"))
     paths.update(p.relative_to(ROOT) for p in (ROOT/PAPER/"style").iterdir() if p.is_file())
     paths.add(Path("env.sh"))
     configs = ("channel_analysis.sh", "native_chrono.json", "native_menu_fit.json", "joint_decode_weather_lock.json",
@@ -81,7 +82,7 @@ def main():
                "archive_acquisition.md", "acquisition_stations.txt", "acquisition_weather.json",
                "act5_acquisition.md", "act5_feasibility.md", "act5_acquisition.json", "act5_screen.md",
                "act5_screen.json", "act5_layout.md", "act5_layout.json", "act5_invariance.md",
-               "forecast_suffix.md", "suffix_stations.json", "suffix_weather.json", "forecast_order.md", "order_weather.json")
+               "forecast_suffix.md", "suffix_stations.json", "suffix_weather.json", "forecast_order.md", "order_weather.json", "m4_verification.md", "m4_verification.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.update(Path("results/icml") / name for name in
@@ -111,6 +112,8 @@ def main():
                  ("act5_acquisition_check","forecast_suffix_check","forecast_suffix_weather_check"))
     paths.update(Path("results/icml")/name for name in ("forecast_order_weather.csv.gz", "forecast_order_weather.json",
                                                         "forecast_order_check.json", "forecast_order_price.pdf"))
+    paths.update(Path("results/icml")/name for name in ("m4_verification.json", "m4_verification_check.json",
+                                                        "m4_verification_certificates.csv.gz"))
     paths.add(Path("results/icml/archive_acquisition_theory_check.json"))
     paths.add(Path("results/icml/archive_acquisition_weather_sites.json"))
     paths.update(Path(f"results/icml/archive_acquisition_{domain}{tail}")
