@@ -624,3 +624,9 @@ shared_logger:
   scope: one shared record permutation across every full crossing in each of 46 sections
   decision: measure the value of shared links beyond a no-cost conservation and sorted-pairing control
   protocol: equilibrium/reuse/shared-logger-protocol.md
+service_opportunity:
+  compute: one CPU worker per stage and one BLAS thread
+  caps: 180 CPU seconds for nominal scoring, 120 for reference audit
+  scope: all static layouts of up to eight mixed meters on 46 sections and 16 recorded service states
+  decision: test whether a nominal-field certificate can exclude 5% online savings even with free perfect commissioning
+  protocol: equilibrium/reuse/service-opportunity-protocol.md
