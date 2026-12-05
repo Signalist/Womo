@@ -570,3 +570,9 @@ physical_valve_law:
   scope: two published measured valve sweeps, one baseline and four singleton controls followed by one preregistered joint read
   decision: compare known and unknown response coordinate on held-out throughput decisions, preserving false decisions and missing states
   protocol: equilibrium/reuse/valve-law-protocol.md
+joint_width_budget:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 90 CPU seconds for rational score and dual reference checks
+  scope: nine width-budget settings, arbitrary tilings, same high-report vector across all targets
+  decision: verify joint width-budget lower bound and exact equality in the constructed pair
+  protocol: equilibrium/reuse/wide-budget-protocol.md
