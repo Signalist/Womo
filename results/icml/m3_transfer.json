@@ -1,0 +1,263 @@
+{
+  "revision": "a78d634427d5133fe0aaf04b5df7fcb96b9997bb",
+  "source_sha256": {
+    "M3": "e2693e75fc0fc07d6379dd70f76d23ae4e04e03e5bceaf58b69fdf39b1a25c41",
+    "M3Forecast": "8ce73664688b00f1cb07ecba44e1e3258e17ac4493695ba239b67a798818f469"
+  },
+  "source_license": "Mcomp GPL-3",
+  "records": 3003,
+  "targets": 37014,
+  "archive_methods": 24,
+  "incomplete_required_predictions": {
+    "AAM1": 5262,
+    "AAM2": 5262
+  },
+  "identical_forecasts": {},
+  "negative_forecasts": 222,
+  "nonpositive_outcomes": 0,
+  "scores": {
+    "THETA": 12.762048240903395,
+    "ForecastPro": 13.056002292669117,
+    "ForcX": 13.088490544320553,
+    "COMB S-H-D": 13.13009030592274,
+    "RBF": 13.27851939002485,
+    "DAMPEN": 13.283664646545477,
+    "PP-Autocast": 13.600291538556759,
+    "B-J auto": 13.719177060931948,
+    "SMARTFCS": 13.77685342632653,
+    "AutoBox2": 13.818755247362093,
+    "SINGLE": 13.913496423015282,
+    "THETAsm": 13.920530222507448,
+    "Flors-Pearc2": 13.962972491259075,
+    "Auto-ANN": 13.980681751226761,
+    "Flors-Pearc1": 14.097676872714356,
+    "ARARMA": 14.286390419119618,
+    "NAIVE2": 14.74246125306218,
+    "HOLT": 14.843460892559456,
+    "WINTER": 14.881195724642616,
+    "AutoBox1": 15.200679852484681,
+    "ROBUST-Trend": 15.390262922554498,
+    "AutoBox3": 15.463881686798866
+  },
+  "public_order": {
+    "winner": {
+      "series": 2305,
+      "targets": 28174,
+      "order": [
+        "THETA"
+      ],
+      "margin": 0.5651057438338676,
+      "previous_pair": [
+        "THETA",
+        "ForecastPro"
+      ],
+      "previous_margin": -6.11425386009986
+    },
+    "ranking": {
+      "series": 2981,
+      "targets": 36760,
+      "order": [
+        "THETA",
+        "ForecastPro",
+        "ForcX",
+        "COMB S-H-D",
+        "RBF",
+        "DAMPEN",
+        "PP-Autocast",
+        "B-J auto",
+        "SMARTFCS",
+        "AutoBox2",
+        "SINGLE",
+        "THETAsm",
+        "Flors-Pearc2",
+        "Auto-ANN",
+        "Flors-Pearc1",
+        "ARARMA",
+        "NAIVE2",
+        "HOLT",
+        "WINTER",
+        "AutoBox1",
+        "ROBUST-Trend",
+        "AutoBox3"
+      ],
+      "margin": 0.27904321673131016,
+      "previous_pair": [
+        "RBF",
+        "DAMPEN"
+      ],
+      "previous_margin": -0.35140831847028764
+    }
+  },
+  "cover": {
+    "winner": {
+      "lower": 1914,
+      "upper": 1915,
+      "dual": [
+        0.17518716601665407,
+        0.13048892459252107,
+        0.02054617693322171,
+        0.11401096087068614,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0019971596760674014,
+        0.01777477612298544,
+        0.0,
+        0.0,
+        0.0002742562494156679,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dual_value": 1913.5169602357496,
+      "dual_tolerance": 2.711334187109789e-06,
+      "smallest_margin": 1.1667647762766613
+    },
+    "ranking": {
+      "lower": 2885,
+      "upper": 2885,
+      "dual": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0330839011543607,
+        0.0,
+        0.0,
+        0.0,
+        0.02176042147313565,
+        0.06255931781382211,
+        0.5229643105249353,
+        0.12689545395139426,
+        0.34127208390890545,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dual_value": 2884.256382803995,
+      "dual_tolerance": 1.539385480712447e-05,
+      "smallest_margin": 0.0033713429892685554
+    }
+  },
+  "ledger": {
+    "winner": {
+      "draws": 117,
+      "mean_series": 110.520243856343,
+      "mean_targets": 1370.7884090065463,
+      "general_lower": 23.894172843421742,
+      "general_lower_pair": [
+        "THETA",
+        "ForecastPro"
+      ],
+      "honest_lower": 25.576515650948696,
+      "honest_lower_pair": [
+        "THETA",
+        "ForecastPro"
+      ]
+    },
+    "ranking": {
+      "draws": 4148,
+      "mean_series": 1854.708608469437,
+      "mean_targets": 23613.29092217992,
+      "general_lower": 1035.9893260990668,
+      "general_lower_pair": [
+        "RBF",
+        "DAMPEN"
+      ],
+      "honest_lower": 1099.217679024657,
+      "honest_lower_pair": [
+        "RBF",
+        "DAMPEN"
+      ]
+    }
+  },
+  "vignette_checks": {
+    "THETA": {
+      "published_recalculation": 12.76,
+      "recomputed": 12.762048240903395
+    },
+    "ForecastPro": {
+      "published_recalculation": 13.06,
+      "recomputed": 13.056002292669117
+    },
+    "ForcX": {
+      "published_recalculation": 13.09,
+      "recomputed": 13.088490544320553
+    },
+    "B-J auto": {
+      "published_recalculation": 13.72,
+      "recomputed": 13.719177060931948
+    },
+    "AutoBox2": {
+      "published_recalculation": 13.82,
+      "recomputed": 13.818755247362093
+    },
+    "AutoBox1": {
+      "published_recalculation": 15.2,
+      "recomputed": 15.200679852484681
+    },
+    "AutoBox3": {
+      "published_recalculation": 15.46,
+      "recomputed": 15.463881686798866
+    }
+  },
+  "pilot": 31,
+  "risk": {
+    "discovery": {
+      "replicates": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "pilot_correct": null,
+      "mean_series": 2988.6875,
+      "median_series": 2989.0,
+      "min_series": 2982,
+      "max_series": 2998,
+      "mean_targets": 36841.875
+    },
+    "shared": {
+      "replicates": 64,
+      "wrong": 0,
+      "pre_census": 13,
+      "pilot_correct": 13,
+      "mean_series": 2622.1875,
+      "median_series": 3003.0,
+      "min_series": 532,
+      "max_series": 3003,
+      "mean_targets": 32365.625
+    },
+    "span": {
+      "replicates": 64,
+      "wrong": 0,
+      "pre_census": 13,
+      "pilot_correct": 13,
+      "mean_series": 2631.421875,
+      "median_series": 3003.0,
+      "min_series": 594,
+      "max_series": 3003,
+      "mean_targets": 32473.0
+    },
+    "uniform": {
+      "replicates": 64,
+      "wrong": 0,
+      "pre_census": 13,
+      "pilot_correct": 13,
+      "mean_series": 2923.109375,
+      "median_series": 3003.0,
+      "min_series": 2146,
+      "max_series": 3003,
+      "mean_targets": 36034.03125
+    }
+  },
+  "primary_gate": "failed"
+}

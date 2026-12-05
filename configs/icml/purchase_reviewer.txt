@@ -1,3 +1,20 @@
+Run bash configs/icml/channel_analysis.sh m3-transfer to download the two
+pinned Mcomp R data files, decode all 24 forecast tables, and reproduce the
+22 complete methods, per-series certificates, paired trials, nomination
+diagnostic and cost figure. This creates a project-local venv with the pinned
+R-data reader and reuses the M4 archive for the pilot diagnostic. For a full
+two-contest replay run m4-risk first, then m3-transfer. M3 dates and forecasts
+belong to a separate historical competition. Some package recalculated scores
+differ from the original article, as the package author documents.
+
+Run bash configs/icml/channel_analysis.sh m4-risk to reproduce the blind
+winner and rank trials, the committed-ledger costs and their independent
+checks. This uses the same 40 pinned M4 objects and unrar as m4-verification.
+Install configs/requirements.txt. The original run used four CPU workers.
+The two trial CSV.GZ files preserve the paired draws at all three risks.
+The check file includes read-limited prefix replays and counterfactual
+archives that send discrepant ledgers to a census.
+
 How Many Outcomes Certify a Forecast Winner?
 
 Use Python 3.12 and the versions in configs/requirements.txt. Run commands

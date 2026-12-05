@@ -1,0 +1,52 @@
+{
+  "series": 3003,
+  "scalars": 37014,
+  "complete_methods": 22,
+  "metric_triplets": 125,
+  "attainable_series_pair_intervals": 693693,
+  "certificates": {
+    "winner": {
+      "dual_lower": 1914,
+      "feasible_upper": 1915,
+      "public_prefix": 2305
+    },
+    "ranking": {
+      "dual_lower": 2885,
+      "feasible_upper": 2885,
+      "public_prefix": 2981
+    }
+  },
+  "paid_replays": [
+    {
+      "task": "winner",
+      "seed": 2026120604,
+      "series": 1312,
+      "targets": 16528
+    },
+    {
+      "task": "winner",
+      "seed": 2026120600,
+      "series": 3003,
+      "targets": 37014
+    },
+    {
+      "task": "ranking",
+      "seed": 2026120600,
+      "series": 2989,
+      "targets": 36832
+    },
+    {
+      "task": "winner",
+      "seed": 2060129200,
+      "series": 1671,
+      "targets": 20572
+    },
+    {
+      "task": "winner_any_exact",
+      "seed": 2060129200,
+      "series": 2530,
+      "targets": 31144
+    }
+  ],
+  "published_recalculated_scores_matched": 7
+}

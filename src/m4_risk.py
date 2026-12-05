@@ -57,9 +57,9 @@ def public_intervals(data,left,right):
     return lower,upper
 
 
-def schedule(data,seed,task,method):
+def schedule(data,seed,task,method,pilot_size=PILOT):
     rng=np.random.default_rng(seed)
-    pilot=rng.permutation(len(data.horizon))[:PILOT]
+    pilot=rng.permutation(len(data.horizon))[:pilot_size]
     rank=np.argsort(data.scores[pilot].sum(axis=0),kind='stable')
     left,right=links(rank,task)
     lower,upper=public_intervals(data,left,right)
@@ -132,9 +132,9 @@ def stopping(scores,pad,left,right,pilot,order,weight,mid,radius):
     return stops,confirmed
 
 
-def trial(data,truth,job):
+def trial(data,truth,job,pilot_size=PILOT):
     task,seed,method=job
-    pilot,rank,left,right,order,w,lo,hi=schedule(data,seed,task,method)
+    pilot,rank,left,right,order,w,lo,hi=schedule(data,seed,task,method,pilot_size)
     mid=np.ascontiguousarray(((lo+hi)/2)[order])
     rad=np.ascontiguousarray(((hi-lo)/2)[order])
     stops,confirmed=stopping(data.scores,data.pad,left,right,pilot,order,w,mid,rad)

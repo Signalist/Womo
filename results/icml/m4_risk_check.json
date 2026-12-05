@@ -1,0 +1,95 @@
+{
+  "null_trees": {
+    "null_archives": 10,
+    "tree_nodes": 650,
+    "risks": [
+      "1/20",
+      "9/10"
+    ],
+    "largest_false_crossing": [
+      "0",
+      "1/5"
+    ]
+  },
+  "combinatorics": {
+    "incorrect_permutations": 46225,
+    "path_only_counterexample": [
+      2,
+      0,
+      1
+    ],
+    "hypergeometric_inversions": 468
+  },
+  "honest_price_example": {
+    "subsets": 32,
+    "false_supports": 26,
+    "lp_cost": 3.5,
+    "verified_explicit_optimum": "half uniform size 3 and half uniform size 4"
+  },
+  "false_ledgers": [
+    {
+      "task": "winner",
+      "series": "M44128",
+      "reported_pair": [
+        "118",
+        "227"
+      ],
+      "wrong_order_miss_probability": 0.04955914610715333,
+      "on_hit": {
+        "seed": 0,
+        "series": 100000
+      },
+      "on_miss": {
+        "seed": 16,
+        "series": 213
+      }
+    },
+    {
+      "task": "ranking",
+      "series": "M44128",
+      "reported_pair": [
+        "244",
+        "227"
+      ],
+      "wrong_order_miss_probability": 0.04999863521951398,
+      "on_hit": {
+        "seed": 0,
+        "series": 100000
+      },
+      "on_miss": {
+        "seed": 22,
+        "series": 9243
+      }
+    }
+  ],
+  "paid_prefixes": [
+    {
+      "method": "uniform",
+      "task": "winner",
+      "depth": 90806,
+      "seed": 2026120500,
+      "targets": 1160062
+    },
+    {
+      "method": "shared",
+      "task": "winner",
+      "depth": 7741,
+      "seed": 2026120500,
+      "targets": 93099
+    },
+    {
+      "method": "neighbors",
+      "task": "winner",
+      "depth": 10110,
+      "seed": 2026120500,
+      "targets": 120734
+    },
+    {
+      "method": "neighbors",
+      "task": "ranking",
+      "depth": 99845,
+      "seed": 2026120500,
+      "targets": 1275309
+    }
+  ]
+}

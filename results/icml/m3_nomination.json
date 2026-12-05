@@ -1,0 +1,64 @@
+{
+  "pilot_diagnostics": {
+    "M3": {
+      "pilots": 8192,
+      "paid_pilot": 31,
+      "incorrect": 6644,
+      "one_sided_99_lower": 0.8007625016037947,
+      "mean_cost_99_lower": 2291.872847028154
+    },
+    "M4": {
+      "pilots": 8192,
+      "paid_pilot": 1024,
+      "incorrect": 16,
+      "one_sided_99_lower": 0.0009990863458505313,
+      "mean_cost_99_lower": 1117.941291658557
+    }
+  },
+  "followup": {
+    "any_exact": {
+      "mean_series": 2173.390625,
+      "median_series": 2490.5,
+      "mean_targets": 26766.125,
+      "wrong": 0,
+      "minimum": 289,
+      "maximum": 2576,
+      "seeds": 64
+    },
+    "discovery": {
+      "mean_series": 1369.1875,
+      "median_series": 1381.0,
+      "mean_targets": 17056.3125,
+      "wrong": 0,
+      "minimum": 876,
+      "maximum": 1786,
+      "seeds": 64
+    },
+    "nomination": {
+      "mean_series": 2575.015625,
+      "median_series": 3003.0,
+      "mean_targets": 31782.875,
+      "wrong": 0,
+      "minimum": 289,
+      "maximum": 3003,
+      "seeds": 64
+    }
+  },
+  "paired_vs_nomination": {
+    "any_exact": {
+      "mean_saving": 401.625,
+      "paired_interval": [
+        348.812109375,
+        449.1875
+      ]
+    },
+    "discovery": {
+      "mean_saving": 1205.828125,
+      "paired_interval": [
+        985.9828125,
+        1405.157421875
+      ]
+    }
+  },
+  "any_exact_first": 51
+}

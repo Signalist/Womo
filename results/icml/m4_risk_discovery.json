@@ -1,0 +1,249 @@
+{
+  "summary": [
+    {
+      "task": "winner",
+      "method": "neighbors",
+      "alpha": 0.1,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 13280.84375,
+      "median_series": 12968.5,
+      "min_series": 8110,
+      "max_series": 20863,
+      "mean_targets": 158411.8125
+    },
+    {
+      "task": "ranking",
+      "method": "neighbors",
+      "alpha": 0.1,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 99592.9375,
+      "median_series": 99750.0,
+      "min_series": 97345,
+      "max_series": 99846,
+      "mean_targets": 1271345.125
+    },
+    {
+      "task": "winner",
+      "method": "neighbors",
+      "alpha": 0.05,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 14531.71875,
+      "median_series": 14297.0,
+      "min_series": 8682,
+      "max_series": 22484,
+      "mean_targets": 173253.34375
+    },
+    {
+      "task": "ranking",
+      "method": "neighbors",
+      "alpha": 0.05,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 99661.875,
+      "median_series": 99787.5,
+      "min_series": 97926,
+      "max_series": 99847,
+      "mean_targets": 1272399.6875
+    },
+    {
+      "task": "winner",
+      "method": "neighbors",
+      "alpha": 0.01,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 16028.03125,
+      "median_series": 15727.5,
+      "min_series": 11281,
+      "max_series": 23172,
+      "mean_targets": 191006.0
+    },
+    {
+      "task": "ranking",
+      "method": "neighbors",
+      "alpha": 0.01,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 99738.21875,
+      "median_series": 99827.0,
+      "min_series": 98390,
+      "max_series": 99851,
+      "mean_targets": 1273570.5
+    },
+    {
+      "task": "winner",
+      "method": "all_pairs",
+      "alpha": 0.1,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 16028.03125,
+      "median_series": 15727.5,
+      "min_series": 11281,
+      "max_series": 23172,
+      "mean_targets": 191006.0
+    },
+    {
+      "task": "ranking",
+      "method": "all_pairs",
+      "alpha": 0.1,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 99738.21875,
+      "median_series": 99827.0,
+      "min_series": 98390,
+      "max_series": 99851,
+      "mean_targets": 1273570.5
+    },
+    {
+      "task": "winner",
+      "method": "all_pairs",
+      "alpha": 0.05,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 16660.78125,
+      "median_series": 16502.0,
+      "min_series": 11406,
+      "max_series": 23795,
+      "mean_targets": 198590.03125
+    },
+    {
+      "task": "ranking",
+      "method": "all_pairs",
+      "alpha": 0.05,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 99764.8125,
+      "median_series": 99830.0,
+      "min_series": 98770,
+      "max_series": 99851,
+      "mean_targets": 1273978.375
+    },
+    {
+      "task": "winner",
+      "method": "all_pairs",
+      "alpha": 0.01,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 17912.5,
+      "median_series": 17529.0,
+      "min_series": 12434,
+      "max_series": 26627,
+      "mean_targets": 213512.90625
+    },
+    {
+      "task": "ranking",
+      "method": "all_pairs",
+      "alpha": 0.01,
+      "seeds": 32,
+      "wrong": 0,
+      "pre_census": 32,
+      "mean_series": 99792.34375,
+      "median_series": 99831.5,
+      "min_series": 99070,
+      "max_series": 99851,
+      "mean_targets": 1274406.375
+    },
+    {
+      "task": "winner",
+      "method": "pilot_span",
+      "alpha": 0.1,
+      "seeds": 64,
+      "wrong": 0,
+      "pre_census": 64,
+      "mean_series": 8790.96875,
+      "median_series": 8183.0,
+      "min_series": 3211,
+      "max_series": 18985,
+      "mean_targets": 106175.078125
+    },
+    {
+      "task": "winner",
+      "method": "pilot_span",
+      "alpha": 0.05,
+      "seeds": 64,
+      "wrong": 0,
+      "pre_census": 64,
+      "mean_series": 9999.28125,
+      "median_series": 9545.5,
+      "min_series": 3263,
+      "max_series": 22802,
+      "mean_targets": 120492.203125
+    },
+    {
+      "task": "winner",
+      "method": "pilot_span",
+      "alpha": 0.01,
+      "seeds": 64,
+      "wrong": 0,
+      "pre_census": 64,
+      "mean_series": 12412.59375,
+      "median_series": 11867.0,
+      "min_series": 5381,
+      "max_series": 23592,
+      "mean_targets": 149187.59375
+    }
+  ],
+  "paired": [
+    {
+      "task": "winner",
+      "first": "shared",
+      "second": "pilot_span",
+      "paired_seeds": 64,
+      "mean_saved": 1936.328125,
+      "first_cheaper": 52,
+      "monte_carlo_percentile_interval": [
+        1281.248828125,
+        2590.6749999999997
+      ]
+    },
+    {
+      "task": "winner",
+      "first": "shared",
+      "second": "uniform",
+      "paired_seeds": 64,
+      "mean_saved": 80199.578125,
+      "first_cheaper": 64,
+      "monte_carlo_percentile_interval": [
+        78278.46328125,
+        82047.096484375
+      ]
+    },
+    {
+      "task": "winner",
+      "first": "neighbors",
+      "second": "all_pairs",
+      "paired_seeds": 32,
+      "mean_saved": 2129.0625,
+      "first_cheaper": 32,
+      "monte_carlo_percentile_interval": [
+        1652.059375,
+        2677.137499999999
+      ]
+    },
+    {
+      "task": "ranking",
+      "first": "neighbors",
+      "second": "all_pairs",
+      "paired_seeds": 32,
+      "mean_saved": 102.9375,
+      "first_cheaper": 24,
+      "monte_carlo_percentile_interval": [
+        54.68671875,
+        166.2835937499998
+      ]
+    }
+  ]
+}

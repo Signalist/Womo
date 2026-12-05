@@ -1087,5 +1087,34 @@
     "crossed_endpoints": 1649,
     "primary_stopping_orders": 3,
     "primary_decisions": 2
+  },
+  "m4_risk": {
+    "training_runs": 0,
+    "gpu_hours": 0,
+    "new_source_objects": 0,
+    "cpu_workers": 4,
+    "risk_levels": [
+      0.1,
+      0.05,
+      0.01
+    ],
+    "winner_seed_count": 64,
+    "ranking_seed_count": 32,
+    "paid_prefix_replays": 4,
+    "fabricated_wrong_archive_tests": 2,
+    "small_exact_tree_states": 650
+  },
+  "m3_transfer": {
+    "training_runs": 0,
+    "gpu_hours": 0,
+    "publisher_objects": 2,
+    "source_bytes": 3797420,
+    "series": 3003,
+    "targets": 37014,
+    "archived_methods": 24,
+    "complete_methods": 22,
+    "pilot_diagnostic_per_archive": 8192,
+    "fresh_followup_winner_seeds": 64,
+    "independently_replayed_prefixes": 5
   }
 }

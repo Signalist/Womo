@@ -1472,5 +1472,51 @@
       "4b4e5fa",
       "f466ba2"
     ]
+  },
+  "m3_m4_risk_transfer": {
+    "study": "M3 point and M4 interval competitions, outcome-risk audit and certificate costs",
+    "protocol_commits": [
+      "2947ca4",
+      "5e4ee89",
+      "e9e07a2",
+      "c323e42"
+    ],
+    "package_members": 423,
+    "hashed_members": 422,
+    "paper_sha256": "fd0ef26787e35fa9b38b31c8b6713bfdabd4a6a7b8dbe7251a16517209658aac",
+    "package_sha256": "23f979677eb69b171e35c7655e60d09c8e5535a7ec63835dbcfd7afba4fd51cc",
+    "regenerated_sha256": {
+      "results/icml/m3_nomination.json": "b34b0a09e7d71586fdf7cf84821f8d0c1e3a8e95ffc7c4d99373e8b881db54d9",
+      "results/icml/m3_nomination_trials.csv.gz": "0b11a624876d09c556b5ec7098d9fb41806dae3705795c746bbdc5a39391eb27",
+      "results/icml/m3_transfer.json": "3414e3080a9468cdb45c49398a88bad44f0089551d4f96560f6a1f64e3ba979a",
+      "results/icml/m3_transfer_certificates.csv.gz": "92134b9cdba96e8b78ce5267c5bfffc2ec8dae0449175015441267edeea1a29a",
+      "results/icml/m3_transfer_check.json": "1d17e72c4e1c10875f0e27303f416fee9e98263c32ed72cb847a87dbe132a76e",
+      "results/icml/m3_transfer_price.pdf": "8d4d7f7ff2c3693ffad76b9fe9cbc1a21d7503fc33c16d1b23ff402f162d1661",
+      "results/icml/m3_transfer_trials.csv.gz": "67fc3432c145f5593569cf091c93cce7049e3340faf458fcd610e7bd75224338",
+      "results/icml/m4_risk.json": "c1bc183c08675ba0a8ce7f061b9a074ec3b07607c3560258280b4bf71d4c8692",
+      "results/icml/m4_risk_check.json": "3b8b51ee89acb9d3df555032f671afb455ee82a30ad45797aeb0aeb6bc532311",
+      "results/icml/m4_risk_discovery.json": "604eda88cc6204b11e3fa9acf441583c9873de297b375e276b11148d2e0dd5b7",
+      "results/icml/m4_risk_discovery_trials.csv.gz": "37b5034a67e79191ee628f268ae21ee42cd07cefd77d9213c9f587a106b5e7d0",
+      "results/icml/m4_risk_prices.json": "a4f68df8f7c61c455ee285db63566b2d361b843a8200794e739bdc0da88398fd",
+      "results/icml/m4_risk_trials.csv.gz": "e77f66a27083f1e58d0efc96bf830eee3b57fe6871199253d821af6a02891d40"
+    },
+    "raw_inputs": "M3 newly fetched twice from pinned Mcomp R objects. M4 reused 40 independently redownloaded publisher objects; all blob hashes rechecked and arrays decoded in the clean copy.",
+    "commands": [
+      "bash configs/icml/channel_analysis.sh m3-transfer",
+      "bash configs/icml/channel_analysis.sh m4-risk"
+    ],
+    "final_text_only_changes": [
+      "paper/icml2027/m4_risk_appendix.tex",
+      "paper/icml2027/m4_verification.tex",
+      "paper/icml2027/main.tex"
+    ],
+    "identical_programs_between_replay_and_final_package": true,
+    "final_clean_build_pages": 14,
+    "matching_extracted_text_and_60_dpi_grayscale_pages": true,
+    "independent_paid_prefixes": {
+      "M4": 4,
+      "M3": 5
+    },
+    "m3_seven_publisher_recalculations_matched": true
   }
 }

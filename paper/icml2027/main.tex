@@ -18,31 +18,38 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-How many held-out outcomes establish who won a forecast competition? An adjudicator can stop once every admissible completion selects the same winner. We derive sharp stopping tests for an interval-score leaderboard and for a robust absolute-loss selector that leaves some targets unobserved. Forecast-valued replies can certify stopping at an observed prefix yet underestimate an adaptive tree's worst-case depth by an arbitrarily large factor. For the 20 submitted methods in the M4 interval competition, we reproduce the organizer's rankings on 100,000 series. A forecast-only order certifies the champion after 96,081 series. Matching primal and dual certificates show that even an adjudicator knowing which series to request needs 85,583 on this archive, and 97,904 to certify the complete ranking. Three rivals, including the thirteenth-place entrant, jointly impose the champion price; removing any one permits a smaller proof. In a separate buoy evaluation, chronological stopping saves 30.57\% of optional requests. A second weather year shows how the saving from changing order depends on the cost of quality metadata. The cost of verification depends on both the decision being certified and the unit of access.
+How many held-out outcomes establish who won a forecast competition? We use attainable pairwise score bounds to price a winner and a complete leaderboard. On all 100,000 M4 series and 20 interval entrants, matching purchase sets and dual bounds prove that even with hindsight, certifying the champion takes 85,583 series and certifying every rank takes 97,904. Three rivals, including the thirteenth-place entrant, jointly determine the champion cost. Allowing at most 5\% error on every fixed archive reduces the mean champion cost to 8,063 with a paid nomination, but this policy fails to halve the zero-error cost on the M3 point-forecast competition. A test that discovers its own winner reads 14.5\% of M4 and 45.6\% of M3, yet needs more than 99\% of either archive for the full order. With a committed per-series score ledger, checking the M4 ranking costs 9,210 expected reads on an accurate ledger, within 1.47 times the optimum for audits always correct on accurate ledgers.
 \end{abstract}
 \section{Introduction}
 An organizer has sealed the submitted forecasts and started reading the test outcomes. Its current leader could still lose on the remaining series. Which outcomes establish that no other entrant can win, and how many more would it cost to verify every rank? This is a question about the actual finite test archive. An estimate of the population risk answers a different evaluation question.
 
-We study verification when a scheduled reading can be skipped if it cannot affect the requested decision. A competition that scores all outcomes gives one reference. A forecast service that must act with some targets permanently unobserved gives another. We derive an exact test for continuous completions and use explicit counterexamples to price the earliest possible stopping point. We then compare the cost of certifying a champion and a leaderboard on the archived M4 submissions. Buoy and tank records expose the effects of chronological access, native packet size and paid quality checks. When a service can issue a new forecast, directly conditioning it on the same readings can yield lower future error.
+Active testing selects informative labels for estimating test loss, and active model comparison uses them to estimate relative performance \citep{kossen,sawade2012active,hara2024active}. Here an adjudicator may face any completion of the same fixed archive, including a completion concentrated on a few influential series.
 
-\input{audit_decision.tex}
+On a finite archive, each possible pair of entrants induces a range of score differences on each unread series. The smallest attainable differences determine whether any completion changes the answer. They also determine how much one series could reveal or how much a reported score could overstate a win. This lets us put zero-error certification, sampling with a risk allowance, and checking a committed score ledger on the same acquisition scale.
+
+We use the M4 interval submissions to establish exact zero-error prices and identify the rivals responsible for them. We then repeat the comparison on M3 point forecasts with a different scoring rule. A rule fixed after a paid nomination and a rule free to find its own winner reverse their order of efficiency between the competitions. Changing a single outcome series also supplies a testable alternative to an incorrect leaderboard, allowing a lower price bound even for randomized adaptive audits.
+
 \input{m4_verification.tex}
-\input{forecast_suffix.tex}
-\input{forecast_order.tex}
+\input{m4_risk.tex}
+\input{m3_transfer.tex}
 \section{Scope}
-The reference selects among issued forecasts under independent unrestricted scalar completions. Restricting future answers by a physical model could lower the price. The exact finite product can grow exponentially with the number of outstanding scalar replies. The fast bound used on tank recordings can require additional purchases. The recorded choices, costs and whole-station uncertainty intervals concern these archives; measuring acquisition latency, energy or monetary cost would require instrument or provider measurements.
+One paid query reveals a complete series horizon. The reported costs count distinct series and the supplement also reports scalar targets. They measure neither acquisition latency nor money. The complete M4 interval competition and the complete-coverage M3 point forecasts give two historical contests with fixed outcomes. A randomized adjudicator's guarantee holds for every admissible archive; its reported mean cost is specific to the observed one. The primary prices allow unrestricted real outcomes, including negative completions. Sign constraints or restrictions coupling targets across time can lower a price. Our score-ledger experiment assumes the organizer commits to the reported rows before any sample is drawn. In other applications even the retrieval order and price of quality metadata can alter savings, as shown by the buoy and tank measurements in Appendices~\ref{sec:suffix} and~\ref{sec:order}.
 \section*{Impact Statement}
-The study uses archived competition entries, weather records and tank measurements. A decision-preserving verifier can reduce retrieval work, but an archive without indexed quality metadata may incur extra accesses. A service seeking the lowest future forecast error can also update forecasts directly. These operational objectives affect how the results apply.
+The study uses public, archived competition entries, weather records and tank measurements. A decision-preserving verifier can reduce retrieval work, but an archive without indexed quality metadata may incur extra accesses. A service seeking the lowest future forecast error can also update forecasts directly. These operational objectives affect how the results apply.
 \section*{AI Disclosure Statement}
 OpenAI Codex contributed to problem formulation, proofs, literature review, experiments, figures and writing. Separate implementations reconstruct the forecast choices and certificate prices from the publisher archives.
 \bibliography{refs}
 \bibliographystyle{icml2027}
 \clearpage
 \appendix
+\input{m4_verification_appendix.tex}
+\input{m4_risk_appendix.tex}
+\input{audit_decision.tex}
+\input{forecast_suffix.tex}
+\input{forecast_order.tex}
 \section{Forecast preservation and price verification}
 \input{forecast_suffix_appendix.tex}
 \input{native_acquisition.tex}
 \input{native_acquisition_appendix.tex}
 \input{forecast_order_appendix.tex}
-\input{m4_verification_appendix.tex}
 \end{document}

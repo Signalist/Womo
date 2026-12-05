@@ -88,6 +88,39 @@ def layout(damage_hi,gap_lo):
     return weight,min(minimum)
 
 
+def audit(report, floor, pad, task, risk, rng, read):
+    """Recompute the claimed decision, then check it against purchased rows."""
+    n = len(report)
+    def requested(rank):
+        return rank[:1] if task=='winner' else rank
+    candidate = np.argsort(report.sum(axis=0,dtype=np.longdouble),kind='stable')
+    left,right = links(candidate,task)
+    gaps = report[:,right]-report[:,left]
+    margin = gaps.sum(axis=0,dtype=np.longdouble) - 4*pad.sum() - 1e-10*np.abs(gaps).sum(axis=0)
+    observed = {}
+    if np.all(margin>0):
+        damage = np.maximum(0,gaps-floor[:,left,right]+4*pad[:,None])
+        weights,_ = layout(damage,np.asarray(margin,float))
+        mass = weights.sum()
+        if mass == 0:
+            return requested(candidate), 0, False
+        draws = draw_budget(1/(mass*(1+1e-10)),risk)
+        for i in rng.choice(n,size=draws,p=weights/mass):
+            if i in observed:
+                continue
+            actual = np.asarray(read(i))
+            observed[i] = actual
+            if not np.array_equal(actual[right]-actual[left],gaps[i]):
+                break
+        else:
+            return requested(candidate), len(observed), False
+    for j in range(n):
+        if j not in observed:
+            observed[j] = np.asarray(read(j))
+    totals = np.sum([observed[j] for j in range(n)],axis=0,dtype=np.longdouble)
+    return requested(np.argsort(totals,kind='stable')), n, True
+
+
 def analyze():
     data=archive()
     rank=np.argsort(data.scores.sum(axis=0),kind='stable')

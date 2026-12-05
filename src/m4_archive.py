@@ -1,4 +1,5 @@
 """Retrieve the organizers' pinned M4 files and decode the submitted interval tables."""
+import argparse
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha1, sha256
 import json
@@ -174,5 +175,10 @@ def prepare():
 
 
 if __name__=='__main__':
-    hashes=fetch_all()
-    print('Verified',len(hashes),'publisher files',flush=True)
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--prepare',action='store_true',help='Also decode the pinned forecasts and outcomes')
+    if parser.parse_args().prepare:
+        prepare()
+    else:
+        hashes=fetch_all()
+        print('Verified',len(hashes),'publisher files',flush=True)

@@ -1,0 +1,26 @@
+\section{What does a 5\% error allowance buy?}\label{sec:m4risk}
+Suppose that for \emph{every fixed archive} the probability of announcing a wrong decision must be at most $\alpha$. The randomness is in the adjudicator's purchases. This condition lets us compare zero-error and risk-limited verification on the same submissions and outcomes.
+
+\paragraph{Finding the winner.}
+Buy a uniform pilot of 1,024 series and nominate its lowest-scoring entrant. A purchased series informs all 19 comparisons. For each comparison, the issued intervals supply the sharp range of each unpaid score difference. We sample in proportion to the largest share a series contributes to any comparison's total range and use the range midpoint as a prediction of its score difference. A without-replacement sequential test checks the 19 claims. Conditional on a wrong nomination, at least one specific claim is false and must pass for the nomination to stand. Hence per-comparison level $\alpha$ controls the decision error. This uses established risk-limiting audit and weighted sampling principles \citep{starkSHANGRLA,shekhar2023financial,cohenmulti}. Appendix~\ref{app:m4risk} gives the sampling probabilities and finite-archive proof.
+
+\begin{table}[t]
+\centering\small
+\caption{Mean distinct M4 series bought at 5\% risk. The first three rows use the same 64 winner pilots and 32 ranking pilots. The fourth uses 32 new orders on the same archive. The last row gives the exact expectation with a separately committed, accurate series-score ledger.}\label{tab:risk}
+\begin{tabular}{@{}lrr@{}}\toprule
+Information and sampling rule & Winner & Full order\\\midrule
+Pilot, uniform & 88,263 & 100,000\\
+Pilot, forecast span & 9,999 & ---\\
+Pilot, pairwise score ranges & 8,063 & 100,000\\
+No pilot, test all pairs & 14,532 & 99,662\\\midrule
+Committed ledger, audit rows & 208 & 9,210\\\bottomrule
+\end{tabular}
+\end{table}
+
+At 5\% risk all 64 pilots selected the published champion. With the same pilot, midpoint and stopping test, the mean cost fell from 88,263 series with uniform draws to 9,999 with forecast-span weights and 8,063 with pairwise ranges (Table~\ref{tab:risk}). Across the 64 paired seeds the mean saving over forecast span was 1,936 series (95\% paired bootstrap interval 1,281--2,591). The last scheme bought a median of 7,758 series, with a range of 2,086--17,768. Its mean costs at 10\% and 1\% risk were 7,027 and 10,004. These repeated draws measure cost variation on the M4 archive. The error guarantee follows from the test.
+
+\paragraph{Discovering the full order.}
+None of 32 pilots reproduced the official ranking, and all 32 required a census. In a prespecified follow-up after observing this failure, we removed nomination and tested both directions of every pair on one forecast-span stream. Announce a winner with direct evidence against every rival, or announce a ranking once all directly tested edges support it. Any wrong ranking reverses a neighboring pair in the \emph{true} order. Consequently level $\alpha/(K-1)$ for each direction suffices for either requested decision, even though the order is unknown. For $K=20$ the denominator drops from 190 to 19. On paired streams this reduced the mean champion cost from 16,661 to 14,532 and the mean ranking cost from 99,765 to 99,662. All 32 rankings were correct. Removing the wrong pilot fixed early stopping but saved only 338 series on average.
+
+\paragraph{Auditing a reported leaderboard.}
+An organizer might also commit to its per-series score ledger before the audit. This supplies information unavailable above. We construct that ledger from the archived scores and use the largest attainable overstatement relative to each reported margin to sample discrepancies \citep{stark2009auditing}. A discrepancy triggers a census. At 5\% risk the expected reads with an accurate ledger are 208.28 for the winner and 9,210.04 for the order. An alternative archive can reverse the order by changing a single monthly series. On such an example the precise probability that this audit misses the error is 4.9999\%. For the full order, any audit that always returns the correct result on accurate ledgers and controls every archive at 5\% needs at least 6,269.18 expected reads on this accurate ledger. Thus the demonstrated cost is within $1.47$ times the best possible in this regime. The corresponding lower bound for blind adjudication is 5,869.98; its optimal cost remains open.
