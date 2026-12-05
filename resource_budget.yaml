@@ -499,3 +499,8 @@ conservation_placement_replay:
   cap: 150 CPU seconds per matched replay, lock or grade
   scope: 34 numerical sections or crops, with 24 calibration and 32 held-out outlet settings each
   verification: original frozen grades, independent fixed-head labels, and common worst reports in the placement control
+precision_placement:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 90 CPU seconds for layout locks and 180 for holdout
+  scope: 21 fixed new windows and four predeclared one-profile choices per window
+  verification: 15456 two-assembly reference pressures and common-report cost witnesses

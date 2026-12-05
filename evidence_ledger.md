@@ -1,5 +1,7 @@
 # 证据账本
 
+**REPRODUCED · 按精度选址及流量覆盖门槛。** 21 个新裁剪窗口，15,456 个留出压力用两种独立边界装配。总表 1% 误差时，守恒布局相对旧的精确总量布点均减少费用。**REFUTED · 相对两种对照同时达到 5% 首轮节省的工程门槛。** Herten 对同精度局部降低 3.87%，SPE10 增加约 2.2%，Descalvado 持平。实体台架对应流量精度仍为 **NOT_RUN**。[结果与条件](equilibrium/reuse/REPORT.md#安装前用总表精度筛查守恒布局)
+
 **REPRODUCED · 同一完整剖面下守恒选址。** 34 个数值剖面的 1,632 个冻结留出工况和布局组合的局部与全局判定逐项一致。流量覆盖候选在六个剖面改变选择，新增 2,071 项独立定水头核验的通过判定。在相同一次完整校准和在线解码下，六个数值面板的首轮总费分别有三处持平、三处下降，后续 SPE10 的六个校准索引存在反向。匹配固定总流量和同步流量、干预压力的独立装置实验仍待落实。[分族结果](equilibrium/reuse/conservation-pilot-families.csv) · [逐项压力](equilibrium/reuse/conservation-placement-differences.csv)
 
 **REPRODUCED · 固定档案联合覆盖。** 17 个剖面上预锁定的 544 套随机顺序在八个检查点均覆盖完整档案。接受准确的采集覆盖模型比全部未来任务可迁移更窄。独立新工况的样本结论由定理支撑。 [试验](equilibrium/reuse/commission-sample.csv) · [多模块核验](equilibrium/reuse/commission-module-bound.csv)
