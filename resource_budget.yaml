@@ -516,3 +516,9 @@ sparse_regret_selection:
   compute: one CPU process, one BLAS thread, no GPU
   caps: 90 CPU seconds for layout selection and 210 for holdout grading
   verification: 30 exhaustive selection checks, 38 archived numerical panels, 13984 new two-assembly pressure labels
+noisy_overlap_metadata:
+  compute: one CPU process, one BLAS thread, no GPU
+  caps: 90 CPU seconds for calibration, 150 for retrospective holdout grading
+  scope: 38 archived panels, 24 calibration settings, four error bounds, two deterministic stresses and a uniform error envelope
+  verification: enumerate small matching problems, reproduce zero-noise coarse intervals, preserve true pairings and independently graded pressure labels
+  protocol: equilibrium/reuse/noisy-overlap-protocol.md
