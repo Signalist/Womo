@@ -512,3 +512,7 @@ fixed_total_regret:
   compute: one CPU process, one BLAS thread, no GPU
   caps: 150 CPU seconds for the integer-state audit and 60 for the continuous pairing audit
   verification: 60 enumeration comparisons and 8 fixed-layout SPE10 panels
+sparse_regret_selection:
+  compute: one CPU process, one BLAS thread, no GPU
+  caps: 90 CPU seconds for layout selection and 210 for holdout grading
+  verification: 30 exhaustive selection checks, 38 archived numerical panels, 13984 new two-assembly pressure labels
