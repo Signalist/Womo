@@ -227,11 +227,9 @@ def best_scores(circuit, gap, laws=None):
     return informed, midpoint
 
 
-def pressure_witness(circuit, law, target_kind):
-    word = min((word for word in law if sum(word) > 0), key=sum)
-    true = circuit.flow(word)
-    layout = circuit.train_layout()
-    j = layout[0][-1] if target_kind == "crossing" else 0
+def verify_report_pair(true, layout, j, error, lower_cap, upper_cap):
+    """Check an opposite pressure verdict at the same admissible report."""
+    factor = (1 + error) / (1 - error)
     hit = {j, j + 1}
     read = {i for group in layout for i in group}
     completion = [F(0)] * len(true)
@@ -239,10 +237,10 @@ def pressure_witness(circuit, law, target_kind):
         affected = hit.intersection(group)
         assert len(affected) <= 1
         i = next(iter(affected), group[0])
-        completion[i] = sum(true[k] for k in group) * (circuit.factor if affected else 1)
+        completion[i] = sum(true[k] for k in group) * (factor if affected else 1)
     free = min(hit - read or set(range(len(true))) - read)
     completion[free] = 1 - sum(completion)
-    excess = loss(completion[j]) + loss(completion[j+1]) - circuit.cutoff
+    excess = loss(completion[j]) + loss(completion[j+1]) - (1 - 1 / upper_cap)
     assert excess > 0
     blend = min(F(1, 10**6), excess / 8)
     positive = tuple(a + blend * (b - a) for a, b in zip(completion, true, strict=True))
@@ -251,10 +249,19 @@ def pressure_witness(circuit, law, target_kind):
         pressure_by_assembly(q, j)
     for group in layout:
         z, alt = [sum(q[i] for i in group) for q in (true, positive)]
-        report = (1 + circuit.error) * z
-        assert abs(report - alt) <= circuit.error * alt
+        report = (1 + error) * z
+        assert abs(report - alt) <= error * alt
     before, after = (header(q, j) for q in (true, positive))
-    assert before < circuit.cap < after
+    assert before < lower_cap <= upper_cap < after
+    return before, after
+
+
+def pressure_witness(circuit, law, target_kind):
+    word = min((word for word in law if sum(word) > 0), key=sum)
+    true = circuit.flow(word)
+    layout = circuit.train_layout()
+    j = layout[0][-1] if target_kind == "crossing" else 0
+    before, after = verify_report_pair(true, layout, j, circuit.error, circuit.cap, circuit.cap)
     return (
         circuit.width, circuit.budget, circuit.h, float(circuit.error), target_kind, j,
         str(before), str(circuit.cap), str(after),
