@@ -1320,5 +1320,17 @@
     "exact_small_miss_checks": 196,
     "pages": 17,
     "matching_extracted_text_and_60_dpi_pixels": true
+  },
+  "scalar_audit_release": {
+    "archive_sha256": "79dd838b5b7743037e00656f24132de3cd592e9ba8ba9a39efde7a2f6f905f7b",
+    "members": 224,
+    "verified_payloads": 223,
+    "fresh_weather_archives": 185,
+    "fresh_velocity_blocks": 16,
+    "byte_identical_outputs": 8,
+    "independent_directory_replay": "scalar-audit",
+    "previous_cutoff_outputs_byte_identical": 5,
+    "pages": 19,
+    "matching_extracted_text_and_60_dpi_pixels": true
   }
 }

@@ -122,3 +122,5 @@ Barnes、Cameron、Howard 研究给定均值与秩限制的最小 Frobenius 失�
 ## 紧预算下的加权纠错认证
 
 预期短缺已有按阈值最小化的精确形式。金融风险限制审计利用加权抽样和侧信息估计有限总体总量。本文利用阈值把对同预算最优收益无影响的未读窗口移出抽样范围，并将逐窗锐界与任何自适应审计都面临的有限样本辨别障碍相连。两个模拟档案上的成功概率上界取决于可见信息下的允许补全。 [阈值形式](https://sites.math.washington.edu/~rtr/papers/rtr179-CVaR1.pdf) · [金融审计](https://proceedings.mlr.press/v216/shekhar23a.html) · [本稿](paper/icml2027/audit_cutoff.tex)
+
+用逐步收紧的上下界判断均匀随机数是否落在目标值以下，已有 squeeze sampling 前序。本文在按坐标付费的 MAE 校正审计中推导了固定顺序下首次判定的精确期望价格，并构造了同一预算与同一最优对照下整窗读取和逐标量读取的认证功效差距。[Devroye 第 II 章](https://luc.devroye.org/rnbookindex.html) · [构造与实测](paper/icml2027/audit_scalar.tex)

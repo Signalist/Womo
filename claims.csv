@@ -271,3 +271,6 @@ U-Net错位测试沿固定预测对的逐窗凸混合事后最多改进1.12%,VER
 小预算天气与PlanetSWE最优加权收益严格少于总收益,VERIFIED,configs/icml/cutoff_audit.md,cutoff-audit,results/icml/cutoff_audit.json,paper/icml2027/audit_cutoff.tex
 单阈值加权认证通过预设购买和收益门槛,FAILED,configs/icml/cutoff_audit.md,cutoff-audit,results/icml/cutoff_audit.json,paper/icml2027/audit_cutoff.tex
 两份留出流场任意有效128窗审计认证半数同预算最优收益的概率低于3%,VERIFIED,src/cutoff_audit_check.py,indistinguishable-completions,results/icml/cutoff_audit_check.json,paper/icml2027/audit_cutoff.tex
+固定顺序下按逐步缩小的区间计算一次阈值判断的精确平均读价,VERIFIED,configs/icml/scalar_audit.md,scalar-audit,configs/icml/scalar_prices.json,paper/icml2027/audit_scalar.tex
+同一构造上整窗认证半数最优的概率至多2.81%且逐标量读取每次认证至少55.01%,VERIFIED,src/scalar_audit_check.py,constructed-separation,results/icml/scalar_audit_check.json,paper/icml2027/audit_scalar.tex
+预设逐标量读取实用门槛及天气相对优势门槛,FAILED,configs/icml/scalar_audit.md,scalar-audit,results/icml/scalar_audit.json,paper/icml2027/audit_scalar.tex

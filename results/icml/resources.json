@@ -954,5 +954,19 @@
     "velocity_bytes": 25165824,
     "local_cpu_only": true,
     "calibration_archives_reused": true
+  },
+  "scalar_audit": {
+    "gpu_hours": 0,
+    "new_training_runs": 0,
+    "candidate_station_files": 138,
+    "eligible_stations": 40,
+    "weather_file_bytes": 30840439,
+    "velocity_blocks": 8,
+    "velocity_bytes": 25165824,
+    "scalar_cost_each_arm": {
+      "weather": 2676,
+      "shear_flow": 15360,
+      "planetswe": 15360
+    }
   }
 }

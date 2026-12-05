@@ -1,0 +1,34 @@
+{
+  "paid_replay": {
+    "weather": {
+      "windows": 14286,
+      "scalar_cost_per_arm": 2676,
+      "comparisons": 533
+    },
+    "shear_flow": {
+      "windows": 8192,
+      "scalar_cost_per_arm": 15360,
+      "comparisons": 191
+    },
+    "planetswe": {
+      "windows": 8192,
+      "scalar_cost_per_arm": 15360,
+      "comparisons": 197
+    }
+  },
+  "constructed_separation": {
+    "budget": 128,
+    "scalars_per_window": 120,
+    "original_oracle": 32,
+    "alternative_oracle": 65,
+    "affected_windows": 33,
+    "candidate_windows": 8192,
+    "relative_target": 0.5,
+    "full_power_upper": 0.028054030113966826,
+    "scalar_certificate": 0.5501879685004184,
+    "scalar_power_at_target": 1.0,
+    "hidden_coordinates_with_disagreement": 120,
+    "trials": 1280,
+    "overflow_unresolved_checked": 2720
+  }
+}

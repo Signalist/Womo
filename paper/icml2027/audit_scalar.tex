@@ -1,0 +1,38 @@
+\section{What changes when a single scalar can be read?}\label{sec:scalar}
+A weather window has six hidden scalar values, and a flow patch has 120. Suppose we can pay for them individually. We give the auditor the same $mB$ scalar budget as before, credit only fully read windows, and keep the oracle at its original top-$B$ utility. Can learning part of a window help certify the yield from completed ones?
+
+\paragraph{Purchase just enough to resolve a comparison.}
+After a common core, draw a tail index with probability $w_i/W_t$ as in Section~\ref{sec:cutoff-audit}. Independently draw $T$ uniformly between $\max(\ell_i,t)$ and $c_i$. The bit $\mathbf{1}\{y_i>T\}$ has mean equal to the unknown residual total divided by $W_t$. Repeat independently a fixed number $n$ of times. Each new scalar replaces a public disagreement radius with its observed MAE contrast. Stop a comparison when the updated sharp interval lies on one side of $T$. Reuse paid scalars on repeat visits and spend the balance on ranked completions. If cash runs out, count each unresolved comparison as one. The full sequence of latent bits is iid Bernoulli conditional on the core. Imputation can only increase its sum, so inversion of the one-sided binomial test still upper-bounds its mean. Combining the resulting bound with the deterministic top-$B$ bound from the latest intervals gives a lower bound on realized yield. If $W_t=0$, the deterministic excess suffices.
+
+\paragraph{Exact price for a fixed order.}
+Squeezing a uniform random draw between successive bounds is classical \citep{devroye1986}. Its acquisition price here can be computed on any calibration archive. Write $w_{ik}=[c_{ik}-\max(\ell_{ik},t)]_+$ for the width after $k$ revealed scalars. Before any cache reuse, the expected number of scalar reads per comparison is exactly
+\[
+ \frac{1}{W_t}\sum_{i\text{ in tail}}\sum_{k=0}^{m-1}w_{ik}.
+\]
+Indeed, conditional on $i$, the probability of needing read $k+1$ is $w_{ik}/w_{i0}$ by nestedness. While $T$ lies strictly inside the interval, two admissible hidden targets give opposite answers, so no exact test restricted to that order can stop earlier. The endpoints are sharp because the remaining coordinates may all equal the provisional forecast or a maximizing rival. A physical constraint coupling the coordinates would change that conclusion.
+
+\paragraph{A strict separation at the same price.}
+Consider $B=128$, $m=120$, a core of 96 windows with 32 unit gains, and a tail of 8,192 zeros. Two forecasts agree on visible coordinates. The provisional one has hidden vector zero. The rival's positive coordinates have normalized disagreement shares $.24,.24,.14$, with the remaining $.38$ spread equally over 117 coordinates. The hidden targets equal the rival on the 32 positives and the provisional forecast elsewhere. With cutoff zero every initial tail width is one. Changing any 33 tail targets to the rival lifts the oracle from 32 to 65. By the miss-probability bound in Section~\ref{sec:cutoff-audit}, even an auditor free to place all 128 whole-window reads has probability at most $2.81\%$ of certifying half the oracle on the original archive ($\alpha=1/60$).
+
+On this same archive the first three coordinates alone reduce each tail upper endpoint to zero: their shares sum to $.62$, and the remaining share is $.38$. All 1,280 preassigned comparisons therefore resolve to zero within the remaining $32\times120$ scalars. The upper bound on the oracle is at most $32+8192(1-\alpha^{1/1280})$. The 32 collected units certify at least $55.01\%$ of the oracle on every draw. Coverage extends to other admissible targets by the cash-exhaustion rule. This is an existence result with positive disagreement in every coordinate.
+
+\begin{table}[t]
+\caption{Scalar purchases on held-out archives. All arms pay the same total price within a column. Yield and its lower bound are percentages of the whole-window oracle.}
+\label{tab:scalar}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}\toprule
+ & Weather & Shear & PlanetSWE\\\midrule
+Scalar budget & 2,676 & 15,360 & 15,360\\
+Whole-window trials & 111 & 32 & 32\\
+Partial-read trials & 311 & 127 & 133\\\midrule
+Whole yield & 20.29 & 32.55 & 32.74\\
+Partial yield & 17.97 & 36.00 & 33.75\\
+Whole bound, fractional & 10.88 & 1.07 & 1.21\\
+Whole bound, binary & 12.84 & 1.07 & 1.21\\
+Partial bound, binary & 13.30 & 1.34 & 1.25\\
+Partial bound, fewer trials & 12.76 & 1.32 & 1.30\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Which effect transfers?}
+Of 138 locked NOAA station-years for 2024, 40 had eligible windows (14,286 in total). Some stations recur in the 2025 archive. Each simulated archive has 8,192 patches from four trajectories, at $\mathrm{Re}=10^4$, $\mathrm{Sc}=1$ for shear and new times on four PlanetSWE identifiers. In descending order of largest rival disagreement, the mean comparison prices on earlier archives were 1.71, 24.04 and 23.00 scalars. We fixed $n=\max(s,\lfloor .8ms/\text{calibration price}\rfloor)$ with $s=\lfloor B/4\rfloor$. Every planned comparison resolved. On weather the primary arm spent 527 scalars on trials and completed 361 windows in total. The whole-window arm spent 660 on trials and completed 446. With the same binary endpoint the weather bound improved by 0.46 percentage points, while realized yield fell by 2.32 points (Table~\ref{tab:scalar}). Restricting partial trials to the whole arm's count recovered 20.16\% realized yield on weather. All three primary archives missed the joint targets of 50\% certified yield and 90\% retention. The weather arm also missed the locked target of a five-point improvement at equal or greater realized yield. These prices describe access to archived values.

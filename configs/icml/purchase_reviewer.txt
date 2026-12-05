@@ -83,3 +83,9 @@ Run bash configs/icml/channel_analysis.sh cutoff-audit to reconstruct the
 smaller-budget archive, single-cutoff confidence endpoint and diagnostic
 bound on any valid audit's certification power. The checker recomputes paid
 receipts and indistinguishable archive constructions from the saved ledgers.
+
+Run bash configs/icml/channel_analysis.sh scalar-audit to rebuild the three
+calibration prices, fetch the 2024 buoy and held-out flow records, and replay
+the equal-cost comparison. The checker independently reconstructs every
+prefix bound and purchase, inverts the binomial tail, and exercises the
+constructed separation and an audit that exhausts its scalar budget.

@@ -156,9 +156,9 @@ def purchase(data, ranks, b, t, draws, thresholds, whole):
     if whole and mass:
         endpoint = min(deterministic, baseline+mass*kl_upper(np.clip(np.mean(fractions),0,1),len(trace),ALPHA))
     def certified(value):
-        return min(1.,obtained/value) if value else 1.
+        return float(min(1.,obtained/value)) if value else 1.
     report = dict(trials=len(trace),hits=sum(row[2]==1 for row in trace),unresolved=sum(row[2]<0 for row in trace),
-                  unique_trial_windows=len(set(draws)),trial_scalars=int(audit_spent),scalar_cost=meter.spent,
+                  unique_trial_windows=len(set(draws)),trial_scalars=int(audit_spent),scalar_cost=int(meter.spent),
                   completed=int(done.sum()),obtained=obtained,upper=float(endpoint),certificate=certified(endpoint),
                   binomial_certificate=certified(bin_upper))
     return report,trace,(meter.depth,lower,upper)
