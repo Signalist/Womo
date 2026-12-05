@@ -105,7 +105,8 @@ class PairEnvelope:
         self.forced = np.asarray(forced, dtype=float).T
         self.touched = np.asarray(touched, dtype=float).T
 
-    def energy(self, lower, upper):
+    def projection(self, lower, upper):
+        """Bounds on each target flow and their sum, after enforcing total flow."""
         lo = np.maximum(np.atleast_2d(lower), 0)
         hi = np.minimum(np.atleast_2d(upper), 1)
         if self.has_rest:
@@ -116,6 +117,10 @@ class PairEnvelope:
         lx, ly, ls = lower.transpose(2, 0, 1)
         ux, uy, us = upper.transpose(2, 0, 1)
         small, large = np.maximum(ls, lx + ly), np.minimum(us, ux + uy)
+        return lx, ly, ux, uy, small, large
+
+    def energy(self, lower, upper):
+        lx, ly, ux, uy, small, large = self.projection(lower, upper)
         x = np.clip(small / 2, np.maximum(lx, small - uy), np.minimum(ux, small - ly))
         left, right = np.maximum(lx, large - uy), np.minimum(ux, large - ly)
         assert (small <= large + 1e-10).all() and (left <= right + 1e-10).all()
