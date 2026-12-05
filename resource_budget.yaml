@@ -540,3 +540,9 @@ safe_variable_throttle_identification:
   scope: multiple common strengths at four and eight ports, four sizes and five pressure caps, 16-world adaptive depth search
   result: measure the headroom needed to restore identifiability under 0.25 percent error and verify every reachable calibration pressure limit
   protocol: equilibrium/reuse/safe-throttle-protocol.md
+throttle_actuation_error:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 90 CPU seconds per run
+  scope: one 16-branch family, four steady calibration caps, six actuator-error levels, exact bounds on continuous strength and pressure intervals
+  decision: separate failure of specific probe schedules from a certificate for all adaptive common-strength settings
+  protocol: equilibrium/reuse/throttle-actuation-error-protocol.md
