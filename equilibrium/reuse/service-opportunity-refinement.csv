@@ -1,0 +1,11 @@
+cohort,family,section,anchors,leaves,constrained_layout_checks,lower_halfunits,attained_saving_halfunits,possible_saving_halfunits,exclude_5pct,exclude_one_credit_over_5
+original,SPE10,60,2:1:3,8,740,592,0,192,0,0
+original,SPE10,74,15:16:14,8,740,192,0,448,0,0
+new-window,SPE10,4,0:1:2,8,740,898,24,27,1,0
+new-window,SPE10,14,3:2:4,8,740,982,54,54,0,0
+new-window,SPE10,54,8:7:6,8,740,634,24,183,0,0
+new-window,SPE10,78,18:19:23,8,740,733,0,27,1,0
+new-window,SPE10,84,3:2:4,8,740,256,0,384,0,0
+new-window,Herten,section4.vti,14:15:16,8,740,240,0,400,0,0
+new-spatial,SPE10,47,23:22:21,8,740,577,6,69,0,0
+new-spatial,SPE10,81,11:12:9,8,740,592,0,192,0,0

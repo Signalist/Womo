@@ -4,12 +4,13 @@ import argparse
 from collections import defaultdict
 import csv
 from functools import cache
+from itertools import product
 import json
 from pathlib import Path
 
 import numpy as np
 
-from cap_averaging import panels
+from cap_averaging import M, panels
 from commission_information import placement_value
 from paired_record_queries import CAPS, ERROR
 from saigup_inlet import ROOT
@@ -25,26 +26,41 @@ PATTERNS = ("center", "high", "low")
 GUARD = 2e-12
 
 
-def covered_prefix(q, budget):
+def allowed_tiles(status):
+    m = len(status)
+    tiles = np.ones((m, 3), dtype=bool)
+    for i in range(m):
+        tiles[i, FREE] = status[i] != 1
+        tiles[i, SINGLE] = status[i] != -1
+        tiles[i, DOUBLE] = i + 1 < m and not np.any(status[i:i+2] == -1)
+    return tiles
+
+
+def covered_prefix(q, budget, tiles):
     """Maximal nominal mass covered by at most k meters on each prefix."""
     rows, m = q.shape
-    best = np.zeros((m + 1, budget + 1, rows))
+    best = np.full((m + 1, budget + 1, rows), -np.inf)
+    best[0] = 0.
     for end in range(1, m + 1):
-        best[end] = best[end-1]
+        if tiles[end-1, FREE]:
+            best[end] = best[end-1]
         for width in (SINGLE, DOUBLE):
-            if width <= end:
+            if width <= end and tiles[end-width, width]:
                 added = q[:, end-width:end].sum(axis=1)
                 best[end, 1:] = np.maximum(best[end, 1:], best[end-width, :-1] + added)
     return best
 
 
 class Reserve:
-    def __init__(self, q, budget):
+    def __init__(self, q, budget, status=None):
         self.q = q
         self.budget = budget
-        self.left = covered_prefix(q, budget)
-        self.right = covered_prefix(q[:, ::-1], budget)[::-1]
-        self.common = np.maximum(0., 1 - self.left[-1] - GUARD)
+        if status is None:
+            status = np.zeros(q.shape[1], dtype=int)
+        self.tiles = allowed_tiles(status)
+        self.left = covered_prefix(q, budget, self.tiles)
+        self.right = covered_prefix(q[:, ::-1], budget, allowed_tiles(status[::-1]))[::-1]
+        self.common = np.clip(1 - self.left[-1] - GUARD, 0., 1.)
 
     @cache
     def after(self, first, last, groups, conditioned):
@@ -55,7 +71,7 @@ class Reserve:
         for k in range(len(groups), self.budget + 1):
             remaining = k - len(groups)
             rest = np.max(self.left[first, :remaining+1] + self.right[last, remaining::-1], axis=0)
-            reserve[k] = np.maximum(0., 1 - rest - mass - GUARD)
+            reserve[k] = np.clip(1 - rest - mass - GUARD, 0., 1.)
             assert np.all(reserve[k] >= self.common[k] - 4e-15)
         return reserve
 
@@ -110,7 +126,7 @@ def local_terms(cover, p, r, cap):
     for i in range(m):
         for current in KINDS:
             end = i + max(1, current)
-            if end > m:
+            if end > m or not cover.tiles[i, current]:
                 continue
             internal = np.array([
                 local_counts(cover, p, r, cap, i, end, ((i, end),), i, conditioned)
@@ -121,7 +137,7 @@ def local_terms(cover, p, r, cap):
                     scores[:, :, :, i, prior, current] = internal
                     continue
                 start = i - max(1, prior)
-                if start < 0:
+                if start < 0 or not cover.tiles[start, prior]:
                     continue
                 groups = ((start, i),) * bool(prior) + ((i, end),) * bool(current)
                 crossing = np.array([
@@ -152,18 +168,24 @@ def nominal_bill(p, q, r, cap, layout):
     return lower2, upper2, decisions
 
 
-def best_by_budget(terms, m, states):
+def best_by_budget(terms, m, states, tiles=None):
+    if tiles is None:
+        tiles = np.ones((m, 3), dtype=bool)
     options = []
     for budget in range(terms.shape[1]):
         patterns = []
         for j, by_mode in enumerate(terms[:, budget]):
             count, _, layout = optimize_path(m, budget, (SINGLE, DOUBLE),
-                                             lambda i, a, b: int(by_mode[i, a, b]))
+                                             lambda i, a, b: int(by_mode[i, a, b]) if tiles[i, b] else -1000000)
+            if count < 0:
+                break
             bill2 = 2 * budget * states + 3 * ((m-1) * states - count)
             patterns.append((bill2, j, layout))
-        bound, sign, nomination = max(patterns, key=lambda item: (item[0], -item[1]))
-        options.append((bound, budget, sign, nomination))
-    return min(options), options
+        if patterns:
+            assert len(patterns) == len(SIGNS)
+            bound, sign, nomination = max(patterns, key=lambda item: (item[0], -item[1]))
+            options.append((bound, budget, sign, nomination))
+    return min(options) if options else None, options
 
 
 def audit_small(out):
@@ -259,6 +281,86 @@ def nominal(archive, out):
     (out / "service-opportunity-lock.json").write_text(json.dumps(frozen, separators=(",", ":")) + "\n")
 
 
+def constrained_nominee(q, p, r, cap, budget, anchors, signs):
+    status = np.zeros(q.shape[1], dtype=int)
+    status[list(anchors)] = signs
+    cover = Reserve(q, budget, status)
+    if not np.any(np.isfinite(cover.left[-1, budget])):
+        return None
+    scores = local_terms(cover, p, r, cap)
+    bound, _ = best_by_budget(scores[1], q.shape[1], len(p), cover.tiles)
+    return bound
+
+
+def constrained_small_check():
+    """Check both budget and score against all layouts in each partition leaf."""
+    rng = np.random.default_rng(20261207)
+    n, m, budget = 3, 10, 3
+    q = rng.random((n, m))
+    q /= q.sum(axis=1, keepdims=True)
+    p, r = np.ones(n), 1.8
+    cap = p + r * np.array([.3, 2., 7.]) / m**2
+    layouts = enumerate_layouts(m, budget)
+    anchors = (1, 4, 6)
+    witnessed = [(layout, int(nominal_bill(p, q, r, cap, layout)[0].sum())) for layout in layouts]
+    counts = 0
+    for signs in product((-1, 1), repeat=len(anchors)):
+        candidates = []
+        for layout, price in witnessed:
+            measured = set().union(*layout)
+            if all((j in measured) == (sign == 1) for j, sign in zip(anchors, signs, strict=True)):
+                candidates.append(price)
+        answer = constrained_nominee(q, p, r, cap, budget, anchors, signs)
+        assert answer is not None and answer[0] <= min(candidates)
+        counts += len(candidates)
+    assert counts == len(layouts)
+    return counts
+
+
+def refine(archive, out):
+    small_count = constrained_small_check()
+    with (out / "service-opportunity-sections.csv").open() as stream:
+        initial = {
+            tuple(row[k] for k in ("cohort", "family", "section")): row
+            for row in csv.DictReader(stream)
+            if row["possible_saving_halfunits"] != row["attained_saving_halfunits"]
+        }
+    rows, frozen = [], []
+    for co, family, section, make_net in panels(archive):
+        key = co, family, section
+        if key not in initial:
+            continue
+        previous = initial.pop(key)
+        p, q = map(np.array, zip(*(flow(make_net(banks)) for banks in SERVICE), strict=True))
+        q /= q.sum(axis=1, keepdims=True)
+        r = make_net(SERVICE[0])[-1]
+        cap = p + r * CAPS[0] / q.shape[1]**2
+        anchors = tuple(np.argsort(-q.mean(axis=0), kind="stable")[:3])
+        leaves = [constrained_nominee(q, p, r, cap, 8, anchors, pattern)
+                  for pattern in product((-1, 1), repeat=3)]
+        leaves = [leaf for leaf in leaves if leaf is not None]
+        cost_lower = max(int(previous["all_layouts_lower_halfunits"]), min(x[0] for x in leaves))
+        scored = [one_layout(p, q, r, cap, x[-1]) for x in leaves]
+        assert all(cost_lower <= sum(x["lower2"]) for x in scored)
+        nominee = min(scored, key=lambda x: (sum(x["upper2"]), x["layout"]))
+        ref_lo, ref_hi = int(previous["reference_lower_halfunits"]), int(previous["reference_upper_halfunits"])
+        best_saving = max(int(previous["attained_saving_halfunits"]), ref_lo - sum(nominee["upper2"]))
+        upper_gain = ref_hi - cost_lower
+        assert 0 <= best_saving <= upper_gain
+        rows.append((*key, ":".join(map(str, anchors)), len(leaves), small_count,
+                     int(cost_lower), best_saving, int(upper_gain), int(20*cost_lower > 19*ref_hi),
+                     int(5 * upper_gain < 2)))
+        frozen.append((*key, nominee))
+    assert not initial
+    write_rows(out / "service-opportunity-refinement.csv",
+               "cohort family section anchors leaves constrained_layout_checks lower_halfunits "
+               "attained_saving_halfunits possible_saving_halfunits exclude_5pct exclude_one_credit_over_5",
+               rows)
+    (out / "service-opportunity-refinement-lock.json").write_text(
+        json.dumps(frozen, separators=(",", ":")) + "\n"
+    )
+
+
 def audit_pressure(output):
     frozen = json.loads((output / "service-opportunity-lock.json").read_text())
     truth = {}
@@ -275,6 +377,11 @@ def audit_pressure(output):
             key = tuple(row[k] for k in ("cohort", "family", "section", "banks"))
             assert key not in prices
             prices[key] = float(row["lower"]), float(row["upper"])
+    refined_file = output / "service-opportunity-refinement-lock.json"
+    if refined_file.exists():
+        refinements = {tuple(key): result for *key, result in json.loads(refined_file.read_text())}
+    else:
+        refinements = {}
     seen = []
     for *key, facts in frozen:
         r, p = facts["r"], np.array(facts["p"])
@@ -286,7 +393,10 @@ def audit_pressure(output):
         cap = p + r * CAPS[0] / M**2
         labels = np.where(panel[:, :, 2:] < cap[:, None, None], 1, -1)
         np.testing.assert_array_equal(labels[:, :, 0], labels[:, :, 1])
-        for rule, result in facts["comparisons"].items():
+        comparisons = facts["comparisons"]
+        if tuple(key) in refinements:
+            comparisons["refined-nominee"] = refinements.pop(tuple(key))
+        for rule, result in comparisons.items():
             d = np.array(result["certificates"])
             assert np.all((d == 0) | (d == labels[None, :, :, 0]))
             lower = np.array(result["lower2"]) / 2
@@ -296,20 +406,20 @@ def audit_pressure(output):
                 np.testing.assert_array_equal(np.column_stack([lower, upper]), old)
             for i, tag in enumerate(banks):
                 seen.append((*key, tag, rule, lower[i], upper[i], int(np.count_nonzero(d[0, i]))))
-    assert not truth and not prices
+    assert not truth and not prices and not refinements
     write_rows(output / "service-opportunity-audit.csv",
                "cohort family section banks rule witnessed_cost guaranteed_cost guaranteed_verdicts", seen)
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("mode", choices=("nominal", "audit"))
+    cli.add_argument("mode", choices=("nominal", "refine", "audit"))
     cli.add_argument("--archive", type=Path)
     cli.add_argument("--output", type=Path, default=ROOT)
     args = cli.parse_args()
     if args.mode == "audit":
         audit_pressure(args.output)
     elif args.archive is None:
-        cli.error("nominal mode requires --archive")
+        cli.error("nominal and refine modes require --archive")
     else:
-        nominal(args.archive, args.output)
+        {"nominal": nominal, "refine": refine}[args.mode](args.archive, args.output)
