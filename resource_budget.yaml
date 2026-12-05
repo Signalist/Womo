@@ -552,3 +552,9 @@ local_pressure_single_valve:
   scope: exact midpoint readout and sign thresholds in five sizes, independently solved graphs, and a retrospective five-closure figure audit
   decision: measure where a single-valve excitation can distinguish the hidden links under bounded setting, sensor, and common-reference errors
   protocol: equilibrium/reuse/local-pressure-protocol.md
+outlet_regime_mixture:
+  compute: one CPU process, one BLAS thread, no GPU
+  caps: 120 CPU seconds for exact calibration, 300 for dual-reference holdout and grading
+  scope: 38 existing geometries, 24 calibration states, 28 new two-bank and eight new four-bank settings per geometry
+  decision: compare exact worst-regime regret with mean-score installation and fixed lower-order midpoint controls
+  protocol: equilibrium/reuse/outlet-mixture-protocol.md
