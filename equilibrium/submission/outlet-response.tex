@@ -1,0 +1,39 @@
+\subsection{When pressure calibration transfers across outlet closures}
+\label{app:outlet-response}
+A shared outlet chamber has one head even when its downstream valve is shut. Its outlet contacts can still exchange flow within the chamber. Assume a connected passive linear network with no shunts, a single source, and $n$ outlet chambers. Each chamber has a positive reduced coupling to the source. Open chambers share the zero head. Closed chambers float at zero net flow. We study nominal transfer across closure sets. The conductivities, inlet contacts and source flow remain fixed. Independent pressure solves grade the subsequent changes to the inlet contacts.
+
+\paragraph{Recovering the transfer law.}
+Ground the open chambers and normalize the source head to one for the derivation. Let $Y$ denote the chamber block of the terminal admittance after eliminating interior nodes \citep{dorfler2013kron}. Let $-y_i<0$ be the entry coupling the source to chamber $i$. For an all-open source conductance $g_0=1/P_0$, the conductance decrement under closing $T$ is
+\[
+ d(T)=g_0-g(T)=\mathbf 1^\top H_{TT}^{-1}\mathbf 1,
+ \quad H_{ij}=Y_{ij}/(y_i y_j).
+\]
+Indeed the floating head solves $Y_{TT}h_T=y_T$. Substituting it into the source current gives $y_T^\top h_T$. The matrix $H$ is positive definite with nonpositive off-diagonals. A single closure gives $H_{ii}=1/d(\{i\})$. Writing $d=d(\{i,j\})$, each pair gives the unique nonpositive solution
+\[
+ H_{ij}=\frac{1-\sqrt{(dH_{ii}-1)(dH_{jj}-1)}}{d}.
+\]
+This follows from $d=(H_{ii}+H_{jj}-2H_{ij})/(H_{ii}H_{jj}-H_{ij}^2)$. The other root is positive. Thus one fully open test and all one- and two-chamber closures recover the nominal pressure at every nonempty outlet configuration. These pressures are measured at unit flow. The calibration requires $1+n+\binom{n}{2}$ scalar pressure reports from the same source gauge.
+
+The vector of inlet flows at unit source head is affine in the chamber heads. Write it as $v(T)=v_0+W_{:,T}H_{TT}^{-1}\mathbf 1$, absorbing the positive diagonal rescaling into $W$. The all-open inlet profile gives $v_0$. Single closure $i$ gives $W_{:,i}=(v(\{i\})-v_0)/d(\{i\})$. Multiply each measured inlet profile by its simultaneous conductance to convert unit-flow readings to unit-head readings. The predicted unit-flow profile is $v(T)/g(T)$. Measuring $n+1$ complete inlet profiles suffices in addition to the pressure readings.
+
+\paragraph{Pressure reports required for arbitrary transfer.}
+For $n\ge3$, every method that recovers the full pressure catalogue of arbitrary positive shared-chamber networks from exact scalar pressure queries needs at least $n(n+1)/2$ queries in the worst case. Consider complete terminal graphs on the source and $n$ chambers. Their positive edge weights form an open set of that dimension. The full catalogue identifies the weights: the calibration recovers $H$, then the zero row sums give $Hy=\mathbf 1$ and $Y=\operatorname{diag}(y)H\operatorname{diag}(y)$. For each fixed query sequence shorter than the dimension, its response map is analytic. Near any point of locally maximal rank its constant-response set has positive dimension. A generic weight vector belongs to a maximal-rank region for every such sequence, since the masks and hence the sequences are finite. Other weights on the local constant-response set of the realized sequence produce the same adaptive transcript. Their full catalogues differ. The construction above uses just one more query than this lower bound.
+
+\paragraph{A necessary conservation check and a precision limit.}
+With every chamber closed, the true conductance and inlet currents vanish. The recovered model must satisfy $g_0=\mathbf 1^\top H^{-1}\mathbf 1$ and $v_0+WH^{-1}\mathbf 1=0$. These checks require no additional experiments. A common gain error on the pressure gauge rescales the predicted pressure and preserves the predicted inlet flow fractions. Distinct pressure errors can alter the small decrement $d_i=g_0-g_i$. With a separate relative bound $e$ on each pressure, the all-open and single-closure pressure intervals can intersect when $e\ge d_i/(g_0+g_i)$. Thus even strictly positive single-closure effects may be unresolved in a bounded-error experiment.
+
+\paragraph{Independent contacts can hide higher-order responses.}
+Consider instead an operation that seals each contact of a selected bank independently. In each of two networks, two positive stars connect an upstream plenum to the banks. A star of mode $t\in\{1,2,3,4\}$ has feed conductance $w$ and one contact per bank of conductance $w/t$. With $k$ open banks it contributes $wk/(k+t)$ to the plenum conductance. Choose signed weights by partial fractions so the difference of the two plenum conductances is
+\[
+  \sum_{t=1}^4 w_t\frac{k}{k+t}
+   =\frac{k(k-6)(k-7)(k-8)}{(k+1)(k+2)(k+3)(k+4)}.
+\]
+The coefficients $w_t=\prod_{j=6}^8(-t-j)/\prod_{s\ne t}(s-t)$ alternate in sign. Assign positive coefficients to the first network and magnitudes of negative coefficients to the second. Feed each plenum through 24 equal inlet contacts, giving identical inlet profiles at unit flow. Adding an equal series pressure drop preserves pressure agreement for all zero, one and two bank closures. The pressures at five or one open bank differ. A cap between them gives opposite verdicts. This exact counterexample does not depend on pressure noise or fitting. It shows why the field boundary semantics are part of the information assumption. The two conductance assemblies verify the example for all eight open bank counts.
+
+
+\paragraph{Matched closure semantics and held-out deployment.}
+We lock predictions and layouts using 37 calibration settings on each of 38 archived Darcy sections. Nine full inlet profiles and the 37 pressures cost 253 scalar reports. The earlier 24 full profiles cost 600 reports and require 13 fewer settings. Under equal scalar prices, the calibration saving survives when a setting costs less than $347/13$ scalar reports. The largest calibration pressure was $2.237$ times the all-open pressure on the archived interface.
+
+For the shared-chamber interface, 37 sections meet the $2\times10^{-8}$ prediction tolerance over all 56 five-open configurations. One section fails positive definiteness with unrounded numerical pressures. For the eight one-open configurations, 36 sections meet the tolerance. The additional section misses in relative pressure by at most $5.65\times10^{-8}$. On the independently sealed interface, the model from unrounded inputs fits 36 sections for the five-open catalogue and 20 for the one-open catalogue. The maximum relative pressure errors among the fitted sections are $16.7\%$ and $44.0\%$, respectively. At $0.25\%$ pressure error, the two frozen error patterns leave zero and two usable predictions for the five-open catalogue and zero for the one-open catalogue. The selected layout falls back to the previous full-calibration layout on invalid predictions.
+
+On the independently sealed interface, 55,936 new pressure verdicts agree between fixed-head and fixed-flow assemblies, and common adverse reports attain all 21,888 billed counts. In the five-open catalogue, the model using unrounded pressures reduces online costs relative to the strongest archived rule in SPE10, Herten and Descalvado by $1.15\%$, $0.83\%$ and $0.24\%$. In the one-open catalogue the costs decrease by $1.83\%$ in SPE10 and increase by $1.33\%$ and $2.66\%$ in the aquifers. No family reaches the registered $5\%$ saving. The comparison uses separate nominal pressure prediction and inlet-throttle grading. Run \texttt{outlet\_response.py} in \texttt{lock} and \texttt{grade} modes to reproduce these checks.
