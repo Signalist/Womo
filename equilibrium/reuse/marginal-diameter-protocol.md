@@ -7,3 +7,5 @@ Test extension to multilevel flows separately. For exchangeable laws on n equisp
 Use one CPU process and one BLAS thread and a 120 CPU second cap. Scope all field and cost statements to the proved observation and score models.
 
 Place a separator between the direct and complemented trains within each module as well. Without it, a full window crossing the complement transition can contain an odd number of complemented bits and invert the favorable parity. Use guard mass 7/4 times the normalized variable-port mean and renormalize the common total. This correction is registered before either optimization runs.
+
+After the binary and ternary contrasts first separated numerically, add a constructive multilevel limit check. Start from two consecutive uniform compositions and remove each proper marginal by commuting replacement operators, using the largest alphabet coordinate as the replacement. Verify exact signed masses for n=2,4,6 and lower slice sums h=3,6,10. This verification tests a derived formula and does not change the numerical threshold grid or its selected hydraulic witness. Preserve a flag for LP dual certificates that cannot be recovered exactly.
