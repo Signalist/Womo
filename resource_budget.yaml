@@ -630,3 +630,9 @@ service_opportunity:
   scope: all static layouts of up to eight mixed meters on 46 sections and 16 recorded service states
   decision: test whether a nominal-field certificate can exclude 5% online savings even with free perfect commissioning
   protocol: equilibrium/reuse/service-opportunity-protocol.md
+pressure_response_queries:
+  compute: one CPU worker and one BLAS thread
+  caps: 180 CPU seconds for nominal tables and 300 for independent pressure reference
+  scope: four throttle multipliers on four six-bank settings in 46 numerical sections
+  decision: compare the original envelope and the diagonal and selectively coupled two-port pressure interfaces
+  protocol: equilibrium/reuse/pressure-response-queries-protocol.md
