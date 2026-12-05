@@ -612,3 +612,9 @@ pressure_resolution:
   scope: positive resolved pressure bands on reflected trains and 46 archived calibrations
   decision: bound width-dependent joint ambiguity with a pressure margin and measure whether it persists
   protocol: equilibrium/reuse/pressure-resolution-protocol.md
+paired_record_queries:
+  compute: one CPU process and one BLAS thread
+  caps: 90 CPU seconds for the exact audit, 180 for calibration, and 240 for locked service
+  scope: selective record linking on 46 calibration panels with independent seven-bank pressure labels
+  decision: test whether certification for the layout needs fewer paid links than identifying the scores
+  protocol: equilibrium/reuse/paired-record-queries-protocol.md
