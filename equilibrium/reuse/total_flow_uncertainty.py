@@ -3,7 +3,7 @@
 import argparse
 from collections import defaultdict
 import csv
-from itertools import combinations
+from itertools import combinations, product
 import json
 from pathlib import Path
 
@@ -72,13 +72,9 @@ def verify_extrema():
     print(f"Verified both endpoints against full flow coordinates on {checked} targets.")
 
 
-def run(archive, out):
+def locked_panels(archive):
     records = json.loads((ROOT / "conservation-placement-lock.json").read_text())
     locked = {(r["cohort"], r["family"], r["section"]): r for r in records}
-    with (ROOT / "conservation-placement-settings.csv").open() as f:
-        previous = {(r["cohort"], r["family"], r["section"], r["rule"], r["banks"]): int(r["full"])
-                    for r in csv.DictReader(f)}
-    summary, settings, changes = defaultdict(lambda: np.zeros(4, dtype=int)), [], []
     for key, make_net, dense, truth in sections(archive, locked, references=True):
         p, q, r = panel(make_net, TEST)
         cap = p + 2 * r / M**2
@@ -86,13 +82,27 @@ def run(archive, out):
         reference = np.array([[truth[key[2], bank][j] for j in range(M-1)] for bank in banks])
         labels = reference[:, :, 0]
         np.testing.assert_allclose(np.broadcast_to(cap[:, None], labels.shape), reference[:, :, 2], rtol=2e-8)
+        assert np.array_equal(labels, np.where(reference[:, :, 1] <= reference[:, :, 2], 1, -1))
         selected = tuple(map(tuple, locked[key]["selected"]))
+        yield key, (dense, selected), p, q, r, cap, banks, reference
+
+
+def readings(q, layout):
+    return np.stack([q[:, list(g)].sum(axis=1) for g in layout], axis=1) if layout else q[:, :0]
+
+
+def run(archive, out):
+    with (ROOT / "conservation-placement-settings.csv").open() as f:
+        previous = {(r["cohort"], r["family"], r["section"], r["rule"], r["banks"]): int(r["full"])
+                    for r in csv.DictReader(f)}
+    summary, settings, changes = defaultdict(lambda: np.zeros(4, dtype=int)), [], []
+    for key, layouts, p, q, r, cap, banks, reference in locked_panels(archive):
+        labels = reference[:, :, 0]
         solved = {}
-        for rule, layout in (("original", dense), ("selected", selected)):
+        for rule, layout in zip(("original", "selected"), layouts, strict=True):
             if layout not in solved:
-                values = np.stack([q[:, list(g)].sum(axis=1) for g in layout], axis=1) if layout else q[:, :0]
                 envelope = TotalFlowEnvelope(M, layout)
-                low, high = bounds(values, PRIMARY, "relative", True)
+                low, high = bounds(readings(q, layout), PRIMARY, "relative", True)
                 steps = []
                 for tolerance in TOLERANCES:
                     factor = (1 + tolerance) / (1 - tolerance)
@@ -134,10 +144,58 @@ def run(archive, out):
                "energy_lower energy_upper", changes)
 
 
+def witness(archive, out):
+    with (out / "total-flow-uncertainty-settings.csv").open() as f:
+        guarantees = {}
+        for row in csv.DictReader(f):
+            key = (row["cohort"], row["family"], row["section"], row["rule"],
+                   float(row["total_tolerance"]), row["banks"])
+            guarantees[key] = int(row["certified_pass"]) + int(row["certified_reject"])
+    signs = tuple(product((0, -1, 1), repeat=2))
+    rows = []
+    totals = defaultdict(lambda: np.zeros(2, dtype=int))
+    for key, layouts, p, q, r, cap, banks, reference in locked_panels(archive):
+        cache = {}
+        for rule, layout in zip(("original", "selected"), layouts, strict=True):
+            if layout not in cache:
+                envelope = TotalFlowEnvelope(M, layout)
+                values = readings(q, layout)
+                trajectories = []
+                for tolerance in TOLERANCES:
+                    counts = []
+                    for total_sign, branch_sign in signs:
+                        report = 1 + total_sign * tolerance
+                        lower, upper = bounds(values * (1 + branch_sign * PRIMARY), PRIMARY, "relative", False)
+                        energies = envelope.ratios(lower, upper, report / (1 + tolerance), report / (1 - tolerance))
+                        verdict = pressure_verdict(energies, p[:, None], r[:, None], cap[:, None])
+                        assert np.all((verdict == 0) | (verdict == reference[:, :, 0]))
+                        counts.append(np.count_nonzero(verdict, axis=1))
+                    indices = np.argmin(counts, axis=0)
+                    trajectories.append([(*signs[k], counts[k][i]) for i, k in enumerate(indices)])
+                cache[layout] = trajectories
+            for tolerance, results in zip(TOLERANCES, cache[layout], strict=True):
+                for bank, (total_sign, branch_sign, achieved) in zip(banks, results, strict=True):
+                    guarantee = guarantees[(*key, rule, tolerance, bank)]
+                    assert guarantee <= achieved
+                    lower = 2 * len(layout) + 3 * (M-1 - achieved)
+                    upper = 2 * len(layout) + 3 * (M-1 - guarantee)
+                    rows.append((*key, rule, tolerance, bank, total_sign, branch_sign, lower / 2, upper / 2))
+                    totals[key[:2] + (rule, tolerance)] += [lower, upper]
+    write_rows(out / "total-flow-witness-settings.csv",
+               "cohort family section rule total_tolerance banks total_sign branch_sign cost_lower cost_upper", rows)
+    write_rows(out / "total-flow-witness-summary.csv",
+               "cohort family rule total_tolerance online_cost_lower online_cost_upper",
+               [(*key, *(costs / 2)) for key, costs in totals.items()])
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT)
+    parser.add_argument("--witness", action="store_true")
     args = parser.parse_args()
-    verify_extrema()
-    run(args.archive, args.output)
+    if args.witness:
+        witness(args.archive, args.output)
+    else:
+        verify_extrema()
+        run(args.archive, args.output)
