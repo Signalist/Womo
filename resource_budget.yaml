@@ -558,3 +558,9 @@ outlet_regime_mixture:
   scope: 38 existing geometries, 24 calibration states, 28 new two-bank and eight new four-bank settings per geometry
   decision: compare exact worst-regime regret with mean-score installation and fixed lower-order midpoint controls
   protocol: equilibrium/reuse/outlet-mixture-protocol.md
+outlet_closure_response:
+  compute: one CPU process, one BLAS thread, no GPU
+  caps: 120 CPU seconds for calibration and 300 for dual-reference holdout
+  scope: 38 archive sections, 37 calibration settings, 56 five-bank and eight one-bank holdout settings
+  decision: check exact reciprocal closure transfer, sensitivity to pressure errors, and online cost against frozen controls
+  protocol: equilibrium/reuse/outlet-response-protocol.md
