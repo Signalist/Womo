@@ -1,0 +1,22 @@
+{
+  "exhaustive_cases": 324,
+  "strict_screen_cases": 60,
+  "cal": {
+    "reconstructed_decisions": 2976,
+    "windows": 744,
+    "windows_excluding_tied_switch": 744,
+    "windows_always_permitting_positive_oracle": 744,
+    "exact_one_packet_ceiling_zero": true
+  },
+  "test": {
+    "reconstructed_decisions": 2976,
+    "windows": 744,
+    "windows_excluding_tied_switch": 744,
+    "windows_always_permitting_positive_oracle": 744,
+    "exact_one_packet_ceiling_zero": true
+  },
+  "screen": {
+    "reconstructed_decisions": 1240,
+    "windows": 620
+  }
+}

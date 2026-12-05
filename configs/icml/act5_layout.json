@@ -1,0 +1,92 @@
+{
+  "records": {
+    "Agar_Targets_Adaptive.mat": {
+      "path": "Adaptive_Patterns/Agar_Targets_Adaptive.mat",
+      "repository": "orajabi/ACT5-Dataset",
+      "revision": "8529ba903b06d7aab3b354cecd591f6ad83af120",
+      "frames": 500,
+      "bytes": 7643190,
+      "sha256": "92a9a1ec4a4dc989cf6226b501979219dc5975ff884373ac43d6e425486aebd2"
+    },
+    "Agar_Targets_Adjacent_Pair_Drive.mat": {
+      "path": "Adaptive_Patterns/Agar_Targets_Adjacent_Pair_Drive.mat",
+      "repository": "orajabi/ACT5-Dataset",
+      "revision": "8529ba903b06d7aab3b354cecd591f6ad83af120",
+      "frames": 500,
+      "bytes": 7646262,
+      "sha256": "a910a98838efe489431dea14946e21004e66930863227afd97f2b7c88af2a644"
+    },
+    "Agar_Tragets_Trigonometric.mat": {
+      "path": "Adaptive_Patterns/Agar_Tragets_Trigonometric.mat",
+      "repository": "orajabi/ACT5-Dataset",
+      "revision": "8529ba903b06d7aab3b354cecd591f6ad83af120",
+      "frames": 500,
+      "bytes": 7634123,
+      "sha256": "6439a9245a50c789f04f9a80765cd9f92e71ff57c3828818fa22f27ed00e34b4"
+    },
+    "ACT5_05282021_100_1targ_haar_gr.mat": {
+      "path": "ACT5_05282021_100_1targ_haar_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 762851,
+      "sha256": "136e2cba0b56660c3b946fc2f9ce8ab4c542f6c18ab63d2b64e7140690ccd7f3"
+    },
+    "ACT5_05282021_100_1targ_opt_gr.mat": {
+      "path": "ACT5_05282021_100_1targ_opt_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 770599,
+      "sha256": "789a3429523f381431a157820e39a9c7648539e8302b8b9fe19d45ecdd9f1784"
+    },
+    "ACT5_05282021_100_1targ_trig_gr.mat": {
+      "path": "ACT5_05282021_100_1targ_trig_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 764605,
+      "sha256": "49b3c0d7c552b749c6c84d0c681657f78d6b88bb5fcd40edaebd2005cbb20cad"
+    },
+    "ACT5_05282021_100_2targ_haar_gr.mat": {
+      "path": "ACT5_05282021_100_2targ_haar_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 762929,
+      "sha256": "b572de3511e930747e40305188c4d93180fc1036a25daa0240cd5aceae94dd20"
+    },
+    "ACT5_05282021_100_2targ_opt_gr.mat": {
+      "path": "ACT5_05282021_100_2targ_opt_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 770340,
+      "sha256": "86bd1263ba4227ddb1d8c6e9e612bd38d2d0f2d161096d82d746b674f5e36422"
+    },
+    "ACT5_05282021_100_2targ_trig_gr.mat": {
+      "path": "ACT5_05282021_100_2targ_trig_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 764767,
+      "sha256": "a91db87fab2f86ce6c5fcadb951fd13b54b8d10f27b5a2b85925d54ca621bd6d"
+    },
+    "ACT5_05282021_100_saline_opt_gr.mat": {
+      "path": "ACT5_05282021_100_saline_opt_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 770345,
+      "sha256": "5379260f3e86bccbebf68b3a87b23ae5c262a8e182e9aef38cc753bc2794f096"
+    },
+    "ACT5_05282021_100_saline_trig_gr.mat": {
+      "path": "ACT5_05282021_100_saline_trig_gr.mat",
+      "repository": "sarahjhamilton/open3D_EIT_data",
+      "revision": "a74368fa832f9985862e76a8c840fb85918f9dda",
+      "frames": 100,
+      "bytes": 764691,
+      "sha256": "61d497528671930d7aeb9a44f3ee5b13edda2db1b82c0ac9f653e91da158ae8c"
+    }
+  }
+}

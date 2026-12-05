@@ -20,7 +20,7 @@ SCALE = 1000  # integer units of share, each worth 0.1 percentage points
 DESIGN = SCALE // 10
 
 
-def fetch_record(name, manifest, mirror):
+def fetch_record(name, manifest, mirror, *, frames=1500):
     row = manifest["records"][name]
     path = ROOT / "data/act5_acquisition" / name
     if mirror is not None:
@@ -39,7 +39,7 @@ def fetch_record(name, manifest, mirror):
     if sha256(path.read_bytes()).hexdigest() != row["sha256"]:
         raise ValueError(f"Wrong source bytes for {name}")
     volts = loadmat(path, variable_names=["frame_voltage"])["frame_voltage"]
-    if volts.shape != (32,31,1500) or not np.isfinite(volts).all():
+    if volts.shape != (32,31,frames) or not np.isfinite(volts).all():
         raise ValueError(f"Unexpected frame dimensions or missing voltages for {name}")
     return np.rint(volts.real.T * 1e9).astype(np.int64)
 
@@ -73,7 +73,7 @@ def issued(history):
                      np.rint(history.mean(axis=0))), axis=-1).astype(np.int64)
 
 
-def nominate(menu, common):
+def public_terms(menu, common):
     free = menu[:7].reshape(-1, 3)
     current_loss = abs(free - common.reshape(-1, 1)).sum(axis=0)
     p = int(current_loss.argmin())
@@ -85,6 +85,11 @@ def nominate(menu, common):
     # Each of three full model packets is one possible response, jointly for all its electrodes.
     costs = parts[2].sum(axis=1)
     gain = costs[..., [p]] - costs
+    return p, known, hidden, base, floor, gain
+
+
+def nominate(menu, common):
+    p, known, hidden, base, floor, gain = public_terms(menu, common)
     conditional = base + contributions(gain, DESIGN) - floor[:, None]
     certified_values = conditional.min(axis=-1).max(axis=-1).sum(axis=-1)
     # Multiply all mean gains by three to keep comparison and tie-breaking exact.
