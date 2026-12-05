@@ -1,5 +1,19 @@
 # Reproducing the finite-catalogue study
 
+## Current pressure-certification manuscript
+
+Build from the repository root with the checked-in ICML style:
+
+```bash
+source env.sh
+bash equilibrium/submission/build.sh
+python equilibrium/submission/check_evidence.py
+```
+
+The numerical audit reconstructs exact online costs, the relative cost of the lower-information controls, independently assembled four-bank pressure labels, and one-profile calibration costs from the tracked result tables. It uses the Python standard library and requires no data download. Compare its output with [the frozen audit](submission/evidence.json). The manuscript's last appendix lists the scripts and pinned inputs needed to generate the numerical results, rather than only aggregate them. SPE10 and the geologic conductivity rasters are read from the public source archives. The [focused PDF](submission/manuscript.pdf) carries the direct proofs and experiments. The 101-page pre-edit artifact is recoverable from commit `552fc8e` in the same repository; other historical experiments are documented below.
+
+## Earlier finite-catalogue study
+
 Run all commands from the womo-inverse repository root. The archived four-candidate initial-design study remains at the repository root. This directory contains the subsequent independent study.
 
     source equilibrium/env.sh

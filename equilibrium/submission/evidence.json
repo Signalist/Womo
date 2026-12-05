@@ -1,0 +1,244 @@
+{
+  "service": {
+    "rule_setting_records": 20064,
+    "four_bank_pressure_labels": 13984,
+    "comparisons": [
+      {
+        "family": "Descalvado",
+        "holdout": "four-bank",
+        "sections": 10,
+        "full_calibration_cost": "5413.5",
+        "controls": {
+          "archived": {
+            "online_cost": "5413.5",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 10,
+            "sections_full_more_expensive": 0
+          },
+          "unconditional-midpoint": {
+            "online_cost": "5413.5",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 10,
+            "sections_full_more_expensive": 0
+          },
+          "pressure-code-midpoint": {
+            "online_cost": "5413.5",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 10,
+            "sections_full_more_expensive": 0
+          }
+        }
+      },
+      {
+        "family": "Descalvado",
+        "holdout": "three-bank",
+        "sections": 10,
+        "full_calibration_cost": "10821.0",
+        "controls": {
+          "archived": {
+            "online_cost": "10821.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 10,
+            "sections_full_more_expensive": 0
+          },
+          "unconditional-midpoint": {
+            "online_cost": "10821.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 10,
+            "sections_full_more_expensive": 0
+          },
+          "pressure-code-midpoint": {
+            "online_cost": "10821.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 10,
+            "sections_full_more_expensive": 0
+          }
+        }
+      },
+      {
+        "family": "Herten",
+        "holdout": "four-bank",
+        "sections": 12,
+        "full_calibration_cost": "6260.0",
+        "controls": {
+          "archived": {
+            "online_cost": "6260.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 0
+          },
+          "unconditional-midpoint": {
+            "online_cost": "6260.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 0
+          },
+          "pressure-code-midpoint": {
+            "online_cost": "6260.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 0
+          }
+        }
+      },
+      {
+        "family": "Herten",
+        "holdout": "three-bank",
+        "sections": 12,
+        "full_calibration_cost": "12511.0",
+        "controls": {
+          "archived": {
+            "online_cost": "12511.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 0
+          },
+          "unconditional-midpoint": {
+            "online_cost": "12511.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 0
+          },
+          "pressure-code-midpoint": {
+            "online_cost": "12511.0",
+            "full_minus_control": "0.0",
+            "sections_full_cheaper": 0,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 0
+          }
+        }
+      },
+      {
+        "family": "SPE10",
+        "holdout": "four-bank",
+        "sections": 16,
+        "full_calibration_cost": "7028.5",
+        "controls": {
+          "archived": {
+            "online_cost": "7060.0",
+            "full_minus_control": "-31.5",
+            "sections_full_cheaper": 7,
+            "sections_equal": 8,
+            "sections_full_more_expensive": 1
+          },
+          "unconditional-midpoint": {
+            "online_cost": "7022.5",
+            "full_minus_control": "6.0",
+            "sections_full_cheaper": 2,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 2
+          },
+          "pressure-code-midpoint": {
+            "online_cost": "7019.5",
+            "full_minus_control": "9.0",
+            "sections_full_cheaper": 1,
+            "sections_equal": 14,
+            "sections_full_more_expensive": 1
+          }
+        }
+      },
+      {
+        "family": "SPE10",
+        "holdout": "three-bank",
+        "sections": 16,
+        "full_calibration_cost": "13971.5",
+        "controls": {
+          "archived": {
+            "online_cost": "13998.5",
+            "full_minus_control": "-27.0",
+            "sections_full_cheaper": 6,
+            "sections_equal": 8,
+            "sections_full_more_expensive": 2
+          },
+          "unconditional-midpoint": {
+            "online_cost": "13932.5",
+            "full_minus_control": "39.0",
+            "sections_full_cheaper": 2,
+            "sections_equal": 12,
+            "sections_full_more_expensive": 2
+          },
+          "pressure-code-midpoint": {
+            "online_cost": "13950.5",
+            "full_minus_control": "21.0",
+            "sections_full_cheaper": 1,
+            "sections_equal": 14,
+            "sections_full_more_expensive": 1
+          }
+        }
+      }
+    ]
+  },
+  "calibration": {
+    "alternating-coarse": {
+      "sections": 38,
+      "zero_regret": 33
+    },
+    "alternating-raw": {
+      "sections": 38,
+      "zero_regret": 38
+    },
+    "offset-coarse": {
+      "sections": 38,
+      "zero_regret": 33
+    },
+    "offset-raw": {
+      "sections": 38,
+      "zero_regret": 38
+    }
+  },
+  "one_profile": [
+    {
+      "cohort": "original",
+      "family": "SPE10",
+      "local_total": "5600.94",
+      "conservation_total": "5244.25",
+      "percent_saving": "6.37"
+    },
+    {
+      "cohort": "original",
+      "family": "Herten",
+      "local_total": "7009.35",
+      "conservation_total": "7009.35",
+      "percent_saving": "0.00"
+    },
+    {
+      "cohort": "original",
+      "family": "Descalvado",
+      "local_total": "5805.44",
+      "conservation_total": "5805.44",
+      "percent_saving": "0.00"
+    },
+    {
+      "cohort": "paid",
+      "family": "SPE10",
+      "local_total": "5178.79",
+      "conservation_total": "5118.83",
+      "percent_saving": "1.16"
+    },
+    {
+      "cohort": "paid",
+      "family": "Herten",
+      "local_total": "5670.00",
+      "conservation_total": "5046.00",
+      "percent_saving": "11.01"
+    },
+    {
+      "cohort": "paid",
+      "family": "Descalvado",
+      "local_total": "5235.69",
+      "conservation_total": "5235.69",
+      "percent_saving": "0.00"
+    }
+  ]
+}
