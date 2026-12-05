@@ -38,11 +38,8 @@ def constraints(n, levels):
     return states, matrix, rhs
 
 
-def projected_signed_mass(states, first, second):
-    """Remove every proper marginal by replacing dropped coordinates at the top level."""
-    n = len(states[0])
-    largest = states[-1][-1]
-    residual = {s: p-q for s,p,q in zip(states,first,second,strict=True) if p!=q}
+def strip_proper_marginals(residual, largest, n):
+    """Project signed exchangeable mass off all proper marginals."""
     result = Counter()
     for dropped in range(n+1):
         sign = (-1)**dropped*comb(n,dropped)
@@ -55,6 +52,13 @@ def projected_signed_mass(states, first, second):
             for k in range(len(s)):
                 next_residual[s[:k]+s[k+1:]] += w/len(s)
         residual = next_residual
+    return result
+
+
+def projected_signed_mass(states, first, second):
+    """Remove every proper marginal by replacing dropped coordinates at the top level."""
+    residual = {s: p-q for s,p,q in zip(states,first,second,strict=True) if p!=q}
+    result = strip_proper_marginals(residual, states[-1][-1], len(states[0]))
     assert sum(result.values()) == 0
     total = sum(w for w in result.values() if w>0)
     assert total > 0

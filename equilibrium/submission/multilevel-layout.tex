@@ -1,0 +1,37 @@
+\subsection{Sharp limiting layout regret with more than two flow levels}
+\label{app:multilevel-layout}
+For every meter width $b\ge2$, budget $B\ge2$, and relative meter error $e\in[0,0.0025]$, there are two populations of positive parallel flows with the same $(2b-1)$-inlet marginals for which exact minimax layout regret approaches $(B-1)/2$. The decoder uses unit total flow, unit nominal pressure, unit contact resistance and known parallel topology. The construction admits smooth populations with common support in the positive simplex. All the conclusions here concern the expected number of certified decisions.
+
+\paragraph{Two balanced flow laws.}
+Put $n=2b$ and use the corrected signed measure from Appendix~\ref{app:marginal-diameter}, with replacement coordinate $h+2$ outside both composition slices. Its positive and negative parts each have mass $T_h$. After normalization these two laws, $\nu_+$ and $\nu_-$, have probability contrast $\gamma_h=1/T_h$ on $\sum_i X_i<h+1/2$. Center all coordinates at $(h+1/2)/n$ so that this event becomes $\sum_i Z_i<0$. Reflection $R$ sends $Z$ to $-Z$. It exchanges the two strict sides of the threshold because the sums are half-integers. The laws
+\[
+ \mu_+=\tfrac12(\nu_++R\nu_-),\qquad
+ \mu_-=\tfrac12(\nu_-+R\nu_+)
+\]
+then assign probabilities $(1+\gamma_h)/2$ and $(1-\gamma_h)/2$ to that event. Their proper marginals agree.
+
+For numerical evaluation, the correction terms indexed by different sentinel subsets have disjoint support, including the two original slices as the term without a sentinel. Consequently
+\[
+ T_h=1+\sum_{k=1}^{n-1}\binom{n}{k}
+    \operatorname{TV}(\mu_h^{(-k)},\mu_{h+1}^{(-k)}),
+\]
+where $\mu_a^{(-k)}$ is the marginal of the uniform sum-$a$ composition after deleting a fixed set of $k$ coordinates. Its probability at a tuple of sum $s$ is the number of compositions of $a-s$ into $k$ coordinates divided by the number of compositions of $a$ into $n$ coordinates. It is zero at $s>a$. The contraction of total variation on deleting coordinates and the single-deletion formula give $T_h\le1+(2^n-1)(n-1)/(h+n)$. Thus $\gamma_h\to1$ at each fixed width.
+
+\paragraph{Realization at one absolute pressure cap.}
+Make one train of repeated $Z$ words and a second of repeated $-Z$ words, each of length $L=n\lceil B/2\rceil$. Use unnormalized masses $1+\eta Z_i$ and $1-\eta Z_i$ and guards of mass $5/4$. Put one guard between the trains and $L$ at each exterior end. Normalize by $N=2L+(2L+1)5/4$. The two trains give constant total mass for every state. Any $n-1$ ports expose at most $n-1$ latent coordinates. The observed port laws therefore agree, including for adaptive reads of at most $n-1$ ports per fresh state.
+
+Let $f(q)=q^2/(1+q)$ be the conductance loss on doubling a contact, $t=(1+e)/(1-e)$, $x=tb/N$, and $\eta=1/[16b(h+2)^2]$. Put the cutoff at $K=2f(x)$, equivalent to the cap $1/(1-K)$. The two upper allowed masses at a full crossing inside a train are $x+u$ and $x+v$, with $u+v$ equal to $t\eta/N$ times the signed sum of the underlying word. The linearized loss difference from $K$ is $f'(x)(u+v)$, with magnitude at least $f'(x)t\eta/(2N)$. The combined quadratic remainder is at most $2(tb\eta(h+2)/N)^2$ since $f''\le2$. The remainder is smaller than this minimum linear step using $f'(x)\ge x/2$. Full crossings therefore certify precisely when the corresponding signed sum is negative. A full crossing containing a guard has total upper mass greater than $2x$. Convexity implies loss strictly above $K$ there.
+
+All internal targets pass at every report because $f(5x/4)<K$. All true pressures pass, since $5/(4N)<x$. The total of all upper measured masses is below $0.3$. Use the same all-high report vector as in Appendix~\ref{app:wide-budget}. For a crossing, place each reported upper mass on its affected port. For a target with an unread port put the residual mass there. This produces an admissible opposing pressure wherever the relevant supremum is strictly above the cap. A small blend with the true flow gives positive flows and preserves the opposing verdict. Thus the count evaluated at that report vector is the guaranteed count, even when other reports and conservation are used.
+
+\paragraph{Optimizing over all layouts.}
+An informed world has crossing baseline $p=(1+\gamma_h)/2$, while the equal mixture has baseline $p=1/2$. As in the binary case, a layout using $k$ meters with total width deficit $D$ has score at most
+\[
+  k(b-1)+(k-1)p+(1-2p)D,\qquad k\ge1 .
+\]
+The term $-D$ counts lost internal targets. Only crossings involving a narrower meter may exceed the baseline, at most twice per lost port. Each polarity attains its own informed bound with $B$ full-width meters inside one train. In the mixture either train attains the bound. An equal randomization between the trains gives this mixed value in both worlds, so the exact minimax regret is $(B-1)\gamma_h/2$. For a local count with any two laws sharing the specified marginals, $(B-1)/2$ is also an upper bound. Only full-width crossings can contribute to each layout's score diameter, so the two-law argument in Appendix~\ref{app:marginal-diameter} applies with $W=B-1$. The construction realizes the same limiting value with the local variational score by using $f(q)=q^2$ to set its cutoff.
+
+For each finite $h$, all decisive crossings and the internal and unread bounds used in the proof have a strict margin. Adding the same sufficiently small smooth perturbation of total zero to each state preserves the proper marginals and all these bounds. The proof allows any score in $[0,1]$ at a narrower crossing, so the same regret holds for the smoothed core laws. A shared uniform component on the open positive simplex gives common full support with an arbitrarily small change in regret.
+
+\paragraph{Pressure scale of the construction.}
+Exact marginal and unrestricted layout checks cover widths 2, 3 and 4 with both exact and $0.25\%$ meter readings. Thirty-two same-report witnesses are cross-checked with independent fixed-head and fixed-flow solves. The composition counts at $h=2048$ and $B=5$ give regrets of $1.982$, $1.918$ and $1.698$ decisions respectively. The corresponding sharp binary counts are $0.750$, $0.625$ and $0.547$. For width two, the original two slices account for over $99\%$ of the mass of each law, and their worst-report crossing losses lie within $2.1\cdot10^{-9}$ of the cutoff relative to $K$. A large contrast in binary decisions here is compatible with a very small displacement in pressure. Run \texttt{multilevel\_layout.py} for the exact and analytic checks.
