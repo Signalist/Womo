@@ -528,3 +528,9 @@ fixed_throughput_external_reactor:
   scope: five controlled experimental valve closures, both reported pressure changes, and one four-component physical flow redistribution
   decision: compare the published connected design with the same nominal signals in an independent-branch model
   protocol: equilibrium/reuse/reactor-blockage-protocol.md
+pooled_throttle_identification:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 40 CPU seconds for two assembly checks and exact transcript enumeration
+  scope: 4, 8 and 16 ports, fixed positive topology, every hidden matching assignment, frozen direct and pooled probe designs
+  decision: verify the closed form, opposite pair verdicts under all single pressure data, and pressure precision needed to decode pools
+  protocol: equilibrium/reuse/pooled-throttle-protocol.md
