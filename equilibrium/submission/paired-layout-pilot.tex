@@ -1,0 +1,33 @@
+\subsection{Comparing fixed layouts with temporary measurements}\label{app:paired-layout-pilot}
+A layout chosen from commissioning can be evaluated on a second operating pool before installation. Consider two candidate layouts with exact temporary single- or pair-sum measurements, known total flow, and the same bounded-error decoder for eventual service. Let $A$ contain the indicator rows of the distinct groups in the two layouts. The minimum number of temporary scalar linear measurements needed to reconstruct both true report vectors on every positive flow is
+\[
+  \operatorname{rank}
+  \begin{pmatrix} A\\ \mathbf 1^\top\end{pmatrix}-1.
+\]
+A basis containing the total achieves the count using only rows already requested by a candidate. For necessity, fix the reply path of any policy on a positive flow. If its measurement rows and total do not span the rows of $A$, some nullspace direction of the recorded constraints changes a required sum. A sufficiently small displacement preserves positive flows, all previous replies and the adaptive path. This proof addresses reconstruction of both vectors. A comparison of the layouts can sometimes be decided from fewer measurements.
+
+For single and adjacent-pair groups, the count is explicit. Change variables to $x_i=(-1)^i q_i$. A pair report gives a signed adjacent difference, and a singleton pins one coordinate. Draw the path graph of requested adjacent pairs and mark the pinned vertices. On each connected component, the pair rows determine all differences. One pin determines the offset when a pin exists. Thus the report matrix rank is the number of distinct pair rows plus the number of pinned components. The total fixes an independent quantity exactly when some unpinned component has odd size. Otherwise it is already in the span and saves one additional report. Unmeasured isolated ports count as unpinned components of size one. The rank therefore accounts for both shared reports and dependencies between distinct reports.
+
+Previous paired ranking work compares candidates on common scenarios, and active testing lets the evaluator choose which items to measure \citep{nelson1995common,kossen2021active}. Here the reports needed to grade both candidates can also share linear information. In the archive, the temporary selection uses only the conservative cost bound from the same pressure gates and conservation decoder. The pressure-priority rule measures the nominal pressure in a small pilot pool and buys flow for at most three unresolved states closest to the reference headroom. The fixed-order control inspects settings in a predeclared order. Both select the smaller pilot cost and break ties toward complete calibration. We charge the pressure scouting and each temporary scalar read.
+
+Of the 35 sections, eight have distinct layouts. Both pilot rules purchase flow at three active settings on each of those sections. Joint reconstruction and direct reuse of the union each need 345 flow reads, versus 576 for full profiles. There are 64 additional pressure reads in the pressure-priority rule and 31 in the fixed-order rule. The two signed temporary error patterns give the same selections as exact reads. All 19,320 paired service pressure references agree on their verdicts, and all 7,560 service cost brackets collapse.
+
+\begin{table}[t]
+\centering
+\small
+\caption{SPE10 costs across both spatial cohorts. Each cycle replays the 24 withheld four-outlet settings per section. The overall fixed reference is the cheaper single rule across both cohorts.}
+\label{tab:paired-layout-pilot}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Rule & Setup & 1 cycle & 20 cycles\\
+\midrule
+Overall fixed & 0 & 8,318.5 & 166,370\\
+Pressure priority & 353 & 8,851.5 & 170,323\\
+Fixed pilot order & 325 & 8,502.5 & 163,875\\
+Cohort-wise fixed & 0 & 8,177.5 & 163,550\\
+Section-wise hindsight & 0 & 8,173.0 & 163,460\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The pressure-priority rule raises the sample bill. Fixed pilot order saves 1.50\% after twenty cycles against the overall fixed SPE10 reference and adds cost against each cohort's cheaper fixed rule. Selecting the better of the two layouts with knowledge of the service pool could save at most 1.75\% against the overall fixed reference, even at zero commissioning cost. Herten has the same candidate on every section. Descalvado's cheaper fixed rule already matches hindsight. No archive family meets the registered 5\% net savings gate. These are limits for the evaluated two-layout menu. A descriptive replay of all active pilot triples chooses the wrong layout on the distinct Descalvado section in all 56 triples, and on one SPE10 section in 52 of 56. The finite pilot pool can therefore favor a different layout than the service pool even when the temporary reports are exact.

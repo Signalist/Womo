@@ -1,6 +1,7 @@
 """Compare previously proposed layouts with a basis of temporary meter reports."""
 
 import argparse
+import csv
 from collections import defaultdict
 from functools import lru_cache
 from hashlib import sha256
@@ -171,7 +172,7 @@ def compare(archive,out):
                "cohort family section rule banks p_over_r basis_reads complete_upper unlinked_upper",details)
 
 
-def evaluate(archive,out):
+def evaluate(archive, out):
     saved=json.loads((out/"paired-layout-pilot-lock.json").read_text())
     pressure,service=[],[]
     total=defaultdict(lambda:np.zeros(4))
@@ -179,21 +180,21 @@ def evaluate(archive,out):
     for data,row in zip(frozen(archive),saved,strict=True):
         co,f,n,make_net,cap,layouts = data
         assert [co,f,n,cap]==row[:4]
-        p,q,r,refs,_,_=reference_panel(make_net,SERVICE)
+        p, q, r, refs, _, _ = reference_panel(make_net, SERVICE)
         target=np.full(len(p),cap)
         signs=np.where(refs<=target[:,None,None]*r[:,None,None],1,-1)
         assert np.array_equal(signs[:,:,0],signs[:,:,1])
         tags=[(co,f,n,"".join(map(str,b))) for b in SERVICE]
         pressure.extend((*tag,j,p[i],r[i],*refs[i,j])
                         for i,tag in enumerate(tags) for j in range(M-1))
-        archive = {}
-        for layout in set(layouts):
-            archive[layout]=price(layout,p/r,q,0.,target,signs[:,:,0])
-        assert len(archive) in (1,2)
-        oracle=min(range(2),key=lambda i:archive[layouts[i]][3].sum())
+        costs_by_layout = {
+            layout: price(layout, p/r, q, 0., target, signs[:, :, 0])
+            for layout in set(layouts)
+        }
+        oracle = min(range(2), key=lambda i: costs_by_layout[layouts[i]][3].sum())
         row[-1]["hindsight"]=(oracle,0,0)
         for rule,(choice,nominal_reads,flow_reads) in row[-1].items():
-            _,cert,lo,hi=archive[layouts[choice]]
+            _, cert, lo, hi = costs_by_layout[layouts[choice]]
             service.extend((*tag,rule,choice,k,l,h) for tag,k,l,h in zip(tags,cert,lo,hi,strict=True))
             total[co,f,rule] += [lo.sum(),hi.sum(),nominal_reads,flow_reads]
             exact_section_rows.append((co,f,n,rule,lo.sum(),hi.sum(),nominal_reads,flow_reads))
@@ -209,10 +210,41 @@ def evaluate(archive,out):
                 for k,v in sorted(total.items()) for horizon in HORIZONS])
 
 
+def diagnose(archive,out):
+    online=defaultdict(dict)
+    with (out/"paired-layout-pilot-sections.csv").open() as stream:
+        for r in csv.DictReader(stream):
+            k = tuple(r[s] for s in ("cohort","family","section"))
+            online[k][r["rule"]] = (float(r["cycle_lower"]),float(r["cycle_upper"]))
+    rows=[]
+    for co,f,n,make_net,cap,layouts in frozen(archive):
+        if layouts[0]==layouts[1]:
+            continue
+        r=make_net(TRAIN[0])[-1]
+        diff=[]
+        for banks in PILOTS:
+            p,q=flow(make_net(banks))
+            ratio=p/r
+            if gate(ratio,ratio,cap)!=0:
+                continue
+            values=[]
+            for groups in layouts:
+                true=joint_rows(M,groups)@q
+                values.append(predicted_cost(groups,true,true,ratio,cap))
+            diff.append(values[1]-values[0])
+        options=[sum(p) for p in combinations(diff,min(3,len(diff)))]
+        fixed,unlinked=(online[co,f,n][s] for s in ("fixed-complete","fixed-unlinked"))
+        rows.append((co,f,n,len(diff),len(options),sum(d<0 for d in options),
+                     sum(d>=0 for d in options),unlinked[0]-fixed[1],unlinked[1]-fixed[0]))
+    write_rows(out/"paired-layout-pilot-diagnostic.csv",
+               "cohort family section active triple_options choose_unlinked choose_complete "
+               "service_diff_lower service_diff_upper",rows)
+
+
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("mode",choices=("lock","grade"))
+    cli.add_argument("mode",choices=("lock","grade","diagnose"))
     cli.add_argument("archive",type=Path)
     cli.add_argument("--output",type=Path,default=ROOT)
     args=cli.parse_args()
-    {"lock":compare,"grade":evaluate}[args.mode](args.archive,args.output)
+    {"lock":compare,"grade":evaluate,"diagnose":diagnose}[args.mode](args.archive,args.output)

@@ -1,0 +1,9 @@
+cohort,family,section,active,triple_options,choose_unlinked,choose_complete,service_diff_lower,service_diff_upper
+primary,SPE10,5,7,35,0,35,13.5,13.5
+primary,SPE10,63,6,20,10,10,66.0,66.0
+primary,SPE10,70,8,56,4,52,-4.5,-4.5
+primary,SPE10,82,5,10,0,10,66.0,66.0
+primary,Descalvado,section-right.vti,8,56,0,56,-9.0,-9.0
+replication,SPE10,16,8,56,0,56,0.0,0.0
+replication,SPE10,59,8,56,55,1,-255.0,-255.0
+replication,SPE10,84,5,10,0,10,0.0,0.0
