@@ -1,0 +1,85 @@
+{
+  "revision": "8529ba903b06d7aab3b354cecd591f6ad83af120",
+  "records": {
+    "1mm_140kHz.mat": {
+      "path": "Distinguishability/1mm_140kHz.mat",
+      "bytes": 22877234,
+      "sha256": "796b49e0c8580518d991b80fb232b90fea168ae7c05844254d06951da98fcacf"
+    },
+    "1mm_199kHz.mat": {
+      "path": "Distinguishability/1mm_199kHz.mat",
+      "bytes": 22872507,
+      "sha256": "e3d7e4f1ae38b0e9d89e2bbf00cccab74eef8b557673ee4bb14d416cc5fc10ad"
+    },
+    "1mm_23kHz.mat": {
+      "path": "Distinguishability/1mm_23kHz.mat",
+      "bytes": 22903470,
+      "sha256": "08d7a5dadf0906ee978a0a5b444fb7ff17c0140b34b7b170fa5be5415938bb1d"
+    },
+    "1mm_93kHz.mat": {
+      "path": "Distinguishability/1mm_93kHz.mat",
+      "bytes": 22877853,
+      "sha256": "058d9c5d3ded3ac1c03be8eb19854a267146aad20ad0005dc7e79831b930849b"
+    },
+    "2mm_140kHz.mat": {
+      "path": "Distinguishability/2mm_140kHz.mat",
+      "bytes": 22878697,
+      "sha256": "ddfcd9196bd95d8f0090863bee51431518147c2419faba90a84152f2d3725512"
+    },
+    "2mm_199kHz.mat": {
+      "path": "Distinguishability/2mm_199kHz.mat",
+      "bytes": 22870394,
+      "sha256": "03ccd65adbd6e23e556f8c839b5febeabb12e05df5cd5a0fdca1b27fc3eb7823"
+    },
+    "2mm_23kHz.mat": {
+      "path": "Distinguishability/2mm_23kHz.mat",
+      "bytes": 22903568,
+      "sha256": "2c17372242437d9837b7350423cafc0dc89c1713b12ac737ab5b25f4a58009de"
+    },
+    "2mm_93kHz.mat": {
+      "path": "Distinguishability/2mm_93kHz.mat",
+      "bytes": 22875208,
+      "sha256": "fed1cdb0ccc964eb52caa2204f6f653c03eea34e3bf43c74cdac26e32211c4fa"
+    },
+    "3mm_140kHz.mat": {
+      "path": "Distinguishability/3mm_140kHz.mat",
+      "bytes": 22877199,
+      "sha256": "363898d942409c72297a045d816e08079e89d587e2f402acc68b9170faf23436"
+    },
+    "3mm_199kHz.mat": {
+      "path": "Distinguishability/3mm_199kHz.mat",
+      "bytes": 22872109,
+      "sha256": "d6a8329dd85b176c3dcb4affc7636547514d46aa1dca9b096ed6fa9843915f49"
+    },
+    "3mm_23kHz.mat": {
+      "path": "Distinguishability/3mm_23kHz.mat",
+      "bytes": 22902928,
+      "sha256": "4ae83740dc2052b691996024bef56f3e63d8810e149d7dd05b3cbaaa395b400f"
+    },
+    "3mm_93kHz.mat": {
+      "path": "Distinguishability/3mm_93kHz.mat",
+      "bytes": 22877409,
+      "sha256": "e65b71ab5759b0161b0dc83199f20eb0458d4e777b582b3b9f750d30e479abfb"
+    },
+    "4mm_140kHz.mat": {
+      "path": "Distinguishability/4mm_140kHz.mat",
+      "bytes": 22878597,
+      "sha256": "006bbf085a21db983829e45c4d63f03a41b229858afe83e31696daf229193321"
+    },
+    "4mm_199kHz.mat": {
+      "path": "Distinguishability/4mm_199kHz.mat",
+      "bytes": 22869592,
+      "sha256": "2f0dda8f2b34059c25eeb98555dc7ac29452bcf42d380731f563f36bbf164803"
+    },
+    "4mm_23kHz.mat": {
+      "path": "Distinguishability/4mm_23kHz.mat",
+      "bytes": 22903350,
+      "sha256": "a7a45c999efc94e7b81848cd64092c64f1f1f8e064a06f3e28acb3a710c6fa6e"
+    },
+    "4mm_93kHz.mat": {
+      "path": "Distinguishability/4mm_93kHz.mat",
+      "bytes": 22876372,
+      "sha256": "7672a54a3fbc1fd1eb87f5e86b483b882bb555f7d3824e9a210cdcbfac93ff0a"
+    }
+  }
+}
