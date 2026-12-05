@@ -263,16 +263,20 @@ def reference(archive, output):
                     )
             np.testing.assert_allclose(actual[:,:,0], actual[:,:,1], rtol=2e-8, atol=0.)
             np.testing.assert_allclose(actual[:,:,0], predicted, rtol=2e-8, atol=0.)
-            truth = np.where(actual[:,:,0] < cap, 1, -1)
-            assert np.array_equal(truth, np.where(actual[:,:,1] < cap, 1, -1))
+            raw = np.where(actual < cap, 1, -1)
+            minimum, maximum = actual.min(axis=-1), actual.max(axis=-1)
+            truth = threshold(minimum, maximum, nominal, cap)
+            disagree = raw[:, :, 0] != raw[:, :, 1]
+            assert not np.any(disagree & (truth != 0))
             appointed = np.asarray(verdicts)
             assert np.all((appointed == 0) | (appointed == truth))
             for k, multiplier in enumerate(MULTIPLIERS):
                 for j, (head, flux) in enumerate(actual[k]):
-                    rows.append((co,fa,se,tag,multiplier,j,head,flux,predicted[k][j],cap,truth[k,j]))
+                    rows.append((co,fa,se,tag,multiplier,j,head,flux,predicted[k][j],cap,
+                                 *raw[k,j],truth[k,j]))
     assert next(locks, None) is None
     write_rows(output / "pressure-response-queries-reference.csv",
-               "cohort family section banks multiplier target fixed_head fixed_flux response cap truth", rows)
+               "cohort family section banks multiplier target fixed_head fixed_flux response cap raw_head raw_flux truth", rows)
 
 
 def summarize(output):
