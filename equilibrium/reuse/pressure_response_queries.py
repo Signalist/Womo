@@ -299,14 +299,74 @@ def summarize(output):
                "coupling_price cost_before_diagonal net_gain_before_diagonal net_gain_per_state", rows)
 
 
+def transfer_nominees(output):
+    """Reuse the released nominal table for the previously frozen layouts."""
+    ranked = {
+        tuple(key): details["comparisons"]["nominee"]
+        for *key, details in json.loads((ROOT / "service-opportunity-lock.json").read_text())
+    }
+    for *key, alternative in json.loads((ROOT / "service-opportunity-refinement-lock.json").read_text()):
+        if sum(alternative["upper2"]) < sum(ranked[tuple(key)]["upper2"]):
+            ranked[tuple(key)] = alternative
+    table = defaultdict(list)
+    with (output / "pressure-response-queries-coefficients.csv").open() as stream:
+        for row in csv.DictReader(stream):
+            key = tuple(row[k] for k in ("cohort", "family", "section", "banks"))
+            assert len(table[key]) == int(row["port"])
+            table[key].append((float(row["nominal_flow"]), float(row["diagonal"]),
+                               float(row["adjacent_coupling"] or "nan")))
+    records, decisions = [], []
+    locked = json.loads((output / "pressure-response-queries-lock.json").read_text())
+    for co, family, section, bank, p, r, _, baseline, _ in locked:
+        key = co, family, section, bank
+        q, diagonal, adjacent = np.array(table.pop(key)).T
+        layout = tuple(map(tuple, ranked[key[:3]]["layout"]))
+        alt, _, _, _ = issue(layout, p, q, r, diagonal, adjacent[:-1])
+        modes = (0, 3)
+        old_values = [np.asarray(baseline[i]) for i in modes]
+        new_values = [alt[i] for i in modes]
+        decisions.append((*key, [x.tolist() for x in new_values]))
+        for index, pattern in enumerate(PATTERNS):
+            for k, multiplier in enumerate(MULTIPLIERS):
+                for i, old, new in zip(modes, old_values, new_values, strict=True):
+                    records.append((*key, pattern, multiplier, RULES[i], len(layout),
+                                    int(np.count_nonzero(old[index, k] == 0)),
+                                    int(np.count_nonzero(new[index, k] == 0))))
+    assert not table
+    (output / "pressure-response-queries-transfer-lock.json").write_text(
+        json.dumps(decisions, separators=(",", ":")) + "\n"
+    )
+    write_rows(output / "pressure-response-queries-transfer.csv",
+               "cohort family section banks pattern multiplier rule nominee_meters "
+               "reference_fallbacks nominee_fallbacks", records)
+
+
+def audit_transfer(output):
+    truth = defaultdict(list)
+    with (output / "pressure-response-queries-reference.csv").open() as stream:
+        for row in csv.DictReader(stream):
+            key = tuple(row[k] for k in ("cohort", "family", "section", "banks"))
+            truth[key].append(int(row["truth"]))
+    checks = []
+    for *key, verdicts in json.loads((output / "pressure-response-queries-transfer-lock.json").read_text()):
+        actual = np.array(truth.pop(tuple(key))).reshape((len(MULTIPLIERS), -1))
+        masks = np.array(verdicts)
+        assert np.all((masks == 0) | (masks == actual))
+        checks.append((*key, int(np.count_nonzero(masks)), actual.size))
+    assert not truth
+    write_rows(output / "pressure-response-queries-transfer-audit.csv",
+               "cohort family section banks checked_certificates paired_reference_pressures", checks)
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("mode", choices=("lock","reference","summarize"))
+    cli.add_argument("mode", choices=("lock","reference","summarize","transfer","transfer-audit"))
     cli.add_argument("--archive", type=Path)
     cli.add_argument("--output", type=Path, default=ROOT)
     args = cli.parse_args()
-    if args.mode == "summarize":
-        summarize(args.output)
+    if args.mode in ("summarize", "transfer", "transfer-audit"):
+        {"summarize": summarize, "transfer": transfer_nominees,
+         "transfer-audit": audit_transfer}[args.mode](args.output)
     elif args.archive is None:
         cli.error("lock and reference require --archive")
     else:
