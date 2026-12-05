@@ -1,0 +1,32 @@
+\subsection{Selective release of two-inlet response coefficients}
+\label{app:pressure-response-queries}
+The nominal-flow pressure envelope treats the response of the interior to throttling as unknown. An intermediate interface can also publish selected coefficients of the nominal linear operator. For a common inlet resistance $r$, let $B$ collect the incidence vectors of the inlet contacts and define $T=B^\top K^{-1}B/r$. Increasing a group's resistance by the factor $\lambda>1$ reduces its conductance by the fraction $\beta=1-1/\lambda$. For two adjacent contacts $S$, the classical low-rank update gives \citep{manik2017network}
+\[
+ P_\lambda-P_0=
+ r\beta\,q_S^\top(I-\beta T_{SS})^{-1}q_S .
+\]
+The variation in $\lambda$ only changes $\beta$. One nominal table can therefore be used at several strengths.
+
+\paragraph{Bounds from the diagonal.}
+The factorization of the nominal conductance implies $0\preceq T\preceq I$. All entries of $T$ are nonnegative for contacts meeting the same source. To see the sign, fix the source at unit head and let $u$ be the vector of interior heads. The inverse grounded operator is the sum of the fixed-source interior inverse, extended by zero, and $P_0(u,1)(u,1)^\top$. The interior inverse is entrywise nonnegative by the maximum principle. An inlet incidence vector has interior part $-e_i$ and nominal unit-head drop $1-u_i\ge0$. Both contributions to the entry indexed by two inlet contacts are therefore nonnegative.
+
+Let $a,d$ be the two published diagonal coefficients. The unknown adjacent coupling $c$ obeys
+\[
+ 0\le c\le C=\sqrt{\min\{ad,(1-a)(1-d)\}} .
+\]
+These endpoints preserve the positive semidefinite contraction for the two-port matrix. The Neumann expansion of $(I-\beta T_{SS})^{-1}$ has nonnegative entries and increases entrywise with $c$. Thus on nonnegative flow allocations the quadratic is monotone in $c$, including after taking its lower and upper extrema. This yields a conservative range from just the diagonal, also intersected with the original flow-energy envelope.
+
+For a fixed coupling, the report and total flow give individual bounds on the two flows and bounds on their sum. Since the quadratic is coordinatewise nondecreasing on nonnegative flows, its minimum occurs at the smallest feasible sum and its maximum at the largest. The one-dimensional quadratic minimum is its stationary point clipped to the feasible segment, and the maximum is the greater of the two endpoint values. We compare both extrema against independent enumeration of polygon vertices and edge minima.
+
+\paragraph{A query serves all declared strengths.}
+At each unresolved location form the verdict at $c=0$ and at $c=C$ for every strength. Within the coupling interval, decisions progress from certified passage through unresolved to certified rejection, possibly skipping one or both transitions. When both endpoints give the same verdict at every strength, learning the coupling yields no further certificate. When they differ at any strength, request the single adjacent coefficient and reuse it for all strengths. This reproduces the full two-port certificate at every report. On the independent interval model, if the endpoint certificates differ and their bounds are consistent, their replies witness that a policy using the diagonal alone cannot give the full certificate for every coupling. The interval can include couplings that a particular connected network cannot realize.
+
+\paragraph{Numerical interface and prices.}
+Across 46 geometries, four six-open-bank settings and resistance multipliers $1.25,1.5,2,3$, keep the same static layout and cap $P_0+2r/M^2$. The centered and common high and low reports all lie within $0.25\%$ relative error. The statements about the selective rule hold for every compatible report. The recorded bills use these three patterns. Across the 184 nominal states, full publication uses 4,416 diagonal and 4,232 adjacent coefficients. Selective publication uses the same diagonal and 239, 242 and 239 adjacent coefficients in the three patterns. It gives identical verdicts to the full table. The centered pattern leaves 12,771 fallbacks under the original energy envelope, 12,454 with the diagonal, and 12,257 with selectively published coupling. Of its 239 coupling queries, 197 avoid one fallback each and 42 avoid none. At a price of one credit per coupling, the additional saving over a free diagonal is 56.5 credits with fallback price 1.5. Against the original envelope, at that coupling price, the break-even allowance for the entire diagonal table is 2.89 credits per nominal state. The acquisition price of those coefficients remains an external quantity.
+
+On the full-operator control, the nominal factorization and right-hand side, the 24 dipole right-hand sides, and all exact two-port responses take about 0.244, 0.058 and 0.007 accumulated seconds respectively on this setup. This uses the original nominal factors and an exact update. The payback calculation concerns an interface with priced metadata and fallbacks. It does not imply a computational advantage over direct use of the available operator. To reproduce the replay, run \texttt{pressure\_response\_queries.py} in \texttt{lock}, \texttt{transfer}, \texttt{reference}, \texttt{summarize}, and \texttt{transfer-audit} modes in that order.
+
+The fixed-flow and fixed-head assemblies independently check all 16,928 throttled pressures. All issued certificates agree with the guarded reference. The reference leaves 12 cases unresolved under the same outward tolerance used for the frozen certificates, including all three that give opposite raw threshold signs across the two assemblies.
+
+\paragraph{Reuse of previously selected layouts.}
+The five-open-bank replay selected a candidate for each geometry before this six-open-bank comparison. Relative to the archived layout, and including the number of online flow reports, those candidates save 394 credits under the original envelope and 613 credits when both layouts can use the full response table, with centered reports and fallback at 1.5 credits. These are paired differences under a common response interface and concern the two frozen layouts in this numerical catalogue.
