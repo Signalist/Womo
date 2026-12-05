@@ -564,3 +564,9 @@ outlet_closure_response:
   scope: 38 archive sections, 37 calibration settings, 56 five-bank and eight one-bank holdout settings
   decision: check exact reciprocal closure transfer, sensitivity to pressure errors, and online cost against frozen controls
   protocol: equilibrium/reuse/outlet-response-protocol.md
+physical_valve_law:
+  compute: one single-thread CPU process, no GPU
+  cap: 60 CPU seconds for digitization replay and finite interval checks
+  scope: two published measured valve sweeps, one baseline and four singleton controls followed by one preregistered joint read
+  decision: compare known and unknown response coordinate on held-out throughput decisions, preserving false decisions and missing states
+  protocol: equilibrium/reuse/valve-law-protocol.md
