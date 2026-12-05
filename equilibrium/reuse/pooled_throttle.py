@@ -31,9 +31,20 @@ def matched_count(mates, selected):
     return sum(a in selected and b in selected for a, b in mates)
 
 
-def pressure(n, count, matched):
-    tau = (count - 2*matched) * Fraction(15, 26) + 2*matched * Fraction(3, 5)
-    return (1 - tau / (6*n)) / (1 - 2*tau / (3*n))
+def pressure_from_mass(n, mass):
+    return (1 - mass / (6*n)) / (1 - 2*mass / (3*n))
+
+
+def throttle_masses(weakening):
+    unmatched = weakening / (1 - Fraction(4, 15) * weakening)
+    matched = weakening / (1 - Fraction(1, 3) * weakening)
+    return unmatched, matched
+
+
+def pressure(n, count, matched, weakening=Fraction(1, 2)):
+    single_mass, paired_mass = throttle_masses(weakening)
+    mass = (count - 2*matched) * single_mass + 2*matched * paired_mass
+    return pressure_from_mass(n, mass)
 
 
 def exact_separation(a, b):

@@ -1,0 +1,795 @@
+[
+  {
+    "cap": "27/25",
+    "depth": 4,
+    "steps": {
+      "0003/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "000f/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0003",
+          "000c"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "00f0/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0030",
+          "00c0"
+        ]
+      },
+      "00ff/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "000f",
+          "00f0"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "0f00/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0300",
+          "0c00"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "c000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "f000/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "3000",
+          "c000"
+        ]
+      },
+      "ff00/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "0f00",
+          "f000"
+        ]
+      },
+      "ffff/4": {
+        "selected": [
+          0,
+          1
+        ],
+        "weakening": "29371301917629/35184372088832",
+        "successors": [
+          "00ff",
+          "ff00"
+        ]
+      }
+    }
+  },
+  {
+    "cap": "28/25",
+    "depth": 4,
+    "steps": {
+      "0003/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "000f/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0003",
+          "000c"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "00f0/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0030",
+          "00c0"
+        ]
+      },
+      "00ff/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "000f",
+          "00f0"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "0f00/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0300",
+          "0c00"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "c000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "f000/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "3000",
+          "c000"
+        ]
+      },
+      "ff00/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0f00",
+          "f000"
+        ]
+      },
+      "ffff/4": {
+        "selected": [
+          0,
+          1
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "00ff",
+          "ff00"
+        ]
+      }
+    }
+  },
+  {
+    "cap": "6/5",
+    "depth": 4,
+    "steps": {
+      "0003/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "000f/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0003",
+          "000c"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "00f0/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0030",
+          "00c0"
+        ]
+      },
+      "00ff/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "000f",
+          "00f0"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "0f00/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0300",
+          "0c00"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "c000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "f000/2": {
+        "selected": [
+          8,
+          9
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "3000",
+          "c000"
+        ]
+      },
+      "ff00/3": {
+        "selected": [
+          4,
+          5
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0f00",
+          "f000"
+        ]
+      },
+      "ffff/4": {
+        "selected": [
+          0,
+          1
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "00ff",
+          "ff00"
+        ]
+      }
+    }
+  },
+  {
+    "cap": "13/10",
+    "depth": 3,
+    "steps": {
+      "0003/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "033c/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "000c",
+          "0030",
+          "0300"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "3cc0/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "00c0",
+          "0c00",
+          "3000"
+        ]
+      },
+      "c000/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "ffff/3": {
+        "selected": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "weakening": "29118101039027/35184372088832",
+        "successors": [
+          "0003",
+          "033c",
+          "3cc0",
+          "c000"
+        ]
+      }
+    }
+  },
+  {
+    "cap": "6339/5120",
+    "depth": 3,
+    "worst_valve_throttles": 12,
+    "independent_checks": 44,
+    "steps": {
+      "0003/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0001",
+          "0002"
+        ]
+      },
+      "000c/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0004",
+          "0008"
+        ]
+      },
+      "0030/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0010",
+          "0020"
+        ]
+      },
+      "0300/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0100",
+          "0200"
+        ]
+      },
+      "033c/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "000c",
+          "0030",
+          "0300"
+        ]
+      },
+      "00c0/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0040",
+          "0080"
+        ]
+      },
+      "0c00/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "0400",
+          "0800"
+        ]
+      },
+      "3000/1": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "1000",
+          "2000"
+        ]
+      },
+      "3cc0/2": {
+        "selected": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "00c0",
+          "0c00",
+          "3000"
+        ]
+      },
+      "c000/2": {
+        "selected": [
+          12,
+          13
+        ],
+        "weakening": "7/8",
+        "successors": [
+          "4000",
+          "8000"
+        ]
+      },
+      "ffff/3": {
+        "selected": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "weakening": "25665835282269/35184372088832",
+        "successors": [
+          "0003",
+          "033c",
+          "3cc0",
+          "c000"
+        ]
+      }
+    }
+  }
+]
