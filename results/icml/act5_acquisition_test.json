@@ -1,0 +1,748 @@
+{
+  "pooled": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -414143286000,
+      -216244438700,
+      -53513103100,
+      355060788700,
+      1561856714100,
+      2725206125400,
+      3727289574000
+    ],
+    "windows_ruling_out_positive_switch": 744,
+    "windows_ruling_out_even_tied_switch": 744,
+    "windows": 744,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -414143286000,
+      -283147804200,
+      -180282994200,
+      -100098962800,
+      -8386990100,
+      110569932800,
+      229287143700
+    ],
+    "available_mae_uv": 0.34518553400320845,
+    "provisional_mae_uv": 9.024325699683489,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 9.024325699683489,
+      "mean_gain": 9.024325699683489,
+      "spread": 9.024325699683489,
+      "first": 9.024325699683489
+    },
+    "future_mse_uv2": {
+      "certificate": 233.7291083747792,
+      "mean_gain": 233.7291083747792,
+      "spread": 233.7291083747792,
+      "first": 233.7291083747792,
+      "provisional": 233.7291083747792,
+      "direct": 215.86546541071178,
+      "fixed0": 278.3039469431744,
+      "fixed1": 211.0159316298845,
+      "fixed2": 188.2667638400904
+    },
+    "current_gate_pass": false,
+    "future_gate_pass": false,
+    "future_reduction_vs_best_matched": 0.0,
+    "record_wins": {
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    }
+  },
+  "1mm_140kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -58396739800,
+      -28999054500,
+      -6757021200,
+      52226916300,
+      223326158400,
+      386241126300,
+      525570658200
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -58396739800,
+      -39177888600,
+      -25170162100,
+      -14753677700,
+      -187636900,
+      19607406200,
+      38252429100
+    ],
+    "available_mae_uv": 0.46070390001734307,
+    "provisional_mae_uv": 10.614266443374957,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 10.614266443374957,
+      "mean_gain": 10.614266443374957,
+      "spread": 10.614266443374957,
+      "first": 10.614266443374957
+    },
+    "future_mse_uv2": {
+      "certificate": 234.19153535144608,
+      "mean_gain": 234.19153535144608,
+      "spread": 234.19153535144608,
+      "first": 234.19153535144608,
+      "provisional": 234.19153535144608,
+      "direct": 228.09786587234433,
+      "fixed0": 294.588325878848,
+      "fixed1": 201.69261409330562,
+      "fixed2": 187.733855962138
+    }
+  },
+  "1mm_93kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -47339605600,
+      -24895352600,
+      -6193510100,
+      39423655800,
+      174905424000,
+      310133763000,
+      426056450400
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -47339605600,
+      -32480400300,
+      -20359213400,
+      -11150352600,
+      -2981152200,
+      6073292700,
+      14002668900
+    ],
+    "available_mae_uv": 0.1686450854144988,
+    "provisional_mae_uv": 8.06237949835241,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 8.06237949835241,
+      "mean_gain": 8.06237949835241,
+      "spread": 8.06237949835241,
+      "first": 8.06237949835241
+    },
+    "future_mse_uv2": {
+      "certificate": 214.25747091553933,
+      "mean_gain": 214.25747091553933,
+      "spread": 214.25747091553933,
+      "first": 214.25747091553933,
+      "provisional": 214.25747091553933,
+      "direct": 192.93618050544143,
+      "fixed0": 246.61890311912504,
+      "fixed1": 201.14241840549124,
+      "fixed2": 166.80352924970734
+    }
+  },
+  "2mm_140kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -51516581400,
+      -27492437000,
+      -7372909100,
+      42804098100,
+      191906970300,
+      338947179300,
+      463649232600
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -51516581400,
+      -35508826400,
+      -22631200100,
+      -12780981200,
+      -2105593900,
+      10993518000,
+      26538415200
+    ],
+    "available_mae_uv": 0.31962287547693374,
+    "provisional_mae_uv": 8.906015543704473,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 8.906015543704473,
+      "mean_gain": 8.906015543704473,
+      "spread": 8.906015543704473,
+      "first": 8.906015543704473
+    },
+    "future_mse_uv2": {
+      "certificate": 234.14150200703483,
+      "mean_gain": 234.14150200703483,
+      "spread": 234.14150200703483,
+      "first": 234.14150200703483,
+      "provisional": 234.14150200703483,
+      "direct": 227.6613961381157,
+      "fixed0": 279.35342391517077,
+      "fixed1": 215.09993550611344,
+      "fixed2": 208.36889015823365
+    }
+  },
+  "2mm_93kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -47364809400,
+      -25350193300,
+      -6400988500,
+      38029528800,
+      175192624800,
+      310253484600,
+      426283284600
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -47364809400,
+      -32836712700,
+      -21160880400,
+      -12147550200,
+      -2114024600,
+      12491836400,
+      29239013700
+    ],
+    "available_mae_uv": 0.35214829387790497,
+    "provisional_mae_uv": 8.007193656781132,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 8.007193656781132,
+      "mean_gain": 8.007193656781132,
+      "spread": 8.007193656781132,
+      "first": 8.007193656781132
+    },
+    "future_mse_uv2": {
+      "certificate": 209.91658310481708,
+      "mean_gain": 209.91658310481708,
+      "spread": 209.91658310481708,
+      "first": 209.91658310481708,
+      "provisional": 209.91658310481708,
+      "direct": 193.11979835724506,
+      "fixed0": 253.55344781808236,
+      "fixed1": 191.4751958541125,
+      "fixed2": 166.1307370925035
+    }
+  },
+  "3mm_140kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -57039015500,
+      -30424128600,
+      -7804869100,
+      48515840100,
+      214515400500,
+      374813975700,
+      513351139500
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 4,
+    "hindsight_surplus_integer_by_cap": [
+      -57039015500,
+      -39433496200,
+      -25755216900,
+      -14160248200,
+      1913479700,
+      22825691900,
+      42737184000
+    ],
+    "available_mae_uv": 0.5147173083593479,
+    "provisional_mae_uv": 9.944266757717655,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 9.944266757717655,
+      "mean_gain": 9.944266757717655,
+      "spread": 9.944266757717655,
+      "first": 9.944266757717655
+    },
+    "future_mse_uv2": {
+      "certificate": 248.9882865506526,
+      "mean_gain": 248.9882865506526,
+      "spread": 248.9882865506526,
+      "first": 248.9882865506526,
+      "provisional": 248.9882865506526,
+      "direct": 219.79933317482872,
+      "fixed0": 294.3204934396679,
+      "fixed1": 207.7736438603343,
+      "fixed2": 172.77958814144338
+    }
+  },
+  "3mm_93kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -49099087200,
+      -25088132300,
+      -5501499100,
+      42885746800,
+      188052426900,
+      322876674900,
+      441891784800
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -49099087200,
+      -33370871100,
+      -20779742800,
+      -11417740900,
+      -993435400,
+      11585538400,
+      24525540900
+    ],
+    "available_mae_uv": 0.29538025711064864,
+    "provisional_mae_uv": 8.39322218609088,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 8.39322218609088,
+      "mean_gain": 8.39322218609088,
+      "spread": 8.39322218609088,
+      "first": 8.39322218609088
+    },
+    "future_mse_uv2": {
+      "certificate": 212.60805107775107,
+      "mean_gain": 212.60805107775107,
+      "spread": 212.60805107775107,
+      "first": 212.60805107775107,
+      "provisional": 212.60805107775107,
+      "direct": 193.9520935123352,
+      "fixed0": 247.49208057121493,
+      "fixed1": 188.05908406405004,
+      "fixed2": 168.3094103069177
+    }
+  },
+  "4mm_140kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -57697430800,
+      -31086775200,
+      -8350247800,
+      47758885800,
+      215744949900,
+      377185760100,
+      519276877200
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -57697430800,
+      -40191522300,
+      -26063765900,
+      -14209938900,
+      -591724300,
+      18597717400,
+      36486959400
+    ],
+    "available_mae_uv": 0.43944096860908777,
+    "provisional_mae_uv": 9.870092850329517,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 9.870092850329517,
+      "mean_gain": 9.870092850329517,
+      "spread": 9.870092850329517,
+      "first": 9.870092850329517
+    },
+    "future_mse_uv2": {
+      "certificate": 304.5989162932059,
+      "mean_gain": 304.5989162932059,
+      "spread": 304.5989162932059,
+      "first": 304.5989162932059,
+      "provisional": 304.5989162932059,
+      "direct": 267.19377683711633,
+      "fixed0": 356.3513657831578,
+      "fixed1": 267.6271584571193,
+      "fixed2": 237.57288510929374
+    }
+  },
+  "4mm_93kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -45690016300,
+      -22908365200,
+      -5132058200,
+      43416117000,
+      178212759300,
+      304754161500,
+      411210146700
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
+    "windows": 93,
+    "share_brackets": {
+      "certificate": [
+        0.0,
+        0.001
+      ],
+      "mean_gain": [
+        0.0,
+        0.001
+      ],
+      "spread": [
+        0.0,
+        0.001
+      ],
+      "first": [
+        0.0,
+        0.001
+      ],
+      "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
+        0.0,
+        0.001
+      ]
+    },
+    "hindsight_packets_for_ten_percent": 5,
+    "hindsight_surplus_integer_by_cap": [
+      -45690016300,
+      -30148086600,
+      -18362812600,
+      -9478473100,
+      -1326902500,
+      8394931800,
+      17504932500
+    ],
+    "available_mae_uv": 0.21082558315990288,
+    "provisional_mae_uv": 8.397168661116893,
+    "actual_share": {
+      "certificate": 0.0,
+      "mean_gain": 0.0,
+      "spread": 0.0,
+      "first": 0.0
+    },
+    "harms": {
+      "certificate": 0,
+      "mean_gain": 0,
+      "spread": 0,
+      "first": 0
+    },
+    "current_mae_uv": {
+      "certificate": 8.397168661116893,
+      "mean_gain": 8.397168661116893,
+      "spread": 8.397168661116893,
+      "first": 8.397168661116893
+    },
+    "future_mse_uv2": {
+      "certificate": 211.13052169778658,
+      "mean_gain": 211.13052169778658,
+      "spread": 211.13052169778658,
+      "first": 211.13052169778658,
+      "provisional": 211.13052169778658,
+      "direct": 204.16327888826743,
+      "fixed0": 254.15353502012877,
+      "fixed1": 215.25740279854966,
+      "fixed2": 198.43521470048563
+    }
+  }
+}

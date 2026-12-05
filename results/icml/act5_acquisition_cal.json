@@ -1,5 +1,17 @@
 {
   "pooled": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -438633382500,
+      -229586036100,
+      -57227610100,
+      341096071500,
+      1605409364700,
+      2850843261600,
+      3947700442500
+    ],
+    "windows_ruling_out_positive_switch": 744,
+    "windows_ruling_out_even_tied_switch": 744,
     "windows": 744,
     "share_brackets": {
       "certificate": [
@@ -19,6 +31,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -74,6 +90,18 @@
     }
   },
   "1mm_199kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -70911609800,
+      -37305455600,
+      -9658015000,
+      52696501000,
+      256986043200,
+      460396663200,
+      638204488200
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -93,6 +121,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -140,6 +172,18 @@
     }
   },
   "1mm_23kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -42486236700,
+      -21683967000,
+      -4861596100,
+      41330900700,
+      162553995900,
+      278982943200,
+      382376130300
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -159,6 +203,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -206,6 +254,18 @@
     }
   },
   "2mm_199kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -63733433800,
+      -34221453200,
+      -9034194600,
+      51273848700,
+      232625569500,
+      413675891100,
+      573600904200
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -225,6 +285,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -272,6 +336,18 @@
     }
   },
   "2mm_23kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -42066545500,
+      -21764436200,
+      -4703236200,
+      29396736000,
+      150833301300,
+      270947033100,
+      378598909500
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -291,6 +367,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -338,6 +418,18 @@
     }
   },
   "3mm_199kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -69757057700,
+      -36916752500,
+      -9812840600,
+      56491821900,
+      263051521200,
+      457997645700,
+      627813519300
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -357,6 +449,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -404,6 +500,18 @@
     }
   },
   "3mm_23kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -41938662600,
+      -21965325600,
+      -5376929100,
+      35703110900,
+      157336124400,
+      273130953300,
+      377447963400
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -423,6 +531,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -470,6 +582,18 @@
     }
   },
   "4mm_199kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -65384442700,
+      -34514361900,
+      -9126052300,
+      44545108500,
+      232970994900,
+      422526509100,
+      588459984300
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -489,6 +613,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]
@@ -536,6 +664,18 @@
     }
   },
   "4mm_23kHz.mat": {
+    "optimistic_packets_for_ten_percent": 3,
+    "optimistic_surplus_integer_by_cap": [
+      -42355393700,
+      -21214284100,
+      -4654746200,
+      29658043800,
+      149051814300,
+      273185622900,
+      381198543300
+    ],
+    "windows_ruling_out_positive_switch": 93,
+    "windows_ruling_out_even_tied_switch": 93,
     "windows": 93,
     "share_brackets": {
       "certificate": [
@@ -555,6 +695,10 @@
         0.001
       ],
       "hindsight": [
+        0.0,
+        0.001
+      ],
+      "optimistic": [
         0.0,
         0.001
       ]

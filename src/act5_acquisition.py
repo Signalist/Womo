@@ -141,28 +141,33 @@ class Archive:
         self.names = np.array(self.names)
         self.public = np.stack(self.public)
         self.floors = tuple(np.stack(x) for x in zip(*self.floors, strict=True))
+        self.optimistic_action = self.floors[0].sum(axis=-3)
+        self.optimistic_rival = self.floors[2].sum(axis=-3)
         self.packets = np.array([[row[m+"_packet"] for m in MODES] for row in self.rows])
         self.actions = np.array([[row[m+"_action"] for m in MODES] for row in self.rows])
 
     def components(self, s):
         floor = missing_floor(self.floors, s)
-        return (contributions(self.public[:, 0], s) + floor.sum(axis=1),
-                contributions(self.public[:, 1:], s) - floor)
+        observed = contributions(self.public[:, 1:], s)
+        ideal = (SCALE-s)*self.optimistic_action + s*self.optimistic_rival
+        return contributions(self.public[:, 0], s) + floor.sum(axis=1), observed-floor, ideal-floor
 
     @lru_cache(maxsize=200)
     def margins(self, s):
-        base, delta = self.components(s)
+        base, delta, ideal_delta = self.components(s)
         all_options = (base[:, None] + delta).min(axis=-1)
         ids = np.arange(len(self.rows))[:, None]
         actual = all_options[ids, self.packets, self.actions]
         best = all_options.max(axis=(1,2))
-        return np.column_stack((actual, best))
+        best_possible = (base[:, None] + ideal_delta).min(axis=-1).max(axis=(1,2))
+        assert np.all(best_possible>=best)
+        return np.column_stack((actual, best, best_possible))
 
     def brackets(self, indices):
         def margin(s, k):
             return self.margins(s)[indices, k].sum()
         result = {}
-        for k, method in enumerate((*MODES, "hindsight")):
+        for k, method in enumerate((*MODES, "hindsight", "optimistic")):
             lo, hi = 0, SCALE+1
             if margin(0,k) < 0:
                 result[method] = None
@@ -176,8 +181,7 @@ class Archive:
             result[method] = [lo/SCALE, min(hi,SCALE)/SCALE]
         return result
 
-    def cost_frontier(self):
-        base, delta = self.components(DESIGN)
+    def cost_frontier(self, base, delta):
         columns = []
         for count in range(7):
             winners = []
@@ -189,7 +193,17 @@ class Archive:
 
 
 def summarize(archive):
-    frontier = archive.cost_frontier()
+    base, real, ideal = archive.components(DESIGN)
+    frontier = archive.cost_frontier(base, real)
+    optimistic = archive.cost_frontier(base, ideal)
+    assert np.all(optimistic>=frontier)
+    # Independent of all hidden readings. Exclude the incumbent itself.
+    widths = archive.optimistic_action[...,0]
+    best_switch = archive.public[:,0] + 2*widths.max(axis=1) - widths.sum(axis=1)
+    for i, row in enumerate(archive.rows):
+        gains = np.delete(best_switch[i], row["provisional"])
+        row["most_favorable_guaranteed_switch_gain_nv"] = int(gains.max())
+
     result = {}
     for name in ("pooled", *sorted(set(archive.names))):
         ids = np.ones(len(frontier),bool) if name=="pooled" else archive.names==name
@@ -199,7 +213,14 @@ def summarize(archive):
             return float(np.mean([r[col] for r in rows]))
         surplus = frontier[ids].sum(axis=0)
         assert (np.diff(surplus)>=0).all() and surplus[-1]>=0
-        result[name] = dict(windows=len(rows), share_brackets=archive.brackets(ids),
+        ideal_surplus = optimistic[ids].sum(axis=0)
+        assert (np.diff(ideal_surplus)>=0).all()
+        switches = [row["most_favorable_guaranteed_switch_gain_nv"] for row in rows]
+        result[name] = dict(optimistic_packets_for_ten_percent=int(np.flatnonzero(ideal_surplus>=0)[0]),
+                            optimistic_surplus_integer_by_cap=ideal_surplus.tolist(),
+                            windows_ruling_out_positive_switch=sum(x<=0 for x in switches),
+                            windows_ruling_out_even_tied_switch=sum(x<0 for x in switches),
+                            windows=len(rows), share_brackets=archive.brackets(ids),
                             hindsight_packets_for_ten_percent=int(np.flatnonzero(surplus>=0)[0]),
                             hindsight_surplus_integer_by_cap=surplus.tolist(),
                             available_mae_uv=available/(len(rows)*992000),
