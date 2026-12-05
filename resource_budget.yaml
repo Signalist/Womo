@@ -582,3 +582,9 @@ marginal_diameter:
   scope: binary upper and finite-K lower bounds, fifteen finite multilevel threshold grids
   decision: verify the class-wide binary placement constant and test whether its threshold bound extends beyond binary flow levels
   protocol: equilibrium/reuse/marginal-diameter-protocol.md
+cap_averaging:
+  compute: single CPU process, one BLAS thread, no GPU
+  caps: 120 CPU seconds for commissioning, 300 for independent pressure replay
+  scope: 46 geometries by 24 commissioning and 28 six-bank service settings
+  decision: measure threshold averaging effects on dependence ambiguity and frozen service costs
+  protocol: equilibrium/reuse/cap-averaging-protocol.md
