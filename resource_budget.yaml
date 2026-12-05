@@ -606,3 +606,9 @@ multilevel_layout:
   scope: three widths, two report budgets and two error tolerances
   decision: verify a near-sharp installation loss over all allowed layouts or preserve the single-crossing limit
   protocol: equilibrium/reuse/multilevel-layout-protocol.md
+pressure_resolution:
+  compute: one CPU process and one BLAS thread
+  caps: 120 CPU seconds for finite-bank audits, 150 for replay of existing calibration logs
+  scope: positive resolved pressure bands on reflected trains and 46 archived calibrations
+  decision: bound width-dependent joint ambiguity with a pressure margin and measure whether it persists
+  protocol: equilibrium/reuse/pressure-resolution-protocol.md
