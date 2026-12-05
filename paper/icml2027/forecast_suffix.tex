@@ -1,0 +1,35 @@
+\section{When can the remaining measurements be canceled?}\label{sec:suffix}
+A verification service has booked a sequence of measurements. After the last scheduled response, its reference rule issues the forecast with the largest worst-case surplus, breaking ties by model index. Some targets may remain unmeasured even after the full schedule. We seek the earliest prefix that determines this reference choice for every possible continuation.
+
+\paragraph{Finite witnesses for a continuous decision.}
+Let $H_a(y)$ denote the final worst-case surplus for action $a$ if the outstanding booked measurements return $y$. For absolute loss and $0\le s\le1$, the maximum of $H_a(y)-H_j(y)$ over unrestricted replies is attained with \emph{each scalar equal to an issued forecast at its own coordinate}. Consequently, a choice is constant on all real replies exactly when it is constant on this finite Cartesian product. If an entire measurement can be unavailable, include one discrete missing response for that measurement.
+
+To see why, fix all but one answer $x$ and consider an interval between consecutive forecasts there. In the score difference, the common incumbent loss cancels. What remains is
+\[
+ |x-j|-|x-a|+m_a(x)-m_j(x),
+\]
+where $m_b(x)=\min(A_b+s x,B_b-s x)$ for constants determined by all other targets. The difference of two such functions is monotone on the interval, with slopes of magnitude at most $2s$. The first term is constant or has slope $\pm2$. In both cases the whole expression is monotone. The exterior tails are constant. Moving $x$ to an issued value can therefore preserve or increase the advantage. Repeat on each coordinate. Appendix~\ref{app:suffix} gives the tie argument and a three-model example where all three complete model replies agree but a mixed reply changes the winner.
+
+\paragraph{A stopping rule and a price lower bound.}
+At each prefix take the winner for one possible reply. For each challenger, bound its advantage against that winner using the same unknown scalar on both sides. Each scalar maximum in the bound is taken over issued values. Stop if every challenger is ruled out, accounting for ties. Otherwise read the next native unit. The bound is inexpensive and sufficient. An independent cost audit checks whether two possible continuations give different winners immediately before a proposed stopping point. Such a pair proves every rule that preserves the full decision in this order must continue on that path. Certifying invariance at the next prefix gives the exact minimum. Early classification and decision-tree certificates both study when a prefix can determine a decision \citep{xing2009early,buhrmandewolf2002}. Here the target decision itself maximizes a worst-case score over measurements that can remain unpaid.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Measurements needed to preserve the full scheduled forecast on every arrival. The last column includes common history. The minimum permits every safe stopping rule in the same order.}
+\label{tab:suffix-price}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Service & Full price & Paid & Minimum & Total saved\\\midrule
+Buoy hours & 29,379 & 20,399 & 20,392 & 11.46\%\\
+Tank patterns & 9,920 & 5,925 & 5,923 & 2.38\%\\
+Agar patterns & 1,488 & 887 & 887 & 2.38\%\\
+Box patterns & 768 & 459 & 459 & 2.38\%\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Held-out buoy measurements.}
+We locked 32 NOAA station-years from 2009 before scoring \citep{ndbchistorical}. Twenty-one stations supplied 9,793 windows with five valid initial hourly packets. Each packet contains wind speed, pressure and air temperature. Three hours issue the forecasts and the next two select the provisional model. The full service then requests three further hours in order. One verification hour always remains unpaid. A missing response costs one attempt. Admission depends only on the initial five hours. Eligibility, cost, and later scoring therefore remain distinct.
+
+The rule saved 30.57\% of optional requests and returned exactly the same model at every arrival. Testing the four possible prefix lengths gives an exact minimum of 20,392 requests. Our fast rule spent seven more. A simpler sequential test comparing each model's best and worst scores separately required 20,706 requests. Relative to immediately canceling, the selected forecasts reduced current MAE by 2.07\% on 9,460 complete current panels and future MSE by 3.59\% on 9,463 complete later panels. A fixed two-hour prefix changed 1,231 of the full-service decisions. In a secondary check, directly conditioning a frozen regression forecast on the same readings achieved future MSE 0.0782 versus 0.1452 for selecting an issued forecast. The value of preserving a decision depends on whether the service must choose among forecasts already issued.
+
+\paragraph{Different measurement units.}
+In the ACT5 experiments one current pattern yields 32 simultaneous electrode voltages \citep{act5system}. On 620 windows from 20 frequency recordings, the sixteen-pattern service changed 28 forecasts compared with immediately canceling. Reading one pattern at a time saved 40.27\% of the optional patterns and preserved every one of those changes. Eight fully acquired historical sweeps account for most of the total cost (Table~\ref{tab:suffix-price}). With indivisible four-pattern packets, savings were 31.09\% of optional purchases and 1.84\% overall. The 93 agar and 48 rectangular-tank windows used different drive layouts \citep{act5system,hamilton2022tank}. These tank tests concern new stopping rules on previously studied recordings. The buoy station-years were newly evaluated.

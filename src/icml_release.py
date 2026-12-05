@@ -24,7 +24,8 @@ DECISION_PROGRAMS = ("decision_share", "decision_share_check", "decision_share_o
                      "switch_veto", "switch_veto_stats", "switch_veto_integer", "switch_veto_check", "switch_veto_figure",
                      "switch_veto_coverage", "switch_veto_menu", "switch_veto_allocation",
                      "archive_acquisition", "archive_acquisition_test", "archive_acquisition_check",
-                     "act5_acquisition", "act5_screen", "act5_acquisition_check")
+                     "act5_acquisition", "act5_screen", "act5_acquisition_check", "act5_invariance",
+                     "forecast_suffix", "forecast_suffix_check", "forecast_suffix_weather_check")
 
 
 def local_sources():
@@ -52,7 +53,8 @@ def main():
                                            "audit_followthrough.tex", "audit_update_caps.tex", "audit_weighted.tex",
                                            "audit_severity_proofs.tex", "audit_cutoff.tex", "audit_scalar.tex", "audit_decision.tex",
                                            "audit_decision_proofs.tex", "switch_veto.tex", "switch_veto_appendix.tex",
-                                           "archive_acquisition.tex", "native_acquisition.tex", "native_acquisition_appendix.tex", "refs.bib", "build.sh"))
+                                           "archive_acquisition.tex", "native_acquisition.tex", "native_acquisition_appendix.tex", "audit_decision_prices.tex",
+                                           "forecast_suffix.tex", "forecast_suffix_appendix.tex", "refs.bib", "build.sh"))
     paths.update(p.relative_to(ROOT) for p in (ROOT/PAPER/"style").iterdir() if p.is_file())
     paths.add(Path("env.sh"))
     configs = ("channel_analysis.sh", "native_chrono.json", "native_menu_fit.json", "joint_decode_weather_lock.json",
@@ -76,7 +78,8 @@ def main():
                "switch_veto.md", "veto_stations.txt", "veto_weather.json",
                "archive_acquisition.md", "acquisition_stations.txt", "acquisition_weather.json",
                "act5_acquisition.md", "act5_feasibility.md", "act5_acquisition.json", "act5_screen.md",
-               "act5_screen.json", "act5_layout.md", "act5_layout.json")
+               "act5_screen.json", "act5_layout.md", "act5_layout.json", "act5_invariance.md",
+               "forecast_suffix.md", "suffix_stations.json", "suffix_weather.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.update(Path("results/icml") / name for name in
@@ -98,7 +101,12 @@ def main():
     paths.add(Path("results/icml/switch_veto_frontier.pdf"))
     paths.update(Path(f"results/icml/{stem}.{ext}") for stem in
                  ("act5_acquisition_cal","act5_acquisition_test","act5_screen","act5_layout") for ext in ("json","csv"))
-    paths.add(Path("results/icml/act5_acquisition_check.json"))
+    paths.update(Path(f"results/icml/act5_invariance_{phase}.{ext}")
+                 for phase in ("screen","layout") for ext in ("json","csv"))
+    paths.update(Path(f"results/icml/forecast_suffix_{phase}.{ext}")
+                 for phase in ("screen","layout","weather") for ext in ("json","csv.gz"))
+    paths.update(Path(f"results/icml/{name}.json") for name in
+                 ("act5_acquisition_check","forecast_suffix_check","forecast_suffix_weather_check"))
     paths.add(Path("results/icml/archive_acquisition_theory_check.json"))
     paths.add(Path("results/icml/archive_acquisition_weather_sites.json"))
     paths.update(Path(f"results/icml/archive_acquisition_{domain}{tail}")

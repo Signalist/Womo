@@ -1,0 +1,68 @@
+{
+  "verified": 9793,
+  "exact_online_units": 20392,
+  "separate_bound_units": 20706,
+  "minimum_purchases": 20392,
+  "policy_purchases": 20399,
+  "unavailable": 424,
+  "comparisons": {
+    "stations": 21,
+    "direct_common_future_mse": 0.11555917361116491,
+    "direct_all_future_mse": 0.060192247284726365,
+    "direct_reading_reduction_vs_common": {
+      "estimate": 0.32296271726895387,
+      "station_bootstrap_95": [
+        0.30165280471166755,
+        0.34242901110829105
+      ],
+      "stations_improving": 21
+    },
+    "direct_reading_reduction_vs_all": {
+      "estimate": -0.29979976534620856,
+      "station_bootstrap_95": [
+        -0.3267046519568658,
+        -0.27219720159064686
+      ],
+      "stations_improving": 0
+    },
+    "cost_saving": {
+      "estimate": 0.30566050580346504,
+      "station_bootstrap_95": [
+        0.29770262881403176,
+        0.3135588386778414
+      ],
+      "stations_improving": 21
+    },
+    "current_vs_cancel": {
+      "estimate": 0.02067198303566098,
+      "station_bootstrap_95": [
+        0.01854596218820964,
+        0.023366340077215938
+      ],
+      "stations_improving": 21
+    },
+    "future_vs_cancel": {
+      "estimate": 0.035898211674017966,
+      "station_bootstrap_95": [
+        0.030696167247998746,
+        0.04153745700289708
+      ],
+      "stations_improving": 21
+    },
+    "future_vs_direct_same_reads": {
+      "estimate": -0.8560902804966954,
+      "station_bootstrap_95": [
+        -0.9563525386665237,
+        -0.7382255113789395
+      ],
+      "stations_improving": 0
+    },
+    "direct_future_mse": 0.0782378688963483,
+    "fixed_future_mse": [
+      0.1965025026565454,
+      0.1651653581716767,
+      0.15382073170186064
+    ],
+    "selection_future_mse": 0.14521654802528677
+  }
+}

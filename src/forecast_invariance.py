@@ -1,5 +1,5 @@
 """Prove constancy on all booked answers, or return two finite counterexamples."""
-from itertools import product
+from itertools import combinations, product
 
 import numpy as np
 
@@ -111,6 +111,8 @@ class Schedule:
         # In small panels exhaust every native-unit outcome, including a single missing symbol.
         per_unit=k**channels+int(self.allow_missing)
         if per_unit**n>enumerate_limit:
+            if not self.allow_missing:
+                return self.weighted_certificate(base,raw,ref)
             return "unresolved",()
         patterns=np.array(list(product(range(k),repeat=channels)))
         catalog=[]
@@ -127,3 +129,41 @@ class Schedule:
                     for code in choices[changed[0]]]
             return "variable",(0,"/".join(tokens))
         return "invariant",()
+
+    @staticmethod
+    def weighted_certificate(base, values, reference):
+        """Offline proof for a hard sign: a minimum is at most any convex average."""
+        k=len(base)
+        ids=np.arange(len(values))
+        unresolved=False
+        # With the recorded voltage scales, every below expression fits int64.
+        scale=(2*int(abs(base).max())+2*len(values)*int(abs(values).max()))*32
+        if scale>=np.iinfo(np.int64).max:
+            values=values.astype(object)
+            base=base.astype(object)
+        for a in range(k):
+            if a==reference:
+                continue
+            for ell in range(k):
+                c=base[a]-base[reference,ell]
+                local=values[:,:,a,:]-values[:,:,reference,ell,None]
+                def excludes(x):
+                    return x<0 or (x==0 and a>reference)
+                if excludes((c+local.max(axis=1).sum(axis=0)).min()):
+                    continue
+                proved=False
+                for u,v in combinations(range(k),2):
+                    for weight in range(1,32):
+                        mixed=(32-weight)*local[:,:,u]+weight*local[:,:,v]
+                        upper=(32-weight)*c[u]+weight*c[v]+mixed.max(axis=1).sum()
+                        if excludes(upper):
+                            proved=True
+                            break
+                        labels=mixed.argmax(axis=1)
+                        if winners(base+values[ids,labels].sum(axis=0))!=reference:
+                            return "variable",(0,"".join(map(str,labels)))
+                    if proved:
+                        break
+                if not proved:
+                    unresolved=True
+        return ("unresolved" if unresolved else "invariant"),()

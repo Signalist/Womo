@@ -1394,5 +1394,31 @@
       "18ef70b",
       "87ff606"
     ]
+  },
+  "forecast_suffix_release": {
+    "entrypoint": "forecast-suffix",
+    "archive_sha256": "2c5d889d55fe82a66153412cc9ee29b6fb6516c06a7cf3a3612b04d1b1f7dc6b",
+    "members": 375,
+    "verified_payloads": 374,
+    "fresh_act5_files": 31,
+    "fresh_noaa_station_archives": 32,
+    "source_bytes": 186145534,
+    "byte_identical_outputs": 12,
+    "weather_windows": 9793,
+    "act5_sequential_decisions_and_minimum_depths": 6088,
+    "act5_whole_bookings": 3044,
+    "exact_coordinate_comparisons": 795,
+    "legacy_weather_loader": {
+      "2014_station_archives": 203,
+      "matching_panels_over_both_loading_modes": 102137
+    },
+    "pages": 15,
+    "matching_extracted_text_and_60_dpi_pixels": true,
+    "locks": [
+      "aede786",
+      "dd6bd88",
+      "60b38ed",
+      "94f10f8"
+    ]
   }
 }

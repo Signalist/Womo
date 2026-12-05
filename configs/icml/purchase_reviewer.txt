@@ -1,25 +1,23 @@
-Which Sensor Readings Certify a Forecast Improvement?
+When Can Forecast Verification Stop?
 
 Use Python 3.12 and the versions in configs/requirements.txt. Run commands
 from the extracted directory. All archive randomization seeds, source
 manifests and pre-scoring protocols are in configs/icml.
 
-1. Check the supplied evidence with sha256sum -c SHA256SUMS.
-   The main-paper experiments use decision-share, switch-veto and
-   archive-acquisition. The last command tests the one-step purchasing rule. The intervening commands reproduce
-   the separate archive-wide audit and previous controls in the appendix.
-2. Recompute the group-oracle tests, independent scores and later-hour
-   diagnostics with bash configs/icml/channel_analysis.sh native-realized.
-3. Recompute the individual-error tests, small adaptive games, independent
-   field reconstructions and figure with
-   bash configs/icml/channel_analysis.sh native-swap.
-4. Recompute the ranked reserve tests, independent ranks and exact integer
-   endpoint checks with bash configs/icml/channel_analysis.sh ranked-reserve.
-5. Recompute the unknown-error-count tests, adverse rankings, independent
-   archive scoring and finite games with
-   bash configs/icml/channel_analysis.sh sparse-reserve.
-6. Verify the rebuilt evidence with sha256sum -c SHA256SUMS.
-7. Build the paper using bash paper/icml2027/build.sh (TeX Live).
+1. Check all supplied files with sha256sum -c SHA256SUMS.
+2. Run bash configs/icml/channel_analysis.sh forecast-suffix for the main
+   price results. This retrieves the 32 NOAA station-years and the 31 ACT5
+   native recordings used in the sequential tests. It recreates individual
+   decision rows, fixed-prefix comparisons, exact price checks, and the
+   direct-update weather comparison. Missing attempted hours count as paid.
+3. Run bash configs/icml/channel_analysis.sh archive-acquisition for adaptive
+   choice of locations. The earlier decision-share, switch-veto and
+   act5-acquisition commands reproduce the supporting experiments.
+4. Verify the rebuilt evidence with sha256sum -c SHA256SUMS, then use
+   bash paper/icml2027/build.sh for the anonymous paper (TeX Live).
+
+The package also contains source and results from predecessor studies.
+Their task-specific instructions below remain available for audit.
 
 The public station archives are retrieved from NOAA NDBC standard
 meteorological observations. Each available source file has a pinned

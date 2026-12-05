@@ -1,0 +1,1248 @@
+{
+  "pooled": {
+    "windows": 9793,
+    "current_scored": 9460,
+    "future_scored": 9463,
+    "unavailable_booked": 424,
+    "total_optional_units": 29379,
+    "purchased_units": 20399,
+    "optional_saving": 0.30566050580346504,
+    "total_saving": 0.11462268967629939,
+    "depth_counts": {
+      "0": 3,
+      "1": 1880,
+      "2": 5211,
+      "3": 2699
+    },
+    "lookahead_minimum_units_lower": 20392,
+    "lookahead_minimum_units_upper": 20392,
+    "proved_earliest": 9786,
+    "ambiguous_depths": 0,
+    "shortest_empirically_identical_fixed_prefix": 3,
+    "changed_from_cancel": 1281,
+    "fixed_prefix": [
+      {
+        "native_units_per_window": 0,
+        "disagreements": 1281,
+        "current_mae": 0.1628268247592201,
+        "future_mse": 0.15062366835501204
+      },
+      {
+        "native_units_per_window": 1,
+        "disagreements": 1271,
+        "current_mae": 0.1628248217347898,
+        "future_mse": 0.1506230979663379
+      },
+      {
+        "native_units_per_window": 2,
+        "disagreements": 1231,
+        "current_mae": 0.16278315701198026,
+        "future_mse": 0.150589771545293
+      },
+      {
+        "native_units_per_window": 3,
+        "disagreements": 0,
+        "current_mae": 0.15946087140004697,
+        "future_mse": 0.14521654802528677
+      }
+    ],
+    "current_reduction_vs_cancel": 0.02067198303566098,
+    "future_reduction_vs_cancel": 0.035898211674017744
+  },
+  "sources": [
+    {
+      "station": "41004",
+      "windows": 593,
+      "reason": ""
+    },
+    {
+      "station": "41008",
+      "windows": 322,
+      "reason": ""
+    },
+    {
+      "station": "41024",
+      "windows": 272,
+      "reason": ""
+    },
+    {
+      "station": "41033",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "41049",
+      "windows": 458,
+      "reason": ""
+    },
+    {
+      "station": "41113",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "42020",
+      "windows": 725,
+      "reason": ""
+    },
+    {
+      "station": "42047",
+      "windows": 143,
+      "reason": ""
+    },
+    {
+      "station": "42058",
+      "windows": 632,
+      "reason": ""
+    },
+    {
+      "station": "42361",
+      "windows": 89,
+      "reason": ""
+    },
+    {
+      "station": "44007",
+      "windows": 479,
+      "reason": ""
+    },
+    {
+      "station": "44009",
+      "windows": 376,
+      "reason": ""
+    },
+    {
+      "station": "44039",
+      "windows": 463,
+      "reason": ""
+    },
+    {
+      "station": "44043",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "44097",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "44099",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "45005",
+      "windows": 396,
+      "reason": ""
+    },
+    {
+      "station": "46002",
+      "windows": 339,
+      "reason": ""
+    },
+    {
+      "station": "46027",
+      "windows": 718,
+      "reason": ""
+    },
+    {
+      "station": "46041",
+      "windows": 384,
+      "reason": ""
+    },
+    {
+      "station": "46047",
+      "windows": 696,
+      "reason": ""
+    },
+    {
+      "station": "46050",
+      "windows": 726,
+      "reason": ""
+    },
+    {
+      "station": "46054",
+      "windows": 560,
+      "reason": ""
+    },
+    {
+      "station": "46060",
+      "windows": 504,
+      "reason": ""
+    },
+    {
+      "station": "46066",
+      "windows": 370,
+      "reason": ""
+    },
+    {
+      "station": "46073",
+      "windows": 548,
+      "reason": ""
+    },
+    {
+      "station": "46213",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "46214",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "46221",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "46229",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "46231",
+      "windows": 0,
+      "reason": "no valid arrival"
+    },
+    {
+      "station": "46239",
+      "windows": 0,
+      "reason": "no valid arrival"
+    }
+  ],
+  "stations": {
+    "41004": {
+      "windows": 593,
+      "current_scored": 587,
+      "future_scored": 585,
+      "unavailable_booked": 11,
+      "total_optional_units": 1779,
+      "purchased_units": 1284,
+      "optional_saving": 0.2782462057335582,
+      "total_saving": 0.10434232715008432,
+      "depth_counts": {
+        "0": 1,
+        "1": 94,
+        "2": 304,
+        "3": 194
+      },
+      "lookahead_minimum_units_lower": 1282,
+      "lookahead_minimum_units_upper": 1282,
+      "proved_earliest": 591,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 93,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 93,
+          "current_mae": 0.17084238860495932,
+          "future_mse": 0.16047370656603624
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 91,
+          "current_mae": 0.170837812322544,
+          "future_mse": 0.1604682003192572
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 89,
+          "current_mae": 0.17079802034828695,
+          "future_mse": 0.16042191950887516
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.16692116704523946,
+          "future_mse": 0.15551423049945576
+        }
+      ],
+      "current_reduction_vs_cancel": 0.02295227543784195,
+      "future_reduction_vs_cancel": 0.03090522536500162
+    },
+    "41008": {
+      "windows": 322,
+      "current_scored": 321,
+      "future_scored": 318,
+      "unavailable_booked": 0,
+      "total_optional_units": 966,
+      "purchased_units": 703,
+      "optional_saving": 0.27225672877846796,
+      "total_saving": 0.10209627329192547,
+      "depth_counts": {
+        "1": 48,
+        "2": 167,
+        "3": 107
+      },
+      "lookahead_minimum_units_lower": 703,
+      "lookahead_minimum_units_upper": 703,
+      "proved_earliest": 322,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 59,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 59,
+          "current_mae": 0.16409893873312564,
+          "future_mse": 0.134770438893348
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 59,
+          "current_mae": 0.16409893873312564,
+          "future_mse": 0.134770438893348
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 58,
+          "current_mae": 0.16407893648321217,
+          "future_mse": 0.13476966937515314
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.1603513764278297,
+          "future_mse": 0.129356529096525
+        }
+      ],
+      "current_reduction_vs_cancel": 0.022837212319761546,
+      "future_reduction_vs_cancel": 0.040171345001757786
+    },
+    "41024": {
+      "windows": 272,
+      "current_scored": 151,
+      "future_scored": 149,
+      "unavailable_booked": 181,
+      "total_optional_units": 816,
+      "purchased_units": 548,
+      "optional_saving": 0.32843137254901966,
+      "total_saving": 0.12316176470588236,
+      "depth_counts": {
+        "0": 1,
+        "1": 50,
+        "2": 165,
+        "3": 56
+      },
+      "lookahead_minimum_units_lower": 548,
+      "lookahead_minimum_units_upper": 548,
+      "proved_earliest": 272,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 25,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 25,
+          "current_mae": 0.21044138079470195,
+          "future_mse": 0.21824197264007963
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 25,
+          "current_mae": 0.21044138079470195,
+          "future_mse": 0.21824197264007963
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 25,
+          "current_mae": 0.21044138079470195,
+          "future_mse": 0.21824197264007963
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.20590606033848416,
+          "future_mse": 0.21177560229166806
+        }
+      ],
+      "current_reduction_vs_cancel": 0.021551466917251738,
+      "future_reduction_vs_cancel": 0.029629361713458202
+    },
+    "41049": {
+      "windows": 458,
+      "current_scored": 455,
+      "future_scored": 454,
+      "unavailable_booked": 3,
+      "total_optional_units": 1374,
+      "purchased_units": 990,
+      "optional_saving": 0.2794759825327511,
+      "total_saving": 0.10480349344978165,
+      "depth_counts": {
+        "1": 55,
+        "2": 274,
+        "3": 129
+      },
+      "lookahead_minimum_units_lower": 989,
+      "lookahead_minimum_units_upper": 989,
+      "proved_earliest": 457,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 57,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 57,
+          "current_mae": 0.11232307496947498,
+          "future_mse": 0.049778736219539994
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 56,
+          "current_mae": 0.11231694212454212,
+          "future_mse": 0.04977443279910136
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 54,
+          "current_mae": 0.11231444004884004,
+          "future_mse": 0.049774201213587096
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.1094002557997558,
+          "future_mse": 0.04843822368674847
+        }
+      ],
+      "current_reduction_vs_cancel": 0.026021538054522453,
+      "future_reduction_vs_cancel": 0.026929420764710388
+    },
+    "42020": {
+      "windows": 725,
+      "current_scored": 721,
+      "future_scored": 722,
+      "unavailable_booked": 6,
+      "total_optional_units": 2175,
+      "purchased_units": 1548,
+      "optional_saving": 0.2882758620689655,
+      "total_saving": 0.10810344827586207,
+      "depth_counts": {
+        "1": 137,
+        "2": 353,
+        "3": 235
+      },
+      "lookahead_minimum_units_lower": 1548,
+      "lookahead_minimum_units_upper": 1548,
+      "proved_earliest": 725,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 137,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 137,
+          "current_mae": 0.14522884543072892,
+          "future_mse": 0.1337075626190535
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 137,
+          "current_mae": 0.1452297867159809,
+          "future_mse": 0.13371399460912953
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 134,
+          "current_mae": 0.14511282770842965,
+          "future_mse": 0.133577083465693
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.14042639528432732,
+          "future_mse": 0.12701282287558002
+        }
+      ],
+      "current_reduction_vs_cancel": 0.03306815620655934,
+      "future_reduction_vs_cancel": 0.05007001557980295
+    },
+    "42047": {
+      "windows": 143,
+      "current_scored": 137,
+      "future_scored": 135,
+      "unavailable_booked": 12,
+      "total_optional_units": 429,
+      "purchased_units": 325,
+      "optional_saving": 0.24242424242424243,
+      "total_saving": 0.09090909090909091,
+      "depth_counts": {
+        "1": 15,
+        "2": 74,
+        "3": 54
+      },
+      "lookahead_minimum_units_lower": 325,
+      "lookahead_minimum_units_upper": 325,
+      "proved_earliest": 143,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 31,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 31,
+          "current_mae": 0.1659342822384428,
+          "future_mse": 0.11423365964182101
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 31,
+          "current_mae": 0.1659342822384428,
+          "future_mse": 0.11423365964182101
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 31,
+          "current_mae": 0.1659342822384428,
+          "future_mse": 0.11423365964182101
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.16011196188158963,
+          "future_mse": 0.10611372477182324
+        }
+      ],
+      "current_reduction_vs_cancel": 0.03508811005363355,
+      "future_reduction_vs_cancel": 0.0710818063209897
+    },
+    "42058": {
+      "windows": 632,
+      "current_scored": 628,
+      "future_scored": 632,
+      "unavailable_booked": 5,
+      "total_optional_units": 1896,
+      "purchased_units": 1341,
+      "optional_saving": 0.2927215189873418,
+      "total_saving": 0.10977056962025317,
+      "depth_counts": {
+        "1": 101,
+        "2": 353,
+        "3": 178
+      },
+      "lookahead_minimum_units_lower": 1340,
+      "lookahead_minimum_units_upper": 1340,
+      "proved_earliest": 631,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 88,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 88,
+          "current_mae": 0.11713447310686483,
+          "future_mse": 0.048153170540526785
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 88,
+          "current_mae": 0.11713447310686483,
+          "future_mse": 0.048153170540526785
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 86,
+          "current_mae": 0.11711120727176222,
+          "future_mse": 0.048139113822623376
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.11411416357041756,
+          "future_mse": 0.04534823559089835
+        }
+      ],
+      "current_reduction_vs_cancel": 0.025784975646680475,
+      "future_reduction_vs_cancel": 0.0582502651049267
+    },
+    "42361": {
+      "windows": 89,
+      "current_scored": 89,
+      "future_scored": 89,
+      "unavailable_booked": 0,
+      "total_optional_units": 267,
+      "purchased_units": 173,
+      "optional_saving": 0.35205992509363293,
+      "total_saving": 0.13202247191011235,
+      "depth_counts": {
+        "1": 26,
+        "2": 42,
+        "3": 21
+      },
+      "lookahead_minimum_units_lower": 173,
+      "lookahead_minimum_units_upper": 173,
+      "proved_earliest": 89,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 13,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 13,
+          "current_mae": 0.21953508614232212,
+          "future_mse": 0.2761202861788104
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 13,
+          "current_mae": 0.21953508614232212,
+          "future_mse": 0.2761202861788104
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 13,
+          "current_mae": 0.21953508614232212,
+          "future_mse": 0.2761202861788104
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.21188038389513109,
+          "future_mse": 0.2659109789644272
+        }
+      ],
+      "current_reduction_vs_cancel": 0.034867785289812714,
+      "future_reduction_vs_cancel": 0.03697412948417644
+    },
+    "44007": {
+      "windows": 479,
+      "current_scored": 469,
+      "future_scored": 468,
+      "unavailable_booked": 11,
+      "total_optional_units": 1437,
+      "purchased_units": 941,
+      "optional_saving": 0.3451635351426583,
+      "total_saving": 0.12943632567849686,
+      "depth_counts": {
+        "1": 131,
+        "2": 234,
+        "3": 114
+      },
+      "lookahead_minimum_units_lower": 940,
+      "lookahead_minimum_units_upper": 940,
+      "proved_earliest": 478,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 57,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 57,
+          "current_mae": 0.236253087893864,
+          "future_mse": 0.27734219201609794
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 55,
+          "current_mae": 0.2362547087183132,
+          "future_mse": 0.2773515226726027
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 52,
+          "current_mae": 0.23616489741767352,
+          "future_mse": 0.2773117964654391
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.23267957675906184,
+          "future_mse": 0.268528399928113
+        }
+      ],
+      "current_reduction_vs_cancel": 0.015125775356669924,
+      "future_reduction_vs_cancel": 0.03177948520531404
+    },
+    "44009": {
+      "windows": 376,
+      "current_scored": 369,
+      "future_scored": 372,
+      "unavailable_booked": 7,
+      "total_optional_units": 1128,
+      "purchased_units": 774,
+      "optional_saving": 0.31382978723404253,
+      "total_saving": 0.11768617021276596,
+      "depth_counts": {
+        "1": 73,
+        "2": 208,
+        "3": 95
+      },
+      "lookahead_minimum_units_lower": 773,
+      "lookahead_minimum_units_upper": 773,
+      "proved_earliest": 375,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 42,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 42,
+          "current_mae": 0.16662551791629027,
+          "future_mse": 0.14815757094242515
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 42,
+          "current_mae": 0.16662367660343272,
+          "future_mse": 0.14814317060089613
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 40,
+          "current_mae": 0.16657363760915386,
+          "future_mse": 0.1480936189189519
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.16338058626919602,
+          "future_mse": 0.14275611235036736
+        }
+      ],
+      "current_reduction_vs_cancel": 0.019474397965409174,
+      "future_reduction_vs_cancel": 0.036457526656918704
+    },
+    "44039": {
+      "windows": 463,
+      "current_scored": 435,
+      "future_scored": 435,
+      "unavailable_booked": 43,
+      "total_optional_units": 1389,
+      "purchased_units": 939,
+      "optional_saving": 0.32397408207343414,
+      "total_saving": 0.12149028077753779,
+      "depth_counts": {
+        "1": 108,
+        "2": 234,
+        "3": 121
+      },
+      "lookahead_minimum_units_lower": 939,
+      "lookahead_minimum_units_upper": 939,
+      "proved_earliest": 463,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 63,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 63,
+          "current_mae": 0.20312218212005112,
+          "future_mse": 0.1997418029213854
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 63,
+          "current_mae": 0.20312218212005112,
+          "future_mse": 0.1997418029213854
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 61,
+          "current_mae": 0.2031025466155811,
+          "future_mse": 0.199758933324796
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.19925170536398465,
+          "future_mse": 0.193946645877651
+        }
+      ],
+      "current_reduction_vs_cancel": 0.019054919141125115,
+      "future_reduction_vs_cancel": 0.029013240888865255
+    },
+    "45005": {
+      "windows": 396,
+      "current_scored": 372,
+      "future_scored": 379,
+      "unavailable_booked": 22,
+      "total_optional_units": 1188,
+      "purchased_units": 833,
+      "optional_saving": 0.2988215488215489,
+      "total_saving": 0.11205808080808081,
+      "depth_counts": {
+        "1": 72,
+        "2": 211,
+        "3": 113
+      },
+      "lookahead_minimum_units_lower": 833,
+      "lookahead_minimum_units_upper": 833,
+      "proved_earliest": 396,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 54,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 54,
+          "current_mae": 0.18592679226403824,
+          "future_mse": 0.17002181272541847
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 54,
+          "current_mae": 0.18592679226403824,
+          "future_mse": 0.17002181272541847
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 53,
+          "current_mae": 0.18590226553166067,
+          "future_mse": 0.1700186116410434
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.18158425224014335,
+          "future_mse": 0.1639282603660912
+        }
+      ],
+      "current_reduction_vs_cancel": 0.02335618213499846,
+      "future_reduction_vs_cancel": 0.035839827029536586
+    },
+    "46002": {
+      "windows": 339,
+      "current_scored": 337,
+      "future_scored": 338,
+      "unavailable_booked": 2,
+      "total_optional_units": 1017,
+      "purchased_units": 685,
+      "optional_saving": 0.32645034414945917,
+      "total_saving": 0.1224188790560472,
+      "depth_counts": {
+        "1": 76,
+        "2": 180,
+        "3": 83
+      },
+      "lookahead_minimum_units_lower": 685,
+      "lookahead_minimum_units_upper": 685,
+      "proved_earliest": 339,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 34,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 34,
+          "current_mae": 0.144385536432575,
+          "future_mse": 0.10988836596057049
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 34,
+          "current_mae": 0.144385536432575,
+          "future_mse": 0.10988836596057049
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 33,
+          "current_mae": 0.1443793770194527,
+          "future_mse": 0.10988781710823485
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.14154686284207058,
+          "future_mse": 0.1042612639363948
+        }
+      ],
+      "current_reduction_vs_cancel": 0.01966037361249151,
+      "future_reduction_vs_cancel": 0.051207441069737736
+    },
+    "46027": {
+      "windows": 718,
+      "current_scored": 704,
+      "future_scored": 706,
+      "unavailable_booked": 14,
+      "total_optional_units": 2154,
+      "purchased_units": 1479,
+      "optional_saving": 0.3133704735376045,
+      "total_saving": 0.11751392757660167,
+      "depth_counts": {
+        "1": 155,
+        "2": 365,
+        "3": 198
+      },
+      "lookahead_minimum_units_lower": 1479,
+      "lookahead_minimum_units_upper": 1479,
+      "proved_earliest": 718,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 98,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 98,
+          "current_mae": 0.18922576096906568,
+          "future_mse": 0.23608737650892553
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 95,
+          "current_mae": 0.18921417447916664,
+          "future_mse": 0.23606779111924775
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 93,
+          "current_mae": 0.18920837870896465,
+          "future_mse": 0.23607720827623146
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.18630183838383843,
+          "future_mse": 0.2310313217159451
+        }
+      ],
+      "current_reduction_vs_cancel": 0.015452032377902603,
+      "future_reduction_vs_cancel": 0.021416031927438905
+    },
+    "46041": {
+      "windows": 384,
+      "current_scored": 375,
+      "future_scored": 375,
+      "unavailable_booked": 6,
+      "total_optional_units": 1152,
+      "purchased_units": 799,
+      "optional_saving": 0.30642361111111116,
+      "total_saving": 0.11490885416666667,
+      "depth_counts": {
+        "1": 75,
+        "2": 203,
+        "3": 106
+      },
+      "lookahead_minimum_units_lower": 799,
+      "lookahead_minimum_units_upper": 799,
+      "proved_earliest": 384,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 53,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 53,
+          "current_mae": 0.1528653808888889,
+          "future_mse": 0.14966506656013137
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 52,
+          "current_mae": 0.1528618294814815,
+          "future_mse": 0.14966119580875337
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 51,
+          "current_mae": 0.1528418448888889,
+          "future_mse": 0.14964683953487892
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.14991345614814816,
+          "future_mse": 0.14416734699588424
+        }
+      ],
+      "current_reduction_vs_cancel": 0.01931061646250931,
+      "future_reduction_vs_cancel": 0.036733485579537706
+    },
+    "46047": {
+      "windows": 696,
+      "current_scored": 683,
+      "future_scored": 684,
+      "unavailable_booked": 17,
+      "total_optional_units": 2088,
+      "purchased_units": 1452,
+      "optional_saving": 0.3045977011494253,
+      "total_saving": 0.11422413793103449,
+      "depth_counts": {
+        "1": 130,
+        "2": 376,
+        "3": 190
+      },
+      "lookahead_minimum_units_lower": 1451,
+      "lookahead_minimum_units_upper": 1451,
+      "proved_earliest": 695,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 77,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 77,
+          "current_mae": 0.11647024841386043,
+          "future_mse": 0.05997592694064139
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 78,
+          "current_mae": 0.11647202692370262,
+          "future_mse": 0.05998346335167886
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 76,
+          "current_mae": 0.1164584280136652,
+          "future_mse": 0.059988376341052224
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.1141215336749634,
+          "future_mse": 0.057904966019329505
+        }
+      ],
+      "current_reduction_vs_cancel": 0.020165791443589987,
+      "future_reduction_vs_cancel": 0.03452986934843927
+    },
+    "46050": {
+      "windows": 726,
+      "current_scored": 716,
+      "future_scored": 713,
+      "unavailable_booked": 12,
+      "total_optional_units": 2178,
+      "purchased_units": 1507,
+      "optional_saving": 0.30808080808080807,
+      "total_saving": 0.11553030303030302,
+      "depth_counts": {
+        "1": 157,
+        "2": 357,
+        "3": 212
+      },
+      "lookahead_minimum_units_lower": 1507,
+      "lookahead_minimum_units_upper": 1507,
+      "proved_earliest": 726,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 85,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 85,
+          "current_mae": 0.15634265758845436,
+          "future_mse": 0.13677052541378326
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 85,
+          "current_mae": 0.15634265758845436,
+          "future_mse": 0.13677052541378326
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 81,
+          "current_mae": 0.15629741728739913,
+          "future_mse": 0.13673553868134805
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.15355334194599626,
+          "future_mse": 0.12951384257061602
+        }
+      ],
+      "current_reduction_vs_cancel": 0.017841040222051907,
+      "future_reduction_vs_cancel": 0.05305735882210727
+    },
+    "46054": {
+      "windows": 560,
+      "current_scored": 514,
+      "future_scored": 508,
+      "unavailable_booked": 43,
+      "total_optional_units": 1680,
+      "purchased_units": 1147,
+      "optional_saving": 0.31726190476190474,
+      "total_saving": 0.11897321428571428,
+      "depth_counts": {
+        "1": 124,
+        "2": 285,
+        "3": 151
+      },
+      "lookahead_minimum_units_lower": 1147,
+      "lookahead_minimum_units_upper": 1147,
+      "proved_earliest": 560,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 51,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 51,
+          "current_mae": 0.17486666201902293,
+          "future_mse": 0.15033773715951104
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 53,
+          "current_mae": 0.17487606290531776,
+          "future_mse": 0.15034168502885953
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 51,
+          "current_mae": 0.17485690704712495,
+          "future_mse": 0.15031399596870165
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.17208036759619544,
+          "future_mse": 0.14527885997713103
+        }
+      ],
+      "current_reduction_vs_cancel": 0.01593382289486589,
+      "future_reduction_vs_cancel": 0.03365008199513109
+    },
+    "46060": {
+      "windows": 504,
+      "current_scored": 500,
+      "future_scored": 502,
+      "unavailable_booked": 6,
+      "total_optional_units": 1512,
+      "purchased_units": 1057,
+      "optional_saving": 0.30092592592592593,
+      "total_saving": 0.11284722222222222,
+      "depth_counts": {
+        "1": 86,
+        "2": 283,
+        "3": 135
+      },
+      "lookahead_minimum_units_lower": 1057,
+      "lookahead_minimum_units_upper": 1057,
+      "proved_earliest": 504,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 62,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 62,
+          "current_mae": 0.16200208566666668,
+          "future_mse": 0.1408282670170899
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 62,
+          "current_mae": 0.16200208566666668,
+          "future_mse": 0.1408282670170899
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 59,
+          "current_mae": 0.16191969688888888,
+          "future_mse": 0.14077073740191481
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.15917395144444446,
+          "future_mse": 0.13712187448624075
+        }
+      ],
+      "current_reduction_vs_cancel": 0.017457393900726426,
+      "future_reduction_vs_cancel": 0.02631852687926184
+    },
+    "46066": {
+      "windows": 370,
+      "current_scored": 369,
+      "future_scored": 369,
+      "unavailable_booked": 1,
+      "total_optional_units": 1110,
+      "purchased_units": 757,
+      "optional_saving": 0.318018018018018,
+      "total_saving": 0.11925675675675676,
+      "depth_counts": {
+        "1": 72,
+        "2": 209,
+        "3": 89
+      },
+      "lookahead_minimum_units_lower": 757,
+      "lookahead_minimum_units_upper": 757,
+      "proved_earliest": 370,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 39,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 39,
+          "current_mae": 0.14712306669677808,
+          "future_mse": 0.14745796027620484
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 36,
+          "current_mae": 0.1471063958145137,
+          "future_mse": 0.14746140803387917
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 36,
+          "current_mae": 0.1471063958145137,
+          "future_mse": 0.14746140803387917
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.14516557166516111,
+          "future_mse": 0.14519373340609523
+        }
+      ],
+      "current_reduction_vs_cancel": 0.01330515381147801,
+      "future_reduction_vs_cancel": 0.015355067070427775
+    },
+    "46073": {
+      "windows": 548,
+      "current_scored": 528,
+      "future_scored": 530,
+      "unavailable_booked": 22,
+      "total_optional_units": 1644,
+      "purchased_units": 1117,
+      "optional_saving": 0.32055961070559613,
+      "total_saving": 0.12020985401459854,
+      "depth_counts": {
+        "0": 1,
+        "1": 95,
+        "2": 334,
+        "3": 118
+      },
+      "lookahead_minimum_units_lower": 1117,
+      "lookahead_minimum_units_upper": 1117,
+      "proved_earliest": 548,
+      "ambiguous_depths": 0,
+      "shortest_empirically_identical_fixed_prefix": 3,
+      "changed_from_cancel": 63,
+      "fixed_prefix": [
+        {
+          "native_units_per_window": 0,
+          "disagreements": 63,
+          "current_mae": 0.18614878093434342,
+          "future_mse": 0.24591095570992177
+        },
+        {
+          "native_units_per_window": 1,
+          "disagreements": 62,
+          "current_mae": 0.18613999715909088,
+          "future_mse": 0.24591655905654397
+        },
+        {
+          "native_units_per_window": 2,
+          "disagreements": 55,
+          "current_mae": 0.18598910553451176,
+          "future_mse": 0.2457543477972536
+        },
+        {
+          "native_units_per_window": 3,
+          "disagreements": 0,
+          "current_mae": 0.1823232403198653,
+          "future_mse": 0.23457672364621251
+        }
+      ],
+      "current_reduction_vs_cancel": 0.020550983977850712,
+      "future_reduction_vs_cancel": 0.04609079750427714
+    }
+  }
+}

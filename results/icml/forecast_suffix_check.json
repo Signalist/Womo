@@ -1,0 +1,64 @@
+{
+  "theory": {
+    "exact_coordinate_comparisons": 795,
+    "interior_intersections": 430,
+    "counterexample_scores_times_ten": [
+      [
+        0,
+        -150,
+        -150
+      ],
+      [
+        -11,
+        -30,
+        -50
+      ],
+      [
+        -9,
+        -50,
+        -10
+      ],
+      [
+        -11,
+        -30,
+        -10
+      ]
+    ]
+  },
+  "frequency": {
+    "decisions_and_minimum_depths": 4960,
+    "needed_mixed_transcript": 236,
+    "separate_bound_units": {
+      "frequency/1/4": 8,
+      "frequency/1/1": 4,
+      "frequency/2/4": 292,
+      "frequency/2/1": 113,
+      "frequency/3/4": 3716,
+      "frequency/3/1": 2844,
+      "frequency/4/4": 7052,
+      "frequency/4/1": 6134
+    }
+  },
+  "layout": {
+    "decisions_and_minimum_depths": 1128,
+    "needed_mixed_transcript": 57,
+    "separate_bound_units": {
+      "agar/1/4": 0,
+      "agar/1/1": 0,
+      "agar/2/4": 16,
+      "agar/2/1": 5,
+      "agar/3/4": 576,
+      "agar/3/1": 425,
+      "agar/4/4": 1044,
+      "agar/4/1": 924,
+      "rectangular/1/4": 0,
+      "rectangular/1/1": 0,
+      "rectangular/2/4": 32,
+      "rectangular/2/1": 12,
+      "rectangular/3/4": 296,
+      "rectangular/3/1": 213,
+      "rectangular/4/4": 528,
+      "rectangular/4/1": 469
+    }
+  }
+}

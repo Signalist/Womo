@@ -1050,5 +1050,17 @@
     "frequency_windows": 620,
     "agar_windows": 93,
     "rectangular_windows": 48
+  },
+  "forecast_suffix": {
+    "new_training_runs": 0,
+    "gpu_hours": 0,
+    "new_weather_files": 32,
+    "new_weather_bytes": 4386827,
+    "reused_act5_recordings": 31,
+    "weather_arrivals": 9793,
+    "actually_scored_weather_futures": 9463,
+    "samples_per_station_bootstrap": 20000,
+    "whole_booking_cases": 3044,
+    "native_prefix_services": 6088
   }
 }
