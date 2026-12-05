@@ -18,20 +18,21 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-Which sensor reading should be bought when the operator needs to certify how much a forecast switch improves on the incumbent? For absolute loss we give a necessary and sufficient test from partial verification targets. With two forecasts any positive fraction of the available improvement requires an exact winner. With three, one reading can guarantee 90\% while an exact winner requires every coordinate. We use the expected change in the certified surplus to choose the next scalar. A two-forecast construction shows that buying for expected decision gain can yield an arbitrarily smaller improvement in the certified fraction. On fresh Burgers and reaction--diffusion trajectories our rule guarantees 27.34\% and 24.66\% of all available current gain, versus 16.99\% and 10.65\% for the strongest matched control. These reach 69\% and 67\% of the respective hindsight purchasing optima. On buoy measurements the guarantee is 1.00\%, with a hindsight ceiling below 3.82\%. Subsequent forecast error does not meet the prespecified improvement criterion in either simulation.
+How many readings can change a forecast decision, and which should be bought? We measure the fraction of the best available correction over an incumbent that holds for every completion of a partially observed field. For absolute loss we compute both the guarantee after a measurement and the best guarantee any answers to a proposed purchase could support. In 744 electrical-impedance tank windows, a single four-pattern packet could never certify a positive correction with the unread voltages unrestricted. On a separate 620-window archive, the test canceled 618 such purchases while preserving every issued forecast, saving 1.54\% of total acquisitions including history. To choose among useful measurements we maximize the expected increase in certified surplus. On fresh Burgers and reaction--diffusion trajectories this guarantees 27.34\% and 24.66\% of available current gain, versus 16.99\% and 10.65\% for the strongest matched control. The buoy guarantee was 1.00\%. Neither simulation met the prespecified improvement criterion for subsequent forecast error.
 \end{abstract}
 \section{Introduction}
 An operator sees several field forecasts and only a few verification measurements. An additional sensor value might change which model looks best. It can also establish how much of the available improvement the operator is guaranteed to recover, even if the forecast choice stays the same. Which measurement should the operator buy?
 
 We use the best full-panel correction over a provisional model as the comparator. For absolute loss, two possible values of each missing scalar suffice to test a proposed correction against a rival (Section~\ref{sec:decision-share}). This test prices proof on a single window. On an archive it also distinguishes two sources of lost information: the models selected on the paid readings, and the locations where the readings were bought (Section~\ref{sec:archive-menu}).
 
-The resulting acquisition rule uses the expected increase in the worst-case correction that can be established with one more reading (Section~\ref{sec:buy-for-share}). Three forecasts give three hypothetical answers. The rule needs no fitted acquisition model. We compare against a conventional expected-gain rule on the same hypothetical answers. Fresh physical trajectories and buoy station-years test the size of the certified gain, the gain on realized outcomes, and the accuracy of the selected forecast on later data.
+The resulting acquisition rule uses the expected increase in the worst-case correction that can be established with one more reading (Section~\ref{sec:buy-for-share}). Three forecasts give three hypothetical answers. The rule needs no fitted acquisition model. We compare against a conventional expected-gain rule on the same hypothetical answers. Fresh physical trajectories and buoy station-years test the size of the certified gain, the gain on realized outcomes, and the accuracy of the selected forecast on later data. Section~\ref{sec:prepurchase} uses the same surplus to decide whether a physical sensor packet could support a correction before any of its voltages are read.
 
 \input{audit_decision.tex}
 \input{switch_veto.tex}
 \input{archive_acquisition.tex}
+\input{native_acquisition.tex}
 \section{Scope}
-The acquisition guarantee covers every arrived window on the realized archive. Its validity permits unrestricted completions of each unpaid target and charges one unit per scalar. The separate prefix guarantee in Appendix~\ref{sec:veto} covers resolved windows. A physical instrument may price an entire frame, and spatial dynamics may restrict admissible completions. Issuing an updated forecast expands the action set. Appendix~\ref{app:archive-wide} studies a separate comparator that also caps the oracle's purchases and gives a finite-population minimax rate.
+The acquisition guarantee covers every arrived window on the realized archive. Its validity permits unrestricted completions of each unpaid target. We price individual scalars in the simulated fields and buoy archive, and native current patterns in the tank archives. The separate prefix guarantee in Appendix~\ref{sec:veto} covers resolved windows. Different physical instruments may bundle other channels, and spatial dynamics may restrict admissible completions. Issuing an updated forecast expands the action set. Appendix~\ref{app:archive-wide} studies a separate comparator that also caps the oracle's purchases and gives a finite-population minimax rate.
 \section*{Impact Statement}
 The study concerns retrospective forecast verification on archived measurements and simulated fields. Reporting the comparator and the cost of certification helps distinguish a measured correction from a claim about missed errors. No live sensing or control was performed.
 \section*{AI Disclosure Statement}
@@ -43,6 +44,7 @@ OpenAI Codex contributed to problem formulation, proofs, literature review, expe
 \input{switch_veto_appendix.tex}
 \section{Proofs, protocol chronology and additional results}
 \input{audit_decision_proofs.tex}
+\input{native_acquisition_appendix.tex}
 \input{audit_purchases.tex}
 \input{audit_proofs.tex}
 \input{audit_weighted.tex}

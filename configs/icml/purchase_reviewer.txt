@@ -130,3 +130,10 @@ the hindsight purchasing ceiling, and paired future comparisons. The checker
 enumerates the two-window separation, recomputes the score of each possible
 read on three test dispatches, and independently checks the full-archive
 guarantee and realized current and future outcomes for every window.
+
+Run bash configs/icml/channel_analysis.sh act5-acquisition for the native
+current-pattern experiments. It downloads 47 content-pinned MAT files (about
+548 MB) from the two publisher repositories, computes the development and
+held-out acquisition, frequency and layout tables, then checks them from the
+raw arrays with direct target-breakpoint enumeration. The seven-pattern
+common prefix and all eight common history sweeps enter the cost ledger.

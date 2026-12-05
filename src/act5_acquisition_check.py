@@ -19,14 +19,9 @@ def pair(g,s=1):
     return Q*g[..., :,None] - s*g[...,None,:]
 
 
-def payoff(z,s):
-    # Axes in z are response, candidate. The first col of z is not necessarily the incumbent.
-    return Q*z[..., :,None]-s*z[...,None,:]
-
-
 def exhaustive():
     rng = np.random.default_rng(801547)
-    trials = covered = 0
+    trials = covered = shared_covered = 0
     for size in (2,3,4):
         for rep in range(9):
             forecasts = rng.integers(-2,3,(3,size))
@@ -37,7 +32,8 @@ def exhaustive():
             errors = abs(np.array(values)[:,:,None]-forecasts[None]).sum(axis=1)
             gain = known + errors[:,[p]]-errors
             for s in (0,1,5,10):
-                surplus = payoff(gain,s).min(axis=-1)
+                pairwise = pair(gain,s)
+                surplus = pairwise.min(axis=-1)
                 before = surplus.min(axis=0)
                 for sites in ((0,),(0,1),(0,1,2)):
                     options,classes = np.unique(np.array(values)[:,sites],return_inverse=True,axis=0)
@@ -48,12 +44,24 @@ def exhaustive():
                         key = np.all(options==forecasts[list(sites),a],axis=1)
                         upper.append(conditional[key,a].item())
                     np.testing.assert_array_equal(upper,conditional.max(axis=0))
+                    conditional_pair = np.full((len(options),size,size),np.iinfo(np.int64).max)
+                    np.minimum.at(conditional_pair,classes,pairwise)
                     j = before.argmax()
+                    challengers = [a for a in range(size) if a!=j]
+                    joint = []
+                    for a in challengers:
+                        diffs = conditional_pair[:,a,:,None]-conditional_pair[:,j,None,:]
+                        bound = diffs.max(axis=0).min(axis=0).max()
+                        assert (conditional[:,a]-conditional[:,j]).max()<=bound<=upper[a]-before[j]
+                        joint.append(bound)
+                    if max(joint)<0:
+                        assert (conditional.argmax(axis=1)==j).all()
+                        shared_covered+=1
                     if np.delete(upper,j).max()<before[j]:
                         assert (conditional.argmax(axis=1)==j).all()
                         covered+=1
                     trials+=1
-    return dict(exhaustive_cases=trials,strict_screen_cases=covered)
+    return dict(exhaustive_cases=trials,strict_screen_cases=covered,shared_answer_screen_cases=shared_covered)
 
 
 def observation_gain(menu,y,p):
@@ -92,7 +100,8 @@ def window(a,t):
     return f,target,future
 
 
-def reread(path,summary,record,rows,budgeted):
+def reread(path,summary,record,rows,phase):
+    budgeted = phase in ("screen","layout")
     starts = sorted(set(int(r["start"]) for r in rows))
     source = read_source(path)
     actual_front = np.zeros(7,dtype=np.int64)
@@ -126,7 +135,7 @@ def reread(path,summary,record,rows,budgeted):
                     return (base+delta[np.array(subsets)].sum(axis=1)).min(axis=-1).max()
                 actual_front[b]+=best(actual)
                 ideal_front[b]+=best(optimistic)
-        for b in ((1,4) if budgeted else (1,)):
+        for b in ((1,2,3,4) if phase=="layout" else (1,4) if budgeted else (1,)):
             r=by_time[t,b]
             assert p==int(r["provisional"])
             bundles = np.array(list(combinations(range(6),b)))
@@ -140,7 +149,23 @@ def reread(path,summary,record,rows,budgeted):
                 cap = np.array([after[choice,i,i].min() for i in range(3)])
                 margin = base[j].min()-np.delete(cap,j).max()
                 action = (base+actual[ids].sum(axis=0)).min(axis=-1).argmax()
-                assert margin==int(r["strict_margin"])//100 and int(margin>0)==int(r["skipped"])
+                if phase=="layout":
+                    assert 100*margin==int(r["separate_margin"])
+                    fixed=base-lower[ids].sum(axis=0)
+                    book=hidden[ids].reshape(-1,3)
+                    # Integrate the two shared-answer differences directly in distance space.
+                    gaps=abs(book[:,:,None]-book[:,None,:])
+                    bounds=[]
+                    for a in range(3):
+                        if a==j:
+                            continue
+                        bound=np.empty((3,3),dtype=np.int64)
+                        for k,l in product(range(3),repeat=2):
+                            v=Q*(gaps[:,:,j]-gaps[:,:,a])+gaps[:,:,k]-gaps[:,:,l]
+                            bound[k,l]=fixed[a,k]-fixed[j,l]+v.max(axis=1).sum()
+                        bounds.append(bound.min(axis=0).max())
+                    margin=-max(bounds)
+                assert 100*margin==int(r["strict_margin"]) and int(margin>0)==int(r["skipped"])
                 assert action==int(r["screened"])==int(r["always_buy"])
                 assert int(r["common"])==j
                 assert int(r["screened_current_nv"])==loss[action]
@@ -170,9 +195,9 @@ def reread(path,summary,record,rows,budgeted):
 
 def main(raw):
     answer=exhaustive()
-    for phase in ("cal","test","screen"):
-        stem="act5_screen" if phase=="screen" else "act5_acquisition_"+phase
-        m = json.loads((ROOT/("configs/icml/act5_screen.json" if phase=="screen" else "configs/icml/act5_acquisition.json")).read_text())
+    for phase in ("cal","test","screen","layout"):
+        stem="act5_"+phase if phase in ("screen","layout") else "act5_acquisition_"+phase
+        m = json.loads((ROOT/("configs/icml/"+("act5_"+phase if phase in ("screen","layout") else "act5_acquisition")+".json")).read_text())
         with (OUT/(stem+".csv")).open() as f:
             rows=list(csv.DictReader(f))
         summary=json.loads((OUT/(stem+".json")).read_text())
@@ -180,10 +205,10 @@ def main(raw):
         for name in sorted({r["record"] for r in rows}):
             p=raw/name
             assert sha256(p.read_bytes()).hexdigest()==m["records"][name]["sha256"]
-            total+=reread(p,summary,name,[r for r in rows if r["record"]==name],phase=="screen")
+            total+=reread(p,summary,name,[r for r in rows if r["record"]==name],phase)
         decisions,strict,nonvacuous,n=map(int,total)
         answer[phase]=dict(reconstructed_decisions=decisions, windows=n)
-        if phase!="screen":
+        if phase in ("cal","test"):
             answer[phase].update(windows_excluding_tied_switch=strict,
                                  windows_always_permitting_positive_oracle=nonvacuous,
                                  exact_one_packet_ceiling_zero=strict==n and nonvacuous>0)

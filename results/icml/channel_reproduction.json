@@ -1376,5 +1376,23 @@
     "matching_extracted_text_and_60_dpi_pixels": true,
     "protocol_commit": "cf27b93",
     "evaluation_and_data_lock_commit": "74abb76"
+  },
+  "act5_native_acquisition_release": {
+    "archive_sha256": "1eb217a87d938b51e4d9a08116d43af913aa53be82eeb3075cc46e0fa95341ea",
+    "members": 351,
+    "verified_payloads": 350,
+    "independently_downloaded_raw_files": 47,
+    "source_bytes": 547875194,
+    "byte_identical_outputs": 9,
+    "reconstructed_decisions": 7756,
+    "exhaustive_cases": 324,
+    "pages": 29,
+    "matching_extracted_text_and_60_dpi_pixels": true,
+    "locks": [
+      "ae447ac",
+      "d0290d5",
+      "18ef70b",
+      "87ff606"
+    ]
   }
 }

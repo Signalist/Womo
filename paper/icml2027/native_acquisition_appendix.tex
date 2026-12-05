@@ -1,0 +1,39 @@
+\subsection{Native measurements and the feasibility calculation}\label{app:native-purchases}
+All ACT5 experiments use archived voltages. The first two use the distinguishability and frequency collections of \citet{act5system}. The last uses the three agar phantom layouts from that release and eight records from a rectangular tap-water tank \citep{hamilton2022tank,act5device}. Each current pattern returns a 32-electrode vector. We price the number of acquired patterns using the published pattern indices and prebook each bundle. We do not estimate physical scan duration. Other work in the project studied these public recordings for operator estimation. The prospective elements here are the method and endpoints locked before evaluating each new cohort.
+
+In each nonoverlapping 16-frame window, use eight fully observed frames (248 patterns) to issue three forecasts of the in-phase voltages: the last frame, the mean of four, and the mean of eight. The provisional model minimizes MAE on the first seven patterns of frame nine. The remaining 24 patterns comprise six disjoint four-pattern packets. We book the chosen bundle before observing any of these 24 patterns and score the later forecast on all 31 patterns four frames after the decision. Current MAE uses integer-nanovolt values. All three models issue constant-in-horizon forecasts in this instrument test. All treatments see the same histories, and recorded intervention times are unavailable to them.
+
+\paragraph{Why the one-packet ceiling is exactly zero.}
+At $s=0$ let $g_a^0$ be the common-data gain of a challenger. Let $W_a$ be the sum of $|a-p|$ over all optional scalars and $W_a(B)$ its sum over a booked packet. Even with answers chosen for $a$, the largest guaranteed gain on the full panel is
+\[
+            g_a^0-W_a+2 W_a(B).
+\]
+Thus a purchase must cover more than half the optional disagreement, adjusted for the challenger's known deficit, for any answer to certify a strictly beneficial switch. We checked every packet and challenger. This expression was strictly negative in every window at the one-packet budget. Choosing only $p$ gives zero realized gain. Even responses equal to $p$ on the best packet still leave a possible positive oracle gain in each window. Independent unpaid targets permit combining these completions across the archive. This proves the zero ceiling without using the optional target voltages. A verifier supplied with an additional physical constraint coupling unread voltages would have a different uncertainty set. The actual full-panel oracle gains averaged 0.391 and 0.345 $\mu$V per coordinate in development and confirmation, respectively.
+
+For $s=0.10$, we enumerate all 64 subsets of the six packets, all three model choices, and the two endpoints of each remaining scalar. Optimistic evaluation substitutes the selected action's forecast at every bought scalar. Hindsight evaluation substitutes its actual measured value. Maximization is per window under the same cap, then best surpluses are summed over the finite archive. The minimum caps were three and four respectively in the 23/199 kHz development records, and three and five in the held-out filename frequency groups 93/140 kHz. These two per-window caps correspond to 19 and 27 total current patterns, including the seven common patterns. Individual windows may need fewer. At four optional patterns all matched policies gave later MSE 233.73 $\mu$V$^2$. The eight-frame mean alone achieved 188.27 $\mu$V$^2$. Voltage accuracy is a distinct endpoint from conductivity reconstruction.
+
+\paragraph{Comparing two choices on the same possible answer.}
+A tighter sufficient cancellation test considers a challenger $a$ and the incumbent decision $j$ jointly. Write $C_{ak}$ for the known surplus against $k$ including worst-case terms outside the booked set $B$. For one bought coordinate write
+\[
+ v_{ak}(y)=(1-s)d(y,p)+s d(y,k)-d(y,a).
+\]
+An upper bound on the largest post-purchase advantage $H_a-H_j$ is
+\begin{align*}
+ \max_\ell\min_k \bigg[C_{ak}-C_{j\ell}
+ +\sum_{r\in B}\max_y\{v^r_{ak}(y)-v^r_{j\ell}(y)\}\bigg].
+\end{align*}
+Indeed the exact difference uses the same answers on both sides, takes the minimum over $k$, and takes the maximum over $\ell$. Moving the supremum over answers inside the minimum gives the displayed upper bound. For scalar MAE every summand is piecewise affine with constant exterior tails, so its maximum is at an issued scalar forecast. Bounding the two terms separately gives at most $U_a(B)-H_j$ for the shared-answer bound, since the maximizing answers for $a$ are common to all $k$. Strict negativity for every challenger is sufficient for cancellation. We make no claim that every unnecessary acquisition can be detected this way.
+
+\begin{table}[h]
+\centering\small
+\caption{Separate physical layouts. Canceled bookings and actual changes from always keeping the common-data decision. The four capacities are evaluated on the same 93 agar windows and the same 48 rectangular-tank windows.}
+\begin{tabular}{crrrr}\toprule
+Optional & \multicolumn{2}{c}{Agar tank} & \multicolumn{2}{c}{Rectangular tank}\\
+patterns & Canceled & Changed & Canceled & Changed\\\midrule
+4 & 93 & 0 & 48 & 0\\
+8 & 92 & 0 & 45 & 0\\
+12 & 0 & 0 & 1 & 0\\
+16 & 0 & 1 & 0 & 2\\\bottomrule
+\end{tabular}
+\end{table}
+With eight optional patterns the separate upper and lower bounds canceled 89 and 40 bookings, respectively, compared with 92 and 45 using shared answers. Neither eight nor twelve patterns yielded both 10\% cancellations and a strictly beneficial change in the pooled current MAE for either geometry. The tests preserved all 564 issued choices across the four budgets. No interpretation treats frames as independent physical installations. On the preceding 20-record frequency archive the sixteen-pattern improvement was present in 15 recordings and the remaining five tied on both current MAE and later MSE. Dropping the first window of each record in a post-hoc check retained all 28 forecast changes.

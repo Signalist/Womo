@@ -11,4 +11,10 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex >pass1.log
 bibtex main >bibtex.log
 pdflatex -interaction=nonstopmode -halt-on-error main.tex >pass2.log
 pdflatex -interaction=nonstopmode -halt-on-error main.tex >pass3.log
+for pass in 4 5; do
+    if ! grep -Eq 'Label\(s\) may have changed|Rerun to get cross-references right' pass$((pass-1)).log; then
+        break
+    fi
+    pdflatex -interaction=nonstopmode -halt-on-error main.tex >"pass${pass}.log"
+done
 cp main.pdf "$OBS_ROOT/paper/icml2027/manuscript.pdf"

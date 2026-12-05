@@ -1,0 +1,2046 @@
+{
+  "pooled": {
+    "1": {
+      "windows": 141,
+      "skipped": 141,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 564,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 36519,
+      "kept_total_patterns": 35955,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 9.886238711107298,
+        "always_buy": 9.886238711107298,
+        "always_cancel": 9.886238711107298,
+        "provisional": 9.886238711107298,
+        "fixed8": 9.750769317661863
+      },
+      "future_mse_uv2": {
+        "screened": 529.15693237184,
+        "always_buy": 529.15693237184,
+        "always_cancel": 529.15693237184,
+        "provisional": 529.15693237184,
+        "fixed8": 497.8282208797114
+      },
+      "actual_available_gain_nv": 24550923,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.583448921156486,
+        "purchased": -0.37988636467627546
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 141,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 141,
+      "skipped": 137,
+      "bought": 4,
+      "action_changes": 0,
+      "optional_pattern_savings": 1096,
+      "optional_saving_fraction": 0.9716312056737588,
+      "total_pattern_savings_fraction": 0.02955532184558962,
+      "always_buy_total_patterns": 37083,
+      "kept_total_patterns": 35987,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 9.886238711107298,
+        "always_buy": 9.886238711107298,
+        "always_cancel": 9.886238711107298,
+        "provisional": 9.886238711107298,
+        "fixed8": 9.750769317661863
+      },
+      "future_mse_uv2": {
+        "screened": 529.15693237184,
+        "always_buy": 529.15693237184,
+        "always_cancel": 529.15693237184,
+        "provisional": 529.15693237184,
+        "fixed8": 497.8282208797114
+      },
+      "actual_available_gain_nv": 24550923,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.5652539807824296,
+        "purchased": -0.22844258464882178
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 129,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 141,
+      "skipped": 1,
+      "bought": 140,
+      "action_changes": 0,
+      "optional_pattern_savings": 12,
+      "optional_saving_fraction": 0.0070921985815602835,
+      "total_pattern_savings_fraction": 0.0003187504980476532,
+      "always_buy_total_patterns": 37647,
+      "kept_total_patterns": 37635,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 9.886238711107298,
+        "always_buy": 9.886238711107298,
+        "always_cancel": 9.886238711107298,
+        "provisional": 9.886238711107298,
+        "fixed8": 9.750769317661863
+      },
+      "future_mse_uv2": {
+        "screened": 529.15693237184,
+        "always_buy": 529.15693237184,
+        "always_cancel": 529.15693237184,
+        "provisional": 529.15693237184,
+        "fixed8": 497.8282208797114
+      },
+      "actual_available_gain_nv": 24550923,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.1251102751086708,
+        "purchased": -0.12008962194005948
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 141,
+      "skipped": 0,
+      "bought": 141,
+      "action_changes": 3,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 38211,
+      "kept_total_patterns": 38211,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 9.826452027568061,
+        "always_buy": 9.826452027568061,
+        "always_cancel": 9.886238711107298,
+        "provisional": 9.886238711107298,
+        "fixed8": 9.750769317661863
+      },
+      "future_mse_uv2": {
+        "screened": 520.3992449157729,
+        "always_buy": 520.3992449157729,
+        "always_cancel": 529.15693237184,
+        "provisional": 529.15693237184,
+        "fixed8": 497.8282208797114
+      },
+      "actual_available_gain_nv": 24550923,
+      "current_gain_at_changes_uv": 2.809974126344086,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.056899700440402656,
+        "purchased": -0.056899700440402656
+      },
+      "high_budget_usefulness_pass": true,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "agar": {
+    "1": {
+      "windows": 93,
+      "skipped": 93,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 372,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 24087,
+      "kept_total_patterns": 23715,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.016621422996878,
+        "always_buy": 3.016621422996878,
+        "always_cancel": 3.016621422996878,
+        "provisional": 3.016621422996878,
+        "fixed8": 3.0054326764654875
+      },
+      "future_mse_uv2": {
+        "screened": 15.386323508660682,
+        "always_buy": 15.386323508660682,
+        "always_cancel": 15.386323508660682,
+        "provisional": 15.386323508660682,
+        "fixed8": 14.856308694567291
+      },
+      "actual_available_gain_nv": 2241943,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.17339769879465833,
+        "purchased": -0.11542376972771419
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 93,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 93,
+      "skipped": 92,
+      "bought": 1,
+      "action_changes": 0,
+      "optional_pattern_savings": 736,
+      "optional_saving_fraction": 0.989247311827957,
+      "total_pattern_savings_fraction": 0.030091172983359907,
+      "always_buy_total_patterns": 24459,
+      "kept_total_patterns": 23723,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.016621422996878,
+        "always_buy": 3.016621422996878,
+        "always_cancel": 3.016621422996878,
+        "provisional": 3.016621422996878,
+        "fixed8": 3.0054326764654875
+      },
+      "future_mse_uv2": {
+        "screened": 15.386323508660682,
+        "always_buy": 15.386323508660682,
+        "always_cancel": 15.386323508660682,
+        "provisional": 15.386323508660682,
+        "fixed8": 14.856308694567291
+      },
+      "actual_available_gain_nv": 2241943,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.17150117173950746,
+        "purchased": -0.06694343999306278
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 89,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 93,
+      "skipped": 0,
+      "bought": 93,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 24831,
+      "kept_total_patterns": 24831,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.016621422996878,
+        "always_buy": 3.016621422996878,
+        "always_cancel": 3.016621422996878,
+        "provisional": 3.016621422996878,
+        "fixed8": 3.0054326764654875
+      },
+      "future_mse_uv2": {
+        "screened": 15.386323508660682,
+        "always_buy": 15.386323508660682,
+        "always_cancel": 15.386323508660682,
+        "provisional": 15.386323508660682,
+        "fixed8": 14.856308694567291
+      },
+      "actual_available_gain_nv": 2241943,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.032320840920915715,
+        "purchased": -0.032320840920915715
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 93,
+      "skipped": 0,
+      "bought": 93,
+      "action_changes": 1,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 25203,
+      "kept_total_patterns": 25203,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.014744060006937,
+        "always_buy": 3.014744060006937,
+        "always_cancel": 3.016621422996878,
+        "provisional": 3.016621422996878,
+        "fixed8": 3.0054326764654875
+      },
+      "future_mse_uv2": {
+        "screened": 15.337439830807753,
+        "always_buy": 15.337439830807753,
+        "always_cancel": 15.386323508660682,
+        "provisional": 15.386323508660682,
+        "fixed8": 14.856308694567291
+      },
+      "actual_available_gain_nv": 2241943,
+      "current_gain_at_changes_uv": 0.17459475806451613,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.016112451222684704,
+        "purchased": -0.016112451222684704
+      },
+      "high_budget_usefulness_pass": true,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "rectangular": {
+    "1": {
+      "windows": 48,
+      "skipped": 48,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 192,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 12432,
+      "kept_total_patterns": 12240,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.196122206821236,
+        "always_buy": 23.196122206821236,
+        "always_cancel": 23.196122206821236,
+        "provisional": 23.196122206821236,
+        "fixed8": 22.819859059979837
+      },
+      "future_mse_uv2": {
+        "screened": 1524.5874870442497,
+        "always_buy": 1524.5874870442497,
+        "always_cancel": 1524.5874870442497,
+        "provisional": 1524.5874870442497,
+        "fixed8": 1433.586300738428
+      },
+      "actual_available_gain_nv": 22308980,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.377923164482527,
+        "purchased": -0.8922826423891129
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 48,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 48,
+      "skipped": 45,
+      "bought": 3,
+      "action_changes": 0,
+      "optional_pattern_savings": 360,
+      "optional_saving_fraction": 0.9375,
+      "total_pattern_savings_fraction": 0.028517110266159697,
+      "always_buy_total_patterns": 12624,
+      "kept_total_patterns": 12264,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.196122206821236,
+        "always_buy": 23.196122206821236,
+        "always_cancel": 23.196122206821236,
+        "provisional": 23.196122206821236,
+        "fixed8": 22.819859059979837
+      },
+      "future_mse_uv2": {
+        "screened": 1524.5874870442497,
+        "always_buy": 1524.5874870442497,
+        "always_cancel": 1524.5874870442497,
+        "provisional": 1524.5874870442497,
+        "fixed8": 1433.586300738428
+      },
+      "actual_available_gain_nv": 22308980,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.3281500483030915,
+        "purchased": -0.5413471774193548
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 40,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 48,
+      "skipped": 1,
+      "bought": 47,
+      "action_changes": 0,
+      "optional_pattern_savings": 12,
+      "optional_saving_fraction": 0.020833333333333332,
+      "total_pattern_savings_fraction": 0.0009363295880149813,
+      "always_buy_total_patterns": 12816,
+      "kept_total_patterns": 12804,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.196122206821236,
+        "always_buy": 23.196122206821236,
+        "always_cancel": 23.196122206821236,
+        "provisional": 23.196122206821236,
+        "fixed8": 22.819859059979837
+      },
+      "future_mse_uv2": {
+        "screened": 1524.5874870442497,
+        "always_buy": 1524.5874870442497,
+        "always_cancel": 1524.5874870442497,
+        "provisional": 1524.5874870442497,
+        "fixed8": 1433.586300738428
+      },
+      "actual_available_gain_nv": 22308980,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.30488980384744624,
+        "purchased": -0.2901416351646505
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 48,
+      "skipped": 0,
+      "bought": 48,
+      "action_changes": 2,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 13008,
+      "kept_total_patterns": 13008,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.024136214717743,
+        "always_buy": 23.024136214717743,
+        "always_cancel": 23.196122206821236,
+        "provisional": 23.196122206821236,
+        "fixed8": 22.819859059979837
+      },
+      "future_mse_uv2": {
+        "screened": 1498.956492267893,
+        "always_buy": 1498.956492267893,
+        "always_cancel": 1524.5874870442497,
+        "provisional": 1524.5874870442497,
+        "fixed8": 1433.586300738428
+      },
+      "actual_available_gain_nv": 22308980,
+      "current_gain_at_changes_uv": 4.127663810483871,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.1359249957997312,
+        "purchased": -0.1359249957997312
+      },
+      "high_budget_usefulness_pass": true,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "Agar_Targets_Adaptive.mat": {
+    "1": {
+      "windows": 31,
+      "skipped": 31,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 124,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 8029,
+      "kept_total_patterns": 7905,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.067967254162331,
+        "always_buy": 3.067967254162331,
+        "always_cancel": 3.067967254162331,
+        "provisional": 3.067967254162331,
+        "fixed8": 3.0648164021852238
+      },
+      "future_mse_uv2": {
+        "screened": 16.62002973891129,
+        "always_buy": 16.62002973891129,
+        "always_cancel": 16.62002973891129,
+        "provisional": 16.62002973891129,
+        "fixed8": 16.271265820889695
+      },
+      "actual_available_gain_nv": 467703,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.17854410119667014,
+        "purchased": -0.12165585327783558
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 31,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 31,
+      "skipped": 31,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 248,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.030418250950570342,
+      "always_buy_total_patterns": 8153,
+      "kept_total_patterns": 7905,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.067967254162331,
+        "always_buy": 3.067967254162331,
+        "always_cancel": 3.067967254162331,
+        "provisional": 3.067967254162331,
+        "fixed8": 3.0648164021852238
+      },
+      "future_mse_uv2": {
+        "screened": 16.62002973891129,
+        "always_buy": 16.62002973891129,
+        "always_cancel": 16.62002973891129,
+        "provisional": 16.62002973891129,
+        "fixed8": 16.271265820889695
+      },
+      "actual_available_gain_nv": 467703,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.17854410119667014,
+        "purchased": -0.06953247593652445
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 30,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 31,
+      "skipped": 0,
+      "bought": 31,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 8277,
+      "kept_total_patterns": 8277,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.067967254162331,
+        "always_buy": 3.067967254162331,
+        "always_cancel": 3.067967254162331,
+        "provisional": 3.067967254162331,
+        "fixed8": 3.0648164021852238
+      },
+      "future_mse_uv2": {
+        "screened": 16.62002973891129,
+        "always_buy": 16.62002973891129,
+        "always_cancel": 16.62002973891129,
+        "provisional": 16.62002973891129,
+        "fixed8": 16.271265820889695
+      },
+      "actual_available_gain_nv": 467703,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.030485600936524453,
+        "purchased": -0.030485600936524453
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 31,
+      "skipped": 0,
+      "bought": 31,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 8401,
+      "kept_total_patterns": 8401,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.067967254162331,
+        "always_buy": 3.067967254162331,
+        "always_cancel": 3.067967254162331,
+        "provisional": 3.067967254162331,
+        "fixed8": 3.0648164021852238
+      },
+      "future_mse_uv2": {
+        "screened": 16.62002973891129,
+        "always_buy": 16.62002973891129,
+        "always_cancel": 16.62002973891129,
+        "provisional": 16.62002973891129,
+        "fixed8": 16.271265820889695
+      },
+      "actual_available_gain_nv": 467703,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.014107846644120708,
+        "purchased": -0.014107846644120708
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "Agar_Targets_Adjacent_Pair_Drive.mat": {
+    "1": {
+      "windows": 31,
+      "skipped": 31,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 124,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 8029,
+      "kept_total_patterns": 7905,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 2.9511610952133194,
+        "always_buy": 2.9511610952133194,
+        "always_cancel": 2.9511610952133194,
+        "provisional": 2.9511610952133194,
+        "fixed8": 2.9387578368886578
+      },
+      "future_mse_uv2": {
+        "screened": 14.039394219953174,
+        "always_buy": 14.039394219953174,
+        "always_cancel": 14.039394219953174,
+        "provisional": 14.039394219953174,
+        "fixed8": 13.720545070597035
+      },
+      "actual_available_gain_nv": 661484,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.16900413956815816,
+        "purchased": -0.1111965628251821
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 31,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 31,
+      "skipped": 31,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 248,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.030418250950570342,
+      "always_buy_total_patterns": 8153,
+      "kept_total_patterns": 7905,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 2.9511610952133194,
+        "always_buy": 2.9511610952133194,
+        "always_cancel": 2.9511610952133194,
+        "provisional": 2.9511610952133194,
+        "fixed8": 2.9387578368886578
+      },
+      "future_mse_uv2": {
+        "screened": 14.039394219953174,
+        "always_buy": 14.039394219953174,
+        "always_cancel": 14.039394219953174,
+        "provisional": 14.039394219953174,
+        "fixed8": 13.720545070597035
+      },
+      "actual_available_gain_nv": 661484,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.16900413956815816,
+        "purchased": -0.06353662200832466
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 30,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 31,
+      "skipped": 0,
+      "bought": 31,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 8277,
+      "kept_total_patterns": 8277,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 2.9511610952133194,
+        "always_buy": 2.9511610952133194,
+        "always_cancel": 2.9511610952133194,
+        "provisional": 2.9511610952133194,
+        "fixed8": 2.9387578368886578
+      },
+      "future_mse_uv2": {
+        "screened": 14.039394219953174,
+        "always_buy": 14.039394219953174,
+        "always_cancel": 14.039394219953174,
+        "provisional": 14.039394219953174,
+        "fixed8": 13.720545070597035
+      },
+      "actual_available_gain_nv": 661484,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.030959010796045787,
+        "purchased": -0.030959010796045787
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 31,
+      "skipped": 0,
+      "bought": 31,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 8401,
+      "kept_total_patterns": 8401,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 2.9511610952133194,
+        "always_buy": 2.9511610952133194,
+        "always_cancel": 2.9511610952133194,
+        "provisional": 2.9511610952133194,
+        "fixed8": 2.9387578368886578
+      },
+      "future_mse_uv2": {
+        "screened": 14.039394219953174,
+        "always_buy": 14.039394219953174,
+        "always_cancel": 14.039394219953174,
+        "provisional": 14.039394219953174,
+        "fixed8": 13.720545070597035
+      },
+      "actual_available_gain_nv": 661484,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.014722284729448492,
+        "purchased": -0.014722284729448492
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "Agar_Tragets_Trigonometric.mat": {
+    "1": {
+      "windows": 31,
+      "skipped": 31,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 124,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 8029,
+      "kept_total_patterns": 7905,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.0307359196149846,
+        "always_buy": 3.0307359196149846,
+        "always_cancel": 3.0307359196149846,
+        "provisional": 3.0307359196149846,
+        "fixed8": 3.0127237903225805
+      },
+      "future_mse_uv2": {
+        "screened": 15.499546567117589,
+        "always_buy": 15.499546567117589,
+        "always_cancel": 15.499546567117589,
+        "provisional": 15.499546567117589,
+        "fixed8": 14.577115192215143
+      },
+      "actual_available_gain_nv": 1112756,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.17264485561914672,
+        "purchased": -0.11341889308012487
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 31,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 31,
+      "skipped": 30,
+      "bought": 1,
+      "action_changes": 0,
+      "optional_pattern_savings": 240,
+      "optional_saving_fraction": 0.967741935483871,
+      "total_pattern_savings_fraction": 0.02943701704893904,
+      "always_buy_total_patterns": 8153,
+      "kept_total_patterns": 7913,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.0307359196149846,
+        "always_buy": 3.0307359196149846,
+        "always_cancel": 3.0307359196149846,
+        "provisional": 3.0307359196149846,
+        "fixed8": 3.0127237903225805
+      },
+      "future_mse_uv2": {
+        "screened": 15.499546567117589,
+        "always_buy": 15.499546567117589,
+        "always_cancel": 15.499546567117589,
+        "provisional": 15.499546567117589,
+        "fixed8": 14.577115192215143
+      },
+      "actual_available_gain_nv": 1112756,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.16695527445369407,
+        "purchased": -0.06776122203433924
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 29,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 31,
+      "skipped": 0,
+      "bought": 31,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 8277,
+      "kept_total_patterns": 8277,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.0307359196149846,
+        "always_buy": 3.0307359196149846,
+        "always_cancel": 3.0307359196149846,
+        "provisional": 3.0307359196149846,
+        "fixed8": 3.0127237903225805
+      },
+      "future_mse_uv2": {
+        "screened": 15.499546567117589,
+        "always_buy": 15.499546567117589,
+        "always_cancel": 15.499546567117589,
+        "provisional": 15.499546567117589,
+        "fixed8": 14.577115192215143
+      },
+      "actual_available_gain_nv": 1112756,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.0355179110301769,
+        "purchased": -0.0355179110301769
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 31,
+      "skipped": 0,
+      "bought": 31,
+      "action_changes": 1,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 8401,
+      "kept_total_patterns": 8401,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 3.025103830645161,
+        "always_buy": 3.025103830645161,
+        "always_cancel": 3.0307359196149846,
+        "provisional": 3.0307359196149846,
+        "fixed8": 3.0127237903225805
+      },
+      "future_mse_uv2": {
+        "screened": 15.352895533558796,
+        "always_buy": 15.352895533558796,
+        "always_cancel": 15.499546567117589,
+        "provisional": 15.499546567117589,
+        "fixed8": 14.577115192215143
+      },
+      "actual_available_gain_nv": 1112756,
+      "current_gain_at_changes_uv": 0.17459475806451613,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.01950722229448491,
+        "purchased": -0.01950722229448491
+      },
+      "high_budget_usefulness_pass": true,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_1targ_haar_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 25.068314180107528,
+        "always_buy": 25.068314180107528,
+        "always_cancel": 25.068314180107528,
+        "provisional": 25.068314180107528,
+        "fixed8": 23.69242624327957
+      },
+      "future_mse_uv2": {
+        "screened": 1726.1579321436484,
+        "always_buy": 1726.1579321436484,
+        "always_cancel": 1726.1579321436484,
+        "provisional": 1726.1579321436484,
+        "fixed8": 1521.109973932795
+      },
+      "actual_available_gain_nv": 8206484,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.4063897177419356,
+        "purchased": -0.9099619287634408
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 5,
+      "bought": 1,
+      "action_changes": 0,
+      "optional_pattern_savings": 40,
+      "optional_saving_fraction": 0.8333333333333334,
+      "total_pattern_savings_fraction": 0.025348542458808618,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1538,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 25.068314180107528,
+        "always_buy": 25.068314180107528,
+        "always_cancel": 25.068314180107528,
+        "provisional": 25.068314180107528,
+        "fixed8": 23.69242624327957
+      },
+      "future_mse_uv2": {
+        "screened": 1726.1579321436484,
+        "always_buy": 1726.1579321436484,
+        "always_cancel": 1726.1579321436484,
+        "provisional": 1726.1579321436484,
+        "fixed8": 1521.109973932795
+      },
+      "actual_available_gain_nv": 8206484,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.2520893649193547,
+        "purchased": -0.5700490087365592
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 4,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1602,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 25.068314180107528,
+        "always_buy": 25.068314180107528,
+        "always_cancel": 25.068314180107528,
+        "provisional": 25.068314180107528,
+        "fixed8": 23.69242624327957
+      },
+      "future_mse_uv2": {
+        "screened": 1726.1579321436484,
+        "always_buy": 1726.1579321436484,
+        "always_cancel": 1726.1579321436484,
+        "provisional": 1726.1579321436484,
+        "fixed8": 1521.109973932795
+      },
+      "actual_available_gain_nv": 8206484,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.34702162298387096,
+        "purchased": -0.34702162298387096
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 2,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.69242624327957,
+        "always_buy": 23.69242624327957,
+        "always_cancel": 25.068314180107528,
+        "provisional": 25.068314180107528,
+        "fixed8": 23.69242624327957
+      },
+      "future_mse_uv2": {
+        "screened": 1521.109973932795,
+        "always_buy": 1521.109973932795,
+        "always_cancel": 1726.1579321436484,
+        "provisional": 1726.1579321436484,
+        "fixed8": 1521.109973932795
+      },
+      "actual_available_gain_nv": 8206484,
+      "current_gain_at_changes_uv": 4.127663810483871,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.09336315524193549,
+        "purchased": -0.09336315524193549
+      },
+      "high_budget_usefulness_pass": true,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_1targ_opt_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.309878528225806,
+        "always_buy": 23.309878528225806,
+        "always_cancel": 23.309878528225806,
+        "provisional": 23.309878528225806,
+        "fixed8": 23.58743934811828
+      },
+      "future_mse_uv2": {
+        "screened": 1456.0430015720767,
+        "always_buy": 1456.0430015720767,
+        "always_cancel": 1456.0430015720767,
+        "provisional": 1456.0430015720767,
+        "fixed8": 1367.8197365246976
+      },
+      "actual_available_gain_nv": 514416,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.5049069724462365,
+        "purchased": -0.8985737063172043
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 48,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.030418250950570342,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.309878528225806,
+        "always_buy": 23.309878528225806,
+        "always_cancel": 23.309878528225806,
+        "provisional": 23.309878528225806,
+        "fixed8": 23.58743934811828
+      },
+      "future_mse_uv2": {
+        "screened": 1456.0430015720767,
+        "always_buy": 1456.0430015720767,
+        "always_cancel": 1456.0430015720767,
+        "provisional": 1456.0430015720767,
+        "fixed8": 1367.8197365246976
+      },
+      "actual_available_gain_nv": 514416,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.5049069724462365,
+        "purchased": -0.5253779065860215
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 5,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1602,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.309878528225806,
+        "always_buy": 23.309878528225806,
+        "always_cancel": 23.309878528225806,
+        "provisional": 23.309878528225806,
+        "fixed8": 23.58743934811828
+      },
+      "future_mse_uv2": {
+        "screened": 1456.0430015720767,
+        "always_buy": 1456.0430015720767,
+        "always_cancel": 1456.0430015720767,
+        "provisional": 1456.0430015720767,
+        "fixed8": 1367.8197365246976
+      },
+      "actual_available_gain_nv": 514416,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.237016750672043,
+        "purchased": -0.237016750672043
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.309878528225806,
+        "always_buy": 23.309878528225806,
+        "always_cancel": 23.309878528225806,
+        "provisional": 23.309878528225806,
+        "fixed8": 23.58743934811828
+      },
+      "future_mse_uv2": {
+        "screened": 1456.0430015720767,
+        "always_buy": 1456.0430015720767,
+        "always_cancel": 1456.0430015720767,
+        "provisional": 1456.0430015720767,
+        "fixed8": 1367.8197365246976
+      },
+      "actual_available_gain_nv": 514416,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.1201049563172043,
+        "purchased": -0.1201049563172043
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_1targ_trig_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 25.211802587365593,
+        "always_buy": 25.211802587365593,
+        "always_cancel": 25.211802587365593,
+        "provisional": 25.211802587365593,
+        "fixed8": 24.346915154569892
+      },
+      "future_mse_uv2": {
+        "screened": 1574.7946301922036,
+        "always_buy": 1574.7946301922036,
+        "always_cancel": 1574.7946301922036,
+        "provisional": 1574.7946301922036,
+        "fixed8": 1362.9903856145831
+      },
+      "actual_available_gain_nv": 5147810,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.4830596942204302,
+        "purchased": -1.0646504872311828
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 5,
+      "bought": 1,
+      "action_changes": 0,
+      "optional_pattern_savings": 40,
+      "optional_saving_fraction": 0.8333333333333334,
+      "total_pattern_savings_fraction": 0.025348542458808618,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1538,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 25.211802587365593,
+        "always_buy": 25.211802587365593,
+        "always_cancel": 25.211802587365593,
+        "provisional": 25.211802587365593,
+        "fixed8": 24.346915154569892
+      },
+      "future_mse_uv2": {
+        "screened": 1574.7946301922036,
+        "always_buy": 1574.7946301922036,
+        "always_cancel": 1574.7946301922036,
+        "provisional": 1574.7946301922036,
+        "fixed8": 1362.9903856145831
+      },
+      "actual_available_gain_nv": 5147810,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.3807246135752689,
+        "purchased": -0.7338903897849463
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 5,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1602,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 25.211802587365593,
+        "always_buy": 25.211802587365593,
+        "always_cancel": 25.211802587365593,
+        "provisional": 25.211802587365593,
+        "fixed8": 24.346915154569892
+      },
+      "future_mse_uv2": {
+        "screened": 1574.7946301922036,
+        "always_buy": 1574.7946301922036,
+        "always_cancel": 1574.7946301922036,
+        "provisional": 1574.7946301922036,
+        "fixed8": 1362.9903856145831
+      },
+      "actual_available_gain_nv": 5147810,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.41797523521505375,
+        "purchased": -0.41797523521505375
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 25.211802587365593,
+        "always_buy": 25.211802587365593,
+        "always_cancel": 25.211802587365593,
+        "provisional": 25.211802587365593,
+        "fixed8": 24.346915154569892
+      },
+      "future_mse_uv2": {
+        "screened": 1574.7946301922036,
+        "always_buy": 1574.7946301922036,
+        "always_cancel": 1574.7946301922036,
+        "provisional": 1574.7946301922036,
+        "fixed8": 1362.9903856145831
+      },
+      "actual_available_gain_nv": 5147810,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.23661717069892474,
+        "purchased": -0.23661717069892474
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_2targ_haar_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.443246471774195,
+        "always_buy": 22.443246471774195,
+        "always_cancel": 22.443246471774195,
+        "provisional": 22.443246471774195,
+        "fixed8": 21.755532930107528
+      },
+      "future_mse_uv2": {
+        "screened": 1659.5042912668007,
+        "always_buy": 1659.5042912668007,
+        "always_cancel": 1659.5042912668007,
+        "provisional": 1659.5042912668007,
+        "fixed8": 1521.5498378916327
+      },
+      "actual_available_gain_nv": 4655600,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.3158946908602152,
+        "purchased": -0.9235593413978495
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 48,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.030418250950570342,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.443246471774195,
+        "always_buy": 22.443246471774195,
+        "always_cancel": 22.443246471774195,
+        "provisional": 22.443246471774195,
+        "fixed8": 21.755532930107528
+      },
+      "future_mse_uv2": {
+        "screened": 1659.5042912668007,
+        "always_buy": 1659.5042912668007,
+        "always_cancel": 1659.5042912668007,
+        "provisional": 1659.5042912668007,
+        "fixed8": 1521.5498378916327
+      },
+      "actual_available_gain_nv": 4655600,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.3158946908602152,
+        "purchased": -0.5843519153225807
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 5,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1602,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.443246471774195,
+        "always_buy": 22.443246471774195,
+        "always_cancel": 22.443246471774195,
+        "provisional": 22.443246471774195,
+        "fixed8": 21.755532930107528
+      },
+      "future_mse_uv2": {
+        "screened": 1659.5042912668007,
+        "always_buy": 1659.5042912668007,
+        "always_cancel": 1659.5042912668007,
+        "provisional": 1659.5042912668007,
+        "fixed8": 1521.5498378916327
+      },
+      "actual_available_gain_nv": 4655600,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.32720168010752687,
+        "purchased": -0.32720168010752687
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.443246471774195,
+        "always_buy": 22.443246471774195,
+        "always_cancel": 22.443246471774195,
+        "provisional": 22.443246471774195,
+        "fixed8": 21.755532930107528
+      },
+      "future_mse_uv2": {
+        "screened": 1659.5042912668007,
+        "always_buy": 1659.5042912668007,
+        "always_cancel": 1659.5042912668007,
+        "provisional": 1659.5042912668007,
+        "fixed8": 1521.5498378916327
+      },
+      "actual_available_gain_nv": 4655600,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.20583158602150536,
+        "purchased": -0.20583158602150536
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_2targ_opt_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 18.81976932123656,
+        "always_buy": 18.81976932123656,
+        "always_cancel": 18.81976932123656,
+        "provisional": 18.81976932123656,
+        "fixed8": 18.851015625
+      },
+      "future_mse_uv2": {
+        "screened": 1163.3558195305786,
+        "always_buy": 1163.3558195305786,
+        "always_cancel": 1163.3558195305786,
+        "provisional": 1163.3558195305786,
+        "fixed8": 1128.8762007859543
+      },
+      "actual_available_gain_nv": 648297,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.2762370295698924,
+        "purchased": -0.7629764112903226
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 48,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.030418250950570342,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 18.81976932123656,
+        "always_buy": 18.81976932123656,
+        "always_cancel": 18.81976932123656,
+        "provisional": 18.81976932123656,
+        "fixed8": 18.851015625
+      },
+      "future_mse_uv2": {
+        "screened": 1163.3558195305786,
+        "always_buy": 1163.3558195305786,
+        "always_cancel": 1163.3558195305786,
+        "provisional": 1163.3558195305786,
+        "fixed8": 1128.8762007859543
+      },
+      "actual_available_gain_nv": 648297,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.2762370295698924,
+        "purchased": -0.4072358198924731
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 5,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1602,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 18.81976932123656,
+        "always_buy": 18.81976932123656,
+        "always_cancel": 18.81976932123656,
+        "provisional": 18.81976932123656,
+        "fixed8": 18.851015625
+      },
+      "future_mse_uv2": {
+        "screened": 1163.3558195305786,
+        "always_buy": 1163.3558195305786,
+        "always_cancel": 1163.3558195305786,
+        "provisional": 1163.3558195305786,
+        "fixed8": 1128.8762007859543
+      },
+      "actual_available_gain_nv": 648297,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.1951527049731183,
+        "purchased": -0.1951527049731183
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 18.81976932123656,
+        "always_buy": 18.81976932123656,
+        "always_cancel": 18.81976932123656,
+        "provisional": 18.81976932123656,
+        "fixed8": 18.851015625
+      },
+      "future_mse_uv2": {
+        "screened": 1163.3558195305786,
+        "always_buy": 1163.3558195305786,
+        "always_cancel": 1163.3558195305786,
+        "provisional": 1163.3558195305786,
+        "fixed8": 1128.8762007859543
+      },
+      "actual_available_gain_nv": 648297,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.10526851478494624,
+        "purchased": -0.10526851478494624
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_2targ_trig_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.54517758736559,
+        "always_buy": 23.54517758736559,
+        "always_cancel": 23.54517758736559,
+        "provisional": 23.54517758736559,
+        "fixed8": 23.305079637096775
+      },
+      "future_mse_uv2": {
+        "screened": 1175.0280665539312,
+        "always_buy": 1175.0280665539312,
+        "always_cancel": 1175.0280665539312,
+        "provisional": 1175.0280665539312,
+        "fixed8": 1146.4475208098115
+      },
+      "actual_available_gain_nv": 2241636,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.3480490759408603,
+        "purchased": -0.851480561155914
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 48,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.030418250950570342,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.54517758736559,
+        "always_buy": 23.54517758736559,
+        "always_cancel": 23.54517758736559,
+        "provisional": 23.54517758736559,
+        "fixed8": 23.305079637096775
+      },
+      "future_mse_uv2": {
+        "screened": 1175.0280665539312,
+        "always_buy": 1175.0280665539312,
+        "always_cancel": 1175.0280665539312,
+        "provisional": 1175.0280665539312,
+        "fixed8": 1146.4475208098115
+      },
+      "actual_available_gain_nv": 2241636,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.3480490759408603,
+        "purchased": -0.5258535786290323
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1602,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.54517758736559,
+        "always_buy": 23.54517758736559,
+        "always_cancel": 23.54517758736559,
+        "provisional": 23.54517758736559,
+        "fixed8": 23.305079637096775
+      },
+      "future_mse_uv2": {
+        "screened": 1175.0280665539312,
+        "always_buy": 1175.0280665539312,
+        "always_cancel": 1175.0280665539312,
+        "provisional": 1175.0280665539312,
+        "fixed8": 1146.4475208098115
+      },
+      "actual_available_gain_nv": 2241636,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.2898391801075269,
+        "purchased": -0.2898391801075269
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 23.54517758736559,
+        "always_buy": 23.54517758736559,
+        "always_cancel": 23.54517758736559,
+        "provisional": 23.54517758736559,
+        "fixed8": 23.305079637096775
+      },
+      "future_mse_uv2": {
+        "screened": 1175.0280665539312,
+        "always_buy": 1175.0280665539312,
+        "always_cancel": 1175.0280665539312,
+        "provisional": 1175.0280665539312,
+        "fixed8": 1146.4475208098115
+      },
+      "actual_available_gain_nv": 2241636,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.13868716397849462,
+        "purchased": -0.13868716397849462
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_saline_opt_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.973582829301076,
+        "always_buy": 22.973582829301076,
+        "always_cancel": 22.973582829301076,
+        "provisional": 22.973582829301076,
+        "fixed8": 22.823257392473117
+      },
+      "future_mse_uv2": {
+        "screened": 1591.5915566391125,
+        "always_buy": 1591.5915566391125,
+        "always_cancel": 1591.5915566391125,
+        "provisional": 1591.5915566391125,
+        "fixed8": 1569.6721518923052
+      },
+      "actual_available_gain_nv": 894737,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.2136259912634408,
+        "purchased": -0.7067283938172043
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 48,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.030418250950570342,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.973582829301076,
+        "always_buy": 22.973582829301076,
+        "always_cancel": 22.973582829301076,
+        "provisional": 22.973582829301076,
+        "fixed8": 22.823257392473117
+      },
+      "future_mse_uv2": {
+        "screened": 1591.5915566391125,
+        "always_buy": 1591.5915566391125,
+        "always_cancel": 1591.5915566391125,
+        "provisional": 1591.5915566391125,
+        "fixed8": 1569.6721518923052
+      },
+      "actual_available_gain_nv": 894737,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.2136259912634408,
+        "purchased": -0.38605018481182796
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 1,
+      "bought": 5,
+      "action_changes": 0,
+      "optional_pattern_savings": 12,
+      "optional_saving_fraction": 0.16666666666666666,
+      "total_pattern_savings_fraction": 0.00749063670411985,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1590,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.973582829301076,
+        "always_buy": 22.973582829301076,
+        "always_cancel": 22.973582829301076,
+        "provisional": 22.973582829301076,
+        "fixed8": 22.823257392473117
+      },
+      "future_mse_uv2": {
+        "screened": 1591.5915566391125,
+        "always_buy": 1591.5915566391125,
+        "always_cancel": 1591.5915566391125,
+        "provisional": 1591.5915566391125,
+        "fixed8": 1569.6721518923052
+      },
+      "actual_available_gain_nv": 894737,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.3302199428763441,
+        "purchased": -0.2122345934139785
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 22.973582829301076,
+        "always_buy": 22.973582829301076,
+        "always_cancel": 22.973582829301076,
+        "provisional": 22.973582829301076,
+        "fixed8": 22.823257392473117
+      },
+      "future_mse_uv2": {
+        "screened": 1591.5915566391125,
+        "always_buy": 1591.5915566391125,
+        "always_cancel": 1591.5915566391125,
+        "provisional": 1591.5915566391125,
+        "fixed8": 1569.6721518923052
+      },
+      "actual_available_gain_nv": 894737,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.08187145497311828,
+        "purchased": -0.08187145497311828
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  },
+  "ACT5_05282021_100_saline_trig_gr.mat": {
+    "1": {
+      "windows": 6,
+      "skipped": 6,
+      "bought": 0,
+      "action_changes": 0,
+      "optional_pattern_savings": 24,
+      "optional_saving_fraction": 1.0,
+      "total_pattern_savings_fraction": 0.015444015444015444,
+      "always_buy_total_patterns": 1554,
+      "kept_total_patterns": 1530,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 24.197206149193548,
+        "always_buy": 24.197206149193548,
+        "always_cancel": 24.197206149193548,
+        "provisional": 24.197206149193548,
+        "fixed8": 24.197206149193548
+      },
+      "future_mse_uv2": {
+        "screened": 1850.2245984556455,
+        "always_buy": 1850.2245984556455,
+        "always_cancel": 1850.2245984556455,
+        "provisional": 1850.2245984556455,
+        "fixed8": 1850.2245984556455
+      },
+      "actual_available_gain_nv": 0,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.4752221438172044,
+        "purchased": -1.0203303091397848
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 6,
+      "selective_gate_pass": false
+    },
+    "2": {
+      "windows": 6,
+      "skipped": 5,
+      "bought": 1,
+      "action_changes": 0,
+      "optional_pattern_savings": 40,
+      "optional_saving_fraction": 0.8333333333333334,
+      "total_pattern_savings_fraction": 0.025348542458808618,
+      "always_buy_total_patterns": 1578,
+      "kept_total_patterns": 1538,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 24.197206149193548,
+        "always_buy": 24.197206149193548,
+        "always_cancel": 24.197206149193548,
+        "provisional": 24.197206149193548,
+        "fixed8": 24.197206149193548
+      },
+      "future_mse_uv2": {
+        "screened": 1850.2245984556455,
+        "always_buy": 1850.2245984556455,
+        "always_cancel": 1850.2245984556455,
+        "provisional": 1850.2245984556455,
+        "fixed8": 1850.2245984556455
+      },
+      "actual_available_gain_nv": 0,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -1.3336726478494623,
+        "purchased": -0.5979686155913978
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": true,
+      "separate_skips": 4,
+      "selective_gate_pass": false
+    },
+    "3": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1602,
+      "kept_total_patterns": 1602,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 24.197206149193548,
+        "always_buy": 24.197206149193548,
+        "always_cancel": 24.197206149193548,
+        "provisional": 24.197206149193548,
+        "fixed8": 24.197206149193548
+      },
+      "future_mse_uv2": {
+        "screened": 1850.2245984556455,
+        "always_buy": 1850.2245984556455,
+        "always_cancel": 1850.2245984556455,
+        "provisional": 1850.2245984556455,
+        "fixed8": 1850.2245984556455
+      },
+      "actual_available_gain_nv": 0,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.29469131384408603,
+        "purchased": -0.29469131384408603
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    },
+    "4": {
+      "windows": 6,
+      "skipped": 0,
+      "bought": 6,
+      "action_changes": 0,
+      "optional_pattern_savings": 0,
+      "optional_saving_fraction": 0.0,
+      "total_pattern_savings_fraction": 0.0,
+      "always_buy_total_patterns": 1626,
+      "kept_total_patterns": 1626,
+      "same_actions": true,
+      "current_mae_uv": {
+        "screened": 24.197206149193548,
+        "always_buy": 24.197206149193548,
+        "always_cancel": 24.197206149193548,
+        "provisional": 24.197206149193548,
+        "fixed8": 24.197206149193548
+      },
+      "future_mse_uv2": {
+        "screened": 1850.2245984556455,
+        "always_buy": 1850.2245984556455,
+        "always_cancel": 1850.2245984556455,
+        "provisional": 1850.2245984556455,
+        "fixed8": 1850.2245984556455
+      },
+      "actual_available_gain_nv": 0,
+      "current_gain_at_changes_uv": null,
+      "aggregate_surplus_uv_at_ten_percent": {
+        "screened": -0.10565596438172042,
+        "purchased": -0.10565596438172042
+      },
+      "high_budget_usefulness_pass": false,
+      "low_budget_savings_pass": false,
+      "separate_skips": 0,
+      "selective_gate_pass": false
+    }
+  }
+}

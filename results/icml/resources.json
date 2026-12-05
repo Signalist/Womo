@@ -1034,5 +1034,21 @@
     ],
     "source_redownload_files": 432,
     "source_redownload_bytes": 66982032
+  },
+  "act5_native_acquisition": {
+    "new_training_runs": 0,
+    "gpu_hours": 0,
+    "publisher_files": 47,
+    "source_bytes": 547875194,
+    "independent_scores_by_stage": [
+      2976,
+      2976,
+      1240,
+      564
+    ],
+    "development_and_test_windows_each": 744,
+    "frequency_windows": 620,
+    "agar_windows": 93,
+    "rectangular_windows": 48
   }
 }

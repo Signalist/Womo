@@ -288,3 +288,7 @@ U-Net错位测试沿固定预测对的逐窗凸混合事后最多改进1.12%,VER
 浮标全档案实际保证约1%且同预算最优保证小于3.82%,VERIFIED,configs/icml/archive_acquisition.md,archive-acquisition-weather,results/icml/archive_acquisition_weather.json,paper/icml2027/archive_acquisition.tex
 可证收益选点相对旧购点未来误差在两模拟均过2%且正区间,FAILED,configs/icml/archive_acquisition.md,archive-acquisition-future,results/icml/archive_acquisition_reaction.json,paper/icml2027/archive_acquisition.tex
 普通均值增益知识梯度相对买证据的期望保证份额增量之比可趋零,VERIFIED,src/archive_acquisition_check.py,archive-acquisition-separation,results/icml/archive_acquisition_theory_check.json,paper/icml2027/audit_decision_proofs.tex
+Any favorable answer ceiling is attained by the proposed forecast for all rivals,VERIFIED,configs/icml/act5_feasibility.md,act5-favorable-answer,results/icml/act5_acquisition_check.json,paper/icml2027/native_acquisition.tex
+No one-packet transcript certifies a positive correction on the 744 confirmation windows,VERIFIED,configs/icml/act5_feasibility.md,act5-distinguishability,results/icml/act5_acquisition_test.csv,paper/icml2027/native_acquisition_appendix.tex
+Four-pattern screen cancels 618 of 620 frequency purchases with identical decisions,VERIFIED,configs/icml/act5_screen.md,act5-frequency-screen,results/icml/act5_screen.csv,paper/icml2027/native_acquisition.tex
+Intermediate caps both save purchases and improve current MAE in either new geometry,FAILED,configs/icml/act5_layout.md,act5-layout,results/icml/act5_layout.csv,paper/icml2027/native_acquisition_appendix.tex

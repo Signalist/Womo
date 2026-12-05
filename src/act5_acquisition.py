@@ -6,6 +6,7 @@ from hashlib import sha256
 from itertools import combinations
 import json
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from urllib.request import urlopen
 
 import numpy as np
@@ -28,14 +29,22 @@ def fetch_record(name, manifest, mirror, *, frames=1500):
         if candidates:
             path = candidates[0]
     if not path.exists():
-        url = ("https://raw.githubusercontent.com/orajabi/ACT5-Dataset/" +
-               manifest["revision"] + "/" + row["path"])
+        repo = row.get("repository","orajabi/ACT5-Dataset")
+        revision = row.get("revision") or manifest["revision"]
+        url = f"https://raw.githubusercontent.com/{repo}/{revision}/" + row["path"]
         with urlopen(url, timeout=120) as stream:
             raw = stream.read()
         if len(raw) != row["bytes"] or sha256(raw).hexdigest() != row["sha256"]:
             raise ValueError(f"Publisher data differ from the manifest for {name}")
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(raw)
+        with NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+            temporary = Path(stream.name)
+            try:
+                stream.write(raw)
+                stream.flush()
+                temporary.replace(path)
+            finally:
+                temporary.unlink(missing_ok=True)
     if sha256(path.read_bytes()).hexdigest() != row["sha256"]:
         raise ValueError(f"Wrong source bytes for {name}")
     volts = loadmat(path, variable_names=["frame_voltage"])["frame_voltage"]

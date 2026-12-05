@@ -1,0 +1,18 @@
+\section{What can a measurement certify before it is taken?}\label{sec:prepurchase}
+A sensor often returns a vector for one acquisition. For example, one current pattern on the ACT5 electrical impedance instrument yields voltages at 32 electrodes \citep{act5system}. A forecast-verification service can decide which patterns to acquire, or whether their answers could affect its decision at all.
+
+\paragraph{Sharp upper bound before purchase.}
+Write $H_a$ for the worst-case surplus of action $a$ at a fixed share $s\in[0,1]$. Fix a set $B$ of measurements we could buy together. The largest $H_a$ that \emph{any} answers to $B$ could establish is obtained by answering with $a$'s own forecast on every coordinate of $B$. To see this, the contribution of a purchased target $y$ against rival $k$ obeys
+\begin{align*}
+ &(1-s)d(y,p)+s d(y,k)-d(y,a)\\
+ &\hspace{10mm}\le (1-s)d(a,p)+s d(a,k).
+\end{align*}
+Both triangle inequalities become equalities at $y=a$, for \emph{every} rival simultaneously. Sum over purchased coordinates, add the observed terms and the usual worst-case terms for the unpaid coordinates, then minimize over rivals. This gives the claimed upper bound $U_a(B)$ and an attaining answer. This argument applies to metric losses on independent targets. For scalar absolute loss the two endpoints in Section~\ref{sec:decision-share} also give the unpaid terms exactly.
+
+Maximizing $U_a(B)$ over permitted packets and actions therefore tests whether \emph{any} transcript at that price could meet the desired guarantee. It also gives a sufficient rule for canceling a booked measurement. Let $j$ maximize the current $H_j$. If $H_j>\max_{a\ne j} U_a(B)$, issue $j$ immediately. Observing $B$ can only raise $H_j$, so even the most favorable answer for a challenger leaves $j$ strictly preferred. The issued forecast is identical for all possible answers. Retaining the readings can still improve the numerical certificate for that forecast.
+
+\paragraph{A budget that cannot certify a correction.}
+Across eight held-out ACT5 distinguishability recordings, each of 744 windows had seven common current patterns and six optional four-pattern packets. With the unread voltages unrestricted, even ideal answers and the best packet choice cannot certify a positive aggregate correction at this price. Every possible switch has strictly negative worst-case gain somewhere, and every window still admits a completion with a positive oracle gain. Certifying 10\% required a cap of at least three packets per window even with ideal answers. On the measured answers, the minimum cap for a hindsight policy was five. Four acquisition criteria all kept the provisional forecast at the one-packet budget.
+
+\paragraph{Forecasts preserved and costs counted.}
+On 20 separate frequency recordings, the rule canceled 618 of 620 four-pattern purchases and preserved every issued forecast. This saves 99.68\% of the optional patterns and 1.54\% of total pattern acquisitions, including eight fully read history sweeps. Always keeping the common-data choice gave identical forecasts on this panel. With sixteen optional patterns the rule retained all purchases. The acquired voltages changed 28 forecasts, reducing current MAE from 4.454 to 4.417 $\mu$V and later MSE from 39.782 to 39.222 $\mu$V$^2$ against always canceling. A separate test on agar and rectangular tanks did not meet the criterion of simultaneously saving purchases and improving current MAE at either intermediate budget. Appendix~\ref{app:native-purchases} gives the scope and comparisons.
