@@ -1,6 +1,7 @@
 """Measure the remaining value of flow reports after a nominal-pressure gate."""
 
 import argparse
+import csv
 from collections import defaultdict
 from functools import partial
 from itertools import combinations, permutations, product
@@ -11,6 +12,7 @@ import numpy as np
 from scipy.optimize import linear_sum_assignment
 
 from aquifer_commission import plates
+from commission_information import placement_value
 from precision_placement import reference_panel
 from saigup_inlet import ROOT
 from saigup_layout_transfer import DOUBLE, FREE, SINGLE, flow, optimize_path, write_rows
@@ -226,11 +228,45 @@ def evaluate(archive,out,replicate):
                [(*key,*x) for key,x in sorted(summary.items())])
 
 
+def diagnose(archive,out,replicate):
+    plans = json.loads((out/filename(replicate,"lock.json")).read_text())
+    observed = defaultdict(float)
+    with (out/filename(replicate,"service.csv")).open() as stream:
+        for row in csv.DictReader(stream):
+            if row["family"]=="SPE10" and row["split"]=="three-open" and row["setting"]=="absolute50":
+                key = row["section"],float(row["pressure_error"]),row["rule"]
+                observed[key] += float(row["cost_upper"])
+    rows = []
+    for data, frozen in zip(sections(archive,replicate),plans,strict=True):
+        family,name,make_net = data
+        if family!="SPE10":
+            continue
+        assert [family,name]==frozen[:2]
+        r = make_net(TRAIN[0])[-1]
+        commissioning, holdout = [tuple(map(np.array,zip(*(flow(make_net(b)) for b in plan),strict=True)))
+                                 for plan in (TRAIN,TEST)]
+        for setting,error,cap,policies in frozen[-1]:
+            if setting!="absolute50":
+                continue
+            complete,mid = [tuple(map(tuple,policies[r])) for r in ("complete","unlinked-midpoint")]
+            diagnostics = []
+            for p,q in (commissioning,holdout):
+                full,_,_,done = local_intervals(p/r,q,np.full(len(p),cap),error)
+                def cost(layout):
+                    return len(layout)*np.mean(done==0) - placement_value(full,layout,0)/2
+                diagnostics.append(len(p)*(cost(mid)-cost(complete)))
+            high = observed[name,error,"unlinked-midpoint"]-observed[name,error,"complete"]
+            assert diagnostics[0] >= -1e-10
+            rows.append((family,name,error,*diagnostics,high))
+    write_rows(out/filename(replicate,"diagnostic.csv"),
+               "family section pressure_error commissioning_local new_local new_conservation",rows)
+
+
 if __name__=="__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("mode",choices=("lock","grade"))
+    p.add_argument("mode",choices=("lock","grade","diagnose"))
     p.add_argument("archive",type=Path)
     p.add_argument("--output",type=Path,default=ROOT)
     p.add_argument("--replicate", action="store_true")
     args=p.parse_args()
-    {"lock":lock,"grade":evaluate}[args.mode](args.archive,args.output,args.replicate)
+    {"lock":lock,"grade":evaluate,"diagnose":diagnose}[args.mode](args.archive,args.output,args.replicate)

@@ -591,6 +591,6 @@ cap_averaging:
 absolute_headroom:
   compute: one CPU process and one BLAS thread, no GPU
   caps: 120 CPU seconds for lock and 300 for paired reference grading
-  scope: 23 new material windows, 24 commissioning states and 40 operating holdouts per window
+  scope: 23 primary windows with 40 holdouts and 12 disjoint replica windows with 32 holdouts
   decision: test fixed absolute pressure ratings against shared pressure-only gating and unlinked calibration
   protocol: equilibrium/reuse/absolute-headroom-protocol.md

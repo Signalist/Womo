@@ -1,0 +1,7 @@
+family,split,setting,pressure_error,rule,states,pressure_gated,guaranteed,cost_lower,cost_upper
+SPE10,three-open,absolute50,0.0,complete,384.0,163.0,6803.0,4811.5,4811.5
+SPE10,three-open,absolute50,0.0,pressure-only,384.0,163.0,3749.0,7624.5,7624.5
+SPE10,three-open,absolute50,0.0,unlinked-midpoint,384.0,163.0,6936.0,4612.0,4612.0
+SPE10,three-open,absolute50,0.0025,complete,384.0,161.0,6661.0,5031.5,5040.5
+SPE10,three-open,absolute50,0.0025,pressure-only,384.0,161.0,3703.0,7693.5,7693.5
+SPE10,three-open,absolute50,0.0025,unlinked-midpoint,384.0,161.0,6661.0,5031.5,5040.5
