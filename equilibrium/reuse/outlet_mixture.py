@@ -2,6 +2,8 @@
 
 import argparse
 from collections import defaultdict
+import csv
+from fractions import Fraction
 from itertools import combinations, product
 import json
 from math import lcm
@@ -200,10 +202,65 @@ def evaluate(archive, out):
                ])
 
 
+def diagnose(archive, out):
+    """Split the policy-gap shift into regime mix and conditional changes."""
+    primary = ("regime-minimax", "mean")
+    archived = defaultdict(dict)
+    with (out / "outlet-mixture-regret.csv").open() as stream:
+        for row in csv.DictReader(stream):
+            if row["rule"] not in primary:
+                continue
+            key = tuple(row[k] for k in ("cohort", "family", "section", "holdout"))
+            name, count = int(row["regime"]), int(row["states"])
+            # The saved decimal regret was an average of integral half-costs.
+            twice_total = 2 * count * Fraction(row["local_regret"])
+            integer = round(twice_total)
+            assert abs(twice_total-integer) < Fraction(1, 10**9)
+            archived[key][name, row["rule"]] = count, integer
+    locked = json.loads((out / "outlet-mixture-lock.json").read_text())
+    rows, summaries = [], defaultdict(list)
+    for data, frozen in zip(sections(archive), locked, strict=True):
+        cohort, family, name, make_net = data
+        key = cohort, family, name
+        assert list(key) == frozen[:3]
+        layouts = [tuple(map(tuple, frozen[-1][rule])) for rule in primary]
+        strata = grouped_scores(TRAIN, nominal(make_net, TRAIN))
+        source = {g: Fraction(twice_cost(terms, layouts[0], size) -
+                              twice_cost(terms, layouts[1], size), 2*size)
+                  for g, (size, terms, _) in strata.items()}
+        source_mean = sum(size*source[g] for g, (size, _, _) in strata.items()) / len(TRAIN)
+        for shift, schedule in SCHEDULES.items():
+            raw = archived[(*key, shift)]
+            target = {}
+            for g in {k[0] for k in raw}:
+                n0, a = raw[g, primary[0]]
+                n1, b = raw[g, primary[1]]
+                assert n0 == n1
+                target[g] = n0, Fraction(a-b, 2*n0)
+            assert sum(n for n, _ in target.values()) == len(schedule)
+            reweighted = sum(n*source[g] for g, (n, _) in target.items()) / len(schedule)
+            realized = sum(n*d for n, d in target.values()) / len(schedule)
+            lo, hi = min(source.values()), max(source.values())
+            outside = int(realized > hi)-int(realized < lo)
+            summary = (source_mean, reweighted, realized, reweighted-source_mean, realized-reweighted)
+            rows.append((*key, shift, *map(float, summary), float(lo), float(hi), outside))
+            summaries[family, shift].append((*summary, outside))
+    write_rows(out / "outlet-mixture-decomposition.csv", "cohort family section holdout calibration_gap "
+               "mixture_prediction target_gap mix_effect conditional_effect min_calibration_gap max_calibration_gap "
+               "outside_calibration_mixture", rows)
+    totals = []
+    for key, values in sorted(summaries.items()):
+        moments = [float(sum(v[i] for v in values) / len(values)) for i in range(5)]
+        totals.append((*key, len(values), *moments, sum(v[-1] < 0 for v in values), sum(v[-1] > 0 for v in values)))
+    write_rows(out / "outlet-mixture-decomposition-family.csv", "family holdout sections calibration_gap "
+               "mixture_prediction target_gap mix_effect conditional_effect below_mixture_range above_mixture_range",
+               totals)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("lock", "grade"))
+    parser.add_argument("mode", choices=("lock", "grade", "diagnose"))
     parser.add_argument("archive", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT)
     args = parser.parse_args()
-    (lock if args.mode == "lock" else evaluate)(args.archive, args.output)
+    {"lock": lock, "grade": evaluate, "diagnose": diagnose}[args.mode](args.archive, args.output)

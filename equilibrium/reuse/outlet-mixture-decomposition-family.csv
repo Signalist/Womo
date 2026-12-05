@@ -1,0 +1,7 @@
+family,holdout,sections,calibration_gap,mixture_prediction,target_gap,mix_effect,conditional_effect,below_mixture_range,above_mixture_range
+Descalvado,four-bank,10,0.0,0.0,0.0,0.0,0.0,0,0
+Descalvado,two-bank,10,0.0,0.0,0.0,0.0,0.0,0,0
+Herten,four-bank,12,0.0,0.0,0.0,0.0,0.0,0,0
+Herten,two-bank,12,0.0,0.0,0.0,0.0,0.0,0,0
+SPE10,four-bank,16,0.07421875,-0.26953125,0.2109375,-0.34375,0.48046875,0,2
+SPE10,two-bank,16,0.07421875,0.296875,-0.05357142857142857,0.22265625,-0.35044642857142855,0,0
