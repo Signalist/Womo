@@ -18,7 +18,7 @@
 ]
 \printAffiliationsAndNotice{}
 \begin{abstract}
-A forecast auditor spends the same readings correcting model choices and estimating how many corrections it missed. For a fixed purchase fraction, we give a rule whose worst-case expected shortfall from the proposed ranking's yield is of order $D^{-1/3}$, where $D$ is the unknown number of corrections a same-budget oracle could make. A matching lower bound holds at every growing error scale. On three fixed weather and fluid archives the rule certified 54--74\% of oracle corrections with joint 95\% confidence. For corrections weighted by loss reduction, we ask whether buying individual forecast coordinates changes the achievable guarantee. We derive the exact expected read cost of a randomly thresholded comparison in a fixed coordinate order. On a constructed archive, any valid whole-window auditor has at most 2.81\% probability of certifying half the oracle, while scalar reads certify at least 55.01\% on every draw at equal cost. On held-out weather data, scalar reads resolved 311 comparisons against 111 for whole windows. The certified share rose from 12.84\% to 13.30\% under matched inference, while realized yield fell from 20.29\% to 17.97\%.
+Sparse observations can determine which forecast to use before they reveal its loss. How many readings does it take to guarantee a fraction of the improvement available over a provisional choice? For absolute loss we give a necessary and sufficient test using only issued forecasts and purchased values. With two models, any positive fraction requires an exact winner. With three, one reading can guarantee 90\% while any exact decision requires every coordinate. We price both decisions on 62,897 historical buoy windows and 2,048 new trajectories of two nonlinear systems. At equal budgets the 90\% rule recovers 34--65\% more current gain than whole-window purchase. Most savings already follow from stopping at an exact winner. Even the cheapest proof of any positive fraction saves only 5.18--6.10\% against the cheapest exact proof on the ranked panels. Subsequent forecast MSE falls by 0.18--1.03\%, below the prespecified 2\% target. For a separate archive-wide guarantee we give matching minimax rates for certifying realized corrections when the number of correctable errors is unknown.
 \end{abstract}
 \input{audit_purchases.tex}
 \section*{Impact Statement}
@@ -30,7 +30,11 @@ OpenAI Codex contributed to problem formulation, proofs, literature review, expe
 \clearpage
 \appendix
 \section{Proofs, protocol chronology and additional results}
+\input{audit_decision_proofs.tex}
 \input{audit_proofs.tex}
+\input{audit_weighted.tex}
+\input{audit_cutoff.tex}
+\input{audit_scalar.tex}
 \input{audit_severity_proofs.tex}
 \input{audit_update_caps.tex}
 \input{audit_followthrough.tex}

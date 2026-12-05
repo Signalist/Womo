@@ -1,0 +1,15 @@
+{
+  "ranks": 256,
+  "scalars": 4,
+  "mean_share_bracket": [
+    2.05859375,
+    2.125
+  ],
+  "mean_exact_bracket": [
+    2.0703125,
+    2.14453125
+  ],
+  "collapsed_share": 239,
+  "collapsed_exact": 237,
+  "brute_force_compared": true
+}

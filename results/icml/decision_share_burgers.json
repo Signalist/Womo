@@ -1,0 +1,69 @@
+{
+  "windows": 1024,
+  "scalar_budget": 1024,
+  "primary_ranks": 256,
+  "hidden_scalars": 4,
+  "full_panel_ranked_gain": 2.2519613236522513,
+  "all_window_gain": 5.081591728392926,
+  "future_fixed": [
+    0.026600377800129988,
+    0.021938993769972152,
+    0.03499974589946207
+  ],
+  "future_provisional": 0.02113899015125587,
+  "hindsight_price_on_primary_ranks": [
+    2.125,
+    2.14453125
+  ],
+  "fixed_model_from_previous_calibration": "joint",
+  "share": {
+    "spent": 1024,
+    "certified_decisions": 401,
+    "first_b_cost": 2.50390625,
+    "changes": 171,
+    "current_gain": 3.009929293501589,
+    "future_mse": 0.02011462019673997
+  },
+  "exact": {
+    "spent": 1024,
+    "certified_decisions": 396,
+    "first_b_cost": 2.5390625,
+    "changes": 170,
+    "current_gain": 3.014443131096079,
+    "future_mse": 0.020126118181293808
+  },
+  "separate": {
+    "spent": 1024,
+    "certified_decisions": 398,
+    "first_b_cost": 2.52734375,
+    "changes": 171,
+    "current_gain": 3.0167766573998365,
+    "future_mse": 0.02011940414597761
+  },
+  "whole": {
+    "spent": 1024,
+    "certified_decisions": 256,
+    "first_b_cost": 4.0,
+    "changes": 106,
+    "current_gain": 2.2519613236522518,
+    "future_mse": 0.02032436597304383
+  },
+  "direct": {
+    "spent": 1024,
+    "certified_decisions": 256,
+    "first_b_cost": 4.0,
+    "changes": 106,
+    "current_gain": 2.2519613236522518,
+    "future_mse": 0.02032436597304383
+  },
+  "cost_reduction": 0.013846153846153841,
+  "first_b_cheaper": 0.01953125,
+  "retention": 1.3365812555874883,
+  "later_reduction": 0.010319917314126514,
+  "later_interval": [
+    0.003369533028130474,
+    0.018982694308599883
+  ],
+  "passes_cost": false,
+  "passes_future": false
+}

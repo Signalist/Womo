@@ -1,0 +1,30 @@
+{
+  "binary_panels": 240,
+  "three_candidate_panels": 240,
+  "budgets": [
+    {
+      "coordinates": 2,
+      "exact_required": 2,
+      "positive_ninety_percent_required": 1,
+      "lower_guaranteed_gain_ratio": 0.9047619047619047
+    },
+    {
+      "coordinates": 8,
+      "exact_required": 8,
+      "positive_ninety_percent_required": 1,
+      "lower_guaranteed_gain_ratio": 0.9047619047619047
+    },
+    {
+      "coordinates": 32,
+      "exact_required": 32,
+      "positive_ninety_percent_required": 1,
+      "lower_guaranteed_gain_ratio": 0.9047619047619047
+    },
+    {
+      "coordinates": 128,
+      "exact_required": 128,
+      "positive_ninety_percent_required": 1,
+      "lower_guaranteed_gain_ratio": 0.9047619047619047
+    }
+  ]
+}

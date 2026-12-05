@@ -1,0 +1,47 @@
+\section{How many readings does a forecast choice require?}\label{sec:decision-share}
+A buoy has issued three forecasts. After four hours it provisionally selects one by mean absolute error (MAE). It can read two more hours, one scalar at a time, before selecting a forecast for the next three. If switching would recover only a small amount of loss, an absolute error tolerance may permit the provisional choice even when it recovers none of that gain. We instead ask for a fixed share of the improvement actually available on this window.
+
+Let $L_j(z)$ be the absolute loss of model $j$ summed over observed and still-hidden target coordinates $z$. Let $p$ be the visible-loss minimizer and $g_j=L_p-L_j$. Model $j$ qualifies at level $0<\rho\le1$ if
+\[
+   g_j(z)\ \ge\ \rho\max_k g_k(z) \quad\text{for every completion }z .
+\]
+Thus the comparator always includes keeping $p$, and the inequality also applies when the best improvement is zero. The requirement concerns current verification loss. A separate outcome measures accuracy on subsequently revealed data. Minimax-regret elicitation and robust winner determination have long used partial information to bound decision loss \citep{wang2003utility,lu2011voting}. Here the error allowance scales with the correction available on each hidden completion. That dependence changes when a partial reading suffices.
+
+\paragraph{A sharp stopping test.}
+For each competitor $k$, start with the observed contribution to $g_j-\rho g_k$. On each hidden scalar write $p,j,k$ also for the three forecast values. Add
+\[
+ \min\{\rho|p-k|-|p-j|,\ (1-\rho)|p-k|-|k-j|\}.
+\]
+Action $j$ qualifies exactly when every resulting sum is nonnegative. To see this, the hidden contribution at target $z$ is $(1-\rho)|p-z|+\rho|k-z|-|j-z|$. Projecting $z$ onto the segment between $p$ and $k$ can only decrease it. On the segment it is concave and reaches its minimum at an endpoint. Each unseen scalar may attain its own endpoint. This also constructs a falsifying completion whenever the test fails. The test uses issued forecasts and values already read. The protocol buys coordinates in descending order of the largest pairwise forecast disagreement and stops at the first qualifying action. A full read returns the MAE winner.
+
+\paragraph{Two versus three models.}
+With only $p$ and one rival, certifying \emph{any} positive share requires a full-loss minimizer on every admissible completion. Indeed, keeping $p$ qualifies only if the rival can never improve on it. Choosing the rival qualifies only if it can never lose to $p$. With three models, for every $\rho<1$ and $m\ge2$ there exists a window on which a single read certifies $\rho$ while identifying any full-loss minimizer requires all $m$ reads in \emph{any} order. The realized minimizer is unique. One coordinate establishes that two rivals both improve substantially on $p$. Each of the remaining coordinates can still reverse their order. Appendix~\ref{app:decision-prices} gives the explicit values.
+
+\paragraph{A finite test of how often that distinction matters.}
+The historical weather test fixes 229 NOAA station-years from 2012 before scoring. Of these, 147 supply 62,897 eligible windows. Three issued forecasts are evaluated on six hours and then scored on the next three. The frozen ridge models were fitted to later years. In controlled Burgers and reaction--diffusion simulations, a frozen-gain filter, a joint filter and a five-seed mean learned forecast predict time 23. Four common noisy observations select $p$. Up to four further $u$ sites resolve the current choice. The chosen model predicts time 27 using the common history. We score $u$ outside both panels and the entire hidden $v$ channel when present. Each system uses 1,024 new trajectories, balanced across eight regime and omitted-term strata. The panels select among issued forecasts. Sensor values enter all three forecasters through the common history only.
+
+The ranking uses the visible excess error when one site or hour is left out. Whole-window purchase and both partial rules use this ranking and the same scalar budget. Whole-window purchase gets every decision provable without reading for free. Under partial access, resolving the next window can cost less than its full price $m$. Any such rule with share $\rho$ recovers at least $\rho$ times the current improvement of completing the first $B$ ranked windows at cost $mB$, because those $B$ decisions all fit and additional certified switches cannot increase the current loss. This guarantee concerns the fixed ranking.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Cost of certifying a decision on the first $B$ ranked windows, then later accuracy at matched total cost. The minimum prices search every coordinate subset in hindsight. Benefits in the last two rows are relative to the whole-window policy.}
+\label{tab:decision-prices}
+\begin{tabular}{@{}lrrr@{}}\toprule
+& Buoys & Burgers & Reaction\\\midrule
+Whole-window price & 6 & 4 & 4\\
+Exact winner, paid reads & 3.375 & 2.539 & 2.633\\
+90\% share, paid reads & 3.339 & 2.504 & 2.625\\
+90\%, separate bounds & 3.368 & 2.527 & 2.633\\\midrule
+Exact winner, minimum & 2.746 & 2.145 & 2.035\\
+90\% share, minimum & 2.714 & 2.125 & 2.031\\
+Any positive share, minimum & 2.579 & 2.023 & 1.930\\\midrule
+Extra current gain (\%) & 65.39 & 33.66 & 61.39\\
+Later MSE reduction (\%) & 0.18 & 1.03 & 0.61\\\bottomrule
+\end{tabular}
+\end{table}
+
+The 90\% rule resolves 3,482, 401 and 398 decisions at budgets of 11,790, 1,024 and 1,024 scalars. It recovers more current MAE improvement than whole-window purchase on every archive (Table~\ref{tab:decision-prices}). Relaxing the exact-winner requirement saves 1.04\%, 1.38\% and 0.30\% of the reads on the same first $B$ ranks. All miss the locked 10\% savings criterion. In a post hoc check we removed the 90\% threshold and computed the cheapest proof of \emph{any} strictly positive fraction, allowing a separate best subset per realized window. Even those minimum prices fall only 6.10\%, 5.65\% and 5.18\% below the corresponding exact minimum. This bounds the effect of relaxing the objective on the optimal certificate sizes of these ranked panels. A better ordering could still improve the deployed rules.
+
+For $K$ candidates the certificate-price problem admits a short integer covering formulation with at most $K-1$ constraints per action. Pricing is NP-complete already at three forecasts, yet rounding an optimal linear-program vertex finds a sufficient set within one scalar of optimum in this case (Appendix~\ref{app:decision-prices}). On two previously observed flow archives with 120 hidden scalars per patch, certified brackets for the mean minimum prices imply that relaxing to 90\% can save less than 0.23\% on shear and 0.71\% on PlanetSWE, on the first 128 ranks each. These bounds permit every coordinate order.
+
+The paired intervals for later MSE reduction, jointly adjusted across the three comparisons, are $[0.14,0.23]\%$, $[0.34,1.90]\%$ and $[-0.80,1.89]\%$. They resample whole stations or stratified trajectories with the purchased decisions fixed. Every archive misses the locked 2\% target. Among reached decisions, only six weather windows, three Burgers trajectories and one reaction--diffusion trajectory admit several certified actions. Even knowing later outcomes when breaking those ties changes the weather reduction by less than 0.001 percentage points and neither simulation reduction. Allowing hindsight to choose \emph{where} to buy as well raises the attainable equal-budget reductions to 2.66\%, 12.22\% and 9.49\%. Appendix~\ref{app:decision-prices} derives that diagnostic and compares it with clairvoyant purchasers required to identify the exact current winner.

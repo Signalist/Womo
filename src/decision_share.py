@@ -12,7 +12,7 @@ import numpy as np
 from cutoff_audit import visible_choice
 from joint_decode_data import read_weather
 from native_triplet import FIT, OLD, forecast, restricted
-from ndbc_deployment import COLUMNS, fetch
+from ndbc_deployment import COLUMNS, ROOT as WEATHER_DATA, fetch
 
 CONFIG = Path("configs/icml")
 RESULTS = Path("results/icml")
@@ -112,6 +112,7 @@ def hindsight_prices(visible, issued, actual, provisional):
 
 
 def weather(manifest):
+    WEATHER_DATA.mkdir(parents=True, exist_ok=True)
     fit, old = [json.loads(path.read_text()) for path in (FIT, OLD)]
     public, at_choice, paid, at_later, units = [], [], [], [], []
     meta = []

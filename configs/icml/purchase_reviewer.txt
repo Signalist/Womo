@@ -89,3 +89,15 @@ calibration prices, fetch the 2024 buoy and held-out flow records, and replay
 the equal-cost comparison. The checker independently reconstructs every
 prefix bound and purchase, inverts the binomial tail, and exercises the
 constructed separation and an audit that exhausts its scalar budget.
+
+Run bash configs/icml/channel_analysis.sh decision-share to reproduce the
+2012 archived forecast choices and the time-27 hidden forecasts on 1,024
+fresh Burgers and 1,024 reaction-diffusion trajectories. Use the Torch
+installation described above for the frozen weights. The programs
+reconstruct primary decisions, enumerate scalar subsets and independently
+check future scores, then solve the retrospective budget allocation. The
+hindsight prices and future outcomes are scoring inputs only.
+
+The final pricing step uses SciPy to propose a fractional solution and
+checks the lower and upper price witnesses with exact arithmetic. It reads
+the eight velocity blocks in scalar_fields.json for the long-panel check.

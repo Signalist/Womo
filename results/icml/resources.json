@@ -968,5 +968,26 @@
       "shear_flow": 15360,
       "planetswe": 15360
     }
+  },
+  "decision_share": {
+    "gpu_hours": 0,
+    "new_training_runs": 0,
+    "reused_learning_checkpoints": 10,
+    "simulation_test_trajectories_per_system": 1024,
+    "source_station_files": 229,
+    "weather_file_bytes": 34060899,
+    "eligible_stations": 147,
+    "weather_windows": 62897,
+    "additional_long_panel_sources_reused": 8,
+    "short_panel_sufficiency_masks": [
+      64,
+      16,
+      16
+    ],
+    "panel_scalar_budgets": [
+      11790,
+      1024,
+      1024
+    ]
   }
 }

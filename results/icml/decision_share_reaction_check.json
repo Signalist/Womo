@@ -1,0 +1,10 @@
+{
+  "windows": 1024,
+  "first_b": 256,
+  "masks_per_rank": 16,
+  "minimum_price_positive": 1.9296875,
+  "minimum_price_ninety": 2.03125,
+  "minimum_price_exact": 2.03515625,
+  "positive_price_reduction": 0.051823416506717845,
+  "any_positive_can_save_windows": 25
+}

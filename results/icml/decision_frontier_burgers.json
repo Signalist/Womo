@@ -1,0 +1,29 @@
+{
+  "reached_windows": 401,
+  "reached_with_multiple_admissible": 3,
+  "actual": {
+    "mse": 0.02011462019673997,
+    "reduction_vs_whole": 0.010319917314126514
+  },
+  "best_ties_same_transcript": {
+    "mse": 0.02011462019673997,
+    "reduction_vs_whole": 0.010319917314126514
+  },
+  "hindsight_paid": {
+    "whole": {
+      "mse": 0.01784477603683338,
+      "reduction_vs_whole": 0.12200085057999477
+    },
+    "exact": {
+      "mse": 0.01784477603683338,
+      "reduction_vs_whole": 0.12200085057999477
+    },
+    "share": {
+      "mse": 0.017840372312528437,
+      "reduction_vs_whole": 0.12221752274141828
+    }
+  },
+  "budget": 1024,
+  "raw_forecasts": 1024,
+  "solver": "multiple-choice integer knapsack"
+}

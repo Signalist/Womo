@@ -20,8 +20,11 @@ ENTRYPOINTS = ("native_paid_bounds", "native_certify_early", "native_realized_ce
                "scalar_audit", "scalar_audit_check")
 
 
+DECISION_PROGRAMS = ("decision_share", "decision_share_check", "decision_share_oracle", "decision_share_price")
+
+
 def local_sources():
-    pending = list(ENTRYPOINTS)
+    pending = list(ENTRYPOINTS + DECISION_PROGRAMS)
     paths = set()
     while pending:
         path = Path("src") / (pending.pop() + ".py")
@@ -43,7 +46,8 @@ def main():
     paths = local_sources()
     paths.update(PAPER / name for name in ("main.tex", "audit_purchases.tex", "audit_proofs.tex",
                                            "audit_followthrough.tex", "audit_update_caps.tex", "audit_weighted.tex",
-                                           "audit_severity_proofs.tex", "audit_cutoff.tex", "audit_scalar.tex", "refs.bib", "build.sh"))
+                                           "audit_severity_proofs.tex", "audit_cutoff.tex", "audit_scalar.tex", "audit_decision.tex",
+                                           "audit_decision_proofs.tex", "refs.bib", "build.sh"))
     paths.update(p.relative_to(ROOT) for p in (ROOT/PAPER/"style").iterdir() if p.is_file())
     paths.add(Path("env.sh"))
     configs = ("channel_analysis.sh", "native_chrono.json", "native_menu_fit.json", "joint_decode_weather_lock.json",
@@ -62,7 +66,8 @@ def main():
                "severity_fields.json", "severity_confirm_weather.json", "severity_confirm_fields.json",
                "envelope_audit.md", "envelope_scales.json", "envelope_weather.json", "envelope_fields.json",
                "cutoff_audit.md", "cutoff_stations.txt", "cutoff_fields.json", "cutoff_weather.json", "cutoff_values.json",
-               "scalar_audit.md", "scalar_prices.json", "scalar_weather.json", "scalar_fields.json", "scalar_stations.txt")
+               "scalar_audit.md", "scalar_prices.json", "scalar_weather.json", "scalar_fields.json", "scalar_stations.txt",
+               "decision_share.md", "decision_share_stations.txt", "decision_share_weather.json")
     paths.update(Path("configs/icml")/name for name in configs)
     paths.update(Path("results/icml")/(name+".json") for name in ENTRYPOINTS if not name.endswith("_figure"))
     paths.update(Path("results/icml") / name for name in
@@ -76,6 +81,14 @@ def main():
                  for domain in ("weather","shear_flow","planetswe"))
     paths.update(Path(f"results/icml/scalar_{domain}_trials.csv")
                  for domain in ("weather","shear_flow","planetswe"))
+    paths.update(Path(f"results/icml/decision_price_{domain}.{ext}")
+                 for domain in ("weather","burgers","reaction","shear_flow","planetswe") for ext in ("csv","json"))
+    paths.add(Path("results/icml/decision_abstention.json"))
+    paths.add(Path("results/icml/decision_share_theory_check.json"))
+    for domain in ("weather","burgers","reaction"):
+        paths.add(Path(f"results/icml/decision_share_{domain}_check.json"))
+        paths.update(Path(f"results/icml/{stem}_{domain}.{ext}")
+                     for stem in ("decision_share","decision_frontier") for ext in ("csv","json"))
     paths.add(Path("results/icml/native_swap_curve.pdf"))
     paths.add(Path("results/icml/sparse_reserve_figure.pdf"))
     manifest = ROOT / "configs/icml/forecast_followthrough_assets.json"

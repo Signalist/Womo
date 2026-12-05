@@ -1332,5 +1332,21 @@
     "previous_cutoff_outputs_byte_identical": 5,
     "pages": 19,
     "matching_extracted_text_and_60_dpi_pixels": true
+  },
+  "decision_share_release": {
+    "archive_sha256": "48b78830e6a92e4d9a70b558e00ec4c49dcbca31c9be76a5ab1d70abb72471d6",
+    "members": 260,
+    "verified_payloads": 259,
+    "fresh_station_archives": 229,
+    "fresh_velocity_blocks": 8,
+    "independently_regenerated_outputs": 27,
+    "entrypoint": "decision-share",
+    "core_replay_outputs": 26,
+    "incremental_paid_abstention_output": 1,
+    "pages": 22,
+    "matching_extracted_text_and_60_dpi_pixels": true,
+    "exhaustive_toy_knapsacks": 200,
+    "small_panel_vertex_checks": 480,
+    "partition_instances": 100
   }
 }

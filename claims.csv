@@ -274,3 +274,8 @@ U-Net错位测试沿固定预测对的逐窗凸混合事后最多改进1.12%,VER
 固定顺序下按逐步缩小的区间计算一次阈值判断的精确平均读价,VERIFIED,configs/icml/scalar_audit.md,scalar-audit,configs/icml/scalar_prices.json,paper/icml2027/audit_scalar.tex
 同一构造上整窗认证半数最优的概率至多2.81%且逐标量读取每次认证至少55.01%,VERIFIED,src/scalar_audit_check.py,constructed-separation,results/icml/scalar_audit_check.json,paper/icml2027/audit_scalar.tex
 预设逐标量读取实用门槛及天气相对优势门槛,FAILED,configs/icml/scalar_audit.md,scalar-audit,results/icml/scalar_audit.json,paper/icml2027/audit_scalar.tex
+两个模型的正收益要求等价于精确判优而三模型可仅需一个标量,VERIFIED,src/decision_share_check.py,decision-share-theory,results/icml/decision_share_theory_check.json,paper/icml2027/audit_decision_proofs.tex
+逐标量选模达到预定10%节省及未来MSE改善2%,FAILED,configs/icml/decision_share.md,decision-share,results/icml/decision_share_weather.json,paper/icml2027/audit_decision.tex
+三个短面板任意正比例相对精确最便宜证据最多只减少6.10%,VERIFIED,src/decision_share_check.py,decision-share-minimum-price,results/icml/decision_share_weather_check.json,paper/icml2027/audit_decision.tex
+三个预报模型最低价格计算为NP完全且可在多项式时间误差一个标量,VERIFIED,src/decision_share_price.py,decision-price,results/icml/decision_price_shear_flow.json,paper/icml2027/audit_decision_proofs.tex
+对固定档案安全切换的未来收益上界可由各行动最低价格精确计算,VERIFIED,src/decision_share_oracle.py,decision-frontier,results/icml/decision_frontier_weather.json,paper/icml2027/audit_decision_proofs.tex
