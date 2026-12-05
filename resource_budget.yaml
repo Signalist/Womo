@@ -618,3 +618,9 @@ paired_record_queries:
   scope: selective record linking on 46 calibration panels with independent seven-bank pressure labels
   decision: test whether certification for the layout needs fewer paid links than identifying the scores
   protocol: equilibrium/reuse/paired-record-queries-protocol.md
+shared_logger:
+  compute: one CPU process and one BLAS thread
+  caps: 180 CPU seconds for verification and locks, 240 for five-bank service
+  scope: one shared record permutation across every full crossing in each of 46 sections
+  decision: measure the value of shared links beyond a no-cost conservation and sorted-pairing control
+  protocol: equilibrium/reuse/shared-logger-protocol.md
