@@ -1,0 +1,206 @@
+{
+  "repository": "Mcompetitions/M4-methods",
+  "revision": "6c1067e5a57161249b17289a565178dc7a3fb3ca",
+  "files": [
+    {
+      "path": "Benchmarks and Evaluation.R",
+      "bytes": 5584,
+      "git_blob_sha1": "07469ad917eae947b97b1ac6a1b18dd2a8a1fb0a"
+    },
+    {
+      "path": "Dataset/M4-info.csv",
+      "bytes": 4335598,
+      "git_blob_sha1": "d0986ff35cf03e736efdd6bf1ed46b74d9e52280"
+    },
+    {
+      "path": "Dataset/Test/Daily-test.csv",
+      "bytes": 576459,
+      "git_blob_sha1": "141594f92a932b99000c0566d94f0130ee3ec635"
+    },
+    {
+      "path": "Dataset/Test/Hourly-test.csv",
+      "bytes": 132820,
+      "git_blob_sha1": "34fa4fbedbba8263e12d52f321a01235c23404d3"
+    },
+    {
+      "path": "Dataset/Test/Monthly-test.csv",
+      "bytes": 7942698,
+      "git_blob_sha1": "c27ca44ca20b15a40da9e96ca1867f1fff7aeecb"
+    },
+    {
+      "path": "Dataset/Test/Quarterly-test.csv",
+      "bytes": 1971754,
+      "git_blob_sha1": "841cd91e32a95756e1d8a639997eafa448de9150"
+    },
+    {
+      "path": "Dataset/Test/Weekly-test.csv",
+      "bytes": 44247,
+      "git_blob_sha1": "36cdf6284b397ecef9a054838630f51ffdf5cc1f"
+    },
+    {
+      "path": "Dataset/Test/Yearly-test.csv",
+      "bytes": 1486434,
+      "git_blob_sha1": "b569724085746120559790ebe26ce05b83b698a1"
+    },
+    {
+      "path": "Dataset/Train/Daily-train.csv",
+      "bytes": 95765153,
+      "git_blob_sha1": "2393f4c26e7e002b3df8d173d83902ab26596928"
+    },
+    {
+      "path": "Dataset/Train/Hourly-train.csv",
+      "bytes": 2347115,
+      "git_blob_sha1": "8c30294d79ac2b2f4c71b2769b74057d86143fbf"
+    },
+    {
+      "path": "Dataset/Train/Monthly-train.csv",
+      "bytes": 91655432,
+      "git_blob_sha1": "d956904cd5991422f70598453571572f5e6ba7f3"
+    },
+    {
+      "path": "Dataset/Train/Quarterly-train.csv",
+      "bytes": 38788547,
+      "git_blob_sha1": "94ce474ab74463e3db3edb616b5948be6af5079c"
+    },
+    {
+      "path": "Dataset/Train/Weekly-train.csv",
+      "bytes": 4015067,
+      "git_blob_sha1": "8760c8b31bba7da2d2e495ccb06909267a4b900a"
+    },
+    {
+      "path": "Dataset/Train/Yearly-train.csv",
+      "bytes": 25355736,
+      "git_blob_sha1": "639f4aa455f07fe83776ba2459be782730b45ed6"
+    },
+    {
+      "path": "Evaluation and Ranks.xlsx",
+      "bytes": 132659,
+      "git_blob_sha1": "6872d701afb0af8878d5559fd63243216b6317cd"
+    },
+    {
+      "path": "Prediction Intervals/PIs-009.rar",
+      "bytes": 14385005,
+      "git_blob_sha1": "05d76e7c61af4a8642c1bdb778990f153794fa48"
+    },
+    {
+      "path": "Prediction Intervals/PIs-024.rar",
+      "bytes": 6798375,
+      "git_blob_sha1": "bb9c373505f303db49c709d1769006e8ee3dd50e"
+    },
+    {
+      "path": "Prediction Intervals/PIs-030.rar",
+      "bytes": 21322078,
+      "git_blob_sha1": "5e31ff8060c1d8cd9f52396d258012d0cb9766c4"
+    },
+    {
+      "path": "Prediction Intervals/PIs-036.rar",
+      "bytes": 14762630,
+      "git_blob_sha1": "88d44685d66710c2a9eb91f4d78ce4907d845b26"
+    },
+    {
+      "path": "Prediction Intervals/PIs-069.rar",
+      "bytes": 10617251,
+      "git_blob_sha1": "e6656b105c0178a214ea541c7e89b839e2f359af"
+    },
+    {
+      "path": "Prediction Intervals/PIs-082.rar",
+      "bytes": 20613446,
+      "git_blob_sha1": "5cf94018bdb12db51b42a9972bc304367c05cd84"
+    },
+    {
+      "path": "Prediction Intervals/PIs-118.rar",
+      "bytes": 12444782,
+      "git_blob_sha1": "569dfc945113fdb9db736fe04ef57ffb984781a5"
+    },
+    {
+      "path": "Prediction Intervals/PIs-132.rar",
+      "bytes": 11590749,
+      "git_blob_sha1": "13ae831548dd0335fb7659260e6d6a177b878a0b"
+    },
+    {
+      "path": "Prediction Intervals/PIs-211.rar",
+      "bytes": 23180096,
+      "git_blob_sha1": "ec4a761d4771bf4b3ea494c4b2d8f731faa20201"
+    },
+    {
+      "path": "Prediction Intervals/PIs-218.rar",
+      "bytes": 15248615,
+      "git_blob_sha1": "d48be87e74082c51b48029c9933cbbec03bf6f6d"
+    },
+    {
+      "path": "Prediction Intervals/PIs-227.rar",
+      "bytes": 21493799,
+      "git_blob_sha1": "3d3a28c2b9ae6e11671c497e5dc46371d2ef9a8c"
+    },
+    {
+      "path": "Prediction Intervals/PIs-238.rar",
+      "bytes": 15202620,
+      "git_blob_sha1": "dd16e2b35cb09042d281ef0010c31230f1e73281"
+    },
+    {
+      "path": "Prediction Intervals/PIs-239.rar",
+      "bytes": 15318322,
+      "git_blob_sha1": "b4f60217ca43b3b5a52e5c5158e57ecc2e21f5ba"
+    },
+    {
+      "path": "Prediction Intervals/PIs-244.rar",
+      "bytes": 21743376,
+      "git_blob_sha1": "2b1e9274f51602ab25e0c4d82942ac0a5f9caafe"
+    },
+    {
+      "path": "Prediction Intervals/PIs-245.rar",
+      "bytes": 20480368,
+      "git_blob_sha1": "c07dfeef6336d21b057523357c7be75fc0de2d97"
+    },
+    {
+      "path": "Prediction Intervals/PIs-251.rar",
+      "bytes": 21917513,
+      "git_blob_sha1": "d09139fb9b20b6790f5382eec241917c3bdc1d35"
+    },
+    {
+      "path": "Prediction Intervals/PIs-252.rar",
+      "bytes": 14391496,
+      "git_blob_sha1": "c56a06f4770a525a8f91558c51c93d7f5c9712ce"
+    },
+    {
+      "path": "Prediction Intervals/PIs-253.rar",
+      "bytes": 11615766,
+      "git_blob_sha1": "e94f5c53a60b721ef6d5f96089a6f267cc2d139a"
+    },
+    {
+      "path": "Prediction Intervals/PIs-255.rar",
+      "bytes": 14353743,
+      "git_blob_sha1": "7b45d00ac847d891dc0e75f9a6bdc1b2fc608f01"
+    },
+    {
+      "path": "Prediction Intervals/PIs-256.rar",
+      "bytes": 14385189,
+      "git_blob_sha1": "a97da8132dd651752d7494388d75a7aafae33587"
+    },
+    {
+      "path": "Prediction Intervals/PIs-ARIMA.rar",
+      "bytes": 21859220,
+      "git_blob_sha1": "4d9ae355185a21b65f4d5080ad9a87c749fd7799"
+    },
+    {
+      "path": "Prediction Intervals/PIs-ETS.rar",
+      "bytes": 22009521,
+      "git_blob_sha1": "adf301ad73c0f368a5cd5d3f9c6b59c6dd2d2434"
+    },
+    {
+      "path": "Prediction Intervals/PIs-Naive.rar",
+      "bytes": 22094571,
+      "git_blob_sha1": "fd02227b19435b9e33334b73cb995597aa5c61e8"
+    },
+    {
+      "path": "Prediction Intervals/Submission Info.xlsx",
+      "bytes": 15020,
+      "git_blob_sha1": "02e1a9e6bee856dc4689c527c930c2d0c7981bef"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2525,
+      "git_blob_sha1": "82edfcf2c0f5339724b4e2305655626a5e5c9952"
+    }
+  ]
+}
