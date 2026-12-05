@@ -534,3 +534,9 @@ pooled_throttle_identification:
   scope: 4, 8 and 16 ports, fixed positive topology, every hidden matching assignment, frozen direct and pooled probe designs
   decision: verify the closed form, opposite pair verdicts under all single pressure data, and pressure precision needed to decode pools
   protocol: equilibrium/reuse/pooled-throttle-protocol.md
+safe_variable_throttle_identification:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 90 CPU seconds
+  scope: multiple common strengths at four and eight ports, four sizes and five pressure caps, 16-world adaptive depth search
+  result: measure the headroom needed to restore identifiability under 0.25 percent error and verify every reachable calibration pressure limit
+  protocol: equilibrium/reuse/safe-throttle-protocol.md
