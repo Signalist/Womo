@@ -576,3 +576,9 @@ joint_width_budget:
   scope: nine width-budget settings, arbitrary tilings, same high-report vector across all targets
   decision: verify joint width-budget lower bound and exact equality in the constructed pair
   protocol: equilibrium/reuse/wide-budget-protocol.md
+marginal_diameter:
+  compute: single CPU process, one BLAS thread, no GPU
+  cap: 120 CPU seconds for rational layout checks and small histogram linear programs
+  scope: binary upper and finite-K lower bounds, fifteen finite multilevel threshold grids
+  decision: verify the class-wide binary placement constant and test whether its threshold bound extends beyond binary flow levels
+  protocol: equilibrium/reuse/marginal-diameter-protocol.md
