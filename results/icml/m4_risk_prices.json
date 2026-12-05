@@ -1,0 +1,188 @@
+{
+  "winner": {
+    "total_weight": 72.3912045035059,
+    "min_discrepancies": 1,
+    "results": [
+      {
+        "alpha": 0.1,
+        "weighted": {
+          "draws": 166,
+          "mean_series": 160.97045152818413,
+          "mean_targets": 1926.8860641502888
+        },
+        "uniform": {
+          "draws": 230258,
+          "mean_series": 90000.06419962096,
+          "mean_targets": 1149946.1202895385
+        },
+        "lower": {
+          "general": {
+            "mean_series_lower": 34.78163146270982,
+            "comparison": [
+              "118",
+              "245"
+            ]
+          },
+          "honest_always_correct": {
+            "mean_series_lower": 40.58685422140415,
+            "comparison": [
+              "118",
+              "245"
+            ]
+          }
+        }
+      },
+      {
+        "alpha": 0.05,
+        "weighted": {
+          "draws": 216,
+          "mean_series": 208.28394929290752,
+          "mean_targets": 2490.890782891075
+        },
+        "uniform": {
+          "draws": 299572,
+          "mean_series": 95000.01352571098,
+          "mean_targets": 1213831.3228203487
+        },
+        "lower": {
+          "general": {
+            "mean_series_lower": 49.010623388968355,
+            "comparison": [
+              "118",
+              "245"
+            ]
+          },
+          "honest_always_correct": {
+            "mean_series_lower": 52.49746052991373,
+            "comparison": [
+              "118",
+              "245"
+            ]
+          }
+        }
+      },
+      {
+        "alpha": 0.01,
+        "weighted": {
+          "draws": 332,
+          "mean_series": 316.9653250979517,
+          "mean_targets": 3784.502690225733
+        },
+        "uniform": {
+          "draws": 460515,
+          "mean_series": 99000.00283991142,
+          "mean_targets": 1264939.866286074
+        },
+        "lower": {
+          "general": {
+            "mean_series_lower": 79.75702920396496,
+            "comparison": [
+              "118",
+              "245"
+            ]
+          },
+          "honest_always_correct": {
+            "mean_series_lower": 80.74426782210081,
+            "comparison": [
+              "118",
+              "245"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "ranking": {
+    "total_weight": 3813.8901604248877,
+    "min_discrepancies": 1,
+    "results": [
+      {
+        "alpha": 0.1,
+        "weighted": {
+          "draws": 8781,
+          "mean_series": 7384.164530140939,
+          "mean_targets": 75649.13638227458
+        },
+        "uniform": {
+          "draws": 230258,
+          "mean_series": 90000.06419962096,
+          "mean_targets": 1149946.1202895385
+        },
+        "lower": {
+          "general": {
+            "mean_series_lower": 4327.370086747824,
+            "comparison": [
+              "030",
+              "239"
+            ]
+          },
+          "honest_always_correct": {
+            "mean_series_lower": 5008.140495948143,
+            "comparison": [
+              "030",
+              "239"
+            ]
+          }
+        }
+      },
+      {
+        "alpha": 0.05,
+        "weighted": {
+          "draws": 11424,
+          "mean_series": 9210.04482956359,
+          "mean_targets": 95108.5294620949
+        },
+        "uniform": {
+          "draws": 299572,
+          "mean_series": 95000.01352571098,
+          "mean_targets": 1213831.3228203487
+        },
+        "lower": {
+          "general": {
+            "mean_series_lower": 5869.981422882136,
+            "comparison": [
+              "030",
+              "239"
+            ]
+          },
+          "honest_always_correct": {
+            "mean_series_lower": 6269.183660840205,
+            "comparison": [
+              "030",
+              "239"
+            ]
+          }
+        }
+      },
+      {
+        "alpha": 0.01,
+        "weighted": {
+          "draws": 17562,
+          "mean_series": 12985.98503599883,
+          "mean_targets": 136212.44872954037
+        },
+        "uniform": {
+          "draws": 460515,
+          "mean_series": 99000.00283991142,
+          "mean_targets": 1264939.866286074
+        },
+        "lower": {
+          "general": {
+            "mean_series_lower": 8786.213126897661,
+            "comparison": [
+              "030",
+              "239"
+            ]
+          },
+          "honest_always_correct": {
+            "mean_series_lower": 8890.183993344319,
+            "comparison": [
+              "030",
+              "239"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
