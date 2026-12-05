@@ -600,3 +600,9 @@ paired_layout_pilot:
   scope: 35 previously frozen windows, eight pilot and 24 service scenarios with four open banks
   decision: charge exact paired reconstruction and test the net value of target-condition pilots
   protocol: equilibrium/reuse/paired-layout-pilot-protocol.md
+multilevel_layout:
+  compute: one CPU process and one BLAS thread
+  caps: 120 CPU seconds for the finite and analytic audit
+  scope: three widths, two report budgets and two error tolerances
+  decision: verify a near-sharp installation loss over all allowed layouts or preserve the single-crossing limit
+  protocol: equilibrium/reuse/multilevel-layout-protocol.md
