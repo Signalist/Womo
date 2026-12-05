@@ -1,0 +1,179 @@
+{
+  "groups": {
+    "pooled": {
+      "1": {
+        "windows": 141,
+        "counts": {
+          "invariant": 141
+        },
+        "additional_invariant": 0,
+        "old_strict": 141,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 564,
+        "total_patterns_before": 36519
+      },
+      "2": {
+        "windows": 141,
+        "counts": {
+          "invariant": 137,
+          "variable": 4
+        },
+        "additional_invariant": 0,
+        "old_strict": 137,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 1096,
+        "total_patterns_before": 37083
+      },
+      "3": {
+        "windows": 141,
+        "counts": {
+          "variable": 140,
+          "invariant": 1
+        },
+        "additional_invariant": 0,
+        "old_strict": 1,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 12,
+        "total_patterns_before": 37647
+      },
+      "4": {
+        "windows": 141,
+        "counts": {
+          "variable": 141
+        },
+        "additional_invariant": 0,
+        "old_strict": 0,
+        "measured_changes": 3,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 0,
+        "total_patterns_before": 38211
+      }
+    },
+    "agar": {
+      "1": {
+        "windows": 93,
+        "counts": {
+          "invariant": 93
+        },
+        "additional_invariant": 0,
+        "old_strict": 93,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 372,
+        "total_patterns_before": 24087
+      },
+      "2": {
+        "windows": 93,
+        "counts": {
+          "invariant": 92,
+          "variable": 1
+        },
+        "additional_invariant": 0,
+        "old_strict": 92,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 736,
+        "total_patterns_before": 24459
+      },
+      "3": {
+        "windows": 93,
+        "counts": {
+          "variable": 93
+        },
+        "additional_invariant": 0,
+        "old_strict": 0,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 0,
+        "total_patterns_before": 24831
+      },
+      "4": {
+        "windows": 93,
+        "counts": {
+          "variable": 93
+        },
+        "additional_invariant": 0,
+        "old_strict": 0,
+        "measured_changes": 1,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 0,
+        "total_patterns_before": 25203
+      }
+    },
+    "rectangular": {
+      "1": {
+        "windows": 48,
+        "counts": {
+          "invariant": 48
+        },
+        "additional_invariant": 0,
+        "old_strict": 48,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 192,
+        "total_patterns_before": 12432
+      },
+      "2": {
+        "windows": 48,
+        "counts": {
+          "invariant": 45,
+          "variable": 3
+        },
+        "additional_invariant": 0,
+        "old_strict": 45,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 360,
+        "total_patterns_before": 12624
+      },
+      "3": {
+        "windows": 48,
+        "counts": {
+          "variable": 47,
+          "invariant": 1
+        },
+        "additional_invariant": 0,
+        "old_strict": 1,
+        "measured_changes": 0,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 12,
+        "total_patterns_before": 12816
+      },
+      "4": {
+        "windows": 48,
+        "counts": {
+          "variable": 48
+        },
+        "additional_invariant": 0,
+        "old_strict": 0,
+        "measured_changes": 2,
+        "tie_bound_only": 0,
+        "optional_patterns_saved": 0,
+        "total_patterns_before": 13008
+      }
+    }
+  },
+  "exceptions": [
+    {
+      "record": "ACT5_05282021_100_1targ_haar_gr.mat",
+      "start": 16,
+      "cap": 2,
+      "witnesses": [
+        0,
+        "0000000000100000010000000010000000000000000000000010011101110100111111000000011101010000001110001110100010010110101010000110101101100011000000000000000000000000101001111011000100000111111111100000101101111000001100000100000101010011001100000010010001100001"
+      ]
+    },
+    {
+      "record": "ACT5_05282021_100_saline_trig_gr.mat",
+      "start": 48,
+      "cap": 2,
+      "witnesses": [
+        0,
+        "0000000000010000001000000010000000100011000000000000011100010000111101110100100101011101110001110110001100110100001000000100100010000111110011111101101111111110011100110011100000110000000100001111110011011111111111111111111111010011011010000010100000000000"
+      ]
+    }
+  ]
+}

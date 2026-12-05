@@ -46,6 +46,14 @@ def read_weather(path, region, site, year):
 
 
 def weather_panels(path, region, site, year, *, require_later):
+    record, issue, valid = weather_sequence(path,region,site,year,12 if require_later else 9)
+    return record, issue, valid.all(axis=1)
+
+
+def weather_sequence(path, region, site, year, initial_hours):
+    """Admit on the specified public prefix and retain per-hour response availability."""
+    if not 3<=initial_hours<=12:
+        raise ValueError("Weather histories require 3 to 12 valid initial hours")
     with gzip.open(path, "rt", encoding="ascii") as stream:
         columns = stream.readline().split()
         columns[:5] = ("year", "month", "day", "hour", "minute")
@@ -64,8 +72,7 @@ def weather_panels(path, region, site, year, *, require_later):
     valid = ((values >= [0, 850, -80]) & (values <= [100, 1100, 65])).all(axis=2)
     valid &= values[:, :, 0] != 99
     valid[:, 1:] &= (steps >= 30) & (steps <= 90)
-    complete = valid.all(axis=1)
-    eligible = complete if require_later else valid[:, :9].all(axis=1)
+    eligible = valid[:, :initial_hours].all(axis=1)
     values = (values[eligible] - [8, 1013, 15]) / [5, 8, 4]
     issue = index[2::12][eligible]
     clock = 2*np.pi*np.column_stack([issue.hour/24, (issue.dayofyear-1)/365.25])
@@ -76,7 +83,7 @@ def weather_panels(path, region, site, year, *, require_later):
             "observed": int(eligible.sum()), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
             "bytes": path.stat().st_size}
     record = Record(info, features, np.tile(anchor, (1, 9)), values[:, 3:].reshape(len(anchor), 27))
-    return record, issue, complete[eligible]
+    return record, issue, valid[eligible]
 
 
 def weather(split):
