@@ -1,5 +1,7 @@
 # 证据账本
 
+**REPRODUCED · 重叠三元组和校准后悔。** 162 个有限全局线性规划与按重叠条件计算的最坏值一致。六通道例子用有理数核对了两个最坏值，仅规定局部边缘时为 $13/20$，加入固定总量后为 $7/20$。同一批 38 个数值面板只按现有名义压力分组，达到预设后悔容差的布局由 32 增至 34。试验采集和服务费用为 **NOT_RUN**。[分组证书](equilibrium/reuse/overlap-regret-layouts.csv) · [有理数见证](equilibrium/reuse/overlap-regret-witness.json)
+
 **REPRODUCED · 按精度选址及流量覆盖门槛。** 21 个新裁剪窗口，15,456 个留出压力用两种独立边界装配。总表 1% 误差时，守恒布局相对旧的精确总量布点均减少费用。**REFUTED · 相对两种对照同时达到 5% 首轮节省的工程门槛。** Herten 对同精度局部降低 3.87%，SPE10 增加约 2.2%，Descalvado 持平。实体台架对应流量精度仍为 **NOT_RUN**。[结果与条件](equilibrium/reuse/REPORT.md#安装前用总表精度筛查守恒布局)
 
 **REPRODUCED · 同一完整剖面下守恒选址。** 34 个数值剖面的 1,632 个冻结留出工况和布局组合的局部与全局判定逐项一致。流量覆盖候选在六个剖面改变选择，新增 2,071 项独立定水头核验的通过判定。在相同一次完整校准和在线解码下，六个数值面板的首轮总费分别有三处持平、三处下降，后续 SPE10 的六个校准索引存在反向。匹配固定总流量和同步流量、干预压力的独立装置实验仍待落实。[分族结果](equilibrium/reuse/conservation-pilot-families.csv) · [逐项压力](equilibrium/reuse/conservation-placement-differences.csv)

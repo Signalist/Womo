@@ -504,3 +504,7 @@ precision_placement:
   cap: 90 CPU seconds for layout locks and 180 for holdout
   scope: 21 fixed new windows and four predeclared one-profile choices per window
   verification: 15456 two-assembly reference pressures and common-report cost witnesses
+overlapping_regret:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 120 serial CPU seconds
+  verification: 162 finite global linear programs, one rational fixed-total counterexample, 38 fixed-layout archive replays
