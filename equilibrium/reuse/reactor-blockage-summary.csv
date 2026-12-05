@@ -1,0 +1,6 @@
+outcome,model,values,mae,mean_abs_lo,mean_abs_hi,positive_predictions
+pressure_kpa,published,10,2.369927529,0.716866408,4.318773295,10
+pressure_kpa,connected,10,22.306247679,21.331824796,23.280670562,10
+pressure_kpa,independent,10,28.315438311,27.341015428,29.289861194,10
+flow_change_pp,connected,4,3.966294418,3.681145904,4.251442933,4
+flow_change_pp,independent,4,6.962376238,6.677227723,7.247524752,4
