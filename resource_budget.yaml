@@ -522,3 +522,9 @@ noisy_overlap_metadata:
   scope: 38 archived panels, 24 calibration settings, four error bounds, two deterministic stresses and a uniform error envelope
   verification: enumerate small matching problems, reproduce zero-noise coarse intervals, preserve true pairings and independently graded pressure labels
   protocol: equilibrium/reuse/noisy-overlap-protocol.md
+fixed_throughput_external_reactor:
+  compute: one CPU process, one BLAS thread, no GPU
+  cap: 30 CPU seconds per run, six linear resistor-network states and five rank-one checks
+  scope: five controlled experimental valve closures, both reported pressure changes, and one four-component physical flow redistribution
+  decision: compare the published connected design with the same nominal signals in an independent-branch model
+  protocol: equilibrium/reuse/reactor-blockage-protocol.md
