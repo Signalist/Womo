@@ -1,0 +1,30 @@
+{
+  "value": {
+    "windows": 2048,
+    "scalar_spend": 2048,
+    "terminal_share": 0.23630655737045006,
+    "worst_gain_at_zero_share": 5.330352503033779,
+    "future_mse": 0.01154671434438796
+  },
+  "bayes": {
+    "windows": 2048,
+    "scalar_spend": 2048,
+    "terminal_share": 0.06872628780287393,
+    "worst_gain_at_zero_share": 1.9895219499101382,
+    "future_mse": 0.011617850404137854
+  },
+  "spread": {
+    "windows": 2048,
+    "scalar_spend": 2048,
+    "terminal_share": 0.09748641640391502,
+    "worst_gain_at_zero_share": 2.5989960266202057,
+    "future_mse": 0.011713112282733296
+  },
+  "prior": {
+    "windows": 2048,
+    "scalar_spend": 2048,
+    "terminal_share": 0.038033561396208296,
+    "worst_gain_at_zero_share": 2.025806358561044,
+    "future_mse": 0.011865343217572396
+  }
+}

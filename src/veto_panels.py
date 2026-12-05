@@ -23,13 +23,13 @@ class Panels:
     epoch: int
 
 
-def weather_stream(test):
+def weather_stream(test, *, manifest_name=None):
     WEATHER_DATA.mkdir(parents=True,exist_ok=True)
     fixed, old = [json.loads(p.read_text()) for p in (FIT,OLD)]
     moments = old["moments"]
     center = np.asarray(moments["center"])
     covariance = np.asarray(moments["covariance"])
-    manifest = CONFIG/("veto_weather.json" if test else "decision_share_weather.json")
+    manifest = CONFIG/(manifest_name or ("veto_weather.json" if test else "decision_share_weather.json"))
     parts = []
     sources = []
     for entry in json.loads(manifest.read_text()):
@@ -88,7 +88,7 @@ def weather_stream(test):
     return batches(),sources
 
 
-def simulation_stream(name,test):
+def simulation_stream(name,test, *, first=None, site_seed=None):
     from forecast_followthrough import CHOICE,FUTURE,cohort,issue,later_losses
     from forecast_assimilation import joint_filter
     from observer import Filter
@@ -98,10 +98,11 @@ def simulation_stream(name,test):
     cfg = json.loads(Path("configs/selected.json").read_text())[name]
     idx = ("burgers","reaction").index(name)
     count = 2048
-    data = cohort(name,3830000 if test else 3820000,count)
+    first = (3830000 if test else 3820000) if first is None else first
+    data = cohort(name,first,count)
     mask = data["mask"][:,1]
     hidden = ~mask.any(axis=1)
-    rng = np.random.default_rng((919310 if test else 919300)+idx)
+    rng = np.random.default_rng((919310 if test else 919300)+idx if site_seed is None else site_seed)
     sites = np.stack([rng.choice(np.flatnonzero(row),4,replace=False) for row in hidden])
     np.put_along_axis(hidden,sites,False,axis=1)
     common = np.where(mask[:,:CHOICE+1],data["noisy"][:,:CHOICE+1],0)
